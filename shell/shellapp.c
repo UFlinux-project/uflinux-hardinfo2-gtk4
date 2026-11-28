@@ -23,6 +23,15 @@
 static GtkApplication *app = NULL;
 static gboolean app_held = FALSE;
 
+/* The window is built by shell_init() before the loop starts, but GApplication
+ * still emits "activate" when it has nothing else to do; without a handler it
+ * warns. */
+static void app_activate(GtkApplication *application, gpointer data)
+{
+    (void)application;
+    (void)data;
+}
+
 gboolean hardinfo_app_init(int *argc, char ***argv)
 {
     GError *err = NULL;
@@ -47,6 +56,8 @@ gboolean hardinfo_app_init(int *argc, char ***argv)
         app = NULL;
         return FALSE;
     }
+
+    g_signal_connect(app, "activate", G_CALLBACK(app_activate), NULL);
 
     /* Keep the loop alive independently of window lifetime; shell_quit()
      * releases this, so quitting stays under our control as it was with

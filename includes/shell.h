@@ -57,16 +57,17 @@ typedef enum {
     SHELL_VIEW_N_VIEWS
 } ShellViewType;
 
+/* The five columns of the information list, in the order GtkColumnView shows
+ * them.  Sorting, visibility and titles are addressed through these ids. */
 typedef enum {
-    INFO_TREE_COL_NAME,
-    INFO_TREE_COL_VALUE,
-    INFO_TREE_COL_DATA,
-    INFO_TREE_COL_PBUF,
-    INFO_TREE_COL_PROGRESS,
-    INFO_TREE_COL_EXTRA1,
-    INFO_TREE_COL_EXTRA2,
-    INFO_TREE_NCOL
-} ShellInfoTreeColumns;
+    INFO_COL_NAME,
+    INFO_COL_VALUE,
+    INFO_COL_DATA,
+    INFO_COL_PROGRESS,
+    INFO_COL_EXTRA1,
+    INFO_COL_EXTRA2,
+    INFO_N_COLS
+} ShellInfoColumns;
 
 struct _Shell {
     GtkWidget		*window, *content;
@@ -118,12 +119,20 @@ struct _ShellTree {
     GSList		*modules;
 };
 
+/*
+ * The information list: a GtkColumnView over a GListStore of HiInfoRow, with a
+ * GtkSortListModel in between so a column header click reorders the rows and a
+ * section sorter keeps each group together (and renders it as a section
+ * header).  Rows are addressed by position in that model.
+ */
 struct _ShellInfoTree {
     GtkWidget		*scroll;
     GtkWidget		*view;
-    GtkTreeModel        *model;
-    GtkTreeModel  *sort_model;
-    GtkTreeSelection	*selection;
+    GListStore		*rows;
+    GtkSortListModel	*sort;
+    GtkSingleSelection	*selection;
+
+    /* Bitmasks over ShellInfoColumns, set by the modules' $ShellParam$ keys. */
     guint natural_sort_columns;
     guint nosort_columns;
     gint default_sort_column;  /* -1: default behavior */
@@ -131,8 +140,11 @@ struct _ShellInfoTree {
      * "Www Mmm dd hh:mm:ss yyyy" or "Www Mmm d hh:mm:ss yyyy" */
     guint date_sort_columns;
     GtkSortType default_sort_order;
+    /* Counter behind the section sorter: every group of a reload gets its own
+     * index, so sections stay in the order the module emitted them. */
+    gint next_group_index;
 
-    GtkTreeViewColumn	 *col_progress, *col_value, *col_extra1, *col_extra2, *col_textvalue;
+    GtkColumnViewColumn *col_progress, *col_value, *col_extra1, *col_extra2, *col_textvalue;
 };
 
 struct _ShellNote {

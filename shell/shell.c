@@ -49,12 +49,13 @@
 gboolean updating=TRUE;
 gboolean closing=FALSE;
 
+/*
+ * A field that modules can update in place.  Either it lives in the
+ * information list (row) or in the detail view (widget).
+ */
 struct UpdateTableItem {
-    union {
-        GtkWidget *widget;
-        GtkTreeIter *iter;
-    };
-    gboolean is_iter;
+    HiInfoRow *row;
+    GtkWidget *widget;
 };
 
 /*
@@ -68,8 +69,9 @@ static ShellInfoTree *info_tree_new(void);
 static void module_selected(gpointer data);
 static void module_selected_show_info(ShellModuleEntry * entry,
 				      gboolean reload);
-static void info_selected(GtkTreeSelection * ts, gpointer data);
+static void info_selected(GObject * selection, GParamSpec * pspec, gpointer data);
 static void info_selected_show_extra(const gchar *tag);
+static void info_tree_set_headers_visible(gboolean visible);
 static gboolean reload_section(gpointer data);
 static gboolean rescan_section(gpointer data);
 static gboolean update_field(gpointer data);
@@ -148,30 +150,47 @@ static gint natural_strcmp(const gchar *a, const gchar *b) {
     return *a ? 1 : (*b ? -1 : 0);
 }
 
-static gint info_tree_natural_compare(GtkTreeModel *model, GtkTreeIter *a,
-                                      GtkTreeIter *b, gpointer user_data)
+/*
+ * Sorting.  Every column gets a GtkCustomSorter built from one of the three
+ * callbacks below; the column id travels in user_data.  All of them are total
+ * orderings, so GtkSortListModel may reorder rows on its own.
+ */
+static gint
+info_row_strcmp(gconstpointer a, gconstpointer b, gpointer user_data)
 {
-    gint col = GPOINTER_TO_INT(user_data);
-    gchar *str_a = NULL, *str_b = NULL;
-    gtk_tree_model_get(model, a, col, &str_a, -1);
-    gtk_tree_model_get(model, b, col, &str_b, -1);
-    gint ret = natural_strcmp(str_a, str_b);
-    g_free(str_a);
-    g_free(str_b);
-    return ret;
+    switch (GPOINTER_TO_INT(user_data)) {
+    case INFO_COL_NAME:
+        return g_strcmp0(hi_info_row_get_name((HiInfoRow *)a),
+                         hi_info_row_get_name((HiInfoRow *)b));
+    case INFO_COL_EXTRA1:
+        return g_strcmp0(hi_info_row_get_extra1((HiInfoRow *)a),
+                         hi_info_row_get_extra1((HiInfoRow *)b));
+    case INFO_COL_EXTRA2:
+        return g_strcmp0(hi_info_row_get_extra2((HiInfoRow *)a),
+                         hi_info_row_get_extra2((HiInfoRow *)b));
+    default:
+        return g_strcmp0(hi_info_row_get_value((HiInfoRow *)a),
+                         hi_info_row_get_value((HiInfoRow *)b));
+    }
 }
 
-static gint info_tree_default_strcmp(GtkTreeModel *model, GtkTreeIter *a,
-                                    GtkTreeIter *b, gpointer user_data)
+static gint
+info_row_natural_compare(gconstpointer a, gconstpointer b, gpointer user_data)
 {
-    gint col = GPOINTER_TO_INT(user_data);
-    gchar *str_a = NULL, *str_b = NULL;
-    gtk_tree_model_get(model, a, col, &str_a, -1);
-    gtk_tree_model_get(model, b, col, &str_b, -1);
-    gint ret = g_strcmp0(str_a, str_b);
-    g_free(str_a);
-    g_free(str_b);
-    return ret;
+    switch (GPOINTER_TO_INT(user_data)) {
+    case INFO_COL_NAME:
+        return natural_strcmp(hi_info_row_get_name((HiInfoRow *)a),
+                              hi_info_row_get_name((HiInfoRow *)b));
+    case INFO_COL_EXTRA1:
+        return natural_strcmp(hi_info_row_get_extra1((HiInfoRow *)a),
+                              hi_info_row_get_extra1((HiInfoRow *)b));
+    case INFO_COL_EXTRA2:
+        return natural_strcmp(hi_info_row_get_extra2((HiInfoRow *)a),
+                              hi_info_row_get_extra2((HiInfoRow *)b));
+    default:
+        return natural_strcmp(hi_info_row_get_value((HiInfoRow *)a),
+                              hi_info_row_get_value((HiInfoRow *)b));
+    }
 }
 
 static time_t parse_boot_date(const char *str) {
@@ -208,141 +227,163 @@ static time_t parse_boot_date(const char *str) {
 }
 
 
-#ifndef G_VALUE_INIT
-#define G_VALUE_INIT {}
-#endif
-
-static gboolean check_node_for_search_match(GtkTreeModel *model, GtkTreeIter *iter, const gchar *search_text)
+static gint
+info_row_date_compare(gconstpointer a, gconstpointer b, gpointer user_data)
 {
-    int col = 0;
-    while(col < INFO_TREE_NCOL) {
-        GValue value = G_VALUE_INIT;
-        gtk_tree_model_get_value(model, iter, col, &value);
+    const char *sa, *sb;
 
-        if (G_VALUE_TYPE(&value) == G_TYPE_STRING) {
-            const gchar *cell_text = g_value_get_string(&value);
-
-            if (cell_text && strlen(cell_text) > 0) {
-                gchar *cell_lower = g_utf8_strdown(cell_text, -1);
-                gchar *search_lower = g_utf8_strdown(search_text, -1);
-
-                if (strstr(cell_lower, search_lower)) {
-                    g_free(cell_lower);
-                    g_free(search_lower);
-                    g_value_unset(&value);
-                    return TRUE;
-                }
-                g_free(cell_lower);
-                g_free(search_lower);
-            }
-        }
-        g_value_unset(&value);
-	col++;
+    switch (GPOINTER_TO_INT(user_data)) {
+    case INFO_COL_NAME:
+        sa = hi_info_row_get_name((HiInfoRow *)a);
+        sb = hi_info_row_get_name((HiInfoRow *)b);
+        break;
+    case INFO_COL_EXTRA1:
+        sa = hi_info_row_get_extra1((HiInfoRow *)a);
+        sb = hi_info_row_get_extra1((HiInfoRow *)b);
+        break;
+    case INFO_COL_EXTRA2:
+        sa = hi_info_row_get_extra2((HiInfoRow *)a);
+        sb = hi_info_row_get_extra2((HiInfoRow *)b);
+        break;
+    default:
+        sa = hi_info_row_get_value((HiInfoRow *)a);
+        sb = hi_info_row_get_value((HiInfoRow *)b);
+        break;
     }
-    return FALSE;
+
+    time_t ta = parse_boot_date(sa), tb = parse_boot_date(sb);
+    if (ta == tb)
+        return 0;
+    return ta < tb ? -1 : 1;
+}
+
+/* Keeps the groups together: rows are grouped by their group index, and the
+ * column sorter above only ever orders rows inside one group. */
+static gint
+info_row_group_compare(gconstpointer a, gconstpointer b, gpointer user_data)
+{
+    gint ga = hi_info_row_get_group((HiInfoRow *)a);
+    gint gb = hi_info_row_get_group((HiInfoRow *)b);
+
+    (void)user_data;
+    if (ga == gb)
+        return 0;
+    return ga < gb ? -1 : 1;
+}
+
+/* The progress column holds a number in the row's "progress" field, not a
+ * string, so it needs its own sorter. */
+static gint
+info_row_progress_compare(gconstpointer a, gconstpointer b, gpointer user_data)
+{
+    double pa = hi_info_row_get_progress((HiInfoRow *)a);
+    double pb = hi_info_row_get_progress((HiInfoRow *)b);
+
+    (void)user_data;
+    if (pa == pb)
+        return 0;
+    return pa < pb ? -1 : 1;
+}
+
+/* Case insensitive substring match over every text field of a row, so a
+ * search finds values that are only shown in a column currently hidden. */
+static gboolean
+row_matches_search(HiInfoRow *row, const gchar *search_text)
+{
+    static const gchar *fields[5];
+    const gchar *search_lower;
+    gboolean found = FALSE;
+    guint i;
+
+    fields[0] = hi_info_row_get_name(row);
+    fields[1] = hi_info_row_get_value(row);
+    fields[2] = hi_info_row_get_data(row);
+    fields[3] = hi_info_row_get_extra1(row);
+    fields[4] = hi_info_row_get_extra2(row);
+    search_lower = g_utf8_strdown(search_text, -1);
+
+    for (i = 0; i < G_N_ELEMENTS(fields) && !found; i++) {
+        if (!fields[i] || !*fields[i])
+            continue;
+        gchar *cell_lower = g_utf8_strdown(fields[i], -1);
+        found = strstr(cell_lower, search_lower) != NULL;
+        g_free(cell_lower);
+    }
+
+    g_free((gpointer)search_lower);
+    return found;
 }
 
 // state for "find next"
 static gchar *current_search_text = NULL;
-static GtkTreePath *last_search_path = NULL;
+/* Position in the sorted model of the last match, or -1. */
+static gint last_search_position = -1;
 static gboolean search_wrapped = FALSE;
 
-static void select_and_scroll_to_found_item(GtkWidget *tree_view, GtkTreeModel *model,
-                                            GtkTreeIter *iter) {
-    GtkTreeSelection *selection = gtk_tree_view_get_selection(GTK_TREE_VIEW(tree_view));
+#define INFO_N_ROWS(shell) ((gint)g_list_model_get_n_items(G_LIST_MODEL((shell)->info_tree->sort)))
 
-    if (selection) {
-        gtk_tree_selection_select_iter(selection, iter);
-
-        GtkTreePath *path = gtk_tree_model_get_path(model, iter);
-        if (path) {
-            gtk_tree_view_scroll_to_cell(GTK_TREE_VIEW(tree_view), path, NULL, TRUE, 0.5, 0.0);
-
-            if (last_search_path) {
-                gtk_tree_path_free(last_search_path);
-            }
-            last_search_path = gtk_tree_path_copy(path);
-            gtk_tree_path_free(path);
-        }
-    }
+static void
+select_and_scroll_to_found_item(guint position)
+{
+    gtk_single_selection_set_selected(shell->info_tree->selection, position);
+    gtk_column_view_scroll_to(GTK_COLUMN_VIEW(shell->info_tree->view), position,
+                              NULL, GTK_LIST_SCROLL_SELECT | GTK_LIST_SCROLL_FOCUS,
+                              NULL);
+    last_search_position = (gint)position;
 }
 
-static gboolean search_tree_view(GtkWidget *tree_view, const gchar *search_text,
-                                 gboolean find_next) {
-    GtkTreeModel *model;
-    GtkTreeIter iter;
-    gboolean valid;
+static gboolean
+search_row_at(GListModel *model, guint position, const gchar *search_text)
+{
+    gpointer item = g_list_model_get_item(model, position);
+    gboolean found;
+
+    if (item == NULL)
+        return FALSE;
+    found = row_matches_search(HI_INFO_ROW(item), search_text);
+    g_object_unref(item);
+
+    if (found)
+        select_and_scroll_to_found_item(position);
+    return found;
+}
+
+/* Walks the visible (sorted) rows looking for search_text, continuing after
+ * the previous match and wrapping around once. */
+static gboolean
+search_info_list(const gchar *search_text, gboolean find_next)
+{
+    GListModel *model;
+    gint n, start, i;
     gboolean found = FALSE;
-    GtkTreePath *start_path = NULL;
 
-    if (!search_text || strlen(search_text) == 0)
+    if (!search_text || !*search_text)
         return FALSE;
 
-    if (!tree_view || !GTK_IS_TREE_VIEW(tree_view))
+    model = G_LIST_MODEL(shell->info_tree->sort);
+    n = (gint)g_list_model_get_n_items(model);
+    if (n == 0)
         return FALSE;
 
-    model = gtk_tree_view_get_model(GTK_TREE_VIEW(tree_view));
-    if (!model)
-        return FALSE;
-
-    if (find_next && last_search_path) {
-        start_path = gtk_tree_path_copy(last_search_path);
-        gtk_tree_path_next(start_path);
-
-        if (!gtk_tree_model_get_iter(model, &iter, start_path)) {
-            gtk_tree_path_free(start_path);
-            start_path = gtk_tree_path_new_first();
-        }
+    if (find_next && last_search_position >= 0) {
+        start = last_search_position + 1;
+        if (start >= n)
+            start = 0;
     } else {
-        start_path = gtk_tree_path_new_first();
-
-        if (last_search_path) {
-            gtk_tree_path_free(last_search_path);
-            last_search_path = NULL;
-        }
-
+        start = 0;
         search_wrapped = FALSE;
     }
 
-    valid = gtk_tree_model_get_iter(model, &iter, start_path);
+    for (i = start; i < n && !found; i++)
+        found = search_row_at(model, (guint)i, search_text);
 
-    while (valid && !found) {
-        if (check_node_for_search_match(model, &iter, search_text)) {
-            select_and_scroll_to_found_item(tree_view, model, &iter);
-            found = TRUE;
-        }
-
-        if (!found)
-            valid = gtk_tree_model_iter_next(model, &iter);
-    }
-
-    if (!found && find_next && !search_wrapped) {
+    if (!found && !search_wrapped) {
         search_wrapped = TRUE;
-        gtk_tree_path_free(start_path);
-        start_path = gtk_tree_path_new_first();
-        valid = gtk_tree_model_get_iter(model, &iter, start_path);
-
-        while (valid && !found) {
-            GtkTreePath *current_path = gtk_tree_model_get_path(model, &iter);
-            if (last_search_path && gtk_tree_path_compare(current_path, last_search_path) >= 0) {
-                gtk_tree_path_free(current_path);
-                break;
-            }
-            gtk_tree_path_free(current_path);
-
-            if (check_node_for_search_match(model, &iter, search_text)) {
-                select_and_scroll_to_found_item(tree_view, model, &iter);
-                found = TRUE;
-            }
-
-            if (!found) {
-                valid = gtk_tree_model_iter_next(model, &iter);
-            }
-        }
+        for (i = 0; i < start && !found; i++)
+            found = search_row_at(model, (guint)i, search_text);
     }
 
     search_wrapped = FALSE;
-    gtk_tree_path_free(start_path);
     return found;
 }
 
@@ -384,17 +425,13 @@ void on_search_clicked(GtkWidget *widget, gpointer data)
     } else {
 	g_clear_pointer(&current_search_text, g_free);
 
-	if (last_search_path) {
-	    gtk_tree_path_free(last_search_path);
-	    last_search_path = NULL;
-	}
-
+	last_search_position = -1;
 	search_wrapped = FALSE;
 	current_search_text = g_strdup(search_text);
     }
 
     if (search_text && *search_text && shell->info_tree && shell->info_tree->view)
-	found = search_tree_view(shell->info_tree->view, search_text, find_next);
+	found = search_info_list(search_text, find_next);
 
     search_entry_flash(found ? "search-hit" : "search-miss");
 
@@ -432,29 +469,6 @@ static gboolean is_search_supported_for_current_view(void) {
 }
 
 
-static gint info_tree_date_compare(GtkTreeModel *model, GtkTreeIter *a,
-                                   GtkTreeIter *b, gpointer user_data)
-{
-    gint col = GPOINTER_TO_INT(user_data);
-    gchar *str_a = NULL, *str_b = NULL;
-
-    gtk_tree_model_get(model, a, col, &str_a, -1);
-    gtk_tree_model_get(model, b, col, &str_b, -1);
-
-    time_t ta = parse_boot_date(str_a);
-    time_t tb = parse_boot_date(str_b);
-
-    g_free(str_a);
-    g_free(str_b);
-
-    if (ta < tb)
-        return -1;
-    if (ta > tb)
-        return 1;
-
-    return 0;
-}
-
 Shell *shell_get_main_shell(void)
 {
     return shell;
@@ -470,7 +484,7 @@ void shell_clear_tree_models(Shell *shell)
 {
     if(shell){
         if(shell->tree && shell->tree->items) g_list_store_remove_all(shell->tree->items);
-        if(shell->info_tree && shell->info_tree->model) gtk_tree_store_clear(GTK_TREE_STORE(shell->info_tree->model));
+        if(shell->info_tree && shell->info_tree->rows) g_list_store_remove_all(shell->info_tree->rows);
     }
 }
 
@@ -800,17 +814,18 @@ static const char app_css[] =
     ".hardinfo-note {"
     "  background-color: alpha(@accent_bg_color, 0.18);"
     "  border-top: 1px solid alpha(currentColor, 0.12);"
+    "}"
+    /* Section headers of the info list (GtkColumnView sections). */
+    ".hardinfo-group-header {"
+    "  font-weight: bold;"
+    "  padding: 2px 6px;"
     "}";
 
 static void load_app_css(void)
 {
     GtkCssProvider *provider = gtk_css_provider_new();
 
-#if GTK_CHECK_VERSION(4, 12, 0)
     gtk_css_provider_load_from_string(provider, app_css);
-#else
-    gtk_css_provider_load_from_data(provider, app_css, -1);
-#endif
 
     gtk_style_context_add_provider_for_display(gdk_display_get_default(),
                                                GTK_STYLE_PROVIDER(provider),
@@ -930,21 +945,17 @@ static void destroy_update_tbl_value(gpointer data)
 {
     struct UpdateTableItem *item = (struct UpdateTableItem *)data;
 
-    if (item->is_iter) {
-        gtk_tree_iter_free(item->iter);
-    } else {
-        g_object_unref(item->widget);
-    }
-
+    g_clear_object(&item->row);
+    g_clear_object(&item->widget);
     g_free(item);
 }
 
-static void append_row_to_clipboard_text(GString *clipboard_text, GtkTreeView *treeview,
+static void append_row_to_clipboard_text(GString *clipboard_text, GtkColumnView *view,
                                           const gchar *name, const gchar *value,
                                           const gchar *extra1, const gchar *extra2,
                                           gdouble progress) {
     Shell *shell = shell_get_main_shell();
-    GtkTreeViewColumn *column;
+    GtkColumnViewColumn *column;
     gchar *progress_text;
     struct {
         const gchar *text;
@@ -960,64 +971,64 @@ static void append_row_to_clipboard_text(GString *clipboard_text, GtkTreeView *t
         progress_text = g_strdup_printf("%.1f%%", progress);
     }
 
-    if (shell && shell->info_tree && treeview) {
-        GList *columns_list = gtk_tree_view_get_columns(GTK_TREE_VIEW(treeview));
-        GList *iter;
+    if (shell && shell->info_tree && view) {
+        GListModel *columns_model = gtk_column_view_get_columns(view);
+        guint c;
 
-        for (iter = columns_list; iter; iter = iter->next) {
-            column = GTK_TREE_VIEW_COLUMN(iter->data);
+        for (c = 0; c < g_list_model_get_n_items(columns_model); c++) {
+            column = GTK_COLUMN_VIEW_COLUMN(g_list_model_get_item(columns_model, c));
 
-            if (column && gtk_tree_view_column_get_visible(column)) {
+            if (column && gtk_column_view_column_get_visible(column)) {
                 if (column == shell->info_tree->col_progress) {
                     columns[column_count].text = progress_text;
                     columns[column_count].visible = TRUE;
-                    columns[column_count].column_id = INFO_TREE_COL_PROGRESS;
+                    columns[column_count].column_id = INFO_COL_PROGRESS;
                     column_count++;
                 } else if (column == shell->info_tree->col_textvalue) {
                     columns[column_count].text = name;
                     columns[column_count].visible = TRUE;
-                    columns[column_count].column_id = INFO_TREE_COL_NAME;
+                    columns[column_count].column_id = INFO_COL_NAME;
                     column_count++;
                 } else if (column == shell->info_tree->col_value) {
                     columns[column_count].text = value;
                     columns[column_count].visible = TRUE;
-                    columns[column_count].column_id = INFO_TREE_COL_VALUE;
+                    columns[column_count].column_id = INFO_COL_VALUE;
                     column_count++;
                 } else if (column == shell->info_tree->col_extra1) {
                     columns[column_count].text = extra1;
                     columns[column_count].visible = TRUE;
-                    columns[column_count].column_id = INFO_TREE_COL_EXTRA1;
+                    columns[column_count].column_id = INFO_COL_EXTRA1;
                     column_count++;
                 } else if (column == shell->info_tree->col_extra2) {
                     columns[column_count].text = extra2;
                     columns[column_count].visible = TRUE;
-                    columns[column_count].column_id = INFO_TREE_COL_EXTRA2;
+                    columns[column_count].column_id = INFO_COL_EXTRA2;
                     column_count++;
                 }
             }
-        }
 
-        g_list_free(columns_list);
+            g_object_unref(column);
+        }
     } else {
         columns[0].text = progress_text;
         columns[0].visible = !!progress_text;
-        columns[0].column_id = INFO_TREE_COL_PROGRESS;
+        columns[0].column_id = INFO_COL_PROGRESS;
 
         columns[1].text = name;
         columns[1].visible = !!name;
-        columns[1].column_id = INFO_TREE_COL_NAME;
+        columns[1].column_id = INFO_COL_NAME;
 
         columns[2].text = value;
         columns[2].visible = !!value;
-        columns[2].column_id = INFO_TREE_COL_VALUE;
+        columns[2].column_id = INFO_COL_VALUE;
 
         columns[3].text = extra1;
         columns[3].visible = !!extra1;
-        columns[3].column_id = INFO_TREE_COL_EXTRA1;
+        columns[3].column_id = INFO_COL_EXTRA1;
 
         columns[4].text = extra2;
         columns[4].visible = !!extra2;
-        columns[4].column_id = INFO_TREE_COL_EXTRA2;
+        columns[4].column_id = INFO_COL_EXTRA2;
 
         column_count = 5;
     }
@@ -1035,59 +1046,53 @@ static void append_row_to_clipboard_text(GString *clipboard_text, GtkTreeView *t
             first = FALSE;
         }
 
-        if (columns[i].column_id == INFO_TREE_COL_PROGRESS && columns[i].text) {
+        if (columns[i].column_id == INFO_COL_PROGRESS && columns[i].text) {
             g_free((gchar*)columns[i].text);
         }
     }
 }
 
-static void copy_rows_to_clipboard(GtkTreeView *treeview, gboolean copy_all) {
-    GtkTreeModel *model = gtk_tree_view_get_model(treeview);
+static void copy_rows_to_clipboard(GtkWidget *view, gboolean copy_all) {
+    ShellInfoTree *info = shell->info_tree;
+    GListModel *model = G_LIST_MODEL(info->sort);
     GString *clipboard_text = g_string_new("");
-    GtkTreeIter iter;
-    gboolean valid = FALSE;
-
-    if (copy_all) {
-        valid = gtk_tree_model_get_iter_first(model, &iter);
-    } else {
-        GtkTreeSelection *selection = gtk_tree_view_get_selection(treeview);
-        valid = gtk_tree_selection_get_selected(selection, &model, &iter);
-    }
-
+    guint i, start, end;
     gboolean first = TRUE;
 
-    do {
-        if (!valid)
-            break;
+    if (copy_all) {
+        start = 0;
+        end = g_list_model_get_n_items(model);
+    } else {
+        guint pos = gtk_single_selection_get_selected(info->selection);
 
-        gchar *name = NULL, *value = NULL, *extra1 = NULL, *extra2 = NULL;
-        gdouble progress = 0.0;
-        gtk_tree_model_get(model, &iter,
-                            INFO_TREE_COL_NAME, &name,
-                            INFO_TREE_COL_VALUE, &value,
-                            INFO_TREE_COL_EXTRA1, &extra1,
-                            INFO_TREE_COL_EXTRA2, &extra2,
-                            INFO_TREE_COL_PROGRESS, &progress,
-                            -1);
+        if (pos == GTK_INVALID_LIST_POSITION)
+            return;
+        start = pos;
+        end = pos + 1;
+    }
+
+    for (i = start; i < end; i++) {
+        HiInfoRow *row = g_list_model_get_item(model, i);
+
+        if (row == NULL)
+            continue;
 
         if (!first)
             g_string_append(clipboard_text, "\n");
 
-        append_row_to_clipboard_text(clipboard_text, treeview, name, value, extra1, extra2, progress);
+        append_row_to_clipboard_text(clipboard_text, GTK_COLUMN_VIEW(view),
+                                     hi_info_row_get_name(row),
+                                     hi_info_row_get_value(row),
+                                     hi_info_row_get_extra1(row),
+                                     hi_info_row_get_extra2(row),
+                                     hi_info_row_get_progress(row));
 
-        g_free(name);
-        g_free(value);
-        g_free(extra1);
-        g_free(extra2);
-
+        g_object_unref(row);
         first = FALSE;
+    }
 
-        if (copy_all) {
-            valid = gtk_tree_model_iter_next(model, &iter);
-        } else {
-            valid = FALSE;
-        }
-    } while (valid);
+    if (first)
+        return;
 
     gdk_clipboard_set_text(gdk_display_get_clipboard(gdk_display_get_default()),
                            clipboard_text->str);
@@ -1201,14 +1206,16 @@ static void copy_detail_view_to_clipboard(GtkWidget *menu_item, gpointer user_da
 }
 
 static void copy_selected_row_to_clipboard(GtkWidget *menu_item, gpointer user_data) {
-    GtkTreeView *treeview = GTK_TREE_VIEW(user_data);
-    copy_rows_to_clipboard(treeview, FALSE);
+    (void)menu_item;
+    copy_rows_to_clipboard(GTK_WIDGET(user_data), FALSE);
 }
 
 static void copy_all_rows_to_clipboard(GtkWidget *menu_item, gpointer user_data) {
-    GtkTreeView *treeview = GTK_TREE_VIEW(user_data);
-    copy_rows_to_clipboard(treeview, TRUE);
+    (void)menu_item;
+    copy_rows_to_clipboard(GTK_WIDGET(user_data), TRUE);
 }
+
+
 
 void shell_copy_selection_to_clipboard(void)
 {
@@ -1221,7 +1228,7 @@ void shell_copy_selection_to_clipboard(void)
     }
 
     if (shell->info_tree && shell->info_tree->view)
-	copy_rows_to_clipboard(GTK_TREE_VIEW(shell->info_tree->view), FALSE);
+	copy_rows_to_clipboard(shell->info_tree->view, FALSE);
 }
 
 /*
@@ -1266,40 +1273,43 @@ static GtkWidget *context_menu_row_new(const char *label, GCallback callback,
 
 typedef struct {
     GtkWidget *copy_row_button;
-    GtkTreeView *treeview;
+    GtkWidget *view;
 } InfoTreeContextMenu;
 
-static void info_tree_context_menu_refresh(GtkPopover *popover,
+static void info_tree_context_menu_refresh(GObject *object, GParamSpec *pspec,
                                            InfoTreeContextMenu *menu)
 {
-    GtkTreeSelection *selection = gtk_tree_view_get_selection(menu->treeview);
+    (void)object;
+    (void)pspec;
 
     gtk_widget_set_sensitive(menu->copy_row_button,
-                             gtk_tree_selection_get_selected(selection, NULL, NULL));
+                             gtk_single_selection_get_selected(shell->info_tree->selection)
+                             != GTK_INVALID_LIST_POSITION);
 }
 
-static void info_tree_context_menu_new(GtkWidget *parent, GtkTreeView *treeview)
+static void info_tree_context_menu_new(GtkWidget *parent, GtkWidget *view)
 {
     InfoTreeContextMenu *menu = g_new0(InfoTreeContextMenu, 1);
     GtkWidget *popover = gtk_popover_new();
     GtkWidget *box = gtk_box_new(GTK_ORIENTATION_VERTICAL, 0);
 
-    menu->treeview = treeview;
+    menu->view = view;
     menu->copy_row_button = context_menu_row_new(_("Copy selected row"),
                                                  G_CALLBACK(copy_selected_row_to_clipboard),
-                                                 treeview);
+                                                 view);
     gtk_widget_set_sensitive(menu->copy_row_button, FALSE);
 
     gtk_box_append(GTK_BOX(box), menu->copy_row_button);
     gtk_box_append(GTK_BOX(box), context_menu_row_new(_("Copy all rows"),
                                                       G_CALLBACK(copy_all_rows_to_clipboard),
-                                                      treeview));
+                                                      view));
     gtk_widget_set_size_request(box, 220, -1);
 
     gtk_popover_set_child(GTK_POPOVER(popover), box);
     gtk_popover_set_has_arrow(GTK_POPOVER(popover), FALSE);
     gtk_popover_set_autohide(GTK_POPOVER(popover), TRUE);
-    g_signal_connect(popover, "show", G_CALLBACK(info_tree_context_menu_refresh), menu);
+    g_signal_connect(popover, "notify::visible",
+                     G_CALLBACK(info_tree_context_menu_refresh), menu);
     g_object_set_data_full(G_OBJECT(popover), "hi-menu", menu, g_free);
 
     gtk_widget_set_parent(popover, parent);
@@ -1366,34 +1376,28 @@ static gboolean select_first_tree_item(gpointer data)
 
 static gboolean select_marked_or_first_item(gpointer data)
 {
-    GtkTreeIter first, it;
-    gboolean found_selection = FALSE;
-    gchar *datacol;
-    GtkTreeModel *sort_model = shell->info_tree->sort_model;
+    GListModel *model = G_LIST_MODEL(shell->info_tree->sort);
+    const guint n = g_list_model_get_n_items(model);
+    guint i;
 
-    if (gtk_tree_model_get_iter_first(sort_model, &first)) {
-        it = first;
-        do {
-            gtk_tree_model_get(sort_model, &it, INFO_TREE_COL_DATA, &datacol, -1);
+    for (i = 0; i < n; i++) {
+        HiInfoRow *row = g_list_model_get_item(model, i);
+        gboolean highlight;
 
-            if (key_is_highlighted(datacol)) {
-                gtk_tree_selection_select_iter(shell->info_tree->selection, &it);
+        if (row == NULL)
+            continue;
+        highlight = key_is_highlighted(hi_info_row_get_data(row));
+        g_object_unref(row);
 
-                /* scroll to selected item */
-                GtkTreePath *path = gtk_tree_model_get_path(sort_model, &it);
-                gtk_tree_view_scroll_to_cell(GTK_TREE_VIEW(shell->info_tree->view), path, NULL, TRUE, 0.5, 0.0);
-                gtk_tree_path_free(path);
-
-                found_selection = TRUE;
-                g_free(datacol);
-                return FALSE;
-            }
-            g_free(datacol);
-        } while (gtk_tree_model_iter_next(sort_model, &it));
-
-        if (!found_selection)
-            gtk_tree_selection_select_iter(shell->info_tree->selection, &first);
+        if (highlight) {
+            select_and_scroll_to_found_item(i);
+            return FALSE;
+        }
     }
+
+    if (n > 0)
+        gtk_single_selection_set_selected(shell->info_tree->selection, 0);
+
     return FALSE;
 }
 
@@ -1523,6 +1527,10 @@ void shell_init(GSList * modules)
     gtk_widget_set_visible(shell->notebook, FALSE);
     gtk_widget_set_visible(shell->note->box, FALSE);
 
+    /* GTK4 has no gtk_widget_show() for windows; presenting maps the window
+     * and gives it its default size. */
+    gtk_window_present(GTK_WINDOW(shell->window));
+
     g_idle_add(select_first_tree_item, NULL);
 }
 
@@ -1544,35 +1552,28 @@ static gboolean update_field(gpointer data)
         gchar *value = fu->entry->fieldfunc(fu->field_name);
         gdouble v;
 
-        if (item->is_iter) {
+        if (item->row) {
             /*
              * this function is also used to feed the load graph when ViewType
              * is SHELL_VIEW_LOAD_GRAPH
              */
-            if (shell->view_type == SHELL_VIEW_LOAD_GRAPH) {
-                GtkTreeIter sort_iter;
-                if (gtk_tree_model_sort_convert_child_iter_to_iter(
-                        GTK_TREE_MODEL_SORT(shell->info_tree->sort_model),
-                        &sort_iter, item->iter)) {
-                    if (gtk_tree_selection_iter_is_selected(shell->info_tree->selection,
-                                                            &sort_iter)) {
-                        v = atof(value);
-                        if (strstr(value, "KiB")) v *= 1024;
-                        if (strstr(value, "MHz")) v *= 1000000;
-                        /* push the value on the first signal and leave the
-                         * remaining signals blank for this sample */
-                        live_graph_push(LIVE_GRAPH(shell->loadgraph), 0, v);
-			gint s = 1;
-                        while ( s < live_graph_n_signals(LIVE_GRAPH(shell->loadgraph))){
-                            live_graph_push(LIVE_GRAPH(shell->loadgraph), s, LG_NO_VALUE);
-			    s++;
-			}
-                    }
+            if (shell->view_type == SHELL_VIEW_LOAD_GRAPH &&
+                item->row == gtk_single_selection_get_selected_item(
+                                 GTK_SINGLE_SELECTION(shell->info_tree->selection))) {
+                v = atof(value);
+                if (strstr(value, "KiB")) v *= 1024;
+                if (strstr(value, "MHz")) v *= 1000000;
+                /* push the value on the first signal and leave the
+                 * remaining signals blank for this sample */
+                live_graph_push(LIVE_GRAPH(shell->loadgraph), 0, v);
+                gint s = 1;
+                while (s < live_graph_n_signals(LIVE_GRAPH(shell->loadgraph))) {
+                    live_graph_push(LIVE_GRAPH(shell->loadgraph), s, LG_NO_VALUE);
+                    s++;
                 }
             }
 
-            GtkTreeStore *store = GTK_TREE_STORE(shell->info_tree->model);
-            gtk_tree_store_set(store, item->iter, INFO_TREE_COL_VALUE, value, -1);
+            hi_info_row_set_value(item->row, value);
         } else {
             GtkWidget *value_icon = gtk_widget_get_first_child(item->widget);
             GtkWidget *value_label = value_icon ?
@@ -1603,13 +1604,17 @@ static gboolean update_field(gpointer data)
     return FALSE;
 }
 
-/* The first argument names the Shell member holding the scrolled window. */
-#define RANGE_SET_VALUE(which, scrollbar, value)			       \
-    gtk_range_set_value(GTK_RANGE(gtk_scrolled_window_get_##scrollbar(	       \
-        GTK_SCROLLED_WINDOW(shell->which->scroll))), value)
-#define RANGE_GET_VALUE(which, scrollbar)				       \
-    gtk_range_get_value(GTK_RANGE(gtk_scrolled_window_get_##scrollbar(	       \
-        GTK_SCROLLED_WINDOW(shell->which->scroll))))
+/* The first argument names the Shell member holding the scrolled window.
+ * GTK4's GtkScrollbar is not a GtkRange, so the scroll adjustments carry the
+ * position instead. */
+#define SCROLL_SET_VALUE(which, adjustment, value)			       \
+    gtk_adjustment_set_value(						       \
+        gtk_scrolled_window_get_##adjustment(				       \
+            GTK_SCROLLED_WINDOW(shell->which->scroll)), value)
+#define SCROLL_GET_VALUE(which, adjustment)				       \
+    gtk_adjustment_get_value(						       \
+        gtk_scrolled_window_get_##adjustment(				       \
+            GTK_SCROLLED_WINDOW(shell->which->scroll)))
 
 static void detail_view_clear(DetailView *detail_view)
 {
@@ -1626,8 +1631,7 @@ static gboolean reload_section(gpointer data)
     ShellModuleEntry *entry = (ShellModuleEntry *)data;
 
     if (entry->selected) {
-        GtkTreePath *path = NULL;
-        GtkTreeIter iter;
+        guint selected;
         double pos_info_scroll;
         double pos_detail_scroll;
 
@@ -1635,36 +1639,29 @@ static gboolean reload_section(gpointer data)
          * UI responsive while the section is rebuilt. */
 
         /* save current position */
-        pos_info_scroll = RANGE_GET_VALUE(info_tree, vscrollbar);
-        pos_detail_scroll = RANGE_GET_VALUE(detail_view, vscrollbar);
+        pos_info_scroll = SCROLL_GET_VALUE(info_tree, vadjustment);
+        pos_detail_scroll = SCROLL_GET_VALUE(detail_view, vadjustment);
 
-        /* gets the current selected path from the sort model */
-        if (gtk_tree_selection_get_selected(shell->info_tree->selection,
-                                            &shell->info_tree->sort_model, &iter)) {
-            path = gtk_tree_model_get_path(shell->info_tree->sort_model, &iter);
-        }
+        /* gets the current selected row from the sort model */
+        selected = gtk_single_selection_get_selected(shell->info_tree->selection);
 
-        /* update the information, clear the treeview and populate it again */
+        /* update the information, clear the list and populate it again */
         module_entry_reload(entry);
         module_selected_show_info(entry, TRUE);
 
         /* if there was a selection, reselect it */
-        if (path) {
-            gtk_tree_selection_select_path(shell->info_tree->selection, path);
-            gtk_tree_view_set_cursor(GTK_TREE_VIEW(shell->info_tree->view),
-                                     path, NULL, FALSE);
-            gtk_tree_path_free(path);
-        }
+        if (selected != GTK_INVALID_LIST_POSITION)
+            select_and_scroll_to_found_item(selected);
 
         /* restore position */
         if (pos_info_scroll) {
             if (strcmp(shell->selected_module->name, _("Network")) == 0) {
                 shell_process_events(5);
             }
-            RANGE_SET_VALUE(info_tree, vscrollbar, pos_info_scroll);
+            SCROLL_SET_VALUE(info_tree, vadjustment, pos_info_scroll);
         }
         if (pos_detail_scroll)
-            RANGE_SET_VALUE(detail_view, vscrollbar, pos_detail_scroll);
+            SCROLL_SET_VALUE(detail_view, vadjustment, pos_detail_scroll);
     }
 
     return FALSE;
@@ -1680,6 +1677,272 @@ static gboolean rescan_section(gpointer data)
 }
 
 
+static void info_row_setup_plain(GtkSignalListItemFactory *factory,
+                                 GtkListItem *list_item,
+                                 gpointer user_data)
+{
+    GtkWidget *label = gtk_label_new(NULL);
+
+    (void)factory;
+    (void)user_data;
+
+    gtk_label_set_xalign(GTK_LABEL(label), 0.0);
+    gtk_label_set_ellipsize(GTK_LABEL(label), PANGO_ELLIPSIZE_END);
+    gtk_label_set_use_markup(GTK_LABEL(label), TRUE);
+    gtk_list_item_set_child(list_item, label);
+}
+
+static void info_row_bind_plain(GtkSignalListItemFactory *factory,
+                                GtkListItem *list_item,
+                                gpointer user_data)
+{
+    GObject *item = gtk_list_item_get_item(list_item);
+    GtkWidget *label = gtk_list_item_get_child(list_item);
+    const char *prop;
+
+    (void)factory;
+
+    if (!HI_IS_INFO_ROW(item)) {
+        gtk_label_set_text(GTK_LABEL(label), "");
+        return;
+    }
+
+    switch (GPOINTER_TO_INT(user_data)) {
+    case INFO_COL_EXTRA1:
+        prop = "extra1";
+        break;
+    case INFO_COL_EXTRA2:
+        prop = "extra2";
+        break;
+    default:
+        prop = "value";
+        break;
+    }
+
+    g_object_set_data_full(G_OBJECT(label), "hardinfo-binding",
+                           g_object_bind_property(item, prop, label, "label",
+                                                  G_BINDING_SYNC_CREATE),
+                           (GDestroyNotify) g_object_unref);
+}
+
+static void info_row_unbind_plain(GtkSignalListItemFactory *factory,
+                                  GtkListItem *list_item,
+                                  gpointer user_data)
+{
+    (void)factory;
+    (void)list_item;
+    (void)user_data;
+
+    g_object_set_data(G_OBJECT(gtk_list_item_get_child(list_item)),
+                      "hardinfo-binding", NULL);
+}
+
+static void info_row_setup_name(GtkSignalListItemFactory *factory,
+                                GtkListItem *list_item,
+                                gpointer user_data)
+{
+    GtkWidget *box = gtk_box_new(GTK_ORIENTATION_HORIZONTAL, 6);
+    GtkWidget *image = gtk_image_new();
+    GtkWidget *label = gtk_label_new(NULL);
+
+    (void)factory;
+    (void)user_data;
+
+    gtk_label_set_xalign(GTK_LABEL(label), 0.0);
+    gtk_label_set_ellipsize(GTK_LABEL(label), PANGO_ELLIPSIZE_END);
+    gtk_label_set_use_markup(GTK_LABEL(label), TRUE);
+    gtk_widget_set_hexpand(label, TRUE);
+    gtk_box_append(GTK_BOX(box), image);
+    gtk_box_append(GTK_BOX(box), label);
+    gtk_list_item_set_child(list_item, box);
+    g_object_set_data(G_OBJECT(box), "hardinfo-icon", image);
+}
+
+static void info_row_bind_name(GtkSignalListItemFactory *factory,
+                               GtkListItem *list_item,
+                               gpointer user_data)
+{
+    GObject *item = gtk_list_item_get_item(list_item);
+    GtkWidget *box = gtk_list_item_get_child(list_item);
+    GtkWidget *image = g_object_get_data(G_OBJECT(box), "hardinfo-icon");
+    GtkWidget *label = gtk_widget_get_last_child(box);
+
+    (void)factory;
+    (void)user_data;
+
+    if (!HI_IS_INFO_ROW(item)) {
+        gtk_image_set_from_paintable(GTK_IMAGE(image), NULL);
+        gtk_label_set_text(GTK_LABEL(label), "");
+        return;
+    }
+
+    gtk_image_set_from_paintable(GTK_IMAGE(image), hi_info_row_get_icon(HI_INFO_ROW(item)));
+    g_object_set_data_full(G_OBJECT(box), "hardinfo-binding",
+                           g_object_bind_property(item, "name", label, "label",
+                                                  G_BINDING_SYNC_CREATE),
+                           (GDestroyNotify) g_object_unref);
+}
+
+static void info_row_unbind_name(GtkSignalListItemFactory *factory,
+                                 GtkListItem *list_item,
+                                 gpointer user_data)
+{
+    (void)factory;
+    (void)list_item;
+    (void)user_data;
+
+    g_object_set_data(G_OBJECT(gtk_list_item_get_child(list_item)),
+                      "hardinfo-binding", NULL);
+}
+
+/* The progress cell shows a bar with the row's text overlaid on top of it.
+ * GtkProgressBar only prints plain text, and the overlay would swallow the
+ * cell's input, so both are driven by hand. */
+typedef struct {
+    GtkWidget *bar;
+    GtkWidget *label;
+} InfoProgressCell;
+
+static void info_progress_cell_refresh(InfoProgressCell *cell, HiInfoRow *row)
+{
+    const double fraction = hi_info_row_get_progress(row);
+    const char *text = hi_info_row_get_value(row);
+
+    gtk_progress_bar_set_fraction(GTK_PROGRESS_BAR(cell->bar),
+                                  fraction < 0 ? 0.0 : fraction);
+    gtk_label_set_text(GTK_LABEL(cell->label), "");
+    gtk_label_set_markup(GTK_LABEL(cell->label), text ? text : "");
+}
+
+static void info_row_setup_progress(GtkSignalListItemFactory *factory,
+                                    GtkListItem *list_item,
+                                    gpointer user_data)
+{
+    GtkWidget *overlay = gtk_overlay_new();
+    GtkWidget *bar = gtk_progress_bar_new();
+    GtkWidget *label = gtk_label_new(NULL);
+    InfoProgressCell *cell;
+
+    (void)factory;
+    (void)user_data;
+
+    gtk_progress_bar_set_show_text(GTK_PROGRESS_BAR(bar), FALSE);
+    gtk_widget_set_hexpand(bar, TRUE);
+    gtk_overlay_set_child(GTK_OVERLAY(overlay), bar);
+
+    gtk_label_set_xalign(GTK_LABEL(label), 0.5);
+    gtk_label_set_ellipsize(GTK_LABEL(label), PANGO_ELLIPSIZE_END);
+    gtk_label_set_use_markup(GTK_LABEL(label), TRUE);
+    gtk_widget_set_can_target(label, FALSE);
+    gtk_overlay_add_overlay(GTK_OVERLAY(overlay), label);
+
+    gtk_list_item_set_child(list_item, overlay);
+    cell = g_new(InfoProgressCell, 1);
+    cell->bar = bar;
+    cell->label = label;
+    g_object_set_data_full(G_OBJECT(overlay), "hardinfo-progress", cell, g_free);
+}
+
+static void info_row_bind_progress(GtkSignalListItemFactory *factory,
+                                   GtkListItem *list_item,
+                                   gpointer user_data)
+{
+    GObject *item = gtk_list_item_get_item(list_item);
+    GtkWidget *overlay = gtk_list_item_get_child(list_item);
+    InfoProgressCell *cell = g_object_get_data(G_OBJECT(overlay), "hardinfo-progress");
+
+    (void)factory;
+    (void)user_data;
+
+    if (!HI_IS_INFO_ROW(item)) {
+        gtk_progress_bar_set_fraction(GTK_PROGRESS_BAR(cell->bar), 0.0);
+        gtk_label_set_text(GTK_LABEL(cell->label), "");
+        return;
+    }
+
+    info_progress_cell_refresh(cell, HI_INFO_ROW(item));
+    g_signal_connect_swapped(item, "notify::value", G_CALLBACK(info_progress_cell_refresh), cell);
+    g_signal_connect_swapped(item, "notify::progress", G_CALLBACK(info_progress_cell_refresh), cell);
+    g_object_set_data(G_OBJECT(overlay), "hardinfo-progress-row", item);
+}
+
+static void info_row_unbind_progress(GtkSignalListItemFactory *factory,
+                                     GtkListItem *list_item,
+                                     gpointer user_data)
+{
+    GtkWidget *overlay = gtk_list_item_get_child(list_item);
+    GObject *row = g_object_get_data(G_OBJECT(overlay), "hardinfo-progress-row");
+    InfoProgressCell *cell = g_object_get_data(G_OBJECT(overlay), "hardinfo-progress");
+
+    (void)factory;
+    (void)list_item;
+    (void)user_data;
+
+    if (row == NULL)
+        return;
+
+    g_signal_handlers_disconnect_matched(row, G_SIGNAL_MATCH_FUNC | G_SIGNAL_MATCH_DATA,
+                                         0, 0, NULL,
+                                         (GCallback)info_progress_cell_refresh, cell);
+    g_object_set_data(G_OBJECT(overlay), "hardinfo-progress-row", NULL);
+}
+
+static void info_row_setup_header(GtkSignalListItemFactory *factory,
+                                  GtkListItem *list_item,
+                                  gpointer user_data)
+{
+    GtkWidget *label;
+
+    (void)factory;
+    (void)user_data;
+
+    /* The header factory is handed GtkListHeader objects, not GtkListItems. */
+    if (!GTK_IS_LIST_HEADER(list_item))
+        return;
+
+    label = gtk_label_new(NULL);
+    gtk_widget_add_css_class(label, "hardinfo-group-header");
+    gtk_label_set_xalign(GTK_LABEL(label), 0.0);
+    gtk_label_set_ellipsize(GTK_LABEL(label), PANGO_ELLIPSIZE_END);
+    gtk_label_set_use_markup(GTK_LABEL(label), TRUE);
+    gtk_widget_set_hexpand(label, TRUE);
+    gtk_list_header_set_child(GTK_LIST_HEADER(list_item), label);
+}
+
+static void info_row_bind_header(GtkSignalListItemFactory *factory,
+                                 GtkListItem *list_item,
+                                 gpointer user_data)
+{
+    GObject *item;
+    GtkWidget *label;
+
+    (void)factory;
+    (void)user_data;
+
+    if (!GTK_IS_LIST_HEADER(list_item))
+        return;
+
+    label = gtk_list_header_get_child(GTK_LIST_HEADER(list_item));
+    item = gtk_list_header_get_item(GTK_LIST_HEADER(list_item));
+
+    if (HI_IS_INFO_ROW(item))
+        gtk_label_set_markup(GTK_LABEL(label), hi_info_row_get_group_label(HI_INFO_ROW(item)));
+    else
+        gtk_label_set_text(GTK_LABEL(label), "");
+}
+
+static void info_tree_set_headers_visible(gboolean visible)
+{
+    GtkWidget *strip;
+
+    if (shell == NULL || shell->info_tree == NULL || shell->info_tree->view == NULL)
+        return;
+
+    /* GtkColumnView keeps its column headers in the first widget it owns. */
+    strip = gtk_widget_get_first_child(shell->info_tree->view);
+    if (strip != NULL)
+        gtk_widget_set_visible(strip, visible);
+}
 static void set_view_type(ShellViewType viewtype, gboolean reload)
 {
     gboolean type_changed = FALSE;
@@ -1695,17 +1958,11 @@ static void set_view_type(ShellViewType viewtype, gboolean reload)
 
     /* reset to the default view columns */
     if (!reload) {
-      gtk_tree_view_column_set_visible(shell->info_tree->col_extra1, FALSE);
-      gtk_tree_view_column_set_visible(shell->info_tree->col_extra2, FALSE);
-      gtk_tree_view_column_set_visible(shell->info_tree->col_progress, FALSE);
-      gtk_tree_view_column_set_visible(shell->info_tree->col_value, TRUE);
+      gtk_column_view_column_set_visible(shell->info_tree->col_extra1, FALSE);
+      gtk_column_view_column_set_visible(shell->info_tree->col_extra2, FALSE);
+      gtk_column_view_column_set_visible(shell->info_tree->col_progress, FALSE);
+      gtk_column_view_column_set_visible(shell->info_tree->col_value, TRUE);
     }
-
-    /* turn off the rules hint */
-#if GTK_CHECK_VERSION(3, 0, 0)
-#else
-    gtk_tree_view_set_rules_hint(GTK_TREE_VIEW(shell->info_tree->view), FALSE);
-#endif
 
     close_note(NULL, NULL);
     detail_view_clear(shell->detail_view);
@@ -1716,9 +1973,8 @@ static void set_view_type(ShellViewType viewtype, gboolean reload)
         gtk_widget_set_visible(shell->info_tree->scroll, TRUE);
         gtk_widget_set_visible(shell->notebook, FALSE);
 
-        if (!reload) {
-            gtk_tree_view_set_headers_visible(GTK_TREE_VIEW(shell->info_tree->view), FALSE);
-        }
+        if (!reload)
+            info_tree_set_headers_visible(FALSE);
         break;
     case SHELL_VIEW_DUAL:
         gtk_widget_set_visible(shell->info_tree->scroll, TRUE);
@@ -1750,8 +2006,8 @@ static void set_view_type(ShellViewType viewtype, gboolean reload)
         gtk_widget_set_visible(shell->info_tree->scroll, TRUE);
 
 	if (!reload) {
-         gtk_tree_view_column_set_visible(shell->info_tree->col_progress, TRUE);
-         gtk_tree_view_column_set_visible(shell->info_tree->col_value, FALSE);
+            gtk_column_view_column_set_visible(shell->info_tree->col_progress, TRUE);
+            gtk_column_view_column_set_visible(shell->info_tree->col_value, FALSE);
         }
 
 	if (viewtype == SHELL_VIEW_PROGRESS)
@@ -1820,7 +2076,7 @@ static void group_handle_special(GKeyFile *key_file,
             headers_visible =
                 g_key_file_get_boolean(key_file, group, key, NULL);
         } else if (g_str_has_prefix(key, "ColumnTitle$")) {
-            GtkTreeViewColumn *column = NULL;
+            GtkColumnViewColumn *column = NULL;
             gchar *value, *title = strchr(key, '$') + 1;
 
             value = g_key_file_get_value(key_file, group, key, NULL);
@@ -1838,8 +2094,8 @@ static void group_handle_special(GKeyFile *key_file,
             }
 
             if (column) {
-                gtk_tree_view_column_set_title(column, value);
-                gtk_tree_view_column_set_visible(column, TRUE);
+                gtk_column_view_column_set_title(column, value);
+                gtk_column_view_column_set_visible(column, TRUE);
             }
 
             g_free(value);
@@ -1850,42 +2106,42 @@ static void group_handle_special(GKeyFile *key_file,
             gchar *col_name = g_utf8_strchr(key, -1, '$') + 1;
 
             if (g_str_equal(col_name, "TextValue"))
-                shell->info_tree->natural_sort_columns |= (1 << INFO_TREE_COL_NAME);
+                shell->info_tree->natural_sort_columns |= (1 << INFO_COL_NAME);
             else if (g_str_equal(col_name, "Value"))
-                shell->info_tree->natural_sort_columns |= (1 << INFO_TREE_COL_VALUE);
+                shell->info_tree->natural_sort_columns |= (1 << INFO_COL_VALUE);
             else if (g_str_equal(col_name, "Extra1"))
-                shell->info_tree->natural_sort_columns |= (1 << INFO_TREE_COL_EXTRA1);
+                shell->info_tree->natural_sort_columns |= (1 << INFO_COL_EXTRA1);
             else if (g_str_equal(col_name, "Extra2"))
-                shell->info_tree->natural_sort_columns |= (1 << INFO_TREE_COL_EXTRA2);
+                shell->info_tree->natural_sort_columns |= (1 << INFO_COL_EXTRA2);
             /* natural sort on progress view is unavailable */
         } else if (g_str_has_prefix(key, "NoSort$")) {
             gchar *col_name = g_utf8_strchr(key, -1, '$') + 1;
 
             if (g_str_equal(col_name, "TextValue"))
-                shell->info_tree->nosort_columns |= (1 << INFO_TREE_COL_NAME);
+                shell->info_tree->nosort_columns |= (1 << INFO_COL_NAME);
             else if (g_str_equal(col_name, "Value"))
-                shell->info_tree->nosort_columns |= (1 << INFO_TREE_COL_VALUE);
+                shell->info_tree->nosort_columns |= (1 << INFO_COL_VALUE);
             else if (g_str_equal(col_name, "Extra1"))
-                shell->info_tree->nosort_columns |= (1 << INFO_TREE_COL_EXTRA1);
+                shell->info_tree->nosort_columns |= (1 << INFO_COL_EXTRA1);
             else if (g_str_equal(col_name, "Extra2"))
-                shell->info_tree->nosort_columns |= (1 << INFO_TREE_COL_EXTRA2);
+                shell->info_tree->nosort_columns |= (1 << INFO_COL_EXTRA2);
             else if (g_str_equal(col_name, "Progress"))
-                shell->info_tree->nosort_columns |= (1 << INFO_TREE_COL_PROGRESS);
+                shell->info_tree->nosort_columns |= (1 << INFO_COL_PROGRESS);
         } else if (g_str_has_prefix(key, "DefaultSort$")) {
             const gchar *col_name = g_utf8_strchr(key, -1, '$') + 1;
             gchar *value = g_key_file_get_value(key_file, group, key, NULL);
             gint cid = -1;
 
             if (g_str_equal(col_name, "TextValue"))
-                cid = INFO_TREE_COL_NAME;
+                cid = INFO_COL_NAME;
             else if (g_str_equal(col_name, "Value"))
-                cid = INFO_TREE_COL_VALUE;
+                cid = INFO_COL_VALUE;
             else if (g_str_equal(col_name, "Extra1"))
-                cid = INFO_TREE_COL_EXTRA1;
+                cid = INFO_COL_EXTRA1;
             else if (g_str_equal(col_name, "Extra2"))
-                cid = INFO_TREE_COL_EXTRA2;
+                cid = INFO_COL_EXTRA2;
             else if (g_str_equal(col_name, "Progress"))
-                cid = INFO_TREE_COL_PROGRESS;
+                cid = INFO_COL_PROGRESS;
             if (cid > -1 && value) {
                 shell->info_tree->default_sort_column = cid;
                 shell->info_tree->default_sort_order =
@@ -1896,71 +2152,44 @@ static void group_handle_special(GKeyFile *key_file,
         } else if (g_str_has_prefix(key, "DateSort$")) {
             gchar *col_name = g_utf8_strchr(key, -1, '$') + 1;
 
-            /* only support text value view */
+            /* date sort only makes sense on the name column */
             if (g_str_equal(col_name, "TextValue"))
-                shell->info_tree->date_sort_columns |= (1 << INFO_TREE_COL_NAME);
+                shell->info_tree->date_sort_columns |= (1 << INFO_COL_NAME);
         } else if (g_str_has_prefix(key, "Icon$")) {
             struct UpdateTableItem *item;
 
             const gchar *ikey = g_utf8_strchr(key, -1, '$');
-            gchar *tag=NULL, *name=NULL;
+            gchar *tag = NULL, *name = NULL;
             key_get_components(ikey, NULL, &tag, &name, NULL, NULL);
 
-            if (tag)
-                item = g_hash_table_lookup(update_tbl, tag);
-             else
-                item = g_hash_table_lookup(update_tbl, name);
+            item = g_hash_table_lookup(update_tbl, tag ? tag : name);
             g_free(name);
             g_free(tag);
 
-            if (item) {
+            if (item && item->row) {
                 gboolean large = FALSE;
                 gchar *file = g_key_file_get_value(key_file, group, key, NULL);
-                GdkPixbuf *pixbuf;
 
                 if (g_str_has_prefix(file, "LARGE")) {
                     large = TRUE;
                     file = strreplace(file, "LARGE", "");
                 }
 
-                pixbuf = icon_cache_get_pixbuf_at_size(file,
-                                                       large ? -1 : 22,
-                                                       large ? 33 : 22);
-
-                if (item->is_iter) {
-                    gtk_tree_store_set(
-                        GTK_TREE_STORE(shell->info_tree->model), item->iter,
-                        INFO_TREE_COL_PBUF, pixbuf, -1);
-                } else {
-                    GtkWidget *icon = gtk_widget_get_first_child(item->widget);
-                    if (icon && GTK_IS_IMAGE(icon)) {
-                        GdkPaintable *paintable =
-                            icon_cache_get_paintable_at_size(
-                                file, large ? -1 : 22, large ? 33 : 22);
-                        if (paintable) {
-                            gtk_image_set_from_paintable(GTK_IMAGE(icon),
-                                                         paintable);
-                            g_object_unref(paintable);
-                            gtk_widget_set_visible(icon, TRUE);
-                        }
-                    }
+                GdkPaintable *paintable =
+                    icon_cache_get_paintable_at_size(file,
+                                                     large ? -1 : 22,
+                                                     large ? 33 : 22);
+                if (paintable) {
+                    hi_info_row_set_icon(item->row, paintable);
+                    g_object_unref(paintable);
                 }
 
-                g_object_unref(pixbuf);
                 g_free(file);
             }
-        } else if (g_str_equal(key, "Zebra")) {
-#if GTK_CHECK_VERSION(3, 0, 0)
-#else
-            gtk_tree_view_set_rules_hint(
-                GTK_TREE_VIEW(shell->info_tree->view),
-                g_key_file_get_boolean(key_file, group, key, NULL));
-#endif
         }
     }
 
-    gtk_tree_view_set_headers_visible(GTK_TREE_VIEW(shell->info_tree->view),
-                                      headers_visible);
+    info_tree_set_headers_visible(headers_visible);
 }
 
 static void group_handle_normal(GKeyFile *key_file,
@@ -1969,18 +2198,18 @@ static void group_handle_normal(GKeyFile *key_file,
                                 gchar **keys,
                                 gsize ngroups)
 {
-    GtkTreeIter parent;
-    GtkTreeStore *store = GTK_TREE_STORE(shell->info_tree->model);
+    ShellInfoTree *info = shell->info_tree;
+    gchar *group_label;
     gint i;
+    gint group_index = 0;
 
-    if (ngroups > 1) {
-        gtk_tree_store_append(store, &parent, NULL);
+    /* Every row carries its group so GtkSortListModel can build the sections
+     * the header factory draws.  A lone group needs no header at all. */
+    if (ngroups > 1)
+        group_index = ++info->next_group_index;
 
-        gchar *tmp = g_strdup(group);
-        strend(tmp, '#');
-        gtk_tree_store_set(store, &parent, INFO_TREE_COL_NAME, tmp, -1);
-        g_free(tmp);
-    }
+    group_label = g_strdup(group);
+    strend(group_label, '#');
 
     g_key_file_set_list_separator(key_file, '|');
 
@@ -1988,7 +2217,9 @@ static void group_handle_normal(GKeyFile *key_file,
         gchar *key = keys[i];
         gchar **values;
         gsize vcount = 0;
-        GtkTreeIter child;
+        gchar *flags = NULL, *tag = NULL, *name = NULL, *label = NULL;
+        HiInfoRow *row;
+        struct UpdateTableItem *item;
 
         values = g_key_file_get_string_list(key_file, group, key, &vcount, NULL);
         if (!vcount) {
@@ -2008,75 +2239,66 @@ static void group_handle_normal(GKeyFile *key_file,
             values[0] = entry->fieldfunc(key);
         }
 
-        if (ngroups == 1) {
-            gtk_tree_store_append(store, &child, NULL);
-        } else {
-            gtk_tree_store_append(store, &child, &parent);
-        }
-
-        if (vcount > 0)
-            gtk_tree_store_set(store, &child, INFO_TREE_COL_VALUE,
-                               values[0], -1);
-        if (vcount > 1)
-            gtk_tree_store_set(store, &child, INFO_TREE_COL_EXTRA1,
-                               values[1], -1);
-        if (vcount > 2)
-            gtk_tree_store_set(store, &child, INFO_TREE_COL_EXTRA2,
-                               values[2], -1);
-
-        struct UpdateTableItem *item = g_new0(struct UpdateTableItem, 1);
-        item->is_iter = TRUE;
-        item->iter = gtk_tree_iter_copy(&child);
-        gchar *flags=NULL, *tag=NULL, *name=NULL, *label=NULL;
         key_get_components(key, &flags, &tag, &name, &label, NULL);
 
         if (flags) {
-            //TODO: name was formerly used where label is here. Check all uses
-            //for problems.
-            gtk_tree_store_set(store, &child, INFO_TREE_COL_NAME, label,
-                               INFO_TREE_COL_DATA, flags, -1);
-            g_hash_table_insert(update_tbl, tag, item);
-	    g_free(name);
+            /* name was formerly used where label is here */
+            row = hi_info_row_new(label, values[0], flags, NULL,
+                                  group_index, group_label);
         } else {
-            gtk_tree_store_set(store, &child, INFO_TREE_COL_NAME, key,
-                               INFO_TREE_COL_DATA, NULL, -1);
-            g_hash_table_insert(update_tbl, name, item);
-	    g_free(tag);
+            row = hi_info_row_new(key, values[0], NULL, NULL,
+                                  group_index, group_label);
         }
-        //g_free(tag);
-        //g_free(name);
+
+        if (vcount > 1)
+            hi_info_row_set_extra1(row, values[1]);
+        if (vcount > 2)
+            hi_info_row_set_extra2(row, values[2]);
+
+        g_list_store_append(info->rows, row);
+
+        item = g_new0(struct UpdateTableItem, 1);
+        item->row = g_object_ref(row);
+        if (flags) {
+            g_hash_table_insert(update_tbl, tag, item);
+            g_free(name);
+        } else {
+            g_hash_table_insert(update_tbl, name, item);
+            g_free(tag);
+        }
         g_free(flags);
         g_free(label);
 
+        g_object_unref(row);
         g_strfreev(values);
     }
+
+    g_free(group_label);
 }
 
 static void update_progress()
 {
-    GtkTreeModel *model = shell->info_tree->model;
-    GtkTreeStore *store = GTK_TREE_STORE(model);
-    GtkTreeIter iter, fiter;
-    gchar *tmp;
+    GListStore *rows = shell->info_tree->rows;
+    const guint n = g_list_model_get_n_items(G_LIST_MODEL(rows));
     gdouble maxv = INT_MIN, minv = INT_MAX, coeff, cur;
+    guint i;
 
-    if (!gtk_tree_model_get_iter_first(model, &fiter))
+    if (n == 0)
 	return;
 
     /* finds the maximum value */
     if (shell->normalize_percentage) {
-	iter = fiter;
-	do {
-	    gtk_tree_model_get(model, &iter, INFO_TREE_COL_VALUE, &tmp, -1);
+	for (i = 0; i < n; i++) {
+	    HiInfoRow *row = g_list_model_get_item(G_LIST_MODEL(rows), i);
+	    cur = atof(hi_info_row_get_value(row));
 
-	    cur = atof(tmp);
 	    if (cur > maxv)
 		maxv = cur;
 	    if (cur < minv)
 		minv = cur;
 
-	    g_free(tmp);
-	} while (gtk_tree_model_iter_next(model, &iter));
+	    g_object_unref(row);
+	}
 
 	if (minv - maxv < 0.001)
 	    maxv += 1.0f;
@@ -2088,34 +2310,29 @@ static void update_progress()
     coeff = (100.0f - 1.0f) / (maxv - minv);
 
     /* fix the maximum relative percentage */
-    iter = fiter;
-    do {
-	char *space;
-	char formatted[128];
+    for (i = 0; i < n; i++) {
+	HiInfoRow *row = g_list_model_get_item(G_LIST_MODEL(rows), i);
+	const gchar *value = hi_info_row_get_value(row);
+	const gchar *space = g_utf8_strchr(value, -1, ' ');
+	gchar formatted[128];
 	gdouble pct;
 
-	gtk_tree_model_get(model, &iter, INFO_TREE_COL_VALUE, &tmp, -1);
-	cur = atof(tmp);
-	space = g_utf8_strchr(tmp, -1, ' ');
-
+	cur = atof(value);
 	pct = coeff * (cur - minv) + 1.0f;
 	if (shell->_order_type == SHELL_ORDER_ASCENDING)
 	    pct = 100.0 - pct;
 	pct = ceil(pct);
 
-	if (space) {
+	if (space)
 	    snprintf(formatted, sizeof(formatted), "%.2f%s", cur, space);
-	} else {
+	else
 	    snprintf(formatted, sizeof(formatted), "%.2f", cur);
-	}
 
-	gtk_tree_store_set(store, &iter, INFO_TREE_COL_PROGRESS, pct,
-		           INFO_TREE_COL_VALUE,
-			   strreplace_chr(formatted, ',', '.'), -1);
+	hi_info_row_set_progress(row, pct / 100.0);
+	hi_info_row_set_value(row, strreplace_chr(formatted, ',', '.'));
 
-	g_free(tmp);
-    } while (gtk_tree_model_iter_next(model, &iter));
-
+	g_object_unref(row);
+    }
 }
 
 void shell_set_note_from_entry(ShellModuleEntry * entry)
@@ -2160,113 +2377,108 @@ static void module_selected_show_info_list(GKeyFile *key_file,
                                            gsize ngroups,
                                            gboolean reload)
 {
-    GtkTreeStore *store = GTK_TREE_STORE(shell->info_tree->model);
-    GtkTreeSortable *sortable = GTK_TREE_SORTABLE(shell->info_tree->sort_model);
-    /* to set natrual sort and date sort, ignore progress col */
-    static const gint col_ids[] = { INFO_TREE_COL_NAME, INFO_TREE_COL_VALUE,
-                                    INFO_TREE_COL_EXTRA1, INFO_TREE_COL_EXTRA2 };
+    ShellInfoTree *info = shell->info_tree;
+    GtkColumnViewColumn *cols[INFO_N_COLS];
+    GtkSorter *sorter;
+    static const gint col_ids[4] = {
+        INFO_COL_NAME, INFO_COL_VALUE, INFO_COL_EXTRA1, INFO_COL_EXTRA2
+    };
     gint i;
     guint x;
 
-    shell->info_tree->natural_sort_columns = 0;
-    shell->info_tree->nosort_columns = 0;
-    shell->info_tree->default_sort_column = -1;
-    shell->info_tree->date_sort_columns = 0;
+    (void)entry;
 
-    gtk_tree_store_clear(store);
+    info->natural_sort_columns = 0;
+    info->nosort_columns = 0;
+    info->date_sort_columns = 0;
+    info->default_sort_column = -1;
+    info->default_sort_order = GTK_SORT_ASCENDING;
+    if (!reload)
+        info->next_group_index = 0;
 
-    g_object_ref(shell->info_tree->sort_model);
-    gtk_tree_view_set_model(GTK_TREE_VIEW(shell->info_tree->view), NULL);
+    /* Sorting stays off while the rows are being added: the section sorter keeps
+     * the groups in place, and one sort at the end is all it takes. */
+    gtk_sort_list_model_set_sorter(info->sort, NULL);
+    g_list_store_remove_all(info->rows);
+    info_tree_set_headers_visible(FALSE);
 
-    gtk_tree_view_set_headers_visible(GTK_TREE_VIEW(shell->info_tree->view), FALSE);
-
+    if (!reload) {
+        gtk_column_view_column_set_visible(info->col_extra1, FALSE);
+        gtk_column_view_column_set_visible(info->col_extra2, FALSE);
+        gtk_column_view_column_set_visible(info->col_progress, FALSE);
+        gtk_column_view_column_set_visible(info->col_value, TRUE);
+    }
 
     for (i = 0; groups[i]; i++) {
         gchar **keys = g_key_file_get_keys(key_file, groups[i], NULL, NULL);
 
-        if (groups[i][0] == '$') {
+        if (key_is_flagged(groups[i]))
             group_handle_special(key_file, entry, groups[i], keys);
-        } else {
+        else
             group_handle_normal(key_file, entry, groups[i], keys, ngroups);
-        }
 
         g_strfreev(keys);
     }
 
-    g_object_unref(shell->info_tree->sort_model);
-    gtk_tree_view_set_model(GTK_TREE_VIEW(shell->info_tree->view), shell->info_tree->sort_model);
+    cols[INFO_COL_NAME] = info->col_textvalue;
+    cols[INFO_COL_VALUE] = info->col_value;
+    cols[INFO_COL_DATA] = NULL;
+    cols[INFO_COL_PROGRESS] = info->col_progress;
+    cols[INFO_COL_EXTRA1] = info->col_extra1;
+    cols[INFO_COL_EXTRA2] = info->col_extra2;
 
-    gtk_tree_view_column_set_clickable(shell->info_tree->col_textvalue, TRUE);
-    gtk_tree_view_column_set_sort_column_id(shell->info_tree->col_textvalue, INFO_TREE_COL_NAME);
-    gtk_tree_view_column_set_clickable(shell->info_tree->col_value, TRUE);
-    gtk_tree_view_column_set_sort_column_id(shell->info_tree->col_value, INFO_TREE_COL_VALUE);
-    gtk_tree_view_column_set_clickable(shell->info_tree->col_extra1, TRUE);
-    gtk_tree_view_column_set_sort_column_id(shell->info_tree->col_extra1, INFO_TREE_COL_EXTRA1);
-    gtk_tree_view_column_set_clickable(shell->info_tree->col_extra2, TRUE);
-    gtk_tree_view_column_set_sort_column_id(shell->info_tree->col_extra2, INFO_TREE_COL_EXTRA2);
-    gtk_tree_view_column_set_clickable(shell->info_tree->col_progress, TRUE);
-    gtk_tree_view_column_set_sort_column_id(shell->info_tree->col_progress, INFO_TREE_COL_PROGRESS);
-
-    /* disable sort here */
-    if (shell->info_tree->nosort_columns & (1 << INFO_TREE_COL_NAME)) {
-        gtk_tree_view_column_set_clickable(shell->info_tree->col_textvalue, FALSE);
-        gtk_tree_view_column_set_sort_column_id(shell->info_tree->col_textvalue, -1);
-    }
-    if (shell->info_tree->nosort_columns & (1 << INFO_TREE_COL_VALUE)) {
-        gtk_tree_view_column_set_clickable(shell->info_tree->col_value, FALSE);
-        gtk_tree_view_column_set_sort_column_id(shell->info_tree->col_value, -1);
-    }
-    if (shell->info_tree->nosort_columns & (1 << INFO_TREE_COL_EXTRA1)) {
-        gtk_tree_view_column_set_clickable(shell->info_tree->col_extra1, FALSE);
-        gtk_tree_view_column_set_sort_column_id(shell->info_tree->col_extra1, -1);
-    }
-    if (shell->info_tree->nosort_columns & (1 << INFO_TREE_COL_EXTRA2)) {
-        gtk_tree_view_column_set_clickable(shell->info_tree->col_extra2, FALSE);
-        gtk_tree_view_column_set_sort_column_id(shell->info_tree->col_extra2, -1);
-    }
-    if (shell->info_tree->nosort_columns & (1 << INFO_TREE_COL_PROGRESS)) {
-        gtk_tree_view_column_set_clickable(shell->info_tree->col_progress, FALSE);
-        gtk_tree_view_column_set_sort_column_id(shell->info_tree->col_progress, -1);
-    }
-
+    /* Sorters go on before the view is told which column is active: the view
+     * keeps a copy of the sorter it finds at that moment. */
     for (x = 0; x < G_N_ELEMENTS(col_ids); x++) {
-        GtkTreeIterCompareFunc func = info_tree_default_strcmp;
+        const gint col = col_ids[x];
 
-        if ((shell->info_tree->date_sort_columns & (1 << col_ids[x]))
-              /* date sort only for name col */
-              && col_ids[x] == INFO_TREE_COL_NAME) {
-            func = info_tree_date_compare;
-        } else if (shell->info_tree->natural_sort_columns & (1 << col_ids[x])) {
-            func = info_tree_natural_compare;
+        if (!(info->nosort_columns & (1u << col))) {
+            if ((info->date_sort_columns & (1u << col)) && col == INFO_COL_NAME)
+                sorter = GTK_SORTER(gtk_custom_sorter_new(
+                    info_row_date_compare, GINT_TO_POINTER(col), NULL));
+            else if (info->natural_sort_columns & (1u << col))
+                sorter = GTK_SORTER(gtk_custom_sorter_new(
+                    info_row_natural_compare, GINT_TO_POINTER(col), NULL));
+            else
+                sorter = GTK_SORTER(gtk_custom_sorter_new(
+                    info_row_strcmp, GINT_TO_POINTER(col), NULL));
         }
 
-        gtk_tree_sortable_set_sort_func(sortable, col_ids[x], func,
-                                        GINT_TO_POINTER(col_ids[x]), NULL);
+        gtk_column_view_column_set_sorter(cols[col], sorter);
+        g_clear_object(&sorter);
     }
+
+    sorter = (info->nosort_columns & (1u << INFO_COL_PROGRESS))
+             ? NULL
+             : GTK_SORTER(gtk_custom_sorter_new(info_row_progress_compare, NULL, NULL));
+    gtk_column_view_column_set_sorter(info->col_progress, sorter);
+    g_clear_object(&sorter);
 
     if (!reload) {
-        if (shell->info_tree->default_sort_column > -1) {
-            gtk_tree_sortable_set_sort_column_id(
-                GTK_TREE_SORTABLE(shell->info_tree->sort_model),
-                                  shell->info_tree->default_sort_column,
-                                  shell->info_tree->default_sort_order);
-        } else {
-            if (shell->view_type == SHELL_VIEW_PROGRESS || shell->view_type == SHELL_VIEW_PROGRESS_DUAL) {
-                gtk_tree_sortable_set_sort_column_id(
-                    GTK_TREE_SORTABLE(shell->info_tree->sort_model),
-                                      INFO_TREE_COL_PROGRESS,
-                                      GTK_SORT_DESCENDING);
-            } else if (shell->view_type != SHELL_VIEW_NORMAL) {
-                gtk_tree_sortable_set_sort_column_id(
-                    GTK_TREE_SORTABLE(shell->info_tree->sort_model),
-                                      INFO_TREE_COL_NAME,
-                                      GTK_SORT_ASCENDING);
-            }
+        GtkColumnViewColumn *sort_col = NULL;
+        GtkSortType sort_order = GTK_SORT_ASCENDING;
+
+        if (info->default_sort_column > -1) {
+            sort_col = cols[info->default_sort_column];
+            sort_order = info->default_sort_order;
+        } else if (shell->view_type == SHELL_VIEW_PROGRESS ||
+                   shell->view_type == SHELL_VIEW_PROGRESS_DUAL) {
+            sort_col = info->col_progress;
+            sort_order = GTK_SORT_DESCENDING;
+        } else if (shell->view_type != SHELL_VIEW_NORMAL) {
+            sort_col = info->col_textvalue;
+            sort_order = GTK_SORT_ASCENDING;
         }
+
+        if (sort_col != NULL &&
+            gtk_column_view_column_get_sorter(sort_col) != NULL)
+            gtk_column_view_sort_by_column(GTK_COLUMN_VIEW(info->view),
+                                           sort_col, sort_order);
     }
 
-    gtk_tree_view_expand_all(GTK_TREE_VIEW(shell->info_tree->view));
-    gtk_tree_view_set_show_expanders(GTK_TREE_VIEW(shell->info_tree->view), ngroups > 1);
+    gtk_sort_list_model_set_sorter(info->sort,
+                                   g_object_ref(gtk_column_view_get_sorter(
+                                       GTK_COLUMN_VIEW(info->view))));
 }
 
 static gboolean detail_activate_link (GtkLabel *label, gchar *uri, gpointer user_data) {
@@ -2417,7 +2629,6 @@ static void module_selected_show_info_detail(GKeyFile *key_file,
                 }
 
                 struct UpdateTableItem *item = g_new0(struct UpdateTableItem, 1);
-                item->is_iter = FALSE;
                 item->widget = g_object_ref(value_box);
 
                 if (tag) {
@@ -2764,12 +2975,12 @@ static void module_selected(gpointer data)
         module_selected_show_info(entry, FALSE);
 
         if (!(entry->flags & MODULE_FLAG_BENCHMARK))
-            RANGE_SET_VALUE(info_tree, vscrollbar, 0.0);
-        RANGE_SET_VALUE(info_tree, hscrollbar, 0.0);
+            SCROLL_SET_VALUE(info_tree, vadjustment, 0.0);
+        SCROLL_SET_VALUE(info_tree, hadjustment, 0.0);
 
         if (shell->view_type == SHELL_VIEW_DETAIL || shell->view_type == SHELL_VIEW_DUAL) {
-            RANGE_SET_VALUE(detail_view, vscrollbar, 0.0);
-            RANGE_SET_VALUE(detail_view, hscrollbar, 0.0);
+            SCROLL_SET_VALUE(detail_view, vadjustment, 0.0);
+            SCROLL_SET_VALUE(detail_view, hadjustment, 0.0);
         }
 
         title = g_strdup_printf("%s - %s", shell->selected_module->name, entry->name);
@@ -2790,7 +3001,7 @@ static void module_selected(gpointer data)
         shell_action_set_enabled(HI_ACT_REFRESH, FALSE);
         shell_action_set_enabled(HI_ACT_COPY, FALSE);
 
-        gtk_tree_store_clear(GTK_TREE_STORE(shell->info_tree->model));
+        g_list_store_remove_all(shell->info_tree->rows);
         set_view_type(SHELL_VIEW_NORMAL, FALSE);
 
         if (shell->selected_module && shell->selected_module->summaryfunc) {
@@ -2804,143 +3015,138 @@ static void module_selected(gpointer data)
     g_object_unref(item);
 }
 
-static void info_selected(GtkTreeSelection * ts, gpointer data)
+static void info_selected(GObject *selection, GParamSpec *pspec, gpointer data)
 {
-    ShellInfoTree *info = (ShellInfoTree *) data;
-    GtkTreeModel *model = GTK_TREE_MODEL(info->sort_model);
-    GtkTreeIter parent;
-    gchar *datacol, *mi_tag;
+    ShellInfoTree *info = data;
+    HiInfoRow *row;
+    char *mi_tag;
 
-    if (!gtk_tree_selection_get_selected(ts, &model, &parent))
-	return;
+    (void)pspec;
 
-    /* a new row was selected in the info tree: restart the live graph
-     * so it only accumulates data for the newly selected field */
+    row = HI_INFO_ROW(gtk_single_selection_get_selected_item(info->selection));
+    if (row == NULL)
+        return;
+
     if (shell->view_type == SHELL_VIEW_LOAD_GRAPH && shell->loadgraph)
         live_graph_clear(LIVE_GRAPH(shell->loadgraph));
 
-    if (/*shell->view_type == SHELL_VIEW_NORMAL ||*/
-        shell->view_type == SHELL_VIEW_PROGRESS) {
-        gtk_tree_selection_unselect_all(ts);
+    /* The progress view has nothing to show underneath the bar. */
+    if (shell->view_type == SHELL_VIEW_PROGRESS) {
+        gtk_single_selection_set_selected(info->selection, GTK_INVALID_LIST_POSITION);
         return;
     }
 
-    gtk_tree_model_get(model, &parent, INFO_TREE_COL_DATA, &datacol, -1);
-    mi_tag = key_mi_tag(datacol);
+    mi_tag = key_mi_tag(hi_info_row_get_data(row));
     info_selected_show_extra(mi_tag);
     g_free(mi_tag);
 }
 
 static ShellInfoTree *info_tree_new(void)
 {
-    ShellInfoTree *info;
-    GtkWidget *treeview, *scroll;
-    GtkTreeModel *model;
-    GtkTreeModel *sort_model;
-    GtkTreeStore *store;
-    GtkTreeViewColumn *column;
-    GtkCellRenderer *cr_text, *cr_pbuf, *cr_progress;
-    GtkTreeSelection *sel;
+    ShellInfoTree *info = g_new0(ShellInfoTree, 1);
+    GtkListItemFactory *factory;
+    GtkSorter *section_sorter;
 
-    info = g_new0(ShellInfoTree, 1);
+    info->rows = g_list_store_new(HI_TYPE_INFO_ROW);
+    info->sort = GTK_SORT_LIST_MODEL(
+        gtk_sort_list_model_new(G_LIST_MODEL(info->rows), NULL));
 
-    scroll = gtk_scrolled_window_new();
+    /* Group rows are kept together by the section sorter, which outranks any
+     * column sorter the user picks. */
+    section_sorter = GTK_SORTER(gtk_custom_sorter_new(info_row_group_compare, NULL, NULL));
+    gtk_sort_list_model_set_section_sorter(info->sort, section_sorter);
+    g_object_unref(section_sorter);
 
-    gtk_scrolled_window_set_has_frame(GTK_SCROLLED_WINDOW(scroll), TRUE);
-    gtk_scrolled_window_set_policy(GTK_SCROLLED_WINDOW(scroll),
-				   GTK_POLICY_AUTOMATIC,
-				   GTK_POLICY_ALWAYS);
+    info->selection = GTK_SINGLE_SELECTION(
+        gtk_single_selection_new(G_LIST_MODEL(info->sort)));
+    gtk_single_selection_set_can_unselect(info->selection, TRUE);
+    gtk_single_selection_set_autoselect(info->selection, FALSE);
 
-    store =
-	gtk_tree_store_new(INFO_TREE_NCOL, G_TYPE_STRING, G_TYPE_STRING,
-			   G_TYPE_STRING, GDK_TYPE_PIXBUF, G_TYPE_FLOAT,
-                           G_TYPE_STRING, G_TYPE_STRING);
-    model = GTK_TREE_MODEL(store);
-    sort_model = gtk_tree_model_sort_new_with_model(model);
-    treeview = gtk_tree_view_new_with_model(sort_model);
+    info->view = gtk_column_view_new(GTK_SELECTION_MODEL(info->selection));
+    gtk_sort_list_model_set_sorter(info->sort,
+                                   g_object_ref(gtk_column_view_get_sorter(
+                                       GTK_COLUMN_VIEW(info->view))));
+    gtk_column_view_set_reorderable(GTK_COLUMN_VIEW(info->view), FALSE);
+    gtk_column_view_set_show_row_separators(GTK_COLUMN_VIEW(info->view), TRUE);
+    gtk_column_view_set_single_click_activate(GTK_COLUMN_VIEW(info->view), TRUE);
 
-    gtk_tree_view_set_headers_visible(GTK_TREE_VIEW(treeview), FALSE);
-    gtk_tree_view_set_headers_clickable(GTK_TREE_VIEW(treeview), TRUE);
+    factory = gtk_signal_list_item_factory_new();
+    g_signal_connect(factory, "setup", G_CALLBACK(info_row_setup_header), NULL);
+    g_signal_connect(factory, "bind", G_CALLBACK(info_row_bind_header), NULL);
+    gtk_column_view_set_header_factory(GTK_COLUMN_VIEW(info->view), factory);
+    g_object_unref(factory);
 
-    info_tree_context_menu_new(treeview, GTK_TREE_VIEW(treeview));
+    factory = gtk_signal_list_item_factory_new();
+    g_signal_connect(factory, "setup", G_CALLBACK(info_row_setup_progress), NULL);
+    g_signal_connect(factory, "bind", G_CALLBACK(info_row_bind_progress), NULL);
+    g_signal_connect(factory, "unbind", G_CALLBACK(info_row_unbind_progress), NULL);
+    info->col_progress = gtk_column_view_column_new(_("Progress"), factory);
+    gtk_column_view_column_set_fixed_width(info->col_progress, 300);
+    gtk_column_view_column_set_visible(info->col_progress, FALSE);
+    gtk_column_view_append_column(GTK_COLUMN_VIEW(info->view), info->col_progress);
+    g_object_unref(info->col_progress);
 
-    info->col_progress = column = gtk_tree_view_column_new();
-    gtk_tree_view_column_set_visible(column, FALSE);
-    gtk_tree_view_column_set_min_width(column, 300);
-    gtk_tree_view_column_set_clickable(column, TRUE);
-    gtk_tree_view_append_column(GTK_TREE_VIEW(treeview), column);
+    factory = gtk_signal_list_item_factory_new();
+    g_signal_connect(factory, "setup", G_CALLBACK(info_row_setup_name), NULL);
+    g_signal_connect(factory, "bind", G_CALLBACK(info_row_bind_name), NULL);
+    g_signal_connect(factory, "unbind", G_CALLBACK(info_row_unbind_name), NULL);
+    info->col_textvalue = gtk_column_view_column_new(_("Name"), factory);
+    gtk_column_view_column_set_expand(info->col_textvalue, TRUE);
+    gtk_column_view_append_column(GTK_COLUMN_VIEW(info->view), info->col_textvalue);
+    g_object_unref(info->col_textvalue);
 
-    cr_progress = gtk_cell_renderer_progress_new();
-    gtk_tree_view_column_pack_start(column, cr_progress, TRUE);
-    gtk_tree_view_column_add_attribute(column, cr_progress, "value",
-				       INFO_TREE_COL_PROGRESS);
-    gtk_tree_view_column_add_attribute(column, cr_progress, "text",
-				       INFO_TREE_COL_VALUE);
-    gtk_tree_view_column_set_visible(column, FALSE);
-    gtk_tree_view_column_set_sort_column_id(column, INFO_TREE_COL_PROGRESS);
+    factory = gtk_signal_list_item_factory_new();
+    g_signal_connect(factory, "setup", G_CALLBACK(info_row_setup_plain), NULL);
+    g_signal_connect(factory, "bind", G_CALLBACK(info_row_bind_plain),
+                     GINT_TO_POINTER(INFO_COL_EXTRA1));
+    g_signal_connect(factory, "unbind", G_CALLBACK(info_row_unbind_plain),
+                     GINT_TO_POINTER(INFO_COL_EXTRA1));
+    info->col_extra1 = gtk_column_view_column_new(_("Extra1"), factory);
+    gtk_column_view_column_set_visible(info->col_extra1, FALSE);
+    gtk_column_view_append_column(GTK_COLUMN_VIEW(info->view), info->col_extra1);
+    g_object_unref(info->col_extra1);
 
-    info->col_textvalue = column = gtk_tree_view_column_new();
-    gtk_tree_view_append_column(GTK_TREE_VIEW(treeview), column);
-    gtk_tree_view_column_set_clickable(column, TRUE);
-    gtk_tree_view_column_set_sort_column_id(column, INFO_TREE_COL_NAME);
+    factory = gtk_signal_list_item_factory_new();
+    g_signal_connect(factory, "setup", G_CALLBACK(info_row_setup_plain), NULL);
+    g_signal_connect(factory, "bind", G_CALLBACK(info_row_bind_plain),
+                     GINT_TO_POINTER(INFO_COL_EXTRA2));
+    g_signal_connect(factory, "unbind", G_CALLBACK(info_row_unbind_plain),
+                     GINT_TO_POINTER(INFO_COL_EXTRA2));
+    info->col_extra2 = gtk_column_view_column_new(_("Extra2"), factory);
+    gtk_column_view_column_set_visible(info->col_extra2, FALSE);
+    gtk_column_view_append_column(GTK_COLUMN_VIEW(info->view), info->col_extra2);
+    g_object_unref(info->col_extra2);
 
-    cr_pbuf = gtk_cell_renderer_pixbuf_new();
-    gtk_tree_view_column_pack_start(column, cr_pbuf, FALSE);
-    gtk_tree_view_column_add_attribute(column, cr_pbuf, "pixbuf",
-				       INFO_TREE_COL_PBUF);
+    factory = gtk_signal_list_item_factory_new();
+    g_signal_connect(factory, "setup", G_CALLBACK(info_row_setup_plain), NULL);
+    g_signal_connect(factory, "bind", G_CALLBACK(info_row_bind_plain),
+                     GINT_TO_POINTER(INFO_COL_VALUE));
+    g_signal_connect(factory, "unbind", G_CALLBACK(info_row_unbind_plain),
+                     GINT_TO_POINTER(INFO_COL_VALUE));
+    info->col_value = gtk_column_view_column_new(_("Value"), factory);
+    gtk_column_view_append_column(GTK_COLUMN_VIEW(info->view), info->col_value);
+    g_object_unref(info->col_value);
 
-    cr_text = gtk_cell_renderer_text_new();
-    gtk_tree_view_column_pack_start(column, cr_text, TRUE);
-    gtk_tree_view_column_add_attribute(column, cr_text, "markup",
-				       INFO_TREE_COL_NAME);
+    g_signal_connect(G_OBJECT(info->selection), "notify::selected",
+                     G_CALLBACK(info_selected), info);
 
-    info->col_extra1 = column = gtk_tree_view_column_new();
-    gtk_tree_view_column_set_visible(column, FALSE);
-    gtk_tree_view_append_column(GTK_TREE_VIEW(treeview), column);
-    gtk_tree_view_column_set_clickable(column, TRUE);
-    gtk_tree_view_column_set_sort_column_id(column, INFO_TREE_COL_EXTRA1);
+    /* enable right-click context menu for info tree */
+    info_tree_context_menu_new(info->view, info->view);
 
-    cr_text = gtk_cell_renderer_text_new();
-    gtk_tree_view_column_pack_start(column, cr_text, FALSE);
-    gtk_tree_view_column_add_attribute(column, cr_text, "markup",
-				       INFO_TREE_COL_EXTRA1);
+    info->scroll = gtk_scrolled_window_new();
+    gtk_scrolled_window_set_has_frame(GTK_SCROLLED_WINDOW(info->scroll), TRUE);
+    gtk_scrolled_window_set_policy(GTK_SCROLLED_WINDOW(info->scroll),
+                                   GTK_POLICY_AUTOMATIC, GTK_POLICY_ALWAYS);
+    gtk_scrolled_window_set_child(GTK_SCROLLED_WINDOW(info->scroll), info->view);
 
-    info->col_extra2 = column = gtk_tree_view_column_new();
-    gtk_tree_view_column_set_visible(column, FALSE);
-    gtk_tree_view_append_column(GTK_TREE_VIEW(treeview), column);
-    gtk_tree_view_column_set_clickable(column, TRUE);
-    gtk_tree_view_column_set_sort_column_id(column, INFO_TREE_COL_EXTRA2);
-
-    cr_text = gtk_cell_renderer_text_new();
-    gtk_tree_view_column_pack_start(column, cr_text, FALSE);
-    gtk_tree_view_column_add_attribute(column, cr_text, "markup",
-				       INFO_TREE_COL_EXTRA2);
-
-    info->col_value = column = gtk_tree_view_column_new();
-    gtk_tree_view_append_column(GTK_TREE_VIEW(treeview), column);
-    gtk_tree_view_column_set_clickable(column, TRUE);
-    gtk_tree_view_column_set_sort_column_id(column, INFO_TREE_COL_VALUE);
-
-    cr_text = gtk_cell_renderer_text_new();
-    gtk_tree_view_column_pack_start(column, cr_text, FALSE);
-    gtk_tree_view_column_add_attribute(column, cr_text, "markup",
-				       INFO_TREE_COL_VALUE);
-
-    sel = gtk_tree_view_get_selection(GTK_TREE_VIEW(treeview));
-
-    g_signal_connect(G_OBJECT(sel), "changed", (GCallback)info_selected, info);
-
-    gtk_scrolled_window_set_child(GTK_SCROLLED_WINDOW(scroll), treeview);
-
-    info->scroll = scroll;
-    info->view = treeview;
-    info->model = model;
-    info->sort_model = sort_model;
-    info->selection = sel;
     info->natural_sort_columns = 0;
     info->nosort_columns = 0;
+    info->date_sort_columns = 0;
+    info->next_group_index = 0;
     info->default_sort_column = -1;
-    info->default_sort_order  = GTK_SORT_ASCENDING;
+    info->default_sort_order = GTK_SORT_ASCENDING;
+
+    info_tree_set_headers_visible(FALSE);
 
     return info;
 }
@@ -3030,10 +3236,11 @@ static ShellTree *tree_new()
 				   GTK_POLICY_AUTOMATIC);
 
     shelltree->items = g_list_store_new(HI_TYPE_TREE_ITEM);
-    shelltree->model = gtk_tree_list_model_new(G_LIST_MODEL(shelltree->items),
-					       FALSE, TRUE,
-					       hi_tree_item_child_model,
-					       NULL, NULL);
+    /* gtk_tree_list_model_new() takes a ref, but the store is also handed to
+     * the report dialog, so keep a reference of our own. */
+    shelltree->model = gtk_tree_list_model_new(
+        G_LIST_MODEL(g_object_ref(shelltree->items)),
+        FALSE, TRUE, hi_tree_item_child_model, NULL, NULL);
     shelltree->selection = gtk_single_selection_new(G_LIST_MODEL(shelltree->model));
     /* A module row carries no information of its own. */
     gtk_single_selection_set_autoselect(shelltree->selection, FALSE);
@@ -3043,8 +3250,8 @@ static ShellTree *tree_new()
     g_signal_connect(factory, "bind", G_CALLBACK(sidebar_row_bind), NULL);
     g_signal_connect(factory, "unbind", G_CALLBACK(sidebar_row_unbind), NULL);
 
+    /* gtk_list_view_new() consumes both the model and the factory refs. */
     view = gtk_list_view_new(GTK_SELECTION_MODEL(shelltree->selection), factory);
-    g_object_unref(factory);
     gtk_list_view_set_show_separators(GTK_LIST_VIEW(view), TRUE);
     gtk_list_view_set_single_click_activate(GTK_LIST_VIEW(view), TRUE);
 

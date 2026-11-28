@@ -1305,7 +1305,9 @@ static ReportDialog
 
     /* The dialog edits the very same rows as the sidebar, so the choices made
      * here survive and can be read back by the report generator. */
-    tree_model = gtk_tree_list_model_new(G_LIST_MODEL(model),
+    /* The model belongs to the sidebar, so hand over an extra ref:
+     * gtk_tree_list_model_new() takes one. */
+    tree_model = gtk_tree_list_model_new(G_LIST_MODEL(g_object_ref(model)),
 					 FALSE, FALSE,
 					 hi_tree_item_child_model, NULL, NULL);
 
@@ -1314,12 +1316,11 @@ static ReportDialog
     g_signal_connect(fac, "bind", G_CALLBACK(report_row_bind), rd);
     g_signal_connect(fac, "unbind", G_CALLBACK(report_row_unbind), rd);
 
+    /* gtk_single_selection_new(), gtk_list_view_new() and the factory argument
+     * all consume their references. */
     GtkSingleSelection *sel = gtk_single_selection_new(G_LIST_MODEL(tree_model));
     treeview2 = gtk_list_view_new(GTK_SELECTION_MODEL(sel), fac);
     gtk_list_view_set_show_separators(GTK_LIST_VIEW(treeview2), TRUE);
-    g_object_unref(sel);
-    g_object_unref(fac);
-    g_object_unref(tree_model);
     gtk_scrolled_window_set_child(GTK_SCROLLED_WINDOW(scrolledwindow2), treeview2);
 
     vbuttonbox3 = gtk_box_new(GTK_ORIENTATION_VERTICAL, 5);

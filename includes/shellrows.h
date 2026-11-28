@@ -77,6 +77,50 @@ void		 hi_tree_items_populate(GListStore *items, GSList *modules);
  * pass it to gtk_tree_list_model_new(). */
 GListModel	*hi_tree_item_child_model(gpointer item, gpointer user_data);
 
+
+/*
+ * HiInfoRow: one row of the information list (the pane below the sidebar).
+ *
+ * GtkColumnView shows a flat GListModel, so the tree the GTK3 code built is
+ * flattened here.  Grouping is done with GtkSortListModel sections keyed on
+ * the group index, and each row also carries its group's label because a
+ * section header is built from the first row of its section.
+ */
+#define HI_TYPE_INFO_ROW (hi_info_row_get_type())
+G_DECLARE_FINAL_TYPE(HiInfoRow, hi_info_row, HI, INFO_ROW, GObject)
+
+/* Field row.  name/value are Pango markup, as they were for the GTK3
+ * cell renderers; data is the plain text used by search and the clipboard. */
+HiInfoRow	*hi_info_row_new(const gchar *name, const gchar *value,
+			       const gchar *data, GdkPaintable *icon,
+			       gint group_index, const gchar *group_label);
+
+const gchar	*hi_info_row_get_name(HiInfoRow *self);
+const gchar	*hi_info_row_get_value(HiInfoRow *self);
+void		 hi_info_row_set_value(HiInfoRow *self, const gchar *value);
+const gchar	*hi_info_row_get_data(HiInfoRow *self);
+void		 hi_info_row_set_data(HiInfoRow *self, const gchar *data);
+GdkPaintable	*hi_info_row_get_icon(HiInfoRow *self);
+void		 hi_info_row_set_icon(HiInfoRow *self, GdkPaintable *icon);
+/* Progress in 0..1, or -1 when the row has no progress bar. */
+double		 hi_info_row_get_progress(HiInfoRow *self);
+void		 hi_info_row_set_progress(HiInfoRow *self, double progress);
+gint		 hi_info_row_get_group(HiInfoRow *self);
+const gchar	*hi_info_row_get_group_label(HiInfoRow *self);
+void		 hi_info_row_set_group_label(HiInfoRow *self,
+					    const gchar *label);
+/* Two optional extra columns, also Pango markup. */
+const gchar	*hi_info_row_get_extra1(HiInfoRow *self);
+void		 hi_info_row_set_extra1(HiInfoRow *self, const gchar *extra1);
+const gchar	*hi_info_row_get_extra2(HiInfoRow *self);
+void		 hi_info_row_set_extra2(HiInfoRow *self, const gchar *extra2);
+/* The field key ("cpu-freq" and friends), used to find a row again when an
+ * update arrives. */
+const gchar	*hi_info_row_get_key(HiInfoRow *self);
+void		 hi_info_row_set_key(HiInfoRow *self, const gchar *key);
+
+GType		 hi_info_row_get_type(void) G_GNUC_CONST;
+
 G_END_DECLS
 
 #endif				/* __SHELLROWS_H__ */

@@ -47,7 +47,7 @@ GdkPaintable *icon_cache_paintable_for_pixbuf(const GdkPixbuf *pixbuf)
 
     if (gdk_pixbuf_get_has_alpha(pixbuf)
 	&& gdk_pixbuf_get_n_channels(pixbuf) == 4) {
-	rgba = g_object_ref(pixbuf);
+	rgba = g_object_ref((GdkPixbuf *)pixbuf);
     } else {
 	rgba = gdk_pixbuf_add_alpha(pixbuf, FALSE, 0, 0, 0);
 	if (!rgba)
