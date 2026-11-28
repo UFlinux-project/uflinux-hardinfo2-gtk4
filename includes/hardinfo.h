@@ -107,11 +107,12 @@ gchar* fixline(gchar *st, gchar* handle_line(gchar*));
 /* Widget utility functions */
 void widget_set_cursor(GtkWidget *widget, const char *cursor_name);
 
-/* File Chooser utility functions */
-void      file_chooser_add_filters(GtkWidget *chooser, FileTypes *filters);
-gchar    *file_chooser_get_extension(GtkWidget *chooser, FileTypes *filters);
-gchar    *file_chooser_build_filename(GtkWidget *chooser, gchar *extension);
+/* GtkFileDialog utility functions */
+GListStore *file_types_build_filters(FileTypes *file_types);
+const gchar *file_types_extension_for_name(FileTypes *file_types, const gchar *name);
+const gchar *file_types_extension_for_filename(FileTypes *file_types, const gchar *filename);
 gpointer  file_types_get_data_by_name(FileTypes *file_types, gchar *name);
+gchar    *file_chooser_build_filename(const gchar *filename, const gchar *extension);
 
 /* Misc utility functions */
 int          get_systype(void);

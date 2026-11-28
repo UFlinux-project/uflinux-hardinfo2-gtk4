@@ -657,7 +657,7 @@ do_benchmark_handler(GIOChannel *source, GIOCondition condition, gpointer data)
         DEBUG("error while reading benchmark result");
         r.result = -1.0f;
         if(bench_dialog) bench_dialog->r = r;
-	gtk_dialog_response(GTK_DIALOG(bench_dialog->dialog),100);
+        shell_dialog_response(bench_dialog->dialog, 100);
         return FALSE;
     }
 
@@ -665,7 +665,7 @@ do_benchmark_handler(GIOChannel *source, GIOCondition condition, gpointer data)
     if(result && bench_dialog) bench_dialog->r = r;
 
     g_free(result);
-    gtk_dialog_response(GTK_DIALOG(bench_dialog->dialog),GTK_RESPONSE_NONE);
+    shell_dialog_response(bench_dialog->dialog, GTK_RESPONSE_NONE);
     return FALSE;
 }
 
@@ -709,14 +709,11 @@ static void do_benchmark(void (*benchmark_function)(void), int entry)
 	g_free(bench_status);
 
 	title=g_strdup_printf(_("Benchmarking: %s"),_(entries[entry].name));
-	bench_dialog = gtk_dialog_new_with_buttons (title,
-                                      GTK_WINDOW(shell_get_main_shell()->transient_dialog),
-                                      GTK_DIALOG_DESTROY_WITH_PARENT | GTK_DIALOG_MODAL,
-				      _("Stop"), GTK_RESPONSE_ACCEPT,
-                                      NULL);
+	bench_dialog = shell_dialog_new(GTK_WINDOW(shell_get_main_shell()->transient_dialog),
+					title);
 	g_free(title);
 
-	content_area = gtk_dialog_get_content_area (GTK_DIALOG(bench_dialog));
+	content_area = shell_dialog_get_content_area(bench_dialog);
 
         bench_image = icon_cache_get_image_at_size(entries[entry].icon, 64, 64);
 
@@ -728,6 +725,10 @@ static void do_benchmark(void (*benchmark_function)(void), int entry)
 	gtk_box_append (GTK_BOX(box), bench_image);
 	gtk_box_append (GTK_BOX(box), label);
 	gtk_box_append (GTK_BOX(content_area), box);
+
+        shell_dialog_add_action_widget(bench_dialog,
+                                       gtk_button_new_with_mnemonic(_("_Stop")),
+                                       GTK_RESPONSE_ACCEPT);
 
 	gtk_window_set_deletable(GTK_WINDOW(bench_dialog), FALSE);
 

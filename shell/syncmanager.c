@@ -42,6 +42,93 @@ typedef struct _SyncDialog SyncDialog;
 typedef struct _SyncNetArea SyncNetArea;
 typedef struct _SyncNetAction SyncNetAction;
 
+/* One row of the "what do you want to upload" list.  GtkListStore is deprecated
+ * in GTK4, and the check state has to be live (the report generator reads
+ * SyncEntry::selected after the dialog closes), so the rows are small GObjects
+ * that the list factory binds to. */
+G_DECLARE_FINAL_TYPE(SyncRow, sync_row, SYNC, ROW, GObject)
+
+struct _SyncRow {
+    GObject parent_instance;
+
+    gboolean selected;
+    gchar *markup;
+    SyncEntry *entry;
+};
+
+enum {
+    SYNC_ROW_PROP_0,
+    SYNC_ROW_PROP_SELECTED,
+    SYNC_ROW_PROP_MARKUP,
+};
+
+static void sync_row_toggled_cb(GtkCheckButton *check, gpointer data);
+
+G_DEFINE_TYPE(SyncRow, sync_row, G_TYPE_OBJECT)
+
+static void sync_row_set_property(GObject *object, guint id, const GValue *value,
+                                  GParamSpec *pspec)
+{
+    SyncRow *row = (SyncRow *)object;
+
+    switch (id) {
+    case SYNC_ROW_PROP_SELECTED:
+        row->selected = g_value_get_boolean(value);
+        break;
+    case SYNC_ROW_PROP_MARKUP:
+        g_free(row->markup);
+        row->markup = g_value_dup_string(value);
+        break;
+    default:
+        G_OBJECT_WARN_INVALID_PROPERTY_ID(object, id, pspec);
+    }
+}
+
+static void sync_row_get_property(GObject *object, guint id, GValue *value, GParamSpec *pspec)
+{
+    SyncRow *row = (SyncRow *)object;
+
+    switch (id) {
+    case SYNC_ROW_PROP_SELECTED:
+        g_value_set_boolean(value, row->selected);
+        break;
+    case SYNC_ROW_PROP_MARKUP:
+        g_value_set_string(value, row->markup);
+        break;
+    default:
+        G_OBJECT_WARN_INVALID_PROPERTY_ID(object, id, pspec);
+    }
+}
+
+static void sync_row_finalize(GObject *object)
+{
+    SyncRow *row = (SyncRow *)object;
+
+    g_free(row->markup);
+
+    G_OBJECT_CLASS(sync_row_parent_class)->finalize(object);
+}
+
+static void sync_row_class_init(SyncRowClass *klass)
+{
+    GObjectClass *gobject_class = G_OBJECT_CLASS(klass);
+
+    gobject_class->finalize = sync_row_finalize;
+    gobject_class->set_property = sync_row_set_property;
+    gobject_class->get_property = sync_row_get_property;
+
+    g_object_class_install_property(gobject_class, SYNC_ROW_PROP_SELECTED,
+        g_param_spec_boolean("selected", "Selected", "Whether the entry is uploaded",
+                             FALSE, G_PARAM_READWRITE | G_PARAM_STATIC_STRINGS));
+    g_object_class_install_property(gobject_class, SYNC_ROW_PROP_MARKUP,
+        g_param_spec_string("markup", "Markup", "Row label",
+                            NULL, G_PARAM_READWRITE | G_PARAM_STATIC_STRINGS));
+}
+
+static void sync_row_init(SyncRow *row)
+{
+}
+
 struct _SyncNetArea {
     GtkWidget *vbox;
 };
@@ -677,42 +764,103 @@ static void sync_dialog_netarea_show(SyncDialog *sd)
     gtk_window_reshow_with_initial_size(GTK_WINDOW(sd->dialog));
 }*/
 
-static void populate_store(GtkListStore *store)
+static void populate_store(GListStore *store)
 {
     GSList *entry;
     SyncEntry *e;
 
-    gtk_list_store_clear(store);
+    g_list_store_remove_all(store);
 
     for (entry = entries; entry; entry = entry->next) {
-        GtkTreeIter iter;
+        SyncRow *row = g_object_new(sync_row_get_type(), NULL);
 
         e = (SyncEntry *)entry->data;
 
         e->selected = TRUE;
 
-        gtk_list_store_prepend(store, &iter);
-        gtk_list_store_set(store, &iter, 0, TRUE, 1, _(e->name), 2, e, -1);
+        row->selected = TRUE;
+        row->entry = e;
+        row->markup = g_markup_printf_escaped("%s", _(e->name));
+
+        /* The list is shown top-down while entries are kept in registration
+         * order, so prepend to preserve the historical ordering. */
+        g_list_store_insert(store, 0, G_OBJECT(row));
+        g_object_unref(row);
     }
 }
 
-static void sel_toggle(GtkCellRendererToggle *cellrenderertoggle,
-                       gchar *path_str,
-                       GtkTreeModel *model)
+static void sync_row_setup_cb(GtkListItemFactory *factory, GtkListItem *list_item, gpointer data)
 {
-    GtkTreeIter iter;
-    GtkTreePath *path = gtk_tree_path_new_from_string(path_str);
-    SyncEntry *se;
-    gboolean active;
+    GtkWidget *hbox = gtk_box_new(GTK_ORIENTATION_HORIZONTAL, 6);
+    GtkWidget *check = gtk_check_button_new();
+    GtkWidget *label = gtk_label_new(NULL);
 
-    gtk_tree_model_get_iter(model, &iter, path);
-    gtk_tree_model_get(model, &iter, 0, &active, 2, &se, -1);
+    (void)factory;
+    (void)data;
 
-    if(strncmp(se->name,N_("Send benchmark results"),10)==0) //only allow to disable sending benchmark results
-      se->selected = !active;
+    gtk_widget_set_valign(check, GTK_ALIGN_CENTER);
+    gtk_label_set_use_markup(GTK_LABEL(label), TRUE);
+    gtk_label_set_xalign(GTK_LABEL(label), 0.0f);
+    gtk_widget_set_hexpand(label, TRUE);
 
-    gtk_list_store_set(GTK_LIST_STORE(model), &iter, 0, se->selected, -1);
-    gtk_tree_path_free(path);
+    g_object_set_data(G_OBJECT(hbox), "hi-sync-check", check);
+    g_object_set_data(G_OBJECT(hbox), "hi-sync-label", label);
+
+    gtk_box_append(GTK_BOX(hbox), check);
+    gtk_box_append(GTK_BOX(hbox), label);
+
+    g_signal_connect(check, "toggled", G_CALLBACK(sync_row_toggled_cb), NULL);
+
+    gtk_list_item_set_child(list_item, hbox);
+}
+
+static void sync_row_toggled_cb(GtkCheckButton *check, gpointer data)
+{
+    SyncRow *row = g_object_get_data(G_OBJECT(check), "hi-sync-row");
+    gboolean active = gtk_check_button_get_active(check);
+
+    (void)data;
+
+    if (!row || !row->entry)
+        return;
+
+    /* Only the benchmark results may be left out of the upload. */
+    if (strncmp(row->entry->name, N_("Send benchmark results"), 10) == 0)
+        row->entry->selected = active;
+    else
+        row->entry->selected = TRUE;
+
+    row->selected = row->entry->selected;
+    g_object_notify(G_OBJECT(row), "selected");
+}
+
+static void sync_row_bind_cb(GtkListItemFactory *factory, GtkListItem *list_item, gpointer data)
+{
+    SyncRow *row = SYNC_ROW(gtk_list_item_get_item(list_item));
+    GtkWidget *hbox = gtk_list_item_get_child(list_item);
+    GtkWidget *check = g_object_get_data(G_OBJECT(hbox), "hi-sync-check");
+    GtkWidget *label = g_object_get_data(G_OBJECT(hbox), "hi-sync-label");
+
+    (void)factory;
+    (void)data;
+
+    /* Detach first: setting the check state below must not be mistaken for a
+     * user click on the previously bound row. */
+    g_object_set_data(G_OBJECT(check), "hi-sync-row", NULL);
+    gtk_check_button_set_active(GTK_CHECK_BUTTON(check), row->selected);
+    gtk_label_set_markup(GTK_LABEL(label), row->markup ? row->markup : "");
+    g_object_set_data(G_OBJECT(check), "hi-sync-row", row);
+}
+
+static void sync_row_unbind_cb(GtkListItemFactory *factory, GtkListItem *list_item, gpointer data)
+{
+    GtkWidget *hbox = gtk_list_item_get_child(list_item);
+    GtkWidget *check = g_object_get_data(G_OBJECT(hbox), "hi-sync-check");
+
+    (void)factory;
+    (void)data;
+
+    g_object_set_data(G_OBJECT(check), "hi-sync-row", NULL);
 }
 
 static void close_clicked(void) { g_main_loop_quit(loop); }
@@ -753,7 +901,7 @@ static SyncDialog *sync_dialog_new(GtkWidget *parent)
     GtkWidget *dialog;
     GtkWidget *dialog1_vbox;
     GtkWidget *scrolledwindow2;
-    GtkWidget *treeview2;
+    GtkWidget *listview;
     GtkWidget *button8;
     GtkWidget *button7;
     GtkWidget *button6;
@@ -762,27 +910,19 @@ static SyncDialog *sync_dialog_new(GtkWidget *parent)
     GtkWidget *hbox, *hbox2, *hbox3;
     GtkWidget *usernote;
 
-    GtkTreeViewColumn *column;
-    GtkTreeModel *model;
-    GtkListStore *store;
-    GtkCellRenderer *cr_text, *cr_toggle;
+    GtkListItemFactory *factory;
+    GListStore *store;
 
     sd = g_new0(SyncDialog, 1);
     sd->sna = sync_dialog_netarea_new();
 
-    dialog = gtk_dialog_new();
-    gtk_window_set_transient_for(GTK_WINDOW(dialog), GTK_WINDOW(parent));
-    gtk_window_set_title(GTK_WINDOW(dialog), _("Synchronize"));
+    dialog = shell_dialog_new(parent ? GTK_WINDOW(parent) : NULL, _("Synchronize"));
     gtk_window_set_resizable(GTK_WINDOW(dialog), FALSE);
     gtk_window_set_icon_name(GTK_WINDOW(dialog), "hardinfo");
     gtk_window_set_default_size(GTK_WINDOW(dialog), 560, 500);
 
-    dialog1_vbox = gtk_dialog_get_content_area(GTK_DIALOG(dialog));
+    dialog1_vbox = shell_dialog_get_content_area(dialog);
     gtk_box_set_spacing(GTK_BOX(dialog1_vbox), 5);
-    gtk_widget_set_margin_start(dialog1_vbox, 4);
-    gtk_widget_set_margin_end(dialog1_vbox, 4);
-    gtk_widget_set_margin_top(dialog1_vbox, 4);
-    gtk_widget_set_margin_bottom(dialog1_vbox, 4);
 
     hbox = gtk_box_new(GTK_ORIENTATION_HORIZONTAL, 5);
     gtk_box_append(GTK_BOX(dialog1_vbox), hbox);
@@ -846,24 +986,18 @@ static SyncDialog *sync_dialog_new(GtkWidget *parent)
                                    GTK_POLICY_AUTOMATIC, GTK_POLICY_AUTOMATIC);
     gtk_scrolled_window_set_has_frame(GTK_SCROLLED_WINDOW(scrolledwindow2), TRUE);
 
-    store = gtk_list_store_new(3, G_TYPE_BOOLEAN, G_TYPE_STRING, G_TYPE_POINTER);
-    model = GTK_TREE_MODEL(store);
+    store = g_list_store_new(sync_row_get_type());
 
-    treeview2 = gtk_tree_view_new_with_model(model);
-    gtk_tree_view_set_headers_visible(GTK_TREE_VIEW(treeview2), FALSE);
-    gtk_scrolled_window_set_child(GTK_SCROLLED_WINDOW(scrolledwindow2), treeview2);
+    /* gtk_list_view_new() consumes the model and factory references; the rows
+     * are never selected, so no selection model is needed. */
+    factory = gtk_signal_list_item_factory_new();
+    g_signal_connect(factory, "setup", G_CALLBACK(sync_row_setup_cb), NULL);
+    g_signal_connect(factory, "bind", G_CALLBACK(sync_row_bind_cb), NULL);
+    g_signal_connect(factory, "unbind", G_CALLBACK(sync_row_unbind_cb), NULL);
 
-    column = gtk_tree_view_column_new();
-    gtk_tree_view_append_column(GTK_TREE_VIEW(treeview2), column);
-
-    cr_toggle = gtk_cell_renderer_toggle_new();
-    gtk_tree_view_column_pack_start(column, cr_toggle, FALSE);
-    g_signal_connect(cr_toggle, "toggled", G_CALLBACK(sel_toggle), model);
-    gtk_tree_view_column_add_attribute(column, cr_toggle, "active", 0);
-
-    cr_text = gtk_cell_renderer_text_new();
-    gtk_tree_view_column_pack_start(column, cr_text, TRUE);
-    gtk_tree_view_column_add_attribute(column, cr_text, "markup", 1);
+    listview = gtk_list_view_new(GTK_SELECTION_MODEL(gtk_no_selection_new(G_LIST_MODEL(store))),
+                                factory);
+    gtk_scrolled_window_set_child(GTK_SCROLLED_WINDOW(scrolledwindow2), listview);
 
     populate_store(store);
 
@@ -873,16 +1007,16 @@ static SyncDialog *sync_dialog_new(GtkWidget *parent)
     gtk_box_append(GTK_BOX(dialog1_vbox), priv_policy_btn);
 
     button8 = gtk_button_new_with_mnemonic(_("_Cancel"));
-    gtk_dialog_add_action_widget(GTK_DIALOG(dialog), button8, GTK_RESPONSE_CANCEL);
+    shell_dialog_add_action_widget(dialog, button8, GTK_RESPONSE_CANCEL);
 
     button7 = gtk_button_new_with_mnemonic(_("_Synchronize"));
-    gtk_dialog_add_action_widget(GTK_DIALOG(dialog), button7, GTK_RESPONSE_ACCEPT);
+    shell_dialog_add_action_widget(dialog, button7, GTK_RESPONSE_ACCEPT);
 
     button6 = gtk_button_new_with_mnemonic(_("_Close"));
     g_signal_connect(G_OBJECT(button6), "clicked", (GCallback)close_clicked, NULL);
-    gtk_dialog_add_action_widget(GTK_DIALOG(dialog), button6, GTK_RESPONSE_ACCEPT);
+    shell_dialog_add_action_widget(dialog, button6, GTK_RESPONSE_CLOSE);
 
-    gtk_dialog_set_default_response(GTK_DIALOG(dialog), GTK_RESPONSE_ACCEPT);
+    shell_dialog_set_default_response(dialog, GTK_RESPONSE_ACCEPT);
 
     sd->dialog = dialog;
     sd->button_sync = button7;

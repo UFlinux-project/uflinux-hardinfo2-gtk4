@@ -133,20 +133,45 @@ void shell_nonblock_sleep(guint msec)
     g_main_loop_unref(wake.loop);
 }
 
+/* GtkDialog replacement.
+ *
+ * GTK4 deprecates GtkDialog (and gtk_dialog_run()), but the dialogs that need
+ * a response id are few and simple, so they are plain modal GtkWindows with a
+ * header bar here.  Buttons registered with shell_dialog_add_action_widget()
+ * keep GtkDialog's "response id" model, which lets the callers keep their
+ * existing switch-on-response code. */
+
+#define DIALOG_RESPONSE_KEY "hi-dialog-response"
+#define DIALOG_RUN_KEY "hi-dialog-run"
+#define DIALOG_AREA_KEY "hi-dialog-area"
+#define DIALOG_ACTIONS_KEY "hi-dialog-actions"
+#define DIALOG_BUTTONS_KEY "hi-dialog-buttons"
+#define BUTTON_RESPONSE_KEY "hi-button-response"
+
 typedef struct {
     GMainLoop *loop;
-    gulong response_id;
     gulong close_id;
     int response;
 } ModalRun;
 
-static void modal_response_cb(GtkDialog *dialog, int response, gpointer data)
+static void free_button_array(gpointer data)
 {
-    ModalRun *mr = data;
+    g_ptr_array_free((GPtrArray *)data, TRUE);
+}
 
-    (void)dialog;
-    mr->response = response;
-    g_main_loop_quit(mr->loop);
+static GtkWidget *dialog_action_button_for_response(GtkWidget *dialog, int response)
+{
+    GPtrArray *buttons = g_object_get_data(G_OBJECT(dialog), DIALOG_BUTTONS_KEY);
+    guint i;
+
+    for (i = 0; buttons && i < buttons->len; i++) {
+        GtkWidget *b = g_ptr_array_index(buttons, i);
+
+        if (GPOINTER_TO_INT(g_object_get_data(G_OBJECT(b), BUTTON_RESPONSE_KEY)) == response)
+            return b;
+    }
+
+    return NULL;
 }
 
 static gboolean modal_close_cb(GtkWindow *window, gpointer data)
@@ -158,6 +183,101 @@ static gboolean modal_close_cb(GtkWindow *window, gpointer data)
     g_main_loop_quit(mr->loop);
 
     return FALSE;
+}
+
+static void dialog_button_clicked_cb(GtkButton *button, gpointer dialog)
+{
+    int response = GPOINTER_TO_INT(g_object_get_data(G_OBJECT(button), BUTTON_RESPONSE_KEY));
+
+    shell_dialog_response(GTK_WIDGET(dialog), response);
+}
+
+GtkWidget *shell_dialog_new(GtkWindow *parent, const char *title)
+{
+    GtkWidget *win = gtk_window_new();
+    GtkWidget *vbox = gtk_box_new(GTK_ORIENTATION_VERTICAL, 0);
+    GtkWidget *bar = gtk_header_bar_new();
+    GtkWidget *actions = gtk_box_new(GTK_ORIENTATION_HORIZONTAL, 6);
+    GtkWidget *area = gtk_box_new(GTK_ORIENTATION_VERTICAL, 10);
+
+    gtk_window_set_title(GTK_WINDOW(win), title);
+    gtk_window_set_transient_for(GTK_WINDOW(win), parent);
+    gtk_window_set_modal(GTK_WINDOW(win), TRUE);
+
+    gtk_header_bar_set_show_title_buttons(GTK_HEADER_BAR(bar), FALSE);
+    gtk_widget_set_halign(actions, GTK_ALIGN_END);
+    gtk_widget_set_valign(actions, GTK_ALIGN_CENTER);
+    gtk_header_bar_pack_end(GTK_HEADER_BAR(bar), actions);
+
+    gtk_box_append(GTK_BOX(vbox), bar);
+    gtk_widget_set_margin_start(area, 12);
+    gtk_widget_set_margin_end(area, 12);
+    gtk_widget_set_margin_top(area, 12);
+    gtk_widget_set_margin_bottom(area, 12);
+    gtk_box_append(GTK_BOX(vbox), area);
+    gtk_window_set_child(GTK_WINDOW(win), vbox);
+
+    g_object_set_data(G_OBJECT(win), DIALOG_AREA_KEY, area);
+    g_object_set_data(G_OBJECT(win), DIALOG_ACTIONS_KEY, actions);
+
+    return win;
+}
+
+GtkWidget *shell_dialog_get_content_area(GtkWidget *dialog)
+{
+    g_return_val_if_fail(GTK_IS_WINDOW(dialog), NULL);
+
+    return g_object_get_data(G_OBJECT(dialog), DIALOG_AREA_KEY);
+}
+
+GtkWidget *shell_dialog_add_action_widget(GtkWidget *dialog, GtkWidget *button, int response)
+{
+    GtkWidget *actions;
+    GPtrArray *button_list;
+
+    g_return_val_if_fail(GTK_IS_WINDOW(dialog), button);
+    g_return_val_if_fail(GTK_IS_BUTTON(button), button);
+
+    actions = g_object_get_data(G_OBJECT(dialog), DIALOG_ACTIONS_KEY);
+    g_return_val_if_fail(actions != NULL, button);
+
+    g_object_set_data(G_OBJECT(button), BUTTON_RESPONSE_KEY, GINT_TO_POINTER(response));
+    g_signal_connect(button, "clicked", G_CALLBACK(dialog_button_clicked_cb), dialog);
+
+    button_list = g_object_get_data(G_OBJECT(dialog), DIALOG_BUTTONS_KEY);
+    if (!button_list) {
+        button_list = g_ptr_array_new();
+        g_object_set_data_full(G_OBJECT(dialog), DIALOG_BUTTONS_KEY, button_list,
+                               free_button_array);
+    }
+    g_ptr_array_add(button_list, button);
+    gtk_box_append(GTK_BOX(actions), button);
+
+    return button;
+}
+
+void shell_dialog_set_default_response(GtkWidget *dialog, int response)
+{
+    GtkWidget *button;
+
+    g_return_if_fail(GTK_IS_WINDOW(dialog));
+
+    button = dialog_action_button_for_response(dialog, response);
+    if (button)
+        gtk_window_set_default_widget(GTK_WINDOW(dialog), button);
+}
+
+void shell_dialog_response(GtkWidget *dialog, int response)
+{
+    ModalRun *mr;
+
+    g_return_if_fail(GTK_IS_WINDOW(dialog));
+
+    g_object_set_data(G_OBJECT(dialog), DIALOG_RESPONSE_KEY, GINT_TO_POINTER(response));
+
+    mr = g_object_get_data(G_OBJECT(dialog), DIALOG_RUN_KEY);
+    if (mr)
+        g_main_loop_quit(mr->loop);
 }
 
 int shell_run_dialog(GtkWidget *widget)
@@ -172,28 +292,56 @@ int shell_run_dialog(GtkWidget *widget)
 
 int shell_dialog_run(GtkWidget *widget)
 {
-    GtkDialog *dialog;
     ModalRun mr;
 
-    g_return_val_if_fail(GTK_IS_DIALOG(widget), GTK_RESPONSE_NONE);
+    g_return_val_if_fail(GTK_IS_WINDOW(widget), GTK_RESPONSE_NONE);
 
-    dialog = GTK_DIALOG(widget);
     mr.loop = g_main_loop_new(g_main_context_default(), FALSE);
     mr.response = GTK_RESPONSE_NONE;
+    mr.close_id = g_signal_connect(widget, "close-request", G_CALLBACK(modal_close_cb), &mr);
 
-    mr.response_id = g_signal_connect(dialog, "response", G_CALLBACK(modal_response_cb), &mr);
-    mr.close_id = g_signal_connect(dialog, "close-request", G_CALLBACK(modal_close_cb), &mr);
+    g_object_set_data(G_OBJECT(widget), DIALOG_RESPONSE_KEY, GINT_TO_POINTER(GTK_RESPONSE_NONE));
+    g_object_set_data(G_OBJECT(widget), DIALOG_RUN_KEY, &mr);
 
-    gtk_window_present(GTK_WINDOW(dialog));
+    gtk_window_present(GTK_WINDOW(widget));
     g_main_loop_run(mr.loop);
 
-    if (mr.response_id)
-        g_signal_handler_disconnect(dialog, mr.response_id);
-    if (mr.close_id)
-        g_signal_handler_disconnect(dialog, mr.close_id);
+    g_object_set_data(G_OBJECT(widget), DIALOG_RUN_KEY, NULL);
+    g_signal_handler_disconnect(widget, mr.close_id);
     g_main_loop_unref(mr.loop);
 
+    mr.response = GPOINTER_TO_INT(g_object_get_data(G_OBJECT(widget), DIALOG_RESPONSE_KEY));
+
     return mr.response;
+}
+
+typedef struct {
+    GMainLoop *loop;
+    GFile *file;
+} FileRun;
+
+static void file_save_done_cb(GObject *source, GAsyncResult *res, gpointer data)
+{
+    FileRun *fr = data;
+
+    fr->file = gtk_file_dialog_save_finish(GTK_FILE_DIALOG(source), res, NULL);
+    g_main_loop_quit(fr->loop);
+}
+
+GFile *shell_file_dialog_run_save(GtkFileDialog *dialog, GtkWindow *parent)
+{
+    FileRun fr;
+
+    g_return_val_if_fail(GTK_IS_FILE_DIALOG(dialog), NULL);
+
+    fr.loop = g_main_loop_new(g_main_context_default(), FALSE);
+    fr.file = NULL;
+
+    gtk_file_dialog_save(dialog, parent, NULL, file_save_done_cb, &fr);
+    g_main_loop_run(fr.loop);
+    g_main_loop_unref(fr.loop);
+
+    return fr.file;
 }
 
 typedef struct {

@@ -49,13 +49,33 @@ void shell_process_events(int max_iterations);
 /* Keep the UI responsive for `msec` (replaces nonblock_sleep). */
 void shell_nonblock_sleep(guint msec);
 
-/* Run a GtkDialog modally and return its response id (replaces
+/* Run a dialog modally and return its response id (replaces
  * gtk_dialog_run).  The dialog is destroyed by this call. */
 int shell_run_dialog(GtkWidget *dialog);
 
 /* Same as shell_run_dialog(), but leaves the dialog alive so the caller can
  * keep updating it after the user pressed "OK" (sync manager, benchmark). */
 int shell_dialog_run(GtkWidget *dialog);
+
+/* GtkDialog replacement.  GTK4 deprecates GtkDialog, so the dialogs that need
+ * response ids are plain modal GtkWindows with a header bar; buttons added
+ * through shell_dialog_add_action_widget() carry a GtkDialog-style response id
+ * and dismiss the dialog with it.  shell_dialog_new() returns the window,
+ * already transient for `parent` and modal; shell_dialog_get_content_area()
+ * gives the vertical box the caller fills. */
+GtkWidget *shell_dialog_new(GtkWindow *parent, const char *title);
+GtkWidget *shell_dialog_get_content_area(GtkWidget *dialog);
+GtkWidget *shell_dialog_add_action_widget(GtkWidget *dialog, GtkWidget *button,
+                                          int response);
+void shell_dialog_set_default_response(GtkWidget *dialog, int response);
+
+/* Dismiss a dialog started with shell_dialog_run() with `response`, from
+ * anywhere (replaces gtk_dialog_response()). */
+void shell_dialog_response(GtkWidget *dialog, int response);
+
+/* Show a GtkFileDialog save dialog modally and return the chosen file, or NULL
+ * when the user cancelled.  Takes a reference on `dialog`. */
+GFile *shell_file_dialog_run_save(GtkFileDialog *dialog, GtkWindow *parent);
 
 /* Show a modal message dialog and wait for it to be dismissed. */
 void shell_message_dialog(GtkWindow *parent,

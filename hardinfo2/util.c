@@ -207,40 +207,59 @@ void nonblock_sleep(guint msec)
     shell_nonblock_sleep(msec);
 }
 
-void file_chooser_add_filters(GtkWidget * chooser, FileTypes * filters)
+/* GtkFileChooserDialog is deprecated in GTK4; the report dialog uses
+ * GtkFileDialog instead, which takes a GListModel of GtkFileFilter and does not
+ * report the filter the user picked.  The extension is therefore derived from
+ * the name that was actually chosen, falling back to the first type. */
+GListStore *file_types_build_filters(FileTypes *filters)
 {
-    GtkFileFilter *filter;
+    GListStore *store = g_list_store_new(GTK_TYPE_FILE_FILTER);
     gint i;
 
     for (i = 0; filters[i].name; i++) {
-	filter = gtk_file_filter_new();
-	gtk_file_filter_add_mime_type(filter, filters[i].mime_type);
+        GtkFileFilter *filter = gtk_file_filter_new();
+
 	gtk_file_filter_set_name(filter, filters[i].name);
-	gtk_file_chooser_add_filter(GTK_FILE_CHOOSER(chooser), filter);
+        gtk_file_filter_add_mime_type(filter, filters[i].mime_type);
+        gtk_file_filter_add_pattern(filter, (gchar *)filters[i].extension);
+        g_list_store_append(store, filter);
+        g_object_unref(filter);
     }
+
+    return store;
 }
 
-gchar *file_chooser_get_extension(GtkWidget * chooser, FileTypes * filters)
+const gchar *file_types_extension_for_name(FileTypes *filters, const gchar *name)
 {
-    GtkFileFilter *filter;
-    const gchar *filter_name;
     gint i;
 
-    filter = gtk_file_chooser_get_filter(GTK_FILE_CHOOSER(chooser));
-    filter_name = filter ? gtk_file_filter_get_name(filter) : NULL;
-    if (!filter_name)
+    if (!name)
         return NULL;
 
     for (i = 0; filters[i].name; i++) {
-	if (g_str_equal(filter_name, filters[i].name)) {
+        if (g_str_equal(filters[i].name, name))
 	    return filters[i].extension;
-	}
     }
 
     return NULL;
 }
 
-gpointer file_types_get_data_by_name(FileTypes * filters, gchar * filename)
+const gchar *file_types_extension_for_filename(FileTypes *filters, const gchar *filename)
+{
+    gint i;
+
+    if (!filename)
+        return NULL;
+
+    for (i = 0; filters[i].name; i++) {
+        if (g_str_has_suffix(filename, filters[i].extension))
+            return filters[i].extension;
+    }
+
+    return NULL;
+}
+
+gpointer file_types_get_data_by_name(FileTypes *filters, gchar * filename)
 {
     gint i;
 
@@ -253,24 +272,18 @@ gpointer file_types_get_data_by_name(FileTypes * filters, gchar * filename)
     return NULL;
 }
 
-gchar *file_chooser_build_filename(GtkWidget * chooser, gchar * extension)
+gchar *file_chooser_build_filename(const gchar * filename, const gchar * extension)
 {
-    GFile *file = gtk_file_chooser_get_file(GTK_FILE_CHOOSER(chooser));
-    gchar *filename = file ? g_file_get_path(file) : NULL;
     gchar *retval;
-
-    if (file)
-	g_object_unref(file);
 
     if (!filename)
 	return NULL;
 
     if (!extension || g_str_has_suffix(filename, extension)) {
-	return filename;
+        return g_strdup(filename);
     }
 
     retval = g_strconcat(filename, extension, NULL);
-    g_free(filename);
 
     return retval;
 }

@@ -850,26 +850,44 @@ void report_module_list_free(GSList * modules)
 
 static gchar *report_get_filename(void)
 {
-    GtkWidget *dialog;
+    GtkFileDialog *dialog;
+    GListStore *filters;
+    GtkFileFilter *default_filter;
+    GFile *file;
     gchar *filename = NULL;
+    gchar *chosen;
+    const gchar *ext;
 
-    dialog = gtk_file_chooser_dialog_new(_("Save File"),
-					 NULL,
-					 GTK_FILE_CHOOSER_ACTION_SAVE,
-					 _("_Cancel"),
-					 GTK_RESPONSE_CANCEL,
-					 _("_Save"),
-					 GTK_RESPONSE_ACCEPT, NULL);
+    dialog = gtk_file_dialog_new();
+    gtk_file_dialog_set_title(dialog, _("Save File"));
+    gtk_file_dialog_set_modal(dialog, TRUE);
+    gtk_file_dialog_set_initial_name(dialog, "hardinfo2_report");
 
-    gtk_file_chooser_set_current_name(GTK_FILE_CHOOSER(dialog),
-				      "hardinfo2_report");
+    filters = file_types_build_filters(file_types);
+    gtk_file_dialog_set_filters(dialog, G_LIST_MODEL(filters));
+    default_filter = GTK_FILE_FILTER(g_list_model_get_item(G_LIST_MODEL(filters), 0));
+    gtk_file_dialog_set_default_filter(dialog, default_filter);
 
-    file_chooser_add_filters(dialog, file_types);
+    file = shell_file_dialog_run_save(dialog, GTK_WINDOW(shell_get_main_shell()->window));
+    g_clear_object(&default_filter);
+    g_object_unref(filters);
+    g_object_unref(dialog);
 
-    if (shell_run_dialog(dialog) == GTK_RESPONSE_ACCEPT) {
-	gchar *ext = file_chooser_get_extension(dialog, file_types);
-	filename = file_chooser_build_filename(dialog, ext);
-    }
+    if (!file)
+        return NULL;
+
+    chosen = g_file_get_path(file);
+    g_object_unref(file);
+
+    /* GtkFileDialog does not say which filter was active, so trust the name the
+     * user typed and fall back to the default type. */
+    ext = file_types_extension_for_filename(file_types, chosen);
+    if (!ext)
+        ext = file_types[0].extension;
+
+    filename = file_chooser_build_filename(chosen, ext);
+    g_free(chosen);
+
     return filename;
 }
 
@@ -1263,20 +1281,12 @@ static ReportDialog
 
     rd = g_new0(ReportDialog, 1);
 
-    dialog = gtk_dialog_new();
-    gtk_window_set_title(GTK_WINDOW(dialog), _("Generate Report"));
+    dialog = shell_dialog_new(parent ? GTK_WINDOW(parent) : NULL, _("Generate Report"));
     gtk_window_set_icon_name(GTK_WINDOW(dialog), "hardinfo2");
     gtk_window_set_default_size(GTK_WINDOW(dialog), 420, 260);
-    if (parent)
-        gtk_window_set_transient_for(GTK_WINDOW(dialog), GTK_WINDOW(parent));
-    gtk_window_set_modal(GTK_WINDOW(dialog), TRUE);
 
-    content_area = gtk_dialog_get_content_area(GTK_DIALOG(dialog));
+    content_area = shell_dialog_get_content_area(dialog);
     gtk_box_set_spacing(GTK_BOX(content_area), 5);
-    gtk_widget_set_margin_start(content_area, 4);
-    gtk_widget_set_margin_end(content_area, 4);
-    gtk_widget_set_margin_top(content_area, 4);
-    gtk_widget_set_margin_bottom(content_area, 4);
 
     hbox = gtk_box_new(GTK_ORIENTATION_HORIZONTAL, 5);
     gtk_box_append(GTK_BOX(content_area), hbox);
@@ -1337,13 +1347,11 @@ static ReportDialog
 		     rd);
 
     button8 = gtk_button_new_with_mnemonic(_("_Cancel"));
-    gtk_dialog_add_action_widget(GTK_DIALOG(dialog), button8,
-				 GTK_RESPONSE_CANCEL);
+    shell_dialog_add_action_widget(dialog, button8, GTK_RESPONSE_CANCEL);
 
     button7 = gtk_button_new_with_mnemonic(_("_Generate"));
-    gtk_dialog_add_action_widget(GTK_DIALOG(dialog), button7,
-				 GTK_RESPONSE_ACCEPT);
-    gtk_dialog_set_default_response(GTK_DIALOG(dialog), GTK_RESPONSE_ACCEPT);
+    shell_dialog_add_action_widget(dialog, button7, GTK_RESPONSE_ACCEPT);
+    shell_dialog_set_default_response(dialog, GTK_RESPONSE_ACCEPT);
 
     rd->dialog = dialog;
     rd->btn_cancel = button8;
