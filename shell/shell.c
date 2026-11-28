@@ -37,6 +37,8 @@
 #include "hardinfo.h"
 
 #include "shell.h"
+#include "shellapp.h"
+#include "shellrows.h"
 #include "syncmanager.h"
 #include "iconcache.h"
 #include "menu.h"
@@ -72,10 +74,7 @@ static gboolean reload_section(gpointer data);
 static gboolean rescan_section(gpointer data);
 static gboolean update_field(gpointer data);
 static gboolean is_search_supported_for_current_view(void);
-static void update_search_widgets_state(void);
-#if GTK_CHECK_VERSION(3,0,0)
-static GSettings *settings=NULL;
-#endif
+void update_search_widgets_state(void);
 /*
  * Globals ********************************************************************
  */
@@ -347,100 +346,76 @@ static gboolean search_tree_view(GtkWidget *tree_view, const gchar *search_text,
     return found;
 }
 
-static gboolean reset_search_background(gpointer data) {
-#if GTK_CHECK_VERSION(3, 0, 0)
-    gtk_widget_override_background_color(GTK_WIDGET(data), GTK_STATE_FLAG_NORMAL, NULL);
-#else
-    gtk_widget_modify_base(GTK_WIDGET(data), GTK_STATE_NORMAL, NULL);
-#endif
-    return FALSE; // Run only once
+static gboolean reset_search_background(gpointer data)
+{
+    GtkWidget *entry = GTK_WIDGET(data);
+
+    gtk_widget_remove_css_class(entry, "search-miss");
+    gtk_widget_remove_css_class(entry, "search-hit");
+
+    return FALSE; /* run only once */
 }
 
+static void search_entry_flash(const gchar * css_class)
+{
+    gtk_widget_add_css_class(shell->search_entry, css_class);
+    g_timeout_add(1000, reset_search_background, shell->search_entry);
+}
 
-static void on_search_clicked(GtkWidget *widget, gpointer data) {
-    if (!shell->search_entry) return;
-
-    const gchar *search_text = gtk_entry_get_text(GTK_ENTRY(shell->search_entry));
-    Shell *shell_ptr = shell_get_main_shell();
-
-    if (shell_ptr) {
-        if (shell_ptr->view_type == SHELL_VIEW_DETAIL) {
-#if GTK_CHECK_VERSION(3, 0, 0)
-            GdkRGBA rgba = {1.0, 0.0, 0.0, 0.3};
-            gtk_widget_override_background_color(shell->search_entry, GTK_STATE_FLAG_NORMAL, &rgba);
-#else
-            GdkColor color = {0, 0xFFFF, 0xAAAA, 0xAAAA};
-            gtk_widget_modify_base(shell->search_entry, GTK_STATE_NORMAL, &color);
-#endif
-            g_timeout_add(1000, reset_search_background, shell->search_entry);
-            gtk_editable_select_region(GTK_EDITABLE(shell->search_entry), 0, 0);
-            return;
-        }
-    }
-
+void on_search_clicked(GtkWidget *widget, gpointer data)
+{
+    const gchar *search_text;
     gboolean find_next = FALSE;
+    gboolean found = FALSE;
 
-    if (current_search_text && search_text &&
-        strcmp(current_search_text, search_text) == 0) {
-        find_next = TRUE;
+    if (!shell || !shell->search_entry)
+	return;
+
+    search_text = gtk_editable_get_text(GTK_EDITABLE(shell->search_entry));
+
+    if (shell->view_type == SHELL_VIEW_DETAIL) {
+	search_entry_flash("search-miss");
+	gtk_editable_select_region(GTK_EDITABLE(shell->search_entry), 0, 0);
+	return;
+    }
+
+    if (g_strcmp0(current_search_text, search_text) == 0) {
+	find_next = TRUE;
     } else {
-        if (current_search_text)
-            g_free(current_search_text);
+	g_clear_pointer(&current_search_text, g_free);
 
-        current_search_text = g_strdup(search_text);
+	if (last_search_path) {
+	    gtk_tree_path_free(last_search_path);
+	    last_search_path = NULL;
+	}
 
-        if (last_search_path) {
-            gtk_tree_path_free(last_search_path);
-            last_search_path = NULL;
-        }
-
-        search_wrapped = FALSE;
+	search_wrapped = FALSE;
+	current_search_text = g_strdup(search_text);
     }
 
-    if (shell_ptr && search_text && strlen(search_text) > 0) {
-        gboolean found = FALSE;
+    if (search_text && *search_text && shell->info_tree && shell->info_tree->view)
+	found = search_tree_view(shell->info_tree->view, search_text, find_next);
 
-        if (shell_ptr->info_tree && shell_ptr->info_tree->view) {
-            found = search_tree_view(shell_ptr->info_tree->view, search_text, find_next);
-        }
+    search_entry_flash(found ? "search-hit" : "search-miss");
 
-        if (!found) {
-#if GTK_CHECK_VERSION(3, 0, 0)
-            GdkRGBA rgba = {1.0, 0.0, 0.0, 0.15};
-            gtk_widget_override_background_color(shell->search_entry, GTK_STATE_FLAG_NORMAL, &rgba);
-#else
-            GdkColor color = {0, 0xFFFF, 0xCCCC, 0xCCCC};
-            gtk_widget_modify_base(shell->search_entry, GTK_STATE_NORMAL, &color);
-#endif
-            g_timeout_add(1000, reset_search_background, shell->search_entry);
-        } else {
-#if GTK_CHECK_VERSION(3, 0, 0)
-            GdkRGBA rgba = {0.0, 1.0, 0.0, 0.1};
-            gtk_widget_override_background_color(shell->search_entry, GTK_STATE_FLAG_NORMAL, &rgba);
-#else
-            GdkColor color = {0, 0xAAAA, 0xFFFF, 0xAAAA};
-            gtk_widget_modify_base(shell->search_entry, GTK_STATE_NORMAL, &color);
-#endif
-            g_timeout_add(1000, reset_search_background, shell->search_entry);
-        }
-
-        gtk_editable_select_region(GTK_EDITABLE(shell->search_entry), 0, 0);
-    }
+    gtk_editable_select_region(GTK_EDITABLE(shell->search_entry), 0, 0);
 }
 
-static void update_search_widgets_state(void) {
-    if (!shell->search_entry || !shell->search_button) return;
-
+void update_search_widgets_state(void)
+{
     gboolean supported = is_search_supported_for_current_view();
 
-    gtk_widget_set_sensitive(shell->search_entry, supported);
-    gtk_widget_set_sensitive(shell->search_button, supported);
+    if (!shell || !shell->search_entry)
+	return;
 
-    if (supported) {
-        gtk_widget_set_tooltip_text(shell->search_entry, _("Enter text to search, double-click to select all"));
-    } else {
-        gtk_widget_set_tooltip_text(shell->search_entry, _("Search not available"));
-    }
+    gtk_widget_set_sensitive(shell->search_entry, supported);
+    shell_action_set_enabled(HI_ACT_SEARCH, supported);
+
+    if (supported)
+	gtk_widget_set_tooltip_text(shell->search_entry,
+				    _("Enter text to search, double-click to select all"));
+    else
+	gtk_widget_set_tooltip_text(shell->search_entry, _("Search not available"));
 }
 
 static gboolean is_search_supported_for_current_view(void) {
@@ -456,17 +431,6 @@ static gboolean is_search_supported_for_current_view(void) {
             || shell->view_type == SHELL_VIEW_LOAD_GRAPH);
 }
 
-
-static gboolean on_search_key_press(GtkWidget *widget, GdkEventKey *event, gpointer data) {
-    if ((event->keyval == 'f' || event->keyval == 'F') && (event->state & GDK_CONTROL_MASK)) {
-        if (shell->search_entry) {
-            gtk_widget_grab_focus(shell->search_entry);
-            return TRUE;
-        }
-    }
-
-    return FALSE;
-}
 
 static gint info_tree_date_compare(GtkTreeModel *model, GtkTreeIter *a,
                                    GtkTreeIter *b, gpointer user_data)
@@ -496,31 +460,16 @@ Shell *shell_get_main_shell(void)
     return shell;
 }
 
-void shell_ui_manager_set_visible(const gchar * path, gboolean setting)
+void shell_set_update_button(GtkWidget * button)
 {
-    GtkWidget *widget = NULL;
-
-    if (!params.gui_running)
-	return;
-
-    /* Direct widget references for common paths */
-    if (g_strcmp0(path, "/MainMenuBarAction") == 0) {
-        widget = shell->toolbar_widget;
-    }
-
-    if (!widget)
-	return;
-
-    if (setting)
-	gtk_widget_show(widget);
-    else
-	gtk_widget_hide(widget);
+    if (shell)
+	shell->update_button = button;
 }
 
 void shell_clear_tree_models(Shell *shell)
 {
     if(shell){
-        if(shell->tree && shell->tree->model) gtk_tree_store_clear(GTK_TREE_STORE(shell->tree->model));
+        if(shell->tree && shell->tree->items) g_list_store_remove_all(shell->tree->items);
         if(shell->info_tree && shell->info_tree->model) gtk_tree_store_clear(GTK_TREE_STORE(shell->info_tree->model));
     }
 }
@@ -530,114 +479,63 @@ void shell_clear_timeouts(Shell *shell)
     h_hash_table_remove_all(update_tbl);
 }
 
-void shell_action_set_property(const gchar * action_name,
-			       const gchar * property, gboolean setting)
+static GAction *lookup_action(const gchar * action_name)
 {
-    GtkWidget *widget;
+    if (!params.gui_running || !shell || !GTK_IS_WINDOW(shell->window))
+	return NULL;
 
-    if (!params.gui_running || !shell)
-	return;
-
-    widget = g_hash_table_lookup(shell->action_widget_map, action_name);
-    if (widget) {
-	GValue value = { 0 };
-
-	g_value_init(&value, G_TYPE_BOOLEAN);
-	g_value_set_boolean(&value, setting);
-
-	g_object_set_property(G_OBJECT(widget), property, &value);
-
-	g_value_unset(&value);
-    }
-}
-
-void shell_action_set_label(const gchar * action_name, gchar * label)
-{
-    GtkWidget *widget;
-
-    if (!params.gui_running || !shell) return;
-
-    widget = g_hash_table_lookup(shell->action_widget_map, action_name);
-    if (widget && GTK_IS_MENU_ITEM(widget)) {
-        g_object_set(G_OBJECT(widget), "label", label, NULL);
-    }
+    return g_action_map_lookup_action(G_ACTION_MAP(shell->window), action_name);
 }
 
 void shell_action_set_enabled(const gchar * action_name, gboolean setting)
 {
-    GtkWidget *widget;
+    GAction *action = lookup_action(action_name);
 
-    if (!params.gui_running || !shell)
-	return;
-
-    widget = g_hash_table_lookup(shell->action_widget_map, action_name);
-    if (widget) {
-	gtk_widget_set_sensitive(widget, setting);
-    }
+    if (action)
+	g_simple_action_set_enabled(G_SIMPLE_ACTION(action), setting);
 }
 
 gboolean shell_action_get_enabled(const gchar * action_name)
 {
-    GtkWidget *widget;
+    GAction *action = lookup_action(action_name);
 
-    if (!params.gui_running || !shell)
-	return FALSE;
-
-    widget = g_hash_table_lookup(shell->action_widget_map, action_name);
-    if (widget) {
-        return gtk_widget_is_sensitive(widget);
-    }
-
-    return FALSE;
+    return action ? g_action_get_enabled(action) : FALSE;
 }
 
 void shell_set_side_pane_visible(gboolean setting)
 {
-    if (!params.gui_running || !shell->tree)
+    if (!params.gui_running || !shell || !shell->tree)
 	return;
 
-    if (setting)
-	gtk_widget_show(shell->tree->scroll);
-    else
-	gtk_widget_hide(shell->tree->scroll);
+    gtk_widget_set_visible(shell->tree->scroll, setting);
 }
 
 gboolean shell_action_get_active(const gchar * action_name)
 {
-    GtkWidget *widget;
+    GAction *action = lookup_action(action_name);
+    GVariant *state;
+    gboolean value = FALSE;
 
-    if (!params.gui_running || !shell) return FALSE;
+    if (!action)
+	return FALSE;
 
-    widget = g_hash_table_lookup(shell->action_widget_map, action_name);
-    if (widget && GTK_IS_CHECK_MENU_ITEM(widget)) {
-	return gtk_check_menu_item_get_active(GTK_CHECK_MENU_ITEM(widget));
-    }
+    state = g_action_get_state(action);
+    if (state && g_variant_is_of_type(state, G_VARIANT_TYPE_BOOLEAN))
+	value = g_variant_get_boolean(state);
 
-    /* Also check for radio menu items */
-    if (widget && GTK_IS_RADIO_MENU_ITEM(widget)) {
-        return gtk_check_menu_item_get_active (GTK_CHECK_MENU_ITEM (widget));
-        //return gtk_toggle_button_get_active(GTK_TOGGLE_BUTTON(widget));
-    }
+    if (state)
+	g_variant_unref(state);
 
-    return FALSE;
+    return value;
 }
 
 void shell_action_set_active(const gchar * action_name, gboolean setting)
 {
-    GtkWidget *widget;
+    GAction *action = lookup_action(action_name);
 
-    if (!params.gui_running || !shell) return;
-
-    widget = g_hash_table_lookup(shell->action_widget_map, action_name);
-    if (widget && GTK_IS_CHECK_MENU_ITEM(widget)) {
-        gtk_check_menu_item_set_active(GTK_CHECK_MENU_ITEM(widget), setting);
-    }
-
-    /* Also handle radio menu items */
-    if (widget && GTK_IS_RADIO_MENU_ITEM(widget)) {
-        gtk_check_menu_item_set_active (GTK_CHECK_MENU_ITEM (widget), setting);
-        //gtk_toggle_button_set_active(GTK_TOGGLE_BUTTON(widget), setting);
-    }
+    if (action && G_IS_SIMPLE_ACTION(action))
+	g_simple_action_set_state(G_SIMPLE_ACTION(action),
+				  g_variant_new_boolean(setting));
 }
 
 void shell_status_pulse(void)
@@ -645,7 +543,7 @@ void shell_status_pulse(void)
     if (params.gui_running) {
 	if(shell && shell->selected_module && strcmp(shell->selected_module->name,_("Benchmark")))
 	    if(gtk_widget_get_visible(shell->progress)) gtk_progress_bar_pulse(GTK_PROGRESS_BAR(shell->progress));
-	int ii=5;while(ii-- && gtk_events_pending() && !gtk_main_iteration_do(FALSE)) {;}
+	int ii=5; shell_process_events(ii);
 
     } else if (!params.quiet) {
 	static gint counter = 0;
@@ -679,18 +577,19 @@ void shell_view_set_enabled(gboolean setting)
 	return;
     if (setting) {
 	shell->_pulses = 0;
-	widget_set_cursor(GTK_WIDGET(shell->window), GDK_LEFT_PTR);
+	widget_set_cursor(GTK_WIDGET(shell->window), "default");
     } else {
-	widget_set_cursor(GTK_WIDGET(shell->window), GDK_WATCH);
+	widget_set_cursor(GTK_WIDGET(shell->window), "progress");
     }
 
     gtk_widget_set_sensitive(shell->hbox, setting);
-    shell_action_set_enabled("ViewMenuAction", setting);
-    shell_action_set_enabled("RefreshAction", setting);
-    //shell_action_set_enabled("CopyAction", setting);
-    shell_action_set_enabled("ReportAction", setting);
-    shell_action_set_enabled("SyncManagerAction", setting);
-    int ii=5;while(ii-- && gtk_events_pending() && !gtk_main_iteration_do(FALSE)) {;}
+    shell_action_set_enabled(HI_ACT_REFRESH, setting);
+    shell_action_set_enabled(HI_ACT_COPY, setting);
+    shell_action_set_enabled(HI_ACT_REPORT, setting);
+    shell_action_set_enabled(HI_ACT_SYNC, setting);
+    shell_action_set_enabled(HI_ACT_SIDE_PANE, setting);
+    shell_action_set_enabled(HI_ACT_SEARCH, setting);
+    shell_process_events(5);
     updating=!setting;
     if(!updating && closing) cb_quit();
 }
@@ -702,9 +601,9 @@ void shell_status_set_enabled(gboolean setting)
 
     shell_view_set_enabled(!setting);
     if (setting)
-        gtk_widget_show(shell->progress);
+        gtk_widget_set_visible(shell->progress, TRUE);
     else {
-        gtk_widget_hide(shell->progress);
+        gtk_widget_set_visible(shell->progress, FALSE);
 	shell_status_update(_("Done."));
     }
 }
@@ -714,9 +613,9 @@ void shell_do_reload(gboolean reload)
     if (!params.gui_running || !shell->selected)
 	return;
 
-    shell_action_set_enabled("RefreshAction", FALSE);
-    //shell_action_set_enabled("CopyAction", FALSE);
-    shell_action_set_enabled("ReportAction", FALSE);
+    shell_action_set_enabled(HI_ACT_REFRESH, FALSE);
+    shell_action_set_enabled(HI_ACT_COPY, FALSE);
+    shell_action_set_enabled(HI_ACT_REPORT, FALSE);
 
     shell_status_set_enabled(TRUE);
 
@@ -730,9 +629,9 @@ void shell_do_reload(gboolean reload)
 
     params.aborting_benchmarks=0;
 
-    shell_action_set_enabled("RefreshAction", TRUE);
-    //shell_action_set_enabled("CopyAction", TRUE);
-    shell_action_set_enabled("ReportAction", TRUE);
+    shell_action_set_enabled(HI_ACT_REFRESH, TRUE);
+    shell_action_set_enabled(HI_ACT_COPY, TRUE);
+    shell_action_set_enabled(HI_ACT_REPORT, TRUE);
 }
 
 void shell_status_update(const gchar * message)
@@ -744,198 +643,135 @@ void shell_status_update(const gchar * message)
     }
 }
 
-gboolean destroy_event (GtkWidget* self, GdkEvent* event, gpointer user_data) {
-    if(!updating){
+/*
+ * "close-request" replaces the GTK3 "delete-event" signal.  While an update is
+ * running the window is not destroyed; shell_view_set_enabled() finishes the
+ * job when the update ends.
+ */
+static gboolean close_request_event(GtkWindow *window, gpointer user_data)
+{
+    (void)window; (void)user_data;
+
+    if (!updating)
         return FALSE;
-    } else {
-        closing=TRUE;
-        return TRUE;
-    }
+
+    closing = TRUE;
+
+    return TRUE;
 }
-static void destroy_me(void){
+
+static void destroy_widget_cb(GtkWidget *widget, gpointer user_data)
+{
+    (void)widget; (void)user_data;
+
     cb_quit();
 }
 
-#if GTK_CHECK_VERSION(3, 0, 0)
-int update=0;
-int newgnome=0;
-gchar *ng_theme=NULL,*og_theme=NULL,*ogi_theme=NULL;
-static gboolean stylechange_in_progress = FALSE;
-static void stylechange2_me(void)
+/*
+ * Color scheme tracking.
+ *
+ * GTK4 publishes the effective color scheme through GtkSettings, which
+ * replaces the GTK3 heuristics that sniffed org.gnome.desktop.interface
+ * GSettings and the theme_text_color luminance.  The
+ * gtk-interface-color-scheme property is Since: 4.20, so it is read as a
+ * plain integer to keep the 4.10 floor working; the values match
+ * GtkInterfaceColorScheme.
+ */
+#define HI_COLOR_SCHEME_UNSUPPORTED 0
+#define HI_COLOR_SCHEME_DEFAULT     1
+#define HI_COLOR_SCHEME_DARK        2
+#define HI_COLOR_SCHEME_LIGHT       3
+
+static gboolean color_scheme_is_dark(void)
 {
-  if(update>=1){
-    GtkStyleContext *sctx=gtk_widget_get_style_context(GTK_WIDGET(shell->window));
-    GdkRGBA color;
-    gtk_style_context_lookup_color(sctx, "theme_text_color", &color);
-    gint darkmode=0;
-    if((color.red+color.green+color.blue)>=1.5) darkmode=1;
-    //
-    if((update==2) && params.darkmode && (!darkmode) ) {
-        if(newgnome){
-            GtkSettings *set;
-	    set=gtk_settings_get_default();
-	    g_object_set(set,"gtk-theme-name","HighContrastInverse", NULL);
-	    //update theme
-	    cb_disable_theme();
-	    gtk_style_context_lookup_color(sctx, "theme_text_color", &color);
-	    darkmode=0;
-	    if((color.red+color.green+color.blue)>=1.5) darkmode=1;
-	}
-    }
-    if((update==2) && !params.darkmode && darkmode){
-        if(newgnome){
-            GtkSettings *set;
-	    set=gtk_settings_get_default();
-	    g_object_set(set,"gtk-theme-name","Adwaita", NULL);
-	    //update theme
-	    cb_disable_theme();
-	    gtk_style_context_lookup_color(sctx, "theme_text_color", &color);
-	    darkmode=0;
-	    if((color.red+color.green+color.blue)>=1.5) darkmode=1;
-	}
-    }
-    //Wrong dark/light fixing
-    if((darkmode!=params.darkmode) && (update==1)){
-        params.darkmode=darkmode;
-        //update theme
-        cb_disable_theme();
-    }
+    gint scheme = HI_COLOR_SCHEME_DEFAULT;
+    gboolean prefer_dark = FALSE;
+
+    g_object_get(gtk_settings_get_default(),
+                 "gtk-interface-color-scheme", &scheme,
+                 "gtk-application-prefer-dark-theme", &prefer_dark,
+                 NULL);
+
+    if (scheme == HI_COLOR_SCHEME_DARK)
+        return TRUE;
+    if (scheme == HI_COLOR_SCHEME_LIGHT)
+        return FALSE;
+
+    return prefer_dark;
+}
+
+static void color_scheme_apply(void)
+{
+    params.darkmode = color_scheme_is_dark() ? 1 : 0;
+
     if (shell && shell->loadgraph)
         live_graph_set_theme(LIVE_GRAPH(shell->loadgraph),
                              params.darkmode ? LIVE_GRAPH_THEME_DARK
                                              : LIVE_GRAPH_THEME_LIGHT);
-  }
-  if(update) update--;
 }
 
-//gsettings
-static void stylechange_signal(void)
+static void color_scheme_changed(GObject *object, GParamSpec *pspec, gpointer data)
 {
-    if (stylechange_in_progress) return;
-    stylechange_in_progress = TRUE;
-    int newDark=-1;
-    //new gnome using only normal/dark mode
-    if(settings){
-        //FIXME get dynamic scaling info
-        //scale=g_settings_get_string(settings, "text-scaling-factor");
-	//if(scale) sscanf(scale,"%f",&params.scale);
+    (void)object; (void)pspec; (void)data;
 
-        if(newgnome){
-            gchar *theme = g_settings_get_string(settings, "color-scheme");
-	    if(ng_theme && theme && strcmp(ng_theme, theme)){
-	        if(ng_theme) g_free(ng_theme);
-	        ng_theme=theme;
-                if(strstr(theme,"Dark")||strstr(theme,"dark")) newDark=1;
-                if(strstr(theme,"Light")||strstr(theme,"light")||strstr(theme,"default")) newDark=0;
-	    } else g_free(theme);
-	}
-	//older gnome using themes with dark in theme-name
-	if(newDark==-1){
-	    gchar *theme = g_settings_get_string(settings, "gtk-theme");
-	    if(og_theme && theme && strcmp(og_theme, theme)){
-	        newDark=0;
-		if(og_theme) g_free(og_theme);
-		og_theme=theme;
-		if(strstr(theme,"Dark")||strstr(theme,"dark")) {newDark=1;}
-	    } else g_free(theme);
-        }
-	//older gnome using themes with dark in theme-name
-	if(newDark==-1){
-	    gchar *theme = g_settings_get_string(settings, "icon-theme");
-	    if(ogi_theme && theme && strcmp(ogi_theme, theme)){
-	        newDark=0;
-		if(ogi_theme) g_free(ogi_theme);
-		ogi_theme=theme;
-		if(strstr(theme,"Dark")||strstr(theme,"dark")) {newDark=1;}
-	    } else g_free(theme);
-        }
-    }
-    if(newDark==1){
-        if(params.darkmode!=1) {
-	    params.darkmode=1;
-            update=2;
-        }
-    }else if(newDark==0) {
-        if(params.darkmode!=0) {
-	    params.darkmode=0;
-            update=2;
-        }
-    }
-    if(newDark!=-1){
-        shell_do_reload(false);
-        stylechange2_me();
-    }
-    stylechange_in_progress = FALSE;
-}
+    if (color_scheme_is_dark() == (params.darkmode != 0))
+        return;
 
-//GTK-signal
-static void stylechange_updated(void)
-{
-    if (stylechange_in_progress) return;
-    if(!update) update=1;
-    stylechange2_me();
+    color_scheme_apply();
+
+    /* Redraw the parts of the UI that picked colors from the old scheme. */
+    if (params.gui_running && shell && shell->selected)
+        shell_do_reload(FALSE);
 }
-#endif
 
 static void close_note(GtkWidget * widget, gpointer user_data)
 {
-    gtk_widget_hide(shell->note->event_box);
+    (void)widget; (void)user_data;
+
+    gtk_widget_set_visible(shell->note->box, FALSE);
 }
 
+/*
+ * The "note" strip shown above the information list.  GTK3 drew it with
+ * gtk_widget_override_color()/gtk_widget_modify_bg(); GTK4 does the same with a
+ * CSS class, so the strip follows the system theme.  See app_css below.
+ */
 static ShellNote *note_new(void)
 {
     ShellNote *note;
     GtkWidget *hbox, *icon, *button;
-    GtkWidget *border_box;
-    GdkColor info_default_border_color     = { 0, 0x0000, 0xad00, 0x9d00 };
 
     note = g_new0(ShellNote, 1);
     note->label = gtk_label_new("");
-    note->event_box = gtk_event_box_new();
+    note->box = gtk_box_new(GTK_ORIENTATION_HORIZONTAL, 0);
+
+    gtk_widget_add_css_class(note->box, "hardinfo-note");
+
     button = gtk_button_new();
-
-    border_box = gtk_event_box_new();
-    gtk_container_set_border_width(GTK_CONTAINER(border_box), 1);
-    gtk_container_add(GTK_CONTAINER(note->event_box), border_box);
-    gtk_widget_show(border_box);
-
-#if GTK_CHECK_VERSION(3, 0, 0)
-    GdkRGBA info_default_text_color       = { .red = 1, .green = 1, .blue = 1, .alpha = 1.0 };
-    gtk_widget_override_color(note->label, GTK_STATE_FLAG_NORMAL, &info_default_text_color);
-#else
-    GdkColor info_default_text_color       = { 0, 0xffff, 0xffff, 0xffff };
-    gtk_widget_modify_fg(note->label, GTK_STATE_NORMAL, &info_default_text_color);
-#endif
-    if(params.darkmode){
-        GdkColor info_default_fill_color = { 0, 0x4000*1.1, 0x6000*1.1, 0xff00 };
-	gtk_widget_modify_bg(border_box, GTK_STATE_NORMAL, &info_default_fill_color);
-    } else {
-        GdkColor info_default_fill_color = { 0, 0x4000*0.9, 0x6000*0.9, 0xff00 };
-	gtk_widget_modify_bg(border_box, GTK_STATE_NORMAL, &info_default_fill_color);
-    }
-    gtk_widget_modify_bg(note->event_box, GTK_STATE_NORMAL, &info_default_border_color);
-
+    gtk_widget_add_css_class(button, "flat");
     icon = icon_cache_get_image_at_size("close.svg", 16, 16);
-    gtk_widget_show(icon);
-    gtk_container_add(GTK_CONTAINER(button), icon);
-    gtk_button_set_relief(GTK_BUTTON(button), GTK_RELIEF_NONE);
-    g_signal_connect(G_OBJECT(button), "clicked", (GCallback) close_note,
-		     NULL);
+    gtk_button_set_child(GTK_BUTTON(button), icon);
+    gtk_widget_set_valign(button, GTK_ALIGN_CENTER);
+    gtk_widget_set_tooltip_text(button, _("Dismiss"));
+    g_signal_connect(button, "clicked", G_CALLBACK(close_note), NULL);
 
-#if GTK_CHECK_VERSION(3, 0, 0)
-    hbox = gtk_box_new(GTK_ORIENTATION_HORIZONTAL, 3);
-#else
-    hbox = gtk_hbox_new(FALSE, 3);
-#endif
+    hbox = gtk_box_new(GTK_ORIENTATION_HORIZONTAL, 6);
+    gtk_widget_set_margin_start(hbox, 6);
+    gtk_widget_set_margin_end(hbox, 2);
+    gtk_widget_set_margin_top(hbox, 2);
+    gtk_widget_set_margin_bottom(hbox, 2);
+
     icon = icon_cache_get_image("dialog-information.svg");
+    gtk_widget_set_valign(icon, GTK_ALIGN_CENTER);
 
-    gtk_box_pack_start(GTK_BOX(hbox), icon, FALSE, FALSE, 4);
-    gtk_box_pack_start(GTK_BOX(hbox), note->label, FALSE, FALSE, 0);
-    gtk_box_pack_end(GTK_BOX(hbox), button, FALSE, FALSE, 0);
+    gtk_box_append(GTK_BOX(hbox), icon);
+    gtk_label_set_wrap(GTK_LABEL(note->label), TRUE);
+    gtk_label_set_xalign(GTK_LABEL(note->label), 0.0f);
+    gtk_widget_set_hexpand(note->label, TRUE);
+    gtk_box_append(GTK_BOX(hbox), note->label);
+    gtk_box_append(GTK_BOX(hbox), button);
 
-    gtk_container_set_border_width(GTK_CONTAINER(hbox), 2);
-    gtk_container_add(GTK_CONTAINER(border_box), hbox);
-    gtk_widget_show_all(hbox);
+    gtk_box_append(GTK_BOX(note->box), hbox);
 
     return note;
 }
@@ -954,149 +790,114 @@ void shell_set_title(Shell *shell, gchar *subtitle)
     }
 }
 
+/*
+ * The application stylesheet.  Kept deliberately tiny: everything else comes
+ * from the system theme.  APP priority means the user's own ~/.config/gtk-4.0
+ * still wins over us.
+ */
+static const char app_css[] =
+    /* The note strip used to be painted with gtk_widget_modify_bg(). */
+    ".hardinfo-note {"
+    "  background-color: alpha(@accent_bg_color, 0.18);"
+    "  border-top: 1px solid alpha(currentColor, 0.12);"
+    "}";
+
+static void load_app_css(void)
+{
+    GtkCssProvider *provider = gtk_css_provider_new();
+
+#if GTK_CHECK_VERSION(4, 12, 0)
+    gtk_css_provider_load_from_string(provider, app_css);
+#else
+    gtk_css_provider_load_from_data(provider, app_css, -1);
+#endif
+
+    gtk_style_context_add_provider_for_display(gdk_display_get_default(),
+                                               GTK_STYLE_PROVIDER(provider),
+                                               GTK_STYLE_PROVIDER_PRIORITY_APPLICATION);
+    g_object_unref(provider);
+}
+
 static void create_window(void)
 {
-    GtkWidget *vbox, *hbox;
+    GtkWidget *status_box;
 
     shell = g_new0(Shell, 1);
 
-    shell->window = gtk_window_new(GTK_WINDOW_TOPLEVEL);
-    gtk_window_set_icon(GTK_WINDOW(shell->window), icon_cache_get_pixbuf("hardinfo2.svg"));
+    shell->window = gtk_application_window_new(hardinfo_app_get());
+    gtk_window_set_icon_name(GTK_WINDOW(shell->window), "hardinfo2");
     shell_set_title(shell, NULL);
-    gtk_window_set_default_size(GTK_WINDOW(shell->window), 1280*params.scale, 800*params.scale);
-    g_signal_connect(G_OBJECT(shell->window), "destroy", G_CALLBACK(destroy_me), NULL);
-    g_signal_connect(G_OBJECT(shell->window), "delete-event", G_CALLBACK(destroy_event), NULL);
-#if GTK_CHECK_VERSION(3, 0, 0)
-    //Get Darkmode
-    GtkStyleContext *sctx=gtk_widget_get_style_context(GTK_WIDGET(shell->window));
-    GdkRGBA color;
-    gtk_style_context_lookup_color(sctx, "theme_text_color", &color);
-    if((color.red+color.green+color.blue)>=1.5) params.darkmode=1;
-    //
-    g_signal_connect(G_OBJECT(shell->window), "style-updated", stylechange_updated, NULL);
-    GSettingsSchema *sch=g_settings_schema_source_lookup(g_settings_schema_source_get_default(),"org.gnome.desktop.interface",FALSE);
-    if(sch) {
-        settings=g_settings_new("org.gnome.desktop.interface");
-        g_settings_schema_unref(sch);
-    }
-    if(settings) g_signal_connect_after(settings,"changed",stylechange_signal,NULL);
-    const gchar *env=g_getenv("XDG_CURRENT_DESKTOP");
-    //Cinnamon has color-scheme but does not update it depending on dark/light/default
-    if(!env || !strstr(env,"innamon"))
-      if(settings) {//get settings about newgnome
-        gchar **keys=NULL;
-	int i=0;
-	if(!newgnome) keys=g_settings_list_keys(settings);
-	while(!newgnome && keys && (keys[i]!=NULL)){
-	  if(strcmp(keys[i],"color-scheme")==0) newgnome=1;
-	  i++;
-	}
-	if(keys) g_strfreev(keys);
-	//register settings at startup
-	if(newgnome) {
-	    ng_theme = g_settings_get_string(settings, "color-scheme");
-	    if(strstr(ng_theme,"Dark")||strstr(ng_theme,"dark")) {params.darkmode=1;update=2;}
-	}
-	og_theme = g_settings_get_string(settings, "gtk-theme");//normal
-	ogi_theme = g_settings_get_string(settings, "icon-theme");//alternate
-    }
-#endif
+    gtk_window_set_default_size(GTK_WINDOW(shell->window), 1280, 800);
 
-#if GTK_CHECK_VERSION(3, 0, 0)
-    vbox = gtk_box_new(GTK_ORIENTATION_VERTICAL, 0);
-#else
-    vbox = gtk_vbox_new(FALSE, 0);
-#endif
-    gtk_widget_show(vbox);
-    gtk_container_add(GTK_CONTAINER(shell->window), vbox);
-    shell->vbox = vbox;
+    g_signal_connect(shell->window, "close-request",
+                     G_CALLBACK(close_request_event), NULL);
+    g_signal_connect(shell->window, "destroy",
+                     G_CALLBACK(destroy_widget_cb), NULL);
 
-    menu_init(shell);
+    load_app_css();
 
-    g_signal_connect(G_OBJECT(shell->window), "key-press-event", G_CALLBACK(on_search_key_press), NULL);
-    g_signal_connect(G_OBJECT(shell->search_entry), "activate", G_CALLBACK(on_search_clicked), NULL);
-    g_signal_connect(G_OBJECT(shell->search_button), "clicked", G_CALLBACK(on_search_clicked), NULL);
+    /* Dark mode comes from GtkSettings; UFLinux sets color-scheme=prefer-dark. */
+    color_scheme_apply();
+    g_signal_connect(gtk_settings_get_default(),
+                     "notify::gtk-interface-color-scheme",
+                     G_CALLBACK(color_scheme_changed), NULL);
+    g_signal_connect(gtk_settings_get_default(),
+                     "notify::gtk-application-prefer-dark-theme",
+                     G_CALLBACK(color_scheme_changed), NULL);
+
+    shell->content = gtk_box_new(GTK_ORIENTATION_VERTICAL, 0);
+    gtk_window_set_child(GTK_WINDOW(shell->window), shell->content);
+
+    /* Header bar with the actions, plus the menu/search actions. */
+    shell->header_bar = menu_init(shell);
+    gtk_window_set_titlebar(GTK_WINDOW(shell->window), shell->header_bar);
+
+    gtk_box_append(GTK_BOX(shell->content), shell->search_bar);
 
     update_search_widgets_state();
 
-#if GTK_CHECK_VERSION(3, 0, 0)
-    hbox = gtk_box_new(GTK_ORIENTATION_HORIZONTAL, 5);
-#else
-    hbox = gtk_hbox_new(FALSE, 5);
-#endif
-    gtk_widget_show(hbox);
-    gtk_box_pack_end(GTK_BOX(vbox), hbox, FALSE, FALSE, 3);
+    /* Bottom status row: message on the left, progress bar on the right. */
+    status_box = gtk_box_new(GTK_ORIENTATION_HORIZONTAL, 6);
+    gtk_widget_add_css_class(status_box, "caption");
+    gtk_widget_set_margin_start(status_box, 6);
+    gtk_widget_set_margin_end(status_box, 6);
+    gtk_widget_set_margin_top(status_box, 2);
+    gtk_widget_set_margin_bottom(status_box, 2);
+
+    shell->status = gtk_label_new(_("Starting..."));
+    gtk_label_set_xalign(GTK_LABEL(shell->status), 0.0f);
+    gtk_widget_set_valign(shell->status, GTK_ALIGN_CENTER);
+    gtk_box_append(GTK_BOX(status_box), shell->status);
 
     shell->progress = gtk_progress_bar_new();
-#if GTK_CHECK_VERSION(3, 0, 0)
-    gtk_widget_set_valign(GTK_WIDGET(shell->progress), GTK_ALIGN_CENTER);
-#else
-    //Results in conversion error - just disable for GTK2
-#endif
-    gtk_progress_bar_set_pulse_step(GTK_PROGRESS_BAR(shell->progress),0.10);
-    gtk_widget_hide(shell->progress);
-    gtk_box_pack_end(GTK_BOX(hbox), shell->progress, FALSE, FALSE, 5);
+    gtk_progress_bar_set_pulse_step(GTK_PROGRESS_BAR(shell->progress), 0.10);
+    gtk_widget_set_valign(shell->progress, GTK_ALIGN_CENTER);
+    gtk_widget_set_size_request(shell->progress, 180, -1);
+    gtk_widget_set_visible(shell->progress, FALSE);
+    gtk_box_append(GTK_BOX(status_box), shell->progress);
 
-    shell->status = gtk_label_new("Starting...");
-#if GTK_CHECK_VERSION(3, 0, 0)
-    gtk_widget_set_valign(GTK_WIDGET(shell->status), GTK_ALIGN_CENTER);
-#else
-    gtk_misc_set_alignment(GTK_MISC(shell->status), 0.0, 0.5);
-#endif
-    gtk_widget_show(shell->status);
-    gtk_box_pack_start(GTK_BOX(hbox), shell->status, FALSE, FALSE, 5);
+    /* Main row: sidebar on the left, list + notebook + note on the right. */
+    shell->hbox = gtk_box_new(GTK_ORIENTATION_HORIZONTAL, 0);
+    gtk_widget_set_vexpand(shell->hbox, TRUE);
+    gtk_box_append(GTK_BOX(shell->content), shell->hbox);
 
-#if GTK_CHECK_VERSION(3, 0, 0)
-    shell->hbox = gtk_box_new(GTK_ORIENTATION_HORIZONTAL, 5);
-#else
-    shell->hbox = gtk_hbox_new(FALSE, 5);
-#endif
-    gtk_widget_show(shell->hbox);
-    gtk_box_pack_end(GTK_BOX(vbox), shell->hbox, TRUE, TRUE, 0);
+    shell->right_vbox = gtk_box_new(GTK_ORIENTATION_VERTICAL, 0);
+    gtk_widget_set_hexpand(shell->right_vbox, TRUE);
+    gtk_widget_set_vexpand(shell->right_vbox, TRUE);
+    gtk_box_append(GTK_BOX(shell->hbox), shell->right_vbox);
 
-#if GTK_CHECK_VERSION(3, 0, 0)
-    vbox = gtk_box_new(GTK_ORIENTATION_VERTICAL, 5);
-#else
-    vbox = gtk_vbox_new(FALSE, 5);
-#endif
-    gtk_widget_show(vbox);
-    gtk_box_pack_end(GTK_BOX(shell->hbox), vbox, TRUE, TRUE, 0);
+    shell->vpaned = gtk_paned_new(GTK_ORIENTATION_VERTICAL);
+    gtk_box_append(GTK_BOX(shell->right_vbox), shell->vpaned);
 
     shell->note = note_new();
-    gtk_box_pack_end(GTK_BOX(vbox), shell->note->event_box, FALSE, FALSE, 0);
-
-#if GTK_CHECK_VERSION(3, 0, 0)
-    shell->vpaned = gtk_paned_new(GTK_ORIENTATION_VERTICAL);
-#else
-    shell->vpaned = gtk_vpaned_new();
-#endif
-    gtk_box_pack_start(GTK_BOX(vbox), shell->vpaned, TRUE, TRUE, 0);
-    gtk_widget_show(shell->vpaned);
+    gtk_box_append(GTK_BOX(shell->right_vbox), shell->note->box);
 
     shell->notebook = gtk_notebook_new();
-    gtk_paned_add2(GTK_PANED(shell->vpaned), shell->notebook);
+    gtk_notebook_set_show_tabs(GTK_NOTEBOOK(shell->notebook), FALSE);
+    gtk_notebook_set_show_border(GTK_NOTEBOOK(shell->notebook), FALSE);
+    gtk_paned_set_end_child(GTK_PANED(shell->vpaned), shell->notebook);
 
-    GKeyFile *key_file = g_key_file_new();
-    gchar *conf_path = g_build_filename(g_get_user_config_dir(), "hardinfo2","settings.ini", NULL);
-    g_key_file_load_from_file(key_file, conf_path, G_KEY_FILE_KEEP_COMMENTS | G_KEY_FILE_KEEP_TRANSLATIONS, NULL);
-    params.theme = g_key_file_get_integer(key_file, "Theme", "ThemeNumber", NULL);
-    if(params.theme==0) params.theme=1;
-    if(params.theme<-1) params.theme=-1;
-    if(params.theme>6) params.theme=-1;
-
-    g_free(conf_path);
-    g_key_file_free(key_file);
-#if GTK_CHECK_VERSION(3, 0, 0)
-    if(params.theme==-1) shell_action_set_active("DisableThemeAction", TRUE);
-    if(params.theme==1) shell_action_set_active("Theme1Action", TRUE);
-    if(params.theme==2) shell_action_set_active("Theme2Action", TRUE);
-    if(params.theme==3) shell_action_set_active("Theme3Action", TRUE);
-    if(params.theme==4) shell_action_set_active("Theme4Action", TRUE);
-    if(params.theme==5) shell_action_set_active("Theme5Action", TRUE);
-    if(params.theme==6) shell_action_set_active("Theme6Action", TRUE);
-#endif
-
-    gtk_widget_show(shell->window);
+    gtk_box_append(GTK_BOX(shell->content), status_box);
 
     g_timeout_add(100, (GSourceFunc)update_search_widgets_state, NULL);
 
@@ -1117,69 +918,13 @@ static void create_window(void)
     //fwupd optional
     //if(strstr(PACK_REQ,"fwupd") && !check_program("fwupdtool") && !check_program("fwupdmgr") ) {p=pkgok;pkgok=g_strconcat("fwupd\n", pkgok, NULL);g_free(p);}
     if(pkgok){
-        GtkDialogFlags flags = GTK_DIALOG_DESTROY_WITH_PARENT;
-	GtkWidget *pkgdialog;
-        pkgdialog = gtk_message_dialog_new_with_markup (GTK_WINDOW(shell->window),
-			 flags,
-			 GTK_MESSAGE_ERROR,
-			 GTK_BUTTONS_CLOSE,
-			 _("<b>Hardinfo2 not packaged correctly</b>\n\nMissing packages:\n\n%s\n\nPlease fix by installing manually"),
-			 pkgok);
-        gtk_dialog_run (GTK_DIALOG (pkgdialog));
-        gtk_widget_destroy (pkgdialog);
+	shell_message_dialog(GTK_WINDOW(shell->window), GTK_MESSAGE_ERROR,
+			     _("<b>Hardinfo2 not packaged correctly</b>\n\nMissing packages:\n\n%s\n\nPlease fix by installing manually"),
+			     pkgok);
 	g_free(pkgok);
     }
 }
 
-
-void shell_add_modules_to_gui(gpointer _shell_module, gpointer _shell_tree)
-{
-    ShellModule *module = (ShellModule *) _shell_module;
-    ShellTree *shelltree = (ShellTree *) _shell_tree;
-    GtkTreeStore *store = GTK_TREE_STORE(shelltree->model);
-    GtkTreeIter parent;
-
-    if (!module) {
-        return;
-    }
-
-    gtk_tree_store_append(store, &parent, NULL);
-    gtk_tree_store_set(store, &parent,
-                       TREE_COL_NAME, module->name,
-		       TREE_COL_MODULE, module,
-		       TREE_COL_MODULE_ENTRY, NULL,
-		       TREE_COL_SEL, FALSE,
-		       -1);
-
-    if (module->icon) {
-	gtk_tree_store_set(store, &parent, TREE_COL_PBUF, module->icon,
-			   -1);
-    }
-
-    if (module->entries) {
-	ShellModuleEntry *entry;
-	GSList *p;
-
-	for (p = module->entries; p; p = g_slist_next(p)) {
-	    GtkTreeIter child;
-	    entry = (ShellModuleEntry *) p->data;
-        if (entry->flags & MODULE_FLAG_HIDE) continue;
-
-	    gtk_tree_store_append(store, &child, &parent);
-	    gtk_tree_store_set(store, &child, TREE_COL_NAME, entry->name,
-			       TREE_COL_MODULE_ENTRY, entry,
-			       TREE_COL_SEL, FALSE, -1);
-
-	    if (entry->icon) {
-		gtk_tree_store_set(store, &child, TREE_COL_PBUF,
-				   entry->icon, -1);
-	    }
-
-	    shell_status_pulse();
-	}
-
-    }
-}
 
 static void destroy_update_tbl_value(gpointer data)
 {
@@ -1344,8 +1089,8 @@ static void copy_rows_to_clipboard(GtkTreeView *treeview, gboolean copy_all) {
         }
     } while (valid);
 
-    GtkClipboard *clipboard = gtk_clipboard_get(GDK_SELECTION_CLIPBOARD);
-    gtk_clipboard_set_text(clipboard, clipboard_text->str, -1);
+    gdk_clipboard_set_text(gdk_display_get_clipboard(gdk_display_get_default()),
+                           clipboard_text->str);
 
     g_string_free(clipboard_text, TRUE);
 }
@@ -1385,29 +1130,25 @@ static gint compare_widget_positions(gconstpointer a, gconstpointer b) {
     return pa->x - pb->x;
 }
 
-static void collect_labels_with_positions(GtkWidget *widget, GList **labels, GtkContainer *toplevel) {
+static void collect_labels_with_positions(GtkWidget *widget, GList **labels, GtkWidget *toplevel) {
     if (GTK_IS_LABEL(widget)) {
         /* get position relative to the detail view container */
-        gint x, y;
+        graphene_point_t origin = { 0, 0 };
+        graphene_point_t point;
 
-        if (gtk_widget_translate_coordinates(widget, GTK_WIDGET(toplevel), 0, 0, &x, &y)) {
+        if (gtk_widget_compute_point(widget, toplevel, &origin, &point)) {
             PositionedWidget *pw = g_new0(PositionedWidget, 1);
             pw->widget = widget;
-            pw->x = x;
-            pw->y = y;
+            pw->x = (gint)point.x;
+            pw->y = (gint)point.y;
             *labels = g_list_prepend(*labels, pw);
         }
-    } else if (GTK_IS_CONTAINER(widget)) {
-        /* process recursively */
-        GList *children = gtk_container_get_children(GTK_CONTAINER(widget));
-        GList *iter = children;
+    }
 
-        while (iter) {
-            collect_labels_with_positions(GTK_WIDGET(iter->data), labels, toplevel);
-            iter = iter->next;
-        }
-
-        g_list_free(children);
+    /* In GTK4 any widget may have children, so recurse unconditionally. */
+    for (GtkWidget *child = gtk_widget_get_first_child(widget); child;
+         child = gtk_widget_get_next_sibling(child)) {
+        collect_labels_with_positions(child, labels, toplevel);
     }
 }
 
@@ -1419,7 +1160,7 @@ static void copy_detail_view_to_clipboard(GtkWidget *menu_item, gpointer user_da
     GList *positioned_labels = NULL;
     GList *iter;
 
-    collect_labels_with_positions(GTK_WIDGET(detail_view->view), &positioned_labels, GTK_CONTAINER(detail_view->view));
+    collect_labels_with_positions(detail_view->view, &positioned_labels, detail_view->view);
     /* sort by position (top to bottom, left to right) */
     positioned_labels = g_list_sort(positioned_labels, compare_widget_positions);
 
@@ -1454,8 +1195,8 @@ static void copy_detail_view_to_clipboard(GtkWidget *menu_item, gpointer user_da
 
     g_list_free(positioned_labels);
 
-    GtkClipboard *clipboard = gtk_clipboard_get(GDK_SELECTION_CLIPBOARD);
-    gtk_clipboard_set_text(clipboard, clipboard_text->str, -1);
+    gdk_clipboard_set_text(gdk_display_get_clipboard(gdk_display_get_default()),
+                           clipboard_text->str);
     g_string_free(clipboard_text, TRUE);
 }
 
@@ -1469,475 +1210,118 @@ static void copy_all_rows_to_clipboard(GtkWidget *menu_item, gpointer user_data)
     copy_rows_to_clipboard(treeview, TRUE);
 }
 
-#if GTK_CHECK_VERSION(3, 0, 0)
-/* Screenshot helpers.
- *
- * To capture a widget's FULL content (including portions scrolled out of
- * view), gtk_widget_draw() is used to paint the inner widget onto a cairo
- * image surface at its natural height. For a GtkTreeView (GtkScrollable, no
- * viewport wrapping it) this requires temporarily size_allocating it at full
- * height so its bin_window covers every row, and zeroing both adjustments
- * so bin_window sits at the top-left. For a non-scrollable child (GtkBox) the
- * GtkViewport the scrolled window auto-creates already allocates it at natural
- * height, so no resizing is needed. The main window is frozen/thawed around
- * the operation to avoid flicker, following the same pattern as
- * reload_section(). */
-
-/* Paint the shell's themed background image (bg<theme>_<light|dark>.jpg)
- * scaled to fill (width, height), matching the windows.css
- * "background-size:100% 100%" rule. Returns TRUE when a theme background was
- * painted so the caller can skip its solid-color fallback; FALSE when no
- * theme is active (params.theme <= 0) or the image could not be loaded. */
-static gboolean
-shell_screenshot_paint_theme_background(cairo_t *cr, gint width, gint height)
+void shell_copy_selection_to_clipboard(void)
 {
-    if (params.theme <= 0)
-        return FALSE;
+    if (!params.gui_running || !shell)
+	return;
 
-    gchar *name = g_strdup_printf("bg%d_%s.jpg", params.theme,
-                                  params.darkmode ? "dark" : "light");
-    gchar *path = g_build_filename(params.path_data, "pixmaps", name, NULL);
-    g_free(name);
-
-    GdkPixbuf *pixbuf = gdk_pixbuf_new_from_file(path, NULL);
-    g_free(path);
-    if (!pixbuf)
-        return FALSE;
-
-    cairo_surface_t *img = gdk_cairo_surface_create_from_pixbuf(pixbuf, 1, NULL);
-    g_object_unref(pixbuf);
-    if (!img) {
-        g_warning("Could not create surface from theme background");
-        return FALSE;
+    if (shell->view_type == SHELL_VIEW_DETAIL && shell->detail_view) {
+	copy_detail_view_to_clipboard(NULL, shell->detail_view);
+	return;
     }
 
-    gdouble iw = (gdouble)cairo_image_surface_get_width(img);
-    gdouble ih = (gdouble)cairo_image_surface_get_height(img);
-    if (iw > 0 && ih > 0) {
-        cairo_save(cr);
-        cairo_scale(cr, (gdouble)width / iw, (gdouble)height / ih);
-        cairo_set_source_surface(cr, img, 0, 0);
-        cairo_paint(cr);
-        cairo_restore(cr);
-    }
-    cairo_surface_destroy(img);
-    return TRUE;
+    if (shell->info_tree && shell->info_tree->view)
+	copy_rows_to_clipboard(GTK_TREE_VIEW(shell->info_tree->view), FALSE);
 }
 
-/* Resolve the background color that sits behind a (transparent) inner widget:
- * the shell window's own background color, or its theme_base_color. Returns
- * TRUE and sets *out when an opaque window-level background color is found. */
-static gboolean
-shell_screenshot_window_background_color(GdkRGBA *out)
+/*
+ * GTK4 removed GtkMenu.  Context menus are GtkPopovers holding flat buttons,
+ * built once and popped up where the right-click happened.
+ */
+static void context_menu_popup_at_pointer(GtkGestureClick *gesture,
+                                          gint n_press, gdouble x, gdouble y,
+                                          gpointer user_data)
 {
-    GtkStyleContext *sctx = shell ? gtk_widget_get_style_context(shell->window) : NULL;
-    if (!sctx)
-        return FALSE;
+    GtkPopover *popover = GTK_POPOVER(user_data);
+    GdkRectangle rect = { (int)x, (int)y, 1, 1 };
 
-    gtk_style_context_get_background_color(sctx, GTK_STATE_FLAG_NORMAL, out);
-    if (out->alpha >= 0.5)
-        return TRUE;
+    (void)gesture;
+    (void)n_press;
 
-    /* Some themes paint the window backdrop via ./theme_base_color rather than
-     * an explicit background-color on the window widget. */
-    if (gtk_style_context_lookup_color(sctx, "theme_base_color", out) &&
-        out->alpha >= 0.5)
-        return TRUE;
-
-    return FALSE;
+    gtk_popover_set_pointing_to(popover, &rect);
+    gtk_popover_popup(popover);
 }
 
-/* Render widget at (width, height) to a new cairo surface. If bg_override is
- * non-NULL, use it as the background; otherwise query the widget's own style
- * context, falling back to white when the queried color is transparent. When a
- * theme is active, the theme background image is painted first so the
- * (possibly semi-transparent) widget background blends over it as in the real
- * window. */
-static cairo_surface_t *
-shell_screenshot_render_widget(GtkWidget *widget, gint width, gint height,
-                                const GdkRGBA *bg_override)
+/* Installs the right-click gesture that opens `popover` (already parented to
+ * `widget`).  GTK4 delivers pointer events without the old event masks. */
+static void context_menu_attach(GtkWidget *widget, GtkWidget *popover)
 {
-    cairo_surface_t *surface =
-        cairo_image_surface_create(CAIRO_FORMAT_ARGB32, width, height);
-    /* cairo returns a nil surface, not NULL, on failure (size 0 / OOM). */
-    if (cairo_surface_status(surface) != CAIRO_STATUS_SUCCESS) {
-        cairo_surface_destroy(surface);
-        return NULL;
-    }
+    GtkGesture *gesture = gtk_gesture_click_new();
 
-    cairo_t *cr = cairo_create(surface);
-
-    if (!shell_screenshot_paint_theme_background(cr, width, height)) {
-        GdkRGBA bg;
-        if (bg_override) {
-            bg = *bg_override;
-        } else {
-            bg.red = bg.green = bg.blue = 1.0;
-            bg.alpha = 1.0;
-            /* When no theme image is active (theme disabled), the scrolled
-             * windows / treeviews have their backgrounds unset so the window's
-             * own background color shows through. Prefer that window-level
-             * background color; otherwise fall back to the widget's own
-             * background, then white. */
-            if (!shell_screenshot_window_background_color(&bg)) {
-                GtkStyleContext *ctx = gtk_widget_get_style_context(widget);
-                gtk_style_context_get_background_color(ctx, GTK_STATE_FLAG_NORMAL, &bg);
-                if (bg.alpha < 0.5) {
-                    bg.red = bg.green = bg.blue = 1.0;
-                    bg.alpha = 1.0;
-                }
-            }
-        }
-        cairo_set_source_rgb(cr, bg.red, bg.green, bg.blue);
-        cairo_paint(cr);
-    }
-
-    gtk_widget_draw(widget, cr);
-    cairo_destroy(cr);
-
-    return surface;
+    gtk_gesture_single_set_button(GTK_GESTURE_SINGLE(gesture), GDK_BUTTON_SECONDARY);
+    g_signal_connect(gesture, "pressed", G_CALLBACK(context_menu_popup_at_pointer), popover);
+    gtk_widget_add_controller(widget, GTK_EVENT_CONTROLLER(gesture));
 }
 
-static cairo_surface_t *
-shell_screenshot_capture_scrolled_widget(GtkWidget *scrolled_window,
-                                          GtkWidget *inner_widget)
+static GtkWidget *context_menu_row_new(const char *label, GCallback callback,
+                                       gpointer user_data)
 {
-    gint width = gtk_widget_get_allocated_width(inner_widget);
-    if (width < 2)
-        /* not realized/allocated — no meaningful width to capture */
-        return NULL;
+    GtkWidget *button = gtk_button_new_with_label(label);
 
-    /* Use natural width when it exceeds the allocation, so horizontally
-     * scrolled-out content (e.g. treeview columns) is captured too — the
-     * vertical analog uses nat_h below for the same reason. */
-    gint nat_w = 0;
-    gtk_widget_get_preferred_width(inner_widget, NULL, &nat_w);
-    if (nat_w > width)
-        width = nat_w;
+    gtk_widget_add_css_class(button, "flat");
+    g_signal_connect(button, "clicked", callback, user_data);
 
-    /* Only treat the widget's own background as authoritative when it is
-     * actually opaque. Otherwise (fully transparent background — e.g. the
-     * treeviews when the custom theme is disabled) pass NULL so the renderer
-     * uses the theme image / shell-window background color, which is what the
-     * user actually sees behind the widget. */
-    GdkRGBA bg;
-    gboolean bg_opaque = FALSE;
-    {
-        GtkStyleContext *ctx = gtk_widget_get_style_context(inner_widget);
-        gtk_style_context_get_background_color(ctx, GTK_STATE_FLAG_NORMAL, &bg);
-        if (bg.alpha >= 0.5)
-            bg_opaque = TRUE;
-    }
-
-    gint nat_h = 0;
-    gtk_widget_get_preferred_height(inner_widget, NULL, &nat_h);
-    if (nat_h < 1)
-        nat_h = 1;
-
-    cairo_surface_t *surface;
-
-    if (GTK_IS_TREE_VIEW(inner_widget)) {
-        /* GtkTreeView is GtkScrollable, so the scrolled window wraps it in no
-         * viewport; its allocation/bin_window is only the visible pane. Since
-         * gtk_tree_view_draw clips to bin_window, only on-screen rows AND
-         * columns paint. Re-setting the adjustment page_size can't help —
-         * only size_allocate resizes bin_window. Allocate at full natural
-         * size (width above, nat_h), draw (rows pre-validated by
-         * get_preferred_height above), then restore. No main-loop pump: it
-         * would let the scrolled window reclaim pane-size allocation first.
-         *
-         * Both adjustment values must be 0 during the draw: GtkTreeView
-         * positions bin_window at (-hadj, -vadj), so a non-zero offset would
-         * shift the top/left rows/columns outside the surface (clipped away)
-         * and we'd capture only the bottom-right portion. */
-        GtkAdjustment *vadj = gtk_scrolled_window_get_vadjustment(
-            GTK_SCROLLED_WINDOW(scrolled_window));
-        GtkAdjustment *hadj = gtk_scrolled_window_get_hadjustment(
-            GTK_SCROLLED_WINDOW(scrolled_window));
-        gdouble saved_v = 0.0, saved_h = 0.0;
-        gboolean had_v = (vadj != NULL), had_h = (hadj != NULL);
-        if (had_v) {
-            saved_v = gtk_adjustment_get_value(vadj);
-            gtk_adjustment_set_value(vadj, 0.0);
-        }
-        if (had_h) {
-            saved_h = gtk_adjustment_get_value(hadj);
-            gtk_adjustment_set_value(hadj, 0.0);
-        }
-
-        GtkAllocation orig_alloc, full_alloc;
-        gtk_widget_get_allocation(inner_widget, &orig_alloc);
-        full_alloc.x = orig_alloc.x;
-        full_alloc.y = orig_alloc.y;
-        full_alloc.width = width;
-        full_alloc.height = nat_h;
-
-        gtk_widget_size_allocate(inner_widget, &full_alloc);
-
-        surface = shell_screenshot_render_widget(inner_widget, width, nat_h, bg_opaque ? &bg : NULL);
-
-        gtk_widget_size_allocate(inner_widget, &orig_alloc);
-        if (had_v)
-            gtk_adjustment_set_value(vadj, saved_v);
-        if (had_h)
-            gtk_adjustment_set_value(hadj, saved_h);
-    } else {
-        /* Non-scrollable child (e.g. detail_view GtkBox) is wrapped in a
-         * viewport that already allocates it at natural height, so the full
-         * content paints without resizing. Keep the page_size tweak + pump. */
-        GtkAdjustment *vadj = gtk_scrolled_window_get_vadjustment(
-            GTK_SCROLLED_WINDOW(scrolled_window));
-        gdouble saved_value = 0.0, saved_page = 0.0;
-        if (vadj) {
-            saved_value = gtk_adjustment_get_value(vadj);
-            saved_page = gtk_adjustment_get_page_size(vadj);
-            gtk_adjustment_set_page_size(vadj, (gdouble)nat_h);
-            gtk_adjustment_set_value(vadj, 0.0);
-        }
-
-        gint safety = 3;
-        while (safety-- > 0 && gtk_events_pending())
-            gtk_main_iteration_do(FALSE);
-
-        surface = shell_screenshot_render_widget(inner_widget, width, nat_h, bg_opaque ? &bg : NULL);
-
-        if (vadj) {
-            gtk_adjustment_set_page_size(vadj, saved_page);
-            gtk_adjustment_set_value(vadj, saved_value);
-        }
-    }
-
-    return surface;
+    return button;
 }
 
-/* For widgets not inside a GtkScrolledWindow (e.g. loadgraph). */
-static cairo_surface_t *
-shell_screenshot_capture_widget(GtkWidget *widget)
+typedef struct {
+    GtkWidget *copy_row_button;
+    GtkTreeView *treeview;
+} InfoTreeContextMenu;
+
+static void info_tree_context_menu_refresh(GtkPopover *popover,
+                                           InfoTreeContextMenu *menu)
 {
-    gint width = gtk_widget_get_allocated_width(widget);
-    gint height = gtk_widget_get_allocated_height(widget);
-    if (width < 2 || height < 2)
-        /* not realized/allocated — no meaningful width to capture */
-        return NULL;
+    GtkTreeSelection *selection = gtk_tree_view_get_selection(menu->treeview);
 
-    return shell_screenshot_render_widget(widget, width, height, NULL);
+    gtk_widget_set_sensitive(menu->copy_row_button,
+                             gtk_tree_selection_get_selected(selection, NULL, NULL));
 }
 
-/* Concatenate two surfaces vertically. Takes ownership of both inputs
- * (destroys them). Returns a new surface, or one of the inputs unchanged
- * if the other is NULL (so passing NULL is safe). */
-static cairo_surface_t *
-shell_screenshot_concat_vertical(cairo_surface_t *top, cairo_surface_t *bottom)
+static void info_tree_context_menu_new(GtkWidget *parent, GtkTreeView *treeview)
 {
-    if (!top) return bottom;
-    if (!bottom) return top;
+    InfoTreeContextMenu *menu = g_new0(InfoTreeContextMenu, 1);
+    GtkWidget *popover = gtk_popover_new();
+    GtkWidget *box = gtk_box_new(GTK_ORIENTATION_VERTICAL, 0);
 
-    gint tw = cairo_image_surface_get_width(top);
-    gint th = cairo_image_surface_get_height(top);
-    gint bw = cairo_image_surface_get_width(bottom);
-    gint bh = cairo_image_surface_get_height(bottom);
+    menu->treeview = treeview;
+    menu->copy_row_button = context_menu_row_new(_("Copy selected row"),
+                                                 G_CALLBACK(copy_selected_row_to_clipboard),
+                                                 treeview);
+    gtk_widget_set_sensitive(menu->copy_row_button, FALSE);
 
-    gint max_w = (tw > bw) ? tw : bw;
-    gint total_h = th + bh;
+    gtk_box_append(GTK_BOX(box), menu->copy_row_button);
+    gtk_box_append(GTK_BOX(box), context_menu_row_new(_("Copy all rows"),
+                                                      G_CALLBACK(copy_all_rows_to_clipboard),
+                                                      treeview));
+    gtk_widget_set_size_request(box, 220, -1);
 
-    cairo_surface_t *result =
-        cairo_image_surface_create(CAIRO_FORMAT_ARGB32, max_w, total_h);
-    if (cairo_surface_status(result) != CAIRO_STATUS_SUCCESS) {
-        cairo_surface_destroy(result);
-        cairo_surface_destroy(top);
-        cairo_surface_destroy(bottom);
-        return NULL;
-    }
-    cairo_t *cr = cairo_create(result);
-    /* Fill background: top/bottom widths can differ by a scrollbar — padding
-     * would be transparent and render black in many clipboard consumers. When
-     * a theme is active use the theme background image; otherwise use the
-     * shell window's background color so padding and any transparent part
-     * match the window background. */
-    if (!shell_screenshot_paint_theme_background(cr, max_w, total_h)) {
-        GdkRGBA bg = { .red = 1.0, .green = 1.0, .blue = 1.0, .alpha = 1.0 };
-        shell_screenshot_window_background_color(&bg);
-        cairo_set_source_rgb(cr, bg.red, bg.green, bg.blue);
-        cairo_paint(cr);
-    }
-    cairo_set_source_surface(cr, top, 0, 0);
-    cairo_paint(cr);
-    cairo_set_source_surface(cr, bottom, 0, th);
-    cairo_paint(cr);
-    cairo_destroy(cr);
-    cairo_surface_destroy(top);
-    cairo_surface_destroy(bottom);
+    gtk_popover_set_child(GTK_POPOVER(popover), box);
+    gtk_popover_set_has_arrow(GTK_POPOVER(popover), FALSE);
+    gtk_popover_set_autohide(GTK_POPOVER(popover), TRUE);
+    g_signal_connect(popover, "show", G_CALLBACK(info_tree_context_menu_refresh), menu);
+    g_object_set_data_full(G_OBJECT(popover), "hi-menu", menu, g_free);
 
-    return result;
+    gtk_widget_set_parent(popover, parent);
+    context_menu_attach(parent, popover);
 }
 
-static void
-shell_screenshot_copy_to_clipboard(cairo_surface_t *surface)
+static void detail_view_context_menu_new(GtkWidget *parent, DetailView *detail_view)
 {
-    GdkPixbuf *pixbuf = gdk_pixbuf_get_from_surface(
-        surface, 0, 0,
-        cairo_image_surface_get_width(surface),
-        cairo_image_surface_get_height(surface));
+    GtkWidget *popover = gtk_popover_new();
+    GtkWidget *box = gtk_box_new(GTK_ORIENTATION_VERTICAL, 0);
 
-    if (pixbuf) {
-        GtkClipboard *clipboard = gtk_clipboard_get(GDK_SELECTION_CLIPBOARD);
-        gtk_clipboard_set_image(clipboard, pixbuf);
-        g_object_unref(pixbuf);
-        shell_status_update(_("Picture copied to clipboard"));
-    } else {
-        shell_status_update(_("Could not capture picture"));
-    }
-}
+    gtk_box_append(GTK_BOX(box), context_menu_row_new(_("Copy all text"),
+                                                      G_CALLBACK(copy_detail_view_to_clipboard),
+                                                      detail_view));
+    gtk_widget_set_size_request(box, 180, -1);
 
-/* Capture the right-side panel. When split (DUAL/LOAD_GRAPH/PROGRESS_DUAL),
- * top pane is rendered first and bottom pane concatenated below.
- * Scroll positions are saved/restored because the capture may temporarily
- * resize a GtkTreeView (size_allocate) or tweak adjustments, which can move
- * the scroll offset. Runs in an idle handler so the menu closes before the
- * size_allocate churn happens — otherwise the user sees the treeview flicker
- * while the menu item is still highlighted. */
-static gboolean
-shell_screenshot_take_idle(gpointer user_data)
-{
-    (void)user_data;
+    gtk_popover_set_child(GTK_POPOVER(popover), box);
+    gtk_popover_set_has_arrow(GTK_POPOVER(popover), FALSE);
+    gtk_popover_set_autohide(GTK_POPOVER(popover), TRUE);
 
-    Shell *sh = shell_get_main_shell();
-    if (!sh || !sh->window) return FALSE;
-
-    GdkWindow *win = gtk_widget_get_window(GTK_WIDGET(sh->window));
-    if (win)
-        gdk_window_freeze_updates(win);
-
-    GtkAdjustment *info_adj = gtk_scrolled_window_get_vadjustment(
-        GTK_SCROLLED_WINDOW(sh->info_tree->scroll));
-    GtkAdjustment *detail_adj = gtk_scrolled_window_get_vadjustment(
-        GTK_SCROLLED_WINDOW(sh->detail_view->scroll));
-    gdouble info_pos = info_adj ? gtk_adjustment_get_value(info_adj) : 0.0;
-    gdouble detail_pos = detail_adj ? gtk_adjustment_get_value(detail_adj) : 0.0;
-
-    cairo_surface_t *top = NULL;
-    cairo_surface_t *bottom = NULL;
-
-    switch (sh->view_type) {
-    case SHELL_VIEW_NORMAL:
-    case SHELL_VIEW_PROGRESS:
-        top = shell_screenshot_capture_scrolled_widget(
-            sh->info_tree->scroll, sh->info_tree->view);
-        break;
-
-    case SHELL_VIEW_DETAIL:
-        top = shell_screenshot_capture_scrolled_widget(
-            sh->detail_view->scroll, sh->detail_view->view);
-        break;
-
-    case SHELL_VIEW_DUAL:
-    case SHELL_VIEW_PROGRESS_DUAL:
-        top = shell_screenshot_capture_scrolled_widget(
-            sh->info_tree->scroll, sh->info_tree->view);
-        bottom = shell_screenshot_capture_scrolled_widget(
-            sh->detail_view->scroll, sh->detail_view->view);
-        break;
-
-    case SHELL_VIEW_LOAD_GRAPH:
-        top = shell_screenshot_capture_scrolled_widget(
-            sh->info_tree->scroll, sh->info_tree->view);
-        /* loadgraph is a direct notebook child, not in a scrolled window. */
-        bottom = shell_screenshot_capture_widget(
-            sh->loadgraph);
-        break;
-
-    default:
-        break;
-    }
-
-    cairo_surface_t *final_surface = shell_screenshot_concat_vertical(top, bottom);
-
-    if (info_adj)
-        gtk_adjustment_set_value(info_adj, info_pos);
-    if (detail_adj)
-        gtk_adjustment_set_value(detail_adj, detail_pos);
-
-    if (win)
-        gdk_window_thaw_updates(win);
-
-    if (final_surface) {
-        shell_screenshot_copy_to_clipboard(final_surface);
-        cairo_surface_destroy(final_surface);
-    } else {
-        shell_status_update(_("Could not capture picture"));
-    }
-
-    return FALSE;
-}
-
-static void
-shell_screenshot_take(GtkMenuItem *item, gpointer user_data)
-{
-    (void)item;
-    (void)user_data;
-    g_idle_add(shell_screenshot_take_idle, NULL);
-}
-#endif  /* GTK_CHECK_VERSION(3, 0, 0) */
-
-static gboolean on_info_tree_popup_menu(GtkWidget *treeview, GdkEventButton *event, gpointer user_data) {
-    if (event->type == GDK_BUTTON_PRESS && event->button == 3) { // right click button
-        GtkWidget *menu = gtk_menu_new();
-        GtkWidget *copy_row_item = gtk_menu_item_new_with_label(_("Copy selected row"));
-        GtkWidget *copy_all_item = gtk_menu_item_new_with_label(_("Copy all rows"));
-
-        GtkTreeSelection *selection = gtk_tree_view_get_selection(GTK_TREE_VIEW(treeview));
-        gboolean has_selection = gtk_tree_selection_get_selected(selection, NULL, NULL);
-
-        /* disable copy row item if no selection */
-        gtk_widget_set_sensitive(copy_row_item, has_selection);
-        g_signal_connect(copy_row_item, "activate", G_CALLBACK(copy_selected_row_to_clipboard), treeview);
-        g_signal_connect(copy_all_item, "activate", G_CALLBACK(copy_all_rows_to_clipboard), treeview);
-        gtk_menu_shell_append(GTK_MENU_SHELL(menu), copy_row_item);
-        gtk_menu_shell_append(GTK_MENU_SHELL(menu), copy_all_item);
-#if GTK_CHECK_VERSION(3, 0, 0)
-        GtkWidget *screenshot_sep = gtk_separator_menu_item_new();
-        GtkWidget *screenshot_item = gtk_menu_item_new_with_label(_("Copy as picture"));
-        g_signal_connect(screenshot_item, "activate", G_CALLBACK(shell_screenshot_take), NULL);
-        gtk_menu_shell_append(GTK_MENU_SHELL(menu), screenshot_sep);
-        gtk_menu_shell_append(GTK_MENU_SHELL(menu), screenshot_item);
-#endif
-        gtk_widget_show_all(menu);
-
-#if GTK_CHECK_VERSION(3, 22, 0)
-        gtk_menu_popup_at_pointer(GTK_MENU(menu), (GdkEvent*)event);
-#else
-        gtk_menu_popup(GTK_MENU(menu), NULL, NULL, NULL, NULL, event->button, event->time);
-#endif
-        return TRUE;
-    }
-
-    return FALSE;
-}
-
-static gboolean on_detail_view_popup_menu(GtkWidget *widget, GdkEventButton *event, gpointer user_data) {
-    if (event->type == GDK_BUTTON_PRESS && event->button == 3) { // right click button
-        GtkWidget *menu = gtk_menu_new();
-        GtkWidget *copy_all_item = gtk_menu_item_new_with_label(_("Copy all text"));
-
-        g_signal_connect(copy_all_item, "activate", G_CALLBACK(copy_detail_view_to_clipboard), user_data);
-        gtk_menu_shell_append(GTK_MENU_SHELL(menu), copy_all_item);
-#if GTK_CHECK_VERSION(3, 0, 0)
-        GtkWidget *screenshot_sep = gtk_separator_menu_item_new();
-        GtkWidget *screenshot_item = gtk_menu_item_new_with_label(_("Copy as picture"));
-        g_signal_connect(screenshot_item, "activate", G_CALLBACK(shell_screenshot_take), NULL);
-        gtk_menu_shell_append(GTK_MENU_SHELL(menu), screenshot_sep);
-        gtk_menu_shell_append(GTK_MENU_SHELL(menu), screenshot_item);
-#endif
-        gtk_widget_show_all(menu);
-#if GTK_CHECK_VERSION(3, 22, 0)
-        gtk_menu_popup_at_pointer(GTK_MENU(menu), (GdkEvent*)event);
-#else
-        gtk_menu_popup(GTK_MENU(menu), NULL, NULL, NULL, NULL, event->button, event->time);
-#endif
-        return TRUE;
-    }
-
-    return FALSE;
+    gtk_widget_set_parent(popover, parent);
+    context_menu_attach(parent, popover);
 }
 
 /* disable context menus recursively */
@@ -1946,16 +1330,10 @@ static void disable_context_menus(GtkWidget *widget) {
         gtk_label_set_selectable(GTK_LABEL(widget), FALSE);
     }
 
-    /* process recursively if a container */
-    if (GTK_IS_CONTAINER(widget)) {
-        GList *children = gtk_container_get_children(GTK_CONTAINER(widget));
-        GList *iter = children;
-        while (iter) {
-            GtkWidget *child = GTK_WIDGET(iter->data);
-            disable_context_menus(child);
-            iter = iter->next;
-        }
-        g_list_free(children);
+    /* Any widget may have children in GTK4, so recurse unconditionally. */
+    for (GtkWidget *child = gtk_widget_get_first_child(widget); child;
+         child = gtk_widget_get_next_sibling(child)) {
+        disable_context_menus(child);
     }
 }
 
@@ -1964,41 +1342,24 @@ DetailView *detail_view_new(void)
     DetailView *detail_view;
 
     detail_view = g_new0(DetailView, 1);
-    detail_view->scroll = gtk_scrolled_window_new(NULL, NULL);
-#if GTK_CHECK_VERSION(3, 0, 0)
+    detail_view->scroll = gtk_scrolled_window_new();
     detail_view->view = gtk_box_new(GTK_ORIENTATION_VERTICAL, 0);
-#else
-    detail_view->view = gtk_vbox_new(FALSE, 0);
-#endif
 
-    gtk_scrolled_window_set_shadow_type(GTK_SCROLLED_WINDOW(detail_view->scroll),
-                                        GTK_SHADOW_IN);
+    gtk_scrolled_window_set_child(GTK_SCROLLED_WINDOW(detail_view->scroll),
+                                  detail_view->view);
     gtk_scrolled_window_set_policy(GTK_SCROLLED_WINDOW(detail_view->scroll),
                                    GTK_POLICY_AUTOMATIC, GTK_POLICY_AUTOMATIC);
-#if GTK_CHECK_VERSION(3, 0, 0)
-    gtk_container_add(GTK_CONTAINER(detail_view->scroll), detail_view->view);
-#else
-    gtk_scrolled_window_add_with_viewport(
-        GTK_SCROLLED_WINDOW(detail_view->scroll), detail_view->view);
-#endif
 
     /* enable right-click context menu for detail view */
-    gtk_widget_add_events(detail_view->scroll, GDK_BUTTON_PRESS_MASK);
-    g_signal_connect(detail_view->scroll, "button-press-event", G_CALLBACK(on_detail_view_popup_menu), detail_view);
-    gtk_widget_add_events(detail_view->view, GDK_BUTTON_PRESS_MASK);
-    g_signal_connect(detail_view->view, "button-press-event", G_CALLBACK(on_detail_view_popup_menu), detail_view);
-
-    gtk_widget_show_all(detail_view->scroll);
+    detail_view_context_menu_new(detail_view->scroll, detail_view);
 
     return detail_view;
 }
 
 static gboolean select_first_tree_item(gpointer data)
 {
-    GtkTreeIter first;
-
-    if (gtk_tree_model_get_iter_first(shell->tree->model, &first))
-        gtk_tree_selection_select_iter(shell->tree->selection, &first);
+    if (g_list_model_get_n_items(G_LIST_MODEL(shell->tree->items)) > 0)
+        gtk_single_selection_set_selected(shell->tree->selection, 0);
 
     return FALSE;
 }
@@ -2049,7 +1410,7 @@ check_for_updates(void)
         G_KEY_FILE_KEEP_COMMENTS | G_KEY_FILE_KEEP_TRANSLATIONS, NULL);
 
     gboolean setting = g_key_file_get_boolean(key_file, "Sync", "OnStartup", NULL);
-    shell_action_set_active("SyncOnStartupAction", setting);
+    shell_action_set_active(HI_ACT_SYNC_STARTUP, setting);
 
     g_free(conf_path);
     g_key_file_free(key_file);
@@ -2123,20 +1484,8 @@ void shell_init(GSList * modules)
     g_free(path);
     if(sscanf(VERSION,"%u.%u.%u",&a1,&a2,&a3)==3) app_ver=a1*10000+a2*100+a3;
     /* Show update button if newer version is available */
-    if (latest_ver > app_ver)
-	shell_action_set_property("UpdateAction", "visible-horizontal", TRUE);
-    else
-	shell_action_set_property("UpdateAction", "visible-horizontal", FALSE);
-
-#if GTK_CHECK_VERSION(3, 0, 0)
-    shell_action_set_property("DisableThemeAction", "draw-as-radio", TRUE);
-    shell_action_set_property("Theme1Action", "draw-as-radio", TRUE);
-    shell_action_set_property("Theme2Action", "draw-as-radio", TRUE);
-    shell_action_set_property("Theme3Action", "draw-as-radio", TRUE);
-    shell_action_set_property("Theme4Action", "draw-as-radio", TRUE);
-    shell_action_set_property("Theme5Action", "draw-as-radio", TRUE);
-    shell_action_set_property("Theme6Action", "draw-as-radio", TRUE);
-#endif
+    if (shell->update_button)
+	gtk_widget_set_visible(shell->update_button, latest_ver > app_ver);
 
     shell->tree = tree_new();
     shell->info_tree = info_tree_new();
@@ -2151,10 +1500,10 @@ void shell_init(GSList * modules)
     update_tbl = g_hash_table_new_full(g_str_hash, g_str_equal,
                                        g_free, destroy_update_tbl_value);
 
-    gtk_box_pack_start(GTK_BOX(shell->hbox), shell->tree->scroll,
-                       FALSE, FALSE, 0);
-    gtk_paned_pack1(GTK_PANED(shell->vpaned), shell->info_tree->scroll,
-		    SHELL_PACK_RESIZE, SHELL_PACK_SHRINK);
+    gtk_box_prepend(GTK_BOX(shell->hbox), shell->tree->scroll);
+    gtk_paned_set_start_child(GTK_PANED(shell->vpaned), shell->info_tree->scroll);
+    gtk_paned_set_resize_start_child(GTK_PANED(shell->vpaned), TRUE);
+    gtk_paned_set_shrink_start_child(GTK_PANED(shell->vpaned), FALSE);
 
     gtk_notebook_append_page(GTK_NOTEBOOK(shell->notebook),
 			     shell->loadgraph,
@@ -2169,13 +1518,10 @@ void shell_init(GSList * modules)
 
     check_for_updates();
 
-    g_slist_foreach(shell->tree->modules, shell_add_modules_to_gui, shell->tree);
-    gtk_tree_view_expand_all(GTK_TREE_VIEW(shell->tree->view));
+    hi_tree_items_populate(shell->tree->items, shell->tree->modules);
 
-    gtk_widget_show_all(shell->hbox);
-
-    gtk_widget_hide(shell->notebook);
-    gtk_widget_hide(shell->note->event_box);
+    gtk_widget_set_visible(shell->notebook, FALSE);
+    gtk_widget_set_visible(shell->note->box, FALSE);
 
     g_idle_add(select_first_tree_item, NULL);
 }
@@ -2228,10 +1574,11 @@ static gboolean update_field(gpointer data)
             GtkTreeStore *store = GTK_TREE_STORE(shell->info_tree->model);
             gtk_tree_store_set(store, item->iter, INFO_TREE_COL_VALUE, value, -1);
         } else {
-            GList *children = gtk_container_get_children(GTK_CONTAINER(item->widget));
-            if (children && children->next->data && value)
-                gtk_label_set_markup(GTK_LABEL(children->next->data), value);
-            g_list_free(children);
+            GtkWidget *value_icon = gtk_widget_get_first_child(item->widget);
+            GtkWidget *value_label = value_icon ?
+                gtk_widget_get_next_sibling(value_icon) : NULL;
+            if (value_label && GTK_IS_LABEL(value_label) && value)
+                gtk_label_set_markup(GTK_LABEL(value_label), value);
         }
 
         g_free(value);
@@ -2256,31 +1603,22 @@ static gboolean update_field(gpointer data)
     return FALSE;
 }
 
-#if GTK_CHECK_VERSION(3, 0, 0)
-    #define RANGE_SET_VALUE(tree,scrollbar,value) {gtk_range_set_value(GTK_RANGE(gtk_scrolled_window_get_##scrollbar(GTK_SCROLLED_WINDOW(shell->tree->scroll))), value);}
-    #define RANGE_GET_VALUE(tree,scrollbar) gtk_range_get_value(GTK_RANGE(gtk_scrolled_window_get_##scrollbar(GTK_SCROLLED_WINDOW(shell->tree->scroll))))
-#else
-  #define _CONCAT(a,b) a ## b
-  #define CONCAT(a,b) _CONCAT(a,b)
-  #define RANGE_SET_VALUE(tree, scrollbar, value)			       \
-    do {								       \
-        GtkRange CONCAT(*range, __LINE__) =                                    \
-            GTK_RANGE(GTK_SCROLLED_WINDOW(shell->tree->scroll)->scrollbar);    \
-        gtk_range_set_value(CONCAT(range, __LINE__), value);                   \
-        gtk_adjustment_value_changed(GTK_ADJUSTMENT(                           \
-            gtk_range_get_adjustment(CONCAT(range, __LINE__))));               \
-    } while (0)
-  #define RANGE_GET_VALUE(tree, scrollbar)                                     \
-    gtk_range_get_value(                                                       \
-        GTK_RANGE(GTK_SCROLLED_WINDOW(shell->tree->scroll)->scrollbar))
-#endif
+/* The first argument names the Shell member holding the scrolled window. */
+#define RANGE_SET_VALUE(which, scrollbar, value)			       \
+    gtk_range_set_value(GTK_RANGE(gtk_scrolled_window_get_##scrollbar(	       \
+        GTK_SCROLLED_WINDOW(shell->which->scroll))), value)
+#define RANGE_GET_VALUE(which, scrollbar)				       \
+    gtk_range_get_value(GTK_RANGE(gtk_scrolled_window_get_##scrollbar(	       \
+        GTK_SCROLLED_WINDOW(shell->which->scroll))))
 
-static void destroy_widget(GtkWidget *widget, gpointer user_data) {
-    if(widget) gtk_widget_destroy(widget);
-}
 static void detail_view_clear(DetailView *detail_view)
 {
-    gtk_container_forall(GTK_CONTAINER(shell->detail_view->view), destroy_widget, NULL);
+    GtkWidget *view = shell->detail_view->view;
+    GtkWidget *child;
+
+    (void)detail_view;
+    while ((child = gtk_widget_get_first_child(view)) != NULL)
+        gtk_box_remove(GTK_BOX(view), child);
 }
 
 static gboolean reload_section(gpointer data)
@@ -2293,8 +1631,8 @@ static gboolean reload_section(gpointer data)
         double pos_info_scroll;
         double pos_detail_scroll;
 
-        /* Freeze window updates */
-        gdk_window_freeze_updates(gtk_widget_get_window(shell->window));
+        /* GTK4 has no window update freezing; the event pump below keeps the
+         * UI responsive while the section is rebuilt. */
 
         /* save current position */
         pos_info_scroll = RANGE_GET_VALUE(info_tree, vscrollbar);
@@ -2321,16 +1659,12 @@ static gboolean reload_section(gpointer data)
         /* restore position */
         if (pos_info_scroll) {
             if (strcmp(shell->selected_module->name, _("Network")) == 0) {
-                int ii = 5;
-                while (ii-- && gtk_events_pending() && !gtk_main_iteration_do(FALSE)) { ; }
+                shell_process_events(5);
             }
             RANGE_SET_VALUE(info_tree, vscrollbar, pos_info_scroll);
         }
         if (pos_detail_scroll)
             RANGE_SET_VALUE(detail_view, vscrollbar, pos_detail_scroll);
-
-        /* UnFreeze widget updates */
-        gdk_window_thaw_updates(gtk_widget_get_window(shell->window));
     }
 
     return FALSE;
@@ -2379,56 +1713,41 @@ static void set_view_type(ShellViewType viewtype, gboolean reload)
     switch (viewtype) {
     default:
     case SHELL_VIEW_NORMAL:
-        gtk_widget_show(shell->info_tree->scroll);
-        gtk_widget_hide(shell->notebook);
+        gtk_widget_set_visible(shell->info_tree->scroll, TRUE);
+        gtk_widget_set_visible(shell->notebook, FALSE);
 
         if (!reload) {
             gtk_tree_view_set_headers_visible(GTK_TREE_VIEW(shell->info_tree->view), FALSE);
         }
         break;
     case SHELL_VIEW_DUAL:
-        gtk_widget_show(shell->info_tree->scroll);
+        gtk_widget_set_visible(shell->info_tree->scroll, TRUE);
         gtk_notebook_set_current_page(GTK_NOTEBOOK(shell->notebook), 1);
-        gtk_widget_show(shell->notebook);
+        gtk_widget_set_visible(shell->notebook, TRUE);
 
         if (type_changed) {
-#if GTK_CHECK_VERSION(2, 18, 0)
-	    GtkAllocation* alloc = g_new(GtkAllocation, 1);
-            gtk_widget_get_allocation(shell->hbox, alloc);
-            gtk_paned_set_position(GTK_PANED(shell->vpaned), alloc->height / 2);
-            g_free(alloc);
-#else
             gtk_paned_set_position(GTK_PANED(shell->vpaned),
-                            shell->hbox->allocation.height / 2);
-#endif
+                                   gtk_widget_get_height(shell->hbox) / 2);
         }
         break;
     case SHELL_VIEW_LOAD_GRAPH:
-        gtk_widget_show(shell->info_tree->scroll);
+        gtk_widget_set_visible(shell->info_tree->scroll, TRUE);
         gtk_notebook_set_current_page(GTK_NOTEBOOK(shell->notebook), 0);
-        gtk_widget_show(shell->notebook);
+        gtk_widget_set_visible(shell->notebook, TRUE);
         live_graph_clear(LIVE_GRAPH(shell->loadgraph));
 
         if (type_changed) {
-#if GTK_CHECK_VERSION(2, 18, 0)
-            GtkAllocation* alloc = g_new(GtkAllocation, 1);
-            gtk_widget_get_allocation(shell->hbox, alloc);
             gtk_paned_set_position(GTK_PANED(shell->vpaned),
-                    alloc->height / 4 * 3);
-            g_free(alloc);
-#else
-            gtk_paned_set_position(GTK_PANED(shell->vpaned),
-                           shell->hbox->allocation.height / 4 * 3);
-#endif
+                                   gtk_widget_get_height(shell->hbox) / 4 * 3);
         }
         break;
     case SHELL_VIEW_PROGRESS_DUAL:
-	gtk_widget_show(shell->notebook);
+	gtk_widget_set_visible(shell->notebook, TRUE);
 
 	gtk_notebook_set_current_page(GTK_NOTEBOOK(shell->notebook), 1);
 	/* fallthrough */
     case SHELL_VIEW_PROGRESS:
-        gtk_widget_show(shell->info_tree->scroll);
+        gtk_widget_set_visible(shell->info_tree->scroll, TRUE);
 
 	if (!reload) {
          gtk_tree_view_column_set_visible(shell->info_tree->col_progress, TRUE);
@@ -2436,13 +1755,13 @@ static void set_view_type(ShellViewType viewtype, gboolean reload)
         }
 
 	if (viewtype == SHELL_VIEW_PROGRESS)
-		gtk_widget_hide(shell->notebook);
+		gtk_widget_set_visible(shell->notebook, FALSE);
 	break;
     case SHELL_VIEW_DETAIL:
         gtk_notebook_set_current_page(GTK_NOTEBOOK(shell->notebook), 1);
 
-        gtk_widget_show(shell->notebook);
-        gtk_widget_hide(shell->info_tree->scroll);
+        gtk_widget_set_visible(shell->notebook, TRUE);
+        gtk_widget_set_visible(shell->info_tree->scroll, FALSE);
     }
 }
 
@@ -2595,27 +1914,40 @@ static void group_handle_special(GKeyFile *key_file,
             g_free(tag);
 
             if (item) {
+                gboolean large = FALSE;
                 gchar *file = g_key_file_get_value(key_file, group, key, NULL);
-		GdkPixbuf *pixbuf;
-		if(strstr(file,"LARGE")==file){
-		    file=strreplace(file,"LARGE","");
-                     pixbuf = icon_cache_get_pixbuf_at_size(file, -1, 33);
-		} else {
-                     pixbuf = icon_cache_get_pixbuf_at_size(file, 22, 22);
-		}
+                GdkPixbuf *pixbuf;
 
-                g_free(file);
+                if (g_str_has_prefix(file, "LARGE")) {
+                    large = TRUE;
+                    file = strreplace(file, "LARGE", "");
+                }
+
+                pixbuf = icon_cache_get_pixbuf_at_size(file,
+                                                       large ? -1 : 22,
+                                                       large ? 33 : 22);
 
                 if (item->is_iter) {
                     gtk_tree_store_set(
                         GTK_TREE_STORE(shell->info_tree->model), item->iter,
                         INFO_TREE_COL_PBUF, pixbuf, -1);
                 } else {
-                    GList *children = gtk_container_get_children(GTK_CONTAINER(item->widget));
-                    gtk_image_set_from_pixbuf(GTK_IMAGE(children->data), pixbuf);
-                    gtk_widget_show(GTK_WIDGET(children->data));
-                    g_list_free(children);
+                    GtkWidget *icon = gtk_widget_get_first_child(item->widget);
+                    if (icon && GTK_IS_IMAGE(icon)) {
+                        GdkPaintable *paintable =
+                            icon_cache_get_paintable_at_size(
+                                file, large ? -1 : 22, large ? 33 : 22);
+                        if (paintable) {
+                            gtk_image_set_from_paintable(GTK_IMAGE(icon),
+                                                         paintable);
+                            g_object_unref(paintable);
+                            gtk_widget_set_visible(icon, TRUE);
+                        }
+                    }
                 }
+
+                g_object_unref(pixbuf);
+                g_free(file);
             }
         } else if (g_str_equal(key, "Zebra")) {
 #if GTK_CHECK_VERSION(3, 0, 0)
@@ -2793,12 +2125,12 @@ void shell_set_note_from_entry(ShellModuleEntry * entry)
 
 	if (note) {
 	    gtk_label_set_markup(GTK_LABEL(shell->note->label), note);
-	    gtk_widget_show(shell->note->event_box);
+	    gtk_widget_set_visible(shell->note->box, TRUE);
 	} else {
-	    gtk_widget_hide(shell->note->event_box);
+	    gtk_widget_set_visible(shell->note->box, FALSE);
 	}
     } else {
-	gtk_widget_hide(shell->note->event_box);
+	gtk_widget_set_visible(shell->note->box, FALSE);
     }
 }
 
@@ -2828,10 +2160,6 @@ static void module_selected_show_info_list(GKeyFile *key_file,
                                            gsize ngroups,
                                            gboolean reload)
 {
-#if GTK_CHECK_VERSION(3, 0, 0)
-    GtkCssProvider *provider;
-    provider = gtk_css_provider_new();
-#endif
     GtkTreeStore *store = GTK_TREE_STORE(shell->info_tree->model);
     GtkTreeSortable *sortable = GTK_TREE_SORTABLE(shell->info_tree->sort_model);
     /* to set natrual sort and date sort, ignore progress col */
@@ -2852,17 +2180,6 @@ static void module_selected_show_info_list(GKeyFile *key_file,
 
     gtk_tree_view_set_headers_visible(GTK_TREE_VIEW(shell->info_tree->view), FALSE);
 
-#if GTK_CHECK_VERSION(3, 0, 0)
-    if(params.theme>0){
-      if(params.darkmode){
-        gtk_css_provider_load_from_data(provider, "treeview { background-color: rgba(0xa0, 0xa0, 0xa0, 0.1); } treeview:selected { background-color: rgba(0x40, 0x60, 0xff, 1); } ", -1, NULL);
-        gtk_style_context_add_provider(gtk_widget_get_style_context(shell->info_tree->view), GTK_STYLE_PROVIDER(provider), GTK_STYLE_PROVIDER_PRIORITY_APPLICATION);
-      }else{
-        gtk_css_provider_load_from_data(provider, "treeview { background-color: rgba(0x60, 0x60, 0x60, 0.1); } treeview:selected { background-color: rgba(0x40, 0x60, 0xff, 1); } ", -1, NULL);
-        gtk_style_context_add_provider(gtk_widget_get_style_context(shell->info_tree->view), GTK_STYLE_PROVIDER(provider), GTK_STYLE_PROVIDER_PRIORITY_APPLICATION);
-      }
-    }
-#endif
 
     for (i = 0; groups[i]; i++) {
         gchar **keys = g_key_file_get_keys(key_file, groups[i], NULL, NULL);
@@ -3019,16 +2336,22 @@ static void module_selected_show_info_detail(GKeyFile *key_file,
             gtk_label_set_use_markup(GTK_LABEL(label), TRUE);
             GtkWidget *frame = gtk_frame_new(NULL);
             gtk_frame_set_label_widget(GTK_FRAME(frame), label);
-            gtk_frame_set_shadow_type(GTK_FRAME(frame), GTK_SHADOW_NONE);
             g_free(tmp);
 
-            gtk_container_set_border_width(GTK_CONTAINER(frame), 6);
-            gtk_box_pack_start(GTK_BOX(shell->detail_view->view), frame, FALSE,
-                               FALSE, 0);
+            gtk_widget_set_margin_start(frame, 6);
+            gtk_widget_set_margin_end(frame, 6);
+            gtk_widget_set_margin_top(frame, 6);
+            gtk_widget_set_margin_bottom(frame, 6);
+            gtk_box_append(GTK_BOX(shell->detail_view->view), frame);
 
-            GtkWidget *table = gtk_table_new(nkeys, 2, FALSE);
-            gtk_container_set_border_width(GTK_CONTAINER(table), 4);
-            gtk_container_add(GTK_CONTAINER(frame), table);
+            GtkWidget *table = gtk_grid_new();
+            gtk_grid_set_row_spacing(GTK_GRID(table), 4);
+            gtk_grid_set_column_spacing(GTK_GRID(table), 6);
+            gtk_widget_set_margin_start(table, 4);
+            gtk_widget_set_margin_end(table, 4);
+            gtk_widget_set_margin_top(table, 4);
+            gtk_widget_set_margin_bottom(table, 4);
+            gtk_frame_set_child(GTK_FRAME(frame), table);
 
             gint j, a = 0;
             for (j = 0; keys[j]; j++) {
@@ -3055,33 +2378,27 @@ static void module_selected_show_info_detail(GKeyFile *key_file,
 
                 GtkWidget *key_label = gtk_label_new(key_markup);
                 gtk_label_set_use_markup(GTK_LABEL(key_label), TRUE);
-                gtk_misc_set_alignment(GTK_MISC(key_label), 1.0f, 0.5f);
+                gtk_label_set_xalign(GTK_LABEL(key_label), 1.0f);
+                gtk_label_set_yalign(GTK_LABEL(key_label), 0.5f);
 
                 GtkWidget *value_label = gtk_label_new(value);
                 gtk_label_set_use_markup(GTK_LABEL(value_label), TRUE);
                 gtk_label_set_selectable(GTK_LABEL(value_label), TRUE);
-#if !GTK_CHECK_VERSION(3, 0, 0)
-                gtk_label_set_line_wrap(GTK_LABEL(value_label), TRUE);
-#endif
-                gtk_misc_set_alignment(GTK_MISC(value_label), 0.0f, 0.5f);
+                gtk_label_set_xalign(GTK_LABEL(value_label), 0.0f);
+                gtk_label_set_yalign(GTK_LABEL(value_label), 0.5f);
 
                 GtkWidget *value_icon = gtk_image_new();
 
-                GtkWidget *value_box = gtk_hbox_new(FALSE, 4);
-                gtk_box_pack_start(GTK_BOX(value_box), value_icon, FALSE, FALSE, 0);
-                gtk_box_pack_start(GTK_BOX(value_box), value_label, TRUE, TRUE, 0);
+                GtkWidget *value_box = gtk_box_new(GTK_ORIENTATION_HORIZONTAL, 4);
+                gtk_box_append(GTK_BOX(value_box), value_icon);
+                gtk_box_append(GTK_BOX(value_box), value_label);
+                gtk_widget_set_hexpand(value_box, TRUE);
 
                 g_signal_connect(key_label, "activate-link", G_CALLBACK(detail_activate_link), NULL);
                 g_signal_connect(value_label, "activate-link", G_CALLBACK(detail_activate_link), NULL);
 
-                gtk_widget_show(key_label);
-                gtk_widget_show(value_box);
-                gtk_widget_show(value_label);
-
-                gtk_table_attach(GTK_TABLE(table), key_label, 0, 1, j + a, j + a + 1,
-                                 GTK_FILL, GTK_FILL, 6, 4);
-                gtk_table_attach(GTK_TABLE(table), value_box, 1, 2, j + a, j + a + 1,
-                                 GTK_FILL | GTK_EXPAND, GTK_FILL, 0, 4);
+                gtk_grid_attach(GTK_GRID(table), key_label, 0, j + a, 1, 1);
+                gtk_grid_attach(GTK_GRID(table), value_box, 1, j + a, 1, 1);
 
                 if (v) {
                     a++; /* insert a row */
@@ -3089,14 +2406,13 @@ static void module_selected_show_info_detail(GKeyFile *key_file,
                     GtkWidget *vendor_label = gtk_label_new(vendor_markup);
                     gtk_label_set_use_markup(GTK_LABEL(vendor_label), TRUE);
                     gtk_label_set_selectable(GTK_LABEL(vendor_label), TRUE);
-                    gtk_misc_set_alignment(GTK_MISC(vendor_label), 0.0f, 0.5f);
+                    gtk_label_set_xalign(GTK_LABEL(vendor_label), 0.0f);
+                    gtk_label_set_yalign(GTK_LABEL(vendor_label), 0.5f);
                     g_signal_connect(vendor_label, "activate-link", G_CALLBACK(detail_activate_link), NULL);
-                    GtkWidget *vendor_box = gtk_hbox_new(FALSE, 4);
-                    gtk_box_pack_start(GTK_BOX(vendor_box), vendor_label, TRUE, TRUE, 0);
-                    gtk_table_attach(GTK_TABLE(table), vendor_box, 1, 2, j + a, j + a + 1,
-                                     GTK_FILL | GTK_EXPAND, GTK_FILL, 0, 4);
-                    gtk_widget_show(vendor_box);
-                    gtk_widget_show(vendor_label);
+                    GtkWidget *vendor_box = gtk_box_new(GTK_ORIENTATION_HORIZONTAL, 4);
+                    gtk_box_append(GTK_BOX(vendor_box), vendor_label);
+                    gtk_widget_set_hexpand(vendor_box, TRUE);
+                    gtk_grid_attach(GTK_GRID(table), vendor_box, 1, j + a, 1, 1);
                     g_free(vendor_markup);
                 }
 
@@ -3120,9 +2436,6 @@ static void module_selected_show_info_detail(GKeyFile *key_file,
                 g_free(key_markup);
             }
 
-            gtk_widget_show(table);
-            gtk_widget_show(label);
-            gtk_widget_show(frame);
         }
 
         g_strfreev(keys);
@@ -3270,57 +2583,45 @@ static void detail_view_add_item(DetailView *detail_view,
                                  gchar *name,
                                  gchar *value)
 {
-#if GTK_CHECK_VERSION(3, 0, 0)
-#else
-    GtkWidget *alignment;
-#endif
     GtkWidget *frame;
     GtkWidget *frame_label_box;
     GtkWidget *frame_image;
     GtkWidget *frame_label;
     GtkWidget *content;
+    GtkWidget *frame_box;
     gchar *temp;
+
+    (void)detail_view;
 
     temp = detail_view_clear_value(value);
 
     /* creates the frame */
     frame = gtk_frame_new(NULL);
-    gtk_frame_set_shadow_type(GTK_FRAME(frame), GTK_SHADOW_NONE);
 
-#if GTK_CHECK_VERSION(3, 0, 0)
     frame_label_box = gtk_box_new(GTK_ORIENTATION_HORIZONTAL, 5);
-#else
-    frame_label_box = gtk_hbox_new(FALSE, 5);
-#endif
     frame_image = icon_cache_get_image(icon);
     frame_label = gtk_label_new(name);
     gtk_label_set_use_markup(GTK_LABEL(frame_label), TRUE);
-    gtk_box_pack_start(GTK_BOX(frame_label_box), frame_image, FALSE, FALSE, 0);
-    gtk_box_pack_start(GTK_BOX(frame_label_box), frame_label, FALSE, FALSE, 0);
+    gtk_box_append(GTK_BOX(frame_label_box), frame_image);
+    gtk_box_append(GTK_BOX(frame_label_box), frame_label);
 
     content = gtk_label_new(temp);
-#if GTK_CHECK_VERSION(3, 0, 0)
-    GtkWidget *frame_box;
-    frame_box = gtk_box_new(GTK_ORIENTATION_HORIZONTAL, 5);
-    gtk_widget_set_margin_start(GTK_WIDGET(frame_box), 48);
-    gtk_box_pack_start(GTK_BOX(frame_box), content, FALSE, FALSE, 0);
-    gtk_container_add(GTK_CONTAINER(frame), frame_box);
-#else
-    alignment = gtk_alignment_new(0.5, 0.5, 1, 1);
-    gtk_alignment_set_padding(GTK_ALIGNMENT(alignment), 0, 0, 48, 0);
-    gtk_widget_show(alignment);
-    gtk_container_add(GTK_CONTAINER(frame), alignment);
-    gtk_misc_set_alignment(GTK_MISC(content), 0.0, 0.5);
-    gtk_container_add(GTK_CONTAINER(alignment), content);
-#endif
+    gtk_label_set_xalign(GTK_LABEL(content), 0.0);
+    gtk_label_set_yalign(GTK_LABEL(content), 0.5);
 
-    gtk_widget_show_all(frame);
-    gtk_widget_show_all(frame_label_box);
+    frame_box = gtk_box_new(GTK_ORIENTATION_HORIZONTAL, 5);
+    gtk_widget_set_margin_start(frame_box, 48);
+    gtk_box_append(GTK_BOX(frame_box), content);
+    gtk_frame_set_child(GTK_FRAME(frame), frame_box);
 
     gtk_frame_set_label_widget(GTK_FRAME(frame), frame_label_box);
 
     /* pack the item on the detail_view screen */
-    gtk_box_pack_start(GTK_BOX(shell->detail_view->view), frame, FALSE, FALSE, 4);
+    gtk_widget_set_margin_start(frame, 4);
+    gtk_widget_set_margin_end(frame, 4);
+    gtk_widget_set_margin_top(frame, 4);
+    gtk_widget_set_margin_bottom(frame, 4);
+    gtk_box_append(GTK_BOX(shell->detail_view->view), frame);
 
     g_free(temp);
 }
@@ -3328,19 +2629,23 @@ static void detail_view_add_item(DetailView *detail_view,
 static void detail_view_create_header(DetailView *detail_view,
                                         gchar *title)
 {
-    GtkWidget *header, *label;
+    GtkWidget *header;
     gchar *temp;
+
+    (void)detail_view;
 
     temp = g_strdup_printf(_("<b>%s \342\206\222 Summary</b>"), title);
 
-    header = gtk_menu_item_new_with_label(temp);
-    gtk_menu_item_select(GTK_MENU_ITEM(header));
-    gtk_widget_show(header);
+    header = gtk_label_new(temp);
+    gtk_label_set_use_markup(GTK_LABEL(header), TRUE);
+    gtk_label_set_xalign(GTK_LABEL(header), 0.0f);
+    gtk_widget_add_css_class(header, "title-4");
 
-    label = gtk_bin_get_child(GTK_BIN(header));
-    gtk_label_set_use_markup(GTK_LABEL(label), TRUE);
-
-    gtk_box_pack_start(GTK_BOX(shell->detail_view->view), header, FALSE, FALSE, 4);
+    gtk_widget_set_margin_start(header, 4);
+    gtk_widget_set_margin_end(header, 4);
+    gtk_widget_set_margin_top(header, 4);
+    gtk_widget_set_margin_bottom(header, 4);
+    gtk_box_append(GTK_BOX(shell->detail_view->view), header);
 
     g_free(temp);
 }
@@ -3402,37 +2707,36 @@ static void shell_show_detail_view(void)
 
 static void module_selected(gpointer data)
 {
-    ShellTree *shelltree = shell->tree;
-    GtkTreeModel *model = GTK_TREE_MODEL(shelltree->model);
-    GtkTreeIter iter, parent;
+    HiTreeItem *item;
     ShellModuleEntry *entry;
     static ShellModuleEntry *current = NULL;
     static gchar *current_module_name = NULL;
     static gboolean updating = FALSE;
 
-    /* Gets the currently selected item on the left-side TreeView; if there is
-       no selection, silently return */
-    if (!gtk_tree_selection_get_selected(shelltree->selection, &model, &iter)) {
-        return;
-    }
+    (void)data;
 
-    /* Mark the currently selected module as "unselected"; this is used to kill
+    /* The selection model is the flattened sidebar tree, so the selected item
+       is a GtkTreeListRow; if there is no selection, silently return. */
+    GtkTreeListRow *row =
+        GTK_TREE_LIST_ROW(gtk_single_selection_get_selected_item(shell->tree->selection));
+    if (!row)
+        return;
+
+    item = HI_TREE_ITEM(gtk_tree_list_row_get_item(row));
+
+    /* Mark the previously selected module as "unselected"; this is used to kill
        the update timeout. */
-    if (current) {
+    if (current)
         current->selected = FALSE;
-    }
 
     if (updating) {
+        g_object_unref(item);
         return;
-    } else {
-        updating = TRUE;
     }
 
-    if (!gtk_tree_model_iter_parent(model, &parent, &iter)) {
-        memcpy(&parent, &iter, sizeof(iter));
-    }
+    updating = TRUE;
 
-    gtk_tree_model_get(model, &parent, TREE_COL_MODULE, &shell->selected_module, -1);
+    shell->selected_module = hi_tree_item_get_module(item);
 
     gboolean module_changed = FALSE;
 
@@ -3449,9 +2753,9 @@ static void module_selected(gpointer data)
     }
 
     /* Get the current selection and shows its related info */
-    gtk_tree_model_get(model, &iter, TREE_COL_MODULE_ENTRY, &entry, -1);
+    entry = hi_tree_item_get_entry(item);
     if (entry && !entry->selected) {
-        gchar *title=NULL;
+        gchar *title = NULL;
 
         shell_status_set_enabled(TRUE);
         shell_status_update(_("Updating..."));
@@ -3459,13 +2763,8 @@ static void module_selected(gpointer data)
         shell->selected = entry;
         module_selected_show_info(entry, FALSE);
 
-        gtk_tree_view_columns_autosize(GTK_TREE_VIEW(shell->info_tree->view));
-
-	if(entry->flags & MODULE_FLAG_BENCHMARK) {
-	    //allow to scroll to selected THIS-Machine
-	} else {
+        if (!(entry->flags & MODULE_FLAG_BENCHMARK))
             RANGE_SET_VALUE(info_tree, vscrollbar, 0.0);
-	}
         RANGE_SET_VALUE(info_tree, hscrollbar, 0.0);
 
         if (shell->view_type == SHELL_VIEW_DETAIL || shell->view_type == SHELL_VIEW_DUAL) {
@@ -3477,30 +2776,32 @@ static void module_selected(gpointer data)
         shell_set_title(shell, title);
         g_free(title);
 
-        shell_action_set_enabled("RefreshAction", TRUE);
-        //shell_action_set_enabled("CopyAction", TRUE);
+        shell_action_set_enabled(HI_ACT_REFRESH, TRUE);
+        shell_action_set_enabled(HI_ACT_COPY, TRUE);
         shell_status_set_enabled(FALSE);
 
         /* clear search text when module changes */
         if (module_changed && shell->search_entry) {
-            gtk_entry_set_text(GTK_ENTRY(shell->search_entry), "");
+            gtk_editable_set_text(GTK_EDITABLE(shell->search_entry), "");
         }
     } else {
         shell_status_set_enabled(TRUE);
         shell_set_title(shell, NULL);
-        shell_action_set_enabled("RefreshAction", FALSE);
-        //shell_action_set_enabled("CopyAction", FALSE);
+        shell_action_set_enabled(HI_ACT_REFRESH, FALSE);
+        shell_action_set_enabled(HI_ACT_COPY, FALSE);
 
         gtk_tree_store_clear(GTK_TREE_STORE(shell->info_tree->model));
         set_view_type(SHELL_VIEW_NORMAL, FALSE);
 
-        if (shell->selected_module->summaryfunc) {
-	    shell_show_detail_view();
+        if (shell->selected_module && shell->selected_module->summaryfunc) {
+            shell_show_detail_view();
         }
         shell_status_set_enabled(FALSE);
     }
+
     current = entry;
     updating = FALSE;
+    g_object_unref(item);
 }
 
 static void info_selected(GtkTreeSelection * ts, gpointer data)
@@ -3543,10 +2844,9 @@ static ShellInfoTree *info_tree_new(void)
 
     info = g_new0(ShellInfoTree, 1);
 
-    scroll = gtk_scrolled_window_new(NULL, NULL);
+    scroll = gtk_scrolled_window_new();
 
-    gtk_scrolled_window_set_shadow_type(GTK_SCROLLED_WINDOW
-					(scroll), GTK_SHADOW_IN);
+    gtk_scrolled_window_set_has_frame(GTK_SCROLLED_WINDOW(scroll), TRUE);
     gtk_scrolled_window_set_policy(GTK_SCROLLED_WINDOW(scroll),
 				   GTK_POLICY_AUTOMATIC,
 				   GTK_POLICY_ALWAYS);
@@ -3562,8 +2862,7 @@ static ShellInfoTree *info_tree_new(void)
     gtk_tree_view_set_headers_visible(GTK_TREE_VIEW(treeview), FALSE);
     gtk_tree_view_set_headers_clickable(GTK_TREE_VIEW(treeview), TRUE);
 
-    gtk_widget_add_events(treeview, GDK_BUTTON_PRESS_MASK);
-    g_signal_connect(treeview, "button-press-event", G_CALLBACK(on_info_tree_popup_menu), treeview);
+    info_tree_context_menu_new(treeview, GTK_TREE_VIEW(treeview));
 
     info->col_progress = column = gtk_tree_view_column_new();
     gtk_tree_view_column_set_visible(column, FALSE);
@@ -3631,7 +2930,7 @@ static ShellInfoTree *info_tree_new(void)
 
     g_signal_connect(G_OBJECT(sel), "changed", (GCallback)info_selected, info);
 
-    gtk_container_add(GTK_CONTAINER(scroll), treeview);
+    gtk_scrolled_window_set_child(GTK_SCROLLED_WINDOW(scroll), treeview);
 
     info->scroll = scroll;
     info->view = treeview;
@@ -3643,84 +2942,120 @@ static ShellInfoTree *info_tree_new(void)
     info->default_sort_column = -1;
     info->default_sort_order  = GTK_SORT_ASCENDING;
 
-    gtk_widget_show_all(scroll);
-
     return info;
+}
+
+/* Sidebar rows are HiTreeItem objects: the top level lists the modules and
+ * every module row owns a GListStore of its entries.  GtkTreeListModel
+ * flattens the two levels for GtkListView, and GtkTreeExpander draws the
+ * disclosure triangle.  The child model factory lives in shellrows.c because
+ * the report dialog builds a second GtkTreeListModel over the same rows. */
+static void sidebar_row_setup(GtkSignalListItemFactory * f, GtkListItem * li,
+                              gpointer data)
+{
+    (void)f;
+    (void)data;
+
+    GtkWidget *expander = gtk_tree_expander_new();
+    GtkWidget *box = gtk_box_new(GTK_ORIENTATION_HORIZONTAL, 6);
+
+    gtk_widget_set_hexpand(box, TRUE);
+    gtk_box_append(GTK_BOX(box), gtk_image_new());
+    gtk_box_append(GTK_BOX(box), gtk_label_new(NULL));
+    gtk_tree_expander_set_child(GTK_TREE_EXPANDER(expander), box);
+
+    gtk_list_item_set_child(li, expander);
+}
+
+static void sidebar_row_bind(GtkSignalListItemFactory * f, GtkListItem * li,
+                             gpointer data)
+{
+    (void)f;
+    (void)data;
+
+    GtkTreeListRow *row = GTK_TREE_LIST_ROW(gtk_list_item_get_item(li));
+    HiTreeItem *item = HI_TREE_ITEM(gtk_tree_list_row_get_item(row));
+    GtkWidget *expander = gtk_list_item_get_child(li);
+    GtkWidget *box = gtk_tree_expander_get_child(GTK_TREE_EXPANDER(expander));
+    GtkWidget *image = gtk_widget_get_first_child(box);
+    GtkWidget *label = gtk_widget_get_next_sibling(image);
+
+    gtk_tree_expander_set_list_row(GTK_TREE_EXPANDER(expander), row);
+    gtk_image_set_pixel_size(GTK_IMAGE(image), 16);
+    GdkPaintable *icon = hi_tree_item_get_icon(item);
+    if (icon)
+        gtk_image_set_from_paintable(GTK_IMAGE(image), icon);
+    else
+        gtk_image_set_from_icon_name(GTK_IMAGE(image),
+                                     "application-x-executable-symbolic");
+    gtk_label_set_markup(GTK_LABEL(label), hi_tree_item_get_markup(item));
+    g_object_unref(item);
+}
+
+static void sidebar_row_unbind(GtkSignalListItemFactory * f, GtkListItem * li,
+                               gpointer data)
+{
+    (void)f;
+    (void)data;
+
+    GtkWidget *expander = gtk_list_item_get_child(li);
+    GtkWidget *box = expander ? gtk_tree_expander_get_child(GTK_TREE_EXPANDER(expander)) : NULL;
+
+    if (box)
+        gtk_image_set_from_paintable(GTK_IMAGE(gtk_widget_get_first_child(box)), NULL);
+}
+
+static void sidebar_selection_changed(GObject * sel, GParamSpec * pspec,
+                                      gpointer data)
+{
+    (void)sel;
+    (void)pspec;
+    (void)data;
+
+    module_selected(NULL);
 }
 
 static ShellTree *tree_new()
 {
     ShellTree *shelltree;
-    GtkWidget *treeview, *scroll;
-    GtkTreeModel *model;
-    GtkTreeStore *store;
-    GtkCellRenderer *cr_text, *cr_pbuf;
-    GtkTreeViewColumn *column;
-    GtkTreeSelection *sel;
-#if GTK_CHECK_VERSION(3, 0, 0)
-    GtkCssProvider *provider;
-    provider = gtk_css_provider_new();
-#endif
+    GtkWidget *scroll, *view;
+    GtkListItemFactory *factory;
 
     shelltree = g_new0(ShellTree, 1);
 
-    scroll = gtk_scrolled_window_new(NULL, NULL);
-    gtk_scrolled_window_set_shadow_type(GTK_SCROLLED_WINDOW
-					(scroll), GTK_SHADOW_IN);
+    scroll = gtk_scrolled_window_new();
+    gtk_scrolled_window_set_has_frame(GTK_SCROLLED_WINDOW(scroll), TRUE);
     gtk_scrolled_window_set_policy(GTK_SCROLLED_WINDOW(scroll),
 				   GTK_POLICY_NEVER,
 				   GTK_POLICY_AUTOMATIC);
 
+    shelltree->items = g_list_store_new(HI_TYPE_TREE_ITEM);
+    shelltree->model = gtk_tree_list_model_new(G_LIST_MODEL(shelltree->items),
+					       FALSE, TRUE,
+					       hi_tree_item_child_model,
+					       NULL, NULL);
+    shelltree->selection = gtk_single_selection_new(G_LIST_MODEL(shelltree->model));
+    /* A module row carries no information of its own. */
+    gtk_single_selection_set_autoselect(shelltree->selection, FALSE);
 
-    store = gtk_tree_store_new(TREE_NCOL, GDK_TYPE_PIXBUF, G_TYPE_STRING,
-			       G_TYPE_POINTER, G_TYPE_POINTER, G_TYPE_BOOLEAN);
-    model = GTK_TREE_MODEL(store);
-    treeview = gtk_tree_view_new_with_model(model);
-    gtk_tree_view_set_headers_visible(GTK_TREE_VIEW(treeview), FALSE);
+    factory = gtk_signal_list_item_factory_new();
+    g_signal_connect(factory, "setup", G_CALLBACK(sidebar_row_setup), NULL);
+    g_signal_connect(factory, "bind", G_CALLBACK(sidebar_row_bind), NULL);
+    g_signal_connect(factory, "unbind", G_CALLBACK(sidebar_row_unbind), NULL);
 
-#if GTK_CHECK_VERSION(2,12,0)
-    gtk_tree_view_set_show_expanders(GTK_TREE_VIEW(treeview), FALSE);
-    gtk_tree_view_set_level_indentation(GTK_TREE_VIEW(treeview), 24);
-#endif
+    view = gtk_list_view_new(GTK_SELECTION_MODEL(shelltree->selection), factory);
+    g_object_unref(factory);
+    gtk_list_view_set_show_separators(GTK_LIST_VIEW(view), TRUE);
+    gtk_list_view_set_single_click_activate(GTK_LIST_VIEW(view), TRUE);
 
-    column = gtk_tree_view_column_new();
-    gtk_tree_view_append_column(GTK_TREE_VIEW(treeview), column);
+    g_signal_connect(shelltree->selection, "notify::selected",
+                     G_CALLBACK(sidebar_selection_changed), NULL);
 
-    cr_pbuf = gtk_cell_renderer_pixbuf_new();
-    cr_text = gtk_cell_renderer_text_new();
-    gtk_tree_view_column_pack_start(column, cr_pbuf, FALSE);
-    gtk_tree_view_column_pack_start(column, cr_text, TRUE);
-
-    gtk_tree_view_column_add_attribute(column, cr_pbuf, "pixbuf",
-				       TREE_COL_PBUF);
-    gtk_tree_view_column_add_attribute(column, cr_text, "markup",
-				       TREE_COL_NAME);
-
-    sel = gtk_tree_view_get_selection(GTK_TREE_VIEW(treeview));
-    g_signal_connect(G_OBJECT(sel), "changed", (GCallback) module_selected,
-		     NULL);
-
-    gtk_container_add(GTK_CONTAINER(scroll), treeview);
-
-#if GTK_CHECK_VERSION(3, 0, 0)
-    if(params.theme>0){
-        if(params.darkmode){
-            gtk_css_provider_load_from_data(provider, "treeview { background-color: rgba(0xa0, 0xa0, 0xa0, 0.1); } treeview:selected { background-color: rgba(0x40, 0x60, 0xff, 1); } ", -1, NULL);
-            gtk_style_context_add_provider(gtk_widget_get_style_context(treeview), GTK_STYLE_PROVIDER(provider), GTK_STYLE_PROVIDER_PRIORITY_APPLICATION);
-        } else {
-            gtk_css_provider_load_from_data(provider, "treeview { background-color: rgba(0x60, 0x60, 0x60, 0.1); } treeview:selected { background-color: rgba(0x40, 0x60, 0xff, 1); } ", -1, NULL);
-            gtk_style_context_add_provider(gtk_widget_get_style_context(treeview), GTK_STYLE_PROVIDER(provider), GTK_STYLE_PROVIDER_PRIORITY_APPLICATION);
-        }
-    }
-#endif
+    gtk_scrolled_window_set_child(GTK_SCROLLED_WINDOW(scroll), view);
 
     shelltree->scroll = scroll;
-    shelltree->view = treeview;
-    shelltree->model = model;
+    shelltree->view = view;
     shelltree->modules = NULL;
-    shelltree->selection = sel;
-
-    gtk_widget_show_all(scroll);
 
     return shelltree;
 }

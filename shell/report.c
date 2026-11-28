@@ -22,14 +22,16 @@
 #include <string.h>
 #include <shell.h>
 #include <iconcache.h>
+#include <shellapp.h>
 #include <hardinfo.h>
 #include <config.h>
 #include "uri_handler.h"
+#include "shellrows.h"
 
 gint columns=0;//set by subtitle and propagates down
 gint cols=0;//set by details and propagates down
 
-static ReportDialog *report_dialog_new(GtkTreeModel * model,
+static ReportDialog *report_dialog_new(GListStore * model,
 				       GtkWidget * parent);
 static void set_all_active(ReportDialog * rd, gboolean setting);
 
@@ -743,50 +745,42 @@ static void report_text_key_value(ReportContext * ctx, gchar *key, gchar *value,
 
 static GSList *report_create_module_list_from_dialog(ReportDialog * rd)
 {
-    ShellModule *module;
+    GListStore *model = rd->model;
     GSList *modules = NULL;
-    GtkTreeModel *model = rd->model;
-    GtkTreeIter iter;
 
-    gtk_tree_model_get_iter_first(model, &iter);
-    do {
-	gboolean selected;
-	gchar *name;
+    for (guint i = 0; i < g_list_model_get_n_items(G_LIST_MODEL(model)); i++) {
+        HiTreeItem *item = g_list_model_get_item(G_LIST_MODEL(model), i);
+        ShellModule *module;
+        GListStore *children;
 
-	gtk_tree_model_get(model, &iter, TREE_COL_SEL, &selected, -1);
-	if (!selected)
-	    continue;
+        if (!item)
+            continue;
 
-	module = g_new0(ShellModule, 1);
+        if (!hi_tree_item_get_selected(item)) {
+            g_object_unref(item);
+            continue;
+        }
 
-	gtk_tree_model_get(model, &iter, TREE_COL_NAME, &name, -1);
-	module->name = name;
-	module->entries = NULL;
+        module = g_new0(ShellModule, 1);
+        module->name = g_strdup(hi_tree_item_get_module(item)->name);
+        module->entries = NULL;
 
-	if (gtk_tree_model_iter_has_child(model, &iter)) {
-	    ShellModuleEntry *entry;
+        children = hi_tree_item_get_children(item);
+        for (guint j = 0; children &&
+             j < g_list_model_get_n_items(G_LIST_MODEL(children)); j++) {
+            HiTreeItem *child = g_list_model_get_item(G_LIST_MODEL(children), j);
 
-	    gint children = gtk_tree_model_iter_n_children(model, &iter);
-	    gint i;
+            if (child) {
+                if (hi_tree_item_get_selected(child))
+                    module->entries = g_slist_append(module->entries,
+                                    hi_tree_item_get_entry(child));
+                g_object_unref(child);
+            }
+        }
 
-	    for (i = 0; i < children; i++) {
-		GtkTreeIter child;
-
-		gtk_tree_model_iter_nth_child(model, &child, &iter, i);
-
-		gtk_tree_model_get(model, &child, TREE_COL_SEL, &selected,
-				   -1);
-		if (!selected)
-		    continue;
-
-		gtk_tree_model_get(model, &child, TREE_COL_MODULE_ENTRY, &entry,
-				   -1);
-		module->entries = g_slist_append(module->entries, entry);
-	    }
-	}
-
-	modules = g_slist_append(modules, module);
-    } while (gtk_tree_model_iter_next(rd->model, &iter));
+        modules = g_slist_append(modules, module);
+        g_object_unref(item);
+    }
 
     return modules;
 }
@@ -847,6 +841,7 @@ void report_module_list_free(GSList * modules)
     for (m = modules; m; m = m->next) {
 	ShellModule *module = (ShellModule *) m->data;
 
+	g_free(module->name);
 	g_slist_free(module->entries);
     }
 
@@ -858,7 +853,6 @@ static gchar *report_get_filename(void)
     GtkWidget *dialog;
     gchar *filename = NULL;
 
-#if GTK_CHECK_VERSION(3, 0, 0)
     dialog = gtk_file_chooser_dialog_new(_("Save File"),
 					 NULL,
 					 GTK_FILE_CHOOSER_ACTION_SAVE,
@@ -866,27 +860,16 @@ static gchar *report_get_filename(void)
 					 GTK_RESPONSE_CANCEL,
 					 _("_Save"),
 					 GTK_RESPONSE_ACCEPT, NULL);
-#else
-    dialog = gtk_file_chooser_dialog_new(_("Save File"),
-					 NULL,
-					 GTK_FILE_CHOOSER_ACTION_SAVE,
-					 GTK_STOCK_CANCEL,
-					 GTK_RESPONSE_CANCEL,
-					 GTK_STOCK_SAVE,
-					 GTK_RESPONSE_ACCEPT, NULL);
-#endif
 
     gtk_file_chooser_set_current_name(GTK_FILE_CHOOSER(dialog),
 				      "hardinfo2_report");
 
     file_chooser_add_filters(dialog, file_types);
-    file_chooser_open_expander(dialog);
 
-    if (gtk_dialog_run(GTK_DIALOG(dialog)) == GTK_RESPONSE_ACCEPT) {
+    if (shell_run_dialog(dialog) == GTK_RESPONSE_ACCEPT) {
 	gchar *ext = file_chooser_get_extension(dialog, file_types);
 	filename = file_chooser_build_filename(dialog, ext);
     }
-    gtk_widget_destroy(dialog);
     return filename;
 }
 
@@ -1020,9 +1003,8 @@ gchar *report_create_from_module_list_format(GSList * modules,
     return retval;
 }
 
-static gboolean report_generate(ReportDialog * rd)
+static gboolean report_generate(GSList * modules)
 {
-    GSList *modules;
     ReportContext *ctx;
     ReportContext *(*create_context) ();
     gchar *file;
@@ -1050,38 +1032,32 @@ static gboolean report_generate(ReportDialog * rd)
     }
 
     ctx = create_context();
-    modules = report_create_module_list_from_dialog(rd);
 
     report_create_from_module_list(ctx, modules);
     fputs(ctx->output, stream);
     fclose(stream);
 
     if (ctx->format == REPORT_FORMAT_HTML) {
-	GtkWidget *dialog;
-	dialog = gtk_message_dialog_new(GTK_WINDOW(shell_get_main_shell()->window),
-					GTK_DIALOG_DESTROY_WITH_PARENT,
-					GTK_MESSAGE_QUESTION,
-					GTK_BUTTONS_NONE,
-					_("Open the report with your web browser?"));
-#if GTK_CHECK_VERSION(3, 0, 0)
-        gtk_dialog_add_buttons(GTK_DIALOG(dialog),
-			       _("_No"), GTK_RESPONSE_REJECT,
-			       _("_Open"), GTK_RESPONSE_ACCEPT, NULL);
-#else
-	gtk_dialog_add_buttons(GTK_DIALOG(dialog),
-			       GTK_STOCK_NO, GTK_RESPONSE_REJECT,
-			       GTK_STOCK_OPEN, GTK_RESPONSE_ACCEPT, NULL);
-#endif
-	if (gtk_dialog_run(GTK_DIALOG(dialog)) == GTK_RESPONSE_ACCEPT) {
-	    gchar *temp;
+        const char *buttons[] = { _("_No"), _("_Open") };
+        GtkAlertDialog *dialog;
 
-	    temp = g_strdup_printf("file://%s", file);
-	    uri_open(temp);
+        dialog = gtk_alert_dialog_new("%s",
+                                      _("Open the report with your web browser?"));
+        gtk_alert_dialog_set_modal(dialog, TRUE);
+        gtk_alert_dialog_set_buttons(dialog, buttons);
+        gtk_alert_dialog_set_cancel_button(dialog, 0);
+        gtk_alert_dialog_set_default_button(dialog, 1);
 
-	    g_free(temp);
+        if (shell_alert_dialog_run(dialog,
+                                   GTK_WINDOW(shell_get_main_shell()->window)) == 1) {
+            gchar *temp = g_strdup_printf("file://%s", file);
+
+            uri_open(temp);
+
+            g_free(temp);
         }
 
-	gtk_widget_destroy(dialog);
+        g_object_unref(dialog);
     }
 
     report_context_free(ctx);
@@ -1091,18 +1067,22 @@ static gboolean report_generate(ReportDialog * rd)
     return TRUE;
 }
 
-void report_dialog_show(GtkTreeModel * model, GtkWidget * parent)
+void report_dialog_show(GListStore * model, GtkWidget * parent)
 {
-    gboolean success;
+    gboolean success = FALSE;
     ReportDialog *rd = report_dialog_new(model, parent);
+    GSList *modules = NULL;
 
-    if (gtk_dialog_run(GTK_DIALOG(rd->dialog)) == GTK_RESPONSE_ACCEPT) {
+    /* shell_run_dialog() destroys the dialog; the toggles live in the shared
+     * sidebar model, so the selection survives and can be read afterwards. */
+    if (shell_run_dialog(rd->dialog) == GTK_RESPONSE_ACCEPT) {
+	modules = report_create_module_list_from_dialog(rd);
+
 	shell_status_update(_("Generating report..."));
-	gtk_widget_hide(rd->dialog);
 	shell_view_set_enabled(FALSE);
 	shell_status_set_enabled(TRUE);
 
-	success = report_generate(rd);
+	success = report_generate(modules);
 
 	shell_status_set_enabled(FALSE);
 
@@ -1113,40 +1093,40 @@ void report_dialog_show(GtkTreeModel * model, GtkWidget * parent)
     }
 
     set_all_active(rd, FALSE);
-    gtk_widget_destroy(rd->dialog);
     g_free(rd);
 }
 
-static void
-set_children_active(GtkTreeModel * model, GtkTreeIter * iter,
-		    gboolean setting)
+static void set_children_active(HiTreeItem * item, gboolean setting)
 {
-    if (gtk_tree_model_iter_has_child(model, iter)) {
-	gint children = gtk_tree_model_iter_n_children(model, iter);
+    GListStore *children = hi_tree_item_get_children(item);
 
-	gtk_tree_store_set(GTK_TREE_STORE(model), iter, TREE_COL_SEL,
-			   setting, -1);
+    if (!children)
+        return;
 
-	for (children--; children >= 0; children--) {
-	    GtkTreeIter child;
+    hi_tree_item_set_selected(item, setting);
 
-	    gtk_tree_model_iter_nth_child(model, &child, iter, children);
-	    gtk_tree_store_set(GTK_TREE_STORE(model), &child, TREE_COL_SEL,
-			       setting, -1);
-	}
+    for (guint i = 0; i < g_list_model_get_n_items(G_LIST_MODEL(children)); i++) {
+        HiTreeItem *child = g_list_model_get_item(G_LIST_MODEL(children), i);
+
+        if (child) {
+            hi_tree_item_set_selected(child, setting);
+            g_object_unref(child);
+        }
     }
 }
 
 static void set_all_active(ReportDialog * rd, gboolean setting)
 {
-    GtkTreeIter iter;
-    GtkTreeModel *model = rd->model;
+    GListStore *model = rd->model;
 
-    gtk_tree_model_get_iter_first(model, &iter);
+    for (guint i = 0; i < g_list_model_get_n_items(G_LIST_MODEL(model)); i++) {
+        HiTreeItem *item = g_list_model_get_item(G_LIST_MODEL(model), i);
 
-    do {
-	set_children_active(model, &iter, setting);
-    } while (gtk_tree_model_iter_next(model, &iter));
+        if (item) {
+            set_children_active(item, setting);
+            g_object_unref(item);
+        }
+    }
 }
 
 static void report_dialog_sel_none(GtkWidget * widget, ReportDialog * rd)
@@ -1159,207 +1139,210 @@ static void report_dialog_sel_all(GtkWidget * widget, ReportDialog * rd)
     set_all_active(rd, TRUE);
 }
 
-static void
-report_dialog_sel_toggle(GtkCellRendererToggle * cellrenderertoggle,
-			 gchar * path_str, ReportDialog * rd)
+/* Rows are recycled, so the item a check button stands for is stashed on the
+ * widget for as long as the row is bound. */
+static void report_dialog_sel_toggled(GtkCheckButton * check, gpointer data)
 {
-    GtkTreeModel *model = rd->model;
-    GtkTreeIter iter;
-    GtkTreePath *path = gtk_tree_path_new_from_string(path_str);
-    gboolean active;
+    ReportDialog *rd = (ReportDialog *)data;
+    HiTreeItem *item = g_object_get_data(G_OBJECT(check), "report-row");
+    GListStore *model = rd->model;
+    guint pos;
 
-    gtk_tree_model_get_iter(model, &iter, path);
-    gtk_tree_model_get(model, &iter, TREE_COL_SEL, &active, -1);
+    if (!item)
+        return;
 
-    active = !active;
-    gtk_tree_store_set(GTK_TREE_STORE(model), &iter, TREE_COL_SEL, active,
-		       -1);
-    set_children_active(model, &iter, active);
+    const gboolean active = gtk_check_button_get_active(check);
 
-    if (active) {
-        GtkTreeIter parent;
+    set_children_active(item, active);
 
-        if (gtk_tree_model_iter_parent(model, &parent, &iter)) {
-            gtk_tree_store_set(GTK_TREE_STORE(model), &parent,
-                               TREE_COL_SEL, active, -1);
+    /* Selecting an entry has to select its module as well. */
+    if (active && !g_list_store_find(model, item, &pos)) {
+        for (guint i = 0; i < g_list_model_get_n_items(G_LIST_MODEL(model)); i++) {
+            HiTreeItem *mod = g_list_model_get_item(G_LIST_MODEL(model), i);
+            GListStore *kids = mod ? hi_tree_item_get_children(mod) : NULL;
+            const gboolean found = kids && g_list_store_find(kids, item, &pos);
+
+            if (found)
+                hi_tree_item_set_selected(mod, TRUE);
+
+            g_clear_object(&mod);
+            if (found)
+                break;
         }
     }
+}
 
-    gtk_tree_path_free(path);
+static void report_row_setup(GtkSignalListItemFactory * f, GtkListItem * li,
+			     gpointer data)
+{
+    (void)f;
+
+    GtkWidget *expander = gtk_tree_expander_new();
+    GtkWidget *box = gtk_box_new(GTK_ORIENTATION_HORIZONTAL, 6);
+    GtkWidget *check = gtk_check_button_new();
+    GtkWidget *image = gtk_image_new();
+    GtkWidget *label = gtk_label_new(NULL);
+
+    gtk_widget_set_valign(check, GTK_ALIGN_CENTER);
+    gtk_box_append(GTK_BOX(box), check);
+    gtk_box_append(GTK_BOX(box), image);
+    gtk_box_append(GTK_BOX(box), label);
+    gtk_tree_expander_set_child(GTK_TREE_EXPANDER(expander), box);
+    gtk_list_item_set_child(li, expander);
+
+    g_object_set_data(G_OBJECT(li), "report-dialog", data);
+    g_signal_connect(check, "toggled", G_CALLBACK(report_dialog_sel_toggled), data);
+}
+
+static void report_row_bind(GtkSignalListItemFactory * f, GtkListItem * li,
+			    gpointer data)
+{
+    (void)f;
+    (void)data;
+
+    GtkTreeListRow *row = GTK_TREE_LIST_ROW(gtk_list_item_get_item(li));
+    HiTreeItem *item = HI_TREE_ITEM(gtk_tree_list_row_get_item(row));
+    GtkWidget *expander = gtk_list_item_get_child(li);
+    GtkWidget *box = gtk_tree_expander_get_child(GTK_TREE_EXPANDER(expander));
+    GtkWidget *check = gtk_widget_get_first_child(box);
+    GtkWidget *image = gtk_widget_get_next_sibling(check);
+    GtkWidget *label = gtk_widget_get_next_sibling(image);
+
+    gtk_tree_expander_set_list_row(GTK_TREE_EXPANDER(expander), row);
+    gtk_image_set_pixel_size(GTK_IMAGE(image), 16);
+    GdkPaintable *icon = hi_tree_item_get_icon(item);
+    if (icon)
+        gtk_image_set_from_paintable(GTK_IMAGE(image), icon);
+    else
+        gtk_image_set_from_icon_name(GTK_IMAGE(image),
+                                     "application-x-executable-symbolic");
+    gtk_label_set_markup(GTK_LABEL(label), hi_tree_item_get_markup(item));
+    gtk_check_button_set_active(GTK_CHECK_BUTTON(check),
+                                hi_tree_item_get_selected(item));
+
+    g_object_set_data_full(G_OBJECT(check), "report-row",
+                           g_object_ref(item), g_object_unref);
+    g_object_unref(item);
+}
+
+static void report_row_unbind(GtkSignalListItemFactory * f, GtkListItem * li,
+			      gpointer data)
+{
+    (void)f;
+    (void)data;
+
+    GtkWidget *expander = gtk_list_item_get_child(li);
+    GtkWidget *box = expander ?
+        gtk_tree_expander_get_child(GTK_TREE_EXPANDER(expander)) : NULL;
+
+    if (box) {
+        GtkWidget *check = gtk_widget_get_first_child(box);
+
+        g_object_set_data(G_OBJECT(check), "report-row", NULL);
+        gtk_image_set_from_paintable(GTK_IMAGE(gtk_widget_get_next_sibling(check)),
+                                     NULL);
+    }
 }
 
 static ReportDialog
-    * report_dialog_new(GtkTreeModel * model, GtkWidget * parent)
+    * report_dialog_new(GListStore * model, GtkWidget * parent)
 {
     ReportDialog *rd;
     GtkWidget *dialog;
-    GtkWidget *dialog1_vbox;
+    GtkWidget *content_area;
     GtkWidget *scrolledwindow2;
     GtkWidget *treeview2;
     GtkWidget *vbuttonbox3;
     GtkWidget *button3;
     GtkWidget *button6;
-    GtkWidget *dialog1_action_area;
     GtkWidget *button8;
     GtkWidget *button7;
     GtkWidget *label;
     GtkWidget *hbox;
-
-    GtkTreeViewColumn *column;
-    GtkCellRenderer *cr_text, *cr_pbuf, *cr_toggle;
+    GtkTreeListModel *tree_model;
 
     rd = g_new0(ReportDialog, 1);
 
     dialog = gtk_dialog_new();
     gtk_window_set_title(GTK_WINDOW(dialog), _("Generate Report"));
-    gtk_container_set_border_width(GTK_CONTAINER(dialog), 5);
-    gtk_window_set_icon(GTK_WINDOW(dialog), icon_cache_get_pixbuf("report.svg"));
-    gtk_window_set_default_size(GTK_WINDOW(dialog), 420*params.scale, 260*params.scale);
-    gtk_window_set_transient_for(GTK_WINDOW(dialog), GTK_WINDOW(parent));
-    gtk_window_set_position(GTK_WINDOW(dialog),
-			    GTK_WIN_POS_CENTER_ON_PARENT);
-    gtk_window_set_type_hint(GTK_WINDOW(dialog),
-			     GDK_WINDOW_TYPE_HINT_DIALOG);
+    gtk_window_set_icon_name(GTK_WINDOW(dialog), "hardinfo2");
+    gtk_window_set_default_size(GTK_WINDOW(dialog), 420, 260);
+    if (parent)
+        gtk_window_set_transient_for(GTK_WINDOW(dialog), GTK_WINDOW(parent));
+    gtk_window_set_modal(GTK_WINDOW(dialog), TRUE);
 
-#if GTK_CHECK_VERSION(2, 14, 0)
-    dialog1_vbox = gtk_dialog_get_content_area(GTK_DIALOG(dialog));
-#else
-    dialog1_vbox = GTK_DIALOG(dialog)->vbox;
-#endif
-    gtk_box_set_spacing(GTK_BOX(dialog1_vbox), 5);
-    gtk_container_set_border_width(GTK_CONTAINER(dialog1_vbox), 4);
-    gtk_widget_show(dialog1_vbox);
+    content_area = gtk_dialog_get_content_area(GTK_DIALOG(dialog));
+    gtk_box_set_spacing(GTK_BOX(content_area), 5);
+    gtk_widget_set_margin_start(content_area, 4);
+    gtk_widget_set_margin_end(content_area, 4);
+    gtk_widget_set_margin_top(content_area, 4);
+    gtk_widget_set_margin_bottom(content_area, 4);
 
-#if GTK_CHECK_VERSION(3, 0, 0)
     hbox = gtk_box_new(GTK_ORIENTATION_HORIZONTAL, 5);
-#else
-    hbox = gtk_hbox_new(FALSE, 5);
-#endif
-    gtk_box_pack_start(GTK_BOX(dialog1_vbox), hbox, FALSE, FALSE, 0);
+    gtk_box_append(GTK_BOX(content_area), hbox);
 
     label = gtk_label_new(_("<big><b>Generate Report</b></big>\n"
 			  "Please choose the information that you wish "
 			  "to view in your report:"));
-    gtk_label_set_line_wrap(GTK_LABEL(label), TRUE);
+    gtk_label_set_wrap(GTK_LABEL(label), TRUE);
     gtk_label_set_use_markup(GTK_LABEL(label), TRUE);
-#if GTK_CHECK_VERSION(3, 0, 0)
     gtk_widget_set_valign(label, GTK_ALIGN_CENTER);
-#else
-    gtk_misc_set_alignment(GTK_MISC(label), 0.0, 0.5);
-#endif
 
-    gtk_box_pack_start(GTK_BOX(hbox), icon_cache_get_image_at_size("report.svg", 64, 64), FALSE, FALSE, 0);
-    gtk_box_pack_start(GTK_BOX(hbox), label, FALSE, TRUE, 0);
-    gtk_widget_show_all(hbox);
+    gtk_box_append(GTK_BOX(hbox), icon_cache_get_image_at_size("report.svg", 64, 64));
+    gtk_box_append(GTK_BOX(hbox), label);
 
-#if GTK_CHECK_VERSION(3, 0, 0)
     hbox = gtk_box_new(GTK_ORIENTATION_HORIZONTAL, 5);
-#else
-    hbox = gtk_hbox_new(FALSE, 5);
-#endif
-    gtk_box_pack_start(GTK_BOX(dialog1_vbox), hbox, TRUE, TRUE, 0);
-    gtk_widget_show(hbox);
+    gtk_box_append(GTK_BOX(content_area), hbox);
 
-    scrolledwindow2 = gtk_scrolled_window_new(NULL, NULL);
-    gtk_widget_show(scrolledwindow2);
-    gtk_box_pack_start(GTK_BOX(hbox), scrolledwindow2, TRUE, TRUE,
-		       0);
+    scrolledwindow2 = gtk_scrolled_window_new();
+    gtk_box_append(GTK_BOX(hbox), scrolledwindow2);
+    gtk_widget_set_vexpand(scrolledwindow2, TRUE);
     gtk_widget_set_size_request(scrolledwindow2, -1, 200);
     gtk_scrolled_window_set_policy(GTK_SCROLLED_WINDOW(scrolledwindow2),
 				   GTK_POLICY_AUTOMATIC,
 				   GTK_POLICY_AUTOMATIC);
-    gtk_scrolled_window_set_shadow_type(GTK_SCROLLED_WINDOW
-					(scrolledwindow2), GTK_SHADOW_IN);
+    gtk_scrolled_window_set_has_frame(GTK_SCROLLED_WINDOW(scrolledwindow2), TRUE);
 
-    treeview2 = gtk_tree_view_new_with_model(model);
-    gtk_tree_view_set_headers_visible(GTK_TREE_VIEW(treeview2), FALSE);
-    gtk_widget_show(treeview2);
-    gtk_container_add(GTK_CONTAINER(scrolledwindow2), treeview2);
+    /* The dialog edits the very same rows as the sidebar, so the choices made
+     * here survive and can be read back by the report generator. */
+    tree_model = gtk_tree_list_model_new(G_LIST_MODEL(model),
+					 FALSE, FALSE,
+					 hi_tree_item_child_model, NULL, NULL);
 
-    column = gtk_tree_view_column_new();
-    gtk_tree_view_append_column(GTK_TREE_VIEW(treeview2), column);
+    GtkListItemFactory *fac = gtk_signal_list_item_factory_new();
+    g_signal_connect(fac, "setup", G_CALLBACK(report_row_setup), rd);
+    g_signal_connect(fac, "bind", G_CALLBACK(report_row_bind), rd);
+    g_signal_connect(fac, "unbind", G_CALLBACK(report_row_unbind), rd);
 
-    cr_toggle = gtk_cell_renderer_toggle_new();
-    gtk_tree_view_column_pack_start(column, cr_toggle, FALSE);
-    g_signal_connect(cr_toggle, "toggled",
-		     G_CALLBACK(report_dialog_sel_toggle), rd);
-    gtk_tree_view_column_add_attribute(column, cr_toggle, "active",
-				       TREE_COL_SEL);
+    GtkSingleSelection *sel = gtk_single_selection_new(G_LIST_MODEL(tree_model));
+    treeview2 = gtk_list_view_new(GTK_SELECTION_MODEL(sel), fac);
+    gtk_list_view_set_show_separators(GTK_LIST_VIEW(treeview2), TRUE);
+    g_object_unref(sel);
+    g_object_unref(fac);
+    g_object_unref(tree_model);
+    gtk_scrolled_window_set_child(GTK_SCROLLED_WINDOW(scrolledwindow2), treeview2);
 
-    cr_pbuf = gtk_cell_renderer_pixbuf_new();
-    gtk_tree_view_column_pack_start(column, cr_pbuf, FALSE);
-    gtk_tree_view_column_add_attribute(column, cr_pbuf, "pixbuf",
-				       TREE_COL_PBUF);
-
-    cr_text = gtk_cell_renderer_text_new();
-    gtk_tree_view_column_pack_start(column, cr_text, TRUE);
-    gtk_tree_view_column_add_attribute(column, cr_text, "markup",
-				       TREE_COL_NAME);
-
-#if GTK_CHECK_VERSION(3, 0, 0)
-    vbuttonbox3 = gtk_button_box_new(GTK_ORIENTATION_VERTICAL);
-#else
-    vbuttonbox3 = gtk_vbutton_box_new();
-#endif
-    gtk_widget_show(vbuttonbox3);
-    gtk_box_pack_start(GTK_BOX(hbox), vbuttonbox3, FALSE, TRUE, 0);
-    gtk_box_set_spacing(GTK_BOX(vbuttonbox3), 5);
-    gtk_button_box_set_layout(GTK_BUTTON_BOX(vbuttonbox3),
-			      GTK_BUTTONBOX_START);
+    vbuttonbox3 = gtk_box_new(GTK_ORIENTATION_VERTICAL, 5);
+    gtk_box_append(GTK_BOX(hbox), vbuttonbox3);
 
     button3 = gtk_button_new_with_mnemonic(_("Select _None"));
-    gtk_widget_show(button3);
-    gtk_container_add(GTK_CONTAINER(vbuttonbox3), button3);
-#if GTK_CHECK_VERSION(2, 18, 0)
-    gtk_widget_set_can_default(button3, TRUE);
-#else
-    GTK_WIDGET_SET_FLAGS(button3, GTK_CAN_DEFAULT);
-#endif
+    gtk_box_append(GTK_BOX(vbuttonbox3), button3);
     g_signal_connect(button3, "clicked",
 		     G_CALLBACK(report_dialog_sel_none), rd);
 
     button6 = gtk_button_new_with_mnemonic(_("Select _All"));
-    gtk_widget_show(button6);
-    gtk_container_add(GTK_CONTAINER(vbuttonbox3), button6);
-#if GTK_CHECK_VERSION(2, 18, 0)
-    gtk_widget_set_can_default(button6, TRUE);
-#else
-    GTK_WIDGET_SET_FLAGS(button6, GTK_CAN_DEFAULT);
-#endif
+    gtk_box_append(GTK_BOX(vbuttonbox3), button6);
     g_signal_connect(button6, "clicked", G_CALLBACK(report_dialog_sel_all),
 		     rd);
 
-#if GTK_CHECK_VERSION(2, 14, 0)
-/* TODO:GTK3
- * [https://developer.gnome.org/gtk3/stable/GtkDialog.html#gtk-dialog-get-action-area]
- * gtk_dialog_get_action_area has been deprecated since version 3.12 and should not be used in newly-written code.
- * Direct access to the action area is discouraged; use gtk_dialog_add_button(), etc.
- */
-    dialog1_action_area = gtk_dialog_get_content_area(GTK_DIALOG(dialog));
-#else
-    dialog1_action_area = GTK_DIALOG(dialog)->action_area;
-#endif
-    gtk_widget_show(dialog1_action_area);
-
     button8 = gtk_button_new_with_mnemonic(_("_Cancel"));
-    gtk_widget_show(button8);
     gtk_dialog_add_action_widget(GTK_DIALOG(dialog), button8,
 				 GTK_RESPONSE_CANCEL);
-#if GTK_CHECK_VERSION(2, 18, 0)
-    gtk_widget_set_can_default(button8, TRUE);
-#else
-    GTK_WIDGET_SET_FLAGS(button8, GTK_CAN_DEFAULT);
-#endif
 
     button7 = gtk_button_new_with_mnemonic(_("_Generate"));
-    gtk_widget_show(button7);
     gtk_dialog_add_action_widget(GTK_DIALOG(dialog), button7,
 				 GTK_RESPONSE_ACCEPT);
-#if GTK_CHECK_VERSION(2, 18, 0)
-    gtk_widget_set_can_default(button7, TRUE);
-#else
-    GTK_WIDGET_SET_FLAGS(button7, GTK_CAN_DEFAULT);
-#endif
+    gtk_dialog_set_default_response(GTK_DIALOG(dialog), GTK_RESPONSE_ACCEPT);
 
     rd->dialog = dialog;
     rd->btn_cancel = button8;
@@ -1369,7 +1352,6 @@ static ReportDialog
     rd->treeview = treeview2;
     rd->model = model;
 
-    gtk_tree_view_collapse_all(GTK_TREE_VIEW(treeview2));
     set_all_active(rd, TRUE);
 
     return rd;

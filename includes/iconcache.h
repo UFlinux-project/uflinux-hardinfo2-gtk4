@@ -30,4 +30,13 @@ GtkWidget	*icon_cache_get_image(const gchar *file);
 GdkPixbuf	*icon_cache_get_pixbuf_at_size(const gchar *file, gint wid, gint hei);
 GtkWidget	*icon_cache_get_image_at_size(const gchar *file, gint wid, gint hei);
 
+/* GTK4 widgets draw GdkPaintable, not GdkPixbuf. These return a texture built
+ * once per (file, size) pair and cached, so repeated updates are cheap. */
+GdkPaintable	*icon_cache_get_paintable(const gchar *file);
+GdkPaintable	*icon_cache_get_paintable_at_size(const gchar *file, gint wid, gint hei);
+
+/* Converts an already loaded pixbuf (e.g. ShellModuleEntry.icon) instead of a
+ * file. Not cached: the caller is expected to keep the result. */
+GdkPaintable	*icon_cache_paintable_for_pixbuf(const GdkPixbuf *pixbuf);
+
 #endif	/* __ICONCACHE_H__ */

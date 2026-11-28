@@ -20,7 +20,25 @@
 
 #include <shell.h>
 
+/* Window action names (registered on the GtkApplicationWindow, so the
+ * detailed name used by menus and buttons is "win.<name>"). */
+#define HI_ACT_REPORT       "report"
+#define HI_ACT_SYNC         "sync"
+#define HI_ACT_SYNC_STARTUP "sync-on-startup"
+#define HI_ACT_QUIT         "quit"
+#define HI_ACT_REFRESH      "refresh"
+#define HI_ACT_SIDE_PANE    "side-pane"
+#define HI_ACT_SEARCH       "search"
+#define HI_ACT_COPY         "copy"
+#define HI_ACT_UPDATE       "update"
+#define HI_ACT_ABOUT        "about"
+#define HI_ACT_WEBSITE      "web-site"
+#define HI_ACT_HELP         "help"
+#define HI_ACT_UPDATES      "updates"
+#define HI_ACT_REPORT_BUG   "report-bug"
 
-void	menu_init(Shell *shell);
+/* Registers the window action group and search bar, and returns the header
+ * bar to install with gtk_window_set_titlebar(). */
+GtkWidget *menu_init(Shell *shell);
 
 #endif	/* __MENU_H__ */

@@ -27,159 +27,186 @@
 #include "hardinfo.h"
 
 #define CRUNCH_TIME 3
+#define N_TESTS 5
+
+/* The GPU benchmark owns a top level window and blocks until every test has
+ * been drawn.  GTK4 has no gtk_main(), so drive a nested main loop instead. */
+static GMainLoop *bench_loop = NULL;
 
 static int darkmode;
-static int count=0;
-static int testnumber=0;
-static GTimer *timer,*frametimer;
+static int count = 0;
+static int testnumber = 0;
+static GTimer *timer, *frametimer;
 static gdouble score = 0.0f;
 static GdkPixbuf *pixbufs[3];
 static GRand *r;
 double *frametime;
 int *framecount;
 
-gboolean on_draw (GtkWidget *widget, GdkEventExpose *event, gpointer data) {
-#if GTK_CHECK_VERSION(3,0,0)
-   const int divfactor[5]={2231,2122,2113,2334,2332};
-#else //Note: OLD GTK does not do the same amount of work
-   const int divfactor[5]={12231,12122,12113,12334,12332};
-#endif
-   const int iterations[5]={100,300,100,300,100};
-   int i;
-   cairo_t * cr;
-   GdkWindow* window = gtk_widget_get_window(widget);
-
-#if GTK_CHECK_VERSION(3,22,0)
-   cairo_region_t * cairoRegion = cairo_region_create();
-   GdkDrawingContext * drawingContext;
-    
-   drawingContext = gdk_window_begin_draw_frame (window,cairoRegion);
-   cr = gdk_drawing_context_get_cairo_context (drawingContext);
-#else
-   cr = gdk_cairo_create(window);
-#endif
-
-   g_timer_continue(frametimer);
-   for (i = iterations[testnumber]; i >= 0; i--) {
-       switch(testnumber) {
-	  case 0 : //Line Drawing
-                cairo_move_to(cr, g_rand_int_range(r,0,1024), g_rand_int_range(r,0,800));
-		cairo_set_source_rgb(cr,g_rand_double_range(r,0.2,0.8),g_rand_double_range(r,0.2,0.8),g_rand_double_range(r,0.2,0.8));
-		cairo_line_to(cr, g_rand_int_range(r,0,1024), g_rand_int_range(r,0,800));
-		cairo_stroke(cr);
-		break;
-	  case 1 : //Shape Drawing
-	        cairo_rectangle(cr,g_rand_int_range(r,0,1024-200),g_rand_int_range(r,0,800-200),g_rand_int_range(r,0,400),g_rand_int_range(r,0,300));
-		cairo_set_source_rgb(cr,g_rand_double_range(r,0.2,0.8),g_rand_double_range(r,0.2,0.8),g_rand_double_range(r,0.2,0.8));
-		cairo_stroke(cr);
-		break;
-	  case 2 : //Filled Shape Drawing
-	        cairo_rectangle(cr,g_rand_int_range(r,0,1024-200),g_rand_int_range(r,0,800-200),g_rand_int_range(r,0,400),g_rand_int_range(r,0,300));
-		if(darkmode){
-		    cairo_set_source_rgb(cr,g_rand_double_range(r,0.0,0.3),g_rand_double_range(r,0.0,0.3),g_rand_double_range(r,0.0,0.3));
-		}else{
-		    cairo_set_source_rgb(cr,g_rand_double_range(r,0.7,0.9),g_rand_double_range(r,0.7,0.9),g_rand_double_range(r,0.7,0.9));
-		}
-		cairo_fill(cr);
-		break;
-	  case 3 : //Text Drawing
-                cairo_move_to(cr,g_rand_int_range(r,0,1024-100),g_rand_int_range(r,0,800));
-                cairo_set_font_size(cr,25);
-		cairo_set_source_rgb(cr,g_rand_double_range(r,0.2,0.8),g_rand_double_range(r,0.2,0.8),g_rand_double_range(r,0.2,0.8));
-                cairo_show_text(cr, "I \342\231\245 hardinfo2");
-		break;
-		//
-	  case 4 : //Icon Blitting
-                gdk_cairo_set_source_pixbuf (cr, pixbufs[g_rand_int_range(r,0,3)],g_rand_int_range(r,0,1024-64), g_rand_int_range(r,0,800-64));
-		cairo_paint(cr);
-	        break;
-	  }
-     }
-     g_timer_stop(frametimer);
-#if GTK_CHECK_VERSION(3,22,0)
-     gdk_window_end_draw_frame(window,drawingContext);
-#endif
-     count++;
-     if(g_timer_elapsed(timer, NULL)<CRUNCH_TIME) {
-         gtk_widget_queue_draw_area(widget,0,0,1024,800);
-     } else {
-         score += ((double)iterations[testnumber]*count/g_timer_elapsed(frametimer,NULL)) / divfactor[testnumber];
-	 frametime[testnumber]=g_timer_elapsed(frametimer,NULL);
-	 framecount[testnumber]=count;
-         DEBUG("GPU Test %d => %d =>score:%f (frametime=%f)",testnumber,count,score,g_timer_elapsed(frametimer,NULL));
-         count=0;
-	 testnumber++;
-	 //Done
-         if(testnumber>=5){
-	     gtk_main_quit();
-         } else {
-	     g_timer_start(frametimer);
-	     g_timer_stop(frametimer);
-             g_timer_start(timer);
-             gtk_widget_queue_draw_area(widget,0,0,1024,800);
-	 }
-     }
-
-     // cleanup
-#if GTK_CHECK_VERSION(3,22,0)
-     cairo_region_destroy(cairoRegion);
-#endif
-
-     return FALSE;
+static void guibench_stop(void)
+{
+    if (bench_loop && g_main_loop_is_running(bench_loop))
+        g_main_loop_quit(bench_loop);
 }
 
+static void on_draw(GtkDrawingArea *area, cairo_t *cr,
+                    int width, int height, gpointer data)
+{
+    const int divfactor[N_TESTS] = { 2231, 2122, 2113, 2334, 2332 };
+    const int iterations[N_TESTS] = { 100, 300, 100, 300, 100 };
+    int i;
+
+    (void)width;
+    (void)height;
+    (void)data;
+
+    g_timer_continue(frametimer);
+
+    /* GTK4 snapshots are composited: unpainted pixels keep their previous
+     * contents, so clear the surface explicitly. */
+    if (darkmode)
+        cairo_set_source_rgb(cr, 0, 0, 0);
+    else
+        cairo_set_source_rgb(cr, 1, 1, 1);
+    cairo_paint(cr);
+
+    for (i = iterations[testnumber]; i >= 0; i--) {
+        switch (testnumber) {
+        case 0: /* Line Drawing */
+            cairo_move_to(cr, g_rand_int_range(r, 0, 1024), g_rand_int_range(r, 0, 800));
+            cairo_set_source_rgb(cr, g_rand_double_range(r, 0.2, 0.8),
+                                 g_rand_double_range(r, 0.2, 0.8),
+                                 g_rand_double_range(r, 0.2, 0.8));
+            cairo_line_to(cr, g_rand_int_range(r, 0, 1024), g_rand_int_range(r, 0, 800));
+            cairo_stroke(cr);
+            break;
+        case 1: /* Shape Drawing */
+            cairo_rectangle(cr, g_rand_int_range(r, 0, 1024 - 200),
+                            g_rand_int_range(r, 0, 800 - 200),
+                            g_rand_int_range(r, 0, 400), g_rand_int_range(r, 0, 300));
+            cairo_set_source_rgb(cr, g_rand_double_range(r, 0.2, 0.8),
+                                 g_rand_double_range(r, 0.2, 0.8),
+                                 g_rand_double_range(r, 0.2, 0.8));
+            cairo_stroke(cr);
+            break;
+        case 2: /* Filled Shape Drawing */
+            cairo_rectangle(cr, g_rand_int_range(r, 0, 1024 - 200),
+                            g_rand_int_range(r, 0, 800 - 200),
+                            g_rand_int_range(r, 0, 400), g_rand_int_range(r, 0, 300));
+            if (darkmode) {
+                cairo_set_source_rgb(cr, g_rand_double_range(r, 0.0, 0.3),
+                                     g_rand_double_range(r, 0.0, 0.3),
+                                     g_rand_double_range(r, 0.0, 0.3));
+            } else {
+                cairo_set_source_rgb(cr, g_rand_double_range(r, 0.7, 0.9),
+                                     g_rand_double_range(r, 0.7, 0.9),
+                                     g_rand_double_range(r, 0.7, 0.9));
+            }
+            cairo_fill(cr);
+            break;
+        case 3: /* Text Drawing */
+            cairo_move_to(cr, g_rand_int_range(r, 0, 1024 - 100), g_rand_int_range(r, 0, 800));
+            cairo_set_font_size(cr, 25);
+            cairo_set_source_rgb(cr, g_rand_double_range(r, 0.2, 0.8),
+                                 g_rand_double_range(r, 0.2, 0.8),
+                                 g_rand_double_range(r, 0.2, 0.8));
+            cairo_show_text(cr, "I \342\231\245 hardinfo2");
+            break;
+        case 4: /* Icon Blitting */
+            /* GTK4 deprecated this without adding a cairo_set_source_texture(). */
+            G_GNUC_BEGIN_IGNORE_DEPRECATIONS
+            gdk_cairo_set_source_pixbuf(cr, pixbufs[g_rand_int_range(r, 0, 3)],
+                                        g_rand_int_range(r, 0, 1024 - 64),
+                                        g_rand_int_range(r, 0, 800 - 64));
+            G_GNUC_END_IGNORE_DEPRECATIONS
+            cairo_paint(cr);
+            break;
+        }
+    }
+
+    g_timer_stop(frametimer);
+    count++;
+
+    if (g_timer_elapsed(timer, NULL) < CRUNCH_TIME) {
+        gtk_widget_queue_draw(GTK_WIDGET(area));
+        return;
+    }
+
+    score += ((double)iterations[testnumber] * count /
+              g_timer_elapsed(frametimer, NULL)) / divfactor[testnumber];
+    frametime[testnumber] = g_timer_elapsed(frametimer, NULL);
+    framecount[testnumber] = count;
+    DEBUG("GPU Test %d => %d =>score:%f (frametime=%f)", testnumber, count, score,
+          g_timer_elapsed(frametimer, NULL));
+    count = 0;
+    testnumber++;
+
+    if (testnumber >= N_TESTS) {
+        guibench_stop();
+        return;
+    }
+
+    g_timer_start(frametimer);
+    g_timer_stop(frametimer);
+    g_timer_start(timer);
+    gtk_widget_queue_draw(GTK_WIDGET(area));
+}
+
+static void guibench_window_destroyed(GtkWidget *widget, gpointer data)
+{
+    (void)widget;
+    (void)data;
+    guibench_stop();
+}
 
 double guibench(double *frameTime, int *frameCount)
 {
-#if GTK_CHECK_VERSION(3, 0, 0)
-    GtkCssProvider *provider;
-    provider = gtk_css_provider_new();
-#endif
-    GtkWindow * window;
+    GtkWidget *window;
+    GtkWidget *area;
+    Shell *shell = shell_get_main_shell();
 
-    frametime=frameTime;
-    framecount=frameCount;
+    frametime = frameTime;
+    framecount = frameCount;
     score = 0.0;
     count = 0;
     testnumber = 0;
-    
+
     DEBUG("GUIBENCH");
-    pixbufs[0] = icon_cache_get_pixbuf_at_size("hardinfo2.svg",64,64);
-    pixbufs[1] = icon_cache_get_pixbuf_at_size("sync.svg",64,64);
-    pixbufs[2] = icon_cache_get_pixbuf_at_size("report.svg",64,64);
+    pixbufs[0] = icon_cache_get_pixbuf_at_size("hardinfo2.svg", 64, 64);
+    pixbufs[1] = icon_cache_get_pixbuf_at_size("sync.svg", 64, 64);
+    pixbufs[2] = icon_cache_get_pixbuf_at_size("report.svg", 64, 64);
 
     r = g_rand_new();
 
-    // window setup
-    window = (GtkWindow*)gtk_window_new(GTK_WINDOW_TOPLEVEL);
+    darkmode = (params.max_bench_results == 1 ? 1 : 0); /* set by hardinfo2 */
 
-    darkmode=(params.max_bench_results==1?1:0); //darkmode set by hardinfo2
-#if GTK_CHECK_VERSION(3, 0, 0)
-    if(darkmode){
-        gtk_css_provider_load_from_data(provider, "window { background-color: rgba(0x0, 0x0, 0x0, 1); } ", -1, NULL);
-        gtk_style_context_add_provider(gtk_widget_get_style_context((GtkWidget *)window), GTK_STYLE_PROVIDER(provider), GTK_STYLE_PROVIDER_PRIORITY_APPLICATION);
-    }
-#endif
-    gtk_window_set_default_size (window, 1024, 800);
-    gtk_window_set_position     (window, GTK_WIN_POS_CENTER);
-    gtk_window_set_title        (window, "GPU Benchmarking...");
-    g_signal_connect(window, "destroy", gtk_main_quit, NULL);
+    window = gtk_window_new();
+    gtk_window_set_default_size(GTK_WINDOW(window), 1024, 800);
+    gtk_window_set_title(GTK_WINDOW(window), _("GPU Benchmarking..."));
+    gtk_window_set_modal(GTK_WINDOW(window), TRUE);
+    if (shell)
+        gtk_window_set_transient_for(GTK_WINDOW(window), GTK_WINDOW(shell->window));
+    g_signal_connect(window, "destroy", G_CALLBACK(guibench_window_destroyed), NULL);
 
-    // create the are we can draw in
-    GtkDrawingArea* drawingArea;
-    drawingArea = (GtkDrawingArea*) gtk_drawing_area_new();
-    gtk_container_add(GTK_CONTAINER(window), (GtkWidget*)drawingArea);
-#if GTK_CHECK_VERSION(3,0,0)
-    g_signal_connect((GtkWidget*)drawingArea, "draw", G_CALLBACK(on_draw), NULL);
-#else
-    g_signal_connect((GtkWidget*)drawingArea, "expose-event", G_CALLBACK(on_draw), NULL);
-#endif
+    area = gtk_drawing_area_new();
+    gtk_drawing_area_set_content_width(GTK_DRAWING_AREA(area), 1024);
+    gtk_drawing_area_set_content_height(GTK_DRAWING_AREA(area), 800);
+    gtk_drawing_area_set_draw_func(GTK_DRAWING_AREA(area), on_draw, NULL, NULL);
+    gtk_window_set_child(GTK_WINDOW(window), area);
+
     frametimer = g_timer_new();
     g_timer_stop(frametimer);
     timer = g_timer_new();
-    gtk_widget_show_all ((GtkWidget*)window);
 
-    gtk_main();
+    bench_loop = g_main_loop_new(g_main_context_default(), FALSE);
+    gtk_window_present(GTK_WINDOW(window));
+    g_main_loop_run(bench_loop);
+    g_main_loop_unref(bench_loop);
+    bench_loop = NULL;
+
+    /* "close-request" may already have taken the window down; GTK4 windows
+     * are reference-counted, so this is safe either way. */
+    gtk_window_destroy(GTK_WINDOW(window));
 
     g_timer_destroy(timer);
     g_timer_destroy(frametimer);

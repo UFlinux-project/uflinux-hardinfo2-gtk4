@@ -22,7 +22,7 @@ set(HARDINFO2_RELEASE_NOTE_HTML "<p>Development</p><p>\nImprovements\nLots of mi
 
 #Build settings
 option(HARDINFO2_SERVICE "Build with service support" 1)
-option(HARDINFO2_GTK3 "Build for GTK3 (0/off for GTK2)" 1)
+option(HARDINFO2_GTK4 "Build for GTK4" 1)
 option(HARDINFO2_LIBSOUP3 "Build for libsoup-3.0 (0/off for libsoup-2.4)" 1)
 #Please use QT5 as long as possible to support compare to other distros
 option(HARDINFO2_QT6 "EXPERIMENTAL - Build opengl benchmark for QT6" 0)
@@ -227,8 +227,8 @@ if(${disversion} LESS 6.99)
     message("RPM EL6 - Too old to have run directory - creating at install")
     #create run directory owned by root
     install(DIRECTORY DESTINATION /run)
-    message("RPM EL6 - GTK2 - deprecated - support will end at any time")
-    set(HARDINFO2_GTK3 0)
+    message("RPM EL6 - too old for GTK4 - GUI disabled")
+    set(HARDINFO2_GTK4 0)
     message("RPM EL6 - LS24 - deprecated version 2.34.3 - but ok")
     set(PACKAGE_LIBSOUP2_MINVERSION 2.34.3)
     set(HARDINFO2_SYSTEMV 1)
@@ -274,8 +274,8 @@ endif()
 
 #debian 7
 if(${distro}${disversion} MATCHES "DebianGNULinux7")
-    message("DEB 7 - GTK2 to avoid c11 for ubergraph - deprecated - support will end at any time")
-    set(HARDINFO2_GTK3 0)
+    message("DEB 7 - too old for GTK4 - GUI disabled")
+    set(HARDINFO2_GTK4 0)
     message("DEB 7 - LS24 - deprecated version 2.34.3 - but ok")
     set(PACKAGE_LIBSOUP2_MINVERSION 2.34.3)
     message("DEB 7 - no QT5+VK - Disabling benchmarks")
@@ -349,8 +349,8 @@ if(${distro}${disversion} MATCHES "Ubuntu14")
     set(HARDINFO2_VK 0)
     set(HARDINFO2_QT6 0)
     set(HARDINFO2_QT5 0)
-    message("Ubuntu 14 - GTK2 - deprecated - support will end at any time")
-    set(HARDINFO2_GTK3 0)
+    message("Ubuntu 14 - too old for GTK4 - GUI disabled")
+    set(HARDINFO2_GTK4 0)
     SET(DEB_REQ "dmidecode, sysbench, udisks2, mesa-utils, lm-sensors, xdg-utils, iperf3, x11-xserver-utils, gawk") #miss vulkan-tools
     message("ubuntu 14 - Old Appstream metainfo")
     string(REPLACE "<url type=\"contact\">https://github.com/hardinfo2/hardinfo2/discussions</url>" "" METAINFO_CONTENT "${METAINFO_CONTENT}" )
@@ -505,13 +505,20 @@ if(HARDINFO2_VK)
 endif()
 
 include(FindPkgConfig)
-if (HARDINFO2_GTK3)
-    message(STATUS "Building for GTK3")
-    pkg_check_modules(GTK REQUIRED gtk+-3.0>=3.0 cairo>=1.0 cairo-png>=1.0 gthread-2.0>=2.10 gmodule-export-2.0>=2.10)
+if (HARDINFO2_GTK4)
+    message(STATUS "Building for GTK4")
+    pkg_check_modules(GTK REQUIRED gtk4>=4.10 cairo>=1.0 cairo-png>=1.0 gthread-2.0>=2.10 gmodule-export-2.0>=2.10)
     add_definitions(-DGTK_DISABLE_SINGLE_INCLUDES)
+    # Optional: GDK's X11 backend is used only to name the window manager.
+    pkg_check_modules(GTK_X11 gtk4-x11)
+    if(GTK_X11_FOUND)
+        set(HARDINFO2_HAVE_GTK_X11 1)
+        message(STATUS "GTK4 X11 backend found: window manager detection enabled")
+    else()
+        message(STATUS "GTK4 X11 backend not found: window manager detection disabled")
+    endif()
 else()
-    message(STATUS "Building for GTK2 - (Deprecated - Please update your distro!!)")
-    pkg_check_modules(GTK REQUIRED gtk+-2.0>=2.10 gthread-2.0>=2.10 gmodule-export-2.0>=2.10)
+    message(FATAL_ERROR "GTK4 (>=4.10) is required: gtk4.0-dev on Alpine, libgtk-4-dev on Debian/Ubuntu, gtk4-devel on Fedora/openSUSE.")
 endif()
 
 if (${HARDINFO2_LIBSOUP3})
@@ -542,6 +549,7 @@ include_directories(
 	${CMAKE_SOURCE_DIR}/deps/sysobj_early/gui
 	${CMAKE_BINARY_DIR}
 	${GTK_INCLUDE_DIRS}
+	${GTK_X11_INCLUDE_DIRS}
 	${LIBSOUP_INCLUDE_DIRS}
 	${ZLIB_INCLUDE_DIRS}
 	${X11_INCLUDE_DIRS}
@@ -549,6 +557,7 @@ include_directories(
 )
 link_directories(
 	${GTK_LIBRARY_DIRS}
+	${GTK_X11_LIBRARY_DIRS}
 	${LIBSOUP_LIBRARY_DIRS}
 	${X11_LIBRARY_DIRS}
 	${JSON_GLIB_LIBRARY_DIRS}
@@ -710,7 +719,6 @@ set_source_files_properties(
 	COMPILE_FLAGS "-Wno-parentheses -Werror=implicit-function-declaration"
 )
 
-if (HARDINFO2_GTK3)
 add_executable(hardinfo2
 	hardinfo2/usb_util.c
 	hardinfo2/pci_util.c
@@ -736,58 +744,22 @@ add_executable(hardinfo2
 	shell/menu.c
 	shell/report.c
 	shell/shell.c
+	shell/shellapp.c
 	shell/syncmanager.c
 	shell/livegraph.c
+	shell/shellrows.c
 )
 target_link_libraries(hardinfo2
 	-Wl,-whole-archive sysobj_early -Wl,-no-whole-archive
 	${GTK_LIBRARIES}
+	${GTK_X11_LIBRARIES}
 	${LIBSOUP_LIBRARIES}
 	m
 	${ZLIB_LIBRARIES}
 	${X11_LIBRARIES}
 	${JSON_GLIB_LIBRARIES}
 )
-set_target_properties(hardinfo2 PROPERTIES COMPILE_FLAGS "-Wno-deprecated-declarations -Werror=implicit-function-declaration")
-else()
-add_executable(hardinfo2
-	hardinfo2/usb_util.c
-	hardinfo2/pci_util.c
-	hardinfo2/expr.c
-        hardinfo2/hardinfo.c
-	hardinfo2/socket.c
-	hardinfo2/util.c
-	hardinfo2/gg_key_file_parse_string_as_value.c
-	hardinfo2/gg_strescape.c
-	hardinfo2/problem_marker.c
-	hardinfo2/hinote_util.c
-	hardinfo2/vendor.c
-	hardinfo2/info.c
-	hardinfo2/cpu_util.c
-	hardinfo2/dmi_util.c
-	hardinfo2/dt_util.c
-	hardinfo2/x_util.c
-	hardinfo2/gpu_util.c
-	hardinfo2/udisks2_util.c
-	hardinfo2/storage_util.c
-	shell/callbacks.c
-	shell/iconcache.c
-	shell/menu.c
-	shell/report.c
-	shell/shell.c
-	shell/syncmanager.c
-	shell/livegraph.c
-)
-target_link_libraries(hardinfo2
-	-Wl,-whole-archive sysobj_early -Wl,-no-whole-archive
-	${GTK_LIBRARIES}
-	${LIBSOUP_LIBRARIES}
-	m
-	${ZLIB_LIBRARIES}
-	${X11_LIBRARIES}
-	${JSON_GLIB_LIBRARIES}
-)
-endif()
+set_target_properties(hardinfo2 PROPERTIES COMPILE_FLAGS "-Werror=implicit-function-declaration")
 
 if(${TGZ})
     SET(PACK_REQ "dmidecode,iperf3,lm_sensors,mesa-utils,sysbench,udisks2,vulkan-tools,xdg-utils,xorg-xrandr,fwupd,qt5-base")
@@ -876,12 +848,10 @@ elseif(${RPM})
     SET(CPACK_SOURCE_IGNORE_FILES "/build/;/.git/;/.github/;.gitignore;.gitmodules;*.po.old;*~;*.mo;")
     SET(CPACK_SOURCE_GENERATOR "RPM;TGZ")
     SET(CPACK_GENERATOR "RPM")
-    SET(PACKAGE_GTK2 "libgtk-2-0")
 else()
     SET(CPACK_SOURCE_IGNORE_FILES "/build/;/.git/;/.github/;.gitignore;.gitmodules;*.po.old;*~;*.mo")
     SET(CPACK_SOURCE_GENERATOR "DEB;TGZ")
     SET(CPACK_GENERATOR "DEB")
-    SET(PACKAGE_GTK2 "libgtk2.0-0")
 endif()
 
 #TGZ
@@ -900,11 +870,7 @@ if(${HARDINFO2_LIBSOUP3})
 else()
     SET(PACKAGE_LS "libsoup (>=${PACKAGE_LIBSOUP2_MINVERSION})")
 endif()
-if(HARDINFO2_GTK3)
-    SET(PACKAGE_GTK "libgtk-3-0 (>=3.0)")
-else()
-    SET(PACKAGE_GTK "${PACKAGE_GTK2} (>=2.20)")
-endif()
+SET(PACKAGE_GTK "libgtk-4-1 (>=4.10)")
 SET(CPACK_RPM_PACKAGE_DEPENDS "libjson-glib-1.0-0, zlib, ${PACKAGE_LS}, ${PACKAGE_GTK}, libglib2.0-0 (>=2.10)")
 #RPM-SERVICE
 if(HARDINFO2_SERVICE)
@@ -923,11 +889,7 @@ if(${HARDINFO2_LIBSOUP3})
 else()
     SET(PACKAGE_LS "libsoup2.4-1 (>=${PACKAGE_LIBSOUP2_MINVERSION})")
 endif()
-if(HARDINFO2_GTK3)
-    SET(PACKAGE_GTK "libgtk-3-0 (>=3.0)")
-else()
-    SET(PACKAGE_GTK "${PACKAGE_GTK2} (>=2.20)")
-endif()
+SET(PACKAGE_GTK "libgtk-4-1 (>=4.10)")
 SET(CPACK_DEBIAN_PACKAGE_DEPENDS "${DEB_REQ}, libjson-glib-1.0-0, zlib1g, ${PACKAGE_LS}, ${PACKAGE_GTK}")
 #DEB-SERVICE
 if(HARDINFO2_SERVICE)

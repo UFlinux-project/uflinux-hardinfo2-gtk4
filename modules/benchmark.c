@@ -21,6 +21,7 @@
 #include <hardinfo.h>
 #include <iconcache.h>
 #include <shell.h>
+#include <shellapp.h>
 #include <syncmanager.h>
 
 #include <sys/resource.h>
@@ -719,25 +720,16 @@ static void do_benchmark(void (*benchmark_function)(void), int entry)
 
         bench_image = icon_cache_get_image_at_size(entries[entry].icon, 64, 64);
 
-#if GTK_CHECK_VERSION(3,0,0)
 	box = gtk_box_new(GTK_ORIENTATION_HORIZONTAL, 1);
-#else
-	box = gtk_hbox_new(FALSE, 1);
-#endif
 	label = gtk_label_new (_("Please do not move your mouse\nor press any keys."));
 
-#if GTK_CHECK_VERSION(3,0,0)
 	gtk_widget_set_halign (bench_image, GTK_ALIGN_START);
-#else
-        gtk_misc_set_alignment(GTK_MISC(bench_image), 0.0, 0.0);
-#endif
 
-	gtk_box_pack_start (GTK_BOX(box), bench_image, TRUE, TRUE, 10);
-	gtk_box_pack_start (GTK_BOX(box), label, TRUE, TRUE, 10);
-	gtk_container_add (GTK_CONTAINER(content_area), box);
+	gtk_box_append (GTK_BOX(box), bench_image);
+	gtk_box_append (GTK_BOX(box), label);
+	gtk_box_append (GTK_BOX(content_area), box);
 
 	gtk_window_set_deletable(GTK_WINDOW(bench_dialog), FALSE);
-	gtk_widget_show_all (bench_dialog);
 
         benchmark_dialog = g_new0(BenchmarkDialog, 1);
         benchmark_dialog->dialog = bench_dialog;
@@ -755,7 +747,7 @@ static void do_benchmark(void (*benchmark_function)(void), int entry)
             channel = g_io_channel_unix_new(bench_stdout);
             watch_id = g_io_add_watch(channel, G_IO_IN, do_benchmark_handler, benchmark_dialog);
 
-            switch (gtk_dialog_run(GTK_DIALOG(benchmark_dialog->dialog))) {
+            switch (shell_dialog_run(benchmark_dialog->dialog)) {
             case GTK_RESPONSE_NONE:
                 if(benchmark_dialog) bench_results[entry] = benchmark_dialog->r;
 		done=TRUE;
@@ -769,13 +761,13 @@ static void do_benchmark(void (*benchmark_function)(void), int entry)
 	    if(!done) params.aborting_benchmarks=1;
 
             g_io_channel_unref(channel);
-            if(benchmark_dialog && benchmark_dialog->dialog) gtk_widget_destroy(benchmark_dialog->dialog);
+            if(benchmark_dialog && benchmark_dialog->dialog) gtk_window_destroy(GTK_WINDOW(benchmark_dialog->dialog));
             g_free(benchmark_dialog);
 	    g_source_remove(btimer_id);
 
             return;
         }
-        if(benchmark_dialog && benchmark_dialog->dialog) gtk_widget_destroy(benchmark_dialog->dialog);
+        if(benchmark_dialog && benchmark_dialog->dialog) gtk_window_destroy(GTK_WINDOW(benchmark_dialog->dialog));
         g_free(benchmark_dialog);
 	if(btimer_id) g_source_remove(btimer_id);
         return;

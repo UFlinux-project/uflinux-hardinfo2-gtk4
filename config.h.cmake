@@ -20,7 +20,7 @@
 
 #cmakedefine HARDINFO2_DEBUG	@HARDINFO2_DEBUG@
 #cmakedefine CMAKE_BUILD_TYPE 	@CMAKE_BUILD_TYPE@
-#cmakedefine01 HARDINFO2_GTK3
+#cmakedefine01 HARDINFO2_GTK4
 #cmakedefine01 HARDINFO2_LIBSOUP3
 #cmakedefine01 HARDINFO2_QT6
 #cmakedefine01 HARDINFO2_QT5
@@ -28,6 +28,7 @@
 #cmakedefine01 HARDINFO2_VK_WAYLAND
 #cmakedefine01 HARDINFO2_VK_X11
 #cmakedefine01 HARDINFO2_NOSSL
+#cmakedefine HARDINFO2_HAVE_GTK_X11
 
 #define Release 1
 #define ON 1

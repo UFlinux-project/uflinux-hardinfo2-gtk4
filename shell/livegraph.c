@@ -18,20 +18,8 @@
 #include <gtk/gtk.h>
 #include "livegraph.h"
 
-/* Detect the GTK major version we compile against. */
-#if !defined(GTK_MAJOR_VERSION)
-#  include <gtk/gtkversion.h>
-#endif
-
-#if GTK_MAJOR_VERSION == 4
-#  define LG_GTK4
-#elif GTK_MAJOR_VERSION == 3
-#  define LG_GTK3
-#else
-#  define LG_GTK2
-#endif
-
-/* Plain RGBA (no GdkRGBA: that type does not exist in GTK2). */
+/* Plain RGBA (kept as a private struct so the widget has no GTK-version
+ * dependency in its internals). */
 typedef struct {
     double r, g, b, a;
 } LgRGBA;
@@ -571,25 +559,9 @@ live_graph_is_dark_requested (LiveGraph *graph)
         return FALSE;
 
     /* AUTO: honor the application's dark-mode preference. */
-#if defined(LG_GTK3) || defined(LG_GTK4)
     g_object_get (gtk_settings_get_default (),
                   "gtk-application-prefer-dark-theme", &dark, NULL);
     return !!dark;
-#else
-    /* GTK2 has no prefer-dark setting; infer from the active theme name. */
-    {
-        gchar *theme = NULL;
-        g_object_get (gtk_settings_get_default (), "gtk-theme-name",
-                      &theme, NULL);
-        if (theme) {
-            gchar *lower = g_ascii_strdown (theme, -1);
-            dark = (strstr (lower, "-dark") || strstr (lower, "dark"));
-            g_free (lower);
-            g_free (theme);
-        }
-    }
-    return dark;
-#endif
 }
 
 /* Populate the active colors (bg, grid, border, line palette) from the
@@ -654,16 +626,9 @@ live_graph_init (LiveGraph *graph)
     graph->line_colors_light = NULL;
 
     live_graph_apply_theme (graph, TRUE);
-
-#if defined(LG_GTK2)
-    gtk_widget_set_has_window (GTK_WIDGET (graph), TRUE);
-#elif defined(LG_GTK3)
-    gtk_widget_set_has_window (GTK_WIDGET (graph), FALSE);
-#endif
 }
 
-#if defined(LG_GTK4)
-/* ---------------- GTK4 ---------------- */
+/* ---------------- GTK4 widget vfuncs ---------------- */
 
 static void
 live_graph_snapshot (GtkWidget *widget, GtkSnapshot *snapshot)
@@ -709,129 +674,3 @@ live_graph_class_init (LiveGraphClass *klass)
     widget_class->snapshot = live_graph_snapshot;
     widget_class->measure = live_graph_measure;
 }
-
-#else
-/* ---------------- GTK2 / GTK3 ---------------- */
-
-#if defined(LG_GTK3)
-static gboolean
-live_graph_draw (GtkWidget *widget, cairo_t *cr)
-{
-    LiveGraph *graph = LIVE_GRAPH (widget);
-    lg_render (graph, cr, gtk_widget_get_allocated_width (widget),
-               gtk_widget_get_allocated_height (widget));
-    return FALSE;
-}
-#else /* GTK2 */
-/* GTK2 draws a custom widget on its own GdkWindow, like GtkDrawingArea:
- * gdk_cairo_create(widget->window) is then in widget-local coordinates, so
- * no translation is needed and nothing is clipped or offset. */
-static gboolean
-live_graph_expose (GtkWidget *widget, GdkEventExpose *event)
-{
-    LiveGraph *graph = LIVE_GRAPH (widget);
-    cairo_t *cr;
-    GtkAllocation alloc;
-
-    if (!gtk_widget_is_drawable (widget))
-        return FALSE;
-
-    gtk_widget_get_allocation (widget, &alloc);
-
-    cr = gdk_cairo_create (widget->window);
-    if (event->region)
-        gdk_cairo_region (cr, event->region);
-    lg_render (graph, cr, alloc.width, alloc.height);
-    cairo_destroy (cr);
-    return FALSE;
-}
-
-static void
-live_graph_realize (GtkWidget *widget)
-{
-    GdkWindowAttr attributes;
-    gint attributes_mask;
-
-    gtk_widget_set_realized (widget, TRUE);
-
-    attributes.window_type = GDK_WINDOW_CHILD;
-    attributes.x = widget->allocation.x;
-    attributes.y = widget->allocation.y;
-    attributes.width = widget->allocation.width;
-    attributes.height = widget->allocation.height;
-    attributes.wclass = GDK_INPUT_OUTPUT;
-    attributes.visual = gtk_widget_get_visual (widget);
-    attributes.colormap = gtk_widget_get_colormap (widget);
-    attributes.event_mask = gtk_widget_get_events (widget) | GDK_EXPOSURE_MASK;
-
-    attributes_mask = GDK_WA_X | GDK_WA_Y | GDK_WA_VISUAL | GDK_WA_COLORMAP;
-
-    widget->window = gdk_window_new (gtk_widget_get_parent_window (widget),
-                                     &attributes, attributes_mask);
-    gdk_window_set_user_data (widget->window, widget);
-
-    widget->style = gtk_style_attach (widget->style, widget->window);
-    gtk_style_set_background (widget->style, widget->window, GTK_STATE_NORMAL);
-}
-
-static void
-live_graph_size_allocate (GtkWidget *widget, GtkAllocation *alloc)
-{
-    widget->allocation = *alloc;
-
-    if (gtk_widget_get_realized (widget))
-        gdk_window_move_resize (widget->window,
-                                alloc->x, alloc->y,
-                                alloc->width, alloc->height);
-}
-#endif
-
-#if defined(LG_GTK2)
-static void
-live_graph_size_request (GtkWidget *widget, GtkRequisition *req)
-{
-    GTK_WIDGET_CLASS (live_graph_parent_class)->size_request (widget, req);
-    if (req->width < 200)
-        req->width = 200;
-    if (req->height < 120)
-        req->height = 120;
-}
-#else
-static void
-live_graph_get_preferred_width (GtkWidget *widget, gint *minimum, gint *natural)
-{
-    (void) widget;
-    *minimum = 120;
-    *natural = 260;
-}
-
-static void
-live_graph_get_preferred_height (GtkWidget *widget, gint *minimum, gint *natural)
-{
-    (void) widget;
-    *minimum = 80;
-    *natural = 160;
-}
-#endif
-
-static void
-live_graph_class_init (LiveGraphClass *klass)
-{
-    GObjectClass *gobject_class = G_OBJECT_CLASS (klass);
-    GtkWidgetClass *widget_class = GTK_WIDGET_CLASS (klass);
-
-    gobject_class->finalize = live_graph_finalize;
-
-#if defined(LG_GTK3)
-    widget_class->draw = live_graph_draw;
-    widget_class->get_preferred_width = live_graph_get_preferred_width;
-    widget_class->get_preferred_height = live_graph_get_preferred_height;
-#else /* GTK2 */
-    widget_class->expose_event = live_graph_expose;
-    widget_class->size_request = live_graph_size_request;
-    widget_class->realize = live_graph_realize;
-    widget_class->size_allocate = live_graph_size_allocate;
-#endif
-}
-
-#endif

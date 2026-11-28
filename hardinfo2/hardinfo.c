@@ -23,6 +23,7 @@
 #include <report.h>
 #include <hardinfo.h>
 #include <iconcache.h>
+#include <shellapp.h>
 #include <vendor.h>
 #include <syncmanager.h>
 #include <gio/gio.h>
@@ -58,10 +59,6 @@ int main(int argc, char **argv)
     params.path_data=g_strdup(PREFIX);
     params.path_lib=g_strdup(LIBPREFIX);
     params.path_locale=g_strdup(LOCALEDIR);
-
-    //scale from environment
-    const char *s=getenv("GDK_DPI_SCALE");
-    if(!s || (sscanf(s,"%f",&params.scale)!=1)) params.scale=1.0;
 
     setlocale(LC_ALL, "");
     bindtextdomain("hardinfo2", params.path_locale);
@@ -122,7 +119,7 @@ int main(int argc, char **argv)
 		HARDINFO2_LIBSOUP3 ? "3.x" : "2.4",
 		HARDINFO2_QT5 ? "QT5" : (HARDINFO2_QT6 ? "QT6" : "Nope"),
 		HARDINFO2_VK ? (HARDINFO2_VK_WAYLAND ? (HARDINFO2_VK_X11 ? "Wayland & X11" : "Wayland") : (HARDINFO2_VK_X11 ? "X11" : "No")) : "Nope",
-		HARDINFO2_GTK3 ? "3.x" : "2.x",
+		"4.x",
 		params.path_data, params.path_lib, params.path_locale,
 		PLATFORM);
         return 0;
@@ -165,14 +162,14 @@ int main(int argc, char **argv)
           g_free(result);
         }
     } else if (params.gui_running) {
-	/* initialize gui and start gtk+ main loop */
+	/* initialize gui and start the GTK4 main loop */
 	icon_cache_init();
 
 	shell_init(modules);
 
-	DEBUG("entering gtk+ main loop");
+	DEBUG("entering gtk main loop");
 
-	gtk_main();
+	hardinfo_app_run(argc, argv);
     } else if (params.create_report) {
 	/* generate report */
 	gchar *report=NULL;

@@ -51,7 +51,6 @@ struct _ProgramParameters {
   gint gui_running;
   gint skip_benchmarks;
   gint quiet;
-  gint theme;
   gint darkmode;
   gint aborting_benchmarks;
   /*
@@ -73,7 +72,6 @@ struct _ProgramParameters {
   gchar   *path_data;
   gchar   *path_locale;
   gchar   *argv0;
-  float   scale;
 };
 
 struct _FileTypes {
@@ -107,11 +105,9 @@ gchar *strreplace(gchar *string, gchar *replace, gchar *replacement);
 gchar* fixline(gchar *st, gchar* handle_line(gchar*));
 
 /* Widget utility functions */
-void widget_set_cursor(GtkWidget *widget, GdkCursorType cursor_type);
-gint tree_view_get_visible_height(GtkTreeView *tv);
+void widget_set_cursor(GtkWidget *widget, const char *cursor_name);
 
 /* File Chooser utility functions */
-void      file_chooser_open_expander(GtkWidget *chooser);
 void      file_chooser_add_filters(GtkWidget *chooser, FileTypes *filters);
 gchar    *file_chooser_get_extension(GtkWidget *chooser, FileTypes *filters);
 gchar    *file_chooser_build_filename(GtkWidget *chooser, gchar *extension);

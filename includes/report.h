@@ -77,10 +77,11 @@ struct _ReportDialog {
   GtkWidget *btn_sel_none;
   GtkWidget *treeview;
 
-  GtkTreeModel *model;
+  /* rows of the sidebar, shared with ShellTree::items */
+  GListStore *model;
 };
 
-void		 report_dialog_show(GtkTreeModel *model, GtkWidget *parent);
+void		 report_dialog_show(GListStore *model, GtkWidget *parent);
 
 ReportContext	*report_context_html_new();
 ReportContext	*report_context_text_new();

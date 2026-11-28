@@ -16,11 +16,14 @@
  *    Foundation, Inc., 51 Franklin St, Fifth Floor, Boston, MA  02110-1301 USA
  */
 
-#include <gdk/gdkx.h>
+#include "config.h"
 #include <string.h>
 #include <stdlib.h>
 #include <ctype.h>
 #include <sys/utsname.h>
+#ifdef HARDINFO2_HAVE_GTK_X11
+#include <gdk/x11/gdkx.h>
+#endif
 #include "hardinfo.h"
 #include "computer.h"
 #include "util_sysobj.h" /* for appfsp() */
@@ -290,16 +293,25 @@ static gchar *detect_mate_version(void)
 static gchar *detect_window_manager(void)
 {
   const gchar *curdesktop;
-  const gchar* windowman;
-  GdkScreen *screen = gdk_screen_get_default();
+  const gchar *windowman;
+#ifdef HARDINFO2_HAVE_GTK_X11
+    GdkDisplay *display = gdk_display_get_default();
+    GdkX11Screen *screen;
 
-#if GTK_CHECK_VERSION(3,0,0)
-    if (GDK_IS_X11_SCREEN(screen)) {
+    if (!display || !GDK_IS_X11_DISPLAY(display))
+        return g_strdup_printf("%s", _("Not X11"));
+
+    /* Deprecated in 4.18, but still the only way to read _NET_SUPPORTING_WM_CHECK. */
+    G_GNUC_BEGIN_IGNORE_DEPRECATIONS
+    screen = gdk_x11_display_get_screen(display);
+    windowman = gdk_x11_screen_get_window_manager_name(screen);
+    G_GNUC_END_IGNORE_DEPRECATIONS
 #else
-    if (screen && GDK_IS_SCREEN(screen)) {
+    /* Built without GDK's X11 backend: fall back to the session environment. */
+    windowman = g_getenv("DESKTOP_SESSION");
+    if (!windowman)
+        return NULL;
 #endif
-      windowman = gdk_x11_screen_get_window_manager_name(screen);
-    } else return g_strdup("Not X11");
 
     if (g_str_equal(windowman, "Xfwm4"))
         return g_strdup("XFCE 4");

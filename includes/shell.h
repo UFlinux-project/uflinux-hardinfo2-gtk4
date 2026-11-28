@@ -21,7 +21,6 @@
 #include <gtk/gtk.h>
 
 #include "livegraph.h"
-#include "help-viewer.h"
 
 typedef struct _Shell			Shell;
 typedef struct _ShellTree		ShellTree;
@@ -59,15 +58,6 @@ typedef enum {
 } ShellViewType;
 
 typedef enum {
-    TREE_COL_PBUF,
-    TREE_COL_NAME,
-    TREE_COL_MODULE_ENTRY,
-    TREE_COL_MODULE,
-    TREE_COL_SEL,
-    TREE_NCOL
-} ShellTreeColumns;
-
-typedef enum {
     INFO_TREE_COL_NAME,
     INFO_TREE_COL_VALUE,
     INFO_TREE_COL_DATA,
@@ -79,10 +69,11 @@ typedef enum {
 } ShellInfoTreeColumns;
 
 struct _Shell {
-    GtkWidget		*window, *vbox;
+    GtkWidget		*window, *content;
     GtkWidget		*status, *progress;
     GtkWidget		*notebook;
-    GtkWidget		*hbox, *vpaned;
+    /* Main row: sidebar tree + the right hand column (vpaned over the note). */
+    GtkWidget		*hbox, *vpaned, *right_vbox;
 
     GtkWindow		*transient_dialog;
 
@@ -94,24 +85,13 @@ struct _Shell {
     DetailView		*detail_view;
     GtkWidget		*loadgraph;
 
-    GtkWidget         *menubar;                 /* GtkMenuBar */
-    GtkWidget         *toolbar_widget;          /* Main toolbar */
+    /* Header bar and its "update available" button, built by menu_init(). */
+    GtkWidget           *header_bar;
+    GtkWidget           *update_button;
 
-    /* Menu item references for direct access */
-    GtkWidget         *menu_report;             /* Generate Report */
-    GtkWidget         *menu_sync;               /* Synchronize */
-    GtkWidget         *menu_quit;               /* Quit */
-    GtkWidget         *menu_refresh;            /* Refresh */
-    GtkWidget         *menu_side_pane;          /* Side Pane toggle */
-    GtkWidget         *menu_toolbar;            /* Toolbar toggle */
-
-    GtkWidget         *search_entry;
-    GtkWidget         *search_button;
-
-    /* Theme radio group (GTK 3.20+) */
-    GSList            *theme_radio_group;       /* Theme radio button group */
-
-    GHashTable        *action_widget_map;       /* action_name -> widget mapping */
+    /* Search bar and entry, built by menu_init(). */
+    GtkWidget           *search_bar;
+    GtkWidget           *search_entry;
 
     ShellViewType	 view_type;
     gboolean		 normalize_percentage;
@@ -120,7 +100,6 @@ struct _Shell {
     ShellOrderType	_order_type;
 
     GKeyFile		*hosts;
-    HelpViewer		*help_viewer;
 };
 
 struct _DetailView {
@@ -132,8 +111,9 @@ struct _DetailView {
 struct _ShellTree {
     GtkWidget		*scroll;
     GtkWidget		*view;
-    GtkTreeModel	*model;
-    GtkTreeSelection	*selection;
+    GListStore		*items;
+    GtkTreeListModel	*model;
+    GtkSingleSelection	*selection;
 
     GSList		*modules;
 };
@@ -156,7 +136,7 @@ struct _ShellInfoTree {
 };
 
 struct _ShellNote {
-    GtkWidget		*event_box;
+    GtkWidget		*box;
     GtkWidget		*label;
 };
 
@@ -215,22 +195,27 @@ void		shell_do_reload(gboolean reload);
 
 Shell	       *shell_get_main_shell();
 
+/* Window actions (see menu.h for the action names). */
 void		shell_action_set_enabled(const gchar *action_name,
                                          gboolean setting);
 gboolean	shell_action_get_enabled(const gchar *action_name);
 gboolean	shell_action_get_active(const gchar *action_name);
 void		shell_action_set_active(const gchar *action_name,
                                         gboolean setting);
-void		shell_action_set_property(const gchar *action_name,
-                                          const gchar *property,
-                                          gboolean setting);
 
 void            shell_set_transient_dialog(GtkWindow *dialog);
 
 void		shell_set_side_pane_visible(gboolean setting);
 void		shell_set_note_from_entry(ShellModuleEntry *entry);
-void		shell_ui_manager_set_visible(const gchar *path,
-                                             gboolean setting);
+
+/* Called by menu_init() to hand out the "update available" header bar button. */
+void		shell_set_update_button(GtkWidget *button);
+
+/* Copies the selected (or all) rows of the information list to the clipboard. */
+void		shell_copy_selection_to_clipboard(void);
+
+/* Search entry "activate" handler, wired up by menu_init(). */
+void		on_search_clicked(GtkWidget *widget, gpointer data);
 
 void		shell_status_update(const gchar *message);
 void		shell_status_pulse(void);
@@ -244,7 +229,6 @@ void		shell_clear_tree_models(Shell *shell);
 void		shell_clear_field_updates(void);
 void		shell_set_title(Shell *shell, char *subtitle);
 
-void		shell_add_modules_to_gui(gpointer _shell_module, gpointer _shell_tree);
 
 /* decode special information in keys
  *

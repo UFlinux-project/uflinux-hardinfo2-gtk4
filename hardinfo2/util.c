@@ -33,6 +33,7 @@
 #include <string.h>
 #include <shell.h>
 #include <iconcache.h>
+#include <shellapp.h>
 #include <hardinfo.h>
 #include <gtk/gtk.h>
 
@@ -187,54 +188,23 @@ void remove_linefeed(gchar * str)
     strend(str, '\n');
 }
 
-void widget_set_cursor(GtkWidget * widget, GdkCursorType cursor_type)
+/* GTK4 dropped GdkCursorType and gdk_window_set_cursor(); callers now ask
+ * for a named cursor directly. */
+void widget_set_cursor(GtkWidget * widget, const char *cursor_name)
 {
-    GdkCursor *cursor=NULL;
-    GdkDisplay *display;
-    GdkWindow *gdk_window;
+    GdkCursor *cursor;
 
-    display = gtk_widget_get_display(widget);
-    if(display) cursor = gdk_cursor_new_for_display(display, cursor_type);
-    gdk_window = gtk_widget_get_window(widget);
-    if (cursor && gdk_window && display) {
-        gdk_window_set_cursor(gdk_window, cursor);
-        gdk_display_flush(display);
-    }
-    if(cursor){
-#if GTK_CHECK_VERSION(3, 0, 0)
-        g_object_unref(cursor);
-#else
-        gdk_cursor_unref(cursor);
-#endif
-    }
-}
+    if (!gtk_widget_get_mapped(widget))
+        return;
 
-static gboolean __nonblock_cb(gpointer data)
-{
-    gtk_main_quit();
-    return FALSE;
+    cursor = gdk_cursor_new_from_name(cursor_name, NULL);
+    gtk_widget_set_cursor(widget, cursor);
+    g_clear_object(&cursor);
 }
 
 void nonblock_sleep(guint msec)
 {
-    g_timeout_add(msec, (GSourceFunc) __nonblock_cb, NULL);
-    gtk_main();
-}
-
-static void __expand_cb(GtkWidget * widget, gpointer data)
-{
-    if (GTK_IS_EXPANDER(widget)) {
-	gtk_expander_set_expanded(GTK_EXPANDER(widget), TRUE);
-    } else if (GTK_IS_CONTAINER(widget)) {
-	gtk_container_foreach(GTK_CONTAINER(widget),
-			      (GtkCallback) __expand_cb, NULL);
-    }
-}
-
-void file_chooser_open_expander(GtkWidget * chooser)
-{
-    gtk_container_foreach(GTK_CONTAINER(chooser),
-			  (GtkCallback) __expand_cb, NULL);
+    shell_nonblock_sleep(msec);
 }
 
 void file_chooser_add_filters(GtkWidget * chooser, FileTypes * filters)
@@ -257,7 +227,10 @@ gchar *file_chooser_get_extension(GtkWidget * chooser, FileTypes * filters)
     gint i;
 
     filter = gtk_file_chooser_get_filter(GTK_FILE_CHOOSER(chooser));
-    filter_name = gtk_file_filter_get_name(filter);
+    filter_name = filter ? gtk_file_filter_get_name(filter) : NULL;
+    if (!filter_name)
+        return NULL;
+
     for (i = 0; filters[i].name; i++) {
 	if (g_str_equal(filter_name, filters[i].name)) {
 	    return filters[i].extension;
@@ -282,11 +255,17 @@ gpointer file_types_get_data_by_name(FileTypes * filters, gchar * filename)
 
 gchar *file_chooser_build_filename(GtkWidget * chooser, gchar * extension)
 {
-    gchar *filename =
-	gtk_file_chooser_get_filename(GTK_FILE_CHOOSER(chooser));
+    GFile *file = gtk_file_chooser_get_file(GTK_FILE_CHOOSER(chooser));
+    gchar *filename = file ? g_file_get_path(file) : NULL;
     gchar *retval;
 
-    if (g_str_has_suffix(filename, extension)) {
+    if (file)
+	g_object_unref(file);
+
+    if (!filename)
+	return NULL;
+
+    if (!extension || g_str_has_suffix(filename, extension)) {
 	return filename;
     }
 
@@ -309,22 +288,12 @@ log_handler(const gchar * log_domain,
 		message);
     } else {
 	/* Hooray! We have a GUI running! */
-	GtkWidget *dialog;
-
-	dialog = gtk_message_dialog_new_with_markup(NULL, GTK_DIALOG_MODAL,
-						    (log_level &
-						     G_LOG_FLAG_FATAL) ?
-						    GTK_MESSAGE_ERROR :
-						    GTK_MESSAGE_WARNING,
-						    GTK_BUTTONS_CLOSE,
-						    "<big><b>%s</b></big>\n\n%s",
-						    (log_level &
-						     G_LOG_FLAG_FATAL) ?
-						    _("Fatal Error") :
-						    _("Warning"), message);
-
-	gtk_dialog_run(GTK_DIALOG(dialog));
-	gtk_widget_destroy(dialog);
+	shell_message_dialog(NULL,
+			     (log_level & G_LOG_FLAG_FATAL) ?
+			     GTK_MESSAGE_ERROR : GTK_MESSAGE_WARNING,
+			     "<big><b>%s</b></big>\n\n%s",
+			     (log_level & G_LOG_FLAG_FATAL) ?
+			     _("Fatal Error") : _("Warning"), message);
     }
 }
 #endif
@@ -508,7 +477,7 @@ void parameters_init(int *argc, char ***argv, ProgramParameters * param)
 
 gint ui_init(int *argc, char ***argv)
 {
-    DEBUG("initializing gtk+ UI");
+    DEBUG("initializing gtk4 UI");
 
     g_set_application_name("HardInfo2");
 #ifdef HARDINFO2_DEBUG
@@ -516,7 +485,7 @@ gint ui_init(int *argc, char ***argv)
 		      G_LOG_LEVEL_WARNING | G_LOG_FLAG_FATAL |
 		      G_LOG_LEVEL_ERROR, log_handler, NULL);
 #endif
-    return gtk_init_check(argc, argv);
+    return hardinfo_app_init(argc, argv);
 }
 
 gchar *strreplace_chr(gchar * string, gchar replace, gchar new_char)
@@ -915,28 +884,6 @@ GSList *modules_load_all(void)
     //modules = modules_check_deps(modules);
     modules = g_slist_sort(modules, module_cmp);
     return modules;
-}
-
-gint tree_view_get_visible_height(GtkTreeView * tv)
-{
-    GtkTreePath *path;
-    GdkRectangle rect;
-    GtkTreeIter iter;
-    GtkTreeModel *model = gtk_tree_view_get_model(tv);
-    gint nrows = 1;
-
-    path = gtk_tree_path_new_first();
-    gtk_tree_view_get_cell_area(GTK_TREE_VIEW(tv), path, NULL, &rect);
-
-    /* FIXME: isn't there any easier way to tell the number of rows? */
-    gtk_tree_model_get_iter_first(model, &iter);
-    do {
-	nrows++;
-    } while (gtk_tree_model_iter_next(model, &iter));
-
-    gtk_tree_path_free(path);
-
-    return nrows * rect.height;
 }
 
 void module_entry_scan_all_except(ModuleEntry * entries, gint except_entry)
