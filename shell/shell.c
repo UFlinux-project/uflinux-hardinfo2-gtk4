@@ -2492,6 +2492,7 @@ static void module_selected_show_info_list(GKeyFile *key_file,
     for (x = 0; x < G_N_ELEMENTS(col_ids); x++) {
         const gint col = col_ids[x];
 
+        sorter = NULL;
         if (!(info->nosort_columns & (1u << col))) {
             if ((info->date_sort_columns & (1u << col)) && col == INFO_COL_NAME)
                 sorter = GTK_SORTER(gtk_custom_sorter_new(
