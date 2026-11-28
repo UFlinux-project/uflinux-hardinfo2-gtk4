@@ -264,11 +264,12 @@ void hi_tree_items_populate(GListStore *items, GSList *modules)
  *
  * The GTK3 information list was a GtkTreeStore: one group row per section with
  * the field rows underneath it.  GtkColumnView wants a flat GListModel, so the
- * tree is flattened here and the grouping is expressed with a section sorter
- * over group_index instead of with parent rows.  GtkSortListModel then hands
- * the view contiguous ranges of equal group_index, which it draws as section
- * headers.  A header is drawn from the first row of its section, so every row
- * carries its group's label.
+ * tree is flattened here: a group becomes a heading row followed by its field
+ * rows, all sharing one group_index, and the sorter in shell.c keeps each
+ * group's rows together with the heading first.  Group headings are plain rows
+ * on purpose -- GtkColumnView draws sections from separate tiles which are not
+ * rebuilt along with the rows, so a rebuild that empties the model leaves the
+ * columns holding cells whose parent is already gone.
  *
  * Values are stored as Pango markup, exactly as the GTK3 cell renderers got
  * them, so modules did not have to change.  "key" is the field name a later
@@ -283,12 +284,12 @@ struct _HiInfoRow {
     gchar *value;
     gchar *data;
     gchar *key;
-    gchar *group_label;
     gchar *extra1;
     gchar *extra2;
     GdkPaintable *icon;
     double progress;
     gint group_index;
+    gboolean is_group;
 };
 
 G_DEFINE_TYPE(HiInfoRow, hi_info_row, G_TYPE_OBJECT)
@@ -301,7 +302,6 @@ enum {
     INFO_PROP_ICON,
     INFO_PROP_PROGRESS,
     INFO_PROP_GROUP,
-    INFO_PROP_GROUP_LABEL,
     INFO_PROP_EXTRA1,
     INFO_PROP_EXTRA2,
     INFO_PROP_KEY,
@@ -318,7 +318,6 @@ static void hi_info_row_finalize(GObject *object)
     g_free(self->value);
     g_free(self->data);
     g_free(self->key);
-    g_free(self->group_label);
     g_free(self->extra1);
     g_free(self->extra2);
     g_clear_object(&self->icon);
@@ -349,9 +348,6 @@ static void hi_info_row_get_property(GObject *object, guint id,
         break;
     case INFO_PROP_GROUP:
         g_value_set_int(value, self->group_index);
-        break;
-    case INFO_PROP_GROUP_LABEL:
-        g_value_set_string(value, self->group_label);
         break;
     case INFO_PROP_EXTRA1:
         g_value_set_string(value, self->extra1);
@@ -392,9 +388,6 @@ static void hi_info_row_set_property(GObject *object, guint id,
     case INFO_PROP_GROUP:
         self->group_index = g_value_get_int(value);
         break;
-    case INFO_PROP_GROUP_LABEL:
-        hi_info_row_set_group_label(self, g_value_get_string(value));
-        break;
     case INFO_PROP_EXTRA1:
         hi_info_row_set_extra1(self, g_value_get_string(value));
         break;
@@ -434,8 +427,6 @@ static void hi_info_row_class_init(HiInfoRowClass *klass)
     info_props[INFO_PROP_GROUP] =
         g_param_spec_int("group", NULL, NULL, G_MININT, G_MAXINT, 0,
                          G_PARAM_READWRITE);
-    info_props[INFO_PROP_GROUP_LABEL] =
-        g_param_spec_string("group-label", NULL, NULL, NULL, G_PARAM_READWRITE);
     info_props[INFO_PROP_EXTRA1] =
         g_param_spec_string("extra1", NULL, NULL, NULL, G_PARAM_READWRITE);
     info_props[INFO_PROP_EXTRA2] =
@@ -453,8 +444,7 @@ static void hi_info_row_init(HiInfoRow *self)
 
 HiInfoRow *
 hi_info_row_new(const gchar *name, const gchar *value, const gchar *data,
-                GdkPaintable *icon, gint group_index,
-                const gchar *group_label)
+                GdkPaintable *icon, gint group_index)
 {
     HiInfoRow *row = g_object_new(HI_TYPE_INFO_ROW, NULL);
 
@@ -462,11 +452,26 @@ hi_info_row_new(const gchar *name, const gchar *value, const gchar *data,
     row->value = g_strdup(value);
     row->data = g_strdup(data);
     row->group_index = group_index;
-    row->group_label = g_strdup(group_label);
     if (icon)
         row->icon = g_object_ref(icon);
 
     return row;
+}
+
+HiInfoRow *
+hi_info_row_new_group(const gchar *label, gint group_index)
+{
+    HiInfoRow *row = hi_info_row_new(label, NULL, NULL, NULL, group_index);
+
+    row->is_group = TRUE;
+
+    return row;
+}
+
+gboolean
+hi_info_row_is_group(HiInfoRow *self)
+{
+    return self->is_group;
 }
 
 const gchar *
@@ -545,24 +550,6 @@ gint
 hi_info_row_get_group(HiInfoRow *self)
 {
     return self->group_index;
-}
-
-const gchar *
-hi_info_row_get_group_label(HiInfoRow *self)
-{
-    return self->group_label;
-}
-
-void
-hi_info_row_set_group_label(HiInfoRow *self, const gchar *label)
-{
-    if (g_strcmp0(self->group_label, label) == 0)
-        return;
-
-    g_free(self->group_label);
-    self->group_label = g_strdup(label);
-    g_object_notify_by_pspec(G_OBJECT(self),
-                             info_props[INFO_PROP_GROUP_LABEL]);
 }
 
 const gchar *

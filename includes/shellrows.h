@@ -82,18 +82,29 @@ GListModel	*hi_tree_item_child_model(gpointer item, gpointer user_data);
  * HiInfoRow: one row of the information list (the pane below the sidebar).
  *
  * GtkColumnView shows a flat GListModel, so the tree the GTK3 code built is
- * flattened here.  Grouping is done with GtkSortListModel sections keyed on
- * the group index, and each row also carries its group's label because a
- * section header is built from the first row of its section.
+ * flattened here.  A group is a heading row (hi_info_row_new_group()) followed
+ * by its field rows; every row carries the group index of the group it belongs
+ * to, and a sorter keeps a group's rows together and its heading first.  The
+ * headings are ordinary rows rather than GtkColumnView sections: a section
+ * header tile is not rebuilt together with the rows around it, which leaves the
+ * column's cell widgets pointing at freed tiles when a module is switched.
  */
 #define HI_TYPE_INFO_ROW (hi_info_row_get_type())
 G_DECLARE_FINAL_TYPE(HiInfoRow, hi_info_row, HI, INFO_ROW, GObject)
 
 /* Field row.  name/value are Pango markup, as they were for the GTK3
- * cell renderers; data is the plain text used by search and the clipboard. */
+ * cell renderers; data is the plain text used by search and the clipboard.
+ * group_index keeps the row inside its group; pass 0 when there is only one. */
 HiInfoRow	*hi_info_row_new(const gchar *name, const gchar *value,
 			       const gchar *data, GdkPaintable *icon,
-			       gint group_index, const gchar *group_label);
+			       gint group_index);
+
+/* The heading row of a group.  label is shown as-is (the view makes it bold);
+ * it takes part in neither search, nor the clipboard, nor field updates. */
+HiInfoRow	*hi_info_row_new_group(const gchar *label, gint group_index);
+
+/* TRUE for a heading row, FALSE for a field row. */
+gboolean	 hi_info_row_is_group(HiInfoRow *self);
 
 const gchar	*hi_info_row_get_name(HiInfoRow *self);
 const gchar	*hi_info_row_get_value(HiInfoRow *self);
@@ -106,9 +117,6 @@ void		 hi_info_row_set_icon(HiInfoRow *self, GdkPaintable *icon);
 double		 hi_info_row_get_progress(HiInfoRow *self);
 void		 hi_info_row_set_progress(HiInfoRow *self, double progress);
 gint		 hi_info_row_get_group(HiInfoRow *self);
-const gchar	*hi_info_row_get_group_label(HiInfoRow *self);
-void		 hi_info_row_set_group_label(HiInfoRow *self,
-					    const gchar *label);
 /* Two optional extra columns, also Pango markup. */
 const gchar	*hi_info_row_get_extra1(HiInfoRow *self);
 void		 hi_info_row_set_extra1(HiInfoRow *self, const gchar *extra1);

@@ -257,18 +257,45 @@ info_row_date_compare(gconstpointer a, gconstpointer b, gpointer user_data)
     return ta < tb ? -1 : 1;
 }
 
-/* Keeps the groups together: rows are grouped by their group index, and the
- * column sorter above only ever orders rows inside one group. */
+/* Keeps a group's rows together, with the group's heading on top of them: the
+ * group index is compared first and headings beat plain rows, so the column
+ * sorter chained after this one only ever orders the field rows inside a group.
+ * Rows that compare equal keep their model order (GtkSortListModel is a stable
+ * sort), which is the emission order coming from the module. */
 static gint
 info_row_group_compare(gconstpointer a, gconstpointer b, gpointer user_data)
 {
     gint ga = hi_info_row_get_group((HiInfoRow *)a);
     gint gb = hi_info_row_get_group((HiInfoRow *)b);
+    gboolean ha, hb;
 
     (void)user_data;
-    if (ga == gb)
-        return 0;
-    return ga < gb ? -1 : 1;
+    if (ga != gb)
+        return ga < gb ? -1 : 1;
+
+    ha = hi_info_row_is_group((HiInfoRow *)a);
+    hb = hi_info_row_is_group((HiInfoRow *)b);
+    if (ha != hb)
+        return ha ? -1 : 1;
+
+    return 0;
+}
+
+/* The sorter installed on the sort model: group order first, then whatever the
+ * column headers say.  A fresh sorter is built for every rebuild because
+ * gtk_sort_list_model_set_sorter() ignores a sorter it is already holding, and
+ * the model has to be told to re-sort after the rows were replaced. */
+static GtkSorter *
+info_tree_new_sorter(ShellInfoTree *info)
+{
+    GtkMultiSorter *multi = GTK_MULTI_SORTER(gtk_multi_sorter_new());
+
+    gtk_multi_sorter_append(multi,
+        GTK_SORTER(gtk_custom_sorter_new(info_row_group_compare, NULL, NULL)));
+    gtk_multi_sorter_append(multi,
+        g_object_ref(gtk_column_view_get_sorter(GTK_COLUMN_VIEW(info->view))));
+
+    return GTK_SORTER(multi);
 }
 
 /* The progress column holds a number in the row's "progress" field, not a
@@ -340,7 +367,8 @@ search_row_at(GListModel *model, guint position, const gchar *search_text)
 
     if (item == NULL)
         return FALSE;
-    found = row_matches_search(HI_INFO_ROW(item), search_text);
+    found = (HI_IS_INFO_ROW(item) && !hi_info_row_is_group(HI_INFO_ROW(item))
+             && row_matches_search(HI_INFO_ROW(item), search_text));
     g_object_unref(item);
 
     if (found)
@@ -815,7 +843,7 @@ static const char app_css[] =
     "  background-color: alpha(@accent_bg_color, 0.18);"
     "  border-top: 1px solid alpha(currentColor, 0.12);"
     "}"
-    /* Section headers of the info list (GtkColumnView sections). */
+    /* Group headings in the info list (ordinary rows, see HiInfoRow). */
     ".hardinfo-group-header {"
     "  font-weight: bold;"
     "  padding: 2px 6px;"
@@ -913,8 +941,6 @@ static void create_window(void)
     gtk_paned_set_end_child(GTK_PANED(shell->vpaned), shell->notebook);
 
     gtk_box_append(GTK_BOX(shell->content), status_box);
-
-    g_timeout_add(100, (GSourceFunc)update_search_widgets_state, NULL);
 
     //Check packaging
     gchar *pkgok=NULL,*p;
@@ -1076,6 +1102,12 @@ static void copy_rows_to_clipboard(GtkWidget *view, gboolean copy_all) {
 
         if (row == NULL)
             continue;
+
+        /* Group headings are not data, so they are left out of a copy. */
+        if (hi_info_row_is_group(row)) {
+            g_object_unref(row);
+            continue;
+        }
 
         if (!first)
             g_string_append(clipboard_text, "\n");
@@ -1379,6 +1411,7 @@ static gboolean select_marked_or_first_item(gpointer data)
     GListModel *model = G_LIST_MODEL(shell->info_tree->sort);
     const guint n = g_list_model_get_n_items(model);
     guint i;
+    guint first_row = GTK_INVALID_LIST_POSITION;
 
     for (i = 0; i < n; i++) {
         HiInfoRow *row = g_list_model_get_item(model, i);
@@ -1386,6 +1419,8 @@ static gboolean select_marked_or_first_item(gpointer data)
 
         if (row == NULL)
             continue;
+        if (first_row == GTK_INVALID_LIST_POSITION && !hi_info_row_is_group(row))
+            first_row = i;
         highlight = key_is_highlighted(hi_info_row_get_data(row));
         g_object_unref(row);
 
@@ -1395,8 +1430,9 @@ static gboolean select_marked_or_first_item(gpointer data)
         }
     }
 
-    if (n > 0)
-        gtk_single_selection_set_selected(shell->info_tree->selection, 0);
+    /* Never leave a group heading selected: it carries no data to show. */
+    if (first_row != GTK_INVALID_LIST_POSITION)
+        gtk_single_selection_set_selected(shell->info_tree->selection, first_row);
 
     return FALSE;
 }
@@ -1702,7 +1738,8 @@ static void info_row_bind_plain(GtkSignalListItemFactory *factory,
 
     (void)factory;
 
-    if (!HI_IS_INFO_ROW(item)) {
+    if (!HI_IS_INFO_ROW(item) || hi_info_row_is_group(HI_INFO_ROW(item))) {
+        g_object_set_data(G_OBJECT(label), "hardinfo-binding", NULL);
         gtk_label_set_text(GTK_LABEL(label), "");
         return;
     }
@@ -1776,6 +1813,17 @@ static void info_row_bind_name(GtkSignalListItemFactory *factory,
         return;
     }
 
+    /* A group heading is a row too: it shows its label in the name column, with
+     * no icon and the group heading styling. */
+    if (hi_info_row_is_group(HI_INFO_ROW(item))) {
+        g_object_set_data(G_OBJECT(box), "hardinfo-binding", NULL);
+        gtk_image_set_from_paintable(GTK_IMAGE(image), NULL);
+        gtk_widget_add_css_class(label, "hardinfo-group-header");
+        gtk_label_set_text(GTK_LABEL(label), hi_info_row_get_name(HI_INFO_ROW(item)));
+        return;
+    }
+
+    gtk_widget_remove_css_class(label, "hardinfo-group-header");
     gtk_image_set_from_paintable(GTK_IMAGE(image), hi_info_row_get_icon(HI_INFO_ROW(item)));
     g_object_set_data_full(G_OBJECT(box), "hardinfo-binding",
                            g_object_bind_property(item, "name", label, "label",
@@ -1854,7 +1902,7 @@ static void info_row_bind_progress(GtkSignalListItemFactory *factory,
     (void)factory;
     (void)user_data;
 
-    if (!HI_IS_INFO_ROW(item)) {
+    if (!HI_IS_INFO_ROW(item) || hi_info_row_is_group(HI_INFO_ROW(item))) {
         gtk_progress_bar_set_fraction(GTK_PROGRESS_BAR(cell->bar), 0.0);
         gtk_label_set_text(GTK_LABEL(cell->label), "");
         return;
@@ -1887,48 +1935,32 @@ static void info_row_unbind_progress(GtkSignalListItemFactory *factory,
     g_object_set_data(G_OBJECT(overlay), "hardinfo-progress-row", NULL);
 }
 
-static void info_row_setup_header(GtkSignalListItemFactory *factory,
-                                  GtkListItem *list_item,
-                                  gpointer user_data)
+/* Hiding the view during a rebuild keeps the column's cell list and the widget
+ * tree in step, and saves a round of factory setup and teardown per rebuild: a
+ * hidden view is what GTK calls "inert", so no factory runs while it is hidden.
+ * Bracket every list rebuild with these two; they nest, and the thaw restores
+ * whatever visibility the view had before the outermost freeze. */
+static int info_tree_frozen = 0;
+static gboolean info_tree_was_visible = FALSE;
+
+static void info_tree_freeze(void)
 {
-    GtkWidget *label;
-
-    (void)factory;
-    (void)user_data;
-
-    /* The header factory is handed GtkListHeader objects, not GtkListItems. */
-    if (!GTK_IS_LIST_HEADER(list_item))
+    if (shell == NULL || shell->info_tree == NULL || shell->info_tree->view == NULL)
         return;
 
-    label = gtk_label_new(NULL);
-    gtk_widget_add_css_class(label, "hardinfo-group-header");
-    gtk_label_set_xalign(GTK_LABEL(label), 0.0);
-    gtk_label_set_ellipsize(GTK_LABEL(label), PANGO_ELLIPSIZE_END);
-    gtk_label_set_use_markup(GTK_LABEL(label), TRUE);
-    gtk_widget_set_hexpand(label, TRUE);
-    gtk_list_header_set_child(GTK_LIST_HEADER(list_item), label);
+    if (info_tree_frozen++ == 0) {
+        info_tree_was_visible = gtk_widget_get_visible(shell->info_tree->view);
+        gtk_widget_set_visible(shell->info_tree->view, FALSE);
+    }
 }
 
-static void info_row_bind_header(GtkSignalListItemFactory *factory,
-                                 GtkListItem *list_item,
-                                 gpointer user_data)
+static void info_tree_thaw(void)
 {
-    GObject *item;
-    GtkWidget *label;
-
-    (void)factory;
-    (void)user_data;
-
-    if (!GTK_IS_LIST_HEADER(list_item))
+    if (info_tree_frozen == 0)
         return;
 
-    label = gtk_list_header_get_child(GTK_LIST_HEADER(list_item));
-    item = gtk_list_header_get_item(GTK_LIST_HEADER(list_item));
-
-    if (HI_IS_INFO_ROW(item))
-        gtk_label_set_markup(GTK_LABEL(label), hi_info_row_get_group_label(HI_INFO_ROW(item)));
-    else
-        gtk_label_set_text(GTK_LABEL(label), "");
+    if (--info_tree_frozen == 0)
+        gtk_widget_set_visible(shell->info_tree->view, info_tree_was_visible);
 }
 
 static void info_tree_set_headers_visible(gboolean visible)
@@ -2019,6 +2051,10 @@ static void set_view_type(ShellViewType viewtype, gboolean reload)
         gtk_widget_set_visible(shell->notebook, TRUE);
         gtk_widget_set_visible(shell->info_tree->scroll, FALSE);
     }
+
+    /* Search only makes sense on the list views; refresh the widgets here
+     * instead of polling for a view type change. */
+    update_search_widgets_state();
 }
 
 static void group_handle_special(GKeyFile *key_file,
@@ -2203,13 +2239,23 @@ static void group_handle_normal(GKeyFile *key_file,
     gint i;
     gint group_index = 0;
 
-    /* Every row carries its group so GtkSortListModel can build the sections
-     * the header factory draws.  A lone group needs no header at all. */
+    /* Every row carries its group index so the sorter can keep a group's rows
+     * together.  A lone group needs no heading at all. */
     if (ngroups > 1)
         group_index = ++info->next_group_index;
 
     group_label = g_strdup(group);
     strend(group_label, '#');
+
+    /* With more than one group, the heading is an ordinary row appended before
+     * its fields; the group sorter compares the index first and the sort model
+     * is stable, so it stays on top of its own block. */
+    if (group_index > 0) {
+        HiInfoRow *hrow = hi_info_row_new_group(group_label, group_index);
+
+        g_list_store_append(info->rows, hrow);
+        g_object_unref(hrow);
+    }
 
     g_key_file_set_list_separator(key_file, '|');
 
@@ -2244,10 +2290,10 @@ static void group_handle_normal(GKeyFile *key_file,
         if (flags) {
             /* name was formerly used where label is here */
             row = hi_info_row_new(label, values[0], flags, NULL,
-                                  group_index, group_label);
+                                  group_index);
         } else {
             row = hi_info_row_new(key, values[0], NULL, NULL,
-                                  group_index, group_label);
+                                  group_index);
         }
 
         if (vcount > 1)
@@ -2290,6 +2336,12 @@ static void update_progress()
     if (shell->normalize_percentage) {
 	for (i = 0; i < n; i++) {
 	    HiInfoRow *row = g_list_model_get_item(G_LIST_MODEL(rows), i);
+
+	    if (hi_info_row_is_group(row)) {
+		g_object_unref(row);
+		continue;
+	    }
+
 	    cur = atof(hi_info_row_get_value(row));
 
 	    if (cur > maxv)
@@ -2312,10 +2364,18 @@ static void update_progress()
     /* fix the maximum relative percentage */
     for (i = 0; i < n; i++) {
 	HiInfoRow *row = g_list_model_get_item(G_LIST_MODEL(rows), i);
-	const gchar *value = hi_info_row_get_value(row);
-	const gchar *space = g_utf8_strchr(value, -1, ' ');
+	const gchar *value;
+	const gchar *space;
 	gchar formatted[128];
 	gdouble pct;
+
+	if (hi_info_row_is_group(row)) {
+	    g_object_unref(row);
+	    continue;
+	}
+
+	value = hi_info_row_get_value(row);
+	space = g_utf8_strchr(value, -1, ' ');
 
 	cur = atof(value);
 	pct = coeff * (cur - minv) + 1.0f;
@@ -2396,8 +2456,8 @@ static void module_selected_show_info_list(GKeyFile *key_file,
     if (!reload)
         info->next_group_index = 0;
 
-    /* Sorting stays off while the rows are being added: the section sorter keeps
-     * the groups in place, and one sort at the end is all it takes. */
+    /* Sorting stays off while the rows are being added: one sort at the end is
+     * all it takes. */
     gtk_sort_list_model_set_sorter(info->sort, NULL);
     g_list_store_remove_all(info->rows);
     info_tree_set_headers_visible(FALSE);
@@ -2476,9 +2536,7 @@ static void module_selected_show_info_list(GKeyFile *key_file,
                                            sort_col, sort_order);
     }
 
-    gtk_sort_list_model_set_sorter(info->sort,
-                                   g_object_ref(gtk_column_view_get_sorter(
-                                       GTK_COLUMN_VIEW(info->view))));
+    gtk_sort_list_model_set_sorter(info->sort, info_tree_new_sorter(info));
 }
 
 static gboolean detail_activate_link (GtkLabel *label, gchar *uri, gpointer user_data) {
@@ -2670,6 +2728,9 @@ module_selected_show_info(ShellModuleEntry *entry, gboolean reload)
         h_hash_table_remove_all(update_tbl);
     }
 
+    /* Keep the column view inert for the whole rebuild; see info_tree_freeze(). */
+    info_tree_freeze();
+
     GKeyFile *key_file = g_key_file_new();
     gchar *key_data = module_entry_function(entry);
 
@@ -2705,8 +2766,6 @@ module_selected_show_info(ShellModuleEntry *entry, gboolean reload)
 
     shell_set_note_from_entry(entry);
 
-    update_search_widgets_state();
-
     //Scroll to selected item or first
     if(entry->flags & MODULE_FLAG_BENCHMARK){
 	select_marked_or_first_item(NULL);
@@ -2717,6 +2776,8 @@ module_selected_show_info(ShellModuleEntry *entry, gboolean reload)
 	    select_marked_or_first_item(NULL);
 	}
     }
+
+    info_tree_thaw();
 }
 
 static void info_selected_show_extra(const gchar *tag)
@@ -2866,6 +2927,8 @@ static void shell_show_detail_view(void)
     GKeyFile *keyfile;
     gchar *detail;
 
+    /* set_view_type() below flips column visibility; keep the view inert. */
+    info_tree_freeze();
     set_view_type(SHELL_VIEW_DETAIL, FALSE);
     detail_view_clear(shell->detail_view);
     detail_view_create_header(shell->detail_view, shell->selected_module->name);
@@ -2913,6 +2976,7 @@ static void shell_show_detail_view(void)
 
     /* disable right-click context menus for all new widgets  */
     disable_context_menus(GTK_WIDGET(shell->detail_view->view));
+    info_tree_thaw();
     shell_view_set_enabled(TRUE);
 }
 
@@ -3002,11 +3066,13 @@ static void module_selected(gpointer data)
         shell_action_set_enabled(HI_ACT_COPY, FALSE);
 
         g_list_store_remove_all(shell->info_tree->rows);
+        info_tree_freeze();
         set_view_type(SHELL_VIEW_NORMAL, FALSE);
 
         if (shell->selected_module && shell->selected_module->summaryfunc) {
             shell_show_detail_view();
         }
+        info_tree_thaw();
         shell_status_set_enabled(FALSE);
     }
 
@@ -3024,17 +3090,22 @@ static void info_selected(GObject *selection, GParamSpec *pspec, gpointer data)
     (void)pspec;
 
     row = HI_INFO_ROW(gtk_single_selection_get_selected_item(info->selection));
-    if (row == NULL)
-        return;
 
     if (shell->view_type == SHELL_VIEW_LOAD_GRAPH && shell->loadgraph)
         live_graph_clear(LIVE_GRAPH(shell->loadgraph));
+
+    /* A group heading carries no data, so it counts as "nothing selected". */
+    if (row != NULL && hi_info_row_is_group(row))
+        row = NULL;
 
     /* The progress view has nothing to show underneath the bar. */
     if (shell->view_type == SHELL_VIEW_PROGRESS) {
         gtk_single_selection_set_selected(info->selection, GTK_INVALID_LIST_POSITION);
         return;
     }
+
+    if (row == NULL)
+        return;
 
     mi_tag = key_mi_tag(hi_info_row_get_data(row));
     info_selected_show_extra(mi_tag);
@@ -3045,17 +3116,10 @@ static ShellInfoTree *info_tree_new(void)
 {
     ShellInfoTree *info = g_new0(ShellInfoTree, 1);
     GtkListItemFactory *factory;
-    GtkSorter *section_sorter;
 
     info->rows = g_list_store_new(HI_TYPE_INFO_ROW);
     info->sort = GTK_SORT_LIST_MODEL(
         gtk_sort_list_model_new(G_LIST_MODEL(info->rows), NULL));
-
-    /* Group rows are kept together by the section sorter, which outranks any
-     * column sorter the user picks. */
-    section_sorter = GTK_SORTER(gtk_custom_sorter_new(info_row_group_compare, NULL, NULL));
-    gtk_sort_list_model_set_section_sorter(info->sort, section_sorter);
-    g_object_unref(section_sorter);
 
     info->selection = GTK_SINGLE_SELECTION(
         gtk_single_selection_new(G_LIST_MODEL(info->sort)));
@@ -3063,18 +3127,10 @@ static ShellInfoTree *info_tree_new(void)
     gtk_single_selection_set_autoselect(info->selection, FALSE);
 
     info->view = gtk_column_view_new(GTK_SELECTION_MODEL(info->selection));
-    gtk_sort_list_model_set_sorter(info->sort,
-                                   g_object_ref(gtk_column_view_get_sorter(
-                                       GTK_COLUMN_VIEW(info->view))));
+    gtk_sort_list_model_set_sorter(info->sort, info_tree_new_sorter(info));
     gtk_column_view_set_reorderable(GTK_COLUMN_VIEW(info->view), FALSE);
     gtk_column_view_set_show_row_separators(GTK_COLUMN_VIEW(info->view), TRUE);
     gtk_column_view_set_single_click_activate(GTK_COLUMN_VIEW(info->view), TRUE);
-
-    factory = gtk_signal_list_item_factory_new();
-    g_signal_connect(factory, "setup", G_CALLBACK(info_row_setup_header), NULL);
-    g_signal_connect(factory, "bind", G_CALLBACK(info_row_bind_header), NULL);
-    gtk_column_view_set_header_factory(GTK_COLUMN_VIEW(info->view), factory);
-    g_object_unref(factory);
 
     factory = gtk_signal_list_item_factory_new();
     g_signal_connect(factory, "setup", G_CALLBACK(info_row_setup_progress), NULL);

@@ -129,7 +129,12 @@ live_graph_push (LiveGraph *graph, gint signal, gdouble value)
         graph->write_pos = (graph->write_pos + 1) % graph->max_samples;
         if (graph->count < graph->max_samples)
             graph->count++;
-        gtk_widget_queue_draw (GTK_WIDGET (graph));
+
+        /* Samples keep arriving while the graph is on a hidden page (the
+         * notebook swaps it out for the detail view); queueing a draw then
+         * only costs a wasted frame. */
+        if (gtk_widget_get_mapped (GTK_WIDGET (graph)))
+            gtk_widget_queue_draw (GTK_WIDGET (graph));
     }
 }
 

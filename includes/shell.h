@@ -121,9 +121,10 @@ struct _ShellTree {
 
 /*
  * The information list: a GtkColumnView over a GListStore of HiInfoRow, with a
- * GtkSortListModel in between so a column header click reorders the rows and a
- * section sorter keeps each group together (and renders it as a section
- * header).  Rows are addressed by position in that model.
+ * GtkSortListModel in between so a column header click reorders the rows.  A
+ * sorter keeps each group together, and a group's heading is an ordinary
+ * HiInfoRow at the top of its block rather than a GtkColumnView section header.
+ * Rows are addressed by position in that model.
  */
 struct _ShellInfoTree {
     GtkWidget		*scroll;
@@ -140,8 +141,8 @@ struct _ShellInfoTree {
      * "Www Mmm dd hh:mm:ss yyyy" or "Www Mmm d hh:mm:ss yyyy" */
     guint date_sort_columns;
     GtkSortType default_sort_order;
-    /* Counter behind the section sorter: every group of a reload gets its own
-     * index, so sections stay in the order the module emitted them. */
+    /* Counter behind the group sorter: every group of a reload gets its own
+     * index, so groups stay in the order the module emitted them. */
     gint next_group_index;
 
     GtkColumnViewColumn *col_progress, *col_value, *col_extra1, *col_extra2, *col_textvalue;
