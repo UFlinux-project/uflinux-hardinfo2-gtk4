@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: hardinfo2\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-09-19 16:15+0200\n"
+"POT-Creation-Date: 2026-11-28 20:40+0000\n"
 "PO-Revision-Date: 2025-04-22 14:27+0800\n"
 "Last-Translator: 秦凡东 <qinfandong@kylinos.cn>\n"
 "Language-Team: Chinese\n"
@@ -508,50 +508,29 @@ msgstr ""
 "您应该随同本程序收到一份 GNU 通用公共许可证的副本；如果没有，请写信给自由软件"
 "基金会，地址为 51 Franklin St, Fifth Floor, Boston, MA 02110-1301 USA"
 
-msgid "Generate _Report"
-msgstr "生成报表（_R）"
+msgid "_Generate Report"
+msgstr ""
 
-msgid "Synchronize"
-msgstr "同步"
+msgid "_Synchronize"
+msgstr "同步（_S）"
 
-msgid "Synchronize on startup"
-msgstr "启动时同步"
+msgid "_Copy to Clipboard"
+msgstr ""
 
 msgid "_Quit"
 msgstr "退出（_Q）"
 
-msgid "_Side Panel"
-msgstr "侧边栏（_S）"
-
-msgid "_Toolbar"
-msgstr "工具栏（_T）"
-
-msgid "_Theme"
-msgstr "主题（_T）"
-
-msgid "Disable Theme"
-msgstr "禁用主题"
-
-msgid "Theme Motherboard"
-msgstr "Motherboard 主题"
-
-msgid "Theme Graffiti"
-msgstr "Graffiti 主题"
-
-msgid "Theme Anime PC"
-msgstr "Anime PC 主题"
-
-msgid "Theme Tux Star"
-msgstr "Tux Star 主题"
-
-msgid "Theme PixArt"
-msgstr "PixArt 主题"
-
-msgid "Theme Silicon"
-msgstr "Silicon 主题"
-
 msgid "_Refresh"
 msgstr "刷新（_R）"
+
+msgid "Show _Side Pane"
+msgstr ""
+
+msgid "_Search"
+msgstr ""
+
+msgid "Synchronize On _Startup"
+msgstr ""
 
 msgid "HardInfo2 _Web Site"
 msgstr "HardInfo2 网站（_W）"
@@ -568,47 +547,38 @@ msgstr "报告错误（_B）"
 msgid "_About HardInfo2"
 msgstr "关于 HardInfo2（_A）"
 
-msgid "_Information"
-msgstr "信息（_I）"
-
-msgid "_View"
-msgstr "查看（_V）"
-
-msgid "_Help"
-msgstr "帮助（_H）"
-
 msgid "Refresh"
 msgstr "刷新"
 
-msgid "Report"
-msgstr "报告"
+msgid "Generate Report"
+msgstr "生成报表"
 
-msgid "Update"
-msgstr "更新"
+msgid "Synchronize"
+msgstr "同步"
+
+msgid "Update available"
+msgstr ""
 
 msgid "Search"
 msgstr "搜索"
 
+msgid "Main Menu"
+msgstr ""
+
 msgid "Save File"
 msgstr "保存文件"
 
-msgid "_Cancel"
-msgstr "取消（_C）"
-
-msgid "_Save"
-msgstr "保存（_S）"
-
 msgid "Cannot create ReportContext. Programming bug?"
 msgstr "无法创建报告内容，或许是程序错误？"
-
-msgid "Open the report with your web browser?"
-msgstr "在默认浏览器中打开报告吗？"
 
 msgid "_No"
 msgstr "否（_N）"
 
 msgid "_Open"
 msgstr "打开（_O）"
+
+msgid "Open the report with your web browser?"
+msgstr "在默认浏览器中打开报告吗？"
 
 msgid "Generating report..."
 msgstr "生成报告..."
@@ -618,9 +588,6 @@ msgstr "报告已保存。"
 
 msgid "Error while creating the report."
 msgstr "在创建报告时出错。"
-
-msgid "Generate Report"
-msgstr "生成报表"
 
 msgid ""
 "<big><b>Generate Report</b></big>\n"
@@ -635,6 +602,9 @@ msgstr "不选择（_N）"
 msgid "Select _All"
 msgstr "选中全部（_A）"
 
+msgid "_Cancel"
+msgstr "取消（_C）"
+
 msgid "_Generate"
 msgstr "生成（_G）"
 
@@ -647,9 +617,15 @@ msgstr "搜索不可用"
 msgid "Benchmark"
 msgstr "基准测试"
 
+msgid "Dismiss"
+msgstr ""
+
 #, c-format
 msgid "%s - System Information and Benchmark"
 msgstr "%s - 系统信息和基准测试"
+
+msgid "Starting..."
+msgstr ""
 
 #, c-format
 msgid ""
@@ -669,20 +645,11 @@ msgstr ""
 "\n"
 "请通过手动安装修复"
 
-msgid "Picture copied to clipboard"
-msgstr "图片已复制到剪贴板。"
-
-msgid "Could not capture picture"
-msgstr "无法截图"
-
 msgid "Copy selected row"
 msgstr "复制所选行"
 
 msgid "Copy all rows"
 msgstr "复制全部行"
-
-msgid "Copy as picture"
-msgstr "复制为图片"
 
 msgid "Copy all text"
 msgstr "复制全部文本"
@@ -705,6 +672,24 @@ msgstr "<b>%s → 概要</b>"
 
 msgid "Updating..."
 msgstr "正在更新..."
+
+msgid "Progress"
+msgstr ""
+
+msgid "Name"
+msgstr "名称"
+
+msgid "Extra1"
+msgstr ""
+
+msgid "Extra2"
+msgstr ""
+
+msgid "Value"
+msgstr "值"
+
+msgid "_Close"
+msgstr ""
 
 msgid ""
 "<big><b>Synchronize with Central Database</b></big>\n"
@@ -742,12 +727,175 @@ msgstr "用户指南"
 msgid "Privacy Policy"
 msgstr "隐私政策"
 
-msgid "_Synchronize"
-msgstr "同步（_S）"
-
 #, c-format
 msgid "Synchronizing: %s"
 msgstr "同步中：%s"
+
+msgid "This Machine"
+msgstr "本机"
+
+msgid "Results"
+msgstr "结果"
+
+msgid "GPU"
+msgstr "GPU"
+
+msgid "Storage"
+msgstr "存储器"
+
+msgid "CPU Config"
+msgstr "CPU 配置"
+
+msgid "CPU"
+msgstr "CPU"
+
+#, c-format
+msgid "Benchmarking: <b>%s</b>."
+msgstr "基准测试：<b>%s</b>。"
+
+#, c-format
+msgid "Benchmarking: %s"
+msgstr "正在运行基准测试：%s"
+
+msgid ""
+"Please do not move your mouse\n"
+"or press any keys."
+msgstr "请不要移动鼠标或按任何键。"
+
+msgid "_Stop"
+msgstr ""
+
+msgid "Benchmarks"
+msgstr "基准测试"
+
+msgid "Perform tasks and compare with other systems"
+msgstr "执行任务并和其他系统比较"
+
+msgid "Receive benchmark results"
+msgstr "接收基准测试结果"
+
+#. !/ Used for an unknown value. Having it in only one place cleans up the .po
+#. * line references
+msgid "(Unknown)"
+msgstr "（未知）"
+
+msgid "MHz"
+msgstr "MHz"
+
+#, c-format
+msgid "%d physical processor"
+msgid_plural "%d physical processors"
+msgstr[0] "%d 物理处理器"
+
+#, c-format
+msgid "%d core"
+msgid_plural "%d cores"
+msgstr[0] "%d 核心"
+
+#, c-format
+msgid "%d thread"
+msgid_plural "%d threads"
+msgstr[0] "%d 线程"
+
+#, c-format
+msgid "%d NUMA node"
+msgid_plural "%d NUMA nodes"
+msgstr[0] "%d NUMA 节点"
+
+#. !/NP procs; NC cores across NN nodes; NT threads
+#, c-format
+msgid "%s; %s across %s; %s"
+msgstr "%s; %s 跨 %s; %s"
+
+#. !/NP procs; NC cores; NT threads
+#, c-format
+msgid "%s; %s; %s"
+msgstr "%s; %s; %s"
+
+msgid "MiB"
+msgstr "MiB"
+
+msgid "kiB"
+msgstr "kiB"
+
+#, c-format
+msgid "%d-bit"
+msgstr "%d 位"
+
+msgid "Benchmark Result"
+msgstr "基准测试结果"
+
+msgid "Threads"
+msgstr "线程"
+
+msgid "Elapsed Time"
+msgstr "用时"
+
+msgid "seconds"
+msgstr "秒"
+
+msgid "Revision"
+msgstr "修订版本"
+
+msgid "Extra Information"
+msgstr "额外信息"
+
+msgid "Note"
+msgstr "注解"
+
+msgid ""
+"This result is from an old version of HardInfo. Results might not be "
+"comparable to current version. Some details are missing."
+msgstr ""
+"此结果来自旧版本的 HardInfo。结果可能与当前版本不可比较。某些细节缺失。"
+
+msgid "Machine"
+msgstr "机器"
+
+msgid "Board"
+msgstr "主板"
+
+msgid "Machine Type"
+msgstr "机器类型"
+
+msgid "CPU Name"
+msgstr "处理器名称"
+
+msgid "CPU Description"
+msgstr "处理器描述"
+
+msgid "Threads Available"
+msgstr "可用线程"
+
+msgid "OpenGL Renderer"
+msgstr "OpenGL 渲染器"
+
+msgid "Memory"
+msgstr "内存"
+
+msgid "Pointer Size"
+msgstr "指针大小"
+
+msgid "Result"
+msgstr "结果"
+
+msgid "Linux Kernel"
+msgstr "Linux 内核"
+
+msgid "Linux OS"
+msgstr "Linux 操作系统"
+
+msgid "Physical Memory"
+msgstr "物理内存"
+
+msgid "Handles"
+msgstr "句柄"
+
+msgid "mid"
+msgstr "机器 ID"
+
+msgid "cfg_val"
+msgstr "配置值"
 
 msgid "CPU Blowfish (Single-thread)"
 msgstr "CPU Blowfish 加解密（单线程）"
@@ -843,177 +991,8 @@ msgstr "结果以“MB 每秒”为单位，越高越好。"
 msgid "Results in FPS. Higher is better."
 msgstr "结果以帧率为单位，越高越好。"
 
-#. !/ Used for an unknown value. Having it in only one place cleans up the .po
-#. * line references
-msgid "(Unknown)"
-msgstr "（未知）"
-
-msgid "MHz"
-msgstr "MHz"
-
-#, c-format
-msgid "%d physical processor"
-msgid_plural "%d physical processors"
-msgstr[0] "%d 物理处理器"
-
-#, c-format
-msgid "%d core"
-msgid_plural "%d cores"
-msgstr[0] "%d 核心"
-
-#, c-format
-msgid "%d thread"
-msgid_plural "%d threads"
-msgstr[0] "%d 线程"
-
-#, c-format
-msgid "%d NUMA node"
-msgid_plural "%d NUMA nodes"
-msgstr[0] "%d NUMA 节点"
-
-#. !/NP procs; NC cores across NN nodes; NT threads
-#, c-format
-msgid "%s; %s across %s; %s"
-msgstr "%s; %s 跨 %s; %s"
-
-#. !/NP procs; NC cores; NT threads
-#, c-format
-msgid "%s; %s; %s"
-msgstr "%s; %s; %s"
-
-msgid "MiB"
-msgstr "MiB"
-
-msgid "kiB"
-msgstr "kiB"
-
-#, c-format
-msgid "%d-bit"
-msgstr "%d 位"
-
-msgid "Benchmark Result"
-msgstr "基准测试结果"
-
-msgid "Threads"
-msgstr "线程"
-
-msgid "Elapsed Time"
-msgstr "用时"
-
-msgid "seconds"
-msgstr "秒"
-
-msgid "Revision"
-msgstr "修订版本"
-
-msgid "Extra Information"
-msgstr "额外信息"
-
-msgid "Note"
-msgstr "注解"
-
-msgid ""
-"This result is from an old version of HardInfo. Results might not be "
-"comparable to current version. Some details are missing."
+msgid "GPU Benchmarking..."
 msgstr ""
-"此结果来自旧版本的 HardInfo。结果可能与当前版本不可比较。某些细节缺失。"
-
-msgid "Machine"
-msgstr "机器"
-
-msgid "Board"
-msgstr "主板"
-
-msgid "Machine Type"
-msgstr "机器类型"
-
-msgid "CPU Name"
-msgstr "处理器名称"
-
-msgid "CPU Description"
-msgstr "处理器描述"
-
-msgid "CPU Config"
-msgstr "CPU 配置"
-
-msgid "Threads Available"
-msgstr "可用线程"
-
-msgid "GPU"
-msgstr "GPU"
-
-msgid "OpenGL Renderer"
-msgstr "OpenGL 渲染器"
-
-msgid "Storage"
-msgstr "存储器"
-
-msgid "Memory"
-msgstr "内存"
-
-msgid "Pointer Size"
-msgstr "指针大小"
-
-msgid "Result"
-msgstr "结果"
-
-msgid "Linux Kernel"
-msgstr "Linux 内核"
-
-msgid "Linux OS"
-msgstr "Linux 操作系统"
-
-msgid "Physical Memory"
-msgstr "物理内存"
-
-msgid "Handles"
-msgstr "句柄"
-
-msgid "mid"
-msgstr "机器 ID"
-
-msgid "cfg_val"
-msgstr "配置值"
-
-msgid "This Machine"
-msgstr "本机"
-
-msgid "Results"
-msgstr "结果"
-
-msgid "CPU"
-msgstr "CPU"
-
-#, c-format
-msgid "Benchmarking: <b>%s</b>."
-msgstr "基准测试：<b>%s</b>。"
-
-#, c-format
-msgid "Benchmarking: %s"
-msgstr "正在运行基准测试：%s"
-
-msgid "Stop"
-msgstr "停止"
-
-msgid ""
-"Please do not move your mouse\n"
-"or press any keys."
-msgstr "请不要移动鼠标或按任何键。"
-
-msgid "Benchmarks"
-msgstr "基准测试"
-
-msgid "Perform tasks and compare with other systems"
-msgstr "执行任务并和其他系统比较"
-
-msgid "Receive benchmark results"
-msgstr "接收基准测试结果"
-
-msgid "Audio Devices"
-msgstr "音频设备"
-
-msgid "Audio Adapter"
-msgstr "音频适配器"
 
 msgid "Summary"
 msgstr "概要"
@@ -1197,9 +1176,6 @@ msgstr "域"
 msgid "Description"
 msgstr "描述"
 
-msgid "Value"
-msgstr "值"
-
 msgid "Virtual (Xen)"
 msgstr "虚拟化（Xen）"
 
@@ -1239,6 +1215,9 @@ msgstr "显示适配器"
 
 msgid "Session Display Server"
 msgstr "会话显示服务器"
+
+msgid "Audio Devices"
+msgstr "音频设备"
 
 msgid "Input Devices"
 msgstr "输入设备"
@@ -1395,9 +1374,6 @@ msgstr "CPU 硬件漏洞"
 
 msgid "Loaded Modules"
 msgstr "已加载的模块"
-
-msgid "Name"
-msgstr "名称"
 
 msgid "Date & Time"
 msgstr "日期和时间"
@@ -1572,6 +1548,9 @@ msgstr "OpenGL 信息需要 Mesa 的 <i><b>glxinfo</b></i> 工具。"
 msgid ""
 "Vulkan's <i><b>vulkaninfo</b></i> utility is required for Vulkan information."
 msgstr "Vulkan 信息需要 Vulkan 的 <i><b>vulkaninfo</b></i> 工具。"
+
+msgid "Audio Adapter"
+msgstr "音频适配器"
 
 msgid "Variable"
 msgstr "变量"
@@ -1876,6 +1855,9 @@ msgstr "版本："
 msgid "MATE Desktop Environment "
 msgstr "MATE 桌面环境"
 
+msgid "Not X11"
+msgstr ""
+
 #, c-format
 msgid "Unknown (Window Manager: %s)"
 msgstr "未知（窗口管理器：%s）"
@@ -1944,8 +1926,115 @@ msgstr "用户信息"
 msgid "Default Shell"
 msgstr "默认 Shell"
 
+msgid "Graphics Processors"
+msgstr "图形处理器"
+
+msgid "Monitors"
+msgstr "显示器"
+
+msgid "PCI Devices"
+msgstr "PCI 设备"
+
+msgid "USB Devices"
+msgstr "USB 设备"
+
+msgid "Firmware"
+msgstr "固件"
+
+msgid "Battery"
+msgstr "电池"
+
+msgid "Sensors"
+msgstr "传感器"
+
+msgid "System DMI"
+msgstr "系统 DMI"
+
+msgid "Memory Devices"
+msgstr "内存设备"
+
+msgid "Device Tree"
+msgstr "设备树"
+
+msgid "Resources"
+msgstr "资源"
+
+msgid "Released"
+msgstr "已发布"
+
+msgid "Release Date"
+msgstr "发布日期"
+
+msgid "Distro and CPU Supported Profiles"
+msgstr "发行版和 CPU 支持的配置文件"
+
+msgid "WSL2"
+msgstr "WSL2"
+
+msgid "Sensor"
+msgstr "传感器"
+
+msgid "Serial Number"
+msgstr "序列号"
+
 msgid "Model"
 msgstr "型号"
+
+msgid "Devices"
+msgstr "设备"
+
+msgid "Update CPU database"
+msgstr "更新 CPU 数据库"
+
+msgid "Update PCI ID listing"
+msgstr "更新 PCI ID 列表"
+
+msgid "Update USB ID listing"
+msgstr "更新 USB ID 列表"
+
+msgid "Update EDID vendor codes"
+msgstr "更新 EDID 供应商代码"
+
+msgid "Update IEEE OUI vendor codes"
+msgstr "更新 IEEE OUI 供应商代码"
+
+msgid "Update SD card manufacturer information"
+msgstr "更新 SD 卡制造商信息"
+
+msgid "Update CPU flags database"
+msgstr "更新 CPU 标志数据库"
+
+msgid "Gathers information about hardware devices"
+msgstr "收集硬件设备信息"
+
+msgid "A copy of <i><b>pci.ids</b></i> is not available on the system."
+msgstr "系统上没有<i><b>pci.ids</b></i>的副本。"
+
+msgid "A full <i><b>pci.ids</b></i> is not available on the system."
+msgstr "系统上没有完整的<i><b>pci.ids</b></i>。"
+
+msgid ""
+"Ensure hardinfo2 service is enabled+started: sudo systemctl enable hardinfo2 "
+"--now (systemd distro)"
+msgstr ""
+"确保 hardinfo2 服务已启用并启动：sudo systemctl enable hardinfo2 --now （适用"
+"于 systemd 发行版）"
+
+msgid ""
+"Add yourself to hardinfo2 group:\n"
+"sudo usermod -a -G hardinfo2 $USER\n"
+"Logout/Reboot for groups to be updated..."
+msgstr ""
+"将您自己添加到 hardinfo2 组：\n"
+"sudo usermod -a -G hardinfo2 $USER\n"
+"注销/重启以更新组..."
+
+msgid ""
+"Any NVMe storage devices present are not listed.\n"
+"<b><i>udisks2</i></b> is required for NVMe devices."
+msgstr ""
+"存在的 NVMe 存储设备未列出。\n"
+"NVMe 设备需要 <b><i>udisks2</i></b>。"
 
 msgid "Platform String"
 msgstr "平台字符串"
@@ -2366,113 +2455,6 @@ msgid ""
 msgstr ""
 "[无电池]\n"
 "未在此系统上找到电池=\n"
-
-msgid "Graphics Processors"
-msgstr "图形处理器"
-
-msgid "Monitors"
-msgstr "显示器"
-
-msgid "PCI Devices"
-msgstr "PCI 设备"
-
-msgid "USB Devices"
-msgstr "USB 设备"
-
-msgid "Firmware"
-msgstr "固件"
-
-msgid "Battery"
-msgstr "电池"
-
-msgid "Sensors"
-msgstr "传感器"
-
-msgid "System DMI"
-msgstr "系统 DMI"
-
-msgid "Memory Devices"
-msgstr "内存设备"
-
-msgid "Device Tree"
-msgstr "设备树"
-
-msgid "Resources"
-msgstr "资源"
-
-msgid "Released"
-msgstr "已发布"
-
-msgid "Release Date"
-msgstr "发布日期"
-
-msgid "Distro and CPU Supported Profiles"
-msgstr "发行版和 CPU 支持的配置文件"
-
-msgid "WSL2"
-msgstr "WSL2"
-
-msgid "Sensor"
-msgstr "传感器"
-
-msgid "Serial Number"
-msgstr "序列号"
-
-msgid "Devices"
-msgstr "设备"
-
-msgid "Update CPU database"
-msgstr "更新 CPU 数据库"
-
-msgid "Update PCI ID listing"
-msgstr "更新 PCI ID 列表"
-
-msgid "Update USB ID listing"
-msgstr "更新 USB ID 列表"
-
-msgid "Update EDID vendor codes"
-msgstr "更新 EDID 供应商代码"
-
-msgid "Update IEEE OUI vendor codes"
-msgstr "更新 IEEE OUI 供应商代码"
-
-msgid "Update SD card manufacturer information"
-msgstr "更新 SD 卡制造商信息"
-
-msgid "Update CPU flags database"
-msgstr "更新 CPU 标志数据库"
-
-msgid "Gathers information about hardware devices"
-msgstr "收集硬件设备信息"
-
-msgid "A copy of <i><b>pci.ids</b></i> is not available on the system."
-msgstr "系统上没有<i><b>pci.ids</b></i>的副本。"
-
-msgid "A full <i><b>pci.ids</b></i> is not available on the system."
-msgstr "系统上没有完整的<i><b>pci.ids</b></i>。"
-
-msgid ""
-"Ensure hardinfo2 service is enabled+started: sudo systemctl enable hardinfo2 "
-"--now (systemd distro)"
-msgstr ""
-"确保 hardinfo2 服务已启用并启动：sudo systemctl enable hardinfo2 --now （适用"
-"于 systemd 发行版）"
-
-msgid ""
-"Add yourself to hardinfo2 group:\n"
-"sudo usermod -a -G hardinfo2 $USER\n"
-"Logout/Reboot for groups to be updated..."
-msgstr ""
-"将您自己添加到 hardinfo2 组：\n"
-"sudo usermod -a -G hardinfo2 $USER\n"
-"注销/重启以更新组..."
-
-msgid ""
-"Any NVMe storage devices present are not listed.\n"
-"<b><i>udisks2</i></b> is required for NVMe devices."
-msgstr ""
-"存在的 NVMe 存储设备未列出。\n"
-"NVMe 设备需要 <b><i>udisks2</i></b>。"
 
 msgid "Compatible"
 msgstr "兼容"
@@ -4169,8 +4151,8 @@ msgstr "字节交换后移动数据指令"
 #. !/flag:popcnt
 msgctxt "x86-flag"
 msgid ""
-"Return the Count of Number of Bits Set to 1 instruction (Hamming weight, i."
-"e. bit count)"
+"Return the Count of Number of Bits Set to 1 instruction (Hamming weight, "
+"i.e. bit count)"
 msgstr "返回设置为 1 的位数计数指令（汉明权重，即位计数）"
 
 msgctxt "x86-flag"
@@ -5405,3 +5387,69 @@ msgstr "广播地址"
 
 msgid "RAM"
 msgstr "内存"
+
+#~ msgid "Generate _Report"
+#~ msgstr "生成报表（_R）"
+
+#~ msgid "Synchronize on startup"
+#~ msgstr "启动时同步"
+
+#~ msgid "_Side Panel"
+#~ msgstr "侧边栏（_S）"
+
+#~ msgid "_Toolbar"
+#~ msgstr "工具栏（_T）"
+
+#~ msgid "_Theme"
+#~ msgstr "主题（_T）"
+
+#~ msgid "Disable Theme"
+#~ msgstr "禁用主题"
+
+#~ msgid "Theme Motherboard"
+#~ msgstr "Motherboard 主题"
+
+#~ msgid "Theme Graffiti"
+#~ msgstr "Graffiti 主题"
+
+#~ msgid "Theme Anime PC"
+#~ msgstr "Anime PC 主题"
+
+#~ msgid "Theme Tux Star"
+#~ msgstr "Tux Star 主题"
+
+#~ msgid "Theme PixArt"
+#~ msgstr "PixArt 主题"
+
+#~ msgid "Theme Silicon"
+#~ msgstr "Silicon 主题"
+
+#~ msgid "_Information"
+#~ msgstr "信息（_I）"
+
+#~ msgid "_View"
+#~ msgstr "查看（_V）"
+
+#~ msgid "_Help"
+#~ msgstr "帮助（_H）"
+
+#~ msgid "Report"
+#~ msgstr "报告"
+
+#~ msgid "Update"
+#~ msgstr "更新"
+
+#~ msgid "_Save"
+#~ msgstr "保存（_S）"
+
+#~ msgid "Picture copied to clipboard"
+#~ msgstr "图片已复制到剪贴板。"
+
+#~ msgid "Could not capture picture"
+#~ msgstr "无法截图"
+
+#~ msgid "Copy as picture"
+#~ msgstr "复制为图片"
+
+#~ msgid "Stop"
+#~ msgstr "停止"

@@ -20,12 +20,12 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-    - uses: actions/checkout@v3
+    - uses: actions/checkout@v4
 
     - name: Install system dependencies
       run: |
           sudo apt update
-          sudo apt install -y libjson-glib-dev zlib1g-dev libsoup2.4-dev libsoup-3.0-dev libgtk-3-dev libglib2.0-dev libqt5opengl5-dev qtbase5-dev gettext libdecor-0-dev libxkbcommon-x11-dev glslang-tools
+          sudo apt install -y libjson-glib-dev zlib1g-dev libsoup2.4-dev libsoup-3.0-dev libgtk-4-dev libglib2.0-dev libx11-dev libqt5opengl5-dev qtbase5-dev gettext libdecor-0-dev libxkbcommon-x11-dev glslang-tools
 
     - name: Configure CMake
       # Configure CMake in a 'build' subdirectory. `CMAKE_BUILD_TYPE` is only required if you are using a single-configuration generator such as make.
@@ -44,3 +44,33 @@ jobs:
 #      # See https://cmake.org/cmake/help/latest/manual/ctest.1.html for more detail
 #      run: ctest -C ${{env.BUILD_TYPE}}
 
+  # The GUI is plain GTK4 (>=4.12), so it also builds on a musl distribution.
+  # This job is the one that matters for UFlinux: it proves the sources build
+  # with the same dependencies as tools/APKBUILD.
+  build-alpine:
+    runs-on: ubuntu-latest
+    container: alpine:latest
+
+    steps:
+    - uses: actions/checkout@v4
+
+    - name: Install system dependencies
+      run: |
+          apk add --no-cache \
+              build-base \
+              cmake \
+              gettext-dev \
+              glib-dev \
+              gtk4.0-dev \
+              json-glib-dev \
+              libx11-dev \
+              samurai \
+              zlib-dev
+
+    - name: Configure CMake
+      # Qt and Vulkan benchmarks are left out: their Alpine -dev packages are
+      # large and they are covered by the Alpine package build, not by the GUI.
+      run: cmake -B build -G Ninja -DCMAKE_BUILD_TYPE=${{env.BUILD_TYPE}} -DHARDINFO2_QT5=0 -DHARDINFO2_QT6=0 -DHARDINFO2_VK=0
+
+    - name: Build
+      run: cmake --build build

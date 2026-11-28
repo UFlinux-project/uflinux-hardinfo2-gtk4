@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-09-19 16:15+0200\n"
+"POT-Creation-Date: 2026-11-28 20:40+0000\n"
 "PO-Revision-Date: 2026-06-04 02:46+0200\n"
 "Last-Translator: Alexander Münch <git@thehacker.biz>\n"
 "Language-Team: German\n"
@@ -525,50 +525,29 @@ msgstr ""
 "License erhalten haben; falls nicht, wenden Sie sich an die Free Software "
 "Foundation, Inc., 51 Franklin St, Fifth Floor, Boston, MA 02110-1301 USA"
 
-msgid "Generate _Report"
-msgstr "_Bericht generieren"
+msgid "_Generate Report"
+msgstr ""
 
-msgid "Synchronize"
-msgstr "Synchronisieren"
+msgid "_Synchronize"
+msgstr "_Synchronisieren"
 
-msgid "Synchronize on startup"
-msgstr "Beim Start synchronisieren"
+msgid "_Copy to Clipboard"
+msgstr ""
 
 msgid "_Quit"
 msgstr "_Beenden"
 
-msgid "_Side Panel"
-msgstr "_Seitenleiste_"
-
-msgid "_Toolbar"
-msgstr "_Symbolleiste"
-
-msgid "_Theme"
-msgstr "Thema"
-
-msgid "Disable Theme"
-msgstr "Design deaktivieren"
-
-msgid "Theme Motherboard"
-msgstr "Thema-Motherboard"
-
-msgid "Theme Graffiti"
-msgstr "Thema: Graffiti"
-
-msgid "Theme Anime PC"
-msgstr "Thema: Anime, PC"
-
-msgid "Theme Tux Star"
-msgstr "Thema: Tux Star"
-
-msgid "Theme PixArt"
-msgstr "Thema: PixArt"
-
-msgid "Theme Silicon"
-msgstr "Thema: Silizium"
-
 msgid "_Refresh"
 msgstr "_Aktualisieren"
+
+msgid "Show _Side Pane"
+msgstr ""
+
+msgid "_Search"
+msgstr ""
+
+msgid "Synchronize On _Startup"
+msgstr ""
 
 msgid "HardInfo2 _Web Site"
 msgstr "HardInfo2 – Webseite"
@@ -585,47 +564,38 @@ msgstr "Fehler _melden"
 msgid "_About HardInfo2"
 msgstr "_Über HardInfo2"
 
-msgid "_Information"
-msgstr "_Informationen"
-
-msgid "_View"
-msgstr "_Ansicht"
-
-msgid "_Help"
-msgstr "_Hilfe"
-
 msgid "Refresh"
 msgstr "Aktualisieren"
 
-msgid "Report"
-msgstr "Bericht"
+msgid "Generate Report"
+msgstr "Bericht generieren"
 
-msgid "Update"
-msgstr "Aktualisieren"
+msgid "Synchronize"
+msgstr "Synchronisieren"
+
+msgid "Update available"
+msgstr ""
 
 msgid "Search"
 msgstr "Suchen"
 
+msgid "Main Menu"
+msgstr ""
+
 msgid "Save File"
 msgstr "Datei speichern"
 
-msgid "_Cancel"
-msgstr "_Abbrechen"
-
-msgid "_Save"
-msgstr "_Speichern"
-
 msgid "Cannot create ReportContext. Programming bug?"
 msgstr "Kann 'ReportContext' nicht erstellen. Programmierbug?"
-
-msgid "Open the report with your web browser?"
-msgstr "Den Bericht in deinem Webbrowser öffnen?"
 
 msgid "_No"
 msgstr "_Nein"
 
 msgid "_Open"
 msgstr "_Öffnen"
+
+msgid "Open the report with your web browser?"
+msgstr "Den Bericht in deinem Webbrowser öffnen?"
 
 msgid "Generating report..."
 msgstr "Generiere Bericht…."
@@ -635,9 +605,6 @@ msgstr "Bericht gespeichert."
 
 msgid "Error while creating the report."
 msgstr "Fehler beim Erzeugen des Berichts."
-
-msgid "Generate Report"
-msgstr "Bericht generieren"
 
 msgid ""
 "<big><b>Generate Report</b></big>\n"
@@ -652,6 +619,9 @@ msgstr "_Nichts auswählen"
 msgid "Select _All"
 msgstr "_Alles auswählen"
 
+msgid "_Cancel"
+msgstr "_Abbrechen"
+
 msgid "_Generate"
 msgstr "_Generieren"
 
@@ -664,9 +634,15 @@ msgstr "Suche nicht verfügbar"
 msgid "Benchmark"
 msgstr "Referenzwert"
 
+msgid "Dismiss"
+msgstr ""
+
 #, c-format
 msgid "%s - System Information and Benchmark"
 msgstr "%s – Systeminformationen und Benchmark"
+
+msgid "Starting..."
+msgstr ""
 
 #, c-format
 msgid ""
@@ -686,20 +662,11 @@ msgstr ""
 "\n"
 "Bitte beheben Sie dies, indem Sie die Pakete manuell installieren"
 
-msgid "Picture copied to clipboard"
-msgstr "Bild in die Zwischenablage kopiert"
-
-msgid "Could not capture picture"
-msgstr "Das Bild konnte nicht aufgenommen werden"
-
 msgid "Copy selected row"
 msgstr "Ausgewählte Zeile kopieren"
 
 msgid "Copy all rows"
 msgstr "Alle Zeilen kopieren"
-
-msgid "Copy as picture"
-msgstr "Als Bild kopieren"
 
 msgid "Copy all text"
 msgstr "Text: Kopieren Sie den gesamten Text"
@@ -722,6 +689,24 @@ msgstr "<b>%s → Zusammenfassung</b>"
 
 msgid "Updating..."
 msgstr "Aktualisiere…."
+
+msgid "Progress"
+msgstr ""
+
+msgid "Name"
+msgstr "Name"
+
+msgid "Extra1"
+msgstr ""
+
+msgid "Extra2"
+msgstr ""
+
+msgid "Value"
+msgstr "Wert"
+
+msgid "_Close"
+msgstr ""
 
 msgid ""
 "<big><b>Synchronize with Central Database</b></big>\n"
@@ -760,108 +745,52 @@ msgstr "Benutzerhandbuch"
 msgid "Privacy Policy"
 msgstr "Datenschutzrichtlinie"
 
-msgid "_Synchronize"
-msgstr "_Synchronisieren"
-
 #, c-format
 msgid "Synchronizing: %s"
 msgstr "Synchronisiere: %s"
 
-msgid "CPU Blowfish (Single-thread)"
-msgstr "CPU Blowfish (Single-Thread)"
+msgid "This Machine"
+msgstr "Diese Maschine"
 
-msgid "CPU Blowfish (Multi-thread)"
-msgstr "CPU-basierte Blowfish-Verschlüsselung (Multithreading)"
+msgid "Results"
+msgstr "Ergebnisse"
 
-msgid "CPU Blowfish (Multi-core)"
-msgstr "CPU-basierte Blowfish-Verschlüsselung (Mehrkernprozessor)"
+msgid "GPU"
+msgstr "GPU"
 
-msgid "CPU Zlib"
-msgstr "CPU Zlib"
+msgid "Storage"
+msgstr "Speicher"
 
-msgid "CPU CryptoHash"
-msgstr "CPU Crypto-Hash"
+msgid "CPU Config"
+msgstr "CPU Konfiguration"
 
-msgid "CPU Fibonacci"
-msgstr "CPU Fibonacci"
+msgid "CPU"
+msgstr "CPU"
 
-msgid "CPU N-Queens"
-msgstr "CPU Damenproblem"
+#, c-format
+msgid "Benchmarking: <b>%s</b>."
+msgstr "Benchmarke: <b>%s</b>."
 
-msgid "FPU FFT"
-msgstr "FPU FFT"
-
-msgid "FPU Raytracing (Single-thread)"
-msgstr "FPU-Raytracing (Single-Thread)"
-
-msgid "Internal Network Speed"
-msgstr "Interne Netzwerkgeschwindigkeit"
-
-msgid "SysBench CPU (Single-thread)"
-msgstr "SysBench CPU (Einzelschacht)"
-
-msgid "SysBench CPU (Multi-thread)"
-msgstr "SysBench CPU (Mehrfädiger Test)"
-
-msgid "SysBench CPU (Four threads)"
-msgstr "SysBench CPU (Vier threads)"
-
-msgid "SysBench Memory (Single-thread)"
-msgstr "SysBench-Speichertest (einzelner Thread)"
-
-msgid "SysBench Memory (Two threads)"
-msgstr "SysBench Memory (Zwei threads)"
-
-msgid "SysBench Memory (Quad threads)"
-msgstr "SysBench-Speichertest (vier Threads)"
-
-msgid "SysBench Memory (Multi-thread)"
-msgstr "SysBench-Speichertest (Mehrfädiger Modus)"
-
-msgid "GPU Drawing"
-msgstr "GPU Zeichnen"
-
-msgid "GPU OpenGL Drawing"
-msgstr "GPU-basierte OpenGL-Grafik"
-
-msgid "GPU OpenGL Drawing2"
-msgstr "GPU OpenGL-Rendering"
-
-msgid "GPU Vulkan Drawing"
-msgstr "GPU Vulkan-Rendering"
-
-msgid "Storage R/W Speed"
-msgstr "Lese-/Schreibgeschwindigkeit des Speichers"
-
-msgid "Cache/Memory"
-msgstr "Cache/Speicher"
-
-msgid "Results in events/second. Higher is better."
-msgstr ""
-"Ergebnisse werden in Ereignissen pro Sekunde angegeben. Höhere Werte sind "
-"besser."
-
-msgid "Results in MiB/second. Higher is better."
-msgstr "Ergebnisse in MiB/Sekunde. Höhere Werte sind besser."
-
-msgid "Results in Gbits/s. Higher is better."
-msgstr "Ergebnisse in Gbit/s. Höhere Werte sind besser."
-
-msgid "Results in HIMarks. Higher is better."
-msgstr "Ergebnisse in HIMarks. Höhere Werte sind besser."
+#, c-format
+msgid "Benchmarking: %s"
+msgstr "Benchmarking: %s"
 
 msgid ""
-"Results in HIMarks. Higher is better.\n"
-"Many Desktop Environments only uses software."
+"Please do not move your mouse\n"
+"or press any keys."
+msgstr "Bitte bewegen Sie Ihre Maus nicht und drücken Sie keine Tasten."
+
+msgid "_Stop"
 msgstr ""
-"Ergebnisse in HIMarks. Höhere Werte sind besser.\n"
-"Viele Desktop-Umgebungen verwenden ausschließlich Software."
 
-msgid "Results in MB/s. Higher is better."
-msgstr "Ergebnisse in MB/s. Höhere Werte sind besser."
+msgid "Benchmarks"
+msgstr "Benchmarks"
 
-msgid "Results in FPS. Higher is better."
-msgstr "Ergebnisse in Bildern pro Sekunde (FPS). Höhere Werte sind besser."
+msgid "Perform tasks and compare with other systems"
+msgstr "Erledigt Aufgaben und vergleicht die Ergebnisse mit anderen Systemen"
+
+msgid "Receive benchmark results"
+msgstr "Lade Benchmark-Ergebnisse"
 
 #. !/ Used for an unknown value. Having it in only one place cleans up the .po
 #. * line references
@@ -959,20 +888,11 @@ msgstr "CPU-Name"
 msgid "CPU Description"
 msgstr "CPU Beschreibung"
 
-msgid "CPU Config"
-msgstr "CPU Konfiguration"
-
 msgid "Threads Available"
 msgstr "Threads verfügbar"
 
-msgid "GPU"
-msgstr "GPU"
-
 msgid "OpenGL Renderer"
 msgstr "OpenGL-Renderer"
-
-msgid "Storage"
-msgstr "Speicher"
 
 msgid "Memory"
 msgstr "Hauptspeicher"
@@ -1001,45 +921,104 @@ msgstr "Mitte"
 msgid "cfg_val"
 msgstr "cfg_Wert"
 
-msgid "This Machine"
-msgstr "Diese Maschine"
+msgid "CPU Blowfish (Single-thread)"
+msgstr "CPU Blowfish (Single-Thread)"
 
-msgid "Results"
-msgstr "Ergebnisse"
+msgid "CPU Blowfish (Multi-thread)"
+msgstr "CPU-basierte Blowfish-Verschlüsselung (Multithreading)"
 
-msgid "CPU"
-msgstr "CPU"
+msgid "CPU Blowfish (Multi-core)"
+msgstr "CPU-basierte Blowfish-Verschlüsselung (Mehrkernprozessor)"
 
-#, c-format
-msgid "Benchmarking: <b>%s</b>."
-msgstr "Benchmarke: <b>%s</b>."
+msgid "CPU Zlib"
+msgstr "CPU Zlib"
 
-#, c-format
-msgid "Benchmarking: %s"
-msgstr "Benchmarking: %s"
+msgid "CPU CryptoHash"
+msgstr "CPU Crypto-Hash"
 
-msgid "Stop"
-msgstr "Stopp"
+msgid "CPU Fibonacci"
+msgstr "CPU Fibonacci"
+
+msgid "CPU N-Queens"
+msgstr "CPU Damenproblem"
+
+msgid "FPU FFT"
+msgstr "FPU FFT"
+
+msgid "FPU Raytracing (Single-thread)"
+msgstr "FPU-Raytracing (Single-Thread)"
+
+msgid "Internal Network Speed"
+msgstr "Interne Netzwerkgeschwindigkeit"
+
+msgid "SysBench CPU (Single-thread)"
+msgstr "SysBench CPU (Einzelschacht)"
+
+msgid "SysBench CPU (Multi-thread)"
+msgstr "SysBench CPU (Mehrfädiger Test)"
+
+msgid "SysBench CPU (Four threads)"
+msgstr "SysBench CPU (Vier threads)"
+
+msgid "SysBench Memory (Single-thread)"
+msgstr "SysBench-Speichertest (einzelner Thread)"
+
+msgid "SysBench Memory (Two threads)"
+msgstr "SysBench Memory (Zwei threads)"
+
+msgid "SysBench Memory (Quad threads)"
+msgstr "SysBench-Speichertest (vier Threads)"
+
+msgid "SysBench Memory (Multi-thread)"
+msgstr "SysBench-Speichertest (Mehrfädiger Modus)"
+
+msgid "GPU Drawing"
+msgstr "GPU Zeichnen"
+
+msgid "GPU OpenGL Drawing"
+msgstr "GPU-basierte OpenGL-Grafik"
+
+msgid "GPU OpenGL Drawing2"
+msgstr "GPU OpenGL-Rendering"
+
+msgid "GPU Vulkan Drawing"
+msgstr "GPU Vulkan-Rendering"
+
+msgid "Storage R/W Speed"
+msgstr "Lese-/Schreibgeschwindigkeit des Speichers"
+
+msgid "Cache/Memory"
+msgstr "Cache/Speicher"
+
+msgid "Results in events/second. Higher is better."
+msgstr ""
+"Ergebnisse werden in Ereignissen pro Sekunde angegeben. Höhere Werte sind "
+"besser."
+
+msgid "Results in MiB/second. Higher is better."
+msgstr "Ergebnisse in MiB/Sekunde. Höhere Werte sind besser."
+
+msgid "Results in Gbits/s. Higher is better."
+msgstr "Ergebnisse in Gbit/s. Höhere Werte sind besser."
+
+msgid "Results in HIMarks. Higher is better."
+msgstr "Ergebnisse in HIMarks. Höhere Werte sind besser."
 
 msgid ""
-"Please do not move your mouse\n"
-"or press any keys."
-msgstr "Bitte bewegen Sie Ihre Maus nicht und drücken Sie keine Tasten."
+"Results in HIMarks. Higher is better.\n"
+"Many Desktop Environments only uses software."
+msgstr ""
+"Ergebnisse in HIMarks. Höhere Werte sind besser.\n"
+"Viele Desktop-Umgebungen verwenden ausschließlich Software."
 
-msgid "Benchmarks"
-msgstr "Benchmarks"
+msgid "Results in MB/s. Higher is better."
+msgstr "Ergebnisse in MB/s. Höhere Werte sind besser."
 
-msgid "Perform tasks and compare with other systems"
-msgstr "Erledigt Aufgaben und vergleicht die Ergebnisse mit anderen Systemen"
+msgid "Results in FPS. Higher is better."
+msgstr "Ergebnisse in Bildern pro Sekunde (FPS). Höhere Werte sind besser."
 
-msgid "Receive benchmark results"
-msgstr "Lade Benchmark-Ergebnisse"
-
-msgid "Audio Devices"
-msgstr "Audio-Geräte"
-
-msgid "Audio Adapter"
-msgstr "Audio-Adapter"
+msgid "GPU Benchmarking..."
+msgstr ""
 
 msgid "Summary"
 msgstr "Zusammenfassung"
@@ -1223,9 +1202,6 @@ msgstr "Feld"
 msgid "Description"
 msgstr "Beschreibung"
 
-msgid "Value"
-msgstr "Wert"
-
 msgid "Virtual (Xen)"
 msgstr "Virtuell (Xen)"
 
@@ -1265,6 +1241,9 @@ msgstr "Grafikkarte"
 
 msgid "Session Display Server"
 msgstr "Sitzungsanzeigeserver"
+
+msgid "Audio Devices"
+msgstr "Audio-Geräte"
 
 msgid "Input Devices"
 msgstr "Eingabegeräte"
@@ -1421,9 +1400,6 @@ msgstr "CPU Schwachstellen"
 
 msgid "Loaded Modules"
 msgstr "Geladene Module"
-
-msgid "Name"
-msgstr "Name"
 
 msgid "Date & Time"
 msgstr "Datum & Uhrzeit"
@@ -1604,6 +1580,9 @@ msgid ""
 msgstr ""
 "Für die Anzeige von Vulkan-Informationen ist das Dienstprogramm "
 "<i><b>vulkaninfo</b></i> von Vulkan erforderlich."
+
+msgid "Audio Adapter"
+msgstr "Audio-Adapter"
 
 msgid "Variable"
 msgstr "Variable"
@@ -1962,6 +1941,9 @@ msgstr "Version: "
 msgid "MATE Desktop Environment "
 msgstr "MATE-Desktopumgebung "
 
+msgid "Not X11"
+msgstr ""
+
 #, c-format
 msgid "Unknown (Window Manager: %s)"
 msgstr "Unbekannt (Fenstermanager: %s)"
@@ -2030,8 +2012,119 @@ msgstr "Benutzerinformation"
 msgid "Default Shell"
 msgstr "Standardshell"
 
+msgid "Graphics Processors"
+msgstr "Grafikprozessoren"
+
+msgid "Monitors"
+msgstr "Bildschirme"
+
+msgid "PCI Devices"
+msgstr "PCI-Geräte"
+
+msgid "USB Devices"
+msgstr "USB-Geräte"
+
+msgid "Firmware"
+msgstr "Firmware"
+
+msgid "Battery"
+msgstr "Akku"
+
+msgid "Sensors"
+msgstr "Sensoren"
+
+msgid "System DMI"
+msgstr "System-DMI"
+
+msgid "Memory Devices"
+msgstr "Speichergeräte"
+
+msgid "Device Tree"
+msgstr "Gerätebaum"
+
+msgid "Resources"
+msgstr "Ressourcen"
+
+msgid "Released"
+msgstr "Erschienen"
+
+msgid "Release Date"
+msgstr "Erscheinungsdatum"
+
+msgid "Distro and CPU Supported Profiles"
+msgstr "Unterstützte Profile für Distribution und CPU"
+
+msgid "WSL2"
+msgstr "WSL2"
+
+msgid "Sensor"
+msgstr "Sensor"
+
+msgid "Serial Number"
+msgstr "Seriennummer"
+
 msgid "Model"
 msgstr "Modell"
+
+msgid "Devices"
+msgstr "Geräte"
+
+msgid "Update CPU database"
+msgstr "CPU-Datenbank aktualisieren"
+
+msgid "Update PCI ID listing"
+msgstr "Aktualisiere die Liste der PCI-IDs"
+
+msgid "Update USB ID listing"
+msgstr "Aktualisiere die Liste der USB-IDs"
+
+msgid "Update EDID vendor codes"
+msgstr "Aktualisieren Sie die EDID-Herstellercodes"
+
+msgid "Update IEEE OUI vendor codes"
+msgstr "Aktualisieren Sie die IEEE-OUI-Anbietercodes"
+
+msgid "Update SD card manufacturer information"
+msgstr "Aktualisieren Sie die Herstellerinformationen der SD-Karte"
+
+msgid "Update CPU flags database"
+msgstr "CPU-Flags-Datenbank aktualisieren"
+
+msgid "Gathers information about hardware devices"
+msgstr "Sammelt Informationen über die Hardware-Geräte"
+
+msgid "A copy of <i><b>pci.ids</b></i> is not available on the system."
+msgstr ""
+"Eine Kopie von <i><b>pci.ids</b></i> ist auf dem System nicht verfügbar."
+
+msgid "A full <i><b>pci.ids</b></i> is not available on the system."
+msgstr ""
+"Eine vollständige <i><b>pci.ids</b></i>-Datei ist auf dem System nicht "
+"verfügbar."
+
+msgid ""
+"Ensure hardinfo2 service is enabled+started: sudo systemctl enable hardinfo2 "
+"--now (systemd distro)"
+msgstr ""
+"Stellen Sie sicher, dass der Dienst „hardinfo2“ aktiviert und gestartet ist: "
+"`sudo systemctl enable hardinfo2 --now` (für Systemd-Distributionen)"
+
+msgid ""
+"Add yourself to hardinfo2 group:\n"
+"sudo usermod -a -G hardinfo2 $USER\n"
+"Logout/Reboot for groups to be updated..."
+msgstr ""
+"Fügen Sie sich der Gruppe „hardinfo2“ hinzu:\n"
+"sudo usermod -a -G hardinfo2 $USER\n"
+"Abmelden/Neustart, damit die Gruppenänderungen wirksam werden."
+
+msgid ""
+"Any NVMe storage devices present are not listed.\n"
+"<b><i>udisks2</i></b> is required for NVMe devices."
+msgstr ""
+"Alle vorhandenen NVMe-Speichergeräte werden nicht angezeigt.\n"
+"\n"
+"<b><i>udisks2</i></b> ist für NVMe-Geräte erforderlich."
 
 msgid "Platform String"
 msgstr "Plattform-String"
@@ -2462,117 +2555,6 @@ msgid ""
 msgstr ""
 "[Keine Akkus]\n"
 "Keine Akkus in diesem System gefunden=\n"
-
-msgid "Graphics Processors"
-msgstr "Grafikprozessoren"
-
-msgid "Monitors"
-msgstr "Bildschirme"
-
-msgid "PCI Devices"
-msgstr "PCI-Geräte"
-
-msgid "USB Devices"
-msgstr "USB-Geräte"
-
-msgid "Firmware"
-msgstr "Firmware"
-
-msgid "Battery"
-msgstr "Akku"
-
-msgid "Sensors"
-msgstr "Sensoren"
-
-msgid "System DMI"
-msgstr "System-DMI"
-
-msgid "Memory Devices"
-msgstr "Speichergeräte"
-
-msgid "Device Tree"
-msgstr "Gerätebaum"
-
-msgid "Resources"
-msgstr "Ressourcen"
-
-msgid "Released"
-msgstr "Erschienen"
-
-msgid "Release Date"
-msgstr "Erscheinungsdatum"
-
-msgid "Distro and CPU Supported Profiles"
-msgstr "Unterstützte Profile für Distribution und CPU"
-
-msgid "WSL2"
-msgstr "WSL2"
-
-msgid "Sensor"
-msgstr "Sensor"
-
-msgid "Serial Number"
-msgstr "Seriennummer"
-
-msgid "Devices"
-msgstr "Geräte"
-
-msgid "Update CPU database"
-msgstr "CPU-Datenbank aktualisieren"
-
-msgid "Update PCI ID listing"
-msgstr "Aktualisiere die Liste der PCI-IDs"
-
-msgid "Update USB ID listing"
-msgstr "Aktualisiere die Liste der USB-IDs"
-
-msgid "Update EDID vendor codes"
-msgstr "Aktualisieren Sie die EDID-Herstellercodes"
-
-msgid "Update IEEE OUI vendor codes"
-msgstr "Aktualisieren Sie die IEEE-OUI-Anbietercodes"
-
-msgid "Update SD card manufacturer information"
-msgstr "Aktualisieren Sie die Herstellerinformationen der SD-Karte"
-
-msgid "Update CPU flags database"
-msgstr "CPU-Flags-Datenbank aktualisieren"
-
-msgid "Gathers information about hardware devices"
-msgstr "Sammelt Informationen über die Hardware-Geräte"
-
-msgid "A copy of <i><b>pci.ids</b></i> is not available on the system."
-msgstr ""
-"Eine Kopie von <i><b>pci.ids</b></i> ist auf dem System nicht verfügbar."
-
-msgid "A full <i><b>pci.ids</b></i> is not available on the system."
-msgstr ""
-"Eine vollständige <i><b>pci.ids</b></i>-Datei ist auf dem System nicht "
-"verfügbar."
-
-msgid ""
-"Ensure hardinfo2 service is enabled+started: sudo systemctl enable hardinfo2 "
-"--now (systemd distro)"
-msgstr ""
-"Stellen Sie sicher, dass der Dienst „hardinfo2“ aktiviert und gestartet ist: "
-"`sudo systemctl enable hardinfo2 --now` (für Systemd-Distributionen)"
-
-msgid ""
-"Add yourself to hardinfo2 group:\n"
-"sudo usermod -a -G hardinfo2 $USER\n"
-"Logout/Reboot for groups to be updated..."
-msgstr ""
-"Fügen Sie sich der Gruppe „hardinfo2“ hinzu:\n"
-"sudo usermod -a -G hardinfo2 $USER\n"
-"Abmelden/Neustart, damit die Gruppenänderungen wirksam werden."
-
-msgid ""
-"Any NVMe storage devices present are not listed.\n"
-"<b><i>udisks2</i></b> is required for NVMe devices."
-msgstr ""
-"Alle vorhandenen NVMe-Speichergeräte werden nicht angezeigt.\n"
-"\n"
-"<b><i>udisks2</i></b> ist für NVMe-Geräte erforderlich."
 
 msgid "Compatible"
 msgstr "Kompatibel"
@@ -4293,8 +4275,8 @@ msgstr "Daten nach dem Byte-Austausch-Befehl verschieben"
 #. !/flag:popcnt
 msgctxt "x86-flag"
 msgid ""
-"Return the Count of Number of Bits Set to 1 instruction (Hamming weight, i."
-"e. bit count)"
+"Return the Count of Number of Bits Set to 1 instruction (Hamming weight, "
+"i.e. bit count)"
 msgstr ""
 "Geben Sie die Anzahl der Bits zurück, die auf 1 gesetzt sind (Hamming-"
 "Gewicht, d. h. Bitanzahl)"
@@ -5560,3 +5542,69 @@ msgstr "Broadcast-Adresse"
 
 msgid "RAM"
 msgstr "RAM"
+
+#~ msgid "Generate _Report"
+#~ msgstr "_Bericht generieren"
+
+#~ msgid "Synchronize on startup"
+#~ msgstr "Beim Start synchronisieren"
+
+#~ msgid "_Side Panel"
+#~ msgstr "_Seitenleiste_"
+
+#~ msgid "_Toolbar"
+#~ msgstr "_Symbolleiste"
+
+#~ msgid "_Theme"
+#~ msgstr "Thema"
+
+#~ msgid "Disable Theme"
+#~ msgstr "Design deaktivieren"
+
+#~ msgid "Theme Motherboard"
+#~ msgstr "Thema-Motherboard"
+
+#~ msgid "Theme Graffiti"
+#~ msgstr "Thema: Graffiti"
+
+#~ msgid "Theme Anime PC"
+#~ msgstr "Thema: Anime, PC"
+
+#~ msgid "Theme Tux Star"
+#~ msgstr "Thema: Tux Star"
+
+#~ msgid "Theme PixArt"
+#~ msgstr "Thema: PixArt"
+
+#~ msgid "Theme Silicon"
+#~ msgstr "Thema: Silizium"
+
+#~ msgid "_Information"
+#~ msgstr "_Informationen"
+
+#~ msgid "_View"
+#~ msgstr "_Ansicht"
+
+#~ msgid "_Help"
+#~ msgstr "_Hilfe"
+
+#~ msgid "Report"
+#~ msgstr "Bericht"
+
+#~ msgid "Update"
+#~ msgstr "Aktualisieren"
+
+#~ msgid "_Save"
+#~ msgstr "_Speichern"
+
+#~ msgid "Picture copied to clipboard"
+#~ msgstr "Bild in die Zwischenablage kopiert"
+
+#~ msgid "Could not capture picture"
+#~ msgstr "Das Bild konnte nicht aufgenommen werden"
+
+#~ msgid "Copy as picture"
+#~ msgstr "Als Bild kopieren"
+
+#~ msgid "Stop"
+#~ msgstr "Stopp"

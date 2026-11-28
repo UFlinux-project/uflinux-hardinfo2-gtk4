@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: hardinfo2\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-09-19 16:15+0200\n"
+"POT-Creation-Date: 2026-11-28 20:40+0000\n"
 "PO-Revision-Date: 2022-09-28\n"
 "Last-Translator: Yunji Lee<yunlisa96@gmail.com>\n"
 "Language-Team: \n"
@@ -507,50 +507,29 @@ msgstr ""
 "지 않은 경우, 자유 소프트웨어 재단（Free Software Foundation, Inc., 51 "
 "Franklin St, Fifth Floor, Boston, MA 02110-1301 USA）으로 문의하십시오"
 
-msgid "Generate _Report"
-msgstr "보고서 생성（_R）"
+msgid "_Generate Report"
+msgstr ""
 
-msgid "Synchronize"
-msgstr "동기화"
+msgid "_Synchronize"
+msgstr "동기화（_S）"
 
-msgid "Synchronize on startup"
-msgstr "시작 시 동기화"
+msgid "_Copy to Clipboard"
+msgstr ""
 
 msgid "_Quit"
 msgstr "끝내기（_Q）"
 
-msgid "_Side Panel"
-msgstr "측면 패널"
-
-msgid "_Toolbar"
-msgstr "도구모음（_T）"
-
-msgid "_Theme"
-msgstr "테마"
-
-msgid "Disable Theme"
-msgstr "테마 비활성화"
-
-msgid "Theme Motherboard"
-msgstr "테마 메인보드"
-
-msgid "Theme Graffiti"
-msgstr "테마: 그래피티"
-
-msgid "Theme Anime PC"
-msgstr "테마 애니메이션 PC"
-
-msgid "Theme Tux Star"
-msgstr "테마: 턱시도 스타"
-
-msgid "Theme PixArt"
-msgstr "테마: 픽스아트"
-
-msgid "Theme Silicon"
-msgstr "테마: 실리콘"
-
 msgid "_Refresh"
 msgstr "새로고침（_R）"
+
+msgid "Show _Side Pane"
+msgstr ""
+
+msgid "_Search"
+msgstr ""
+
+msgid "Synchronize On _Startup"
+msgstr ""
 
 msgid "HardInfo2 _Web Site"
 msgstr "HardInfo2 _웹사이트"
@@ -567,47 +546,38 @@ msgstr "버그 신고（_R）"
 msgid "_About HardInfo2"
 msgstr "Hardinfo 정보（_A）"
 
-msgid "_Information"
-msgstr "정보（_I）"
-
-msgid "_View"
-msgstr "보기（_V）"
-
-msgid "_Help"
-msgstr "도움말（_H）"
-
 msgid "Refresh"
 msgstr "새로고침"
 
-msgid "Report"
-msgstr "보고서"
+msgid "Generate Report"
+msgstr "보고서 생성"
 
-msgid "Update"
-msgstr "업데이트"
+msgid "Synchronize"
+msgstr "동기화"
+
+msgid "Update available"
+msgstr ""
 
 msgid "Search"
 msgstr "검색"
 
+msgid "Main Menu"
+msgstr ""
+
 msgid "Save File"
 msgstr "파일을 저장"
 
-msgid "_Cancel"
-msgstr "취소（_C）"
-
-msgid "_Save"
-msgstr "저장（_S）"
-
 msgid "Cannot create ReportContext. Programming bug?"
 msgstr "ReportContext를 생성할 수 없습니다. 프로그래밍 버그?"
-
-msgid "Open the report with your web browser?"
-msgstr "웹 브라우저로 보고서를 여시겠습니까?"
 
 msgid "_No"
 msgstr "아니오（_N）"
 
 msgid "_Open"
 msgstr "열기（_O）"
+
+msgid "Open the report with your web browser?"
+msgstr "웹 브라우저로 보고서를 여시겠습니까?"
 
 msgid "Generating report..."
 msgstr "보고서 생성 중..."
@@ -617,9 +587,6 @@ msgstr "보고서가 저장되었습니다."
 
 msgid "Error while creating the report."
 msgstr "보고서를 만드는 동안 오류가 발생했습니다."
-
-msgid "Generate Report"
-msgstr "보고서 생성"
 
 msgid ""
 "<big><b>Generate Report</b></big>\n"
@@ -634,6 +601,9 @@ msgstr "선택 안함（_N）"
 msgid "Select _All"
 msgstr "모두 선택（_A）"
 
+msgid "_Cancel"
+msgstr "취소（_C）"
+
 msgid "_Generate"
 msgstr "생성（_G）"
 
@@ -646,9 +616,15 @@ msgstr "검색 기능이 없습니다"
 msgid "Benchmark"
 msgstr "벤치마크"
 
+msgid "Dismiss"
+msgstr ""
+
 #, c-format
 msgid "%s - System Information and Benchmark"
 msgstr "%s - 시스템 정보 및 성능 테스트"
+
+msgid "Starting..."
+msgstr ""
 
 #, c-format
 msgid ""
@@ -668,20 +644,11 @@ msgstr ""
 "\n"
 "수동으로 설치하여 문제를 해결해 주세요"
 
-msgid "Picture copied to clipboard"
-msgstr "이미지가 클립보드에 복사되었습니다"
-
-msgid "Could not capture picture"
-msgstr "사진을 촬영할 수 없습니다"
-
 msgid "Copy selected row"
 msgstr "선택한 행 복사"
 
 msgid "Copy all rows"
 msgstr "모든 행 복사"
-
-msgid "Copy as picture"
-msgstr "이미지처럼 복사"
 
 msgid "Copy all text"
 msgstr "모든 텍스트를 복사합니다"
@@ -704,6 +671,24 @@ msgstr "<b>%s → 요약</b>"
 
 msgid "Updating..."
 msgstr "업데이트 중..."
+
+msgid "Progress"
+msgstr ""
+
+msgid "Name"
+msgstr "이름"
+
+msgid "Extra1"
+msgstr ""
+
+msgid "Extra2"
+msgstr ""
+
+msgid "Value"
+msgstr "값"
+
+msgid "_Close"
+msgstr ""
 
 msgid ""
 "<big><b>Synchronize with Central Database</b></big>\n"
@@ -742,12 +727,176 @@ msgstr "사용자 설명서"
 msgid "Privacy Policy"
 msgstr "개인 정보 정책"
 
-msgid "_Synchronize"
-msgstr "동기화（_S）"
-
 #, c-format
 msgid "Synchronizing: %s"
 msgstr "동기화 중: %s"
+
+msgid "This Machine"
+msgstr "이 머신"
+
+msgid "Results"
+msgstr "결과"
+
+msgid "GPU"
+msgstr "GPU"
+
+msgid "Storage"
+msgstr "저장장치"
+
+msgid "CPU Config"
+msgstr "CPU 구성"
+
+msgid "CPU"
+msgstr "CPU"
+
+#, c-format
+msgid "Benchmarking: <b>%s</b>."
+msgstr "벤치마킹: <b>%s</b>."
+
+#, c-format
+msgid "Benchmarking: %s"
+msgstr "벤치마킹: %s"
+
+msgid ""
+"Please do not move your mouse\n"
+"or press any keys."
+msgstr "마우스 움직임이나 키 입력을 삼가 주십시오."
+
+msgid "_Stop"
+msgstr ""
+
+msgid "Benchmarks"
+msgstr "벤치마크"
+
+msgid "Perform tasks and compare with other systems"
+msgstr "작업 수행 및 다른 시스템과 비교"
+
+msgid "Receive benchmark results"
+msgstr "벤치마크 결과 수신"
+
+#. !/ Used for an unknown value. Having it in only one place cleans up the .po
+#. * line references
+msgid "(Unknown)"
+msgstr "（알 수 없음）"
+
+msgid "MHz"
+msgstr "MHz"
+
+#, c-format
+msgid "%d physical processor"
+msgid_plural "%d physical processors"
+msgstr[0] "%d개의 물리적 프로세서"
+
+#, c-format
+msgid "%d core"
+msgid_plural "%d cores"
+msgstr[0] "%d 코어"
+
+#, c-format
+msgid "%d thread"
+msgid_plural "%d threads"
+msgstr[0] "%d 스레드"
+
+#, c-format
+msgid "%d NUMA node"
+msgid_plural "%d NUMA nodes"
+msgstr[0] "%d NUMA 노드"
+
+#. !/NP procs; NC cores across NN nodes; NT threads
+#, c-format
+msgid "%s; %s across %s; %s"
+msgstr "%s; %s에서 %s; %s"
+
+#. !/NP procs; NC cores; NT threads
+#, c-format
+msgid "%s; %s; %s"
+msgstr "%s; %s; %s"
+
+msgid "MiB"
+msgstr "MiB"
+
+msgid "kiB"
+msgstr "kiB"
+
+#, c-format
+msgid "%d-bit"
+msgstr "%d비트"
+
+msgid "Benchmark Result"
+msgstr "벤치마크 결과"
+
+msgid "Threads"
+msgstr "스레드"
+
+msgid "Elapsed Time"
+msgstr "경과 시간"
+
+msgid "seconds"
+msgstr "초"
+
+msgid "Revision"
+msgstr "개정"
+
+msgid "Extra Information"
+msgstr "추가 정보"
+
+msgid "Note"
+msgstr "메모"
+
+msgid ""
+"This result is from an old version of HardInfo. Results might not be "
+"comparable to current version. Some details are missing."
+msgstr ""
+"이 결과는 구 버전의 HardInfo에서 나온 것입니다. 결과가 최신 버전과 비교 불가"
+"능할 수 있습니다. 일부 세부 정보가 누락되었습니다."
+
+msgid "Machine"
+msgstr "머신"
+
+msgid "Board"
+msgstr "보드"
+
+msgid "Machine Type"
+msgstr "머신 유형"
+
+msgid "CPU Name"
+msgstr "CPU 이름"
+
+msgid "CPU Description"
+msgstr "CPU 설명"
+
+msgid "Threads Available"
+msgstr "사용 가능한 스레드"
+
+msgid "OpenGL Renderer"
+msgstr "OpenGL 렌더러"
+
+msgid "Memory"
+msgstr "메모리"
+
+msgid "Pointer Size"
+msgstr "포인터 크기"
+
+msgid "Result"
+msgstr "결과"
+
+msgid "Linux Kernel"
+msgstr "리눅스 커널"
+
+msgid "Linux OS"
+msgstr "리눅스 운영체제"
+
+msgid "Physical Memory"
+msgstr "물리적 메모리"
+
+msgid "Handles"
+msgstr "핸들"
+
+msgid "mid"
+msgstr "중반"
+
+msgid "cfg_val"
+msgstr "cfg_값"
 
 msgid "CPU Blowfish (Single-thread)"
 msgstr "CPU Blowfish （단일 스레드）"
@@ -843,178 +992,8 @@ msgstr "결과는 MB/s 단위로 표시됩니다. 값이 클수록 좋습니다.
 msgid "Results in FPS. Higher is better."
 msgstr "결과는 FPS 단위로 표시됩니다. 값이 높을수록 좋습니다."
 
-#. !/ Used for an unknown value. Having it in only one place cleans up the .po
-#. * line references
-msgid "(Unknown)"
-msgstr "（알 수 없음）"
-
-msgid "MHz"
-msgstr "MHz"
-
-#, c-format
-msgid "%d physical processor"
-msgid_plural "%d physical processors"
-msgstr[0] "%d개의 물리적 프로세서"
-
-#, c-format
-msgid "%d core"
-msgid_plural "%d cores"
-msgstr[0] "%d 코어"
-
-#, c-format
-msgid "%d thread"
-msgid_plural "%d threads"
-msgstr[0] "%d 스레드"
-
-#, c-format
-msgid "%d NUMA node"
-msgid_plural "%d NUMA nodes"
-msgstr[0] "%d NUMA 노드"
-
-#. !/NP procs; NC cores across NN nodes; NT threads
-#, c-format
-msgid "%s; %s across %s; %s"
-msgstr "%s; %s에서 %s; %s"
-
-#. !/NP procs; NC cores; NT threads
-#, c-format
-msgid "%s; %s; %s"
-msgstr "%s; %s; %s"
-
-msgid "MiB"
-msgstr "MiB"
-
-msgid "kiB"
-msgstr "kiB"
-
-#, c-format
-msgid "%d-bit"
-msgstr "%d비트"
-
-msgid "Benchmark Result"
-msgstr "벤치마크 결과"
-
-msgid "Threads"
-msgstr "스레드"
-
-msgid "Elapsed Time"
-msgstr "경과 시간"
-
-msgid "seconds"
-msgstr "초"
-
-msgid "Revision"
-msgstr "개정"
-
-msgid "Extra Information"
-msgstr "추가 정보"
-
-msgid "Note"
-msgstr "메모"
-
-msgid ""
-"This result is from an old version of HardInfo. Results might not be "
-"comparable to current version. Some details are missing."
+msgid "GPU Benchmarking..."
 msgstr ""
-"이 결과는 구 버전의 HardInfo에서 나온 것입니다. 결과가 최신 버전과 비교 불가"
-"능할 수 있습니다. 일부 세부 정보가 누락되었습니다."
-
-msgid "Machine"
-msgstr "머신"
-
-msgid "Board"
-msgstr "보드"
-
-msgid "Machine Type"
-msgstr "머신 유형"
-
-msgid "CPU Name"
-msgstr "CPU 이름"
-
-msgid "CPU Description"
-msgstr "CPU 설명"
-
-msgid "CPU Config"
-msgstr "CPU 구성"
-
-msgid "Threads Available"
-msgstr "사용 가능한 스레드"
-
-msgid "GPU"
-msgstr "GPU"
-
-msgid "OpenGL Renderer"
-msgstr "OpenGL 렌더러"
-
-msgid "Storage"
-msgstr "저장장치"
-
-msgid "Memory"
-msgstr "메모리"
-
-msgid "Pointer Size"
-msgstr "포인터 크기"
-
-msgid "Result"
-msgstr "결과"
-
-msgid "Linux Kernel"
-msgstr "리눅스 커널"
-
-msgid "Linux OS"
-msgstr "리눅스 운영체제"
-
-msgid "Physical Memory"
-msgstr "물리적 메모리"
-
-msgid "Handles"
-msgstr "핸들"
-
-msgid "mid"
-msgstr "중반"
-
-msgid "cfg_val"
-msgstr "cfg_값"
-
-msgid "This Machine"
-msgstr "이 머신"
-
-msgid "Results"
-msgstr "결과"
-
-msgid "CPU"
-msgstr "CPU"
-
-#, c-format
-msgid "Benchmarking: <b>%s</b>."
-msgstr "벤치마킹: <b>%s</b>."
-
-#, c-format
-msgid "Benchmarking: %s"
-msgstr "벤치마킹: %s"
-
-msgid "Stop"
-msgstr "멈춰"
-
-msgid ""
-"Please do not move your mouse\n"
-"or press any keys."
-msgstr "마우스 움직임이나 키 입력을 삼가 주십시오."
-
-msgid "Benchmarks"
-msgstr "벤치마크"
-
-msgid "Perform tasks and compare with other systems"
-msgstr "작업 수행 및 다른 시스템과 비교"
-
-msgid "Receive benchmark results"
-msgstr "벤치마크 결과 수신"
-
-msgid "Audio Devices"
-msgstr "오디오 장치"
-
-msgid "Audio Adapter"
-msgstr "오디오 어댑터"
 
 msgid "Summary"
 msgstr "요약"
@@ -1198,9 +1177,6 @@ msgstr "필드"
 msgid "Description"
 msgstr "설명"
 
-msgid "Value"
-msgstr "값"
-
 msgid "Virtual (Xen)"
 msgstr "가상（Xen）"
 
@@ -1240,6 +1216,9 @@ msgstr "디스플레이 어댑터"
 
 msgid "Session Display Server"
 msgstr "세션 디스플레이 서버"
+
+msgid "Audio Devices"
+msgstr "오디오 장치"
 
 msgid "Input Devices"
 msgstr "입력 장치"
@@ -1396,9 +1375,6 @@ msgstr "CPU 취약점"
 
 msgid "Loaded Modules"
 msgstr "로드된 모듈"
-
-msgid "Name"
-msgstr "이름"
 
 msgid "Date & Time"
 msgstr "날짜 & 시간"
@@ -1576,6 +1552,9 @@ msgid ""
 "Vulkan's <i><b>vulkaninfo</b></i> utility is required for Vulkan information."
 msgstr ""
 "Vulkan 정보에는 Vulkan의 `<i><b>vulkaninfo</b></i>` 유틸리티가 필요합니다."
+
+msgid "Audio Adapter"
+msgstr "오디오 어댑터"
 
 msgid "Variable"
 msgstr "변수"
@@ -1887,6 +1866,9 @@ msgstr "버전: "
 msgid "MATE Desktop Environment "
 msgstr "MATE 데스크탑 환경 "
 
+msgid "Not X11"
+msgstr ""
+
 #, c-format
 msgid "Unknown (Window Manager: %s)"
 msgstr "알 수 없음（창 관리자: %s）"
@@ -1955,8 +1937,115 @@ msgstr "사용자 정보"
 msgid "Default Shell"
 msgstr "기본 셸"
 
+msgid "Graphics Processors"
+msgstr "그래픽 프로세서"
+
+msgid "Monitors"
+msgstr "모니터"
+
+msgid "PCI Devices"
+msgstr "PCI 장치"
+
+msgid "USB Devices"
+msgstr "USB 장치"
+
+msgid "Firmware"
+msgstr "펌웨어"
+
+msgid "Battery"
+msgstr "배터리"
+
+msgid "Sensors"
+msgstr "센서"
+
+msgid "System DMI"
+msgstr "시스템 DMI"
+
+msgid "Memory Devices"
+msgstr "메모리 장치"
+
+msgid "Device Tree"
+msgstr "장치 트리"
+
+msgid "Resources"
+msgstr "자원"
+
+msgid "Released"
+msgstr "출시됨"
+
+msgid "Release Date"
+msgstr "출시일"
+
+msgid "Distro and CPU Supported Profiles"
+msgstr "지원되는 배포판 및 CPU 프로필"
+
+msgid "WSL2"
+msgstr "WSL2"
+
+msgid "Sensor"
+msgstr "센서"
+
+msgid "Serial Number"
+msgstr "시리얼넘버"
+
 msgid "Model"
 msgstr "모델"
+
+msgid "Devices"
+msgstr "장치"
+
+msgid "Update CPU database"
+msgstr "CPU 데이터베이스 업데이트"
+
+msgid "Update PCI ID listing"
+msgstr "PCI ID 목록 업데이트"
+
+msgid "Update USB ID listing"
+msgstr "USB ID 목록 업데이트"
+
+msgid "Update EDID vendor codes"
+msgstr "EDID 공급업체 코드 업데이트"
+
+msgid "Update IEEE OUI vendor codes"
+msgstr "IEEE OUI 공급업체 코드 업데이트"
+
+msgid "Update SD card manufacturer information"
+msgstr "SD 카드 제조업체 정보 업데이트"
+
+msgid "Update CPU flags database"
+msgstr "CPU 플래그 데이터베이스 업데이트"
+
+msgid "Gathers information about hardware devices"
+msgstr "하드웨어 장치에 대한 정보 수집"
+
+msgid "A copy of <i><b>pci.ids</b></i> is not available on the system."
+msgstr "시스템에서 <i><b>pci.ids</b></i> 사본을 사용할 수 없습니다."
+
+msgid "A full <i><b>pci.ids</b></i> is not available on the system."
+msgstr "전체 <i><b>pci.ids</b></i>는 시스템에서 사용할 수 없습니다."
+
+msgid ""
+"Ensure hardinfo2 service is enabled+started: sudo systemctl enable hardinfo2 "
+"--now (systemd distro)"
+msgstr ""
+"hardinfo2 서비스가 활성화되고 실행 중인지 확인합니다: sudo systemctl enable "
+"hardinfo2 --now （systemd 배포판）"
+
+msgid ""
+"Add yourself to hardinfo2 group:\n"
+"sudo usermod -a -G hardinfo2 $USER\n"
+"Logout/Reboot for groups to be updated..."
+msgstr ""
+"hardinfo2 그룹에 사용자를 추가합니다.\n"
+"sudo usermod -a -G hardinfo2 $USER\n"
+"그룹 변경 사항을 적용하려면 로그아웃하거나 재부팅하세요."
+
+msgid ""
+"Any NVMe storage devices present are not listed.\n"
+"<b><i>udisks2</i></b> is required for NVMe devices."
+msgstr ""
+"현재 연결된 NVMe 저장 장치는 목록에 표시되지 않습니다. NVMe 장치를 사용하려"
+"면 <b><i>udisks2</i></b>가 필요합니다."
 
 msgid "Platform String"
 msgstr "플랫폼 문자열"
@@ -2380,113 +2469,6 @@ msgid ""
 msgstr ""
 "[배터리 없음]\n"
 "이 시스템에서 배터리를 찾을 수 없음=\n"
-
-msgid "Graphics Processors"
-msgstr "그래픽 프로세서"
-
-msgid "Monitors"
-msgstr "모니터"
-
-msgid "PCI Devices"
-msgstr "PCI 장치"
-
-msgid "USB Devices"
-msgstr "USB 장치"
-
-msgid "Firmware"
-msgstr "펌웨어"
-
-msgid "Battery"
-msgstr "배터리"
-
-msgid "Sensors"
-msgstr "센서"
-
-msgid "System DMI"
-msgstr "시스템 DMI"
-
-msgid "Memory Devices"
-msgstr "메모리 장치"
-
-msgid "Device Tree"
-msgstr "장치 트리"
-
-msgid "Resources"
-msgstr "자원"
-
-msgid "Released"
-msgstr "출시됨"
-
-msgid "Release Date"
-msgstr "출시일"
-
-msgid "Distro and CPU Supported Profiles"
-msgstr "지원되는 배포판 및 CPU 프로필"
-
-msgid "WSL2"
-msgstr "WSL2"
-
-msgid "Sensor"
-msgstr "센서"
-
-msgid "Serial Number"
-msgstr "시리얼넘버"
-
-msgid "Devices"
-msgstr "장치"
-
-msgid "Update CPU database"
-msgstr "CPU 데이터베이스 업데이트"
-
-msgid "Update PCI ID listing"
-msgstr "PCI ID 목록 업데이트"
-
-msgid "Update USB ID listing"
-msgstr "USB ID 목록 업데이트"
-
-msgid "Update EDID vendor codes"
-msgstr "EDID 공급업체 코드 업데이트"
-
-msgid "Update IEEE OUI vendor codes"
-msgstr "IEEE OUI 공급업체 코드 업데이트"
-
-msgid "Update SD card manufacturer information"
-msgstr "SD 카드 제조업체 정보 업데이트"
-
-msgid "Update CPU flags database"
-msgstr "CPU 플래그 데이터베이스 업데이트"
-
-msgid "Gathers information about hardware devices"
-msgstr "하드웨어 장치에 대한 정보 수집"
-
-msgid "A copy of <i><b>pci.ids</b></i> is not available on the system."
-msgstr "시스템에서 <i><b>pci.ids</b></i> 사본을 사용할 수 없습니다."
-
-msgid "A full <i><b>pci.ids</b></i> is not available on the system."
-msgstr "전체 <i><b>pci.ids</b></i>는 시스템에서 사용할 수 없습니다."
-
-msgid ""
-"Ensure hardinfo2 service is enabled+started: sudo systemctl enable hardinfo2 "
-"--now (systemd distro)"
-msgstr ""
-"hardinfo2 서비스가 활성화되고 실행 중인지 확인합니다: sudo systemctl enable "
-"hardinfo2 --now （systemd 배포판）"
-
-msgid ""
-"Add yourself to hardinfo2 group:\n"
-"sudo usermod -a -G hardinfo2 $USER\n"
-"Logout/Reboot for groups to be updated..."
-msgstr ""
-"hardinfo2 그룹에 사용자를 추가합니다.\n"
-"sudo usermod -a -G hardinfo2 $USER\n"
-"그룹 변경 사항을 적용하려면 로그아웃하거나 재부팅하세요."
-
-msgid ""
-"Any NVMe storage devices present are not listed.\n"
-"<b><i>udisks2</i></b> is required for NVMe devices."
-msgstr ""
-"현재 연결된 NVMe 저장 장치는 목록에 표시되지 않습니다. NVMe 장치를 사용하려"
-"면 <b><i>udisks2</i></b>가 필요합니다."
 
 msgid "Compatible"
 msgstr "호환 가능"
@@ -4184,8 +4166,8 @@ msgstr "바이트 교체 후 데이터 이동 명령어"
 #. !/flag:popcnt
 msgctxt "x86-flag"
 msgid ""
-"Return the Count of Number of Bits Set to 1 instruction (Hamming weight, i."
-"e. bit count)"
+"Return the Count of Number of Bits Set to 1 instruction (Hamming weight, "
+"i.e. bit count)"
 msgstr "1 명령어로 설정된 비트 수 반환（해밍 가중치, 즉 비트 수）"
 
 msgctxt "x86-flag"
@@ -5428,3 +5410,69 @@ msgstr "브로드캐스트 주소"
 
 msgid "RAM"
 msgstr "램"
+
+#~ msgid "Generate _Report"
+#~ msgstr "보고서 생성（_R）"
+
+#~ msgid "Synchronize on startup"
+#~ msgstr "시작 시 동기화"
+
+#~ msgid "_Side Panel"
+#~ msgstr "측면 패널"
+
+#~ msgid "_Toolbar"
+#~ msgstr "도구모음（_T）"
+
+#~ msgid "_Theme"
+#~ msgstr "테마"
+
+#~ msgid "Disable Theme"
+#~ msgstr "테마 비활성화"
+
+#~ msgid "Theme Motherboard"
+#~ msgstr "테마 메인보드"
+
+#~ msgid "Theme Graffiti"
+#~ msgstr "테마: 그래피티"
+
+#~ msgid "Theme Anime PC"
+#~ msgstr "테마 애니메이션 PC"
+
+#~ msgid "Theme Tux Star"
+#~ msgstr "테마: 턱시도 스타"
+
+#~ msgid "Theme PixArt"
+#~ msgstr "테마: 픽스아트"
+
+#~ msgid "Theme Silicon"
+#~ msgstr "테마: 실리콘"
+
+#~ msgid "_Information"
+#~ msgstr "정보（_I）"
+
+#~ msgid "_View"
+#~ msgstr "보기（_V）"
+
+#~ msgid "_Help"
+#~ msgstr "도움말（_H）"
+
+#~ msgid "Report"
+#~ msgstr "보고서"
+
+#~ msgid "Update"
+#~ msgstr "업데이트"
+
+#~ msgid "_Save"
+#~ msgstr "저장（_S）"
+
+#~ msgid "Picture copied to clipboard"
+#~ msgstr "이미지가 클립보드에 복사되었습니다"
+
+#~ msgid "Could not capture picture"
+#~ msgstr "사진을 촬영할 수 없습니다"
+
+#~ msgid "Copy as picture"
+#~ msgstr "이미지처럼 복사"
+
+#~ msgid "Stop"
+#~ msgstr "멈춰"

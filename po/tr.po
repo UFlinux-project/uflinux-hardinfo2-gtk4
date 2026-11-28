@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: hardinfo2 master\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-09-19 16:15+0200\n"
+"POT-Creation-Date: 2026-11-28 20:40+0000\n"
 "PO-Revision-Date: 2026-03-31 13:54+0300\n"
 "Last-Translator: Serkan ÖNDER <serkanonder@outlook.com>\n"
 "Language-Team: Türkçe <takim@gnome.org.tr>\n"
@@ -525,50 +525,29 @@ msgstr ""
 "gerekir; eğer almadıysanız, Free Software Foundation, Inc., 51 Franklin St, "
 "Fifth Floor, Boston, MA 02110-1301 USA adresine yazın"
 
-msgid "Generate _Report"
-msgstr "_Rapor Oluştur"
+msgid "_Generate Report"
+msgstr ""
 
-msgid "Synchronize"
-msgstr "Eşzamanla"
+msgid "_Synchronize"
+msgstr "_Eşzamanla"
 
-msgid "Synchronize on startup"
-msgstr "Başlangıçta senkronize et"
+msgid "_Copy to Clipboard"
+msgstr ""
 
 msgid "_Quit"
 msgstr "_Çık"
 
-msgid "_Side Panel"
-msgstr "Yan Panel"
-
-msgid "_Toolbar"
-msgstr "_Araç Çubuğu"
-
-msgid "_Theme"
-msgstr "_Tema"
-
-msgid "Disable Theme"
-msgstr "Temayı Devre Dışı Bırak"
-
-msgid "Theme Motherboard"
-msgstr "Tema Anakart"
-
-msgid "Theme Graffiti"
-msgstr "Tema Grafiti"
-
-msgid "Theme Anime PC"
-msgstr "Tema Anime Bilgisayar"
-
-msgid "Theme Tux Star"
-msgstr "Tema Tux Yıldızı"
-
-msgid "Theme PixArt"
-msgstr "Tema PixArt"
-
-msgid "Theme Silicon"
-msgstr "Tema Silikon"
-
 msgid "_Refresh"
 msgstr "_Yenile"
+
+msgid "Show _Side Pane"
+msgstr ""
+
+msgid "_Search"
+msgstr ""
+
+msgid "Synchronize On _Startup"
+msgstr ""
 
 msgid "HardInfo2 _Web Site"
 msgstr "HardInfo2 _Web Sitesi"
@@ -585,47 +564,38 @@ msgstr "Hata _Bildir"
 msgid "_About HardInfo2"
 msgstr "HardInfo2 _Hakkında"
 
-msgid "_Information"
-msgstr "_Bilgi"
-
-msgid "_View"
-msgstr "_Görünüm"
-
-msgid "_Help"
-msgstr "_Yardım"
-
 msgid "Refresh"
 msgstr "Yenile"
 
-msgid "Report"
-msgstr "Rapor"
+msgid "Generate Report"
+msgstr "Rapor Oluştur"
 
-msgid "Update"
-msgstr "Güncelleme"
+msgid "Synchronize"
+msgstr "Eşzamanla"
+
+msgid "Update available"
+msgstr ""
 
 msgid "Search"
 msgstr "Ara"
 
+msgid "Main Menu"
+msgstr ""
+
 msgid "Save File"
 msgstr "Dosya Kaydet"
 
-msgid "_Cancel"
-msgstr "İ_ptal"
-
-msgid "_Save"
-msgstr "_Kaydet"
-
 msgid "Cannot create ReportContext. Programming bug?"
 msgstr "ReportContext oluşturulamıyor. Hatalı programlama mı?"
-
-msgid "Open the report with your web browser?"
-msgstr "Raporu web tarayıcınızla açın?"
 
 msgid "_No"
 msgstr "_Hayır"
 
 msgid "_Open"
 msgstr "_Aç"
+
+msgid "Open the report with your web browser?"
+msgstr "Raporu web tarayıcınızla açın?"
 
 msgid "Generating report..."
 msgstr "Rapor üretiliyor ..."
@@ -635,9 +605,6 @@ msgstr "Rapor kaydedildi."
 
 msgid "Error while creating the report."
 msgstr "Rapor oluşturulurken hata oluştu."
-
-msgid "Generate Report"
-msgstr "Rapor Oluştur"
 
 msgid ""
 "<big><b>Generate Report</b></big>\n"
@@ -652,6 +619,9 @@ msgstr "Seçim _Yok"
 msgid "Select _All"
 msgstr "_Tümünü Seç"
 
+msgid "_Cancel"
+msgstr "İ_ptal"
+
 msgid "_Generate"
 msgstr "_Oluştur"
 
@@ -664,9 +634,15 @@ msgstr "Arama özelliği kullanılamıyor"
 msgid "Benchmark"
 msgstr "Karşılaştırma"
 
+msgid "Dismiss"
+msgstr ""
+
 #, c-format
 msgid "%s - System Information and Benchmark"
 msgstr "%s - Sistem Bilgileri ve Karşılaştırma"
+
+msgid "Starting..."
+msgstr ""
 
 #, c-format
 msgid ""
@@ -686,20 +662,11 @@ msgstr ""
 "\n"
 "Lütfen manuel olarak yükleyerek düzeltin"
 
-msgid "Picture copied to clipboard"
-msgstr "Resim panoya kopyalandı"
-
-msgid "Could not capture picture"
-msgstr "Fotoğraf çekilemedi"
-
 msgid "Copy selected row"
 msgstr "Seçili satırı kopyala"
 
 msgid "Copy all rows"
 msgstr "Tüm satırları kopyala"
-
-msgid "Copy as picture"
-msgstr "Resim olarak kopyala"
 
 msgid "Copy all text"
 msgstr "Tüm metni kopyala"
@@ -722,6 +689,24 @@ msgstr "<b>%s → Özet</b>"
 
 msgid "Updating..."
 msgstr "Güncelleniyor..."
+
+msgid "Progress"
+msgstr ""
+
+msgid "Name"
+msgstr "İsim"
+
+msgid "Extra1"
+msgstr ""
+
+msgid "Extra2"
+msgstr ""
+
+msgid "Value"
+msgstr "Değer"
+
+msgid "_Close"
+msgstr ""
 
 msgid ""
 "<big><b>Synchronize with Central Database</b></big>\n"
@@ -759,12 +744,182 @@ msgstr "Kullanıcı Kılavuzu"
 msgid "Privacy Policy"
 msgstr "Gizlilik İlkesi"
 
-msgid "_Synchronize"
-msgstr "_Eşzamanla"
-
 #, c-format
 msgid "Synchronizing: %s"
 msgstr "Eşitleniyor: %s"
+
+msgid "This Machine"
+msgstr "Bu Makine"
+
+msgid "Results"
+msgstr "Sonuç"
+
+msgid "GPU"
+msgstr "GPU"
+
+msgid "Storage"
+msgstr "Depolama"
+
+msgid "CPU Config"
+msgstr "CPU Yapılandırması"
+
+msgid "CPU"
+msgstr "İşlemci"
+
+#, c-format
+msgid "Benchmarking: <b>%s</b>."
+msgstr "Karşılaştırılıyor: <b>%s</b>."
+
+#, c-format
+msgid "Benchmarking: %s"
+msgstr "Karşılaştırma: %s"
+
+msgid ""
+"Please do not move your mouse\n"
+"or press any keys."
+msgstr ""
+"Lütfen farenizi hareket ettirmeyin\n"
+"veya herhangi bir tuşa basmayın."
+
+msgid "_Stop"
+msgstr ""
+
+msgid "Benchmarks"
+msgstr "Kıyaslamalar"
+
+msgid "Perform tasks and compare with other systems"
+msgstr "Görevleri yerine getir ve diğer sistemler ile karşılaştır"
+
+msgid "Receive benchmark results"
+msgstr "Karşılaştırma sonuçlarını al"
+
+#. !/ Used for an unknown value. Having it in only one place cleans up the .po
+#. * line references
+msgid "(Unknown)"
+msgstr "(Bilinmeyen)"
+
+msgid "MHz"
+msgstr "MHz"
+
+#, c-format
+msgid "%d physical processor"
+msgid_plural "%d physical processors"
+msgstr[0] "%d fiziksel işlemci"
+msgstr[1] "%d fiziksel işlemci"
+
+#, c-format
+msgid "%d core"
+msgid_plural "%d cores"
+msgstr[0] "%d çekirdek"
+msgstr[1] "%d çekirdek"
+
+#, c-format
+msgid "%d thread"
+msgid_plural "%d threads"
+msgstr[0] "%d iş parçacığı"
+msgstr[1] "%d iş parçacığı"
+
+#, c-format
+msgid "%d NUMA node"
+msgid_plural "%d NUMA nodes"
+msgstr[0] "%d NUMA düğümü"
+msgstr[1] "%d NUMA düğümü"
+
+#. !/NP procs; NC cores across NN nodes; NT threads
+#, c-format
+msgid "%s; %s across %s; %s"
+msgstr "%s; %s / %s; %s"
+
+#. !/NP procs; NC cores; NT threads
+#, c-format
+msgid "%s; %s; %s"
+msgstr "%s; %s; %s"
+
+msgid "MiB"
+msgstr "MiB"
+
+msgid "kiB"
+msgstr "kiB"
+
+#, c-format
+msgid "%d-bit"
+msgstr "%d-bit"
+
+msgid "Benchmark Result"
+msgstr "Kıyaslama Sonucu"
+
+msgid "Threads"
+msgstr "İş Parçacığı"
+
+msgid "Elapsed Time"
+msgstr "Geçen Süre"
+
+msgid "seconds"
+msgstr "saniye"
+
+msgid "Revision"
+msgstr "Revizyon"
+
+msgid "Extra Information"
+msgstr "Ek Bilgi"
+
+msgid "Note"
+msgstr "Not"
+
+msgid ""
+"This result is from an old version of HardInfo. Results might not be "
+"comparable to current version. Some details are missing."
+msgstr ""
+"Bu sonuç HardInfo'nun eski bir sürümündendir. Sonuçlar güncel sürümle "
+"karşılaştırılabilir olmayabilir. Bazı ayrıntılar eksik."
+
+msgid "Machine"
+msgstr "Makine"
+
+msgid "Board"
+msgstr "Kart"
+
+msgid "Machine Type"
+msgstr "Makine Türü"
+
+msgid "CPU Name"
+msgstr "CPU Adı"
+
+msgid "CPU Description"
+msgstr "CPU Açıklaması"
+
+msgid "Threads Available"
+msgstr "Mevcut İş Parçacığı"
+
+msgid "OpenGL Renderer"
+msgstr "OpenGL İşleyici"
+
+msgid "Memory"
+msgstr "Bellek"
+
+msgid "Pointer Size"
+msgstr "İşaretçi Boyutu"
+
+msgid "Result"
+msgstr "Sonuç"
+
+msgid "Linux Kernel"
+msgstr "Linux Çekirdeği"
+
+msgid "Linux OS"
+msgstr "Linux OS"
+
+msgid "Physical Memory"
+msgstr "Fiziksel Hafıza"
+
+msgid "Handles"
+msgstr "İşleyiciler"
+
+msgid "mid"
+msgstr "orta"
+
+msgid "cfg_val"
+msgstr "cfg_val"
 
 msgid "CPU Blowfish (Single-thread)"
 msgstr "CPU Balon balığı (Tek iş parçacıklı)"
@@ -862,184 +1017,8 @@ msgstr "MB/s cinsinden sonuçlar. Daha yüksek daha iyidir."
 msgid "Results in FPS. Higher is better."
 msgstr "FPS olarak sonuçlar. Daha yüksek daha iyidir."
 
-#. !/ Used for an unknown value. Having it in only one place cleans up the .po
-#. * line references
-msgid "(Unknown)"
-msgstr "(Bilinmeyen)"
-
-msgid "MHz"
-msgstr "MHz"
-
-#, c-format
-msgid "%d physical processor"
-msgid_plural "%d physical processors"
-msgstr[0] "%d fiziksel işlemci"
-msgstr[1] "%d fiziksel işlemci"
-
-#, c-format
-msgid "%d core"
-msgid_plural "%d cores"
-msgstr[0] "%d çekirdek"
-msgstr[1] "%d çekirdek"
-
-#, c-format
-msgid "%d thread"
-msgid_plural "%d threads"
-msgstr[0] "%d iş parçacığı"
-msgstr[1] "%d iş parçacığı"
-
-#, c-format
-msgid "%d NUMA node"
-msgid_plural "%d NUMA nodes"
-msgstr[0] "%d NUMA düğümü"
-msgstr[1] "%d NUMA düğümü"
-
-#. !/NP procs; NC cores across NN nodes; NT threads
-#, c-format
-msgid "%s; %s across %s; %s"
-msgstr "%s; %s / %s; %s"
-
-#. !/NP procs; NC cores; NT threads
-#, c-format
-msgid "%s; %s; %s"
-msgstr "%s; %s; %s"
-
-msgid "MiB"
-msgstr "MiB"
-
-msgid "kiB"
-msgstr "kiB"
-
-#, c-format
-msgid "%d-bit"
-msgstr "%d-bit"
-
-msgid "Benchmark Result"
-msgstr "Kıyaslama Sonucu"
-
-msgid "Threads"
-msgstr "İş Parçacığı"
-
-msgid "Elapsed Time"
-msgstr "Geçen Süre"
-
-msgid "seconds"
-msgstr "saniye"
-
-msgid "Revision"
-msgstr "Revizyon"
-
-msgid "Extra Information"
-msgstr "Ek Bilgi"
-
-msgid "Note"
-msgstr "Not"
-
-msgid ""
-"This result is from an old version of HardInfo. Results might not be "
-"comparable to current version. Some details are missing."
+msgid "GPU Benchmarking..."
 msgstr ""
-"Bu sonuç HardInfo'nun eski bir sürümündendir. Sonuçlar güncel sürümle "
-"karşılaştırılabilir olmayabilir. Bazı ayrıntılar eksik."
-
-msgid "Machine"
-msgstr "Makine"
-
-msgid "Board"
-msgstr "Kart"
-
-msgid "Machine Type"
-msgstr "Makine Türü"
-
-msgid "CPU Name"
-msgstr "CPU Adı"
-
-msgid "CPU Description"
-msgstr "CPU Açıklaması"
-
-msgid "CPU Config"
-msgstr "CPU Yapılandırması"
-
-msgid "Threads Available"
-msgstr "Mevcut İş Parçacığı"
-
-msgid "GPU"
-msgstr "GPU"
-
-msgid "OpenGL Renderer"
-msgstr "OpenGL İşleyici"
-
-msgid "Storage"
-msgstr "Depolama"
-
-msgid "Memory"
-msgstr "Bellek"
-
-msgid "Pointer Size"
-msgstr "İşaretçi Boyutu"
-
-msgid "Result"
-msgstr "Sonuç"
-
-msgid "Linux Kernel"
-msgstr "Linux Çekirdeği"
-
-msgid "Linux OS"
-msgstr "Linux OS"
-
-msgid "Physical Memory"
-msgstr "Fiziksel Hafıza"
-
-msgid "Handles"
-msgstr "İşleyiciler"
-
-msgid "mid"
-msgstr "orta"
-
-msgid "cfg_val"
-msgstr "cfg_val"
-
-msgid "This Machine"
-msgstr "Bu Makine"
-
-msgid "Results"
-msgstr "Sonuç"
-
-msgid "CPU"
-msgstr "İşlemci"
-
-#, c-format
-msgid "Benchmarking: <b>%s</b>."
-msgstr "Karşılaştırılıyor: <b>%s</b>."
-
-#, c-format
-msgid "Benchmarking: %s"
-msgstr "Karşılaştırma: %s"
-
-msgid "Stop"
-msgstr "Durdur"
-
-msgid ""
-"Please do not move your mouse\n"
-"or press any keys."
-msgstr ""
-"Lütfen farenizi hareket ettirmeyin\n"
-"veya herhangi bir tuşa basmayın."
-
-msgid "Benchmarks"
-msgstr "Kıyaslamalar"
-
-msgid "Perform tasks and compare with other systems"
-msgstr "Görevleri yerine getir ve diğer sistemler ile karşılaştır"
-
-msgid "Receive benchmark results"
-msgstr "Karşılaştırma sonuçlarını al"
-
-msgid "Audio Devices"
-msgstr "Ses Aygıtları"
-
-msgid "Audio Adapter"
-msgstr "Ses Adaptörü"
 
 msgid "Summary"
 msgstr "Özet"
@@ -1223,9 +1202,6 @@ msgstr "Alan"
 msgid "Description"
 msgstr "Tanım"
 
-msgid "Value"
-msgstr "Değer"
-
 msgid "Virtual (Xen)"
 msgstr "Sanal (Xen)"
 
@@ -1265,6 +1241,9 @@ msgstr "Görüntü Bağdaştırıcısı"
 
 msgid "Session Display Server"
 msgstr "Oturum Görüntüleme Sunucusu"
+
+msgid "Audio Devices"
+msgstr "Ses Aygıtları"
 
 msgid "Input Devices"
 msgstr "Giriş Aygıtları"
@@ -1421,9 +1400,6 @@ msgstr "CPU Güvenlik Açıkları"
 
 msgid "Loaded Modules"
 msgstr "Yüklü Modüller"
-
-msgid "Name"
-msgstr "İsim"
 
 msgid "Date & Time"
 msgstr "Tarih & Zaman"
@@ -1602,6 +1578,9 @@ msgid ""
 msgstr ""
 "Vulkan bilgileri için Vulkan'ın <i><b>vulkaninfo</b></i> yardımcı programı "
 "gereklidir."
+
+msgid "Audio Adapter"
+msgstr "Ses Adaptörü"
 
 msgid "Variable"
 msgstr "Değişken"
@@ -1924,6 +1903,9 @@ msgstr "Sürüm: "
 msgid "MATE Desktop Environment "
 msgstr "MATE Masaüstü Ortamı "
 
+msgid "Not X11"
+msgstr ""
+
 #, c-format
 msgid "Unknown (Window Manager: %s)"
 msgstr "Bilinmeyen (Pencere Yöneticisi: %s)"
@@ -1992,8 +1974,115 @@ msgstr "Kullanıcı Bilgisi"
 msgid "Default Shell"
 msgstr "Varsayılan Shell"
 
+msgid "Graphics Processors"
+msgstr "Ekran Kartı İşlemcisi"
+
+msgid "Monitors"
+msgstr "Ekranlar"
+
+msgid "PCI Devices"
+msgstr "PCI Aygıtlar"
+
+msgid "USB Devices"
+msgstr "USB Aygıtlar"
+
+msgid "Firmware"
+msgstr "Aygıt Yazılımı"
+
+msgid "Battery"
+msgstr "Batarya"
+
+msgid "Sensors"
+msgstr "Sensörler"
+
+msgid "System DMI"
+msgstr "Sistem DMI"
+
+msgid "Memory Devices"
+msgstr "Hafıza Aygıtları"
+
+msgid "Device Tree"
+msgstr "Aygıt Ağacı"
+
+msgid "Resources"
+msgstr "Kaynaklar"
+
+msgid "Released"
+msgstr "Yayınlandı"
+
+msgid "Release Date"
+msgstr "Yayın Tarihi"
+
+msgid "Distro and CPU Supported Profiles"
+msgstr "Dağıtım ve İşlemci Destekli Profiller"
+
+msgid "WSL2"
+msgstr "WSL2"
+
+msgid "Sensor"
+msgstr "Sensör"
+
+msgid "Serial Number"
+msgstr "Seri Numarası"
+
 msgid "Model"
 msgstr "Model"
+
+msgid "Devices"
+msgstr "Aygıtlar"
+
+msgid "Update CPU database"
+msgstr "CPU veri tabanını güncelleyin"
+
+msgid "Update PCI ID listing"
+msgstr "PCI kimlik listesini güncelle"
+
+msgid "Update USB ID listing"
+msgstr "USB ID listeleme güncelle"
+
+msgid "Update EDID vendor codes"
+msgstr "EDID üretici kodlarını güncelle"
+
+msgid "Update IEEE OUI vendor codes"
+msgstr "IEEE OUI üretici kodlarını güncelle"
+
+msgid "Update SD card manufacturer information"
+msgstr "SD kart üretici bilgisini güncelle"
+
+msgid "Update CPU flags database"
+msgstr "İşlemci bayrakları veri tabanını güncelle"
+
+msgid "Gathers information about hardware devices"
+msgstr "Donanım aygıtları hakkında bilgi toplar"
+
+msgid "A copy of <i><b>pci.ids</b></i> is not available on the system."
+msgstr "Sistemde bir <i><b>pci.ids</b></i> kopyası yok."
+
+msgid "A full <i><b>pci.ids</b></i> is not available on the system."
+msgstr "Sistemde eksiksiz bir <i><b>pci.ids</b></i> yok."
+
+msgid ""
+"Ensure hardinfo2 service is enabled+started: sudo systemctl enable hardinfo2 "
+"--now (systemd distro)"
+msgstr ""
+"hardinfo2 servisinin etkinleştirildiğinden ve başlatıldığından emin olun: "
+"sudo systemctl enable hardinfo2 --now (systemd distro)"
+
+msgid ""
+"Add yourself to hardinfo2 group:\n"
+"sudo usermod -a -G hardinfo2 $USER\n"
+"Logout/Reboot for groups to be updated..."
+msgstr ""
+"Kendinizi hardinfo2 grubuna ekleyin:\n"
+"sudo usermod -a -G hardinfo2 $USER\n"
+"Ve grupların güncellenmesi için Çıkış yapın/Yeniden başlatın..."
+
+msgid ""
+"Any NVMe storage devices present are not listed.\n"
+"<b><i>udisks2</i></b> is required for NVMe devices."
+msgstr ""
+"Mevcut herhangi bir NVMe depolama aygıtı listelenmemiştir.\n"
+"NVMe aygıtları için <b><i>udisks2</i></b> gereklidir."
 
 msgid "Platform String"
 msgstr "Platform Stringi"
@@ -2415,113 +2504,6 @@ msgid ""
 msgstr ""
 "[Pil yok]\n"
 "Bu sistemde pil bulunamadı =\n"
-
-msgid "Graphics Processors"
-msgstr "Ekran Kartı İşlemcisi"
-
-msgid "Monitors"
-msgstr "Ekranlar"
-
-msgid "PCI Devices"
-msgstr "PCI Aygıtlar"
-
-msgid "USB Devices"
-msgstr "USB Aygıtlar"
-
-msgid "Firmware"
-msgstr "Aygıt Yazılımı"
-
-msgid "Battery"
-msgstr "Batarya"
-
-msgid "Sensors"
-msgstr "Sensörler"
-
-msgid "System DMI"
-msgstr "Sistem DMI"
-
-msgid "Memory Devices"
-msgstr "Hafıza Aygıtları"
-
-msgid "Device Tree"
-msgstr "Aygıt Ağacı"
-
-msgid "Resources"
-msgstr "Kaynaklar"
-
-msgid "Released"
-msgstr "Yayınlandı"
-
-msgid "Release Date"
-msgstr "Yayın Tarihi"
-
-msgid "Distro and CPU Supported Profiles"
-msgstr "Dağıtım ve İşlemci Destekli Profiller"
-
-msgid "WSL2"
-msgstr "WSL2"
-
-msgid "Sensor"
-msgstr "Sensör"
-
-msgid "Serial Number"
-msgstr "Seri Numarası"
-
-msgid "Devices"
-msgstr "Aygıtlar"
-
-msgid "Update CPU database"
-msgstr "CPU veri tabanını güncelleyin"
-
-msgid "Update PCI ID listing"
-msgstr "PCI kimlik listesini güncelle"
-
-msgid "Update USB ID listing"
-msgstr "USB ID listeleme güncelle"
-
-msgid "Update EDID vendor codes"
-msgstr "EDID üretici kodlarını güncelle"
-
-msgid "Update IEEE OUI vendor codes"
-msgstr "IEEE OUI üretici kodlarını güncelle"
-
-msgid "Update SD card manufacturer information"
-msgstr "SD kart üretici bilgisini güncelle"
-
-msgid "Update CPU flags database"
-msgstr "İşlemci bayrakları veri tabanını güncelle"
-
-msgid "Gathers information about hardware devices"
-msgstr "Donanım aygıtları hakkında bilgi toplar"
-
-msgid "A copy of <i><b>pci.ids</b></i> is not available on the system."
-msgstr "Sistemde bir <i><b>pci.ids</b></i> kopyası yok."
-
-msgid "A full <i><b>pci.ids</b></i> is not available on the system."
-msgstr "Sistemde eksiksiz bir <i><b>pci.ids</b></i> yok."
-
-msgid ""
-"Ensure hardinfo2 service is enabled+started: sudo systemctl enable hardinfo2 "
-"--now (systemd distro)"
-msgstr ""
-"hardinfo2 servisinin etkinleştirildiğinden ve başlatıldığından emin olun: "
-"sudo systemctl enable hardinfo2 --now (systemd distro)"
-
-msgid ""
-"Add yourself to hardinfo2 group:\n"
-"sudo usermod -a -G hardinfo2 $USER\n"
-"Logout/Reboot for groups to be updated..."
-msgstr ""
-"Kendinizi hardinfo2 grubuna ekleyin:\n"
-"sudo usermod -a -G hardinfo2 $USER\n"
-"Ve grupların güncellenmesi için Çıkış yapın/Yeniden başlatın..."
-
-msgid ""
-"Any NVMe storage devices present are not listed.\n"
-"<b><i>udisks2</i></b> is required for NVMe devices."
-msgstr ""
-"Mevcut herhangi bir NVMe depolama aygıtı listelenmemiştir.\n"
-"NVMe aygıtları için <b><i>udisks2</i></b> gereklidir."
 
 msgid "Compatible"
 msgstr "Uyumlu"
@@ -4232,8 +4214,8 @@ msgstr "Bayt Değiştirildikten Sonra Verileri Taşı talimatı"
 #. !/flag:popcnt
 msgctxt "x86-flag"
 msgid ""
-"Return the Count of Number of Bits Set to 1 instruction (Hamming weight, i."
-"e. bit count)"
+"Return the Count of Number of Bits Set to 1 instruction (Hamming weight, "
+"i.e. bit count)"
 msgstr ""
 "1 komuta ayarlanmış Bit Sayısı Sayısını döndür (Hamming ağırlığı, yani bit "
 "sayısı)"
@@ -5484,3 +5466,69 @@ msgstr "Yayın adresi"
 
 msgid "RAM"
 msgstr "RAM"
+
+#~ msgid "Generate _Report"
+#~ msgstr "_Rapor Oluştur"
+
+#~ msgid "Synchronize on startup"
+#~ msgstr "Başlangıçta senkronize et"
+
+#~ msgid "_Side Panel"
+#~ msgstr "Yan Panel"
+
+#~ msgid "_Toolbar"
+#~ msgstr "_Araç Çubuğu"
+
+#~ msgid "_Theme"
+#~ msgstr "_Tema"
+
+#~ msgid "Disable Theme"
+#~ msgstr "Temayı Devre Dışı Bırak"
+
+#~ msgid "Theme Motherboard"
+#~ msgstr "Tema Anakart"
+
+#~ msgid "Theme Graffiti"
+#~ msgstr "Tema Grafiti"
+
+#~ msgid "Theme Anime PC"
+#~ msgstr "Tema Anime Bilgisayar"
+
+#~ msgid "Theme Tux Star"
+#~ msgstr "Tema Tux Yıldızı"
+
+#~ msgid "Theme PixArt"
+#~ msgstr "Tema PixArt"
+
+#~ msgid "Theme Silicon"
+#~ msgstr "Tema Silikon"
+
+#~ msgid "_Information"
+#~ msgstr "_Bilgi"
+
+#~ msgid "_View"
+#~ msgstr "_Görünüm"
+
+#~ msgid "_Help"
+#~ msgstr "_Yardım"
+
+#~ msgid "Report"
+#~ msgstr "Rapor"
+
+#~ msgid "Update"
+#~ msgstr "Güncelleme"
+
+#~ msgid "_Save"
+#~ msgstr "_Kaydet"
+
+#~ msgid "Picture copied to clipboard"
+#~ msgstr "Resim panoya kopyalandı"
+
+#~ msgid "Could not capture picture"
+#~ msgstr "Fotoğraf çekilemedi"
+
+#~ msgid "Copy as picture"
+#~ msgstr "Resim olarak kopyala"
+
+#~ msgid "Stop"
+#~ msgstr "Durdur"

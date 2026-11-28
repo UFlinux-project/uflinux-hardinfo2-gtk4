@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: hardinfo2\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-09-19 16:15+0200\n"
+"POT-Creation-Date: 2026-11-28 20:40+0000\n"
 "PO-Revision-Date: 2019-11-18\n"
 "Last-Translator: yolateng0 <yolateng0-AT-yo.nohost.me>\n"
 "Language-Team: KreizennDafar\n"
@@ -520,50 +520,29 @@ msgstr ""
 "ce programme ; sinon, adressez-vous à la Free Software Foundation, Inc., 51 "
 "Franklin St, Fifth Floor, Boston, MA 02110-1301 USA"
 
-msgid "Generate _Report"
-msgstr "Générer _Rapport"
+msgid "_Generate Report"
+msgstr ""
 
-msgid "Synchronize"
-msgstr "Synchronise"
+msgid "_Synchronize"
+msgstr "_Synchronisation"
 
-msgid "Synchronize on startup"
-msgstr "Synchroniser au démarrage"
+msgid "_Copy to Clipboard"
+msgstr ""
 
 msgid "_Quit"
 msgstr "_Quitter"
 
-msgid "_Side Panel"
-msgstr "_Panneau latéral_"
-
-msgid "_Toolbar"
-msgstr "_Barre d'outils"
-
-msgid "_Theme"
-msgstr "_Theme"
-
-msgid "Disable Theme"
-msgstr "Désactiver le thème"
-
-msgid "Theme Motherboard"
-msgstr "Carte mère thématique"
-
-msgid "Theme Graffiti"
-msgstr "Thème : Graffiti"
-
-msgid "Theme Anime PC"
-msgstr "Thème anime pour PC"
-
-msgid "Theme Tux Star"
-msgstr "Thème Tux Star"
-
-msgid "Theme PixArt"
-msgstr "Thème PixArt"
-
-msgid "Theme Silicon"
-msgstr "Thème : silicium"
-
 msgid "_Refresh"
 msgstr "_Rafraichir"
+
+msgid "Show _Side Pane"
+msgstr ""
+
+msgid "_Search"
+msgstr ""
+
+msgid "Synchronize On _Startup"
+msgstr ""
 
 msgid "HardInfo2 _Web Site"
 msgstr "Site Web HardInfo2"
@@ -580,47 +559,38 @@ msgstr "_Rapporter un bug"
 msgid "_About HardInfo2"
 msgstr "_A Propos de HardInfo2"
 
-msgid "_Information"
-msgstr "_Information"
-
-msgid "_View"
-msgstr "_Voir"
-
-msgid "_Help"
-msgstr "_Aide"
-
 msgid "Refresh"
 msgstr "Rafraîchir"
 
-msgid "Report"
-msgstr "Rapport"
+msgid "Generate Report"
+msgstr "Réalisation du Rapport"
 
-msgid "Update"
-msgstr "Mise à jour"
+msgid "Synchronize"
+msgstr "Synchronise"
+
+msgid "Update available"
+msgstr ""
 
 msgid "Search"
 msgstr "Rechercher"
 
+msgid "Main Menu"
+msgstr ""
+
 msgid "Save File"
 msgstr "Sauvegarder le fichier"
 
-msgid "_Cancel"
-msgstr "Annuler"
-
-msgid "_Save"
-msgstr "_Sauvegarder"
-
 msgid "Cannot create ReportContext. Programming bug?"
 msgstr "Impossible de créer un rapport général. Bug?"
-
-msgid "Open the report with your web browser?"
-msgstr "Ouvrez le rapport dans votre navigateur Web?"
 
 msgid "_No"
 msgstr "_Non"
 
 msgid "_Open"
 msgstr "_Ouvrir"
+
+msgid "Open the report with your web browser?"
+msgstr "Ouvrez le rapport dans votre navigateur Web?"
 
 msgid "Generating report..."
 msgstr "Création du rapport..."
@@ -630,9 +600,6 @@ msgstr "Rapport sauvegardé."
 
 msgid "Error while creating the report."
 msgstr "Erreur lors de la création du rapport."
-
-msgid "Generate Report"
-msgstr "Réalisation du Rapport"
 
 msgid ""
 "<big><b>Generate Report</b></big>\n"
@@ -647,6 +614,9 @@ msgstr "Désélectionner _Tout"
 msgid "Select _All"
 msgstr "Sélectionner _Tout"
 
+msgid "_Cancel"
+msgstr "Annuler"
+
 msgid "_Generate"
 msgstr "_Création"
 
@@ -659,9 +629,15 @@ msgstr "La fonction de recherche n’est pas disponible"
 msgid "Benchmark"
 msgstr "Outil d'évaluation"
 
+msgid "Dismiss"
+msgstr ""
+
 #, c-format
 msgid "%s - System Information and Benchmark"
 msgstr "%s - Informations système et benchmark"
+
+msgid "Starting..."
+msgstr ""
 
 #, c-format
 msgid ""
@@ -681,20 +657,11 @@ msgstr ""
 "\n"
 "Merci de corriger ces paquets en les installant manuellement"
 
-msgid "Picture copied to clipboard"
-msgstr "Image copiée dans le presse-papiers"
-
-msgid "Could not capture picture"
-msgstr "Impossible de prendre une photo"
-
 msgid "Copy selected row"
 msgstr "Copier la ligne sélectionnée"
 
 msgid "Copy all rows"
 msgstr "Copier toutes les lignes"
-
-msgid "Copy as picture"
-msgstr "Copier sous forme d’image"
 
 msgid "Copy all text"
 msgstr "Copiez tout le texte"
@@ -717,6 +684,24 @@ msgstr "<b>%s → Résumé</b>"
 
 msgid "Updating..."
 msgstr "Mise à jour..."
+
+msgid "Progress"
+msgstr ""
+
+msgid "Name"
+msgstr "Nom"
+
+msgid "Extra1"
+msgstr ""
+
+msgid "Extra2"
+msgstr ""
+
+msgid "Value"
+msgstr "Valeur"
+
+msgid "_Close"
+msgstr ""
 
 msgid ""
 "<big><b>Synchronize with Central Database</b></big>\n"
@@ -755,12 +740,183 @@ msgstr "Guide de l'utilisateur"
 msgid "Privacy Policy"
 msgstr "Politique de Confidentialité"
 
-msgid "_Synchronize"
-msgstr "_Synchronisation"
-
 #, c-format
 msgid "Synchronizing: %s"
 msgstr "Synchronisation: %s"
+
+msgid "This Machine"
+msgstr "Cette machine"
+
+msgid "Results"
+msgstr "Résultats"
+
+msgid "GPU"
+msgstr "GPU"
+
+msgid "Storage"
+msgstr "Stockage"
+
+msgid "CPU Config"
+msgstr "Configuration du CPU"
+
+msgid "CPU"
+msgstr "CPU"
+
+#, c-format
+msgid "Benchmarking: <b>%s</b>."
+msgstr "Benchmarking: <b>%s</b>."
+
+#, c-format
+msgid "Benchmarking: %s"
+msgstr "Comparaison des performances : %s"
+
+msgid ""
+"Please do not move your mouse\n"
+"or press any keys."
+msgstr ""
+"Veuillez ne pas déplacer votre souris\n"
+"ni appuyer sur aucune touche."
+
+msgid "_Stop"
+msgstr ""
+
+msgid "Benchmarks"
+msgstr "Benchmarks"
+
+msgid "Perform tasks and compare with other systems"
+msgstr "Effectuer des tâches et les comparer avec d'autres systèmes"
+
+msgid "Receive benchmark results"
+msgstr "Recevoir les résultats de benchmark"
+
+#. !/ Used for an unknown value. Having it in only one place cleans up the .po
+#. * line references
+msgid "(Unknown)"
+msgstr "(Inconnu)"
+
+msgid "MHz"
+msgstr "MHz"
+
+#, c-format
+msgid "%d physical processor"
+msgid_plural "%d physical processors"
+msgstr[0] "%d processeur physique"
+msgstr[1] "%d processeurs physiques"
+
+#, c-format
+msgid "%d core"
+msgid_plural "%d cores"
+msgstr[0] "%d coeur"
+msgstr[1] "%d coeurs"
+
+#, c-format
+msgid "%d thread"
+msgid_plural "%d threads"
+msgstr[0] "%d fil d'exécution"
+msgstr[1] "%d fils d'exécution"
+
+#, c-format
+msgid "%d NUMA node"
+msgid_plural "%d NUMA nodes"
+msgstr[0] "%d nœud NUMA"
+msgstr[1] "%d nœuds NUMA"
+
+#. !/NP procs; NC cores across NN nodes; NT threads
+#, c-format
+msgid "%s; %s across %s; %s"
+msgstr "%s ; %s sur %s ; %s"
+
+#. !/NP procs; NC cores; NT threads
+#, c-format
+msgid "%s; %s; %s"
+msgstr "%s ; %s ; %s"
+
+msgid "MiB"
+msgstr "MiB"
+
+msgid "kiB"
+msgstr "kiB"
+
+#, c-format
+msgid "%d-bit"
+msgstr "%d-bit"
+
+msgid "Benchmark Result"
+msgstr "Résultats du Benchmark"
+
+msgid "Threads"
+msgstr "Threads"
+
+msgid "Elapsed Time"
+msgstr "Temps écoulé"
+
+msgid "seconds"
+msgstr "secondes"
+
+msgid "Revision"
+msgstr "Révision"
+
+msgid "Extra Information"
+msgstr "Informations supplémentaires"
+
+msgid "Note"
+msgstr "Notes"
+
+msgid ""
+"This result is from an old version of HardInfo. Results might not be "
+"comparable to current version. Some details are missing."
+msgstr ""
+"Ce résultat provient d'une ancienne version de HardInfo. Les résultats "
+"peuvent ne pas être comparables à la version actuelle. Certains détails sont "
+"manquants."
+
+msgid "Machine"
+msgstr "Machine"
+
+msgid "Board"
+msgstr "Carte"
+
+msgid "Machine Type"
+msgstr "Type de machine"
+
+msgid "CPU Name"
+msgstr "Nom du CPU"
+
+msgid "CPU Description"
+msgstr "Description du CPU"
+
+msgid "Threads Available"
+msgstr "Sujets disponibles"
+
+msgid "OpenGL Renderer"
+msgstr "OpenGL Rendu"
+
+msgid "Memory"
+msgstr "Mémoire"
+
+msgid "Pointer Size"
+msgstr "Taille du Pointeur"
+
+msgid "Result"
+msgstr "Résultat"
+
+msgid "Linux Kernel"
+msgstr "Noyau Linux"
+
+msgid "Linux OS"
+msgstr "Système d’exploitation Linux"
+
+msgid "Physical Memory"
+msgstr "Mémoire physique"
+
+msgid "Handles"
+msgstr "identifiants"
+
+msgid "mid"
+msgstr "mid"
+
+msgid "cfg_val"
+msgstr "cfg_val"
 
 msgid "CPU Blowfish (Single-thread)"
 msgstr "CPU Blowfish (Single-thread)"
@@ -859,185 +1015,8 @@ msgstr "Résultats en MB/s. Plus la valeur est élevée, mieux c'est."
 msgid "Results in FPS. Higher is better."
 msgstr "Résultats en FPS. Plus la valeur est élevée, mieux c'est."
 
-#. !/ Used for an unknown value. Having it in only one place cleans up the .po
-#. * line references
-msgid "(Unknown)"
-msgstr "(Inconnu)"
-
-msgid "MHz"
-msgstr "MHz"
-
-#, c-format
-msgid "%d physical processor"
-msgid_plural "%d physical processors"
-msgstr[0] "%d processeur physique"
-msgstr[1] "%d processeurs physiques"
-
-#, c-format
-msgid "%d core"
-msgid_plural "%d cores"
-msgstr[0] "%d coeur"
-msgstr[1] "%d coeurs"
-
-#, c-format
-msgid "%d thread"
-msgid_plural "%d threads"
-msgstr[0] "%d fil d'exécution"
-msgstr[1] "%d fils d'exécution"
-
-#, c-format
-msgid "%d NUMA node"
-msgid_plural "%d NUMA nodes"
-msgstr[0] "%d nœud NUMA"
-msgstr[1] "%d nœuds NUMA"
-
-#. !/NP procs; NC cores across NN nodes; NT threads
-#, c-format
-msgid "%s; %s across %s; %s"
-msgstr "%s ; %s sur %s ; %s"
-
-#. !/NP procs; NC cores; NT threads
-#, c-format
-msgid "%s; %s; %s"
-msgstr "%s ; %s ; %s"
-
-msgid "MiB"
-msgstr "MiB"
-
-msgid "kiB"
-msgstr "kiB"
-
-#, c-format
-msgid "%d-bit"
-msgstr "%d-bit"
-
-msgid "Benchmark Result"
-msgstr "Résultats du Benchmark"
-
-msgid "Threads"
-msgstr "Threads"
-
-msgid "Elapsed Time"
-msgstr "Temps écoulé"
-
-msgid "seconds"
-msgstr "secondes"
-
-msgid "Revision"
-msgstr "Révision"
-
-msgid "Extra Information"
-msgstr "Informations supplémentaires"
-
-msgid "Note"
-msgstr "Notes"
-
-msgid ""
-"This result is from an old version of HardInfo. Results might not be "
-"comparable to current version. Some details are missing."
+msgid "GPU Benchmarking..."
 msgstr ""
-"Ce résultat provient d'une ancienne version de HardInfo. Les résultats "
-"peuvent ne pas être comparables à la version actuelle. Certains détails sont "
-"manquants."
-
-msgid "Machine"
-msgstr "Machine"
-
-msgid "Board"
-msgstr "Carte"
-
-msgid "Machine Type"
-msgstr "Type de machine"
-
-msgid "CPU Name"
-msgstr "Nom du CPU"
-
-msgid "CPU Description"
-msgstr "Description du CPU"
-
-msgid "CPU Config"
-msgstr "Configuration du CPU"
-
-msgid "Threads Available"
-msgstr "Sujets disponibles"
-
-msgid "GPU"
-msgstr "GPU"
-
-msgid "OpenGL Renderer"
-msgstr "OpenGL Rendu"
-
-msgid "Storage"
-msgstr "Stockage"
-
-msgid "Memory"
-msgstr "Mémoire"
-
-msgid "Pointer Size"
-msgstr "Taille du Pointeur"
-
-msgid "Result"
-msgstr "Résultat"
-
-msgid "Linux Kernel"
-msgstr "Noyau Linux"
-
-msgid "Linux OS"
-msgstr "Système d’exploitation Linux"
-
-msgid "Physical Memory"
-msgstr "Mémoire physique"
-
-msgid "Handles"
-msgstr "identifiants"
-
-msgid "mid"
-msgstr "mid"
-
-msgid "cfg_val"
-msgstr "cfg_val"
-
-msgid "This Machine"
-msgstr "Cette machine"
-
-msgid "Results"
-msgstr "Résultats"
-
-msgid "CPU"
-msgstr "CPU"
-
-#, c-format
-msgid "Benchmarking: <b>%s</b>."
-msgstr "Benchmarking: <b>%s</b>."
-
-#, c-format
-msgid "Benchmarking: %s"
-msgstr "Comparaison des performances : %s"
-
-msgid "Stop"
-msgstr "Arrêtez"
-
-msgid ""
-"Please do not move your mouse\n"
-"or press any keys."
-msgstr ""
-"Veuillez ne pas déplacer votre souris\n"
-"ni appuyer sur aucune touche."
-
-msgid "Benchmarks"
-msgstr "Benchmarks"
-
-msgid "Perform tasks and compare with other systems"
-msgstr "Effectuer des tâches et les comparer avec d'autres systèmes"
-
-msgid "Receive benchmark results"
-msgstr "Recevoir les résultats de benchmark"
-
-msgid "Audio Devices"
-msgstr "Matériels Audio"
-
-msgid "Audio Adapter"
-msgstr "Adapteur Audio"
 
 msgid "Summary"
 msgstr "Résumé"
@@ -1221,9 +1200,6 @@ msgstr "Champ"
 msgid "Description"
 msgstr "Description"
 
-msgid "Value"
-msgstr "Valeur"
-
 msgid "Virtual (Xen)"
 msgstr "Virtualisation (Xen"
 
@@ -1263,6 +1239,9 @@ msgstr "Carte graphique"
 
 msgid "Session Display Server"
 msgstr "Serveur d'affichage de session"
+
+msgid "Audio Devices"
+msgstr "Matériels Audio"
 
 msgid "Input Devices"
 msgstr "Périphériques d'entrée"
@@ -1419,9 +1398,6 @@ msgstr "Vulnérabilités du CPU"
 
 msgid "Loaded Modules"
 msgstr "Modules chargés"
-
-msgid "Name"
-msgstr "Nom"
 
 msgid "Date & Time"
 msgstr "Date et Heure"
@@ -1602,6 +1578,9 @@ msgid ""
 msgstr ""
 "L'utilitaire <i><b>vulkaninfo</b></i> de Vulkan est requis pour obtenir des "
 "informations sur Vulkan."
+
+msgid "Audio Adapter"
+msgstr "Adapteur Audio"
 
 msgid "Variable"
 msgstr "Variable"
@@ -1926,6 +1905,9 @@ msgstr "Version :"
 msgid "MATE Desktop Environment "
 msgstr "Environnement de bureau MATE"
 
+msgid "Not X11"
+msgstr ""
+
 #, c-format
 msgid "Unknown (Window Manager: %s)"
 msgstr "(gestionnaire de fenêtres: %s) inconnu"
@@ -1994,8 +1976,117 @@ msgstr "Information Utilisateur"
 msgid "Default Shell"
 msgstr "Shell par défaut"
 
+msgid "Graphics Processors"
+msgstr "Processeurs Graphiques"
+
+msgid "Monitors"
+msgstr "Moniteurs"
+
+msgid "PCI Devices"
+msgstr "Périphériques PCI"
+
+msgid "USB Devices"
+msgstr "Périphériques USB"
+
+msgid "Firmware"
+msgstr "Logiciel intégré"
+
+msgid "Battery"
+msgstr "Batterie"
+
+msgid "Sensors"
+msgstr "Capteurs"
+
+msgid "System DMI"
+msgstr "Système DMI"
+
+msgid "Memory Devices"
+msgstr "Périphériques de mémoire"
+
+msgid "Device Tree"
+msgstr "Arborescence matériel"
+
+msgid "Resources"
+msgstr "Ressources"
+
+msgid "Released"
+msgstr "Sorti"
+
+msgid "Release Date"
+msgstr "Date de sortie"
+
+msgid "Distro and CPU Supported Profiles"
+msgstr "Distributions et profils pris en charge par le processeur"
+
+msgid "WSL2"
+msgstr "WSL2"
+
+msgid "Sensor"
+msgstr "Capteur"
+
+msgid "Serial Number"
+msgstr "Numéro de série"
+
 msgid "Model"
 msgstr "Modèle"
+
+msgid "Devices"
+msgstr "Périphériques"
+
+msgid "Update CPU database"
+msgstr "Mettre à jour la base de données des processeurs"
+
+msgid "Update PCI ID listing"
+msgstr "Mise à jour de la liste ID PCI "
+
+msgid "Update USB ID listing"
+msgstr "Mettre à jour la liste des identifiants USB"
+
+msgid "Update EDID vendor codes"
+msgstr "Mettre à jour les codes fournisseurs EDID"
+
+msgid "Update IEEE OUI vendor codes"
+msgstr "Mettre à jour les codes fournisseurs IEEE OUI"
+
+msgid "Update SD card manufacturer information"
+msgstr "Mettre à jour les informations des fabricants de cartes SD"
+
+msgid "Update CPU flags database"
+msgstr "Mettre à jour la base de données des indicateurs CPU"
+
+msgid "Gathers information about hardware devices"
+msgstr "Collecte des informations des périphériques"
+
+msgid "A copy of <i><b>pci.ids</b></i> is not available on the system."
+msgstr ""
+"Une copie du fichier <i><b>pci.ids</b></i> n’est pas disponible sur le "
+"système."
+
+msgid "A full <i><b>pci.ids</b></i> is not available on the system."
+msgstr "Un <i><b>pci.ids</b></i> complet n'est pas disponible sur le système."
+
+msgid ""
+"Ensure hardinfo2 service is enabled+started: sudo systemctl enable hardinfo2 "
+"--now (systemd distro)"
+msgstr ""
+"Assurez-vous que le service hardinfo2 est activé et démarré: sudo systemctl "
+"enable hardinfo2 --now (distribution systemd)"
+
+msgid ""
+"Add yourself to hardinfo2 group:\n"
+"sudo usermod -a -G hardinfo2 $USER\n"
+"Logout/Reboot for groups to be updated..."
+msgstr ""
+"Ajoutez-vous au groupe hardinfo2:\n"
+"sudo usermod -a -G hardinfo2 $USER\n"
+"Puis déconnectez-vous/rebootez pour que les groupes soient mis à jour…."
+
+msgid ""
+"Any NVMe storage devices present are not listed.\n"
+"<b><i>udisks2</i></b> is required for NVMe devices."
+msgstr ""
+"Les périphériques de stockage NVMe présents ne sont pas listés.\n"
+"<b><i>udisks2</i></b> est requis pour les périphériques NVMe."
 
 msgid "Platform String"
 msgstr "Chaîne de la plateforme"
@@ -2433,115 +2524,6 @@ msgid ""
 msgstr ""
 "[Aucune batterie]\n"
 "Aucune batterie trouvée sur ce système=\n"
-
-msgid "Graphics Processors"
-msgstr "Processeurs Graphiques"
-
-msgid "Monitors"
-msgstr "Moniteurs"
-
-msgid "PCI Devices"
-msgstr "Périphériques PCI"
-
-msgid "USB Devices"
-msgstr "Périphériques USB"
-
-msgid "Firmware"
-msgstr "Logiciel intégré"
-
-msgid "Battery"
-msgstr "Batterie"
-
-msgid "Sensors"
-msgstr "Capteurs"
-
-msgid "System DMI"
-msgstr "Système DMI"
-
-msgid "Memory Devices"
-msgstr "Périphériques de mémoire"
-
-msgid "Device Tree"
-msgstr "Arborescence matériel"
-
-msgid "Resources"
-msgstr "Ressources"
-
-msgid "Released"
-msgstr "Sorti"
-
-msgid "Release Date"
-msgstr "Date de sortie"
-
-msgid "Distro and CPU Supported Profiles"
-msgstr "Distributions et profils pris en charge par le processeur"
-
-msgid "WSL2"
-msgstr "WSL2"
-
-msgid "Sensor"
-msgstr "Capteur"
-
-msgid "Serial Number"
-msgstr "Numéro de série"
-
-msgid "Devices"
-msgstr "Périphériques"
-
-msgid "Update CPU database"
-msgstr "Mettre à jour la base de données des processeurs"
-
-msgid "Update PCI ID listing"
-msgstr "Mise à jour de la liste ID PCI "
-
-msgid "Update USB ID listing"
-msgstr "Mettre à jour la liste des identifiants USB"
-
-msgid "Update EDID vendor codes"
-msgstr "Mettre à jour les codes fournisseurs EDID"
-
-msgid "Update IEEE OUI vendor codes"
-msgstr "Mettre à jour les codes fournisseurs IEEE OUI"
-
-msgid "Update SD card manufacturer information"
-msgstr "Mettre à jour les informations des fabricants de cartes SD"
-
-msgid "Update CPU flags database"
-msgstr "Mettre à jour la base de données des indicateurs CPU"
-
-msgid "Gathers information about hardware devices"
-msgstr "Collecte des informations des périphériques"
-
-msgid "A copy of <i><b>pci.ids</b></i> is not available on the system."
-msgstr ""
-"Une copie du fichier <i><b>pci.ids</b></i> n’est pas disponible sur le "
-"système."
-
-msgid "A full <i><b>pci.ids</b></i> is not available on the system."
-msgstr "Un <i><b>pci.ids</b></i> complet n'est pas disponible sur le système."
-
-msgid ""
-"Ensure hardinfo2 service is enabled+started: sudo systemctl enable hardinfo2 "
-"--now (systemd distro)"
-msgstr ""
-"Assurez-vous que le service hardinfo2 est activé et démarré: sudo systemctl "
-"enable hardinfo2 --now (distribution systemd)"
-
-msgid ""
-"Add yourself to hardinfo2 group:\n"
-"sudo usermod -a -G hardinfo2 $USER\n"
-"Logout/Reboot for groups to be updated..."
-msgstr ""
-"Ajoutez-vous au groupe hardinfo2:\n"
-"sudo usermod -a -G hardinfo2 $USER\n"
-"Puis déconnectez-vous/rebootez pour que les groupes soient mis à jour…."
-
-msgid ""
-"Any NVMe storage devices present are not listed.\n"
-"<b><i>udisks2</i></b> is required for NVMe devices."
-msgstr ""
-"Les périphériques de stockage NVMe présents ne sont pas listés.\n"
-"<b><i>udisks2</i></b> est requis pour les périphériques NVMe."
 
 msgid "Compatible"
 msgstr "Similaire"
@@ -4274,8 +4256,8 @@ msgstr "Déplacer les données après l’instruction d’inversion des octets"
 #. !/flag:popcnt
 msgctxt "x86-flag"
 msgid ""
-"Return the Count of Number of Bits Set to 1 instruction (Hamming weight, i."
-"e. bit count)"
+"Return the Count of Number of Bits Set to 1 instruction (Hamming weight, "
+"i.e. bit count)"
 msgstr ""
 "Retourne le nombre de bits mis à 1 (poids de Hamming, c’est-à-dire le nombre "
 "de bits)"
@@ -5560,3 +5542,69 @@ msgstr "Adresse Broadcast"
 
 msgid "RAM"
 msgstr "RAM"
+
+#~ msgid "Generate _Report"
+#~ msgstr "Générer _Rapport"
+
+#~ msgid "Synchronize on startup"
+#~ msgstr "Synchroniser au démarrage"
+
+#~ msgid "_Side Panel"
+#~ msgstr "_Panneau latéral_"
+
+#~ msgid "_Toolbar"
+#~ msgstr "_Barre d'outils"
+
+#~ msgid "_Theme"
+#~ msgstr "_Theme"
+
+#~ msgid "Disable Theme"
+#~ msgstr "Désactiver le thème"
+
+#~ msgid "Theme Motherboard"
+#~ msgstr "Carte mère thématique"
+
+#~ msgid "Theme Graffiti"
+#~ msgstr "Thème : Graffiti"
+
+#~ msgid "Theme Anime PC"
+#~ msgstr "Thème anime pour PC"
+
+#~ msgid "Theme Tux Star"
+#~ msgstr "Thème Tux Star"
+
+#~ msgid "Theme PixArt"
+#~ msgstr "Thème PixArt"
+
+#~ msgid "Theme Silicon"
+#~ msgstr "Thème : silicium"
+
+#~ msgid "_Information"
+#~ msgstr "_Information"
+
+#~ msgid "_View"
+#~ msgstr "_Voir"
+
+#~ msgid "_Help"
+#~ msgstr "_Aide"
+
+#~ msgid "Report"
+#~ msgstr "Rapport"
+
+#~ msgid "Update"
+#~ msgstr "Mise à jour"
+
+#~ msgid "_Save"
+#~ msgstr "_Sauvegarder"
+
+#~ msgid "Picture copied to clipboard"
+#~ msgstr "Image copiée dans le presse-papiers"
+
+#~ msgid "Could not capture picture"
+#~ msgstr "Impossible de prendre une photo"
+
+#~ msgid "Copy as picture"
+#~ msgstr "Copier sous forme d’image"
+
+#~ msgid "Stop"
+#~ msgstr "Arrêtez"

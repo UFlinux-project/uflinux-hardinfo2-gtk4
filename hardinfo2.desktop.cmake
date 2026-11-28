@@ -10,6 +10,7 @@ Icon=hardinfo2
 Terminal=false
 Type=Application
 StartupNotify=true
+StartupWMClass=hardinfo2
 Categories=System;Utility;
 Keywords=linux;kernel;system;hardware;cpu;processor;capabilities;frequency;memory;ram;board;resources;sensors;devices;usb;pci;display;network;benchmark;test;
 Keywords[zh_CN]=linux;内核;系统;硬件;cpu;处理器;capabilities;频率;内存;ram;主板;资源;传感器;设备;usb;pci;显示;网络;性能测试;测试;

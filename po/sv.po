@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-09-19 16:15+0200\n"
+"POT-Creation-Date: 2026-11-28 20:40+0000\n"
 "PO-Revision-Date: 2025-10-15 16:03+0200\n"
 "Last-Translator: Daniel Nylander <github@danielnylander.se>\n"
 "Language-Team: \n"
@@ -520,50 +520,29 @@ msgstr ""
 "här programmet; om inte, skriv till Free Software Foundation, Inc, 51 "
 "Franklin St, Fifth Floor, Boston, MA 02110-1301 USA"
 
-msgid "Generate _Report"
-msgstr "Generera _rapport"
+msgid "_Generate Report"
+msgstr ""
 
-msgid "Synchronize"
-msgstr "Synkronisera"
+msgid "_Synchronize"
+msgstr "_Synkronisera"
 
-msgid "Synchronize on startup"
-msgstr "Synkronisera vid start"
+msgid "_Copy to Clipboard"
+msgstr ""
 
 msgid "_Quit"
 msgstr "A_vsluta"
 
-msgid "_Side Panel"
-msgstr "Sidopanel"
-
-msgid "_Toolbar"
-msgstr "Ver_ktygsfält"
-
-msgid "_Theme"
-msgstr "_Tema"
-
-msgid "Disable Theme"
-msgstr "Inaktivera tema"
-
-msgid "Theme Motherboard"
-msgstr "Tema moderkort"
-
-msgid "Theme Graffiti"
-msgstr "Tema graffiti"
-
-msgid "Theme Anime PC"
-msgstr "Tema animedator"
-
-msgid "Theme Tux Star"
-msgstr "Tema rykande stjärna"
-
-msgid "Theme PixArt"
-msgstr "Tema PixArt"
-
-msgid "Theme Silicon"
-msgstr "Tema kisel"
-
 msgid "_Refresh"
 msgstr "_Uppdatera"
+
+msgid "Show _Side Pane"
+msgstr ""
+
+msgid "_Search"
+msgstr ""
+
+msgid "Synchronize On _Startup"
+msgstr ""
 
 msgid "HardInfo2 _Web Site"
 msgstr "_Webbplats för HardInfo2"
@@ -580,47 +559,38 @@ msgstr "_Rapportera fel"
 msgid "_About HardInfo2"
 msgstr "_Om HardInfo2"
 
-msgid "_Information"
-msgstr "_Information"
-
-msgid "_View"
-msgstr "_Visa"
-
-msgid "_Help"
-msgstr "_Hjälp"
-
 msgid "Refresh"
 msgstr "Uppdatera"
 
-msgid "Report"
-msgstr "Rapport"
+msgid "Generate Report"
+msgstr "Generera rapport"
 
-msgid "Update"
-msgstr "Uppdatera"
+msgid "Synchronize"
+msgstr "Synkronisera"
+
+msgid "Update available"
+msgstr ""
 
 msgid "Search"
 msgstr "Sök"
 
+msgid "Main Menu"
+msgstr ""
+
 msgid "Save File"
 msgstr "Spara fil"
 
-msgid "_Cancel"
-msgstr "_Avbryt"
-
-msgid "_Save"
-msgstr "_Spara"
-
 msgid "Cannot create ReportContext. Programming bug?"
 msgstr "Det går inte att skapa ReportContext. Programmeringsbugg?"
-
-msgid "Open the report with your web browser?"
-msgstr "Öppna rapporten med din webbläsare?"
 
 msgid "_No"
 msgstr "_Nej"
 
 msgid "_Open"
 msgstr "Ö_ppna"
+
+msgid "Open the report with your web browser?"
+msgstr "Öppna rapporten med din webbläsare?"
 
 msgid "Generating report..."
 msgstr "Genererar rapport..."
@@ -630,9 +600,6 @@ msgstr "Rapporten har sparats."
 
 msgid "Error while creating the report."
 msgstr "Fel vid skapandet av rapporten."
-
-msgid "Generate Report"
-msgstr "Generera rapport"
 
 msgid ""
 "<big><b>Generate Report</b></big>\n"
@@ -647,6 +614,9 @@ msgstr "Välj _inga"
 msgid "Select _All"
 msgstr "Välj _alla"
 
+msgid "_Cancel"
+msgstr "_Avbryt"
+
 msgid "_Generate"
 msgstr "_Generera"
 
@@ -659,9 +629,15 @@ msgstr "Sökfunktionen är inte tillgänglig"
 msgid "Benchmark"
 msgstr "Benchmark"
 
+msgid "Dismiss"
+msgstr ""
+
 #, c-format
 msgid "%s - System Information and Benchmark"
 msgstr "%s - Systeminformation och benchmark"
+
+msgid "Starting..."
+msgstr ""
 
 #, c-format
 msgid ""
@@ -681,20 +657,11 @@ msgstr ""
 "\n"
 "Åtgärda genom att installera manuellt"
 
-msgid "Picture copied to clipboard"
-msgstr "Bilden kopierad till urklipp"
-
-msgid "Could not capture picture"
-msgstr "Kunde inte ta ett foto"
-
 msgid "Copy selected row"
 msgstr "Kopiera den valda raden"
 
 msgid "Copy all rows"
 msgstr "Kopiera alla rader"
-
-msgid "Copy as picture"
-msgstr "Kopiera som bild"
 
 msgid "Copy all text"
 msgstr "Kopiera all text"
@@ -717,6 +684,24 @@ msgstr "<b>%s → Sammanfattning</b>"
 
 msgid "Updating..."
 msgstr "Uppdaterar..."
+
+msgid "Progress"
+msgstr ""
+
+msgid "Name"
+msgstr "Namn"
+
+msgid "Extra1"
+msgstr ""
+
+msgid "Extra2"
+msgstr ""
+
+msgid "Value"
+msgstr "Värde"
+
+msgid "_Close"
+msgstr ""
 
 msgid ""
 "<big><b>Synchronize with Central Database</b></big>\n"
@@ -755,106 +740,54 @@ msgstr "Användarhandbok"
 msgid "Privacy Policy"
 msgstr "Integritetspolicy"
 
-msgid "_Synchronize"
-msgstr "_Synkronisera"
-
 #, c-format
 msgid "Synchronizing: %s"
 msgstr "Synkroniserar: %s"
 
-msgid "CPU Blowfish (Single-thread)"
-msgstr "CPU Blowfish (enkel tråd)"
+msgid "This Machine"
+msgstr "Denna maskin"
 
-msgid "CPU Blowfish (Multi-thread)"
-msgstr "CPU Blowfish (flera trådar)"
+msgid "Results"
+msgstr "Resultat"
 
-msgid "CPU Blowfish (Multi-core)"
-msgstr "CPU Blowfish (flera kärnor)"
+msgid "GPU"
+msgstr "GPU"
 
-msgid "CPU Zlib"
-msgstr "CPU Zlib"
+msgid "Storage"
+msgstr "Lagring"
 
-msgid "CPU CryptoHash"
-msgstr "CPU CryptoHash"
+msgid "CPU Config"
+msgstr "CPU-konfiguration"
 
-msgid "CPU Fibonacci"
-msgstr "CPU Fibonacci"
+msgid "CPU"
+msgstr "CPU"
 
-msgid "CPU N-Queens"
-msgstr "CPU N-Queens"
+#, c-format
+msgid "Benchmarking: <b>%s</b>."
+msgstr "Benchmarking: <b>%s</b>."
 
-msgid "FPU FFT"
-msgstr "FPU FFT"
-
-msgid "FPU Raytracing (Single-thread)"
-msgstr "FPU strålspårning (enkel tråd)"
-
-msgid "Internal Network Speed"
-msgstr "Intern nätverkshastighet"
-
-msgid "SysBench CPU (Single-thread)"
-msgstr "SysBench CPU (enkel tråd)"
-
-msgid "SysBench CPU (Multi-thread)"
-msgstr "SysBench CPU (flera trådar)"
-
-msgid "SysBench CPU (Four threads)"
-msgstr "SysBench CPU (fyra trådar)"
-
-msgid "SysBench Memory (Single-thread)"
-msgstr "SysBench minne (en tråd)"
-
-msgid "SysBench Memory (Two threads)"
-msgstr "SysBench-minne (två trådar)"
-
-msgid "SysBench Memory (Quad threads)"
-msgstr "SysBench-minne (fyra trådar)"
-
-msgid "SysBench Memory (Multi-thread)"
-msgstr "SysBench minne (flera trådar)"
-
-msgid "GPU Drawing"
-msgstr "GPU-ritning"
-
-msgid "GPU OpenGL Drawing"
-msgstr "GPU OpenGL-ritning"
-
-msgid "GPU OpenGL Drawing2"
-msgstr "GPU OpenGL-rendering"
-
-msgid "GPU Vulkan Drawing"
-msgstr "GPU Vulkan-ritning"
-
-msgid "Storage R/W Speed"
-msgstr "Lagring R/W Hastighet"
-
-msgid "Cache/Memory"
-msgstr "Cache/minne"
-
-msgid "Results in events/second. Higher is better."
-msgstr "Resultat i händelser/sekund. Högre är bättre."
-
-msgid "Results in MiB/second. Higher is better."
-msgstr "Resultat i MiB/sekund. Högre är bättre."
-
-msgid "Results in Gbits/s. Higher is better."
-msgstr "Resultat i Gbits/s. Högre är bättre."
-
-msgid "Results in HIMarks. Higher is better."
-msgstr "Resultat i HIMarks. Högre är bättre."
+#, c-format
+msgid "Benchmarking: %s"
+msgstr "Benchmarking: %s"
 
 msgid ""
-"Results in HIMarks. Higher is better.\n"
-"Many Desktop Environments only uses software."
+"Please do not move your mouse\n"
+"or press any keys."
 msgstr ""
-"Resultat i HIMarks. Högre är bättre.\n"
-"Många skrivbordsmiljöer använder bara programvara."
+"Vänligen flytta inte musen\n"
+"eller tryck på några tangenter."
 
-msgid "Results in MB/s. Higher is better."
-msgstr "Resultat i MB/s. Högre är bättre."
+msgid "_Stop"
+msgstr ""
 
-msgid "Results in FPS. Higher is better."
-msgstr "Resultat i FPS. Högre är bättre."
+msgid "Benchmarks"
+msgstr "Benchmarks"
+
+msgid "Perform tasks and compare with other systems"
+msgstr "Utföra uppgifter och jämföra med andra system"
+
+msgid "Receive benchmark results"
+msgstr "Ta emot benchmarkresultat"
 
 #. !/ Used for an unknown value. Having it in only one place cleans up the .po
 #. * line references
@@ -951,20 +884,11 @@ msgstr "CPU-namn"
 msgid "CPU Description"
 msgstr "CPU-beskrivning"
 
-msgid "CPU Config"
-msgstr "CPU-konfiguration"
-
 msgid "Threads Available"
 msgstr "Trådar tillgängliga"
 
-msgid "GPU"
-msgstr "GPU"
-
 msgid "OpenGL Renderer"
 msgstr "OpenGL-renderare"
-
-msgid "Storage"
-msgstr "Lagring"
 
 msgid "Memory"
 msgstr "Minne"
@@ -993,47 +917,102 @@ msgstr "mitten"
 msgid "cfg_val"
 msgstr "cfg_val"
 
-msgid "This Machine"
-msgstr "Denna maskin"
+msgid "CPU Blowfish (Single-thread)"
+msgstr "CPU Blowfish (enkel tråd)"
 
-msgid "Results"
-msgstr "Resultat"
+msgid "CPU Blowfish (Multi-thread)"
+msgstr "CPU Blowfish (flera trådar)"
 
-msgid "CPU"
-msgstr "CPU"
+msgid "CPU Blowfish (Multi-core)"
+msgstr "CPU Blowfish (flera kärnor)"
 
-#, c-format
-msgid "Benchmarking: <b>%s</b>."
-msgstr "Benchmarking: <b>%s</b>."
+msgid "CPU Zlib"
+msgstr "CPU Zlib"
 
-#, c-format
-msgid "Benchmarking: %s"
-msgstr "Benchmarking: %s"
+msgid "CPU CryptoHash"
+msgstr "CPU CryptoHash"
 
-msgid "Stop"
-msgstr "Stoppa"
+msgid "CPU Fibonacci"
+msgstr "CPU Fibonacci"
+
+msgid "CPU N-Queens"
+msgstr "CPU N-Queens"
+
+msgid "FPU FFT"
+msgstr "FPU FFT"
+
+msgid "FPU Raytracing (Single-thread)"
+msgstr "FPU strålspårning (enkel tråd)"
+
+msgid "Internal Network Speed"
+msgstr "Intern nätverkshastighet"
+
+msgid "SysBench CPU (Single-thread)"
+msgstr "SysBench CPU (enkel tråd)"
+
+msgid "SysBench CPU (Multi-thread)"
+msgstr "SysBench CPU (flera trådar)"
+
+msgid "SysBench CPU (Four threads)"
+msgstr "SysBench CPU (fyra trådar)"
+
+msgid "SysBench Memory (Single-thread)"
+msgstr "SysBench minne (en tråd)"
+
+msgid "SysBench Memory (Two threads)"
+msgstr "SysBench-minne (två trådar)"
+
+msgid "SysBench Memory (Quad threads)"
+msgstr "SysBench-minne (fyra trådar)"
+
+msgid "SysBench Memory (Multi-thread)"
+msgstr "SysBench minne (flera trådar)"
+
+msgid "GPU Drawing"
+msgstr "GPU-ritning"
+
+msgid "GPU OpenGL Drawing"
+msgstr "GPU OpenGL-ritning"
+
+msgid "GPU OpenGL Drawing2"
+msgstr "GPU OpenGL-rendering"
+
+msgid "GPU Vulkan Drawing"
+msgstr "GPU Vulkan-ritning"
+
+msgid "Storage R/W Speed"
+msgstr "Lagring R/W Hastighet"
+
+msgid "Cache/Memory"
+msgstr "Cache/minne"
+
+msgid "Results in events/second. Higher is better."
+msgstr "Resultat i händelser/sekund. Högre är bättre."
+
+msgid "Results in MiB/second. Higher is better."
+msgstr "Resultat i MiB/sekund. Högre är bättre."
+
+msgid "Results in Gbits/s. Higher is better."
+msgstr "Resultat i Gbits/s. Högre är bättre."
+
+msgid "Results in HIMarks. Higher is better."
+msgstr "Resultat i HIMarks. Högre är bättre."
 
 msgid ""
-"Please do not move your mouse\n"
-"or press any keys."
+"Results in HIMarks. Higher is better.\n"
+"Many Desktop Environments only uses software."
 msgstr ""
-"Vänligen flytta inte musen\n"
-"eller tryck på några tangenter."
+"Resultat i HIMarks. Högre är bättre.\n"
+"Många skrivbordsmiljöer använder bara programvara."
 
-msgid "Benchmarks"
-msgstr "Benchmarks"
+msgid "Results in MB/s. Higher is better."
+msgstr "Resultat i MB/s. Högre är bättre."
 
-msgid "Perform tasks and compare with other systems"
-msgstr "Utföra uppgifter och jämföra med andra system"
+msgid "Results in FPS. Higher is better."
+msgstr "Resultat i FPS. Högre är bättre."
 
-msgid "Receive benchmark results"
-msgstr "Ta emot benchmarkresultat"
-
-msgid "Audio Devices"
-msgstr "Ljudenheter"
-
-msgid "Audio Adapter"
-msgstr "Ljudadapter"
+msgid "GPU Benchmarking..."
+msgstr ""
 
 msgid "Summary"
 msgstr "Sammanfattning"
@@ -1217,9 +1196,6 @@ msgstr "Fält"
 msgid "Description"
 msgstr "Beskrivning"
 
-msgid "Value"
-msgstr "Värde"
-
 msgid "Virtual (Xen)"
 msgstr "Virtuell (Xen)"
 
@@ -1259,6 +1235,9 @@ msgstr "Grafikkort"
 
 msgid "Session Display Server"
 msgstr "Server för visning av session"
+
+msgid "Audio Devices"
+msgstr "Ljudenheter"
 
 msgid "Input Devices"
 msgstr "Inmatningsenheter"
@@ -1415,9 +1394,6 @@ msgstr "CPU-sårbarheter"
 
 msgid "Loaded Modules"
 msgstr "Laddade moduler"
-
-msgid "Name"
-msgstr "Namn"
 
 msgid "Date & Time"
 msgstr "Datum och tid"
@@ -1594,6 +1570,9 @@ msgstr "Mesas <i><b>glxinfo</b></i> krävs för OpenGL-information."
 msgid ""
 "Vulkan's <i><b>vulkaninfo</b></i> utility is required for Vulkan information."
 msgstr "Vulkans <i><b>vulkaninfo</b></i> krävs för Vulkan-information."
+
+msgid "Audio Adapter"
+msgstr "Ljudadapter"
 
 msgid "Variable"
 msgstr "Variabel"
@@ -1902,6 +1881,9 @@ msgstr "Version: "
 msgid "MATE Desktop Environment "
 msgstr "Skrivbordsmiljön MATE "
 
+msgid "Not X11"
+msgstr ""
+
 #, c-format
 msgid "Unknown (Window Manager: %s)"
 msgstr "Okänd (fönsterhanterare: %s)"
@@ -1970,8 +1952,116 @@ msgstr "Användarinformation"
 msgid "Default Shell"
 msgstr "Standardskal"
 
+msgid "Graphics Processors"
+msgstr "Grafikprocessorer"
+
+msgid "Monitors"
+msgstr "Skärmar"
+
+msgid "PCI Devices"
+msgstr "PCI-enheter"
+
+msgid "USB Devices"
+msgstr "USB-enheter"
+
+msgid "Firmware"
+msgstr "Fast programvara"
+
+msgid "Battery"
+msgstr "Batteri"
+
+msgid "Sensors"
+msgstr "Sensorer"
+
+msgid "System DMI"
+msgstr "System DMI"
+
+msgid "Memory Devices"
+msgstr "Minnesenheter"
+
+msgid "Device Tree"
+msgstr "Enhetsträd"
+
+msgid "Resources"
+msgstr "Resurser"
+
+msgid "Released"
+msgstr "Släppt"
+
+msgid "Release Date"
+msgstr "Släppdatum"
+
+msgid "Distro and CPU Supported Profiles"
+msgstr "Profiler med stöd för distro och CPU"
+
+msgid "WSL2"
+msgstr "WSL2"
+
+msgid "Sensor"
+msgstr "Sensor"
+
+msgid "Serial Number"
+msgstr "Serienummer"
+
 msgid "Model"
 msgstr "Modell"
+
+msgid "Devices"
+msgstr "Enheter"
+
+msgid "Update CPU database"
+msgstr "Uppdatera databasen för processorer"
+
+msgid "Update PCI ID listing"
+msgstr "Uppdatera PCI ID-listan"
+
+msgid "Update USB ID listing"
+msgstr "Uppdatera USB ID-listan"
+
+msgid "Update EDID vendor codes"
+msgstr "Uppdatera EDID-tillverkarkoder"
+
+msgid "Update IEEE OUI vendor codes"
+msgstr "Uppdatera IEEE OUI-tillverkarkoder"
+
+msgid "Update SD card manufacturer information"
+msgstr "Uppdatera tillverkarinformation för SD-kort"
+
+msgid "Update CPU flags database"
+msgstr "Uppdatera CPU-flaggdatabasen"
+
+msgid "Gathers information about hardware devices"
+msgstr "Samlar in information om hårdvaruenheter"
+
+msgid "A copy of <i><b>pci.ids</b></i> is not available on the system."
+msgstr "En kopia av <i><b>pci.ids</b></i> finns inte tillgänglig i systemet."
+
+msgid "A full <i><b>pci.ids</b></i> is not available on the system."
+msgstr ""
+"En fullständig <i><b>pci.ids</b></i> finns inte tillgänglig på systemet."
+
+msgid ""
+"Ensure hardinfo2 service is enabled+started: sudo systemctl enable hardinfo2 "
+"--now (systemd distro)"
+msgstr ""
+"Se till att tjänsten hardinfo2 är aktiverad+startad: sudo systemctl enable "
+"hardinfo2 --now (systemd-distro)"
+
+msgid ""
+"Add yourself to hardinfo2 group:\n"
+"sudo usermod -a -G hardinfo2 $USER\n"
+"Logout/Reboot for groups to be updated..."
+msgstr ""
+"Lägg till dig själv i hardinfo2-gruppen:\n"
+"sudo usermod -a -G hardinfo2 $USER\n"
+"Samt logga ut/starta om för att grupperna ska uppdateras..."
+
+msgid ""
+"Any NVMe storage devices present are not listed.\n"
+"<b><i>udisks2</i></b> is required for NVMe devices."
+msgstr ""
+"Eventuella NVMe-lagringsenheter som finns visas inte i listan.\n"
+"<b><i>udisks2</i></b> krävs för NVMe-enheter."
 
 msgid "Platform String"
 msgstr "Plattform sträng"
@@ -2394,114 +2484,6 @@ msgid ""
 msgstr ""
 "[Inga batterier]\n"
 "Inga batterier hittades på detta system=\n"
-
-msgid "Graphics Processors"
-msgstr "Grafikprocessorer"
-
-msgid "Monitors"
-msgstr "Skärmar"
-
-msgid "PCI Devices"
-msgstr "PCI-enheter"
-
-msgid "USB Devices"
-msgstr "USB-enheter"
-
-msgid "Firmware"
-msgstr "Fast programvara"
-
-msgid "Battery"
-msgstr "Batteri"
-
-msgid "Sensors"
-msgstr "Sensorer"
-
-msgid "System DMI"
-msgstr "System DMI"
-
-msgid "Memory Devices"
-msgstr "Minnesenheter"
-
-msgid "Device Tree"
-msgstr "Enhetsträd"
-
-msgid "Resources"
-msgstr "Resurser"
-
-msgid "Released"
-msgstr "Släppt"
-
-msgid "Release Date"
-msgstr "Släppdatum"
-
-msgid "Distro and CPU Supported Profiles"
-msgstr "Profiler med stöd för distro och CPU"
-
-msgid "WSL2"
-msgstr "WSL2"
-
-msgid "Sensor"
-msgstr "Sensor"
-
-msgid "Serial Number"
-msgstr "Serienummer"
-
-msgid "Devices"
-msgstr "Enheter"
-
-msgid "Update CPU database"
-msgstr "Uppdatera databasen för processorer"
-
-msgid "Update PCI ID listing"
-msgstr "Uppdatera PCI ID-listan"
-
-msgid "Update USB ID listing"
-msgstr "Uppdatera USB ID-listan"
-
-msgid "Update EDID vendor codes"
-msgstr "Uppdatera EDID-tillverkarkoder"
-
-msgid "Update IEEE OUI vendor codes"
-msgstr "Uppdatera IEEE OUI-tillverkarkoder"
-
-msgid "Update SD card manufacturer information"
-msgstr "Uppdatera tillverkarinformation för SD-kort"
-
-msgid "Update CPU flags database"
-msgstr "Uppdatera CPU-flaggdatabasen"
-
-msgid "Gathers information about hardware devices"
-msgstr "Samlar in information om hårdvaruenheter"
-
-msgid "A copy of <i><b>pci.ids</b></i> is not available on the system."
-msgstr "En kopia av <i><b>pci.ids</b></i> finns inte tillgänglig i systemet."
-
-msgid "A full <i><b>pci.ids</b></i> is not available on the system."
-msgstr ""
-"En fullständig <i><b>pci.ids</b></i> finns inte tillgänglig på systemet."
-
-msgid ""
-"Ensure hardinfo2 service is enabled+started: sudo systemctl enable hardinfo2 "
-"--now (systemd distro)"
-msgstr ""
-"Se till att tjänsten hardinfo2 är aktiverad+startad: sudo systemctl enable "
-"hardinfo2 --now (systemd-distro)"
-
-msgid ""
-"Add yourself to hardinfo2 group:\n"
-"sudo usermod -a -G hardinfo2 $USER\n"
-"Logout/Reboot for groups to be updated..."
-msgstr ""
-"Lägg till dig själv i hardinfo2-gruppen:\n"
-"sudo usermod -a -G hardinfo2 $USER\n"
-"Samt logga ut/starta om för att grupperna ska uppdateras..."
-
-msgid ""
-"Any NVMe storage devices present are not listed.\n"
-"<b><i>udisks2</i></b> is required for NVMe devices."
-msgstr ""
-"Eventuella NVMe-lagringsenheter som finns visas inte i listan.\n"
-"<b><i>udisks2</i></b> krävs för NVMe-enheter."
 
 msgid "Compatible"
 msgstr "Kompatibel"
@@ -4213,8 +4195,8 @@ msgstr "Flytta data efter swapping bytes-instruktion"
 #. !/flag:popcnt
 msgctxt "x86-flag"
 msgid ""
-"Return the Count of Number of Bits Set to 1 instruction (Hamming weight, i."
-"e. bit count)"
+"Return the Count of Number of Bits Set to 1 instruction (Hamming weight, "
+"i.e. bit count)"
 msgstr ""
 "Returnera antalet bitar som är inställda på 1 i instruktionen (Hamming-vikt, "
 "dvs. bitantal)"
@@ -5461,3 +5443,69 @@ msgstr "Broadcastadress"
 
 msgid "RAM"
 msgstr "RAM"
+
+#~ msgid "Generate _Report"
+#~ msgstr "Generera _rapport"
+
+#~ msgid "Synchronize on startup"
+#~ msgstr "Synkronisera vid start"
+
+#~ msgid "_Side Panel"
+#~ msgstr "Sidopanel"
+
+#~ msgid "_Toolbar"
+#~ msgstr "Ver_ktygsfält"
+
+#~ msgid "_Theme"
+#~ msgstr "_Tema"
+
+#~ msgid "Disable Theme"
+#~ msgstr "Inaktivera tema"
+
+#~ msgid "Theme Motherboard"
+#~ msgstr "Tema moderkort"
+
+#~ msgid "Theme Graffiti"
+#~ msgstr "Tema graffiti"
+
+#~ msgid "Theme Anime PC"
+#~ msgstr "Tema animedator"
+
+#~ msgid "Theme Tux Star"
+#~ msgstr "Tema rykande stjärna"
+
+#~ msgid "Theme PixArt"
+#~ msgstr "Tema PixArt"
+
+#~ msgid "Theme Silicon"
+#~ msgstr "Tema kisel"
+
+#~ msgid "_Information"
+#~ msgstr "_Information"
+
+#~ msgid "_View"
+#~ msgstr "_Visa"
+
+#~ msgid "_Help"
+#~ msgstr "_Hjälp"
+
+#~ msgid "Report"
+#~ msgstr "Rapport"
+
+#~ msgid "Update"
+#~ msgstr "Uppdatera"
+
+#~ msgid "_Save"
+#~ msgstr "_Spara"
+
+#~ msgid "Picture copied to clipboard"
+#~ msgstr "Bilden kopierad till urklipp"
+
+#~ msgid "Could not capture picture"
+#~ msgstr "Kunde inte ta ett foto"
+
+#~ msgid "Copy as picture"
+#~ msgstr "Kopiera som bild"
+
+#~ msgid "Stop"
+#~ msgstr "Stoppa"

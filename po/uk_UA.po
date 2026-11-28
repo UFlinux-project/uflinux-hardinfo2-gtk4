@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-09-19 16:15+0200\n"
+"POT-Creation-Date: 2026-11-28 20:40+0000\n"
 "PO-Revision-Date: 2026-03-09 17:50+0200\n"
 "Last-Translator: Sergiy Golovko <cappelikan@gmail.com>\n"
 "Language-Team: \n"
@@ -520,54 +520,33 @@ msgstr ""
 "ВІДПОВІДНОСТІ ДЛЯ КОНКРЕТНОЇ МЕТИ.Додаткову інформацію див. у Загальній "
 "публічній ліцензії GNU.\n"
 "\n"
-"Ви мали отримати копію GNU General Public License разом із цією програмою;"
-"якщо ні, напишіть до Free Software Foundation, Inc., 51 Franklin St, Fifth "
-"Floor, Boston, MA 02110-1301 USA"
+"Ви мали отримати копію GNU General Public License разом із цією "
+"програмою;якщо ні, напишіть до Free Software Foundation, Inc., 51 Franklin "
+"St, Fifth Floor, Boston, MA 02110-1301 USA"
 
-msgid "Generate _Report"
-msgstr "Створити _звіт"
+msgid "_Generate Report"
+msgstr ""
 
-msgid "Synchronize"
-msgstr "Синхронізувати"
+msgid "_Synchronize"
+msgstr "_Синхронізувати"
 
-msgid "Synchronize on startup"
-msgstr "Синхронізувати під час запуску"
+msgid "_Copy to Clipboard"
+msgstr ""
 
 msgid "_Quit"
 msgstr "_Вийти"
 
-msgid "_Side Panel"
-msgstr "_Бічна панель_"
-
-msgid "_Toolbar"
-msgstr "_Панель інструментів"
-
-msgid "_Theme"
-msgstr "_Тема"
-
-msgid "Disable Theme"
-msgstr "Вимкнути тему"
-
-msgid "Theme Motherboard"
-msgstr "Тема материнської плати"
-
-msgid "Theme Graffiti"
-msgstr "Тема Графіті"
-
-msgid "Theme Anime PC"
-msgstr "Тема аніме для ПК"
-
-msgid "Theme Tux Star"
-msgstr "Тема Tux Star"
-
-msgid "Theme PixArt"
-msgstr "Тема PixArt"
-
-msgid "Theme Silicon"
-msgstr "Тема Силікон"
-
 msgid "_Refresh"
 msgstr "_Оновити"
+
+msgid "Show _Side Pane"
+msgstr ""
+
+msgid "_Search"
+msgstr ""
+
+msgid "Synchronize On _Startup"
+msgstr ""
 
 msgid "HardInfo2 _Web Site"
 msgstr "HardInfo2 _веб-сайт"
@@ -584,47 +563,38 @@ msgstr "_Повідомити про помилку"
 msgid "_About HardInfo2"
 msgstr "_Про HardInfo2"
 
-msgid "_Information"
-msgstr "_Інформація"
-
-msgid "_View"
-msgstr "_Перегляд"
-
-msgid "_Help"
-msgstr "_Допомога"
-
 msgid "Refresh"
 msgstr "Оновити"
 
-msgid "Report"
-msgstr "Звіт"
+msgid "Generate Report"
+msgstr "Створити звіт"
 
-msgid "Update"
-msgstr "Оновлення"
+msgid "Synchronize"
+msgstr "Синхронізувати"
+
+msgid "Update available"
+msgstr ""
 
 msgid "Search"
 msgstr "Пошук"
 
+msgid "Main Menu"
+msgstr ""
+
 msgid "Save File"
 msgstr "Зберегти файл"
 
-msgid "_Cancel"
-msgstr "_Скасувати"
-
-msgid "_Save"
-msgstr "_Зберегти"
-
 msgid "Cannot create ReportContext. Programming bug?"
 msgstr "Неможливо створити ReportContext.Помилка програмування?"
-
-msgid "Open the report with your web browser?"
-msgstr "Відкрити звіт у веб-браузері?"
 
 msgid "_No"
 msgstr "_Ні"
 
 msgid "_Open"
 msgstr "_ВІДЧИНЕНО"
+
+msgid "Open the report with your web browser?"
+msgstr "Відкрити звіт у веб-браузері?"
 
 msgid "Generating report..."
 msgstr "Створення звіту..."
@@ -634,9 +604,6 @@ msgstr "Звіт збережено."
 
 msgid "Error while creating the report."
 msgstr "Помилка під час створення звіту."
-
-msgid "Generate Report"
-msgstr "Створити звіт"
 
 msgid ""
 "<big><b>Generate Report</b></big>\n"
@@ -651,6 +618,9 @@ msgstr "Виберіть _Жодного"
 msgid "Select _All"
 msgstr "Виберіть _Усі"
 
+msgid "_Cancel"
+msgstr "_Скасувати"
+
 msgid "_Generate"
 msgstr "_Generate"
 
@@ -663,9 +633,15 @@ msgstr "Пошук недоступний"
 msgid "Benchmark"
 msgstr "Еталон"
 
+msgid "Dismiss"
+msgstr ""
+
 #, c-format
 msgid "%s - System Information and Benchmark"
 msgstr "%s – інформація про систему та тест"
+
+msgid "Starting..."
+msgstr ""
 
 #, c-format
 msgid ""
@@ -685,20 +661,11 @@ msgstr ""
 "\n"
 "Виправте, встановивши вручну"
 
-msgid "Picture copied to clipboard"
-msgstr "Зображення скопійовано до буфера обміну"
-
-msgid "Could not capture picture"
-msgstr "Не вдалося зробити знімок"
-
 msgid "Copy selected row"
 msgstr "Скопіювати вибраний рядок"
 
 msgid "Copy all rows"
 msgstr "Скопіюйте всі рядки"
-
-msgid "Copy as picture"
-msgstr "Скопіювати як зображення"
 
 msgid "Copy all text"
 msgstr "Скопіюйте весь текст"
@@ -721,6 +688,24 @@ msgstr "<b>%s → Підсумок</b>"
 
 msgid "Updating..."
 msgstr "Оновлення..."
+
+msgid "Progress"
+msgstr ""
+
+msgid "Name"
+msgstr "Ім'я"
+
+msgid "Extra1"
+msgstr ""
+
+msgid "Extra2"
+msgstr ""
+
+msgid "Value"
+msgstr "Значення"
+
+msgid "_Close"
+msgstr ""
 
 msgid ""
 "<big><b>Synchronize with Central Database</b></big>\n"
@@ -759,106 +744,54 @@ msgstr "Посібник користувача"
 msgid "Privacy Policy"
 msgstr "Політика конфіденційності"
 
-msgid "_Synchronize"
-msgstr "_Синхронізувати"
-
 #, c-format
 msgid "Synchronizing: %s"
 msgstr "Синхронізація: %s"
 
-msgid "CPU Blowfish (Single-thread)"
-msgstr "ЦП Blowfish (однопотоковий)"
+msgid "This Machine"
+msgstr "Ця машина"
 
-msgid "CPU Blowfish (Multi-thread)"
-msgstr "ЦП Blowfish (багатопотоковий)"
+msgid "Results"
+msgstr "Результати"
 
-msgid "CPU Blowfish (Multi-core)"
-msgstr "ЦП Blowfish (багатоядерний)"
+msgid "GPU"
+msgstr "GPU"
 
-msgid "CPU Zlib"
-msgstr "ЦП Zlib"
+msgid "Storage"
+msgstr "Зберігання"
 
-msgid "CPU CryptoHash"
-msgstr "CPU CryptoHash"
+msgid "CPU Config"
+msgstr "Конфігурація процесора"
 
-msgid "CPU Fibonacci"
-msgstr "ЦП Фібоначчі"
+msgid "CPU"
+msgstr "ЦП"
 
-msgid "CPU N-Queens"
-msgstr "CPU N-Queens"
+#, c-format
+msgid "Benchmarking: <b>%s</b>."
+msgstr "Порівняльний аналіз: <b>%s</b>."
 
-msgid "FPU FFT"
-msgstr "FPU FFT"
-
-msgid "FPU Raytracing (Single-thread)"
-msgstr "FPU трасування променів (однопотоковий)"
-
-msgid "Internal Network Speed"
-msgstr "Внутрішня швидкість мережі"
-
-msgid "SysBench CPU (Single-thread)"
-msgstr "ЦП SysBench (однопотоковий)"
-
-msgid "SysBench CPU (Multi-thread)"
-msgstr "ЦП SysBench (багатопотоковий)"
-
-msgid "SysBench CPU (Four threads)"
-msgstr "ЦП SysBench (чотири потоки)"
-
-msgid "SysBench Memory (Single-thread)"
-msgstr "Пам'ять SysBench (однопотокова)"
-
-msgid "SysBench Memory (Two threads)"
-msgstr "SysBench Memory (два потоки)"
-
-msgid "SysBench Memory (Quad threads)"
-msgstr "SysBench Memory (чотири потоки)"
-
-msgid "SysBench Memory (Multi-thread)"
-msgstr "Пам'ять SysBench (багатопотокова)"
-
-msgid "GPU Drawing"
-msgstr "Графічний процесор"
-
-msgid "GPU OpenGL Drawing"
-msgstr "Графічний процесор OpenGL"
-
-msgid "GPU OpenGL Drawing2"
-msgstr "GPU OpenGL Drawing2"
-
-msgid "GPU Vulkan Drawing"
-msgstr "Графічний процесор Vulkan"
-
-msgid "Storage R/W Speed"
-msgstr "Швидкість R/W зберігання"
-
-msgid "Cache/Memory"
-msgstr "Кеш/пам'ять"
-
-msgid "Results in events/second. Higher is better."
-msgstr "Результати в подіях/сек.Що вище, то краще."
-
-msgid "Results in MiB/second. Higher is better."
-msgstr "Результати в MiB/с.Що вище, то краще."
-
-msgid "Results in Gbits/s. Higher is better."
-msgstr "Результати в Гбіт/с.Що вище, то краще."
-
-msgid "Results in HIMarks. Higher is better."
-msgstr "Результати в HIMarks.Що вище, то краще."
+#, c-format
+msgid "Benchmarking: %s"
+msgstr "Порівняльний аналіз: %s"
 
 msgid ""
-"Results in HIMarks. Higher is better.\n"
-"Many Desktop Environments only uses software."
+"Please do not move your mouse\n"
+"or press any keys."
 msgstr ""
-"Результати в HIMarks.Що вище, то краще.\n"
-"Багато робочих середовищ використовують лише програмне забезпечення."
+"Будь ласка, не рухайте мишею\n"
+"або натисніть будь-яку клавішу."
 
-msgid "Results in MB/s. Higher is better."
-msgstr "Результати в МБ/с.Що вище, то краще."
+msgid "_Stop"
+msgstr ""
 
-msgid "Results in FPS. Higher is better."
-msgstr "Результати в FPS.Що вище, то краще."
+msgid "Benchmarks"
+msgstr "Еталонні показники"
+
+msgid "Perform tasks and compare with other systems"
+msgstr "Виконуйте завдання та порівнюйте з іншими системами"
+
+msgid "Receive benchmark results"
+msgstr "Отримайте результати тестування"
 
 #. !/ Used for an unknown value. Having it in only one place cleans up the .po
 #. * line references
@@ -959,20 +892,11 @@ msgstr "Назва ЦП"
 msgid "CPU Description"
 msgstr "Опис ЦП"
 
-msgid "CPU Config"
-msgstr "Конфігурація процесора"
-
 msgid "Threads Available"
 msgstr "Threads Available"
 
-msgid "GPU"
-msgstr "GPU"
-
 msgid "OpenGL Renderer"
 msgstr "OpenGL Renderer"
-
-msgid "Storage"
-msgstr "Зберігання"
 
 msgid "Memory"
 msgstr "Пам'ять"
@@ -1001,47 +925,102 @@ msgstr "середина"
 msgid "cfg_val"
 msgstr "cfg_val"
 
-msgid "This Machine"
-msgstr "Ця машина"
+msgid "CPU Blowfish (Single-thread)"
+msgstr "ЦП Blowfish (однопотоковий)"
 
-msgid "Results"
-msgstr "Результати"
+msgid "CPU Blowfish (Multi-thread)"
+msgstr "ЦП Blowfish (багатопотоковий)"
 
-msgid "CPU"
-msgstr "ЦП"
+msgid "CPU Blowfish (Multi-core)"
+msgstr "ЦП Blowfish (багатоядерний)"
 
-#, c-format
-msgid "Benchmarking: <b>%s</b>."
-msgstr "Порівняльний аналіз: <b>%s</b>."
+msgid "CPU Zlib"
+msgstr "ЦП Zlib"
 
-#, c-format
-msgid "Benchmarking: %s"
-msgstr "Порівняльний аналіз: %s"
+msgid "CPU CryptoHash"
+msgstr "CPU CryptoHash"
 
-msgid "Stop"
-msgstr "СТІЙ"
+msgid "CPU Fibonacci"
+msgstr "ЦП Фібоначчі"
+
+msgid "CPU N-Queens"
+msgstr "CPU N-Queens"
+
+msgid "FPU FFT"
+msgstr "FPU FFT"
+
+msgid "FPU Raytracing (Single-thread)"
+msgstr "FPU трасування променів (однопотоковий)"
+
+msgid "Internal Network Speed"
+msgstr "Внутрішня швидкість мережі"
+
+msgid "SysBench CPU (Single-thread)"
+msgstr "ЦП SysBench (однопотоковий)"
+
+msgid "SysBench CPU (Multi-thread)"
+msgstr "ЦП SysBench (багатопотоковий)"
+
+msgid "SysBench CPU (Four threads)"
+msgstr "ЦП SysBench (чотири потоки)"
+
+msgid "SysBench Memory (Single-thread)"
+msgstr "Пам'ять SysBench (однопотокова)"
+
+msgid "SysBench Memory (Two threads)"
+msgstr "SysBench Memory (два потоки)"
+
+msgid "SysBench Memory (Quad threads)"
+msgstr "SysBench Memory (чотири потоки)"
+
+msgid "SysBench Memory (Multi-thread)"
+msgstr "Пам'ять SysBench (багатопотокова)"
+
+msgid "GPU Drawing"
+msgstr "Графічний процесор"
+
+msgid "GPU OpenGL Drawing"
+msgstr "Графічний процесор OpenGL"
+
+msgid "GPU OpenGL Drawing2"
+msgstr "GPU OpenGL Drawing2"
+
+msgid "GPU Vulkan Drawing"
+msgstr "Графічний процесор Vulkan"
+
+msgid "Storage R/W Speed"
+msgstr "Швидкість R/W зберігання"
+
+msgid "Cache/Memory"
+msgstr "Кеш/пам'ять"
+
+msgid "Results in events/second. Higher is better."
+msgstr "Результати в подіях/сек.Що вище, то краще."
+
+msgid "Results in MiB/second. Higher is better."
+msgstr "Результати в MiB/с.Що вище, то краще."
+
+msgid "Results in Gbits/s. Higher is better."
+msgstr "Результати в Гбіт/с.Що вище, то краще."
+
+msgid "Results in HIMarks. Higher is better."
+msgstr "Результати в HIMarks.Що вище, то краще."
 
 msgid ""
-"Please do not move your mouse\n"
-"or press any keys."
+"Results in HIMarks. Higher is better.\n"
+"Many Desktop Environments only uses software."
 msgstr ""
-"Будь ласка, не рухайте мишею\n"
-"або натисніть будь-яку клавішу."
+"Результати в HIMarks.Що вище, то краще.\n"
+"Багато робочих середовищ використовують лише програмне забезпечення."
 
-msgid "Benchmarks"
-msgstr "Еталонні показники"
+msgid "Results in MB/s. Higher is better."
+msgstr "Результати в МБ/с.Що вище, то краще."
 
-msgid "Perform tasks and compare with other systems"
-msgstr "Виконуйте завдання та порівнюйте з іншими системами"
+msgid "Results in FPS. Higher is better."
+msgstr "Результати в FPS.Що вище, то краще."
 
-msgid "Receive benchmark results"
-msgstr "Отримайте результати тестування"
-
-msgid "Audio Devices"
-msgstr "Аудіопристрої"
-
-msgid "Audio Adapter"
-msgstr "Аудіоадаптер"
+msgid "GPU Benchmarking..."
+msgstr ""
 
 msgid "Summary"
 msgstr "Резюме"
@@ -1225,9 +1204,6 @@ msgstr "Поле"
 msgid "Description"
 msgstr "Опис"
 
-msgid "Value"
-msgstr "Значення"
-
 msgid "Virtual (Xen)"
 msgstr "Віртуальний (Xen)"
 
@@ -1267,6 +1243,9 @@ msgstr "Адаптер дисплея"
 
 msgid "Session Display Server"
 msgstr "Сервер відображення сеансів"
+
+msgid "Audio Devices"
+msgstr "Аудіопристрої"
 
 msgid "Input Devices"
 msgstr "Пристрої введення"
@@ -1423,9 +1402,6 @@ msgstr "Вразливості ЦП"
 
 msgid "Loaded Modules"
 msgstr "Завантажені модулі"
-
-msgid "Name"
-msgstr "Ім'я"
 
 msgid "Date & Time"
 msgstr "Дата й час"
@@ -1603,6 +1579,9 @@ msgid ""
 "Vulkan's <i><b>vulkaninfo</b></i> utility is required for Vulkan information."
 msgstr ""
 "Утиліта <i><b>vulkaninfo</b></i> Vulkan потрібна для інформації Vulkan."
+
+msgid "Audio Adapter"
+msgstr "Аудіоадаптер"
 
 msgid "Variable"
 msgstr "Змінна"
@@ -1931,6 +1910,9 @@ msgstr "Версія: "
 msgid "MATE Desktop Environment "
 msgstr "Середовище робочого столу MATE "
 
+msgid "Not X11"
+msgstr ""
+
 #, c-format
 msgid "Unknown (Window Manager: %s)"
 msgstr "Невідомо (Диспетчер вікон: %s)"
@@ -1999,8 +1981,115 @@ msgstr "Інформація про користувача"
 msgid "Default Shell"
 msgstr "Оболонка за замовчуванням"
 
+msgid "Graphics Processors"
+msgstr "Графічні процесори"
+
+msgid "Monitors"
+msgstr "Монітори"
+
+msgid "PCI Devices"
+msgstr "Пристрої PCI"
+
+msgid "USB Devices"
+msgstr "USB-пристрої"
+
+msgid "Firmware"
+msgstr "Прошивка"
+
+msgid "Battery"
+msgstr "Акумулятор"
+
+msgid "Sensors"
+msgstr "Датчики"
+
+msgid "System DMI"
+msgstr "Система DMI"
+
+msgid "Memory Devices"
+msgstr "Пристрої пам'яті"
+
+msgid "Device Tree"
+msgstr "Дерево пристроїв"
+
+msgid "Resources"
+msgstr "Ресурси"
+
+msgid "Released"
+msgstr "Випущено"
+
+msgid "Release Date"
+msgstr "Дата випуску"
+
+msgid "Distro and CPU Supported Profiles"
+msgstr "Підтримувані профілі дистрибутива та ЦП"
+
+msgid "WSL2"
+msgstr "WSL2"
+
+msgid "Sensor"
+msgstr "Датчик"
+
+msgid "Serial Number"
+msgstr "Серійний номер"
+
 msgid "Model"
 msgstr "Модель"
+
+msgid "Devices"
+msgstr "Пристрої"
+
+msgid "Update CPU database"
+msgstr "Оновіть базу даних процесорів"
+
+msgid "Update PCI ID listing"
+msgstr "Оновіть список PCI ID"
+
+msgid "Update USB ID listing"
+msgstr "Оновіть список ідентифікаторів USB"
+
+msgid "Update EDID vendor codes"
+msgstr "Оновіть коди постачальників EDID"
+
+msgid "Update IEEE OUI vendor codes"
+msgstr "Оновіть коди постачальників IEEE OUI"
+
+msgid "Update SD card manufacturer information"
+msgstr "Оновіть інформацію про виробника SD-карти"
+
+msgid "Update CPU flags database"
+msgstr "Оновлення бази даних прапорів ЦП"
+
+msgid "Gathers information about hardware devices"
+msgstr "Збирає інформацію про апаратні пристрої"
+
+msgid "A copy of <i><b>pci.ids</b></i> is not available on the system."
+msgstr "Копія <i><b>pci.ids</b></i> недоступна в системі."
+
+msgid "A full <i><b>pci.ids</b></i> is not available on the system."
+msgstr "Повний <i><b>pci.ids</b></i> недоступний у системі."
+
+msgid ""
+"Ensure hardinfo2 service is enabled+started: sudo systemctl enable hardinfo2 "
+"--now (systemd distro)"
+msgstr ""
+"Переконайтеся, що службу hardinfo2 увімкнено+запущено: sudo systemctl enable "
+"hardinfo2 --now (дистрибутив systemd)"
+
+msgid ""
+"Add yourself to hardinfo2 group:\n"
+"sudo usermod -a -G hardinfo2 $USER\n"
+"Logout/Reboot for groups to be updated..."
+msgstr ""
+"Додайте себе до групи hardinfo2:\n"
+"sudo usermod -a -G hardinfo2 $ КОРИСТУВАЧ\n"
+"Вийти/перезавантажити групи для оновлення..."
+
+msgid ""
+"Any NVMe storage devices present are not listed.\n"
+"<b><i>udisks2</i></b> is required for NVMe devices."
+msgstr ""
+"Усі наявні пристрої зберігання NVMe не вказано.\n"
+"<b><i>udisks2</i></b> необхідний для пристроїв NVMe."
 
 msgid "Platform String"
 msgstr "Рядок платформи"
@@ -2422,113 +2511,6 @@ msgid ""
 msgstr ""
 "[Без батарейок]\n"
 "No batteries found on this system=\n"
-
-msgid "Graphics Processors"
-msgstr "Графічні процесори"
-
-msgid "Monitors"
-msgstr "Монітори"
-
-msgid "PCI Devices"
-msgstr "Пристрої PCI"
-
-msgid "USB Devices"
-msgstr "USB-пристрої"
-
-msgid "Firmware"
-msgstr "Прошивка"
-
-msgid "Battery"
-msgstr "Акумулятор"
-
-msgid "Sensors"
-msgstr "Датчики"
-
-msgid "System DMI"
-msgstr "Система DMI"
-
-msgid "Memory Devices"
-msgstr "Пристрої пам'яті"
-
-msgid "Device Tree"
-msgstr "Дерево пристроїв"
-
-msgid "Resources"
-msgstr "Ресурси"
-
-msgid "Released"
-msgstr "Випущено"
-
-msgid "Release Date"
-msgstr "Дата випуску"
-
-msgid "Distro and CPU Supported Profiles"
-msgstr "Підтримувані профілі дистрибутива та ЦП"
-
-msgid "WSL2"
-msgstr "WSL2"
-
-msgid "Sensor"
-msgstr "Датчик"
-
-msgid "Serial Number"
-msgstr "Серійний номер"
-
-msgid "Devices"
-msgstr "Пристрої"
-
-msgid "Update CPU database"
-msgstr "Оновіть базу даних процесорів"
-
-msgid "Update PCI ID listing"
-msgstr "Оновіть список PCI ID"
-
-msgid "Update USB ID listing"
-msgstr "Оновіть список ідентифікаторів USB"
-
-msgid "Update EDID vendor codes"
-msgstr "Оновіть коди постачальників EDID"
-
-msgid "Update IEEE OUI vendor codes"
-msgstr "Оновіть коди постачальників IEEE OUI"
-
-msgid "Update SD card manufacturer information"
-msgstr "Оновіть інформацію про виробника SD-карти"
-
-msgid "Update CPU flags database"
-msgstr "Оновлення бази даних прапорів ЦП"
-
-msgid "Gathers information about hardware devices"
-msgstr "Збирає інформацію про апаратні пристрої"
-
-msgid "A copy of <i><b>pci.ids</b></i> is not available on the system."
-msgstr "Копія <i><b>pci.ids</b></i> недоступна в системі."
-
-msgid "A full <i><b>pci.ids</b></i> is not available on the system."
-msgstr "Повний <i><b>pci.ids</b></i> недоступний у системі."
-
-msgid ""
-"Ensure hardinfo2 service is enabled+started: sudo systemctl enable hardinfo2 "
-"--now (systemd distro)"
-msgstr ""
-"Переконайтеся, що службу hardinfo2 увімкнено+запущено: sudo systemctl enable "
-"hardinfo2 --now (дистрибутив systemd)"
-
-msgid ""
-"Add yourself to hardinfo2 group:\n"
-"sudo usermod -a -G hardinfo2 $USER\n"
-"Logout/Reboot for groups to be updated..."
-msgstr ""
-"Додайте себе до групи hardinfo2:\n"
-"sudo usermod -a -G hardinfo2 $ КОРИСТУВАЧ\n"
-"Вийти/перезавантажити групи для оновлення..."
-
-msgid ""
-"Any NVMe storage devices present are not listed.\n"
-"<b><i>udisks2</i></b> is required for NVMe devices."
-msgstr ""
-"Усі наявні пристрої зберігання NVMe не вказано.\n"
-"<b><i>udisks2</i></b> необхідний для пристроїв NVMe."
 
 msgid "Compatible"
 msgstr "Сумісний"
@@ -4239,8 +4221,8 @@ msgstr "Інструкція «Перемістити дані після зам
 #. !/flag:popcnt
 msgctxt "x86-flag"
 msgid ""
-"Return the Count of Number of Bits Set to 1 instruction (Hamming weight, i."
-"e. bit count)"
+"Return the Count of Number of Bits Set to 1 instruction (Hamming weight, "
+"i.e. bit count)"
 msgstr ""
 "Повернути підрахунок кількості бітів, установлених на 1 інструкцію (вага "
 "Хеммінга, тобто кількість бітів)"
@@ -5508,3 +5490,69 @@ msgstr "Трансляційна адреса"
 
 msgid "RAM"
 msgstr "ОЗУ"
+
+#~ msgid "Generate _Report"
+#~ msgstr "Створити _звіт"
+
+#~ msgid "Synchronize on startup"
+#~ msgstr "Синхронізувати під час запуску"
+
+#~ msgid "_Side Panel"
+#~ msgstr "_Бічна панель_"
+
+#~ msgid "_Toolbar"
+#~ msgstr "_Панель інструментів"
+
+#~ msgid "_Theme"
+#~ msgstr "_Тема"
+
+#~ msgid "Disable Theme"
+#~ msgstr "Вимкнути тему"
+
+#~ msgid "Theme Motherboard"
+#~ msgstr "Тема материнської плати"
+
+#~ msgid "Theme Graffiti"
+#~ msgstr "Тема Графіті"
+
+#~ msgid "Theme Anime PC"
+#~ msgstr "Тема аніме для ПК"
+
+#~ msgid "Theme Tux Star"
+#~ msgstr "Тема Tux Star"
+
+#~ msgid "Theme PixArt"
+#~ msgstr "Тема PixArt"
+
+#~ msgid "Theme Silicon"
+#~ msgstr "Тема Силікон"
+
+#~ msgid "_Information"
+#~ msgstr "_Інформація"
+
+#~ msgid "_View"
+#~ msgstr "_Перегляд"
+
+#~ msgid "_Help"
+#~ msgstr "_Допомога"
+
+#~ msgid "Report"
+#~ msgstr "Звіт"
+
+#~ msgid "Update"
+#~ msgstr "Оновлення"
+
+#~ msgid "_Save"
+#~ msgstr "_Зберегти"
+
+#~ msgid "Picture copied to clipboard"
+#~ msgstr "Зображення скопійовано до буфера обміну"
+
+#~ msgid "Could not capture picture"
+#~ msgstr "Не вдалося зробити знімок"
+
+#~ msgid "Copy as picture"
+#~ msgstr "Скопіювати як зображення"
+
+#~ msgid "Stop"
+#~ msgstr "СТІЙ"

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: hardinfo2\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-09-19 16:15+0200\n"
+"POT-Creation-Date: 2026-11-28 20:40+0000\n"
 "PO-Revision-Date: 2025-11-23 14:19+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <(nothing)>\n"
@@ -525,50 +525,29 @@ msgstr ""
 "თუ ეს არ მოხდა, დაუკავშირდით Free Software Foundation, Inc., 51 Franklin St, "
 "Fifth Floor, Boston, MA 02110-1301 USA"
 
-msgid "Generate _Report"
-msgstr "ანგარიშის გენე_რაცია"
+msgid "_Generate Report"
+msgstr ""
 
-msgid "Synchronize"
-msgstr "სინქრონიზაცია"
+msgid "_Synchronize"
+msgstr "_სინქრონიზაცია"
 
-msgid "Synchronize on startup"
-msgstr "სინქრონიზაცია გაშვებისას"
+msgid "_Copy to Clipboard"
+msgstr ""
 
 msgid "_Quit"
 msgstr "გასვ_ლა"
 
-msgid "_Side Panel"
-msgstr "გვერდითი პანელი"
-
-msgid "_Toolbar"
-msgstr "ხელსაწყოთა _პანელი"
-
-msgid "_Theme"
-msgstr "_თემა"
-
-msgid "Disable Theme"
-msgstr "თემის გამორთვა"
-
-msgid "Theme Motherboard"
-msgstr "მთავარი დაფის თემა"
-
-msgid "Theme Graffiti"
-msgstr "გრაფიტის თემა"
-
-msgid "Theme Anime PC"
-msgstr "ანიმე კომპიუტერის თემა"
-
-msgid "Theme Tux Star"
-msgstr "პინგვინი ვარსკვლავის თემა"
-
-msgid "Theme PixArt"
-msgstr "PixArt-ის თემა"
-
-msgid "Theme Silicon"
-msgstr "სილიციუმის თემა"
-
 msgid "_Refresh"
 msgstr "_განახლება"
+
+msgid "Show _Side Pane"
+msgstr ""
+
+msgid "_Search"
+msgstr ""
+
+msgid "Synchronize On _Startup"
+msgstr ""
 
 msgid "HardInfo2 _Web Site"
 msgstr "HardInfo2-ის _ვებსაიტი"
@@ -585,47 +564,38 @@ msgstr "შეცდომის ანგა_რიში"
 msgid "_About HardInfo2"
 msgstr "HardInfo2-ის შეს_ახებ"
 
-msgid "_Information"
-msgstr "_ინფორმაცია"
-
-msgid "_View"
-msgstr "_ხედი"
-
-msgid "_Help"
-msgstr "_დახმარება"
-
 msgid "Refresh"
 msgstr "განახლება"
 
-msgid "Report"
-msgstr "ანგარიში"
+msgid "Generate Report"
+msgstr "ანგარიშის გენერაცია"
 
-msgid "Update"
-msgstr "ახალი ვერსია"
+msgid "Synchronize"
+msgstr "სინქრონიზაცია"
+
+msgid "Update available"
+msgstr ""
 
 msgid "Search"
 msgstr "ძიება"
 
+msgid "Main Menu"
+msgstr ""
+
 msgid "Save File"
 msgstr "ფაილის შენახვა"
 
-msgid "_Cancel"
-msgstr "გაუ_ქმება"
-
-msgid "_Save"
-msgstr "_შენახვა"
-
 msgid "Cannot create ReportContext. Programming bug?"
 msgstr "ანგარიშის კონტექსტის შექმნა შეუძლებელია. შეცდომა პროგრამირებისას?"
-
-msgid "Open the report with your web browser?"
-msgstr "გავხსნა ანგარიში თქვენი ბრაუზერით?"
 
 msgid "_No"
 msgstr "_არა"
 
 msgid "_Open"
 msgstr "_გახსნა"
+
+msgid "Open the report with your web browser?"
+msgstr "გავხსნა ანგარიში თქვენი ბრაუზერით?"
 
 msgid "Generating report..."
 msgstr "ანგარიშის გენერაცია..."
@@ -635,9 +605,6 @@ msgstr "ანგარიში შენახულია."
 
 msgid "Error while creating the report."
 msgstr "შეცდომა ანგარიშის შექმნისას."
-
-msgid "Generate Report"
-msgstr "ანგარიშის გენერაცია"
 
 msgid ""
 "<big><b>Generate Report</b></big>\n"
@@ -651,6 +618,9 @@ msgstr "მონიშვნის _მოხსნა"
 
 msgid "Select _All"
 msgstr "ყველაფრის მონიშვნა"
+
+msgid "_Cancel"
+msgstr "გაუ_ქმება"
 
 msgid "_Generate"
 msgstr "_გენერაცია"
@@ -666,9 +636,15 @@ msgstr "ძიება არ არის ხელმისაწვდომ
 msgid "Benchmark"
 msgstr "ტესტირება"
 
+msgid "Dismiss"
+msgstr ""
+
 #, c-format
 msgid "%s - System Information and Benchmark"
 msgstr "%s - სისტემის ინფორმაცია და ტესტირება"
+
+msgid "Starting..."
+msgstr ""
 
 #, c-format
 msgid ""
@@ -688,20 +664,11 @@ msgstr ""
 "\n"
 "გთხოვთ, შეასწორეთ, ხელით დააინსტალიროთ"
 
-msgid "Picture copied to clipboard"
-msgstr "სურათი კოპირებულია და ჩასმულია ბუფერში"
-
-msgid "Could not capture picture"
-msgstr "სურათის გადაღება ვერ მოხერხდა"
-
 msgid "Copy selected row"
 msgstr "შერჩეული რიგის კოპირება"
 
 msgid "Copy all rows"
 msgstr "ყველა რიგის კოპირება"
-
-msgid "Copy as picture"
-msgstr "კოპირება როგორც სურათი"
 
 msgid "Copy all text"
 msgstr "ყველა ტექსტის კოპირება"
@@ -724,6 +691,24 @@ msgstr "<b>%s → შეჯამება</b>"
 
 msgid "Updating..."
 msgstr "განახლება..."
+
+msgid "Progress"
+msgstr ""
+
+msgid "Name"
+msgstr "სახელი"
+
+msgid "Extra1"
+msgstr ""
+
+msgid "Extra2"
+msgstr ""
+
+msgid "Value"
+msgstr "მნიშვნელობა"
+
+msgid "_Close"
+msgstr ""
 
 msgid ""
 "<big><b>Synchronize with Central Database</b></big>\n"
@@ -762,106 +747,52 @@ msgstr "მომხმარებლის სახელმძღვან�
 msgid "Privacy Policy"
 msgstr "კონფიდენციალობის პოლიტიკა"
 
-msgid "_Synchronize"
-msgstr "_სინქრონიზაცია"
-
 #, c-format
 msgid "Synchronizing: %s"
 msgstr "სინქრონიზაცია: %s"
 
-msgid "CPU Blowfish (Single-thread)"
-msgstr "CPU Blowfish (ერთი ნაკადით)"
+msgid "This Machine"
+msgstr "ეს მანქანა"
 
-msgid "CPU Blowfish (Multi-thread)"
-msgstr "CPU Blowfish (მრავალნაკადიანი)"
+msgid "Results"
+msgstr "შედეგები"
 
-msgid "CPU Blowfish (Multi-core)"
-msgstr "CPU Blowfish (მრავალბირთვიანი)"
+msgid "GPU"
+msgstr "GPU"
 
-msgid "CPU Zlib"
-msgstr "CPU Zlib"
+msgid "Storage"
+msgstr "საცავი"
 
-msgid "CPU CryptoHash"
-msgstr "CPU CryptoHash"
+msgid "CPU Config"
+msgstr "პროცესორის კონფიგურაცია"
 
-msgid "CPU Fibonacci"
-msgstr "CPU ფიბონაჩი"
+msgid "CPU"
+msgstr "პროცესორი"
 
-msgid "CPU N-Queens"
-msgstr "CPU N-Queens"
+#, c-format
+msgid "Benchmarking: <b>%s</b>."
+msgstr "წარმადობის შემოწმება: <b>%s</b>."
 
-msgid "FPU FFT"
-msgstr "FPU FFT"
-
-msgid "FPU Raytracing (Single-thread)"
-msgstr "FPU Raytracing (ერთნაკადიანი)"
-
-msgid "Internal Network Speed"
-msgstr "შიდა ქსელის სიჩქარე"
-
-msgid "SysBench CPU (Single-thread)"
-msgstr "SysBench CPU (ერთნაკადიანი)"
-
-msgid "SysBench CPU (Multi-thread)"
-msgstr "SysBench CPU (მრავალნაკადიანი)"
-
-msgid "SysBench CPU (Four threads)"
-msgstr "SysBench CPU (ოთხი ნაკადი)"
-
-msgid "SysBench Memory (Single-thread)"
-msgstr "SysBench მეხსიერება (ერთი ნაკადით)"
-
-msgid "SysBench Memory (Two threads)"
-msgstr "SysBench მეხსიერება (ორი ნაკადით)"
-
-msgid "SysBench Memory (Quad threads)"
-msgstr "SysBench მეხსიერება (ოთხი ნაკადით)"
-
-msgid "SysBench Memory (Multi-thread)"
-msgstr "SysBench მეხსიერება (ბევრი ნაკადით)"
-
-msgid "GPU Drawing"
-msgstr "GPU-ით ხატვა"
-
-msgid "GPU OpenGL Drawing"
-msgstr "GPU OpenGL-ით ხატვა"
-
-msgid "GPU OpenGL Drawing2"
-msgstr "GPU OpenGL-ის გამოყენებით გრაფიკის რენდერინგი"
-
-msgid "GPU Vulkan Drawing"
-msgstr "GPU Vulkan-ით ხატვა"
-
-msgid "Storage R/W Speed"
-msgstr "საცავის ჩაწერა/წაკითხვის სიჩქარე"
-
-msgid "Cache/Memory"
-msgstr "კეში/მეხსიერება"
-
-msgid "Results in events/second. Higher is better."
-msgstr "შედეგის ერთეულია მოვლენა/წმ. რაც მეტი, მით უკეთესი."
-
-msgid "Results in MiB/second. Higher is better."
-msgstr "შედეგის ერთეულია მიბ/წმ. რაც მეტი, მით უკეთესი."
-
-msgid "Results in Gbits/s. Higher is better."
-msgstr "შედეგის ერთეულია გბიტ/წმ. რაც მეტი, მით უკეთესი."
-
-msgid "Results in HIMarks. Higher is better."
-msgstr "შედეგის ერთეულია HiMark. რაც მეტი, მით უკეთესი."
+#, c-format
+msgid "Benchmarking: %s"
+msgstr "წარმადობის შემოწმება: %s"
 
 msgid ""
-"Results in HIMarks. Higher is better.\n"
-"Many Desktop Environments only uses software."
+"Please do not move your mouse\n"
+"or press any keys."
+msgstr "გთხოვთ, არ გადაადგილოთ თქვენი თაგვი და არ დააწკაპუნოთ არც ერთ ღილაზე."
+
+msgid "_Stop"
 msgstr ""
-"შედეგის ერთეულია HiMark. რაც მეტი, მით უკეთესი.\n"
-"ბევრი სამუშაო მაგიდის გარემო მხოლოდ პროგრამას იყენებს."
 
-msgid "Results in MB/s. Higher is better."
-msgstr "შედეგის ერთეულია მბ/წმ. რაც მეტი, მით უკეთესი."
+msgid "Benchmarks"
+msgstr "წარმადობის შემოწმებები"
 
-msgid "Results in FPS. Higher is better."
-msgstr "შედეგის ერთეულია კადრი/წმ. რაც მეტი, მით უკეთესი."
+msgid "Perform tasks and compare with other systems"
+msgstr "შეასრულეთ ამოცანები და შეადარეთ სხვა სისტემებს"
+
+msgid "Receive benchmark results"
+msgstr "წარმადობის ტესტის შედეგების მიღება"
 
 #. !/ Used for an unknown value. Having it in only one place cleans up the .po
 #. * line references
@@ -958,20 +889,11 @@ msgstr "პროცესორის სახელი"
 msgid "CPU Description"
 msgstr "პროცესორის აღწერა"
 
-msgid "CPU Config"
-msgstr "პროცესორის კონფიგურაცია"
-
 msgid "Threads Available"
 msgstr "ხელმისაწვდომი ძაფები"
 
-msgid "GPU"
-msgstr "GPU"
-
 msgid "OpenGL Renderer"
 msgstr "OpenGL რენდერი"
-
-msgid "Storage"
-msgstr "საცავი"
 
 msgid "Memory"
 msgstr "მეხსიერება"
@@ -1000,45 +922,102 @@ msgstr "შუა"
 msgid "cfg_val"
 msgstr "cfg_val"
 
-msgid "This Machine"
-msgstr "ეს მანქანა"
+msgid "CPU Blowfish (Single-thread)"
+msgstr "CPU Blowfish (ერთი ნაკადით)"
 
-msgid "Results"
-msgstr "შედეგები"
+msgid "CPU Blowfish (Multi-thread)"
+msgstr "CPU Blowfish (მრავალნაკადიანი)"
 
-msgid "CPU"
-msgstr "პროცესორი"
+msgid "CPU Blowfish (Multi-core)"
+msgstr "CPU Blowfish (მრავალბირთვიანი)"
 
-#, c-format
-msgid "Benchmarking: <b>%s</b>."
-msgstr "წარმადობის შემოწმება: <b>%s</b>."
+msgid "CPU Zlib"
+msgstr "CPU Zlib"
 
-#, c-format
-msgid "Benchmarking: %s"
-msgstr "წარმადობის შემოწმება: %s"
+msgid "CPU CryptoHash"
+msgstr "CPU CryptoHash"
 
-msgid "Stop"
-msgstr "გაჩერება"
+msgid "CPU Fibonacci"
+msgstr "CPU ფიბონაჩი"
+
+msgid "CPU N-Queens"
+msgstr "CPU N-Queens"
+
+msgid "FPU FFT"
+msgstr "FPU FFT"
+
+msgid "FPU Raytracing (Single-thread)"
+msgstr "FPU Raytracing (ერთნაკადიანი)"
+
+msgid "Internal Network Speed"
+msgstr "შიდა ქსელის სიჩქარე"
+
+msgid "SysBench CPU (Single-thread)"
+msgstr "SysBench CPU (ერთნაკადიანი)"
+
+msgid "SysBench CPU (Multi-thread)"
+msgstr "SysBench CPU (მრავალნაკადიანი)"
+
+msgid "SysBench CPU (Four threads)"
+msgstr "SysBench CPU (ოთხი ნაკადი)"
+
+msgid "SysBench Memory (Single-thread)"
+msgstr "SysBench მეხსიერება (ერთი ნაკადით)"
+
+msgid "SysBench Memory (Two threads)"
+msgstr "SysBench მეხსიერება (ორი ნაკადით)"
+
+msgid "SysBench Memory (Quad threads)"
+msgstr "SysBench მეხსიერება (ოთხი ნაკადით)"
+
+msgid "SysBench Memory (Multi-thread)"
+msgstr "SysBench მეხსიერება (ბევრი ნაკადით)"
+
+msgid "GPU Drawing"
+msgstr "GPU-ით ხატვა"
+
+msgid "GPU OpenGL Drawing"
+msgstr "GPU OpenGL-ით ხატვა"
+
+msgid "GPU OpenGL Drawing2"
+msgstr "GPU OpenGL-ის გამოყენებით გრაფიკის რენდერინგი"
+
+msgid "GPU Vulkan Drawing"
+msgstr "GPU Vulkan-ით ხატვა"
+
+msgid "Storage R/W Speed"
+msgstr "საცავის ჩაწერა/წაკითხვის სიჩქარე"
+
+msgid "Cache/Memory"
+msgstr "კეში/მეხსიერება"
+
+msgid "Results in events/second. Higher is better."
+msgstr "შედეგის ერთეულია მოვლენა/წმ. რაც მეტი, მით უკეთესი."
+
+msgid "Results in MiB/second. Higher is better."
+msgstr "შედეგის ერთეულია მიბ/წმ. რაც მეტი, მით უკეთესი."
+
+msgid "Results in Gbits/s. Higher is better."
+msgstr "შედეგის ერთეულია გბიტ/წმ. რაც მეტი, მით უკეთესი."
+
+msgid "Results in HIMarks. Higher is better."
+msgstr "შედეგის ერთეულია HiMark. რაც მეტი, მით უკეთესი."
 
 msgid ""
-"Please do not move your mouse\n"
-"or press any keys."
-msgstr "გთხოვთ, არ გადაადგილოთ თქვენი თაგვი და არ დააწკაპუნოთ არც ერთ ღილაზე."
+"Results in HIMarks. Higher is better.\n"
+"Many Desktop Environments only uses software."
+msgstr ""
+"შედეგის ერთეულია HiMark. რაც მეტი, მით უკეთესი.\n"
+"ბევრი სამუშაო მაგიდის გარემო მხოლოდ პროგრამას იყენებს."
 
-msgid "Benchmarks"
-msgstr "წარმადობის შემოწმებები"
+msgid "Results in MB/s. Higher is better."
+msgstr "შედეგის ერთეულია მბ/წმ. რაც მეტი, მით უკეთესი."
 
-msgid "Perform tasks and compare with other systems"
-msgstr "შეასრულეთ ამოცანები და შეადარეთ სხვა სისტემებს"
+msgid "Results in FPS. Higher is better."
+msgstr "შედეგის ერთეულია კადრი/წმ. რაც მეტი, მით უკეთესი."
 
-msgid "Receive benchmark results"
-msgstr "წარმადობის ტესტის შედეგების მიღება"
-
-msgid "Audio Devices"
-msgstr "აუდიიმოწყობილობები"
-
-msgid "Audio Adapter"
-msgstr "აუდიობარათი"
+msgid "GPU Benchmarking..."
+msgstr ""
 
 msgid "Summary"
 msgstr "შეჯამება"
@@ -1222,9 +1201,6 @@ msgstr "ველი"
 msgid "Description"
 msgstr "აღწერა"
 
-msgid "Value"
-msgstr "მნიშვნელობა"
-
 msgid "Virtual (Xen)"
 msgstr "ვირტუალური (Xen)"
 
@@ -1264,6 +1240,9 @@ msgstr "ვიდეობარათი"
 
 msgid "Session Display Server"
 msgstr "სესიის ჩვენების სერვერი"
+
+msgid "Audio Devices"
+msgstr "აუდიიმოწყობილობები"
 
 msgid "Input Devices"
 msgstr "შეტანის მოწყობილობები"
@@ -1420,9 +1399,6 @@ msgstr "პროცესორის მოწყვლადობები"
 
 msgid "Loaded Modules"
 msgstr "დატვირთული მოდულები"
-
-msgid "Name"
-msgstr "სახელი"
 
 msgid "Date & Time"
 msgstr "დრო და თარიღი"
@@ -1603,6 +1579,9 @@ msgid ""
 msgstr ""
 "Vulkan-ის შესახებ ინფორმაციის მისაღებად საჭიროა Vulkan-ის <i><b>vulkaninfo</"
 "b></i> პროგრამა."
+
+msgid "Audio Adapter"
+msgstr "აუდიობარათი"
 
 msgid "Variable"
 msgstr "მერყევი"
@@ -1953,6 +1932,9 @@ msgstr "ვერსია: "
 msgid "MATE Desktop Environment "
 msgstr "სამუშაო გარემო MATE "
 
+msgid "Not X11"
+msgstr ""
+
 #, c-format
 msgid "Unknown (Window Manager: %s)"
 msgstr "უცნობი (ფანჯრების მმართველი: %s)"
@@ -2021,8 +2003,115 @@ msgstr "მომხმარებლის ინფორმაცია"
 msgid "Default Shell"
 msgstr "ნაგულისხმევი გარსი"
 
+msgid "Graphics Processors"
+msgstr "გრაფიკული პროცესორები"
+
+msgid "Monitors"
+msgstr "ეკრანები"
+
+msgid "PCI Devices"
+msgstr "PCI მოწყობილობები"
+
+msgid "USB Devices"
+msgstr "USB მოწყობილობები"
+
+msgid "Firmware"
+msgstr "მიკროკოდი"
+
+msgid "Battery"
+msgstr "ელემენტი"
+
+msgid "Sensors"
+msgstr "სენსორები"
+
+msgid "System DMI"
+msgstr "სისტემური DMI"
+
+msgid "Memory Devices"
+msgstr "მეხსიერების მოწყობილობები"
+
+msgid "Device Tree"
+msgstr "მოწყობილობების ხე"
+
+msgid "Resources"
+msgstr "რესურსები"
+
+msgid "Released"
+msgstr "გამოვიდა"
+
+msgid "Release Date"
+msgstr "გამოშვების თარიღი"
+
+msgid "Distro and CPU Supported Profiles"
+msgstr "დისტრიბუციისა და CPU-ს მხარდაჭერილი პროფილები"
+
+msgid "WSL2"
+msgstr "WSL2"
+
+msgid "Sensor"
+msgstr "სენსორი"
+
+msgid "Serial Number"
+msgstr "სერიული ნომერი"
+
 msgid "Model"
 msgstr "მოდელი"
+
+msgid "Devices"
+msgstr "მოწყობილობები"
+
+msgid "Update CPU database"
+msgstr "ცენტრალური პროცესორის მონაცემთა ბაზის განახლება"
+
+msgid "Update PCI ID listing"
+msgstr "PCI ID ჩამონათვლის განახლება"
+
+msgid "Update USB ID listing"
+msgstr "USB ID ჩამონათვლის განახლება"
+
+msgid "Update EDID vendor codes"
+msgstr "EDID მომწოდებლის კოდების განახლება"
+
+msgid "Update IEEE OUI vendor codes"
+msgstr "IEEE OUI მომწოდებლის კოდების განახლება"
+
+msgid "Update SD card manufacturer information"
+msgstr "SD ბარათის მწარმოებლის ინფორმაციის განახლება"
+
+msgid "Update CPU flags database"
+msgstr "CPU-ის ალმების მონაცემთა ბაზის განახლება"
+
+msgid "Gathers information about hardware devices"
+msgstr "აგროვებს ინფორმაციას აპარატურული მოწყობილობების შესახებ"
+
+msgid "A copy of <i><b>pci.ids</b></i> is not available on the system."
+msgstr "<i><b>pci.ids</b></i>-ის ასლი არ არის ხელმისაწვდომი სისტემაში."
+
+msgid "A full <i><b>pci.ids</b></i> is not available on the system."
+msgstr "სრულყოფილი <i><b>pci.ids</b></i> სისტემაში არ არის ხელმისაწვდომი."
+
+msgid ""
+"Ensure hardinfo2 service is enabled+started: sudo systemctl enable hardinfo2 "
+"--now (systemd distro)"
+msgstr ""
+"დარწმუნდით, რომ hardinfo2 სერვისი ჩართულია და აქტიურია: sudo systemctl "
+"enable hardinfo2 --now (systemd-ზე დაფუძნებული დისტრიბუცია)"
+
+msgid ""
+"Add yourself to hardinfo2 group:\n"
+"sudo usermod -a -G hardinfo2 $USER\n"
+"Logout/Reboot for groups to be updated..."
+msgstr ""
+"დამატეთ თქვენი მომხმარებელი hardinfo2 ჯგუფში:\n"
+"sudo usermod -a -G hardinfo2 $USER\n"
+"გამოდით ან გადატვირთეთ სისტემა, რათა ჯგუფები განახლდეს..."
+
+msgid ""
+"Any NVMe storage devices present are not listed.\n"
+"<b><i>udisks2</i></b> is required for NVMe devices."
+msgstr ""
+"თუ NVMe ტიპის საცავი მოწყობილობა არსებობს, ის არ ჩანს სიაში. NVMe "
+"მოწყობილობებისთვის საჭიროა <b><i>udisks2</i></b>."
 
 msgid "Platform String"
 msgstr "პლატფორმის სტრიქონი"
@@ -2449,113 +2538,6 @@ msgid ""
 msgstr ""
 "[ელემენტები არ არის]\n"
 "ამ სისტემაში ელემენტები არ აღმოჩნდა\n"
-
-msgid "Graphics Processors"
-msgstr "გრაფიკული პროცესორები"
-
-msgid "Monitors"
-msgstr "ეკრანები"
-
-msgid "PCI Devices"
-msgstr "PCI მოწყობილობები"
-
-msgid "USB Devices"
-msgstr "USB მოწყობილობები"
-
-msgid "Firmware"
-msgstr "მიკროკოდი"
-
-msgid "Battery"
-msgstr "ელემენტი"
-
-msgid "Sensors"
-msgstr "სენსორები"
-
-msgid "System DMI"
-msgstr "სისტემური DMI"
-
-msgid "Memory Devices"
-msgstr "მეხსიერების მოწყობილობები"
-
-msgid "Device Tree"
-msgstr "მოწყობილობების ხე"
-
-msgid "Resources"
-msgstr "რესურსები"
-
-msgid "Released"
-msgstr "გამოვიდა"
-
-msgid "Release Date"
-msgstr "გამოშვების თარიღი"
-
-msgid "Distro and CPU Supported Profiles"
-msgstr "დისტრიბუციისა და CPU-ს მხარდაჭერილი პროფილები"
-
-msgid "WSL2"
-msgstr "WSL2"
-
-msgid "Sensor"
-msgstr "სენსორი"
-
-msgid "Serial Number"
-msgstr "სერიული ნომერი"
-
-msgid "Devices"
-msgstr "მოწყობილობები"
-
-msgid "Update CPU database"
-msgstr "ცენტრალური პროცესორის მონაცემთა ბაზის განახლება"
-
-msgid "Update PCI ID listing"
-msgstr "PCI ID ჩამონათვლის განახლება"
-
-msgid "Update USB ID listing"
-msgstr "USB ID ჩამონათვლის განახლება"
-
-msgid "Update EDID vendor codes"
-msgstr "EDID მომწოდებლის კოდების განახლება"
-
-msgid "Update IEEE OUI vendor codes"
-msgstr "IEEE OUI მომწოდებლის კოდების განახლება"
-
-msgid "Update SD card manufacturer information"
-msgstr "SD ბარათის მწარმოებლის ინფორმაციის განახლება"
-
-msgid "Update CPU flags database"
-msgstr "CPU-ის ალმების მონაცემთა ბაზის განახლება"
-
-msgid "Gathers information about hardware devices"
-msgstr "აგროვებს ინფორმაციას აპარატურული მოწყობილობების შესახებ"
-
-msgid "A copy of <i><b>pci.ids</b></i> is not available on the system."
-msgstr "<i><b>pci.ids</b></i>-ის ასლი არ არის ხელმისაწვდომი სისტემაში."
-
-msgid "A full <i><b>pci.ids</b></i> is not available on the system."
-msgstr "სრულყოფილი <i><b>pci.ids</b></i> სისტემაში არ არის ხელმისაწვდომი."
-
-msgid ""
-"Ensure hardinfo2 service is enabled+started: sudo systemctl enable hardinfo2 "
-"--now (systemd distro)"
-msgstr ""
-"დარწმუნდით, რომ hardinfo2 სერვისი ჩართულია და აქტიურია: sudo systemctl "
-"enable hardinfo2 --now (systemd-ზე დაფუძნებული დისტრიბუცია)"
-
-msgid ""
-"Add yourself to hardinfo2 group:\n"
-"sudo usermod -a -G hardinfo2 $USER\n"
-"Logout/Reboot for groups to be updated..."
-msgstr ""
-"დამატეთ თქვენი მომხმარებელი hardinfo2 ჯგუფში:\n"
-"sudo usermod -a -G hardinfo2 $USER\n"
-"გამოდით ან გადატვირთეთ სისტემა, რათა ჯგუფები განახლდეს..."
-
-msgid ""
-"Any NVMe storage devices present are not listed.\n"
-"<b><i>udisks2</i></b> is required for NVMe devices."
-msgstr ""
-"თუ NVMe ტიპის საცავი მოწყობილობა არსებობს, ის არ ჩანს სიაში. NVMe "
-"მოწყობილობებისთვის საჭიროა <b><i>udisks2</i></b>."
 
 msgid "Compatible"
 msgstr "თავსებადია"
@@ -4278,8 +4260,8 @@ msgstr "ბაიტების გადაადგილების შე�
 #. !/flag:popcnt
 msgctxt "x86-flag"
 msgid ""
-"Return the Count of Number of Bits Set to 1 instruction (Hamming weight, i."
-"e. bit count)"
+"Return the Count of Number of Bits Set to 1 instruction (Hamming weight, "
+"i.e. bit count)"
 msgstr ""
 "დააბრუნეთ 1-ზე დაყენებული ბიტების რაოდენობის მნიშვნელობა (ჰამინგის წონა, ანუ "
 "ბიტების რაოდენობა)"
@@ -5552,3 +5534,69 @@ msgstr "ტრანსლირების მისამართი"
 
 msgid "RAM"
 msgstr "RAM"
+
+#~ msgid "Generate _Report"
+#~ msgstr "ანგარიშის გენე_რაცია"
+
+#~ msgid "Synchronize on startup"
+#~ msgstr "სინქრონიზაცია გაშვებისას"
+
+#~ msgid "_Side Panel"
+#~ msgstr "გვერდითი პანელი"
+
+#~ msgid "_Toolbar"
+#~ msgstr "ხელსაწყოთა _პანელი"
+
+#~ msgid "_Theme"
+#~ msgstr "_თემა"
+
+#~ msgid "Disable Theme"
+#~ msgstr "თემის გამორთვა"
+
+#~ msgid "Theme Motherboard"
+#~ msgstr "მთავარი დაფის თემა"
+
+#~ msgid "Theme Graffiti"
+#~ msgstr "გრაფიტის თემა"
+
+#~ msgid "Theme Anime PC"
+#~ msgstr "ანიმე კომპიუტერის თემა"
+
+#~ msgid "Theme Tux Star"
+#~ msgstr "პინგვინი ვარსკვლავის თემა"
+
+#~ msgid "Theme PixArt"
+#~ msgstr "PixArt-ის თემა"
+
+#~ msgid "Theme Silicon"
+#~ msgstr "სილიციუმის თემა"
+
+#~ msgid "_Information"
+#~ msgstr "_ინფორმაცია"
+
+#~ msgid "_View"
+#~ msgstr "_ხედი"
+
+#~ msgid "_Help"
+#~ msgstr "_დახმარება"
+
+#~ msgid "Report"
+#~ msgstr "ანგარიში"
+
+#~ msgid "Update"
+#~ msgstr "ახალი ვერსია"
+
+#~ msgid "_Save"
+#~ msgstr "_შენახვა"
+
+#~ msgid "Picture copied to clipboard"
+#~ msgstr "სურათი კოპირებულია და ჩასმულია ბუფერში"
+
+#~ msgid "Could not capture picture"
+#~ msgstr "სურათის გადაღება ვერ მოხერხდა"
+
+#~ msgid "Copy as picture"
+#~ msgstr "კოპირება როგორც სურათი"
+
+#~ msgid "Stop"
+#~ msgstr "გაჩერება"

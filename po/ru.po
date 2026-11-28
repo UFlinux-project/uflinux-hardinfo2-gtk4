@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: hardinfo2\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-09-19 16:15+0200\n"
+"POT-Creation-Date: 2026-11-28 20:40+0000\n"
 "PO-Revision-Date: 2022-03-05 23:00+0300\n"
 "Last-Translator: Sergey Rodin <rodin.s@rambler.ru>, ViktorOn, tutralex\n"
 "Language-Team: \n"
@@ -528,50 +528,29 @@ msgstr ""
 "нет, напишите в FSF, Inc., 51 Franklin St, Fifth Floor, Boston, MA "
 "02110-1301 USA"
 
-msgid "Generate _Report"
-msgstr "Создать отчет"
+msgid "_Generate Report"
+msgstr ""
 
-msgid "Synchronize"
-msgstr "Синхронизировать"
+msgid "_Synchronize"
+msgstr "_Синхронизировать"
 
-msgid "Synchronize on startup"
-msgstr "Синхронизировать при запуске"
+msgid "_Copy to Clipboard"
+msgstr ""
 
 msgid "_Quit"
 msgstr "Выход"
 
-msgid "_Side Panel"
-msgstr "Боковая панель"
-
-msgid "_Toolbar"
-msgstr "Панель инструментов"
-
-msgid "_Theme"
-msgstr "Тема"
-
-msgid "Disable Theme"
-msgstr "Отключена"
-
-msgid "Theme Motherboard"
-msgstr "Motherboard"
-
-msgid "Theme Graffiti"
-msgstr "Graffiti"
-
-msgid "Theme Anime PC"
-msgstr "Anime PC"
-
-msgid "Theme Tux Star"
-msgstr "Tux Star"
-
-msgid "Theme PixArt"
-msgstr "PixArt"
-
-msgid "Theme Silicon"
-msgstr "Silicon"
-
 msgid "_Refresh"
 msgstr "Обновить"
+
+msgid "Show _Side Pane"
+msgstr ""
+
+msgid "_Search"
+msgstr ""
+
+msgid "Synchronize On _Startup"
+msgstr ""
 
 msgid "HardInfo2 _Web Site"
 msgstr "Домашняя страница"
@@ -588,47 +567,38 @@ msgstr "Сообщить об ошибке"
 msgid "_About HardInfo2"
 msgstr "О приложении"
 
-msgid "_Information"
-msgstr "_Информация"
-
-msgid "_View"
-msgstr "_Вид"
-
-msgid "_Help"
-msgstr "_Справка"
-
 msgid "Refresh"
 msgstr "Обновление"
 
-msgid "Report"
-msgstr "Отчёт"
+msgid "Generate Report"
+msgstr "Создать отчет"
 
-msgid "Update"
-msgstr "Обновить"
+msgid "Synchronize"
+msgstr "Синхронизировать"
+
+msgid "Update available"
+msgstr ""
 
 msgid "Search"
 msgstr "Поиск"
 
+msgid "Main Menu"
+msgstr ""
+
 msgid "Save File"
 msgstr "Сохранить файл"
 
-msgid "_Cancel"
-msgstr "_Отмена"
-
-msgid "_Save"
-msgstr "_Сохранить"
-
 msgid "Cannot create ReportContext. Programming bug?"
 msgstr "Не могу создать отчет. Программная ошибка?"
-
-msgid "Open the report with your web browser?"
-msgstr "Открыть отчет в веб-браузере?"
 
 msgid "_No"
 msgstr "_Нет"
 
 msgid "_Open"
 msgstr "_Открыть"
+
+msgid "Open the report with your web browser?"
+msgstr "Открыть отчет в веб-браузере?"
 
 msgid "Generating report..."
 msgstr "Создается отчет..."
@@ -638,9 +608,6 @@ msgstr "Отчет сохранен."
 
 msgid "Error while creating the report."
 msgstr "Ошибка во время создания отчета."
-
-msgid "Generate Report"
-msgstr "Создать отчет"
 
 msgid ""
 "<big><b>Generate Report</b></big>\n"
@@ -655,6 +622,9 @@ msgstr "Выбор: нет"
 msgid "Select _All"
 msgstr "Выбор: все"
 
+msgid "_Cancel"
+msgstr "_Отмена"
+
 msgid "_Generate"
 msgstr "_Сгенерировать"
 
@@ -667,9 +637,15 @@ msgstr "Поиск недоступен"
 msgid "Benchmark"
 msgstr "Тест"
 
+msgid "Dismiss"
+msgstr ""
+
 #, c-format
 msgid "%s - System Information and Benchmark"
 msgstr "%s — Системная информация и тесты"
+
+msgid "Starting..."
+msgstr ""
 
 #, c-format
 msgid ""
@@ -689,20 +665,11 @@ msgstr ""
 "\n"
 "Пожалуйста, исправьте ручной установкой"
 
-msgid "Picture copied to clipboard"
-msgstr "Изображение скопировано в буфер обмена"
-
-msgid "Could not capture picture"
-msgstr "Не удалось сделать снимок"
-
 msgid "Copy selected row"
 msgstr "Копировать выбранную строку"
 
 msgid "Copy all rows"
 msgstr "Копировать все строки"
-
-msgid "Copy as picture"
-msgstr "Скопировать как изображение"
 
 msgid "Copy all text"
 msgstr "Копировать весь текст"
@@ -725,6 +692,24 @@ msgstr "<b>%s → Сводка</b>"
 
 msgid "Updating..."
 msgstr "Обновление..."
+
+msgid "Progress"
+msgstr ""
+
+msgid "Name"
+msgstr "Название"
+
+msgid "Extra1"
+msgstr ""
+
+msgid "Extra2"
+msgstr ""
+
+msgid "Value"
+msgstr "Значение"
+
+msgid "_Close"
+msgstr ""
 
 msgid ""
 "<big><b>Synchronize with Central Database</b></big>\n"
@@ -763,106 +748,52 @@ msgstr "Руководство пользователя"
 msgid "Privacy Policy"
 msgstr "Политика конфиденциальности"
 
-msgid "_Synchronize"
-msgstr "_Синхронизировать"
-
 #, c-format
 msgid "Synchronizing: %s"
 msgstr "Синхронизация: %s"
 
-msgid "CPU Blowfish (Single-thread)"
-msgstr "CPU Blowfish (однопоточный)"
+msgid "This Machine"
+msgstr "Этот компьютер"
 
-msgid "CPU Blowfish (Multi-thread)"
-msgstr "CPU Blowfish (многопоточный)"
+msgid "Results"
+msgstr "Результаты"
 
-msgid "CPU Blowfish (Multi-core)"
-msgstr "CPU Blowfish (многоядерный)"
+msgid "GPU"
+msgstr "Графический процессор"
 
-msgid "CPU Zlib"
-msgstr "CPU Zlib"
+msgid "Storage"
+msgstr "Устройства хранения"
 
-msgid "CPU CryptoHash"
-msgstr "CPU криптохеш"
+msgid "CPU Config"
+msgstr "Конфигурация процессора"
 
-msgid "CPU Fibonacci"
-msgstr "CPU Фибоначчи"
+msgid "CPU"
+msgstr "Процессор"
 
-msgid "CPU N-Queens"
-msgstr "CPU N-Queens"
+#, c-format
+msgid "Benchmarking: <b>%s</b>."
+msgstr "Тестирование: <b>%s</b>."
 
-msgid "FPU FFT"
-msgstr "FPU быстрое преобразование Фурье"
-
-msgid "FPU Raytracing (Single-thread)"
-msgstr "FPU трассировка лучей"
-
-msgid "Internal Network Speed"
-msgstr "Скорость внутренней сети"
-
-msgid "SysBench CPU (Single-thread)"
-msgstr "SysBench CPU (однопоточный)"
-
-msgid "SysBench CPU (Multi-thread)"
-msgstr "SysBench CPU (многопоточный)"
-
-msgid "SysBench CPU (Four threads)"
-msgstr "SysBench CPU (четыре потока)"
-
-msgid "SysBench Memory (Single-thread)"
-msgstr "SysBench Memory (однопоточный)"
-
-msgid "SysBench Memory (Two threads)"
-msgstr "SysBench Memory (два потока)"
-
-msgid "SysBench Memory (Quad threads)"
-msgstr "SysBench Memory (четыре потока)"
-
-msgid "SysBench Memory (Multi-thread)"
-msgstr "SysBench Memory (многопоточный)"
-
-msgid "GPU Drawing"
-msgstr "GPU Drawing"
-
-msgid "GPU OpenGL Drawing"
-msgstr "GPU OpenGL Drawing"
-
-msgid "GPU OpenGL Drawing2"
-msgstr "GPU OpenGL Drawing 2"
-
-msgid "GPU Vulkan Drawing"
-msgstr "GPU Vulkan Drawing"
-
-msgid "Storage R/W Speed"
-msgstr "Скорость хранилища"
-
-msgid "Cache/Memory"
-msgstr "Кэш/Память"
-
-msgid "Results in events/second. Higher is better."
-msgstr "Результаты в событиях в секунду. Чем выше, тем лучше."
-
-msgid "Results in MiB/second. Higher is better."
-msgstr "Результаты в МиБ/с. Чем выше, тем лучше."
-
-msgid "Results in Gbits/s. Higher is better."
-msgstr "Результаты в Гбит/с. Чем выше, тем лучше."
-
-msgid "Results in HIMarks. Higher is better."
-msgstr "Результаты в HIMarks. Чем выше, тем лучше."
+#, c-format
+msgid "Benchmarking: %s"
+msgstr "Тестирование: %s"
 
 msgid ""
-"Results in HIMarks. Higher is better.\n"
-"Many Desktop Environments only uses software."
+"Please do not move your mouse\n"
+"or press any keys."
+msgstr "Пожалуйста, не двигайте мышью и не нажимайте клавиши."
+
+msgid "_Stop"
 msgstr ""
-"Результаты в HIMarks. Чем выше, тем лучше.\n"
-"Многие среды рабочего стола используют только программное обеспечение."
 
-msgid "Results in MB/s. Higher is better."
-msgstr "Результаты в МБ/с. Чем выше, тем лучше."
+msgid "Benchmarks"
+msgstr "Тесты"
 
-msgid "Results in FPS. Higher is better."
-msgstr "Результаты в FPS. Чем выше, тем лучше."
+msgid "Perform tasks and compare with other systems"
+msgstr "Выполняет задания и сравнивает с другими системами"
+
+msgid "Receive benchmark results"
+msgstr "Принять результаты тестирования"
 
 #. !/ Used for an unknown value. Having it in only one place cleans up the .po
 #. * line references
@@ -963,20 +894,11 @@ msgstr "Название процессора"
 msgid "CPU Description"
 msgstr "Описание процессора"
 
-msgid "CPU Config"
-msgstr "Конфигурация процессора"
-
 msgid "Threads Available"
 msgstr "Доступно потоков"
 
-msgid "GPU"
-msgstr "Графический процессор"
-
 msgid "OpenGL Renderer"
 msgstr "Рендер OpenGL"
-
-msgid "Storage"
-msgstr "Устройства хранения"
 
 msgid "Memory"
 msgstr "Память"
@@ -1005,45 +927,102 @@ msgstr "средний"
 msgid "cfg_val"
 msgstr "cfg_val"
 
-msgid "This Machine"
-msgstr "Этот компьютер"
+msgid "CPU Blowfish (Single-thread)"
+msgstr "CPU Blowfish (однопоточный)"
 
-msgid "Results"
-msgstr "Результаты"
+msgid "CPU Blowfish (Multi-thread)"
+msgstr "CPU Blowfish (многопоточный)"
 
-msgid "CPU"
-msgstr "Процессор"
+msgid "CPU Blowfish (Multi-core)"
+msgstr "CPU Blowfish (многоядерный)"
 
-#, c-format
-msgid "Benchmarking: <b>%s</b>."
-msgstr "Тестирование: <b>%s</b>."
+msgid "CPU Zlib"
+msgstr "CPU Zlib"
 
-#, c-format
-msgid "Benchmarking: %s"
-msgstr "Тестирование: %s"
+msgid "CPU CryptoHash"
+msgstr "CPU криптохеш"
 
-msgid "Stop"
-msgstr "Стоп"
+msgid "CPU Fibonacci"
+msgstr "CPU Фибоначчи"
+
+msgid "CPU N-Queens"
+msgstr "CPU N-Queens"
+
+msgid "FPU FFT"
+msgstr "FPU быстрое преобразование Фурье"
+
+msgid "FPU Raytracing (Single-thread)"
+msgstr "FPU трассировка лучей"
+
+msgid "Internal Network Speed"
+msgstr "Скорость внутренней сети"
+
+msgid "SysBench CPU (Single-thread)"
+msgstr "SysBench CPU (однопоточный)"
+
+msgid "SysBench CPU (Multi-thread)"
+msgstr "SysBench CPU (многопоточный)"
+
+msgid "SysBench CPU (Four threads)"
+msgstr "SysBench CPU (четыре потока)"
+
+msgid "SysBench Memory (Single-thread)"
+msgstr "SysBench Memory (однопоточный)"
+
+msgid "SysBench Memory (Two threads)"
+msgstr "SysBench Memory (два потока)"
+
+msgid "SysBench Memory (Quad threads)"
+msgstr "SysBench Memory (четыре потока)"
+
+msgid "SysBench Memory (Multi-thread)"
+msgstr "SysBench Memory (многопоточный)"
+
+msgid "GPU Drawing"
+msgstr "GPU Drawing"
+
+msgid "GPU OpenGL Drawing"
+msgstr "GPU OpenGL Drawing"
+
+msgid "GPU OpenGL Drawing2"
+msgstr "GPU OpenGL Drawing 2"
+
+msgid "GPU Vulkan Drawing"
+msgstr "GPU Vulkan Drawing"
+
+msgid "Storage R/W Speed"
+msgstr "Скорость хранилища"
+
+msgid "Cache/Memory"
+msgstr "Кэш/Память"
+
+msgid "Results in events/second. Higher is better."
+msgstr "Результаты в событиях в секунду. Чем выше, тем лучше."
+
+msgid "Results in MiB/second. Higher is better."
+msgstr "Результаты в МиБ/с. Чем выше, тем лучше."
+
+msgid "Results in Gbits/s. Higher is better."
+msgstr "Результаты в Гбит/с. Чем выше, тем лучше."
+
+msgid "Results in HIMarks. Higher is better."
+msgstr "Результаты в HIMarks. Чем выше, тем лучше."
 
 msgid ""
-"Please do not move your mouse\n"
-"or press any keys."
-msgstr "Пожалуйста, не двигайте мышью и не нажимайте клавиши."
+"Results in HIMarks. Higher is better.\n"
+"Many Desktop Environments only uses software."
+msgstr ""
+"Результаты в HIMarks. Чем выше, тем лучше.\n"
+"Многие среды рабочего стола используют только программное обеспечение."
 
-msgid "Benchmarks"
-msgstr "Тесты"
+msgid "Results in MB/s. Higher is better."
+msgstr "Результаты в МБ/с. Чем выше, тем лучше."
 
-msgid "Perform tasks and compare with other systems"
-msgstr "Выполняет задания и сравнивает с другими системами"
+msgid "Results in FPS. Higher is better."
+msgstr "Результаты в FPS. Чем выше, тем лучше."
 
-msgid "Receive benchmark results"
-msgstr "Принять результаты тестирования"
-
-msgid "Audio Devices"
-msgstr "Аудио устройства"
-
-msgid "Audio Adapter"
-msgstr "Звуковая карта"
+msgid "GPU Benchmarking..."
+msgstr ""
 
 msgid "Summary"
 msgstr "Общая информация"
@@ -1228,9 +1207,6 @@ msgstr "Поле"
 msgid "Description"
 msgstr "Описание"
 
-msgid "Value"
-msgstr "Значение"
-
 msgid "Virtual (Xen)"
 msgstr "Virtual (Xen)"
 
@@ -1270,6 +1246,9 @@ msgstr "Графический адаптер"
 
 msgid "Session Display Server"
 msgstr "Дисплейный драйвер сессии"
+
+msgid "Audio Devices"
+msgstr "Аудио устройства"
 
 msgid "Input Devices"
 msgstr "Устройства ввода"
@@ -1427,9 +1406,6 @@ msgstr "Уязвимости процессора"
 
 msgid "Loaded Modules"
 msgstr "Загруженные модули"
-
-msgid "Name"
-msgstr "Название"
 
 msgid "Date & Time"
 msgstr "Дата и время"
@@ -1610,6 +1586,9 @@ msgid ""
 msgstr ""
 "Для получения информации Vulkan необходима утилита Vulkan's "
 "<i><b>vulkaninfo</b></i>."
+
+msgid "Audio Adapter"
+msgstr "Звуковая карта"
 
 msgid "Variable"
 msgstr "Переменная"
@@ -1933,6 +1912,9 @@ msgstr "Версия: "
 msgid "MATE Desktop Environment "
 msgstr "MATE Desktop Environment "
 
+msgid "Not X11"
+msgstr ""
+
 #, c-format
 msgid "Unknown (Window Manager: %s)"
 msgstr "Неизвестно (Оконный менеджер: %s)"
@@ -2001,8 +1983,115 @@ msgstr "Информация о пользователе"
 msgid "Default Shell"
 msgstr "Оболочка по умолчанию"
 
+msgid "Graphics Processors"
+msgstr "Графические процессоры"
+
+msgid "Monitors"
+msgstr "Мониторы"
+
+msgid "PCI Devices"
+msgstr "Устройства PCI"
+
+msgid "USB Devices"
+msgstr "Устройства USB"
+
+msgid "Firmware"
+msgstr "Прошивка"
+
+msgid "Battery"
+msgstr "Батарея"
+
+msgid "Sensors"
+msgstr "Сенсоры"
+
+msgid "System DMI"
+msgstr "DMI системы"
+
+msgid "Memory Devices"
+msgstr "Устройства памяти"
+
+msgid "Device Tree"
+msgstr "Дерево устройств"
+
+msgid "Resources"
+msgstr "Ресурсы"
+
+msgid "Released"
+msgstr "Выпущенный"
+
+msgid "Release Date"
+msgstr "Дата выпуска"
+
+msgid "Distro and CPU Supported Profiles"
+msgstr "Поддерживаемые профили дистрибутива и процессора"
+
+msgid "WSL2"
+msgstr "WSL2"
+
+msgid "Sensor"
+msgstr "Сенсор"
+
+msgid "Serial Number"
+msgstr "Серийный номер"
+
 msgid "Model"
 msgstr "Модель"
+
+msgid "Devices"
+msgstr "Устройства"
+
+msgid "Update CPU database"
+msgstr "Обновить базу данных ЦП"
+
+msgid "Update PCI ID listing"
+msgstr "Обновить список PCI ID"
+
+msgid "Update USB ID listing"
+msgstr "Обновить список USB ID"
+
+msgid "Update EDID vendor codes"
+msgstr "Обновить коды поставщиков EDID"
+
+msgid "Update IEEE OUI vendor codes"
+msgstr "Обновить коды поставщиков IEEE OUI"
+
+msgid "Update SD card manufacturer information"
+msgstr "Обновите информацию о производителе SD-карты"
+
+msgid "Update CPU flags database"
+msgstr "Обновление базы данных флагов ЦП"
+
+msgid "Gathers information about hardware devices"
+msgstr "Собирает информацию об устройствах"
+
+msgid "A copy of <i><b>pci.ids</b></i> is not available on the system."
+msgstr "Копия <i><b>pci.ids</b></i> недоступна в системе."
+
+msgid "A full <i><b>pci.ids</b></i> is not available on the system."
+msgstr "Полный <i><b>pci.ids</b></i> недоступен в системе."
+
+msgid ""
+"Ensure hardinfo2 service is enabled+started: sudo systemctl enable hardinfo2 "
+"--now (systemd distro)"
+msgstr ""
+"Убедитесь, что служба hardinfo2 включена и запущена: sudo systemctl enable "
+"hardinfo2 --now (systemd distro)"
+
+msgid ""
+"Add yourself to hardinfo2 group:\n"
+"sudo usermod -a -G hardinfo2 $USER\n"
+"Logout/Reboot for groups to be updated..."
+msgstr ""
+"Добавьте себя в группу hardinfo2:\n"
+"sudo usermod -a -G hardinfo2 $USER\n"
+"Затем перезагрузитесь..."
+
+msgid ""
+"Any NVMe storage devices present are not listed.\n"
+"<b><i>udisks2</i></b> is required for NVMe devices."
+msgstr ""
+"Ни одно устройство хранения данных NVMe не найдено.\n"
+"Для устройств NVMe требуется <b><i>udisks2</i></b>."
 
 msgid "Platform String"
 msgstr "Строка платформы"
@@ -2428,113 +2517,6 @@ msgid ""
 msgstr ""
 "[Батареи отсутствуют]\n"
 "Батареи не найдены на этой системе=\n"
-
-msgid "Graphics Processors"
-msgstr "Графические процессоры"
-
-msgid "Monitors"
-msgstr "Мониторы"
-
-msgid "PCI Devices"
-msgstr "Устройства PCI"
-
-msgid "USB Devices"
-msgstr "Устройства USB"
-
-msgid "Firmware"
-msgstr "Прошивка"
-
-msgid "Battery"
-msgstr "Батарея"
-
-msgid "Sensors"
-msgstr "Сенсоры"
-
-msgid "System DMI"
-msgstr "DMI системы"
-
-msgid "Memory Devices"
-msgstr "Устройства памяти"
-
-msgid "Device Tree"
-msgstr "Дерево устройств"
-
-msgid "Resources"
-msgstr "Ресурсы"
-
-msgid "Released"
-msgstr "Выпущенный"
-
-msgid "Release Date"
-msgstr "Дата выпуска"
-
-msgid "Distro and CPU Supported Profiles"
-msgstr "Поддерживаемые профили дистрибутива и процессора"
-
-msgid "WSL2"
-msgstr "WSL2"
-
-msgid "Sensor"
-msgstr "Сенсор"
-
-msgid "Serial Number"
-msgstr "Серийный номер"
-
-msgid "Devices"
-msgstr "Устройства"
-
-msgid "Update CPU database"
-msgstr "Обновить базу данных ЦП"
-
-msgid "Update PCI ID listing"
-msgstr "Обновить список PCI ID"
-
-msgid "Update USB ID listing"
-msgstr "Обновить список USB ID"
-
-msgid "Update EDID vendor codes"
-msgstr "Обновить коды поставщиков EDID"
-
-msgid "Update IEEE OUI vendor codes"
-msgstr "Обновить коды поставщиков IEEE OUI"
-
-msgid "Update SD card manufacturer information"
-msgstr "Обновите информацию о производителе SD-карты"
-
-msgid "Update CPU flags database"
-msgstr "Обновление базы данных флагов ЦП"
-
-msgid "Gathers information about hardware devices"
-msgstr "Собирает информацию об устройствах"
-
-msgid "A copy of <i><b>pci.ids</b></i> is not available on the system."
-msgstr "Копия <i><b>pci.ids</b></i> недоступна в системе."
-
-msgid "A full <i><b>pci.ids</b></i> is not available on the system."
-msgstr "Полный <i><b>pci.ids</b></i> недоступен в системе."
-
-msgid ""
-"Ensure hardinfo2 service is enabled+started: sudo systemctl enable hardinfo2 "
-"--now (systemd distro)"
-msgstr ""
-"Убедитесь, что служба hardinfo2 включена и запущена: sudo systemctl enable "
-"hardinfo2 --now (systemd distro)"
-
-msgid ""
-"Add yourself to hardinfo2 group:\n"
-"sudo usermod -a -G hardinfo2 $USER\n"
-"Logout/Reboot for groups to be updated..."
-msgstr ""
-"Добавьте себя в группу hardinfo2:\n"
-"sudo usermod -a -G hardinfo2 $USER\n"
-"Затем перезагрузитесь..."
-
-msgid ""
-"Any NVMe storage devices present are not listed.\n"
-"<b><i>udisks2</i></b> is required for NVMe devices."
-msgstr ""
-"Ни одно устройство хранения данных NVMe не найдено.\n"
-"Для устройств NVMe требуется <b><i>udisks2</i></b>."
 
 msgid "Compatible"
 msgstr "Совместимый"
@@ -4243,8 +4225,8 @@ msgstr "Инструкция перемещения данных с перест
 #. !/flag:popcnt
 msgctxt "x86-flag"
 msgid ""
-"Return the Count of Number of Bits Set to 1 instruction (Hamming weight, i."
-"e. bit count)"
+"Return the Count of Number of Bits Set to 1 instruction (Hamming weight, "
+"i.e. bit count)"
 msgstr ""
 "Инструкция, возвращающая количество установленных в 1 бит (вес Хэмминга)"
 
@@ -4266,8 +4248,8 @@ msgstr "Расширенный стандарт шифрования (новые
 msgctxt "x86-flag"
 msgid "Save Processor Extended States: also provides XGETBY,XRSTOR,XSETBY"
 msgstr ""
-"Сохранение расширенных состояний процессора: также добавляет XGETBY,XRSTOR,"
-"XSETBY"
+"Сохранение расширенных состояний процессора: также добавляет "
+"XGETBY,XRSTOR,XSETBY"
 
 #. !/flag:avx
 msgctxt "x86-flag"
@@ -5495,3 +5477,69 @@ msgstr "Широковещательный адрес"
 
 msgid "RAM"
 msgstr "ОЗУ"
+
+#~ msgid "Generate _Report"
+#~ msgstr "Создать отчет"
+
+#~ msgid "Synchronize on startup"
+#~ msgstr "Синхронизировать при запуске"
+
+#~ msgid "_Side Panel"
+#~ msgstr "Боковая панель"
+
+#~ msgid "_Toolbar"
+#~ msgstr "Панель инструментов"
+
+#~ msgid "_Theme"
+#~ msgstr "Тема"
+
+#~ msgid "Disable Theme"
+#~ msgstr "Отключена"
+
+#~ msgid "Theme Motherboard"
+#~ msgstr "Motherboard"
+
+#~ msgid "Theme Graffiti"
+#~ msgstr "Graffiti"
+
+#~ msgid "Theme Anime PC"
+#~ msgstr "Anime PC"
+
+#~ msgid "Theme Tux Star"
+#~ msgstr "Tux Star"
+
+#~ msgid "Theme PixArt"
+#~ msgstr "PixArt"
+
+#~ msgid "Theme Silicon"
+#~ msgstr "Silicon"
+
+#~ msgid "_Information"
+#~ msgstr "_Информация"
+
+#~ msgid "_View"
+#~ msgstr "_Вид"
+
+#~ msgid "_Help"
+#~ msgstr "_Справка"
+
+#~ msgid "Report"
+#~ msgstr "Отчёт"
+
+#~ msgid "Update"
+#~ msgstr "Обновить"
+
+#~ msgid "_Save"
+#~ msgstr "_Сохранить"
+
+#~ msgid "Picture copied to clipboard"
+#~ msgstr "Изображение скопировано в буфер обмена"
+
+#~ msgid "Could not capture picture"
+#~ msgstr "Не удалось сделать снимок"
+
+#~ msgid "Copy as picture"
+#~ msgstr "Скопировать как изображение"
+
+#~ msgid "Stop"
+#~ msgstr "Стоп"

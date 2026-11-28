@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: hardinfo2\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-09-19 16:15+0200\n"
+"POT-Creation-Date: 2026-11-28 20:40+0000\n"
 "PO-Revision-Date: 2024-05-20 13:19+0200\n"
 "Last-Translator: ViBE <vibe@protonmail.com>\n"
 "Language-Team: Hungarian <vibe@protonmail.com>\n"
@@ -524,50 +524,29 @@ msgstr ""
 "volna kapnia; ha ez nem történt meg, írjon a Free Software Foundation, Inc.-"
 "nek, 51 Franklin St, Fifth Floor, Boston, MA 02110-1301 USA címre"
 
-msgid "Generate _Report"
-msgstr "_Jelentés"
+msgid "_Generate Report"
+msgstr ""
 
-msgid "Synchronize"
-msgstr "Feltöltés"
+msgid "_Synchronize"
+msgstr "Fel_töltés"
 
-msgid "Synchronize on startup"
-msgstr "Feltöltés indításkor"
+msgid "_Copy to Clipboard"
+msgstr ""
 
 msgid "_Quit"
 msgstr "_Kilépés"
 
-msgid "_Side Panel"
-msgstr "_Oldalsáv_"
-
-msgid "_Toolbar"
-msgstr "_Eszköztár"
-
-msgid "_Theme"
-msgstr "Téma"
-
-msgid "Disable Theme"
-msgstr "A téma kikapcsolása"
-
-msgid "Theme Motherboard"
-msgstr "Téma: Alaplap"
-
-msgid "Theme Graffiti"
-msgstr "Téma: Graffiti"
-
-msgid "Theme Anime PC"
-msgstr "Téma: Anime, Számítógép"
-
-msgid "Theme Tux Star"
-msgstr "Téma: Tux csillag"
-
-msgid "Theme PixArt"
-msgstr "Téma: PixArt"
-
-msgid "Theme Silicon"
-msgstr "Téma: Szilícium"
-
 msgid "_Refresh"
 msgstr "_Frissítés"
+
+msgid "Show _Side Pane"
+msgstr ""
+
+msgid "_Search"
+msgstr ""
+
+msgid "Synchronize On _Startup"
+msgstr ""
 
 msgid "HardInfo2 _Web Site"
 msgstr "HardInfo2 – weboldal"
@@ -584,47 +563,38 @@ msgstr "_Hibabejelentés"
 msgid "_About HardInfo2"
 msgstr "_Névjegy"
 
-msgid "_Information"
-msgstr "_Információ"
-
-msgid "_View"
-msgstr "_Nézet"
-
-msgid "_Help"
-msgstr "_Súgó"
-
 msgid "Refresh"
 msgstr "Frissít"
 
-msgid "Report"
+msgid "Generate Report"
 msgstr "Jelentés"
 
-msgid "Update"
-msgstr "Frissítés"
+msgid "Synchronize"
+msgstr "Feltöltés"
+
+msgid "Update available"
+msgstr ""
 
 msgid "Search"
 msgstr "Keresés"
 
+msgid "Main Menu"
+msgstr ""
+
 msgid "Save File"
 msgstr "Fájl mentése"
 
-msgid "_Cancel"
-msgstr "_Mégse"
-
-msgid "_Save"
-msgstr "_Mentés"
-
 msgid "Cannot create ReportContext. Programming bug?"
 msgstr "Nem lehet létrehozni a ReportContext objektumot. Programozási hiba?"
-
-msgid "Open the report with your web browser?"
-msgstr "Megnyitja a jelentést böngészőben?"
 
 msgid "_No"
 msgstr "_Nem"
 
 msgid "_Open"
 msgstr "_Megnyitás"
+
+msgid "Open the report with your web browser?"
+msgstr "Megnyitja a jelentést böngészőben?"
 
 msgid "Generating report..."
 msgstr "Jelentés létrehozása..."
@@ -634,9 +604,6 @@ msgstr "A jelentés mentve."
 
 msgid "Error while creating the report."
 msgstr "Hiba történt a jelentés létrehozása közben."
-
-msgid "Generate Report"
-msgstr "Jelentés"
 
 msgid ""
 "<big><b>Generate Report</b></big>\n"
@@ -651,6 +618,9 @@ msgstr "Egyik _sem"
 msgid "Select _All"
 msgstr "_Összes"
 
+msgid "_Cancel"
+msgstr "_Mégse"
+
 msgid "_Generate"
 msgstr "_Létrehozás"
 
@@ -664,9 +634,15 @@ msgstr "A keresés jelenleg nem elérhető"
 msgid "Benchmark"
 msgstr "Mérce, összehasonlítási alap"
 
+msgid "Dismiss"
+msgstr ""
+
 #, c-format
 msgid "%s - System Information and Benchmark"
 msgstr "%s – Rendszerinformációk és teljesítményteszt"
+
+msgid "Starting..."
+msgstr ""
 
 #, c-format
 msgid ""
@@ -686,20 +662,11 @@ msgstr ""
 "\n"
 "Kérjük, javítsa a problémát manuális telepítéssel"
 
-msgid "Picture copied to clipboard"
-msgstr "A kép másolva a vágólapra"
-
-msgid "Could not capture picture"
-msgstr "A kép nem készült el"
-
 msgid "Copy selected row"
 msgstr "Másold a kiválasztott sort"
 
 msgid "Copy all rows"
 msgstr "Másold ki az összes sort"
-
-msgid "Copy as picture"
-msgstr "Másolás képként"
 
 msgid "Copy all text"
 msgstr "Másold ki az összes szöveget"
@@ -722,6 +689,24 @@ msgstr "<b>%s → Összegzés</b>"
 
 msgid "Updating..."
 msgstr "Frissítés..."
+
+msgid "Progress"
+msgstr ""
+
+msgid "Name"
+msgstr "Név"
+
+msgid "Extra1"
+msgstr ""
+
+msgid "Extra2"
+msgstr ""
+
+msgid "Value"
+msgstr "Érték"
+
+msgid "_Close"
+msgstr ""
 
 msgid ""
 "<big><b>Synchronize with Central Database</b></big>\n"
@@ -759,12 +744,182 @@ msgstr "Felhasználói kézikönyv"
 msgid "Privacy Policy"
 msgstr "Adatvédelmi irányelv"
 
-msgid "_Synchronize"
-msgstr "Fel_töltés"
-
 #, c-format
 msgid "Synchronizing: %s"
 msgstr "Szinkronizálás: %s"
+
+msgid "This Machine"
+msgstr "Ez a gép"
+
+msgid "Results"
+msgstr "Eredmények"
+
+msgid "GPU"
+msgstr "GPU"
+
+msgid "Storage"
+msgstr "Háttértár"
+
+msgid "CPU Config"
+msgstr "Konfiguráció"
+
+msgid "CPU"
+msgstr "Processzor"
+
+#, c-format
+msgid "Benchmarking: <b>%s</b>."
+msgstr "Összehasonlító elemzés: <b>%s</b>."
+
+#, c-format
+msgid "Benchmarking: %s"
+msgstr "Összehasonlító teszt: %s"
+
+msgid ""
+"Please do not move your mouse\n"
+"or press any keys."
+msgstr "Kérjük, ne mozgassa az egeret, és ne nyomjon le semmilyen billentyűt."
+
+msgid "_Stop"
+msgstr ""
+
+msgid "Benchmarks"
+msgstr "Mérföldkövek"
+
+msgid "Perform tasks and compare with other systems"
+msgstr ""
+"Végezz el feladatokat, és hasonlítsd össze az eredményeket más rendszerekkel"
+
+msgid "Receive benchmark results"
+msgstr "Érkeznek a teszteredmények"
+
+#. !/ Used for an unknown value. Having it in only one place cleans up the .po
+#. * line references
+msgid "(Unknown)"
+msgstr "(ismeretlen)"
+
+msgid "MHz"
+msgstr "MHz"
+
+#, c-format
+msgid "%d physical processor"
+msgid_plural "%d physical processors"
+msgstr[0] "%d fizikai processzor"
+msgstr[1] "%d fizikai processzor"
+
+#, c-format
+msgid "%d core"
+msgid_plural "%d cores"
+msgstr[0] "%d mag"
+msgstr[1] "%d mag"
+
+#, c-format
+msgid "%d thread"
+msgid_plural "%d threads"
+msgstr[0] "%d futtatási szál"
+msgstr[1] "%d futtatási szál"
+
+#, c-format
+msgid "%d NUMA node"
+msgid_plural "%d NUMA nodes"
+msgstr[0] "%d NUMA csomópont"
+msgstr[1] "%d NUMA csomópont"
+
+#. !/NP procs; NC cores across NN nodes; NT threads
+#, c-format
+msgid "%s; %s across %s; %s"
+msgstr "%s; %s átlagosan %s; %s"
+
+#. !/NP procs; NC cores; NT threads
+#, c-format
+msgid "%s; %s; %s"
+msgstr "%s; %s; %s"
+
+msgid "MiB"
+msgstr "MiB"
+
+msgid "kiB"
+msgstr "kiB"
+
+#, c-format
+msgid "%d-bit"
+msgstr "%d bites"
+
+msgid "Benchmark Result"
+msgstr "Referenciaérték"
+
+msgid "Threads"
+msgstr "Szálak"
+
+msgid "Elapsed Time"
+msgstr "Eltelt idő"
+
+msgid "seconds"
+msgstr "másodperc"
+
+msgid "Revision"
+msgstr "Változat"
+
+msgid "Extra Information"
+msgstr "További információk"
+
+msgid "Note"
+msgstr "Megjegyzés"
+
+msgid ""
+"This result is from an old version of HardInfo. Results might not be "
+"comparable to current version. Some details are missing."
+msgstr ""
+"Ez az eredmény a HardInfo régebbi verziójából származik. Az eredmények nem "
+"feltétlenül összehasonlíthatók a jelenlegi verzióval. Egyes részletek "
+"hiányoznak."
+
+msgid "Machine"
+msgstr "Gép"
+
+msgid "Board"
+msgstr "Alaplap"
+
+msgid "Machine Type"
+msgstr "Gép típusa"
+
+msgid "CPU Name"
+msgstr "Processzor neve"
+
+msgid "CPU Description"
+msgstr "Processzor leírás"
+
+msgid "Threads Available"
+msgstr "Elérhető témák"
+
+msgid "OpenGL Renderer"
+msgstr "OpenGL renderelő"
+
+msgid "Memory"
+msgstr "Memória"
+
+msgid "Pointer Size"
+msgstr "Mutató mérete"
+
+msgid "Result"
+msgstr "Eredmény"
+
+msgid "Linux Kernel"
+msgstr "Linux kernel"
+
+msgid "Linux OS"
+msgstr "Linux operációs rendszer"
+
+msgid "Physical Memory"
+msgstr "Fizikai memória"
+
+msgid "Handles"
+msgstr "Fogantyúk"
+
+msgid "mid"
+msgstr "közép"
+
+msgid "cfg_val"
+msgstr "cfg_érték"
 
 msgid "CPU Blowfish (Single-thread)"
 msgstr "CPU-n végzett Blowfish titkosítás (egyszálas üzemmód)"
@@ -863,184 +1018,8 @@ msgstr ""
 "Eredmények: másodpercenkénti képkockaszám (FPS). Minél nagyobb az érték, "
 "annál jobb."
 
-#. !/ Used for an unknown value. Having it in only one place cleans up the .po
-#. * line references
-msgid "(Unknown)"
-msgstr "(ismeretlen)"
-
-msgid "MHz"
-msgstr "MHz"
-
-#, c-format
-msgid "%d physical processor"
-msgid_plural "%d physical processors"
-msgstr[0] "%d fizikai processzor"
-msgstr[1] "%d fizikai processzor"
-
-#, c-format
-msgid "%d core"
-msgid_plural "%d cores"
-msgstr[0] "%d mag"
-msgstr[1] "%d mag"
-
-#, c-format
-msgid "%d thread"
-msgid_plural "%d threads"
-msgstr[0] "%d futtatási szál"
-msgstr[1] "%d futtatási szál"
-
-#, c-format
-msgid "%d NUMA node"
-msgid_plural "%d NUMA nodes"
-msgstr[0] "%d NUMA csomópont"
-msgstr[1] "%d NUMA csomópont"
-
-#. !/NP procs; NC cores across NN nodes; NT threads
-#, c-format
-msgid "%s; %s across %s; %s"
-msgstr "%s; %s átlagosan %s; %s"
-
-#. !/NP procs; NC cores; NT threads
-#, c-format
-msgid "%s; %s; %s"
-msgstr "%s; %s; %s"
-
-msgid "MiB"
-msgstr "MiB"
-
-msgid "kiB"
-msgstr "kiB"
-
-#, c-format
-msgid "%d-bit"
-msgstr "%d bites"
-
-msgid "Benchmark Result"
-msgstr "Referenciaérték"
-
-msgid "Threads"
-msgstr "Szálak"
-
-msgid "Elapsed Time"
-msgstr "Eltelt idő"
-
-msgid "seconds"
-msgstr "másodperc"
-
-msgid "Revision"
-msgstr "Változat"
-
-msgid "Extra Information"
-msgstr "További információk"
-
-msgid "Note"
-msgstr "Megjegyzés"
-
-msgid ""
-"This result is from an old version of HardInfo. Results might not be "
-"comparable to current version. Some details are missing."
+msgid "GPU Benchmarking..."
 msgstr ""
-"Ez az eredmény a HardInfo régebbi verziójából származik. Az eredmények nem "
-"feltétlenül összehasonlíthatók a jelenlegi verzióval. Egyes részletek "
-"hiányoznak."
-
-msgid "Machine"
-msgstr "Gép"
-
-msgid "Board"
-msgstr "Alaplap"
-
-msgid "Machine Type"
-msgstr "Gép típusa"
-
-msgid "CPU Name"
-msgstr "Processzor neve"
-
-msgid "CPU Description"
-msgstr "Processzor leírás"
-
-msgid "CPU Config"
-msgstr "Konfiguráció"
-
-msgid "Threads Available"
-msgstr "Elérhető témák"
-
-msgid "GPU"
-msgstr "GPU"
-
-msgid "OpenGL Renderer"
-msgstr "OpenGL renderelő"
-
-msgid "Storage"
-msgstr "Háttértár"
-
-msgid "Memory"
-msgstr "Memória"
-
-msgid "Pointer Size"
-msgstr "Mutató mérete"
-
-msgid "Result"
-msgstr "Eredmény"
-
-msgid "Linux Kernel"
-msgstr "Linux kernel"
-
-msgid "Linux OS"
-msgstr "Linux operációs rendszer"
-
-msgid "Physical Memory"
-msgstr "Fizikai memória"
-
-msgid "Handles"
-msgstr "Fogantyúk"
-
-msgid "mid"
-msgstr "közép"
-
-msgid "cfg_val"
-msgstr "cfg_érték"
-
-msgid "This Machine"
-msgstr "Ez a gép"
-
-msgid "Results"
-msgstr "Eredmények"
-
-msgid "CPU"
-msgstr "Processzor"
-
-#, c-format
-msgid "Benchmarking: <b>%s</b>."
-msgstr "Összehasonlító elemzés: <b>%s</b>."
-
-#, c-format
-msgid "Benchmarking: %s"
-msgstr "Összehasonlító teszt: %s"
-
-msgid "Stop"
-msgstr "Megszakítás"
-
-msgid ""
-"Please do not move your mouse\n"
-"or press any keys."
-msgstr "Kérjük, ne mozgassa az egeret, és ne nyomjon le semmilyen billentyűt."
-
-msgid "Benchmarks"
-msgstr "Mérföldkövek"
-
-msgid "Perform tasks and compare with other systems"
-msgstr ""
-"Végezz el feladatokat, és hasonlítsd össze az eredményeket más rendszerekkel"
-
-msgid "Receive benchmark results"
-msgstr "Érkeznek a teszteredmények"
-
-msgid "Audio Devices"
-msgstr "Hangvető eszközök"
-
-msgid "Audio Adapter"
-msgstr "Audio adapter"
 
 msgid "Summary"
 msgstr "Összegzés"
@@ -1224,9 +1203,6 @@ msgstr "Mező"
 msgid "Description"
 msgstr "Leírás"
 
-msgid "Value"
-msgstr "Érték"
-
 msgid "Virtual (Xen)"
 msgstr "Virtuális (Xen)"
 
@@ -1266,6 +1242,9 @@ msgstr "Videokártya"
 
 msgid "Session Display Server"
 msgstr "Ülés-kezelő szerver"
+
+msgid "Audio Devices"
+msgstr "Hangvető eszközök"
 
 msgid "Input Devices"
 msgstr "Beviteli eszközök"
@@ -1422,9 +1401,6 @@ msgstr "Processzor-sebezhetőségek"
 
 msgid "Loaded Modules"
 msgstr "Betöltött modulok"
-
-msgid "Name"
-msgstr "Név"
 
 msgid "Date & Time"
 msgstr "Dátum és idő"
@@ -1605,6 +1581,9 @@ msgid ""
 msgstr ""
 "A Vulkan információk lekéréséhez a Vulkan <i><b>vulkaninfo</b></i> nevű "
 "segédprogramra van szükség."
+
+msgid "Audio Adapter"
+msgstr "Audio adapter"
 
 msgid "Variable"
 msgstr "Változó"
@@ -1949,6 +1928,9 @@ msgstr "Verzió:"
 msgid "MATE Desktop Environment "
 msgstr "MATE asztali környezet"
 
+msgid "Not X11"
+msgstr ""
+
 #, c-format
 msgid "Unknown (Window Manager: %s)"
 msgstr "Ismeretlen (Ablakkezelő: %s)"
@@ -2018,8 +2000,116 @@ msgstr "Felhasználói adatok"
 msgid "Default Shell"
 msgstr "Alapértelmezett parancssor"
 
+msgid "Graphics Processors"
+msgstr "Grafikus processzorok"
+
+msgid "Monitors"
+msgstr "Monitorok"
+
+msgid "PCI Devices"
+msgstr "PCI-eszközök"
+
+msgid "USB Devices"
+msgstr "USB-eszközök"
+
+msgid "Firmware"
+msgstr "Firmverzió"
+
+msgid "Battery"
+msgstr "Akkumulátor"
+
+msgid "Sensors"
+msgstr "Érzékelők"
+
+msgid "System DMI"
+msgstr "Rendszer DMI"
+
+msgid "Memory Devices"
+msgstr "Memóriaeszközök"
+
+msgid "Device Tree"
+msgstr "Eszközfa"
+
+msgid "Resources"
+msgstr "Források"
+
+msgid "Released"
+msgstr "Megjelent"
+
+msgid "Release Date"
+msgstr "Megjelenési dátum"
+
+msgid "Distro and CPU Supported Profiles"
+msgstr "Támogatott disztribúciók és processzorok"
+
+msgid "WSL2"
+msgstr "WSL2"
+
+msgid "Sensor"
+msgstr "Érzékelő"
+
+msgid "Serial Number"
+msgstr "Sorozatszám"
+
 msgid "Model"
 msgstr "Modell"
+
+msgid "Devices"
+msgstr "Eszközök"
+
+msgid "Update CPU database"
+msgstr "Frissítse a processzorok adatbázisát"
+
+msgid "Update PCI ID listing"
+msgstr "Frissítse a PCI azonosítók listáját"
+
+msgid "Update USB ID listing"
+msgstr "Frissítse az USB-azonosítók listáját"
+
+msgid "Update EDID vendor codes"
+msgstr "Frissítse az EDID gyártói kódjait"
+
+msgid "Update IEEE OUI vendor codes"
+msgstr "Frissítse az IEEE OUI-keretkódok listáját"
+
+msgid "Update SD card manufacturer information"
+msgstr "Frissítse az SD-kártya gyártójának adatait"
+
+msgid "Update CPU flags database"
+msgstr "Frissítse a processzor-funkciók adatbázisát"
+
+msgid "Gathers information about hardware devices"
+msgstr "Információkat gyűjt a hardveres eszközökről"
+
+msgid "A copy of <i><b>pci.ids</b></i> is not available on the system."
+msgstr "A rendszeren nem található a <i><b>pci.ids</b></i> fájl másolata."
+
+msgid "A full <i><b>pci.ids</b></i> is not available on the system."
+msgstr "A teljes <i><b>pci.ids</b></i> nem érhető el a rendszeren."
+
+msgid ""
+"Ensure hardinfo2 service is enabled+started: sudo systemctl enable hardinfo2 "
+"--now (systemd distro)"
+msgstr ""
+"Győződjön meg arról, hogy a hardinfo2 szolgáltatás engedélyezve van és "
+"elindítva: sudo systemctl enable hardinfo2 --now (systemd alapú disztribúció)"
+
+msgid ""
+"Add yourself to hardinfo2 group:\n"
+"sudo usermod -a -G hardinfo2 $USER\n"
+"Logout/Reboot for groups to be updated..."
+msgstr ""
+"Addd magad a hardinfo2 csoportba:\n"
+"sudo usermod -a -G hardinfo2 $USER\n"
+"A csoporttagságok frissítéséhez lépj ki, majd lépj be újra, vagy indítsd "
+"újra a rendszert..."
+
+msgid ""
+"Any NVMe storage devices present are not listed.\n"
+"<b><i>udisks2</i></b> is required for NVMe devices."
+msgstr ""
+"A rendszerben található NVMe-tárolóeszközök nem jelennek meg a listában.\n"
+"Az NVMe-eszközök használatához a <b><i>udisks2</i></b> telepítése szükséges."
 
 msgid "Platform String"
 msgstr "Platform húr"
@@ -2454,114 +2544,6 @@ msgid ""
 msgstr ""
 "[Nincs akkumulátor]\n"
 "Ezen a rendszeren nem találtunk akkumulátort\n"
-
-msgid "Graphics Processors"
-msgstr "Grafikus processzorok"
-
-msgid "Monitors"
-msgstr "Monitorok"
-
-msgid "PCI Devices"
-msgstr "PCI-eszközök"
-
-msgid "USB Devices"
-msgstr "USB-eszközök"
-
-msgid "Firmware"
-msgstr "Firmverzió"
-
-msgid "Battery"
-msgstr "Akkumulátor"
-
-msgid "Sensors"
-msgstr "Érzékelők"
-
-msgid "System DMI"
-msgstr "Rendszer DMI"
-
-msgid "Memory Devices"
-msgstr "Memóriaeszközök"
-
-msgid "Device Tree"
-msgstr "Eszközfa"
-
-msgid "Resources"
-msgstr "Források"
-
-msgid "Released"
-msgstr "Megjelent"
-
-msgid "Release Date"
-msgstr "Megjelenési dátum"
-
-msgid "Distro and CPU Supported Profiles"
-msgstr "Támogatott disztribúciók és processzorok"
-
-msgid "WSL2"
-msgstr "WSL2"
-
-msgid "Sensor"
-msgstr "Érzékelő"
-
-msgid "Serial Number"
-msgstr "Sorozatszám"
-
-msgid "Devices"
-msgstr "Eszközök"
-
-msgid "Update CPU database"
-msgstr "Frissítse a processzorok adatbázisát"
-
-msgid "Update PCI ID listing"
-msgstr "Frissítse a PCI azonosítók listáját"
-
-msgid "Update USB ID listing"
-msgstr "Frissítse az USB-azonosítók listáját"
-
-msgid "Update EDID vendor codes"
-msgstr "Frissítse az EDID gyártói kódjait"
-
-msgid "Update IEEE OUI vendor codes"
-msgstr "Frissítse az IEEE OUI-keretkódok listáját"
-
-msgid "Update SD card manufacturer information"
-msgstr "Frissítse az SD-kártya gyártójának adatait"
-
-msgid "Update CPU flags database"
-msgstr "Frissítse a processzor-funkciók adatbázisát"
-
-msgid "Gathers information about hardware devices"
-msgstr "Információkat gyűjt a hardveres eszközökről"
-
-msgid "A copy of <i><b>pci.ids</b></i> is not available on the system."
-msgstr "A rendszeren nem található a <i><b>pci.ids</b></i> fájl másolata."
-
-msgid "A full <i><b>pci.ids</b></i> is not available on the system."
-msgstr "A teljes <i><b>pci.ids</b></i> nem érhető el a rendszeren."
-
-msgid ""
-"Ensure hardinfo2 service is enabled+started: sudo systemctl enable hardinfo2 "
-"--now (systemd distro)"
-msgstr ""
-"Győződjön meg arról, hogy a hardinfo2 szolgáltatás engedélyezve van és "
-"elindítva: sudo systemctl enable hardinfo2 --now (systemd alapú disztribúció)"
-
-msgid ""
-"Add yourself to hardinfo2 group:\n"
-"sudo usermod -a -G hardinfo2 $USER\n"
-"Logout/Reboot for groups to be updated..."
-msgstr ""
-"Addd magad a hardinfo2 csoportba:\n"
-"sudo usermod -a -G hardinfo2 $USER\n"
-"A csoporttagságok frissítéséhez lépj ki, majd lépj be újra, vagy indítsd "
-"újra a rendszert..."
-
-msgid ""
-"Any NVMe storage devices present are not listed.\n"
-"<b><i>udisks2</i></b> is required for NVMe devices."
-msgstr ""
-"A rendszerben található NVMe-tárolóeszközök nem jelennek meg a listában.\n"
-"Az NVMe-eszközök használatához a <b><i>udisks2</i></b> telepítése szükséges."
 
 msgid "Compatible"
 msgstr "Kompatibilis"
@@ -4284,8 +4266,8 @@ msgstr "A „Byte-ok felcserélése” utasítás után helyezze át az adatokat
 #. !/flag:popcnt
 msgctxt "x86-flag"
 msgid ""
-"Return the Count of Number of Bits Set to 1 instruction (Hamming weight, i."
-"e. bit count)"
+"Return the Count of Number of Bits Set to 1 instruction (Hamming weight, "
+"i.e. bit count)"
 msgstr ""
 "Adja vissza azt az utasítást, amely megszámolja, hány bit van beállítva 1-re "
 "(Hamming-súly, azaz a beállított bitek száma)"
@@ -5557,3 +5539,69 @@ msgstr "Műsorszórási cím"
 
 msgid "RAM"
 msgstr "RAM"
+
+#~ msgid "Generate _Report"
+#~ msgstr "_Jelentés"
+
+#~ msgid "Synchronize on startup"
+#~ msgstr "Feltöltés indításkor"
+
+#~ msgid "_Side Panel"
+#~ msgstr "_Oldalsáv_"
+
+#~ msgid "_Toolbar"
+#~ msgstr "_Eszköztár"
+
+#~ msgid "_Theme"
+#~ msgstr "Téma"
+
+#~ msgid "Disable Theme"
+#~ msgstr "A téma kikapcsolása"
+
+#~ msgid "Theme Motherboard"
+#~ msgstr "Téma: Alaplap"
+
+#~ msgid "Theme Graffiti"
+#~ msgstr "Téma: Graffiti"
+
+#~ msgid "Theme Anime PC"
+#~ msgstr "Téma: Anime, Számítógép"
+
+#~ msgid "Theme Tux Star"
+#~ msgstr "Téma: Tux csillag"
+
+#~ msgid "Theme PixArt"
+#~ msgstr "Téma: PixArt"
+
+#~ msgid "Theme Silicon"
+#~ msgstr "Téma: Szilícium"
+
+#~ msgid "_Information"
+#~ msgstr "_Információ"
+
+#~ msgid "_View"
+#~ msgstr "_Nézet"
+
+#~ msgid "_Help"
+#~ msgstr "_Súgó"
+
+#~ msgid "Report"
+#~ msgstr "Jelentés"
+
+#~ msgid "Update"
+#~ msgstr "Frissítés"
+
+#~ msgid "_Save"
+#~ msgstr "_Mentés"
+
+#~ msgid "Picture copied to clipboard"
+#~ msgstr "A kép másolva a vágólapra"
+
+#~ msgid "Could not capture picture"
+#~ msgstr "A kép nem készült el"
+
+#~ msgid "Copy as picture"
+#~ msgstr "Másolás képként"
+
+#~ msgid "Stop"
+#~ msgstr "Megszakítás"

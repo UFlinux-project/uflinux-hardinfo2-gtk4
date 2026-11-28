@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-09-19 16:15+0200\n"
+"POT-Creation-Date: 2026-11-28 20:40+0000\n"
 "PO-Revision-Date: 2026-04-17 00:40+0200\n"
 "Last-Translator: hwspeedy\n"
 "Language-Team: \n"
@@ -517,50 +517,29 @@ msgstr ""
 "dette program; hvis ikke, skriv til Free Software Foundation, Inc., 51 "
 "Franklin St, Fifth Floor, Boston, MA 02110-1301 USA"
 
-msgid "Generate _Report"
-msgstr "Generer _Rapport"
+msgid "_Generate Report"
+msgstr ""
 
-msgid "Synchronize"
-msgstr "Synkroniser"
+msgid "_Synchronize"
+msgstr "_Synkroniser"
 
-msgid "Synchronize on startup"
-msgstr "Synkroniser ved opstart"
+msgid "_Copy to Clipboard"
+msgstr ""
 
 msgid "_Quit"
 msgstr "_Afslut"
 
-msgid "_Side Panel"
-msgstr "_Sidepanel_"
-
-msgid "_Toolbar"
-msgstr "_Værktøjslinje"
-
-msgid "_Theme"
-msgstr "_Tema"
-
-msgid "Disable Theme"
-msgstr "Deaktiver tema"
-
-msgid "Theme Motherboard"
-msgstr "Tema bundkort"
-
-msgid "Theme Graffiti"
-msgstr "Tema Graffiti"
-
-msgid "Theme Anime PC"
-msgstr "Tema Anime PC"
-
-msgid "Theme Tux Star"
-msgstr "Tema Tux Star"
-
-msgid "Theme PixArt"
-msgstr "Tema PixArt"
-
-msgid "Theme Silicon"
-msgstr "Tema Silicium"
-
 msgid "_Refresh"
 msgstr "_Opdater"
+
+msgid "Show _Side Pane"
+msgstr ""
+
+msgid "_Search"
+msgstr ""
+
+msgid "Synchronize On _Startup"
+msgstr ""
 
 msgid "HardInfo2 _Web Site"
 msgstr "HardInfo2 _Web side"
@@ -577,47 +556,38 @@ msgstr "_Rapportér fejl"
 msgid "_About HardInfo2"
 msgstr "_Om HardInfo2"
 
-msgid "_Information"
-msgstr "_Oplysninger"
-
-msgid "_View"
-msgstr "_Visning"
-
-msgid "_Help"
-msgstr "_Hjælp"
-
 msgid "Refresh"
 msgstr "Opdater"
 
-msgid "Report"
-msgstr "Rapport"
+msgid "Generate Report"
+msgstr "Generer rapport"
 
-msgid "Update"
-msgstr "Opdatering"
+msgid "Synchronize"
+msgstr "Synkroniser"
+
+msgid "Update available"
+msgstr ""
 
 msgid "Search"
 msgstr "Søg"
 
+msgid "Main Menu"
+msgstr ""
+
 msgid "Save File"
 msgstr "Gem fil"
 
-msgid "_Cancel"
-msgstr "_Annuller"
-
-msgid "_Save"
-msgstr "_Gem"
-
 msgid "Cannot create ReportContext. Programming bug?"
 msgstr "Kan ikke oprette Rapport indhold. Programmeringfejl?"
-
-msgid "Open the report with your web browser?"
-msgstr "Åbne rapporten med din webbrowser?"
 
 msgid "_No"
 msgstr "_Nej"
 
 msgid "_Open"
 msgstr "_Åben"
+
+msgid "Open the report with your web browser?"
+msgstr "Åbne rapporten med din webbrowser?"
 
 msgid "Generating report..."
 msgstr "Generer rapport..."
@@ -627,9 +597,6 @@ msgstr "Rapport gemt."
 
 msgid "Error while creating the report."
 msgstr "Fejl under oprettelse af rapporten."
-
-msgid "Generate Report"
-msgstr "Generer rapport"
 
 msgid ""
 "<big><b>Generate Report</b></big>\n"
@@ -644,6 +611,9 @@ msgstr "Vælg _Ingen"
 msgid "Select _All"
 msgstr "Vælg _Alle"
 
+msgid "_Cancel"
+msgstr "_Annuller"
+
 msgid "_Generate"
 msgstr "_Generer"
 
@@ -656,9 +626,15 @@ msgstr "Søgning ikke tilgængelig"
 msgid "Benchmark"
 msgstr "Benchmark"
 
+msgid "Dismiss"
+msgstr ""
+
 #, c-format
 msgid "%s - System Information and Benchmark"
 msgstr "%s - Systemoplysninger og benchmark"
+
+msgid "Starting..."
+msgstr ""
 
 #, c-format
 msgid ""
@@ -678,20 +654,11 @@ msgstr ""
 "\n"
 "Venligst fix ved at installere manuelt"
 
-msgid "Picture copied to clipboard"
-msgstr "Billede kopieret til udklipsholderen"
-
-msgid "Could not capture picture"
-msgstr "Kunne ikke tage et billede"
-
 msgid "Copy selected row"
 msgstr "Kopiér den markerede række"
 
 msgid "Copy all rows"
 msgstr "Kopiér alle rækker"
-
-msgid "Copy as picture"
-msgstr "Kopier som billede"
 
 msgid "Copy all text"
 msgstr "Kopiér al tekst"
@@ -714,6 +681,24 @@ msgstr "<b>%s → Resume</b>"
 
 msgid "Updating..."
 msgstr "Opdaterer..."
+
+msgid "Progress"
+msgstr ""
+
+msgid "Name"
+msgstr "Navn"
+
+msgid "Extra1"
+msgstr ""
+
+msgid "Extra2"
+msgstr ""
+
+msgid "Value"
+msgstr "Værdi"
+
+msgid "_Close"
+msgstr ""
 
 msgid ""
 "<big><b>Synchronize with Central Database</b></big>\n"
@@ -752,106 +737,54 @@ msgstr "Bruger Manual"
 msgid "Privacy Policy"
 msgstr "Privatlivspolitik"
 
-msgid "_Synchronize"
-msgstr "_Synkroniser"
-
 #, c-format
 msgid "Synchronizing: %s"
 msgstr "Synkroniserer: %s"
 
-msgid "CPU Blowfish (Single-thread)"
-msgstr "CPU Blowfish (Enkelt-tråd)"
+msgid "This Machine"
+msgstr "Denne maskine"
 
-msgid "CPU Blowfish (Multi-thread)"
-msgstr "CPU Blowfish (Multi-tråd)"
+msgid "Results"
+msgstr "Resultater"
 
-msgid "CPU Blowfish (Multi-core)"
-msgstr "CPU Blowfish (Multi-kerne)"
+msgid "GPU"
+msgstr "GPU"
 
-msgid "CPU Zlib"
-msgstr "CPU Zlib"
+msgid "Storage"
+msgstr "Lagerplads"
 
-msgid "CPU CryptoHash"
-msgstr "CPU CryptoHash"
+msgid "CPU Config"
+msgstr "CPU Konfig"
 
-msgid "CPU Fibonacci"
-msgstr "CPU Fibonacci"
+msgid "CPU"
+msgstr "CPU"
 
-msgid "CPU N-Queens"
-msgstr "CPU N-Dronninger"
+#, c-format
+msgid "Benchmarking: <b>%s</b>."
+msgstr "Benchmarker: <b>%s</b>."
 
-msgid "FPU FFT"
-msgstr "FPU FFT"
-
-msgid "FPU Raytracing (Single-thread)"
-msgstr "FPU Raytracing (Enkelt-tråd)"
-
-msgid "Internal Network Speed"
-msgstr "Intern Netværkshastighed"
-
-msgid "SysBench CPU (Single-thread)"
-msgstr "SysBench CPU (Enkelt-tråd)"
-
-msgid "SysBench CPU (Multi-thread)"
-msgstr "SysBench CPU (Multi-tråd)"
-
-msgid "SysBench CPU (Four threads)"
-msgstr "SysBench CPU (Fire tråde)"
-
-msgid "SysBench Memory (Single-thread)"
-msgstr "SysBench Memory (Enkelt-tråd)"
-
-msgid "SysBench Memory (Two threads)"
-msgstr "SysBench Memory (To tråde)"
-
-msgid "SysBench Memory (Quad threads)"
-msgstr "SysBench Memory (Fire tråde)"
-
-msgid "SysBench Memory (Multi-thread)"
-msgstr "SysBench Memory (Multi-tråd)"
-
-msgid "GPU Drawing"
-msgstr "GPU-tegning"
-
-msgid "GPU OpenGL Drawing"
-msgstr "GPU OpenGL Tegning"
-
-msgid "GPU OpenGL Drawing2"
-msgstr "GPU OpenGL Tegning2"
-
-msgid "GPU Vulkan Drawing"
-msgstr "GPU Vulkan Tegning"
-
-msgid "Storage R/W Speed"
-msgstr "Lager R/W Hastighed"
-
-msgid "Cache/Memory"
-msgstr "Cache/Memory"
-
-msgid "Results in events/second. Higher is better."
-msgstr "Resultater i events/sekund. Højere er bedre."
-
-msgid "Results in MiB/second. Higher is better."
-msgstr "Resultater i MiB/sekund. Højere er bedre."
-
-msgid "Results in Gbits/s. Higher is better."
-msgstr "Resultater i Gbits/s. Højere er bedre."
-
-msgid "Results in HIMarks. Higher is better."
-msgstr "Resultater i HIMarks. Højere er bedre."
+#, c-format
+msgid "Benchmarking: %s"
+msgstr "Benchmarker: %s"
 
 msgid ""
-"Results in HIMarks. Higher is better.\n"
-"Many Desktop Environments only uses software."
+"Please do not move your mouse\n"
+"or press any keys."
 msgstr ""
-"Resultater i HIMarks. Højere er bedre.Mange Skrivebords Miljø bruger kun "
-"software."
+"Venligst ikke flytte musen\n"
+"eller trykke på taster."
 
-msgid "Results in MB/s. Higher is better."
-msgstr "Resultater i MB/s. Højere er bedre."
+msgid "_Stop"
+msgstr ""
 
-msgid "Results in FPS. Higher is better."
-msgstr "Resultater i FPS. Højere er bedre."
+msgid "Benchmarks"
+msgstr "Benchmarks"
+
+msgid "Perform tasks and compare with other systems"
+msgstr "Udfør opgaver og sammenlign med andre systemer"
+
+msgid "Receive benchmark results"
+msgstr "Modtag benchmarkresultater"
 
 #. !/ Used for an unknown value. Having it in only one place cleans up the .po
 #. * line references
@@ -948,20 +881,11 @@ msgstr "CPU navn"
 msgid "CPU Description"
 msgstr "CPU-beskrivelse"
 
-msgid "CPU Config"
-msgstr "CPU Konfig"
-
 msgid "Threads Available"
 msgstr "Tråde tilgængelige"
 
-msgid "GPU"
-msgstr "GPU"
-
 msgid "OpenGL Renderer"
 msgstr "OpenGL Fremviser"
-
-msgid "Storage"
-msgstr "Lagerplads"
 
 msgid "Memory"
 msgstr "Hukommelse"
@@ -990,47 +914,102 @@ msgstr "midt"
 msgid "cfg_val"
 msgstr "cfg_val"
 
-msgid "This Machine"
-msgstr "Denne maskine"
+msgid "CPU Blowfish (Single-thread)"
+msgstr "CPU Blowfish (Enkelt-tråd)"
 
-msgid "Results"
-msgstr "Resultater"
+msgid "CPU Blowfish (Multi-thread)"
+msgstr "CPU Blowfish (Multi-tråd)"
 
-msgid "CPU"
-msgstr "CPU"
+msgid "CPU Blowfish (Multi-core)"
+msgstr "CPU Blowfish (Multi-kerne)"
 
-#, c-format
-msgid "Benchmarking: <b>%s</b>."
-msgstr "Benchmarker: <b>%s</b>."
+msgid "CPU Zlib"
+msgstr "CPU Zlib"
 
-#, c-format
-msgid "Benchmarking: %s"
-msgstr "Benchmarker: %s"
+msgid "CPU CryptoHash"
+msgstr "CPU CryptoHash"
 
-msgid "Stop"
-msgstr "Stop"
+msgid "CPU Fibonacci"
+msgstr "CPU Fibonacci"
+
+msgid "CPU N-Queens"
+msgstr "CPU N-Dronninger"
+
+msgid "FPU FFT"
+msgstr "FPU FFT"
+
+msgid "FPU Raytracing (Single-thread)"
+msgstr "FPU Raytracing (Enkelt-tråd)"
+
+msgid "Internal Network Speed"
+msgstr "Intern Netværkshastighed"
+
+msgid "SysBench CPU (Single-thread)"
+msgstr "SysBench CPU (Enkelt-tråd)"
+
+msgid "SysBench CPU (Multi-thread)"
+msgstr "SysBench CPU (Multi-tråd)"
+
+msgid "SysBench CPU (Four threads)"
+msgstr "SysBench CPU (Fire tråde)"
+
+msgid "SysBench Memory (Single-thread)"
+msgstr "SysBench Memory (Enkelt-tråd)"
+
+msgid "SysBench Memory (Two threads)"
+msgstr "SysBench Memory (To tråde)"
+
+msgid "SysBench Memory (Quad threads)"
+msgstr "SysBench Memory (Fire tråde)"
+
+msgid "SysBench Memory (Multi-thread)"
+msgstr "SysBench Memory (Multi-tråd)"
+
+msgid "GPU Drawing"
+msgstr "GPU-tegning"
+
+msgid "GPU OpenGL Drawing"
+msgstr "GPU OpenGL Tegning"
+
+msgid "GPU OpenGL Drawing2"
+msgstr "GPU OpenGL Tegning2"
+
+msgid "GPU Vulkan Drawing"
+msgstr "GPU Vulkan Tegning"
+
+msgid "Storage R/W Speed"
+msgstr "Lager R/W Hastighed"
+
+msgid "Cache/Memory"
+msgstr "Cache/Memory"
+
+msgid "Results in events/second. Higher is better."
+msgstr "Resultater i events/sekund. Højere er bedre."
+
+msgid "Results in MiB/second. Higher is better."
+msgstr "Resultater i MiB/sekund. Højere er bedre."
+
+msgid "Results in Gbits/s. Higher is better."
+msgstr "Resultater i Gbits/s. Højere er bedre."
+
+msgid "Results in HIMarks. Higher is better."
+msgstr "Resultater i HIMarks. Højere er bedre."
 
 msgid ""
-"Please do not move your mouse\n"
-"or press any keys."
+"Results in HIMarks. Higher is better.\n"
+"Many Desktop Environments only uses software."
 msgstr ""
-"Venligst ikke flytte musen\n"
-"eller trykke på taster."
+"Resultater i HIMarks. Højere er bedre.Mange Skrivebords Miljø bruger kun "
+"software."
 
-msgid "Benchmarks"
-msgstr "Benchmarks"
+msgid "Results in MB/s. Higher is better."
+msgstr "Resultater i MB/s. Højere er bedre."
 
-msgid "Perform tasks and compare with other systems"
-msgstr "Udfør opgaver og sammenlign med andre systemer"
+msgid "Results in FPS. Higher is better."
+msgstr "Resultater i FPS. Højere er bedre."
 
-msgid "Receive benchmark results"
-msgstr "Modtag benchmarkresultater"
-
-msgid "Audio Devices"
-msgstr "Lydudstyr"
-
-msgid "Audio Adapter"
-msgstr "Lydadapter"
+msgid "GPU Benchmarking..."
+msgstr ""
 
 msgid "Summary"
 msgstr "Sammendrag"
@@ -1214,9 +1193,6 @@ msgstr "Mark"
 msgid "Description"
 msgstr "Beskrivelse"
 
-msgid "Value"
-msgstr "Værdi"
-
 msgid "Virtual (Xen)"
 msgstr "Virtuel (Xen)"
 
@@ -1256,6 +1232,9 @@ msgstr "Skærmadapter"
 
 msgid "Session Display Server"
 msgstr "Session Skærm Server"
+
+msgid "Audio Devices"
+msgstr "Lydudstyr"
 
 msgid "Input Devices"
 msgstr "Inputenheder"
@@ -1412,9 +1391,6 @@ msgstr "CPU-sårbarheder"
 
 msgid "Loaded Modules"
 msgstr "Indlæste moduler"
-
-msgid "Name"
-msgstr "Navn"
 
 msgid "Date & Time"
 msgstr "Dato"
@@ -1594,6 +1570,9 @@ msgid ""
 msgstr ""
 "Vulkan's <i><b>vulkaninfo</b></i> værktøj er nødvendige for Vulkan "
 "information."
+
+msgid "Audio Adapter"
+msgstr "Lydadapter"
 
 msgid "Variable"
 msgstr "Variabel"
@@ -1900,6 +1879,9 @@ msgstr "Version: "
 msgid "MATE Desktop Environment "
 msgstr "MATE Skrivebord Miljø "
 
+msgid "Not X11"
+msgstr ""
+
 #, c-format
 msgid "Unknown (Window Manager: %s)"
 msgstr "Ukendt (Window Manager: %s)"
@@ -1968,8 +1950,115 @@ msgstr "Brugerinformation"
 msgid "Default Shell"
 msgstr "Standard Shell"
 
+msgid "Graphics Processors"
+msgstr "Grafikprocessorer"
+
+msgid "Monitors"
+msgstr "Monitorer"
+
+msgid "PCI Devices"
+msgstr "PCI-enheder"
+
+msgid "USB Devices"
+msgstr "USB-enheder"
+
+msgid "Firmware"
+msgstr "Firmware"
+
+msgid "Battery"
+msgstr "Batteri"
+
+msgid "Sensors"
+msgstr "Sensorer"
+
+msgid "System DMI"
+msgstr "System DMI"
+
+msgid "Memory Devices"
+msgstr "Hukommelsesenheder"
+
+msgid "Device Tree"
+msgstr "Enhedstræ"
+
+msgid "Resources"
+msgstr "Ressourcer"
+
+msgid "Released"
+msgstr "Udgivet"
+
+msgid "Release Date"
+msgstr "Udgivelses Dato"
+
+msgid "Distro and CPU Supported Profiles"
+msgstr "Distro og CPU Supporteret Profiler"
+
+msgid "WSL2"
+msgstr "WSL2"
+
+msgid "Sensor"
+msgstr "Sensor"
+
+msgid "Serial Number"
+msgstr "Serienummer"
+
 msgid "Model"
 msgstr "Model"
+
+msgid "Devices"
+msgstr "Enheder"
+
+msgid "Update CPU database"
+msgstr "Opdater CPU database"
+
+msgid "Update PCI ID listing"
+msgstr "Opdater PCI ID-liste"
+
+msgid "Update USB ID listing"
+msgstr "Opdater USB ID-liste"
+
+msgid "Update EDID vendor codes"
+msgstr "Opdater EDID-leverandørkoder"
+
+msgid "Update IEEE OUI vendor codes"
+msgstr "Opdater IEEE OUI-leverandørkoder"
+
+msgid "Update SD card manufacturer information"
+msgstr "Opdater SD-kortproducentoplysninger"
+
+msgid "Update CPU flags database"
+msgstr "Opdater CPU-flagdatabase"
+
+msgid "Gathers information about hardware devices"
+msgstr "Samler information om hardwareenheder"
+
+msgid "A copy of <i><b>pci.ids</b></i> is not available on the system."
+msgstr "En kopi af <i><b>pci.ids</b></i> er ikke tilgængelig på systemet."
+
+msgid "A full <i><b>pci.ids</b></i> is not available on the system."
+msgstr "En fuld <i><b>pci.ids</b></i> er ikke tilgængelig på systemet."
+
+msgid ""
+"Ensure hardinfo2 service is enabled+started: sudo systemctl enable hardinfo2 "
+"--now (systemd distro)"
+msgstr ""
+"Check at hardinfo2 service er enabled+startet: sudo systemctl enable "
+"hardinfo2 --now (systemd distro)"
+
+msgid ""
+"Add yourself to hardinfo2 group:\n"
+"sudo usermod -a -G hardinfo2 $USER\n"
+"Logout/Reboot for groups to be updated..."
+msgstr ""
+"Tilføj dig selv til hardinfo2 gruppen: sudo groupadd hardinfo2\n"
+"sudo usermod -a -G hardinfo2 $USER\n"
+"Logud/Reboot for at grupper opdateres..."
+
+msgid ""
+"Any NVMe storage devices present are not listed.\n"
+"<b><i>udisks2</i></b> is required for NVMe devices."
+msgstr ""
+"Eventuelle tilstedeværende NVMe-lagerenheder er ikke på listen.\n"
+"<b><i>udisks2</i></b> er påkrævet for NVMe-enheder."
 
 msgid "Platform String"
 msgstr "Platformstreng"
@@ -2390,113 +2479,6 @@ msgid ""
 msgstr ""
 "[Ingen batterier]\n"
 "Ingen batterier fundet på dette system=\n"
-
-msgid "Graphics Processors"
-msgstr "Grafikprocessorer"
-
-msgid "Monitors"
-msgstr "Monitorer"
-
-msgid "PCI Devices"
-msgstr "PCI-enheder"
-
-msgid "USB Devices"
-msgstr "USB-enheder"
-
-msgid "Firmware"
-msgstr "Firmware"
-
-msgid "Battery"
-msgstr "Batteri"
-
-msgid "Sensors"
-msgstr "Sensorer"
-
-msgid "System DMI"
-msgstr "System DMI"
-
-msgid "Memory Devices"
-msgstr "Hukommelsesenheder"
-
-msgid "Device Tree"
-msgstr "Enhedstræ"
-
-msgid "Resources"
-msgstr "Ressourcer"
-
-msgid "Released"
-msgstr "Udgivet"
-
-msgid "Release Date"
-msgstr "Udgivelses Dato"
-
-msgid "Distro and CPU Supported Profiles"
-msgstr "Distro og CPU Supporteret Profiler"
-
-msgid "WSL2"
-msgstr "WSL2"
-
-msgid "Sensor"
-msgstr "Sensor"
-
-msgid "Serial Number"
-msgstr "Serienummer"
-
-msgid "Devices"
-msgstr "Enheder"
-
-msgid "Update CPU database"
-msgstr "Opdater CPU database"
-
-msgid "Update PCI ID listing"
-msgstr "Opdater PCI ID-liste"
-
-msgid "Update USB ID listing"
-msgstr "Opdater USB ID-liste"
-
-msgid "Update EDID vendor codes"
-msgstr "Opdater EDID-leverandørkoder"
-
-msgid "Update IEEE OUI vendor codes"
-msgstr "Opdater IEEE OUI-leverandørkoder"
-
-msgid "Update SD card manufacturer information"
-msgstr "Opdater SD-kortproducentoplysninger"
-
-msgid "Update CPU flags database"
-msgstr "Opdater CPU-flagdatabase"
-
-msgid "Gathers information about hardware devices"
-msgstr "Samler information om hardwareenheder"
-
-msgid "A copy of <i><b>pci.ids</b></i> is not available on the system."
-msgstr "En kopi af <i><b>pci.ids</b></i> er ikke tilgængelig på systemet."
-
-msgid "A full <i><b>pci.ids</b></i> is not available on the system."
-msgstr "En fuld <i><b>pci.ids</b></i> er ikke tilgængelig på systemet."
-
-msgid ""
-"Ensure hardinfo2 service is enabled+started: sudo systemctl enable hardinfo2 "
-"--now (systemd distro)"
-msgstr ""
-"Check at hardinfo2 service er enabled+startet: sudo systemctl enable "
-"hardinfo2 --now (systemd distro)"
-
-msgid ""
-"Add yourself to hardinfo2 group:\n"
-"sudo usermod -a -G hardinfo2 $USER\n"
-"Logout/Reboot for groups to be updated..."
-msgstr ""
-"Tilføj dig selv til hardinfo2 gruppen: sudo groupadd hardinfo2\n"
-"sudo usermod -a -G hardinfo2 $USER\n"
-"Logud/Reboot for at grupper opdateres..."
-
-msgid ""
-"Any NVMe storage devices present are not listed.\n"
-"<b><i>udisks2</i></b> is required for NVMe devices."
-msgstr ""
-"Eventuelle tilstedeværende NVMe-lagerenheder er ikke på listen.\n"
-"<b><i>udisks2</i></b> er påkrævet for NVMe-enheder."
 
 msgid "Compatible"
 msgstr "Kompatibel"
@@ -4204,8 +4186,8 @@ msgstr "Flyt data efter at have byttet bytes instruktion"
 #. !/flag:popcnt
 msgctxt "x86-flag"
 msgid ""
-"Return the Count of Number of Bits Set to 1 instruction (Hamming weight, i."
-"e. bit count)"
+"Return the Count of Number of Bits Set to 1 instruction (Hamming weight, "
+"i.e. bit count)"
 msgstr ""
 "Return antallet af bits indstillet til 1 instruktion (Hammingvægt, dvs. "
 "bitantal)"
@@ -5459,3 +5441,69 @@ msgstr "Udsendelsesadresse"
 
 msgid "RAM"
 msgstr "RAM"
+
+#~ msgid "Generate _Report"
+#~ msgstr "Generer _Rapport"
+
+#~ msgid "Synchronize on startup"
+#~ msgstr "Synkroniser ved opstart"
+
+#~ msgid "_Side Panel"
+#~ msgstr "_Sidepanel_"
+
+#~ msgid "_Toolbar"
+#~ msgstr "_Værktøjslinje"
+
+#~ msgid "_Theme"
+#~ msgstr "_Tema"
+
+#~ msgid "Disable Theme"
+#~ msgstr "Deaktiver tema"
+
+#~ msgid "Theme Motherboard"
+#~ msgstr "Tema bundkort"
+
+#~ msgid "Theme Graffiti"
+#~ msgstr "Tema Graffiti"
+
+#~ msgid "Theme Anime PC"
+#~ msgstr "Tema Anime PC"
+
+#~ msgid "Theme Tux Star"
+#~ msgstr "Tema Tux Star"
+
+#~ msgid "Theme PixArt"
+#~ msgstr "Tema PixArt"
+
+#~ msgid "Theme Silicon"
+#~ msgstr "Tema Silicium"
+
+#~ msgid "_Information"
+#~ msgstr "_Oplysninger"
+
+#~ msgid "_View"
+#~ msgstr "_Visning"
+
+#~ msgid "_Help"
+#~ msgstr "_Hjælp"
+
+#~ msgid "Report"
+#~ msgstr "Rapport"
+
+#~ msgid "Update"
+#~ msgstr "Opdatering"
+
+#~ msgid "_Save"
+#~ msgstr "_Gem"
+
+#~ msgid "Picture copied to clipboard"
+#~ msgstr "Billede kopieret til udklipsholderen"
+
+#~ msgid "Could not capture picture"
+#~ msgstr "Kunne ikke tage et billede"
+
+#~ msgid "Copy as picture"
+#~ msgstr "Kopier som billede"
+
+#~ msgid "Stop"
+#~ msgstr "Stop"
