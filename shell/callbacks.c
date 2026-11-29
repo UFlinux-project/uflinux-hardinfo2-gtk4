@@ -222,6 +222,7 @@ void cb_about(void)
     GtkWidget *about;
     gchar *copyright;
     gchar *version;
+    gboolean version_allocated = FALSE;
 
     about = gtk_about_dialog_new();
     gtk_window_set_transient_for(GTK_WINDOW(about), GTK_WINDOW(shell->window));
@@ -259,10 +260,12 @@ void cb_about(void)
     g_free(path);
     if (sscanf(VERSION, "%u.%u.%u", &a1, &a2, &a3) == 3)
         app_ver = a1 * 10000 + a2 * 100 + a3;
-    if (app_ver && (latest_ver > app_ver))
+    if (app_ver && (latest_ver > app_ver)) {
         version = g_strdup_printf("%s (Update available: %u.%u.%u)", VERSION, u1, u2, u3);
-    else
+        version_allocated = TRUE;
+    } else {
         version = (gchar *)VERSION;
+    }
 
     gtk_about_dialog_set_version(GTK_ABOUT_DIALOG(about), version);
     gtk_about_dialog_set_copyright(GTK_ABOUT_DIALOG(about), copyright);
@@ -293,7 +296,7 @@ void cb_about(void)
     shell_run_dialog(about);
 
     g_free(copyright);
-    if (version != (const gchar *)VERSION)
+    if (version_allocated)
         g_free(version);
 }
 

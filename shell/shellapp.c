@@ -418,9 +418,13 @@ void shell_message_dialog(GtkWindow *parent,
 
     (void)type; /* GtkAlertDialog has no severity icon. */
 
-    va_start(args, primary_markup);
-    markup = g_markup_vprintf_escaped(primary_markup ? primary_markup : "", args);
-    va_end(args);
+    if (primary_markup) {
+        va_start(args, primary_markup);
+        markup = g_markup_vprintf_escaped(primary_markup, args);
+        va_end(args);
+    } else {
+        markup = g_strdup("");
+    }
 
     message = markup_to_plain(markup);
 

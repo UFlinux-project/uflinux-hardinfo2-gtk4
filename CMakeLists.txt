@@ -96,7 +96,6 @@ message(STATUS "LOCALEDIR = ${CMAKE_INSTALL_FULL_LOCALEDIR}")
 
 message(STATUS "Building HardInfo2 for architecture: ${HARDINFO2_OS}-${HARDINFO2_ARCH}")
 
-#add_definitions("-std=gnu89")
 #add_definitions("-fanalyzer")
 add_definitions("-Wall")
 add_definitions("-Wextra")
@@ -106,6 +105,23 @@ add_definitions("-Wno-unused-parameter")
 add_definitions("-Wno-missing-braces")
 add_definitions("-Wformat")
 add_definitions("-Wformat-security")
+
+# Build with the C11 standard (GNU extensions kept: the code uses POSIX/GNU
+# interfaces such as strdup(), basename(), major()/minor(), fcntl(), ...).
+set(CMAKE_C_STANDARD 11)
+set(CMAKE_C_STANDARD_REQUIRED ON)
+set(CMAKE_C_EXTENSIONS ON)
+
+# Hardening flags, added only when the compiler supports them so that exotic
+# architectures (mips, sh, m68k, ...) and other toolchains keep building.
+include(CheckCCompilerFlag)
+foreach(_hardening_flag "-Werror=format-security" "-fstack-clash-protection" "-fno-plt" "-fstack-protector-strong")
+	string(REGEX REPLACE "[^A-Za-z0-9]" "" _hardening_var "${_hardening_flag}")
+	check_c_compiler_flag("${_hardening_flag}" HAVE_CFLAG_${_hardening_var})
+	if(HAVE_CFLAG_${_hardening_var})
+		add_definitions("${_hardening_flag}")
+	endif()
+endforeach()
 
 set(PACKAGE_LIBSOUP2_MINVERSION 2.42)
 set(PACKAGE_LIBGLIB2_MINVERSION 2.24)
@@ -679,7 +695,7 @@ set_source_files_properties(
 	hardinfo2/problem_marker.c
 	hardinfo2/hinote_util.c
 	PROPERTIES
-	COMPILE_FLAGS "-std=c99 -Wno-switch -Werror=implicit-function-declaration"
+	COMPILE_FLAGS "-std=c11 -Wno-switch -Werror=implicit-function-declaration"
 )
 
 foreach (_module ${HARDINFO2_MODULES})
@@ -706,7 +722,7 @@ add_library(sysobj_early STATIC
 	deps/sysobj_early/src/util_edid.c
 	deps/sysobj_early/src/format_early.c
 )
-set_target_properties(sysobj_early PROPERTIES COMPILE_FLAGS "-std=c99 -Wno-parentheses -Werror=implicit-function-declaration")
+set_target_properties(sysobj_early PROPERTIES COMPILE_FLAGS "-std=c11 -Wno-parentheses -Werror=implicit-function-declaration")
 target_link_libraries(sysobj_early m)
 
 set_source_files_properties(
@@ -761,6 +777,14 @@ target_link_libraries(hardinfo2
 	${JSON_GLIB_LIBRARIES}
 )
 set_target_properties(hardinfo2 PROPERTIES COMPILE_FLAGS "-Werror=implicit-function-declaration")
+
+# Position-independent executable (modules are shared libs and keep -fPIC).
+check_c_compiler_flag("-fPIE" HAVE_CFLAG_fPIE)
+check_c_compiler_flag("-pie" HAVE_CFLAG_pie)
+if(HAVE_CFLAG_fPIE AND HAVE_CFLAG_pie)
+	target_compile_options(hardinfo2 PRIVATE -fPIE)
+	set_target_properties(hardinfo2 PROPERTIES LINK_FLAGS "-pie")
+endif()
 
 if(${TGZ})
     SET(PACK_REQ "dmidecode,iperf3,lm_sensors,mesa-utils,sysbench,udisks2,vulkan-tools,xdg-utils,xorg-xrandr,fwupd,qt5-base")
