@@ -929,7 +929,14 @@ static void create_window(void)
     gtk_widget_set_vexpand(shell->right_vbox, TRUE);
     gtk_box_append(GTK_BOX(shell->hbox), shell->right_vbox);
 
+    /* The paned holds the information list and the detail/graph notebook, i.e.
+     * everything that should soak up the spare height.  GtkBoxLayout only hands
+     * surplus space to children whose compute_expand() is set, and GtkListView /
+     * GtkColumnView implement none of their own, so the flag has to be explicit -
+     * without it the paned collapses to its minimum height on views that hide the
+     * list (SHELL_VIEW_DETAIL) and the bottom of the window stays empty. */
     shell->vpaned = gtk_paned_new(GTK_ORIENTATION_VERTICAL);
+    gtk_widget_set_vexpand(shell->vpaned, TRUE);
     gtk_box_append(GTK_BOX(shell->right_vbox), shell->vpaned);
 
     shell->note = note_new();
@@ -1402,6 +1409,11 @@ static gboolean select_first_tree_item(gpointer data)
 {
     if (g_list_model_get_n_items(G_LIST_MODEL(shell->tree->items)) > 0)
         gtk_single_selection_set_selected(shell->tree->selection, 0);
+
+    /* Start with the keyboard inside the sidebar: without this the first Tab
+     * lands on a header bar button and the arrows do nothing at all. */
+    if (shell->tree->view)
+        gtk_widget_grab_focus(shell->tree->view);
 
     return FALSE;
 }
@@ -1975,6 +1987,40 @@ static void info_tree_set_headers_visible(gboolean visible)
     if (strip != NULL)
         gtk_widget_set_visible(strip, visible);
 }
+/* Sets the vpaned divider to a fraction of the available height.  The paned is
+ * often reconfigured before it has been allocated (a module's very first screen
+ * is built from an idle), and gtk_widget_get_height() is then 0, which used to
+ * park the handle at the very top.  Fall back to a one-shot tick callback that
+ * waits for the first real allocation. */
+static gboolean vpaned_fraction_tick(GtkWidget *widget,
+                                     GdkFrameClock *frame_clock, gpointer data)
+{
+    gint height = gtk_widget_get_height(shell->vpaned);
+    gint percent = GPOINTER_TO_INT(data);
+
+    (void)widget;
+    (void)frame_clock;
+    if (height < 2)
+        return G_SOURCE_CONTINUE;
+
+    gtk_paned_set_position(GTK_PANED(shell->vpaned), height * percent / 100);
+    return G_SOURCE_REMOVE;
+}
+
+static void set_vpaned_fraction(gfloat fraction)
+{
+    gint height = gtk_widget_get_height(shell->vpaned);
+
+    if (height >= 2) {
+        gtk_paned_set_position(GTK_PANED(shell->vpaned),
+                               (gint)(height * fraction));
+        return;
+    }
+
+    gtk_widget_add_tick_callback(shell->window, vpaned_fraction_tick,
+                                 GINT_TO_POINTER((gint)(fraction * 100)), NULL);
+}
+
 static void set_view_type(ShellViewType viewtype, gboolean reload)
 {
     gboolean type_changed = FALSE;
@@ -2013,10 +2059,8 @@ static void set_view_type(ShellViewType viewtype, gboolean reload)
         gtk_notebook_set_current_page(GTK_NOTEBOOK(shell->notebook), 1);
         gtk_widget_set_visible(shell->notebook, TRUE);
 
-        if (type_changed) {
-            gtk_paned_set_position(GTK_PANED(shell->vpaned),
-                                   gtk_widget_get_height(shell->hbox) / 2);
-        }
+        if (type_changed)
+            set_vpaned_fraction(0.5f);
         break;
     case SHELL_VIEW_LOAD_GRAPH:
         gtk_widget_set_visible(shell->info_tree->scroll, TRUE);
@@ -2024,10 +2068,8 @@ static void set_view_type(ShellViewType viewtype, gboolean reload)
         gtk_widget_set_visible(shell->notebook, TRUE);
         live_graph_clear(LIVE_GRAPH(shell->loadgraph));
 
-        if (type_changed) {
-            gtk_paned_set_position(GTK_PANED(shell->vpaned),
-                                   gtk_widget_get_height(shell->hbox) / 4 * 3);
-        }
+        if (type_changed)
+            set_vpaned_fraction(0.75f);
         break;
     case SHELL_VIEW_PROGRESS_DUAL:
 	gtk_widget_set_visible(shell->notebook, TRUE);
@@ -3131,7 +3173,11 @@ static ShellInfoTree *info_tree_new(void)
     gtk_sort_list_model_set_sorter(info->sort, info_tree_new_sorter(info));
     gtk_column_view_set_reorderable(GTK_COLUMN_VIEW(info->view), FALSE);
     gtk_column_view_set_show_row_separators(GTK_COLUMN_VIEW(info->view), TRUE);
-    gtk_column_view_set_single_click_activate(GTK_COLUMN_VIEW(info->view), TRUE);
+    /* single-click-activate is deliberately left off: GTK also selects a row
+     * when the pointer merely enters it, which made the list follow the mouse.
+     * A plain click still selects (and a double click activates). */
+    gtk_column_view_set_tab_behavior(GTK_COLUMN_VIEW(info->view),
+                                     GTK_LIST_TAB_ITEM);
 
     factory = gtk_signal_list_item_factory_new();
     g_signal_connect(factory, "setup", G_CALLBACK(info_row_setup_progress), NULL);
@@ -3278,6 +3324,63 @@ static void sidebar_selection_changed(GObject * sel, GParamSpec * pspec,
     module_selected(NULL);
 }
 
+/* GtkListView binds no key to row activation, so Return and KP_Enter are
+ * wired to list.activate-item by hand.  A key controller is used rather than
+ * a shortcut because the action needs the current selection as its argument. */
+static gboolean sidebar_key_pressed(GtkEventControllerKey * ctrl,
+                                    guint keyval, guint keycode,
+                                    GdkModifierType state, gpointer data)
+{
+    (void)ctrl;
+    (void)keycode;
+    (void)data;
+
+    if (keyval != GDK_KEY_Return && keyval != GDK_KEY_KP_Enter)
+        return FALSE;
+
+    /* Ctrl+Return is the tree expander's "toggle expand"; leave it alone. */
+    if (state & GDK_CONTROL_MASK)
+        return FALSE;
+
+    if (gtk_single_selection_get_selected(shell->tree->selection) ==
+        GTK_INVALID_LIST_POSITION)
+        return FALSE;
+
+    gtk_widget_activate_action(shell->tree->view, "list.activate-item", "u",
+        gtk_single_selection_get_selected(shell->tree->selection));
+
+    return TRUE;
+}
+
+static void sidebar_add_activate_binding(GtkWidget * view)
+{
+    GtkEventController *keys = gtk_event_controller_key_new();
+
+    g_signal_connect(keys, "key-pressed", G_CALLBACK(sidebar_key_pressed), NULL);
+    gtk_widget_add_controller(view, keys);
+}
+
+static void sidebar_row_activated(GtkListView * view, guint position,
+                                  gpointer data)
+{
+    (void)view;
+    (void)data;
+
+    /* A group heading owns no module; activating it just toggles the section. */
+    GtkTreeListRow *row = gtk_tree_list_model_get_child_row(
+        GTK_TREE_LIST_MODEL(shell->tree->model), position);
+    if (row == NULL)
+        return;
+
+    if (gtk_tree_list_row_is_expandable(row))
+        gtk_tree_list_row_set_expanded(row,
+            !gtk_tree_list_row_get_expanded(row));
+    else
+        module_selected(NULL);
+
+    g_object_unref(row);
+}
+
 static ShellTree *tree_new()
 {
     ShellTree *shelltree;
@@ -3310,7 +3413,12 @@ static ShellTree *tree_new()
     /* gtk_list_view_new() consumes both the model and the factory refs. */
     view = gtk_list_view_new(GTK_SELECTION_MODEL(shelltree->selection), factory);
     gtk_list_view_set_show_separators(GTK_LIST_VIEW(view), TRUE);
-    gtk_list_view_set_single_click_activate(GTK_LIST_VIEW(view), TRUE);
+    /* single-click-activate is deliberately left off: GTK also selects a row
+     * when the pointer merely enters it, which made the sidebar switch modules
+     * on hover.  A plain click still selects, and Return activates. */
+    gtk_list_view_set_tab_behavior(GTK_LIST_VIEW(view), GTK_LIST_TAB_ITEM);
+    sidebar_add_activate_binding(view);
+    g_signal_connect(view, "activate", G_CALLBACK(sidebar_row_activated), NULL);
 
     g_signal_connect(shelltree->selection, "notify::selected",
                      G_CALLBACK(sidebar_selection_changed), NULL);
