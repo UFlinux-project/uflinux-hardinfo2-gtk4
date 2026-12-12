@@ -17,7 +17,8 @@ makedepends="
 	desktop-file-utils
 	glib-dev
 	glslang-dev
-	gtk4.0-dev
+	gtk4.0-dev>=4.24
+	libadwaita-dev>=1.10
 	json-glib-dev
 	libdecor-dev
 	libsoup3-dev
@@ -54,8 +55,8 @@ build() {
 }
 
 check() {
-	desktop-file-validate "build/$pkgname.desktop"
-	appstreamcli validate --no-net "build/org.$pkgname.$pkgname.metainfo.xml"
+	desktop-file-validate "build/org.uflinux.SystemInformation.desktop"
+	appstreamcli validate --no-net "build/org.uflinux.SystemInformation.metainfo.xml"
 }
 
 package() {

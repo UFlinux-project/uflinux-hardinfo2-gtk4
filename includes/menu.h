@@ -37,8 +37,7 @@
 #define HI_ACT_UPDATES      "updates"
 #define HI_ACT_REPORT_BUG   "report-bug"
 
-/* Registers the window action group and search bar, and returns the header
- * bar to install with gtk_window_set_titlebar(). */
+/* Registers the window actions and returns the content header. */
 GtkWidget *menu_init(Shell *shell);
 
 #endif	/* __MENU_H__ */

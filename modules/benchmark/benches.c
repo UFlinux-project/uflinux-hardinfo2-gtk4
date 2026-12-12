@@ -89,7 +89,8 @@ void scan_benchmark_gui(gboolean reload)
 
     if (params.run_benchmark) {
         int argc = 0;
-        ui_init(&argc, NULL);
+        if (!ui_init(&argc, NULL))
+            return;
     }
 
     if (params.gui_running || params.run_benchmark) {
@@ -99,73 +100,6 @@ void scan_benchmark_gui(gboolean reload)
     }
     scanned = TRUE;
 }
-
-//Note: Same order as entries, used for json to server
-static char *entries_english_name[] = {
-            "CPU Blowfish (Single-thread)",
-            "CPU Blowfish (Multi-thread)",
-            "CPU Blowfish (Multi-core)",
-            "CPU Zlib",
-            "CPU CryptoHash",
-            "CPU Fibonacci",
-            "CPU N-Queens",
-            "FPU FFT",
-            "FPU Raytracing (Single-thread)",
-            "Internal Network Speed",
-            "SysBench CPU (Single-thread)",
-            "SysBench CPU (Multi-thread)",
-            "SysBench CPU (Four threads)",
-            "SysBench Memory (Single-thread)",
-            "SysBench Memory (Two threads)",
-            "SysBench Memory (Quad threads)",
-            "SysBench Memory (Multi-thread)",
-            "GPU Drawing"
-#if(HARDINFO2_QT5)
-	    ,"GPU OpenGL Drawing"
-#endif
-#if(HARDINFO2_QT6)
-	    ,"GPU OpenGL Drawing2"
-#endif
-#if(HARDINFO2_VK)
-	    ,"GPU Vulkan Drawing"
-#endif
-	    ,"Storage R/W Speed"
-	    ,"Cache/Memory"
-};
-
-//Note: Same order as entries
-static int entries_btimer[] = {
-    7,//"CPU Blowfish (Single-thread)",
-    7,//"CPU Blowfish (Multi-thread)",
-    7,//"CPU Blowfish (Multi-core)",
-    7,//"CPU Zlib",
-    5,//"CPU CryptoHash",
-    5,//"CPU Fibonacci",
-    5,//"CPU N-Queens",
-    5,//"FPU FFT",
-    5,//"FPU Raytracing (Single-thread)",
-    10,//"Internal Network Speed",
-    7,//"SysBench CPU (Single-thread)",
-    7,//"SysBench CPU (Multi-thread)",
-    7,//"SysBench CPU (Four threads)",
-    7,//"SysBench Memory (Single-thread)",
-    7,//"SysBench Memory (Two threads)",
-    7,//"SysBench Memory (Quad threads)",
-    7,//"SysBench Memory (Multi-thread)",
-    15,//"GPU Drawing"
-#if(HARDINFO2_QT5)
-    4,//,"GPU OpenGL Drawing"
-#endif
-#if(HARDINFO2_QT6)
-    4,//,"GPU OpenGL Drawing"
-#endif
-#if(HARDINFO2_VK)
-    3,//,"GPU Vulkan Drawing"
-#endif
-    4,//,"Storage R/W Speed"
-    5,//,"Cache/Memory"
-};
-
 
 static ModuleEntry entries[BENCHMARK_N_ENTRIES + 1] = {
     [BENCHMARK_BLOWFISH_SINGLE] =

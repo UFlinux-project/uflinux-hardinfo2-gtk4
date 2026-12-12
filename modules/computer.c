@@ -1135,7 +1135,7 @@ gchar *get_memory_total(void)
 
 gchar *get_memory_desc(void)
 {
-    gchar *avail = g_strdup(get_memory_total());
+    gchar *avail = get_memory_total();
     double k = avail ? (double)strtol(avail, NULL, 10) : 0;
     if (k) {
         g_free(avail);avail = NULL;

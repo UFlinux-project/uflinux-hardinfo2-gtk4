@@ -116,7 +116,7 @@ static void toggle_stateful(GSimpleAction *action, void (*apply)(gboolean, gpoin
 static void side_pane_apply(gboolean visible, gpointer data)
 {
     (void)data;
-    shell_set_side_pane_visible(visible);
+    adw_overlay_split_view_set_show_sidebar(ADW_OVERLAY_SPLIT_VIEW(shell_get_main_shell()->split), visible);
 }
 
 static void sync_startup_apply(gboolean enabled, gpointer data)
@@ -137,20 +137,19 @@ static void act_sync_startup(GSimpleAction *action, GVariant *param, gpointer d)
     toggle_stateful(action, sync_startup_apply, d);
 }
 
+static void act_pages(GSimpleAction *action, GVariant *param, gpointer data)
+{
+    Shell *shell = data;
+    adw_overlay_split_view_set_show_sidebar(ADW_OVERLAY_SPLIT_VIEW(shell->split), TRUE);
+    gtk_widget_grab_focus(shell->filter);
+}
+
 static void act_search(GSimpleAction *action, GVariant *param, gpointer data)
 {
     Shell *shell = data;
-
-    (void)action; (void)param;
-
-    if (!shell->search_bar)
-        return;
-
-    gboolean mode = !gtk_search_bar_get_search_mode(GTK_SEARCH_BAR(shell->search_bar));
-
-    gtk_search_bar_set_search_mode(GTK_SEARCH_BAR(shell->search_bar), mode);
-    if (mode)
-        gtk_widget_grab_focus(shell->search_entry);
+    GtkSearchBar *bar = GTK_SEARCH_BAR(shell->search_bar);
+    gtk_search_bar_set_search_mode(bar, TRUE);
+    gtk_widget_grab_focus(shell->search_entry);
 }
 
 /* ── menu model ──────────────────────────────────────────────────────────── */
@@ -161,26 +160,27 @@ static GMenuModel *build_menu_model(void)
     GMenu *view, *help;
 
     g_menu_append(menu, _("_Generate Report"), "win." HI_ACT_REPORT);
-    g_menu_append(menu, _("_Synchronize"), "win." HI_ACT_SYNC);
+    g_menu_append(menu, _("_Download Data…"), "win." HI_ACT_SYNC);
     g_menu_append(menu, _("_Copy to Clipboard"), "win." HI_ACT_COPY);
-    g_menu_append(menu, _("_Quit"), "win." HI_ACT_QUIT);
+    g_menu_append(menu, _("Search _Pages"), "win.pages");
 
     view = g_menu_new();
     g_menu_append(view, _("_Refresh"), "win." HI_ACT_REFRESH);
     g_menu_append(view, _("Show _Side Pane"), "win." HI_ACT_SIDE_PANE);
     g_menu_append(view, _("_Search"), "win." HI_ACT_SEARCH);
-    g_menu_append(view, _("Synchronize On _Startup"), "win." HI_ACT_SYNC_STARTUP);
+    g_menu_append(view, _("Download Data on _Startup"), "win." HI_ACT_SYNC_STARTUP);
     g_menu_append_section(menu, NULL, G_MENU_MODEL(view));
     g_object_unref(view);
 
     help = g_menu_new();
-    g_menu_append(help, _("HardInfo2 _Web Site"), "win." HI_ACT_WEBSITE);
-    g_menu_append(help, _("_Help - User Guide"), "win." HI_ACT_HELP);
-    g_menu_append(help, _("_Update HardInfo2"), "win." HI_ACT_UPDATES);
+    g_menu_append(help, _("Project _Website"), "win." HI_ACT_WEBSITE);
+    g_menu_append(help, _("HardInfo2 User _Guide"), "win." HI_ACT_HELP);
+    g_menu_append(help, _("Open in _Store"), "win." HI_ACT_UPDATES);
     g_menu_append(help, _("_Report bug"), "win." HI_ACT_REPORT_BUG);
-    g_menu_append(help, _("_About HardInfo2"), "win." HI_ACT_ABOUT);
+    g_menu_append(help, _("_About System Information"), "win." HI_ACT_ABOUT);
     g_menu_append_section(menu, NULL, G_MENU_MODEL(help));
     g_object_unref(help);
+    g_menu_append(menu, _("_Quit"), "win." HI_ACT_QUIT);
 
     return G_MENU_MODEL(menu);
 }
@@ -199,41 +199,27 @@ static GtkWidget *header_button(const gchar *icon, const gchar *tooltip,
     return btn;
 }
 
-static GtkWidget *build_header_bar(void)
+static GtkWidget *build_header_bar(Shell *shell)
 {
-    GtkWidget *bar = gtk_header_bar_new();
+    AdwHeaderBar *bar = ADW_HEADER_BAR(adw_header_bar_new());
+    shell->title = adw_window_title_new(_("Overview"), NULL);
+    adw_header_bar_set_title_widget(bar, shell->title);
+    adw_header_bar_pack_start(bar, header_button("sidebar-show-symbolic", _("Toggle Sidebar"),
+                                                 "win." HI_ACT_SIDE_PANE));
     GtkWidget *menu_btn = gtk_menu_button_new();
-
-    gtk_header_bar_set_show_title_buttons(GTK_HEADER_BAR(bar), TRUE);
-
-    gtk_header_bar_pack_start(GTK_HEADER_BAR(bar),
-                              header_button("view-refresh-symbolic", _("Refresh"),
-                                            "win." HI_ACT_REFRESH));
-    gtk_header_bar_pack_start(GTK_HEADER_BAR(bar),
-                              header_button("document-save-symbolic", _("Generate Report"),
-                                            "win." HI_ACT_REPORT));
-    gtk_header_bar_pack_start(GTK_HEADER_BAR(bar),
-                              header_button("emblem-synchronizing-symbolic", _("Synchronize"),
-                                            "win." HI_ACT_SYNC));
-
-    /* The "update available" entry is revealed by check_for_updates(). */
-    GtkWidget *update_btn = header_button("go-down-symbolic", _("Update available"),
-                                          "win." HI_ACT_UPDATES);
-    gtk_widget_set_visible(update_btn, FALSE);
-    gtk_header_bar_pack_start(GTK_HEADER_BAR(bar), update_btn);
-    shell_set_update_button(update_btn);
-
-    gtk_header_bar_pack_end(GTK_HEADER_BAR(bar),
-                            header_button("system-search-symbolic", _("Search"),
-                                          "win." HI_ACT_SEARCH));
-
-    /* Primary menu: every command, including the ones above. */
     gtk_menu_button_set_icon_name(GTK_MENU_BUTTON(menu_btn), "open-menu-symbolic");
+    gtk_menu_button_set_primary(GTK_MENU_BUTTON(menu_btn), TRUE);
     gtk_widget_set_tooltip_text(menu_btn, _("Main Menu"));
-    gtk_menu_button_set_menu_model(GTK_MENU_BUTTON(menu_btn), build_menu_model());
-    gtk_header_bar_pack_end(GTK_HEADER_BAR(bar), menu_btn);
-
-    return bar;
+    g_autoptr(GMenuModel) model = build_menu_model();
+    gtk_menu_button_set_menu_model(GTK_MENU_BUTTON(menu_btn), model);
+    adw_header_bar_pack_end(bar, menu_btn);
+    GtkWidget *search = header_button("system-search-symbolic", _("Find in Table"),
+                                      "win." HI_ACT_SEARCH);
+    g_object_bind_property(search, "sensitive", search, "visible", G_BINDING_SYNC_CREATE);
+    adw_header_bar_pack_end(bar, search);
+    adw_header_bar_pack_end(bar, header_button("view-refresh-symbolic", _("Refresh"),
+                                               "win." HI_ACT_REFRESH));
+    return GTK_WIDGET(bar);
 }
 
 /* ── search bar ──────────────────────────────────────────────────────────── */
@@ -243,11 +229,11 @@ static GtkWidget *build_search_bar(Shell *shell)
     GtkWidget *bar = gtk_search_bar_new();
 
     shell->search_entry = gtk_search_entry_new();
-    gtk_widget_set_size_request(shell->search_entry, 320, -1);
+    gtk_search_entry_set_placeholder_text(GTK_SEARCH_ENTRY(shell->search_entry), _("Find in table"));
     gtk_search_bar_set_child(GTK_SEARCH_BAR(bar), shell->search_entry);
     gtk_search_bar_connect_entry(GTK_SEARCH_BAR(bar), GTK_EDITABLE(shell->search_entry));
     gtk_search_bar_set_show_close_button(GTK_SEARCH_BAR(bar), TRUE);
-    gtk_search_bar_set_key_capture_widget(GTK_SEARCH_BAR(bar), shell->window);
+
 
     g_signal_connect(shell->search_entry, "activate", G_CALLBACK(on_search_clicked), NULL);
 
@@ -268,6 +254,7 @@ static void set_accel(GtkApplication *app, const gchar *detailed, const gchar *a
 GtkWidget *menu_init(Shell *shell)
 {
     static const GActionEntry entries[] = {
+        { "pages",             act_pages,         NULL, NULL,    NULL },
         { HI_ACT_REPORT,       act_report,       NULL, NULL,    NULL },
         { HI_ACT_SYNC,         act_sync,         NULL, NULL,    NULL },
         { HI_ACT_SYNC_STARTUP, act_sync_startup, NULL, "false", NULL },
@@ -295,6 +282,9 @@ GtkWidget *menu_init(Shell *shell)
         GtkApplication *app = hardinfo_app_get();
 
         if (app) {
+            set_accel(app, "win.pages", "<Control>k");
+            set_accel(app, "win." HI_ACT_SIDE_PANE, "F9");
+            set_accel(app, "win." HI_ACT_REPORT, "<Control>s");
             set_accel(app, "win." HI_ACT_REFRESH, "<Control>r");
             set_accel(app, "win." HI_ACT_QUIT, "<Control>q");
             set_accel(app, "win." HI_ACT_SEARCH, "<Control>f");
@@ -302,5 +292,5 @@ GtkWidget *menu_init(Shell *shell)
         }
     }
 
-    return build_header_bar();
+    return build_header_bar(shell);
 }

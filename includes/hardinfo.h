@@ -41,7 +41,6 @@ typedef enum {
 
 typedef struct _ModuleEntry		ModuleEntry;
 typedef struct _ModuleAbout		ModuleAbout;
-typedef struct _FileTypes		FileTypes;
 typedef struct _ProgramParameters	ProgramParameters;
 
 struct _ProgramParameters {
@@ -66,19 +65,12 @@ struct _ProgramParameters {
   gint     topiccached;
   gchar   *topic;
   gchar   *run_benchmark;
-  gchar   *bench_user_note;
+  gchar   *window_manager; /* captured on the GTK thread before loading modules */
   gchar   *result_format;
   gchar   *path_lib;
   gchar   *path_data;
   gchar   *path_locale;
   gchar   *argv0;
-};
-
-struct _FileTypes {
-  gchar	*name;
-  gchar *mime_type;
-  gchar *extension;
-  gpointer data;
 };
 
 struct _ModuleEntry {
@@ -103,16 +95,6 @@ void   remove_linefeed(gchar *str);
 gchar *strreplace_chr(gchar *string, gchar replace, gchar new_char);
 gchar *strreplace(gchar *string, gchar *replace, gchar *replacement);
 gchar* fixline(gchar *st, gchar* handle_line(gchar*));
-
-/* Widget utility functions */
-void widget_set_cursor(GtkWidget *widget, const char *cursor_name);
-
-/* GtkFileDialog utility functions */
-GListStore *file_types_build_filters(FileTypes *file_types);
-const gchar *file_types_extension_for_name(FileTypes *file_types, const gchar *name);
-const gchar *file_types_extension_for_filename(FileTypes *file_types, const gchar *filename);
-gpointer  file_types_get_data_by_name(FileTypes *file_types, gchar *name);
-gchar    *file_chooser_build_filename(const gchar *filename, const gchar *extension);
 
 /* Misc utility functions */
 int          get_systype(void);
@@ -186,8 +168,6 @@ gchar *hardinfo_clean_label(const gchar *v, int replacing);
 /* hardinfo uses the values as {ht,x}ml, apparently */
 gchar *hardinfo_clean_value(const gchar *v, int replacing);
 
-/* Same as hardinfo_spawn_command_line_sync(), but calls shell_status_pulse()
- * before. */
 gboolean hardinfo_spawn_command_line_sync(const gchar *command_line,
                                           gchar **standard_output,
                                           gchar **standard_error,

@@ -26,18 +26,13 @@ typedef struct _SyncEntry SyncEntry;
 struct _SyncEntry {
     const gchar *name;
     const gchar *file_name;
-
-    gchar *(*generate_contents_for_upload)(gsize *size);
-
-    gboolean selected;
-    gboolean optional;
 };
 
 void sync_manager_add_entry(SyncEntry *entry);
 void sync_manager_clear_entries(void);
 void sync_manager_show(GtkWidget *parent);
-gint sync_manager_count_entries(void);
 
-void sync_manager_update_on_startup(int send_benchmark);
+void sync_manager_update_on_startup(void);
+void sync_manager_cancel(void);
 
 #endif /* __SYNCMANAGER_H__ */

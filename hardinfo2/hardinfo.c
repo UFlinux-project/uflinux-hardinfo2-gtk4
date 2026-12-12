@@ -139,15 +139,11 @@ int main(int argc, char **argv)
         }
     }
 
-    /* load all modules */
-    DEBUG("loading all modules");
-    modules = modules_load_all();
-
-    /* initialize vendor database */
-    vendor_init();
-
-    /* initialize moreinfo */
-    moreinfo_init();
+    if (!params.gui_running) {
+        modules = modules_load_all();
+        vendor_init();
+        moreinfo_init();
+    }
 
     if (params.run_benchmark) {
         gchar *result;
@@ -165,18 +161,13 @@ int main(int argc, char **argv)
 	/* initialize gui and start the GTK4 main loop */
 	icon_cache_init();
 
-	shell_init(modules);
-
-	DEBUG("entering gtk main loop");
-
-	hardinfo_app_run(argc, argv);
+        shell_init();
+        hardinfo_app_run(argc, argv);
+        modules = shell_shutdown();
+        g_free(params.window_manager);
     } else if (params.create_report) {
 	/* generate report */
 	gchar *report=NULL;
-
-	if(params.bench_user_note) {//synchronize without sending benchmarks
-	    sync_manager_update_on_startup(0);
-	}
 
 	DEBUG("generating report");
 
@@ -254,11 +245,6 @@ int main(int argc, char **argv)
 	    g_free(header);
 	} else {
 	    g_print("%s", report);
-	}
-
-	if(params.bench_user_note) {//synchronize
-	    if(!params.skip_benchmarks)
-	       sync_manager_update_on_startup(1);
 	}
 
 	g_free(report);

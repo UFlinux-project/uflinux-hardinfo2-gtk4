@@ -1,175 +1,63 @@
-[![Test](https://github.com/hardinfo2/hardinfo2/actions/workflows/test.yml/badge.svg)](https://github.com/hardinfo2/hardinfo2/actions/workflows/test.yml)
-[![GitHub release](https://img.shields.io/github/v/release/hardinfo2/hardinfo2?display_name=release)](https://hardinfo2.org/github?latest_release)
-[![GitHub release](https://img.shields.io/github/v/release/hardinfo2/hardinfo2?include_prereleases&label=PreRelease&color=blue&display_name=release)](https://hardinfo2.org/github?latest_prerelease)
+# UFlinux System Information
 
-HARDINFO2
-=========
+A lightweight system information and benchmarking utility for UFlinux, based on
+[HardInfo2](https://github.com/hardinfo2/hardinfo2). The command is still
+`hardinfo2`. Settings and downloaded databases stay in `$XDG_CONFIG_HOME/hardinfo2`.
 
-Hardinfo2 is based on hardinfo, which has not been released >10 years. Hardinfo2 is the reboot that was needed.
+## Desktop
 
-Hardinfo2 offers System Information and Benchmark for Linux Systems. It is able to
-obtain information from both hardware and basic software. It can benchmark your system and compare
-to other machines online.
+The overview shows the machine's processor, memory, graphics, storage, OS and
+kernel. Use **Ctrl+K** to find a page, **F9** to toggle the sidebar, **Ctrl+F**
+to find text in a table, **Ctrl+Shift+C** to copy, **Ctrl+R** to refresh and
+**Ctrl+S** to export selected sections. The sidebar overlays the page on
+narrow windows. Rows and graphs follow the system appearance.
 
-Features include:
-- Report generation (in either HTML or plain text)
-- Online Benchmarking - compare your machine against other machines
+Choose **Run Benchmark** to start a test. Browsing, refreshing and exporting
+in the GUI use existing results. The command line retains its previous local
+benchmark behavior. Use `hardinfo2 -r -s` for a report without benchmarks,
+`hardinfo2 -b 'CPU Fibonacci'` for a single test and `hardinfo2 --help` for
+all options.
 
-Status
-------
-- Capabilities: Hardinfo2 currently detects most software and hardware detected by the OS.
-- Features: Online database for exchanging benchmark results.
-- Development: Currently done by community, hwspeedy maintains
+## Data and privacy
 
-Latest Release News: [https://hardinfo2.org/news](https://hardinfo2.org/news)
+Hardware data and benchmark results stay local. **Download Data** fetches
+reference files from api.hardinfo2.org over HTTPS. Downloads can include the
+software version, release flag and requested result count.
+The service sees the connection IP address. Downloads omit CPU, machine and
+user identifiers. Startup downloads are off by default and respect existing
+preferences. Automatic downloads reuse cached files for 24 hours. The legacy `--user-note` option prints a warning and ignores its
+argument. Exported reports can contain personal details. Review them before sharing.
 
-Server code can be found here: [https://github.com/hardinfo2/server](https://github.com/hardinfo2/server)
+## Building
 
-Dependencies
-------------
-- GTK4 >=4.12 (plain GTK4 - libadwaita is not used, so any GTK theme works)
-- GLib >=2.24
-- Zlib
-- glib JSON
-- Libsoup3 >=3.00 or Libsoup24 >=2.42 (LS24: cmake -DHARDINFO2_LIBSOUP3=0 ..)
-- Qt5 >=5.10 (disable QT5/OpenGL Benchmark: cmake -DHARDINFO2_QT5=0 ..)
-- Qt6 (use QT6 instead of QT5 for OpenGL Benchmark: cmake -DHARDINFO2_QT6=1 ..)
-- Vulkan(headers), libdecor-0, glslang (disable Vulkan Benchmark: cmake -DHARDINFO2_VK=0 ..)
+Use the GNOME 51 development libraries (GTK ≥ 4.24 and libadwaita ≥ 1.10), a C11
+compiler, CMake, gettext, GLib, JSON-GLib, libsoup 3, Cairo, X11 headers and zlib.
+The GTK X11 backend is optional. The UFlinux package disables optional Qt and
+Vulkan benchmark scenes. To build the same feature set on Alpine 3.25 run
 
-GTK4's X11 backend is optional and only used to name the window manager; on a
-Wayland-only system the "Window Manager" field is simply left empty.
+```sh
+apk add build-base cmake samurai gettext-dev pkgconf gtk4.0-dev libadwaita-dev \
+    json-glib-dev libsoup3-dev libx11-dev lm-sensors-dev linux-headers zlib-dev \
+    desktop-file-utils appstream appstream-glib adwaita-icon-theme
+cmake -S . -B build -G Ninja -DCMAKE_BUILD_TYPE=Release \
+    -DHARDINFO2_QT5=0 -DHARDINFO2_QT6=0 -DHARDINFO2_VK=0
+cmake --build build
+DESTDIR="$PWD/stage" cmake --install build
+```
 
-Packaging status
---------------
-[![Packaging status](https://hardinfo2.org/repology.svg)](https://hardinfo2.org/repology.svg)
+The executable loads its modules and resources under /usr. Install the package
+or test in a disposable container using `cmake --install build`.
+See [validation](docs/validation.md) for measurements and test commands.
 
-Download and installing (Users)
--------------------------------
-Please see the user download and install page here:
-[https://hardinfo2.org/download](https://hardinfo2.org/download)
+## Optional system tools
 
-Building and installing (Developers / Testers (Thanx))
------------------------
-NOTE: Please stay on QT5 as long as possible. When distro only has QT6 change all qt5->qt6 and use build option -DHARDINFO2_QT6=1.
+Hardware detection uses dmidecode, udisks2, lm-sensors, mesa-utils, xrandr
+and xdpyinfo when available. Additional data may come from fwupd, apcupsd,
+FreeIPMI and wtmpdb. The optional service uses gawk and loads kernel modules
+to read memory module information. Some benchmarks require sysbench or iperf3.
 
-**Debian/Ubuntu/Mint/PopOS**
-- sudo apt install git cmake build-essential gettext curl
-- sudo apt install libjson-glib-dev zlib1g-dev libsoup-3.0-dev libgtk-4-dev libx11-dev libglib2.0-dev libqt5opengl5-dev qtbase5-dev
-- sudo apt install libdecor-0-dev glslang-tools (vulkan for newer distros)
-- git clone https://github.com/hardinfo2/hardinfo2
-- cd hardinfo2
-- ./tools/git_latest_release.sh (Switch to latest stable release, tools/git_unstable_master.sh for developers)
-- mkdir build
-- cd build
-- cmake ..
-- make package -j (Creates package so you do not pollute your distro and it can be updated by distro releases)
-- sudo apt install ./hardinfo2_*  (Use reinstall instead of install if already installed)
-- sudo apt install lm-sensors sysbench mesa-utils dmidecode udisks2 xdg-utils iperf3 fwupd x11-xserver-utils vulkan-tools gawk
-- hardinfo2
+## License
 
-**Fedora/CentOS/RedHat/Rocky/Alma/Oracle**
-* NOTE: CentOS 7 needs epel-release and cmake3 instead of cmake - use cmake3 instead of cmake
-* NOTE: libdecor.. can be in CRB repo
-- sudo yum install epel-release  (only CentOS 7)
-- sudo yum install git cmake gcc gcc-c++ gettext rpmdevtools curl
-- sudo yum install json-glib-devel zlib-devel libsoup3-devel gtk4-devel libX11-devel qt5-qtbase-devel
-- sudo yum install libdecor-devel wayland-devel glslang (vulkan for newer distros)
-- git clone https://github.com/hardinfo2/hardinfo2
-- cd hardinfo2
-- ./tools/git_latest_release.sh (Switch to latest stable release, tools/git_unstable_master.sh for developers)
-- mkdir build
-- cd build
-- cmake ..
-- make package -j (Creates package so you do not pollute your distro and it can be updated by distro releases)
-- sudo yum install ./hardinfo2-*  (Use reinstall instead of install if already installed)
-- sudo yum install lm_sensors sysbench glx-utils dmidecode udisks2 xdg-utils iperf3 fwupd xrandr vulkan-tools gawk
-- hardinfo2
-
-**openSUSE**: use zypper instead of yum, zypper --no-gpg-checks install ./hardinfo2-*
-libqt5-qtbase-devel instead of qt5-qtbase-devel
-
-**ArchLinux/Garuda/Manjaro/Endeavour/Artix/SystemRescue**
- - git clone https://github.com/hardinfo2/hardinfo2
- - cd hardinfo2
- - ./tools/git_latest_release.sh (Switch to latest stable release, tools/git_unstable_master.sh for developers)
- - cp tools/PKGBUILD .
- - cp tools/hardinfo2.install .
- - makepkg -cis --noextract
- - hardinfo2
-
-**Alpine/PostmarketOS**
- - git clone https://github.com/hardinfo2/hardinfo2
- - cd hardinfo2
- - ./tools/git_latest_release.sh (Switch to latest stable release, tools/git_unstable_master.sh for developers)
- - cp tools/APKBUILD .
- - abuild -r
- - apk add ~/packages/USERNAME/ARCH/hardinf2-2* --allow-untrusted
- - hardinfo2
-
-Desktop integration (UFLinux and other Wayland / GTK4 systems)
---------------------------------------------------------------
-The GUI is plain GTK4 with a header bar, so it follows the system GTK theme and
-needs no bundled themes or CSS beyond a handful of rules.  Points worth knowing
-when packaging it for a distro such as [UFLinux](https://github.com/UFlinux-project/uflinux):
-
-- **Theme and dark mode**: nothing is hardcoded. Light/dark comes from
-  `GtkSettings:gtk-interface-color-scheme` (or the legacy
-  `gtk-application-prefer-dark-theme`), so a `color-scheme=prefer-dark` setting
-  in the distro's `settings.ini` is enough.
-- **Icons**: the header bar, sidebar and notes use named icons
-  (`view-refresh-symbolic`, `document-save-symbolic`,
-  `emblem-synchronizing-symbolic`, `system-search-symbolic`, ...), so they pick
-  up the configured theme - Papirus included. Only hardware/module artwork that
-  has no themed equivalent is shipped in `pixmaps/`.
-- **Wayland**: the window is a `GtkApplicationWindow` with a `GtkHeaderBar`, so
-  client-side decorations work under labwc, Wayfire, KWin and friends as well as
-  under X11. `StartupWMClass` is set in the desktop file.
-- **No X11 requirement**: GDK's X11 backend is probed at configure time and is
-  used only to name the window manager. Building without it is supported.
-- **Screenshots**: the old built-in screenshot (an X11-only
-  `gdk_window_freeze_toplevel_updates_libgtk_only()` hack) is gone; use the
-  desktop's own screenshot tool.
-- **Everything dynamically linked**: the GUI, libsoup, json-glib, zlib and the
-  four modules (`computer.so`, `devices.so`, `network.so`, `benchmark.so`) are
-  shared objects against the system libraries - no bundled copies.
-
-**Hardinfo2 package installs the following packages as dependencies**
-- Depends:
-- **gawk**: Used by hardinfo2 service to determine System Type
-- **dmidecode**: is needed to provide DMI information.
-- **sysbench**: ver 1.0.20 - is needed to run standard sysbench benchmarks.
-- **udisks2**: is needed to provide storage information.
-- **mesa-utils**: glxinfo is needed to get OpenGL info.
-- **lm-sensors**: is needed to provide sensors values.
-- **xdg-utils**: xdg_open is used to open your browser for bugs, homepage & links.
-- **iperf3**: iperf3 is used to benchmark internal network speed.
-- **vulkan-tools**: vulkaninfo is used to display vulcan information.
-- **qt5-base**: QT5 Framework for QT5 OpenGL GPU Benchmark
-- **xcb wayland libdecor-0** : WSI Framework for Vulkan Benchmark
-- **vulkan glslang-tools** : Vulkan Framework/Shader Tool for Vulkan Benchmark
-- **Service**: Service loads SPD modules (at24/ee1004/spd5118) to display SPD info for your DIMMs memory. Show addresses for iomem+ioports.
-- Recommends/Depends/Optional: (distro choice - prefer installed)
-- **xrandr/x11-xserver-utils**: xrandr is used to read monitor setup
-- **fwupd**: fwupd is used to read and display information about firmware in system.
-
-**User can install/setup these depending on hardware**
-- **apcupsd**: apcaccess is used for ups/battery information.
-- **mesa-vulkan-swrast/libvulkan_lvp**: Vulkan Software driver if you have no hardware vulkan driver (eg. Virtual).
-- **freeipmi-tools/freeipmi**: for showing ipmi sensors for Workstations/Servers.
-- **wtmpdb**: for showing latest boots using Who Touched My PC database.
-
-License
-------
-The Project License has been changed in 2024 from GPL2 to **GPL2 or later**
-
-Because we use LGPL2.1+ and GPL3+ code. To future proof the project, lpereira and other developers have agreed to change license of source code also to GPL2+. [530](https://github.com/hardinfo2/hardinfo2/blob/master/tools/LICENSES/github_com_lpereira_hardinfo_issues_530.pdf)  [707](https://github.com/hardinfo2/hardinfo2/blob/master/tools/LICENSES/github_com_lpereira_hardinfo_issues_707.pdf).
-
-It is all about open source and creating together - Read more about GPL license here: https://www.gnu.org/licenses/gpl-faq.html#AllCompatibility
-
-Privacy Policy
----------------
-When using the Synchronize feature in Hardinfo2, some information may be stored indefinitely in our servers.
-
-This information is completely anonymous, and is comprised solely from the machine configuration (e.g. CPU manufacturer and model, number of cores, maximum frequency of cores, GPU manufacturer and model, etc.), version of benchmarking tools used, etc. You can opt out by unticking the "Send benchmark results" entry in the Synchronize window.
-
-Both the Hardinfo2 client and its server components are open source GPL2 or Later and can be audited.
+HardInfo2 is licensed under the GPL version 2 or later. Some components use
+the LGPL 2.1 or later or the GPL 3 or later. See the [license files](tools/LICENSES)
+and the [upstream licensing discussion](https://github.com/hardinfo2/hardinfo2/issues/530).

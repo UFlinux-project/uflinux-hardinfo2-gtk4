@@ -7,7 +7,8 @@ arch=('x86_64' 'aarch64' 'riscv64')
 url="https://www.hardinfo2.org"
 license=('GPL-2.0-or-later AND GPL-3.0-or-later AND LGPL-2.1-or-later')
 depends=(
-  'gtk4'
+  'gtk4>=4.24'
+  'libadwaita>=1.10'
   'libsoup3'
   'gawk'
   'dmidecode'
@@ -49,8 +50,8 @@ build() {
 
 check() {
   cd $srcdir/build
-  desktop-file-validate "$pkgname.desktop"
-  appstreamcli validate --no-net "org.$pkgname.$pkgname.metainfo.xml"
+  desktop-file-validate "org.uflinux.SystemInformation.desktop"
+  appstreamcli validate --no-net "org.uflinux.SystemInformation.metainfo.xml"
 }
 
 package() {

@@ -1,0 +1,348 @@
+# Czech translation of the UFlinux desktop interface.
+msgid ""
+msgstr ""
+"Project-Id-Version: hardinfo2 2.3.2\n"
+"PO-Revision-Date: 2026-12-12 17:08+0100\n"
+"Last-Translator: UFlinux contributors\n"
+"Language-Team: Czech\n"
+"Language: cs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
+
+msgid "UFlinux System Information"
+msgstr "UFlinux Informace o systému"
+
+msgid "Overview"
+msgstr "Přehled"
+
+msgid "System Overview"
+msgstr "Přehled systému"
+
+msgid "Hardware"
+msgstr "Hardware"
+
+msgid "Software"
+msgstr "Software"
+
+msgid "Memory"
+msgstr "Paměť"
+
+msgid "Graphics"
+msgstr "Grafika"
+
+msgid "Kernel"
+msgstr "Jádro"
+
+msgid "Computer"
+msgstr "Počítač"
+
+msgid "Devices"
+msgstr "Zařízení"
+
+msgid "Network"
+msgstr "Síť"
+
+msgid "Benchmarks"
+msgstr "Testy výkonu"
+
+msgid "Summary"
+msgstr "Souhrn"
+
+msgid "Operating System"
+msgstr "Operační systém"
+
+msgid "Security"
+msgstr "Zabezpečení"
+
+msgid "Kernel Modules"
+msgstr "Moduly jádra"
+
+msgid "Boots"
+msgstr "Spuštění systému"
+
+msgid "Languages"
+msgstr "Jazyky"
+
+msgid "Memory Usage"
+msgstr "Využití paměti"
+
+msgid "Filesystems"
+msgstr "Souborové systémy"
+
+msgid "Display"
+msgstr "Obrazovka"
+
+msgid "Environment Variables"
+msgstr "Proměnné prostředí"
+
+msgid "Development"
+msgstr "Vývoj"
+
+msgid "Users"
+msgstr "Uživatelé"
+
+msgid "Groups"
+msgstr "Skupiny"
+
+msgid "Processor"
+msgstr "Procesor"
+
+msgid "Graphics Processors"
+msgstr "Grafické procesory"
+
+msgid "Monitors"
+msgstr "Monitory"
+
+msgid "PCI Devices"
+msgstr "Zařízení PCI"
+
+msgid "USB Devices"
+msgstr "Zařízení USB"
+
+msgid "Firmware"
+msgstr "Firmware"
+
+msgid "Printers"
+msgstr "Tiskárny"
+
+msgid "Battery"
+msgstr "Baterie"
+
+msgid "Sensors"
+msgstr "Senzory"
+
+msgid "Input Devices"
+msgstr "Vstupní zařízení"
+
+msgid "Storage"
+msgstr "Úložiště"
+
+msgid "System DMI"
+msgstr "DMI systému"
+
+msgid "Memory Devices"
+msgstr "Paměťové moduly"
+
+msgid "Device Tree"
+msgstr "Strom zařízení"
+
+msgid "Resources"
+msgstr "Prostředky"
+
+msgid "Interfaces"
+msgstr "Rozhraní"
+
+msgid "IP Connections"
+msgstr "Připojení IP"
+
+msgid "Routing Table"
+msgstr "Směrovací tabulka"
+
+msgid "ARP Table"
+msgstr "Tabulka ARP"
+
+msgid "DNS Servers"
+msgstr "Servery DNS"
+
+msgid "Statistics"
+msgstr "Statistiky"
+
+msgid "Shared Directories"
+msgstr "Sdílené složky"
+
+msgid "_Generate Report"
+msgstr "_Vytvořit zprávu"
+
+msgid "_Download Data…"
+msgstr "_Stáhnout data…"
+
+msgid "_Copy to Clipboard"
+msgstr "_Kopírovat do schránky"
+
+msgid "Search _Pages"
+msgstr "Hledat _stránky"
+
+msgid "_Refresh"
+msgstr "_Obnovit"
+
+msgid "Show _Side Pane"
+msgstr "Zobrazit _postranní panel"
+
+msgid "_Search"
+msgstr "_Hledat"
+
+msgid "Download Data on _Startup"
+msgstr "Stahovat data při s_puštění"
+
+msgid "Project _Website"
+msgstr "_Web projektu"
+
+msgid "HardInfo2 User _Guide"
+msgstr "_Příručka k aplikaci HardInfo2"
+
+msgid "Open in _Store"
+msgstr "Otevřít v o_bchodě"
+
+msgid "_Report bug"
+msgstr "Nahlásit _chybu"
+
+msgid "_About System Information"
+msgstr "O _aplikaci Informace o systému"
+
+msgid "_Quit"
+msgstr "_Ukončit"
+
+msgid "Toggle Sidebar"
+msgstr "Přepnout postranní panel"
+
+msgid "Main Menu"
+msgstr "Hlavní nabídka"
+
+msgid "Find in Table"
+msgstr "Hledat v tabulce"
+
+msgid "Find in table"
+msgstr "Hledat v tabulce"
+
+msgid "Refresh"
+msgstr "Obnovit"
+
+msgid "Search pages"
+msgstr "Hledat stránky"
+
+msgid "No matching pages"
+msgstr "Žádné odpovídající stránky"
+
+msgid "No matches"
+msgstr "Žádné výsledky"
+
+msgid "Copied to clipboard"
+msgstr "Zkopírováno do schránky"
+
+msgid "Copy All Text"
+msgstr "Kopírovat všechen text"
+
+msgid "Copy Selected Row"
+msgstr "Kopírovat vybraný řádek"
+
+msgid "Copy All Rows"
+msgstr "Kopírovat všechny řádky"
+
+msgid "Name"
+msgstr "Název"
+
+msgid "Value"
+msgstr "Hodnota"
+
+msgid "Progress"
+msgstr "Průběh"
+
+msgid "Unavailable"
+msgstr "Nedostupné"
+
+msgid "Information unavailable"
+msgstr "Informace nejsou dostupné"
+
+msgid "No information available"
+msgstr "Nejsou dostupné žádné informace"
+
+msgid "Dismiss"
+msgstr "Skrýt"
+
+msgid "Run Benchmark"
+msgstr "Spustit test"
+
+msgid "Running benchmark…"
+msgstr "Probíhá test výkonu…"
+
+msgid "_Stop"
+msgstr "_Zastavit"
+
+msgid "Benchmark stopped"
+msgstr "Test byl zastaven"
+
+msgid "Benchmark failed. Check that the required tools are installed."
+msgstr "Test selhal. Zkontrolujte, zda jsou nainstalovány potřebné nástroje."
+
+msgid "Benchmark comparisons"
+msgstr "Porovnání výkonu"
+
+msgid "This Machine"
+msgstr "Tento počítač"
+
+msgid "Results"
+msgstr "Výsledky"
+
+msgid "No data available"
+msgstr "Nejsou dostupná žádná data"
+
+msgid "No entries were found for this section. Refresh to check again."
+msgstr "Tato část neobsahuje žádné položky. Zkuste ji obnovit."
+
+msgid "Generate Report"
+msgstr "Vytvořit zprávu"
+
+msgid "Generating report…"
+msgstr "Vytváří se zpráva…"
+
+msgid "_Save…"
+msgstr "_Uložit…"
+
+msgid "Save Report"
+msgstr "Uložit zprávu"
+
+msgid "Report saved"
+msgstr "Zpráva byla uložena"
+
+msgid "Could not save report"
+msgstr "Zprávu se nepodařilo uložit"
+
+msgid "Could not generate the report"
+msgstr "Zprávu se nepodařilo vytvořit"
+
+msgid "_Close"
+msgstr "_Zavřít"
+
+msgid "Open"
+msgstr "Otevřít"
+
+msgid "Plain Text"
+msgstr "Prostý text"
+
+msgid "Shell Dump"
+msgstr "Výpis pro shell"
+
+msgid "Format"
+msgstr "Formát"
+
+msgid "Sections"
+msgstr "Části"
+
+msgid "Reports may contain personal data. Only existing benchmark results are included."
+msgstr "Zprávy mohou obsahovat osobní údaje. Zahrnou se pouze stávající výsledky testů."
+
+msgid "All"
+msgstr "Vše"
+
+msgid "None"
+msgstr "Nic"
+
+msgid "Cancel"
+msgstr "Zrušit"
+
+msgid "Download"
+msgstr "Stáhnout"
+
+msgid "Download Data"
+msgstr "Stáhnout data"
+
+msgid "Data downloaded"
+msgstr "Data byla stažena"
+
+msgid "Download databases from HardInfo2. Hardware details and benchmark results stay on this computer."
+msgstr "Stáhnout databáze z HardInfo2. Informace o hardwaru a výsledky testů zůstanou v tomto počítači."
+
+msgid "System information and benchmarks for UFlinux, based on HardInfo2."
+msgstr "Informace o systému a testy výkonu pro UFlinux založené na HardInfo2."

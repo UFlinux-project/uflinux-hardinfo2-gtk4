@@ -1,681 +1,122 @@
-/*
- * livegraph.c - A live-updating graph widget for GTK 2, 3 and 4.
- *
- * Compiles against GTK2, GTK3 or GTK4 from the same source using the
- * version macros in the installed headers. Provides a custom widget that
- * keeps a ring buffer of samples and redraws itself as data is pushed.
- *
- * Written by: hwspeedy
- * License: GPL2+
- *
- */
-
-#include <float.h>
+// SPDX-License-Identifier: GPL-2.0-or-later
+// Based on the HardInfo2 live graph by hwspeedy.
+#include <adwaita.h>
 #include <math.h>
-#include <stdlib.h>
-#include <string.h>
-
-#include <gtk/gtk.h>
 #include "livegraph.h"
 
-/* Plain RGBA (kept as a private struct so the widget has no GTK-version
- * dependency in its internals). */
+#define CAPACITY 1800
 typedef struct {
-    double r, g, b, a;
-} LgRGBA;
+    double time, value;
+} Sample;
 
-typedef struct _LiveGraphClass LiveGraphClass;
+typedef struct {
+    Sample samples[CAPACITY];
+    guint count, next;
+    char unit[24];
+} History;
 
-struct _LiveGraph {
-    GtkWidget parent;
-
-    /* Ring buffer of normalized samples in [0,1], one per signal.
-     * Flat array of size n_signals * max_samples, indexed as
-     * [signal * max_samples + pos]. Allocated on the heap to keep the
-     * GObject instance size small (GTK4 requires instance_size <= 65535). */
-    gdouble *samples;
-    gint    n_signals;
-    gint    max_samples;
-    gint    write_pos;
-    gint    count;
-
-    /* Monotonic timestamp (seconds) at which each sample frame was pushed,
-     * plus the base time used to compute the elapsed seconds. */
-    gdouble *sample_time;
-    gdouble  t0;
-
-    /* How many of the most recent samples to display. */
-    gint    window;
-
-    LiveGraphTheme theme;       /* requested theme (auto/light/dark) */
-
-    /* Color sets chosen at render time based on the resolved theme. */
-    LgRGBA bg_color;
-    LgRGBA grid_color;
-    LgRGBA border_color;
-    LgRGBA label_color;
-
-    LgRGBA *line_colors_dark;
-    LgRGBA *line_colors_light;
-    LgRGBA *line_colors;        /* -> one of the two palettes, active */
-
-    gint    selected_line;      /* signal index drawn thicker, -1 = none */
-};
-
-struct _LiveGraphClass {
-    GtkWidgetClass parent_class;
-};
-
-#define LIVE_TYPE_GRAPH    (live_graph_get_type ())
-#define LIVE_GRAPH(obj)    (G_TYPE_CHECK_INSTANCE_CAST ((obj), LIVE_TYPE_GRAPH, LiveGraph))
-#define LIVE_IS_GRAPH(obj) (G_TYPE_CHECK_INSTANCE_TYPE ((obj), LIVE_TYPE_GRAPH))
-
-GType live_graph_get_type (void) G_GNUC_CONST;
-
-G_DEFINE_TYPE (LiveGraph, live_graph, GTK_TYPE_WIDGET)
-
-/* ------------------------------------------------------------------ */
-/* Public API                                                          */
-/* ------------------------------------------------------------------ */
-
-static gboolean live_graph_is_dark_requested (LiveGraph *graph);
-static void     live_graph_apply_theme (LiveGraph *graph, gboolean dark);
-static void     live_graph_resolve_theme (LiveGraph *graph);
-static void     live_graph_init_palettes (LiveGraph *graph, gint n_signals);
-
-GtkWidget *
-live_graph_new (gint max_samples, gint n_signals)
+static void draw(GtkDrawingArea *area, cairo_t *cr, int width, int height, gpointer data)
 {
-    LiveGraph *graph;
-
-    if (max_samples < 2 || max_samples>10000)
-        max_samples = 2;
-    if (n_signals < 1 || n_signals>31)
-        n_signals = 1;
-    graph = g_object_new (LIVE_TYPE_GRAPH, NULL);
-
-    graph->max_samples = max_samples;
-    graph->n_signals = n_signals;
-    graph->samples = g_malloc0 (n_signals * max_samples * sizeof (gdouble));
-    graph->sample_time = g_malloc0 (max_samples * sizeof (gdouble));
-
-    /* Populate the color palettes from the dynamic signal count. */
-    live_graph_init_palettes (graph, n_signals);
-
-    /* Display the full ring buffer by default. */
-    graph->window = max_samples;
-
-    return GTK_WIDGET (graph);
-}
-
-void
-live_graph_push (LiveGraph *graph, gint signal, gdouble value)
-{
-    g_return_if_fail (LIVE_IS_GRAPH (graph));
-    g_return_if_fail (signal >= 0 && signal < graph->n_signals);
-
-    /* Store the real value as-is; only guard against non-finite input.
-     * Avoid C99 isnan()/isinf(): use self-comparison (NaN != NaN) and a
-     * magnitude check (|x| > DBL_MAX => infinity), both valid in C89. */
-    if (value != value || (value > DBL_MAX || value < -DBL_MAX))
-        value = 0.0;
-
-    graph->samples[signal * graph->max_samples + graph->write_pos] = value;
-
-    /* Advance the write position only after the last signal is pushed. */
-    if (signal == graph->n_signals - 1) {
-        graph->sample_time[graph->write_pos] =
-            (gdouble) g_get_monotonic_time () / 1000000.0 - graph->t0;
-        graph->write_pos = (graph->write_pos + 1) % graph->max_samples;
-        if (graph->count < graph->max_samples)
-            graph->count++;
-
-        /* Samples keep arriving while the graph is on a hidden page (the
-         * notebook swaps it out for the detail view); queueing a draw then
-         * only costs a wasted frame. */
-        if (gtk_widget_get_mapped (GTK_WIDGET (graph)))
-            gtk_widget_queue_draw (GTK_WIDGET (graph));
-    }
-}
-
-gint
-live_graph_n_signals (LiveGraph *graph)
-{
-    g_return_val_if_fail (LIVE_IS_GRAPH (graph), 0);
-    return graph->n_signals;
-}
-
-void
-live_graph_clear (LiveGraph *graph)
-{
-    g_return_if_fail (LIVE_IS_GRAPH (graph));
-    graph->count = 0;
-    graph->write_pos = 0;
-    gtk_widget_queue_draw (GTK_WIDGET (graph));
-}
-
-void
-live_graph_set_window (LiveGraph *graph, gint window)
-{
-    g_return_if_fail (LIVE_IS_GRAPH (graph));
-    if (window < 2)
-        window = 2;
-    if (window > graph->max_samples)
-        window = graph->max_samples;
-    graph->window = window;
-    gtk_widget_queue_draw (GTK_WIDGET (graph));
-}
-
-void
-live_graph_set_theme (LiveGraph *graph, LiveGraphTheme theme)
-{
-    g_return_if_fail (LIVE_IS_GRAPH (graph));
-    /*if (theme < LIVE_GRAPH_THEME_AUTO || theme > LIVE_GRAPH_THEME_LIGHT) theme = LIVE_GRAPH_THEME_AUTO;*/
-    graph->theme = theme;
-    live_graph_apply_theme (graph, live_graph_is_dark_requested (graph));
-    gtk_widget_queue_draw (GTK_WIDGET (graph));
-}
-
-/* Select a signal line to draw thicker for emphasis; pass -1 for none. */
-void
-live_graph_select_line (LiveGraph *graph, gint signal)
-{
-    g_return_if_fail (LIVE_IS_GRAPH (graph));
-
-    if (signal < 0)
-        signal = -1;
-    else if (signal >= graph->n_signals)
-        signal = graph->n_signals - 1;
-
-    if (graph->selected_line != signal) {
-        graph->selected_line = signal;
-        gtk_widget_queue_draw (GTK_WIDGET (graph));
-    }
-}
-
-/* ------------------------------------------------------------------ */
-/* Shared drawing helpers                                              */
-/* ------------------------------------------------------------------ */
-
-static void
-lg_set_source (cairo_t *cr, const LgRGBA *c)
-{
-    cairo_set_source_rgba (cr, c->r, c->g, c->b, c->a);
-}
-
-static void
-lg_set_color (LgRGBA *c, double r, double g, double b, double a)
-{
-    c->r = r; c->g = g; c->b = b; c->a = a;
-}
-
-/* Convert an HSV color (h in degrees, s/v in [0,1]) to RGB in [0,1]. */
-static void
-live_graph_hsv_to_rgb (double h, double s, double v,
-                       double *r, double *g, double *b)
-{
-    double c = v * s;
-    double hp = fmod (h, 360.0) / 60.0;
-    double x = c * (1.0 - fabs (fmod (hp, 2.0) - 1.0));
-    double m = v - c;
-    double rr = 0, gg = 0, bb = 0;
-
-    if (hp < 1.0)      { rr = c; gg = x; }
-    else if (hp < 2.0) { rr = x; gg = c; }
-    else if (hp < 3.0) { gg = c; bb = x; }
-    else if (hp < 4.0) { gg = x; bb = c; }
-    else if (hp < 5.0) { rr = x; bb = c; }
-    else               { rr = c; bb = x; }
-
-    *r = rr + m;
-    *g = gg + m;
-    *b = bb + m;
-}
-
-static void
-lg_hline (cairo_t *cr, const LgRGBA *c, gdouble x1, gdouble x2, gdouble y)
-{
-    lg_set_source (cr, c);
-    cairo_set_line_width (cr, 1.0);
-    cairo_move_to (cr, x1, y);
-    cairo_line_to (cr, x2, y);
-    cairo_stroke (cr);
-}
-
-/* Format a value with a compact SI suffix:
- *   K = 1e3, M = 1e6, G = 1e9, T = 1e12.
- * Magnitudes below 1e3 are printed as-is. */
-static char *
-lg_format_value (gdouble value)
-{
-    static char buf[32];
-    gdouble av = value < 0 ? -value : value;
-    const char *units[] = { "", "K", "M", "G", "T" };
-    double scales[] = { 1.0, 1e3, 1e6, 1e9, 1e12 };
-    int level = 0;
-
-    if (av >= 1e12) {
-        level = 4;
-    } else if (av >= 1e9) {
-        level = 3;
-    } else if (av >= 1e6) {
-        level = 2;
-    } else if (av >= 1e3) {
-        level = 1;
-    }
-
-    g_snprintf (buf, sizeof buf, "%.3g%s", value / scales[level], units[level]);
-    return buf;
-}
-
-/* Format an elapsed time in seconds, e.g. "2.5s", "1m05s", "2h".
- * Negative values indicate "age" (how old a sample is) and render with a
- * leading minus, e.g. "-2.5s". */
-static char *
-lg_format_time (gdouble seconds)
-{
-    static char buf[32];
-    const char *sign = "";
-    gdouble abs_s;
-    gint total;
-
-    if (seconds < 0.0) {
-        sign = "-";
-        abs_s = -seconds;
-    } else {
-        abs_s = seconds;
-    }
-
-    if (abs_s < 60.0) {
-        g_snprintf (buf, sizeof buf, "%s%.1fs", sign, abs_s);
-    } else {
-        gint mn, hr, s;
-        total = (gint) abs_s;
-        mn = total / 60;
-        hr = mn / 60;
-        mn %= 60;
-        s = total % 60;
-        if (hr > 0)
-            g_snprintf (buf, sizeof buf, "%s%dh%02d", sign, hr, mn);
-        else if (mn > 0)
-            g_snprintf (buf, sizeof buf, "%s%dm%02d", sign, mn, s);
-    }
-    return buf;
-}
-
-/* Populate the per-signal color palettes for the given number of signals.
- * Palettes are generated by cycling through a set of hue modifiers derived
- * from the signal index. */
-static void
-live_graph_init_palettes (LiveGraph *graph, gint n_signals)
-{
-    /* Base hue angles (degrees) for the dark and light palettes, cycled
-     * across signals so any count produces distinct, readable colors. */
-    static const double dark_hues[] = {
-        198.0, 32.0, 132.0, 358.0, 268.0, 175.0, 46.0, 330.0, 90.0, 40.0
-    };
-    static const double light_hues[] = {
-        208.0, 24.0, 142.0, 4.0, 276.0, 186.0, 52.0, 336.0, 90.0, 36.0
-    };
-    static const double hsv_s[] = { 0.9, 1.0, 0.9, 0.95, 0.9, 0.85, 0.95, 0.9, 0.9, 0.9 };
-    static const double dark_v[] = { 0.95, 0.9, 0.9, 0.9, 0.95, 0.9, 0.9, 0.9, 0.85, 0.9 };
-    static const double light_v[] = { 0.65, 0.65, 0.55, 0.6, 0.6, 0.55, 0.55, 0.6, 0.5, 0.55 };
-    int i;
-
-    g_free (graph->line_colors_dark);
-    g_free (graph->line_colors_light);
-    graph->line_colors_dark  = g_new0 (LgRGBA, n_signals);
-    graph->line_colors_light = g_new0 (LgRGBA, n_signals);
-
-    for (i = 0; i < n_signals; i++) {
-        double h = dark_hues[i % G_N_ELEMENTS (dark_hues)];
-        double s = hsv_s[i % G_N_ELEMENTS (hsv_s)];
-        double v = dark_v[i % G_N_ELEMENTS (dark_v)];
-        double r, g, b;
-        double h2 = light_hues[i % G_N_ELEMENTS (light_hues)];
-        double v2 = light_v[i % G_N_ELEMENTS (light_v)];
-        double lr, lg, lb;
-
-        live_graph_hsv_to_rgb (h, s, v, &r, &g, &b);
-        lg_set_color (&graph->line_colors_dark[i], r, g, b, 1.0);
-
-        live_graph_hsv_to_rgb (h2, s, v2, &lr, &lg, &lb);
-        lg_set_color (&graph->line_colors_light[i], lr, lg, lb, 1.0);
-    }
-}
-
-static void
-lg_render (LiveGraph *graph, cairo_t *cr, gint w, gint h)
-{
-    gdouble pad = 8.0;          /* outer padding (right/bottom + inner) */
-    gdouble axis_w = 42.0;      /* width reserved for Y-axis labels      */
-    gdouble axis_bottom = 18.0; /* height reserved for X-axis time labels */
-    gdouble plot_x = axis_w;    /* plot area starts after the axis       */
-    gdouble plot_y = pad;
-    gdouble plot_w = (gdouble) w - axis_w - pad;
-    gdouble plot_h = (gdouble) h - pad - axis_bottom;
-    const LgRGBA *grid;
-    const LgRGBA *border;
-    const LgRGBA *label_c;
-    LgRGBA *lines;
-    gint n;
-    gint start;
-    gboolean have;
-    gdouble vmin, vmax;
-    gdouble vspan;
-    gdouble *xs;
-    int i, s, k;
-    if (plot_w < 1 || plot_h < 1)
+    History *history = data;
+    if (history->count < 2 || width < 160 || height < 68)
         return;
 
-    /* Resolve the theme (auto-follows the app) and pick active colors. */
-    live_graph_resolve_theme (graph);
-    grid = &graph->grid_color;
-    border = &graph->border_color;
-    label_c = &graph->label_color;
-    lines = graph->line_colors;
-    if (!lines)
-        lines = graph->line_colors_dark;
-
-    /* Background. */
-    lg_set_source (cr, &graph->bg_color);
-    cairo_paint (cr);
-
-    n = graph->count;
-    if (n > graph->window)
-        n = graph->window;
-    n = n < 1 ? 1 : n;
-
-    start = graph->write_pos - n;
-    if (start < 0)
-        start += graph->max_samples;
-
-    /* ---- Autoscale: min/max over the visible window (all signals). ----
-     * NoValue samples are excluded so the scale tracks the real data. */
-    have = FALSE;
-    vmin = 0.0;
-    vmax = 0.0;
-    for (s = 0; s < graph->n_signals; s++) {
-        gint idx;
-        gdouble v;
-        for (i = 0; i < n; i++) {
-            idx = (start + i) % graph->max_samples;
-            v = graph->samples[s * graph->max_samples + idx];
-            if (v == LG_NO_VALUE)
-                continue;
-            if (!have) {
-                vmin = vmax = v;
-                have = TRUE;
-            } else {
-                if (v < vmin) vmin = v;
-                if (v > vmax) vmax = v;
-            }
-        }
+    guint first = (history->next + CAPACITY - history->count) % CAPACITY;
+    double start = history->samples[first].time;
+    double end = history->samples[(history->next + CAPACITY - 1) % CAPACITY].time;
+    double low = history->samples[first].value, high = low;
+    for (guint i = 0; i < history->count; i++) {
+        double v = history->samples[(first + i) % CAPACITY].value;
+        low = MIN(low, v);
+        high = MAX(high, v);
     }
-
-    /* Expand to a nice, stable range and guard against a flat signal. */
-    if (!have) {
-        vmin = 0.0;
-        vmax = 1.0;
-    } else {
-        gdouble lo = vmin;
-        gdouble hi = vmax;
-        gdouble span = hi - lo;
-        /* Pad by 10% on each side so peaks aren't glued to the edges. */
-        if (span < 1e-12) {
-            gdouble m = 0.5 * (lo + hi);
-            span = fabs (m) > 1e-12 ? fabs (m) : 1.0;
-            lo = m - span;
-            hi = m + span;
-        } else {
-            lo -= 0.1 * span;
-            hi += 0.1 * span;
-        }
-        vmin = lo;
-        vmax = hi;
+    if (high == low) {
+        low -= 1;
+        high += 1;
     }
-    vspan = vmax - vmin;
-    if (vspan < 1e-12)
-        vspan = 1.0;
-
-    /* ---- Y-axis labels + grid lines from the autoscaled range. ---- */
-    cairo_select_font_face (cr, "monospace", CAIRO_FONT_SLANT_NORMAL,
-                            CAIRO_FONT_WEIGHT_NORMAL);
-    cairo_set_font_size (cr, 10.0);
-    for (i = 0; i <= 4; i++) {
-        gdouble f = (gdouble) i / 4.0;
-        gdouble gy = plot_y + plot_h * (1.0 - f);
-        gdouble value = vmin + f * vspan;
-        const char *label;
-        cairo_text_extents_t te;
-
-        /* Horizontal grid line across the plot. */
-        lg_hline (cr, grid, plot_x, plot_x + plot_w, gy);
-
-        /* Value label left of the plot, vertically centered on the grid. */
-        label = lg_format_value (value);
-        lg_set_source (cr, label_c);
-        cairo_text_extents (cr, label, &te);
-        cairo_move_to (cr, plot_x - te.width - 4, gy + te.height / 2.0);
-        cairo_show_text (cr, label);
+    const char *unit = history->unit;
+    double divisor = 1;
+    if (g_str_equal(unit, "KiB") && high >= 1024) {
+        divisor = high >= 1048576 ? 1048576 : 1024;
+        unit = divisor == 1024 ? "MiB" : "GiB";
     }
-
-    /* Build x positions once (same for every signal). */
-    xs = g_newa (gdouble, n);
-    for (i = 0; i < n; i++) {
-        gdouble f = n > 1 ? (gdouble) i / (gdouble) (n - 1) : 0.5;
-        xs[i] = plot_x + f * plot_w;
+    GdkRGBA fg;
+    gtk_widget_get_color(GTK_WIDGET(area), &fg);
+    g_autoptr(PangoLayout) layout = gtk_widget_create_pango_layout(GTK_WIDGET(area), NULL);
+    double left = MIN(110, width / 3), w = width - left - 12, h = height - 46;
+    int steps = CLAMP(height / 42, 1, 4);
+    for (int i = 0; i <= steps; i++) {
+        double y = 12 + h * i / steps;
+        char label[64];
+        g_snprintf(label, sizeof label, "%.5g %s", (high - (high - low) * i / steps) / divisor, unit);
+        pango_layout_set_text(layout, label, -1);
+        pango_layout_set_width(layout, (left - 12) * PANGO_SCALE);
+        pango_layout_set_ellipsize(layout, PANGO_ELLIPSIZE_END);
+        pango_layout_set_alignment(layout, PANGO_ALIGN_RIGHT);
+        gdk_cairo_set_source_rgba(cr, &fg);
+        cairo_move_to(cr, 4, y - 9);
+        pango_cairo_show_layout(cr, layout);
+        cairo_set_source_rgba(cr, fg.red, fg.green, fg.blue, 0.18);
+        cairo_rectangle(cr, left, floor(y), w, 1);
+        cairo_fill(cr);
     }
-
-    /* Draw each signal as its own polyline in its own color. */
-    cairo_set_line_join (cr, CAIRO_LINE_JOIN_ROUND);
-    cairo_set_line_cap (cr, CAIRO_LINE_CAP_ROUND);
-
-    for (s = 0; s < graph->n_signals; s++) {
-        gboolean in_segment = FALSE;
-
-        /* The selected line is drawn thicker for emphasis. */
-        cairo_set_line_width (cr, s == graph->selected_line ? 3.2 : 1.6);
-
-        lg_set_source (cr, &lines[s]);
-        cairo_new_path (cr);
-        for (i = 0; i < n; i++) {
-            gint idx = (start + i) % graph->max_samples;
-            gdouble v = graph->samples[s * graph->max_samples + idx];
-
-            /* NoValue: break the line at this sample (no segment through it). */
-            if (v == LG_NO_VALUE) {
-                in_segment = FALSE;
-                continue;
-            }
-
-            {
-                gdouble f = (v - vmin) / vspan;
-                gdouble y = plot_y + (1.0 - f) * plot_h;
-
-                if (in_segment)
-                    cairo_line_to (cr, xs[i], y);
-                else {
-                    cairo_move_to (cr, xs[i], y);
-                    in_segment = TRUE;
-                }
-            }
-        }
-        cairo_stroke (cr);
+    gdk_cairo_set_source_rgba(cr, &fg);
+    pango_layout_set_width(layout, -1);
+    char age[32];
+    g_snprintf(age, sizeof age, "−%.0f s", end - start);
+    pango_layout_set_text(layout, age, -1);
+    cairo_move_to(cr, left, height - 26);
+    pango_cairo_show_layout(cr, layout);
+    pango_layout_set_text(layout, "0 s", -1);
+    cairo_move_to(cr, width - 36, height - 26);
+    pango_cairo_show_layout(cr, layout);
+    AdwStyleManager *style = adw_style_manager_get_default();
+    AdwAccentColor accent = adw_style_manager_get_accent_color(style);
+    GdkRGBA line;
+    adw_accent_color_to_standalone_rgba(accent, adw_style_manager_get_dark(style), &line);
+    gdk_cairo_set_source_rgba(cr, adw_style_manager_get_high_contrast(style) ? &fg : &line);
+    cairo_new_path(cr);
+    cairo_set_line_width(cr, 2);
+    cairo_set_line_join(cr, CAIRO_LINE_JOIN_ROUND);
+    for (guint i = 0; i < history->count; i++) {
+        Sample sample = history->samples[(first + i) % CAPACITY];
+        cairo_line_to(cr, left + w * (sample.time - start) / MAX(0.001, end - start),
+                      12 + h * (high - sample.value) / (high - low));
     }
-
-    /* Border around the plot area (excludes the axis labels). */
-    lg_set_source (cr, border);
-    cairo_set_line_width (cr, 1.0);
-    cairo_rectangle (cr, plot_x, plot_y, plot_w, plot_h);
-    cairo_stroke (cr);
-
-    /* ---- X-axis time labels (sample age along the bottom). ----
-     * Labels show how old each sample is: 0s / 0.5s at the newest (right)
-     * and negative values (e.g. -5.0s) going left to the oldest sample. */
-    {
-        gint newest = (start + n - 1) % graph->max_samples;
-        gdouble t_newest = graph->sample_time
-                         ? graph->sample_time[newest] : 0.0;
-        static const gdouble fracs[] = { 0.0, 0.5, 1.0 };
-        cairo_select_font_face (cr, "monospace", CAIRO_FONT_SLANT_NORMAL,
-                                CAIRO_FONT_WEIGHT_NORMAL);
-        cairo_set_font_size (cr, 10.0);
-
-        for (k = 0; k < 3; k++) {
-            gdouble f = fracs[k];
-            gint i2 = (gint) (f * (n - 1));
-            gint idx = (start + i2) % graph->max_samples;
-            gdouble age = graph->sample_time
-                        ? graph->sample_time[idx] - t_newest : 0.0;
-            const char *txt;
-            gdouble tx;
-            cairo_text_extents_t te;
-            txt = lg_format_time (age);
-            tx = plot_x + f * plot_w;
-            cairo_text_extents (cr, txt, &te);
-
-            /* Center the label at tx; clamp so it stays in the plot. */
-            if (k == 0)      tx = plot_x + 2;
-            else if (k == 2) tx = plot_x + plot_w - te.width - 2;
-            else             tx -= te.width / 2.0;
-
-            lg_set_source (cr, label_c);
-            cairo_move_to (cr, tx, plot_y + plot_h + 13);
-            cairo_show_text (cr, txt);
-        }
-    }
+    cairo_stroke(cr);
 }
 
-/* ------------------------------------------------------------------ */
-/* Theme support                                                       */
-/* ------------------------------------------------------------------ */
-
-/* Decide whether the widget should render in dark mode. For AUTO this
- * follows the application's color scheme preference. */
-static gboolean
-live_graph_is_dark_requested (LiveGraph *graph)
+GtkWidget *live_graph_new(void)
 {
-    gboolean dark = FALSE;
-
-    if (graph->theme == LIVE_GRAPH_THEME_DARK)
-        return TRUE;
-    if (graph->theme == LIVE_GRAPH_THEME_LIGHT)
-        return FALSE;
-
-    /* AUTO: honor the application's dark-mode preference. */
-    g_object_get (gtk_settings_get_default (),
-                  "gtk-application-prefer-dark-theme", &dark, NULL);
-    return !!dark;
+    GtkWidget *area = gtk_drawing_area_new();
+    History *history = g_new0(History, 1);
+    g_object_set_data(G_OBJECT(area), "history", history);
+    gtk_drawing_area_set_draw_func(GTK_DRAWING_AREA(area), draw, history, g_free);
+    gtk_widget_set_size_request(area, -1, 100);
+    return area;
 }
 
-/* Populate the active colors (bg, grid, border, line palette) from the
- * resolved theme. */
-static void
-live_graph_apply_theme (LiveGraph *graph, gboolean dark)
+void live_graph_clear(GtkWidget *graph)
 {
-    if (dark) {
-        lg_set_color (&graph->bg_color,    0.10, 0.10, 0.12, 1.0);
-        lg_set_color (&graph->grid_color,  0x46/255.0, 0x4a/255.0, 0x51/255.0, 1.0);
-        lg_set_color (&graph->border_color,0x5a/255.0, 0x5e/255.0, 0x66/255.0, 1.0);
-        lg_set_color (&graph->label_color, 1.0, 1.0, 1.0, 1.0);   /* white */
-        graph->line_colors = graph->line_colors_dark;
-    } else {
-        lg_set_color (&graph->bg_color,    0.97, 0.97, 0.97, 1.0);
-        lg_set_color (&graph->grid_color,  0xbf/255.0, 0xc4/255.0, 0xcc/255.0, 1.0);
-        lg_set_color (&graph->border_color,0x60/255.0, 0x64/255.0, 0x6b/255.0, 1.0);
-        lg_set_color (&graph->label_color, 0.0, 0.0, 0.0, 1.0);   /* black */
-        graph->line_colors = graph->line_colors_light;
-    }
+    History *history = g_object_get_data(G_OBJECT(graph), "history");
+    history->count = history->next = 0;
+    gtk_widget_queue_draw(graph);
 }
 
-static void
-live_graph_resolve_theme (LiveGraph *graph)
+void live_graph_push(GtkWidget *graph, const char *value)
 {
-    live_graph_apply_theme (graph, live_graph_is_dark_requested (graph));
-}
-
-/* ------------------------------------------------------------------ */
-/* Widget class implementation                                         */
-/* ------------------------------------------------------------------ */
-
-static void
-live_graph_finalize (GObject *object)
-{
-    LiveGraph *graph = LIVE_GRAPH (object);
-
-    g_free (graph->samples);
-    g_free (graph->sample_time);
-    g_free (graph->line_colors_dark);
-    g_free (graph->line_colors_light);
-    G_OBJECT_CLASS (live_graph_parent_class)->finalize (object);
-}
-
-static void
-live_graph_init (LiveGraph *graph)
-{
-    graph->write_pos = 0;
-    graph->count = 0;
-    graph->window = 1024;       /* overridden by the constructor capacity */
-    graph->selected_line = -1;
-
-    graph->max_samples = 1024;
-    graph->n_signals = 0;
-    graph->samples = NULL;
-    graph->sample_time = NULL;
-    graph->t0 = (gdouble) g_get_monotonic_time () / 1000000.0;
-
-    graph->theme = LIVE_GRAPH_THEME_AUTO;
-    graph->line_colors = NULL;
-    graph->line_colors_dark = NULL;
-    graph->line_colors_light = NULL;
-
-    live_graph_apply_theme (graph, TRUE);
-}
-
-/* ---------------- GTK4 widget vfuncs ---------------- */
-
-static void
-live_graph_snapshot (GtkWidget *widget, GtkSnapshot *snapshot)
-{
-    LiveGraph *graph = LIVE_GRAPH (widget);
-    graphene_rect_t bounds;
-    cairo_t *cr;
-
-    bounds = GRAPHENE_RECT_INIT (0, 0, gtk_widget_get_width (widget),
-                                 gtk_widget_get_height (widget));
-    cr = gtk_snapshot_append_cairo (snapshot, &bounds);
-    lg_render (graph, cr, (gint) bounds.size.width, (gint) bounds.size.height);
-    cairo_destroy (cr);
-}
-
-static void
-live_graph_measure (GtkWidget *widget,
-                    GtkOrientation orientation,
-                    gint for_size,
-                    gint *minimum,
-                    gint *natural,
-                    gint *minimum_baseline,
-                    gint *natural_baseline)
-{
-    (void) widget;
-    (void) orientation;
-    (void) for_size;
-    *minimum = 60;
-    *natural = 260;
-    if (minimum_baseline)
-        *minimum_baseline = -1;
-    if (natural_baseline)
-        *natural_baseline = -1;
-}
-
-static void
-live_graph_class_init (LiveGraphClass *klass)
-{
-    GObjectClass *gobject_class = G_OBJECT_CLASS (klass);
-    GtkWidgetClass *widget_class = GTK_WIDGET_CLASS (klass);
-
-    gobject_class->finalize = live_graph_finalize;
-    widget_class->snapshot = live_graph_snapshot;
-    widget_class->measure = live_graph_measure;
+    if (!gtk_widget_get_mapped(graph))
+        return;
+    History *history = g_object_get_data(G_OBJECT(graph), "history");
+    char *end;
+    double v = g_strtod(value, &end);
+    if (value == end || !isfinite(v))
+        return;
+    while (g_ascii_isspace(*end))
+        end++;
+    g_strlcpy(history->unit, strlen(end) < sizeof history->unit ? end : "", sizeof history->unit);
+    history->samples[history->next] = (Sample){g_get_monotonic_time() / 1e6, v};
+    history->count = MIN(CAPACITY, history->count + 1);
+    history->next = (history->next + 1) % CAPACITY;
+    gtk_widget_queue_draw(graph);
 }

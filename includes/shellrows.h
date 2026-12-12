@@ -16,16 +16,6 @@
  *    Foundation, Inc., 51 Franklin St, Fifth Floor, Boston, MA  02110-1301 USA
  */
 
-/*
- * Row objects backing the GTK4 sidebar GtkListView.
- *
- * The GTK3 sidebar was a GtkTreeStore whose columns pointed back at the
- * ShellModule / ShellModuleEntry that produced each row.  GtkListView shows a
- * GListModel instead, so one HiTreeItem is created per module and per visible
- * entry.  The items are built once at startup and live for the whole session,
- * which also means the sidebar never has to be rebuilt.
- */
-
 #ifndef __SHELLROWS_H__
 #define __SHELLROWS_H__
 
@@ -34,49 +24,6 @@
 #include "shell.h"
 
 G_BEGIN_DECLS
-
-#define HI_TYPE_TREE_ITEM (hi_tree_item_get_type())
-G_DECLARE_FINAL_TYPE(HiTreeItem, hi_tree_item, HI, TREE_ITEM, GObject)
-
-/* A top level row.  Its children (created lazily by GtkTreeListModel) are the
- * module's entries, reachable through hi_tree_item_get_children(). */
-HiTreeItem	*hi_tree_item_new_module(ShellModule *module);
-
-/* A leaf row.  It keeps a reference to the owning module so that a selection
- * can be resolved back to ShellModule without walking the model. */
-HiTreeItem	*hi_tree_item_new_entry(ShellModule *module,
-				      ShellModuleEntry *entry);
-
-/* The childless GListStore of a module row, or NULL for an entry row. */
-GListStore	*hi_tree_item_get_children(HiTreeItem *self);
-
-/* The module an item belongs to; entry rows return their own module. */
-ShellModule	*hi_tree_item_get_module(HiTreeItem *self);
-
-/* The entry a leaf row stands for, or NULL for a module row. */
-ShellModuleEntry *hi_tree_item_get_entry(HiTreeItem *self);
-
-const gchar	*hi_tree_item_get_markup(HiTreeItem *self);
-void		 hi_tree_item_set_markup(HiTreeItem *self, const gchar *markup);
-
-/* The row's icon, or NULL for the generic fallback.  Rows hold a GdkPaintable
- * built once from the module/entry pixbuf, which GTK4 widgets draw directly. */
-GdkPaintable	*hi_tree_item_get_icon(HiTreeItem *self);
-void		 hi_tree_item_set_icon(HiTreeItem *self, GdkPixbuf *pixbuf);
-
-/* "selected" is a property so the report dialog can bind a GtkCheckButton to
- * it; it has nothing to do with GtkSelectionModel. */
-gboolean	 hi_tree_item_get_selected(HiTreeItem *self);
-void		 hi_tree_item_set_selected(HiTreeItem *self, gboolean selected);
-
-/* Fills a sidebar store: one module row per module, each holding the entries
- * that are not MODULE_FLAG_HIDE. */
-void		 hi_tree_items_populate(GListStore *items, GSList *modules);
-
-/* GtkTreeListModelCreateModelFunc which turns a HiTreeItem into its children;
- * pass it to gtk_tree_list_model_new(). */
-GListModel	*hi_tree_item_child_model(gpointer item, gpointer user_data);
-
 
 /*
  * HiInfoRow: one row of the information list (the pane below the sidebar).

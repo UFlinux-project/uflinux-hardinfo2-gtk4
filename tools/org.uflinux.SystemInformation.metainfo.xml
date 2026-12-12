@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Copyright 2024 Hardinfo2 Project-->
+<component type="desktop-application">
+  <id>org.uflinux.SystemInformation</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-2.0-or-later</project_license>
+  <supports>
+    <control>pointing</control>
+    <control>keyboard</control>
+    <control>touch</control>
+    <control>tablet</control>
+  </supports>
+
+  <name>UFlinux System Information</name>
+  <name xml:lang="cs">UFlinux Informace o systému</name>
+  <summary>Inspect hardware, explore system details and run benchmarks</summary>
+  <summary xml:lang="cs">Prohlížejte hardware a informace o systému a měřte výkon</summary>
+  <description>
+    <p>Check the processor, memory, graphics and storage in your computer. Browse connected
+    devices, network interfaces and operating system details, or follow sensor readings over time.</p>
+    <p>Run individual benchmarks and compare your results with downloaded reference data.
+    Save selected sections as a report for troubleshooting. This UFlinux edition of HardInfo2
+    keeps your benchmark results on your computer.</p>
+  </description>
+  <url type="homepage">https://github.com/UFlinux-project/uflinux-hardinfo2-gtk4</url>
+  <url type="help">https://hardinfo2.org/userguide</url>
+  <url type="bugtracker">https://github.com/UFlinux-project/uflinux-hardinfo2-gtk4/issues</url>
+  <launchable type="desktop-id">org.uflinux.SystemInformation.desktop</launchable>
+  <provides>
+    <binary>hardinfo2</binary>
+    <id>org.hardinfo2.hardinfo2</id>
+  </provides>
+  <developer id="org.uflinux">
+    <name>UFlinux contributors</name>
+  </developer>
+  <content_rating type="oars-1.0" />
+
+  <releases>
+    <release type="stable" version="VERSION" date="RELEASE_DATE">
+      <description>
+	DESCRIPTION
+      </description>
+    </release>
+  </releases>
+  <languages>
+    <lang>cs</lang>
+    <lang>da</lang>
+    <lang>de</lang>
+    <lang>es</lang>
+    <lang>fr</lang>
+    <lang>hu</lang>
+    <lang>ko</lang>
+    <lang>pt</lang>
+    <lang>pt_BR</lang>
+    <lang>ru</lang>
+    <lang>tr</lang>
+    <lang>zh_CN</lang>
+  </languages>
+</component>

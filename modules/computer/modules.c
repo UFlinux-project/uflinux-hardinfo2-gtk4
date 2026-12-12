@@ -33,7 +33,6 @@ void kernel_module_icon_init(void)
     static SyncEntry sync_entry = {
         .name = N_("Update kernel module icon table"),
         .file_name = "kernel-module-icons.json",
-	.optional = TRUE,
     };
     sync_manager_add_entry(&sync_entry);
 }
@@ -143,7 +142,6 @@ void scan_modules_do(void) {
         FILE *modi;
         glong memory;
 
-        //if(!count--) {shell_status_pulse();count=100;}
 
         sscanf(list->data, "%63s %ld", modname, &memory);
 

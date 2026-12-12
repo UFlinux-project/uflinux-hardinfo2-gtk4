@@ -1,76 +1,36 @@
-# This starter workflow is for a CMake project running on a single platform. There is a different starter workflow if you need cross-platform coverage.
-# See: https://github.com/actions/starter-workflows/blob/main/ci/cmake-multi-platform.yml
 name: Build
 
 on:
   push:
-    branches: [ "master" ]
+    branches: [master]
   pull_request:
-    branches: [ "master" ]
-
-env:
-  # Customize the CMake build type here (Release, Debug, RelWithDebInfo, etc.)
-  BUILD_TYPE: Release
+    branches: [master]
 
 jobs:
-  build:
-    # The CMake configure and build commands are platform agnostic and should work equally well on Windows or Mac.
-    # You can convert this to a matrix build if you need cross-platform coverage.
-    # See: https://docs.github.com/en/free-pro-team@latest/actions/learn-github-actions/managing-complex-workflows#using-a-build-matrix
+  alpine:
     runs-on: ubuntu-latest
-
+    container: alpine:3.25
     steps:
-    - uses: actions/checkout@v4
-
-    - name: Install system dependencies
-      run: |
-          sudo apt update
-          sudo apt install -y libjson-glib-dev zlib1g-dev libsoup2.4-dev libsoup-3.0-dev libgtk-4-dev libglib2.0-dev libx11-dev libqt5opengl5-dev qtbase5-dev gettext libdecor-0-dev libxkbcommon-x11-dev glslang-tools
-
-    - name: Configure CMake
-      # Configure CMake in a 'build' subdirectory. `CMAKE_BUILD_TYPE` is only required if you are using a single-configuration generator such as make.
-      # See https://cmake.org/cmake/help/latest/variable/CMAKE_BUILD_TYPE.html?highlight=cmake_build_type
-      run: cmake -B ${{github.workspace}}/build -DCMAKE_BUILD_TYPE=${{env.BUILD_TYPE}}
-
-    - name: Build
-      # Build your program with the given configuration
-      run: cmake --build ${{github.workspace}}/build
-    
-    #--config ${{env.BUILD_TYPE}}
-
-#    - name: Test
-#      working-directory: ${{github.workspace}}/build
-#      # Execute tests defined by the CMake configuration.
-#      # See https://cmake.org/cmake/help/latest/manual/ctest.1.html for more detail
-#      run: ctest -C ${{env.BUILD_TYPE}}
-
-  # The GUI is plain GTK4 (>=4.12), so it also builds on a musl distribution.
-  # This job is the one that matters for UFlinux: it proves the sources build
-  # with the same dependencies as tools/APKBUILD.
-  build-alpine:
-    runs-on: ubuntu-latest
-    container: alpine:latest
-
-    steps:
-    - uses: actions/checkout@v4
-
-    - name: Install system dependencies
-      run: |
-          apk add --no-cache \
-              build-base \
-              cmake \
-              gettext-dev \
-              glib-dev \
-              gtk4.0-dev \
-              json-glib-dev \
-              libx11-dev \
-              samurai \
-              zlib-dev
-
-    - name: Configure CMake
-      # Qt and Vulkan benchmarks are left out: their Alpine -dev packages are
-      # large and they are covered by the Alpine package build, not by the GUI.
-      run: cmake -B build -G Ninja -DCMAKE_BUILD_TYPE=${{env.BUILD_TYPE}} -DHARDINFO2_QT5=0 -DHARDINFO2_QT6=0 -DHARDINFO2_VK=0
-
-    - name: Build
-      run: cmake --build build
+      - uses: actions/checkout@v4
+      - name: Install build and desktop test dependencies
+        run: |
+          apk add --no-cache build-base cmake samurai gettext-dev pkgconf clang23 lld23 \
+            gtk4.0-dev libadwaita-dev glib-dev json-glib-dev libsoup3-dev libx11-dev \
+            lm-sensors-dev linux-headers zlib-dev desktop-file-utils appstream appstream-glib \
+            adwaita-icon-theme font-dejavu dbus xvfb xdotool
+      - name: Build and install in the container
+        run: |
+          cmake -S . -B build -G Ninja -DCMAKE_BUILD_TYPE=Release \
+            -DCMAKE_C_COMPILER=clang-23 -DCMAKE_CXX_COMPILER=clang++-23 \
+            -DCMAKE_C_FLAGS_RELEASE="-Os -flto=full" \
+            -DCMAKE_EXE_LINKER_FLAGS="-flto=full -fuse-ld=lld" \
+            -DCMAKE_MODULE_LINKER_FLAGS="-flto=full -fuse-ld=lld" \
+            -DCMAKE_INSTALL_LIBDIR=lib -DHARDINFO2_QT5=0 -DHARDINFO2_QT6=0 -DHARDINFO2_VK=0
+          cmake --build build
+          cmake --install build
+          desktop-file-validate build/org.uflinux.SystemInformation.desktop
+          appstreamcli validate --no-net build/org.uflinux.SystemInformation.metainfo.xml
+      - name: Test CLI and desktop
+        run: |
+          Xvfb :91 -screen 0 1280x800x24 &
+          DISPLAY=:91 dbus-run-session -- sh tests/smoke.sh

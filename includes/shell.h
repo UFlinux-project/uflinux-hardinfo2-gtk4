@@ -18,24 +18,23 @@
 #ifndef __SHELL_H__
 #define __SHELL_H__
 
-#include <gtk/gtk.h>
+#include <adwaita.h>
+
+#define HI_APP_ID "org.uflinux.SystemInformation"
+#define HI_APP_NAME _("UFlinux System Information")
+#define HI_PROJECT "https://github.com/UFlinux-project/uflinux-hardinfo2-gtk4"
 
 #include "livegraph.h"
 
 typedef struct _Shell			Shell;
-typedef struct _ShellTree		ShellTree;
 typedef struct _ShellInfoTree		ShellInfoTree;
-typedef struct _ShellNote		ShellNote;
 typedef struct _DetailView		DetailView;
 
 typedef struct _ShellModule		ShellModule;
 typedef struct _ShellModuleMethod	ShellModuleMethod;
 typedef struct _ShellModuleEntry	ShellModuleEntry;
 
-typedef struct _ShellFieldUpdate	ShellFieldUpdate;
-typedef struct _ShellFieldUpdateSource	ShellFieldUpdateSource;
 
-typedef struct _PositionedWidget PositionedWidget;
 
 typedef enum {
     SHELL_ORDER_DESCENDING,
@@ -70,53 +69,25 @@ typedef enum {
 } ShellInfoColumns;
 
 struct _Shell {
-    GtkWidget		*window, *content;
-    GtkWidget		*status, *progress;
-    GtkWidget		*notebook;
-    /* Main row: sidebar tree + the right hand column (vpaned over the note). */
-    GtkWidget		*hbox, *vpaned, *right_vbox;
-
-    GtkWindow		*transient_dialog;
-
-    ShellTree		*tree;
-    ShellInfoTree	*info_tree;
-    ShellModule		*selected_module;
-    ShellModuleEntry	*selected;
-    ShellNote		*note;
-    DetailView		*detail_view;
-    GtkWidget		*loadgraph;
-
-    /* Header bar and its "update available" button, built by menu_init(). */
-    GtkWidget           *header_bar;
-    GtkWidget           *update_button;
-
-    /* Search bar and entry, built by menu_init(). */
-    GtkWidget           *search_bar;
-    GtkWidget           *search_entry;
-
-    ShellViewType	 view_type;
-    gboolean		 normalize_percentage;
-
-    gint		_pulses;
-    ShellOrderType	_order_type;
-
-    GKeyFile		*hosts;
+    GtkWidget *window, *split, *sidebar, *filter, *title;
+    GtkWidget *pages, *vpaned, *secondary, *note, *toasts, *run;
+    GtkWidget *loadgraph, *search_bar, *search_entry;
+    GSList *modules;
+    ShellInfoTree *info_tree;
+    ShellModuleEntry *selected;
+    DetailView *detail_view;
+    ShellViewType view_type;
+    gboolean normalize_percentage;
+    ShellOrderType _order_type;
+    GCancellable *page_cancel, *detail_cancel;
+    gboolean loading, closing;
+    GSubprocess *benchmark;
 };
 
 struct _DetailView {
     GtkWidget		*scroll;
     GtkWidget		*view;
-    GtkWidget		*detail_box;
-};
-
-struct _ShellTree {
-    GtkWidget		*scroll;
-    GtkWidget		*view;
-    GListStore		*items;
-    GtkTreeListModel	*model;
-    GtkSingleSelection	*selection;
-
-    GSList		*modules;
+    GPtrArray *values;
 };
 
 /*
@@ -148,11 +119,6 @@ struct _ShellInfoTree {
     GtkColumnViewColumn *col_progress, *col_value, *col_extra1, *col_extra2, *col_textvalue;
 };
 
-struct _ShellNote {
-    GtkWidget		*box;
-    GtkWidget		*label;
-};
-
 struct _ShellModule {
     gchar		*name;
     GdkPixbuf		*icon;
@@ -175,6 +141,8 @@ struct _ShellModuleMethod {
 struct _ShellModuleEntry {
     gchar		*name;
     GdkPixbuf		*icon;
+    const char *benchmark_name;
+    gboolean (*store_result)(gint index, const char *output);
     gchar		*icon_file;
     gboolean		 selected;
     gint		 number;
@@ -188,60 +156,22 @@ struct _ShellModuleEntry {
     gchar		*(*notefunc)  (gint entry);
 };
 
-struct _ShellFieldUpdate {
-    ShellModuleEntry	*entry;
-    gchar		*field_name;
-};
-
-struct _ShellFieldUpdateSource {
-    guint		 source_id;
-    ShellFieldUpdate	*sfu;
-};
-
-struct _PositionedWidget {
-    GtkWidget *widget;
-    gint x, y;
-};
-
-void		shell_init(GSList *modules);
-void		shell_do_reload(gboolean reload);
-
-Shell	       *shell_get_main_shell();
-
-/* Window actions (see menu.h for the action names). */
-void		shell_action_set_enabled(const gchar *action_name,
-                                         gboolean setting);
-gboolean	shell_action_get_enabled(const gchar *action_name);
-gboolean	shell_action_get_active(const gchar *action_name);
-void		shell_action_set_active(const gchar *action_name,
-                                        gboolean setting);
-
-void            shell_set_transient_dialog(GtkWindow *dialog);
-
-void		shell_set_side_pane_visible(gboolean setting);
-void		shell_set_note_from_entry(ShellModuleEntry *entry);
-
-/* Called by menu_init() to hand out the "update available" header bar button. */
-void		shell_set_update_button(GtkWidget *button);
-
-/* Copies the selected (or all) rows of the information list to the clipboard. */
-void		shell_copy_selection_to_clipboard(void);
-
-/* Search entry "activate" handler, wired up by menu_init(). */
-void		on_search_clicked(GtkWidget *widget, gpointer data);
-
-void		shell_status_update(const gchar *message);
-void		shell_status_pulse(void);
-void		shell_status_set_percentage(gint percentage);
-void		shell_status_set_enabled(gboolean setting);
-
-void		shell_view_set_enabled(gboolean setting);
-
-void		shell_clear_timeouts(Shell *shell);
-void		shell_clear_tree_models(Shell *shell);
-void		shell_clear_field_updates(void);
-void		shell_set_title(Shell *shell, char *subtitle);
-
+void shell_init(void);
+GSList *shell_shutdown(void);
+Shell *shell_get_main_shell(void);
+void shell_action_set_enabled(const gchar *name, gboolean active);
+void shell_action_set_active(const gchar *name, gboolean active);
+void shell_copy_selection_to_clipboard(void);
+void shell_do_reload(gboolean reload);
+void shell_navigate(ShellModuleEntry *entry);
+void shell_navigation_init(Shell *shell);
+void shell_navigation_populate(Shell *shell);
+void shell_toast(const char *text);
+void shell_benchmark_stop(Shell *shell);
+void shell_benchmark_run(GtkButton *button, gpointer data);
+void on_search_clicked(GtkWidget *widget, gpointer data);
+void shell_status_update(const gchar *message);
+void shell_view_set_enabled(gboolean setting);
 
 /* decode special information in keys
  *

@@ -188,104 +188,9 @@ void remove_linefeed(gchar * str)
     strend(str, '\n');
 }
 
-/* GTK4 dropped GdkCursorType and gdk_window_set_cursor(); callers now ask
- * for a named cursor directly. */
-void widget_set_cursor(GtkWidget * widget, const char *cursor_name)
-{
-    GdkCursor *cursor;
-
-    if (!gtk_widget_get_mapped(widget))
-        return;
-
-    cursor = gdk_cursor_new_from_name(cursor_name, NULL);
-    gtk_widget_set_cursor(widget, cursor);
-    g_clear_object(&cursor);
-}
-
 void nonblock_sleep(guint msec)
 {
-    shell_nonblock_sleep(msec);
-}
-
-/* GtkFileChooserDialog is deprecated in GTK4; the report dialog uses
- * GtkFileDialog instead, which takes a GListModel of GtkFileFilter and does not
- * report the filter the user picked.  The extension is therefore derived from
- * the name that was actually chosen, falling back to the first type. */
-GListStore *file_types_build_filters(FileTypes *filters)
-{
-    GListStore *store = g_list_store_new(GTK_TYPE_FILE_FILTER);
-    gint i;
-
-    for (i = 0; filters[i].name; i++) {
-        GtkFileFilter *filter = gtk_file_filter_new();
-
-	gtk_file_filter_set_name(filter, filters[i].name);
-        gtk_file_filter_add_mime_type(filter, filters[i].mime_type);
-        gtk_file_filter_add_pattern(filter, (gchar *)filters[i].extension);
-        g_list_store_append(store, filter);
-        g_object_unref(filter);
-    }
-
-    return store;
-}
-
-const gchar *file_types_extension_for_name(FileTypes *filters, const gchar *name)
-{
-    gint i;
-
-    if (!name)
-        return NULL;
-
-    for (i = 0; filters[i].name; i++) {
-        if (g_str_equal(filters[i].name, name))
-	    return filters[i].extension;
-    }
-
-    return NULL;
-}
-
-const gchar *file_types_extension_for_filename(FileTypes *filters, const gchar *filename)
-{
-    gint i;
-
-    if (!filename)
-        return NULL;
-
-    for (i = 0; filters[i].name; i++) {
-        if (g_str_has_suffix(filename, filters[i].extension))
-            return filters[i].extension;
-    }
-
-    return NULL;
-}
-
-gpointer file_types_get_data_by_name(FileTypes *filters, gchar * filename)
-{
-    gint i;
-
-    for (i = 0; filters[i].name; i++) {
-	if (g_str_has_suffix(filename, filters[i].extension)) {
-	    return filters[i].data;
-	}
-    }
-
-    return NULL;
-}
-
-gchar *file_chooser_build_filename(const gchar * filename, const gchar * extension)
-{
-    gchar *retval;
-
-    if (!filename)
-	return NULL;
-
-    if (!extension || g_str_has_suffix(filename, extension)) {
-        return g_strdup(filename);
-    }
-
-    retval = g_strconcat(filename, extension, NULL);
-
-    return retval;
+    g_usleep((gulong)msec * 1000);
 }
 
 #ifdef HARDINFO2_DEBUG
@@ -294,20 +199,7 @@ log_handler(const gchar * log_domain,
 	    GLogLevelFlags log_level,
 	    const gchar * message, gpointer user_data)
 {
-    if (!params.gui_running) {
-	/* No GUI running: spit the message to the terminal */
-	g_print("\n\n*** %s: %s\n\n",
-		(log_level & G_LOG_FLAG_FATAL) ? _("Error") : _("Warning"),
-		message);
-    } else {
-	/* Hooray! We have a GUI running! */
-	shell_message_dialog(NULL,
-			     (log_level & G_LOG_FLAG_FATAL) ?
-			     GTK_MESSAGE_ERROR : GTK_MESSAGE_WARNING,
-			     "<big><b>%s</b></big>\n\n%s",
-			     (log_level & G_LOG_FLAG_FATAL) ?
-			     _("Fatal Error") : _("Warning"), message);
-    }
+    g_log_default_handler(log_domain, log_level, message, user_data);
 }
 #endif
 
@@ -369,7 +261,7 @@ void parameters_init(int *argc, char ***argv, ProgramParameters * param)
 	 .short_name = 'u',
 	 .arg = G_OPTION_ARG_STRING,
 	 .arg_data = &bench_user_note,
-	 .description = N_("user note attached to benchmark results. Group-MachineName-ServerReq")},
+	 .description = N_("Deprecated. Benchmark uploads have been removed.")},
 	{
 	 .long_name = "result-format",
 	 .short_name = 'g',
@@ -449,24 +341,9 @@ void parameters_init(int *argc, char ***argv, ProgramParameters * param)
             param->report_format = REPORT_FORMAT_SHELL;
     }
 
-    /* check user note */
     if (bench_user_note) {
-        char *p = bench_user_note;
-	int ok=0,c=0;
-	//if( (*p!=0) && (*p!='-') ) ok=1;
-	if(*p!=0) ok=1;
-        while(ok && *p)  {
-	    if(*p=='-') c++;
-	    if(!isalpha(*p) && !isdigit(*p) && (*p!='-')) ok=0;
-	    p++;
-	}
-	if(c>2) ok=0;
-	if(strlen(bench_user_note)>50) ok=0;
-        if(ok) param->bench_user_note=bench_user_note;
-	if(!ok) {
-	    g_print(_("User Note invalid (letters+numbers Group-MachineName-ServerReq)\nUser Note params are optional and usernote can be left blank.\nHave only a group, group-MachineName and also a special request to server for the return benchmark data from server\n"));
-	    exit(1);
-	}
+        g_printerr("%s\n", _("The --user-note option is ignored. Benchmark uploads have been removed."));
+        g_free(bench_user_note);
     }
 
     /* html ok?
@@ -483,7 +360,7 @@ void parameters_init(int *argc, char ***argv, ProgramParameters * param)
 
     gchar *confdir = g_build_filename(g_get_user_config_dir(), "hardinfo2", NULL);
     if (!g_file_test(confdir, G_FILE_TEST_EXISTS)) {
-        mkdir(confdir, 0744);
+        g_mkdir_with_parents(confdir, 0700);
     }
     g_free(confdir);
 }
@@ -492,7 +369,7 @@ gint ui_init(int *argc, char ***argv)
 {
     DEBUG("initializing gtk4 UI");
 
-    g_set_application_name("HardInfo2");
+    g_set_application_name(HI_APP_NAME);
 #ifdef HARDINFO2_DEBUG
     g_log_set_handler(NULL,
 		      G_LOG_LEVEL_WARNING | G_LOG_FLAG_FATAL |
@@ -649,27 +526,14 @@ static void module_unload(ShellModule * module)
 
 void module_unload_all(GSList *modules)
 {
-    Shell *shell;
     GSList *module;
-
-    shell = shell_get_main_shell();
-
     sync_manager_clear_entries();
-    if(shell) shell_clear_timeouts(shell);
-    if(shell && params.gui_running) {
-        shell_clear_tree_models(shell);
-	shell_clear_field_updates();
-	//shell_set_title(shell, NULL);
-    }
     for (module = modules; module; module = module->next) {
         module_unload((ShellModule *)module->data);
     }
     g_slist_free(modules);
 
-    if(shell) {
-        shell->tree->modules = NULL;
-        shell->selected = NULL;
-    }
+
 }
 
 static ShellModule *module_load(gchar * filename)
@@ -678,23 +542,6 @@ static ShellModule *module_load(gchar * filename)
     gchar *tmp;
 
     module = g_new0(ShellModule, 1);
-
-    if (params.gui_running) {
-	gchar *tmpicon, *dot, *simple_name;
-
-	tmpicon = g_strdup(filename);
-
-	dot = g_strrstr(tmpicon, "." G_MODULE_SUFFIX);
-	if (dot) *dot = '\0';
-
-	simple_name = strreplace(tmpicon, "lib", "");
-
-        tmp = g_strdup_printf("%s.svg", simple_name);
-	module->icon = icon_cache_get_pixbuf(tmp);
-
-	g_free(tmp);
-	g_free(simple_name);
-    }
 
     tmp = g_build_filename(params.path_lib, "modules", filename, NULL);
     module->dll = g_module_open(tmp, G_MODULE_BIND_LAZY);
@@ -737,9 +584,6 @@ static ShellModule *module_load(gchar * filename)
 
 	    ShellModuleEntry *entry = g_new0(ShellModuleEntry, 1);
 
-	    if (params.gui_running) {
-		entry->icon = icon_cache_get_pixbuf(entries[i].icon);
-	    }
 	    entry->icon_file = entries[i].icon;
 
 	    g_module_symbol(module->dll, "hi_more_info",
@@ -754,6 +598,10 @@ static ShellModule *module_load(gchar * filename)
 	    entry->func = entries[i].callback;
 	    entry->number = i;
 	    entry->flags = entries[i].flags;
+            if (entry->flags & MODULE_FLAG_BENCHMARK) {
+                entry->benchmark_name = entries[i].name;
+                g_module_symbol(module->dll, "hi_benchmark_store", (gpointer *)&entry->store_result);
+            }
 
 	    module->entries = g_slist_append(module->entries, entry);
 
@@ -776,21 +624,6 @@ static ShellModule *module_load(gchar * filename)
     return module;
 }
 
-/*static gboolean module_in_module_list(gchar * module, gchar ** module_list)
-{
-    int i = 0;
-
-    if (!module_list)
-	return TRUE;
-
-    for (; module_list[i]; i++) {
-	if (g_str_equal(module_list[i], module))
-	    return TRUE;
-    }
-
-    return FALSE;
-}*/
-
 static gint module_cmp(gconstpointer m1, gconstpointer m2)
 {
     ShellModule *a = (ShellModule *) m1;
@@ -798,85 +631,6 @@ static gint module_cmp(gconstpointer m1, gconstpointer m2)
 
     return a->weight - b->weight;
 }
-
-/*static GSList *modules_check_deps(GSList * modules)
-{
-    GSList *mm;
-    ShellModule *module;
-
-    for (mm = modules; mm; mm = mm->next) {
-	gchar **(*get_deps) (void);
-	gchar **deps;
-	gint i;
-
-	module = (ShellModule *) mm->data;
-
-	if (g_module_symbol(module->dll, "hi_module_get_dependencies",
-			    (gpointer) & get_deps)) {
-	    for (i = 0, deps = get_deps(); deps[i]; i++) {
-		GSList *l;
-		ShellModule *m;
-		gboolean found = FALSE;
-
-		for (l = modules; l && !found; l = l->next) {
-		    m = (ShellModule *) l->data;
-		    gchar *name = g_path_get_basename(g_module_name(m->dll));
-
-		    found = g_str_equal(name, deps[i]);
-		    g_free(name);
-		}
-
-		if (!found) {
-		  if (0){//params.autoload_deps) {
-			ShellModule *mod = module_load(deps[i]);
-
-			if (mod)
-			    modules = g_slist_append(modules, mod);
-			modules = modules_check_deps(modules);	// re-check dependencies 
-
-			break;
-		    }
-
-		    if (params.gui_running) {
-			GtkWidget *dialog;
-
-			dialog = gtk_message_dialog_new(NULL,
-							GTK_DIALOG_DESTROY_WITH_PARENT,
-							GTK_MESSAGE_QUESTION,
-							GTK_BUTTONS_NONE,
-							_("Module \"%s\" depends on module \"%s\", load it?"),
-							module->name,
-							deps[i]);
-			gtk_dialog_add_buttons(GTK_DIALOG(dialog),
-					       "_No",
-					       GTK_RESPONSE_REJECT,
-					       "_Open",
-					       GTK_RESPONSE_ACCEPT, NULL);
-
-			if (gtk_dialog_run(GTK_DIALOG(dialog)) ==
-			    GTK_RESPONSE_ACCEPT) {
-			    ShellModule *mod = module_load(deps[i]);
-
-			    if (mod)
-				modules = g_slist_prepend(modules, mod);
-			    modules = modules_check_deps(modules);	// re-check dependencies 
-			} else {
-			    g_error("HardInfo2 cannot run without loading the additional module.");
-			    exit(1);
-			}
-
-			gtk_widget_destroy(dialog);
-		    } else {
-			g_error(_("Module \"%s\" depends on module \"%s\"."),
-				module->name, deps[i]);
-		    }
-		}
-	    }
-	}
-    }
-
-    return modules;
-}*/
 
 GSList *modules_load_all(void)
 {
@@ -894,7 +648,6 @@ GSList *modules_load_all(void)
         i++;
     }
 
-    //modules = modules_check_deps(modules);
     modules = g_slist_sort(modules, module_cmp);
     return modules;
 }
@@ -1317,7 +1070,6 @@ gboolean hardinfo_spawn_command_line_sync(const gchar *command_line,
                                           gint *exit_status,
                                           GError **error)
 {
-    //shell_status_pulse();
     return g_spawn_command_line_sync(command_line, standard_output,
                                      standard_error, exit_status, error);
 }

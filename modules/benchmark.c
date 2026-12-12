@@ -27,7 +27,7 @@
 #include <sys/resource.h>
 #include <sys/time.h>
 
-#include <signal.h>
+#include <math.h>
 #include <sys/types.h>
 
 #include "appf.h"
@@ -38,7 +38,7 @@
 
 bench_value bench_results[BENCHMARK_N_ENTRIES];
 
-static int btotaltimer, btimer;
+
 
 static void do_benchmark(void (*benchmark_function)(void), int entry);
 static gchar *benchmark_include_results_reverse(bench_value result,
@@ -419,8 +419,11 @@ static void append_machine_result_json(JsonArray *array,
     struct append_machine_result_json_data *data = user_data;
     bench_result *result;
 
+    if (!JSON_NODE_HOLDS_OBJECT(element_node))
+        return;
     result = bench_result_benchmarkjson(data->benchmark_name, element_node);
-    *data->result_list = g_slist_append(*data->result_list, result);
+    if (result)
+        *data->result_list = g_slist_prepend(*data->result_list, result);
 }
 
 static GSList *benchmark_include_results_json(const gchar *path,
@@ -447,7 +450,8 @@ static GSList *benchmark_include_results_json(const gchar *path,
     if (!root || (json_node_get_node_type(root) != JSON_NODE_OBJECT))  goto out;
 
     JsonObject *results = json_node_get_object(root);
-    if ( results && json_object_has_member(results,benchmark) ) {
+    if (json_object_has_member(results, benchmark) &&
+        JSON_NODE_HOLDS_ARRAY(json_object_get_member(results, benchmark))) {
       JsonArray *machines = json_object_get_array_member(results, benchmark);
 
         if (machines) {
@@ -464,24 +468,6 @@ out:
     g_object_unref(parser);
 
     return result_list;
-}
-
-static gchar *find_benchmark_conf(void)
-{
-    const gchar *config_dir = g_get_user_config_dir();
-    gchar *path;
-
-    path = g_build_filename(config_dir, "hardinfo2", "benchmark.json", NULL);
-    if (g_file_test(path, G_FILE_TEST_EXISTS))
-        return path;
-    g_free(path);
-
-    path = g_build_filename(params.path_data, "benchmark.json", NULL);
-    if (g_file_test(path, G_FILE_TEST_EXISTS))
-        return path;
-    g_free(path);
-
-    return NULL;
 }
 
 struct bench_window {
@@ -537,10 +523,13 @@ static gchar *benchmark_include_results_internal(bench_value this_machine_value,
     gchar *path;
     gint i;
 
-    path = find_benchmark_conf();
-    if (path) {
-        result_list = benchmark_include_results_json(
-            path, this_machine_value, benchmark);
+    path = g_build_filename(g_get_user_config_dir(), "hardinfo2", "benchmark.json", NULL);
+    if (g_file_test(path, G_FILE_TEST_IS_REGULAR))
+        result_list = benchmark_include_results_json(path, this_machine_value, benchmark);
+    if (!result_list) {
+        g_free(path);
+        path = g_build_filename(params.path_data, "benchmark.json", NULL);
+        result_list = benchmark_include_results_json(path, this_machine_value, benchmark);
     }
 
     /* this result */
@@ -638,142 +627,25 @@ static gchar *benchmark_include_results(bench_value result,
                                               SHELL_ORDER_ASCENDING);
 }
 
-typedef struct _BenchmarkDialog BenchmarkDialog;
-struct _BenchmarkDialog {
-    GtkWidget *dialog;
-    bench_value r;
-};
-
-static gboolean
-do_benchmark_handler(GIOChannel *source, GIOCondition condition, gpointer data)
+/* The GUI runs the CLI child only after an explicit request. This entry
+ * point is called by the serialized module worker after a successful exit. */
+gboolean hi_benchmark_store(gint index, const char *output)
 {
-    BenchmarkDialog *bench_dialog = (BenchmarkDialog *)data;
-    GIOStatus status;
-    gchar *result = NULL;
-    bench_value r = EMPTY_BENCH_VALUE;
-
-    status = g_io_channel_read_line(source, &result, NULL, NULL, NULL);
-    if (status != G_IO_STATUS_NORMAL) {
-        DEBUG("error while reading benchmark result");
-        r.result = -1.0f;
-        if(bench_dialog) bench_dialog->r = r;
-        shell_dialog_response(bench_dialog->dialog, 100);
+    if (index < 0 || index >= BENCHMARK_N_ENTRIES || !output)
         return FALSE;
-    }
-
-    if(result) r = bench_value_from_str(result);
-    if(result && bench_dialog) bench_dialog->r = r;
-
-    g_free(result);
-    shell_dialog_response(bench_dialog->dialog, GTK_RESPONSE_NONE);
-    return FALSE;
-}
-
-static gboolean benchmark_update(gpointer user_data){
-  if(btotaltimer) shell_status_set_percentage(100*(btotaltimer-btimer)/btotaltimer);
-  if(btimer) btimer--;
-  return TRUE;
+    bench_value result = bench_value_from_str(output);
+    if (!isfinite(result.result) || result.result <= 0)
+        return FALSE;
+    bench_results[index] = result;
+    return TRUE;
 }
 
 static void do_benchmark(void (*benchmark_function)(void), int entry)
 {
-    int old_priority = 0;
-
-    if (params.skip_benchmarks)
+    if (params.skip_benchmarks || params.gui_running)
         return;
 
-    if (params.gui_running && !params.run_benchmark) {
-        gchar *argv[] = {params.argv0, "-b",entries[entry].name,"-n",params.darkmode?"1":"0",NULL};
-        GPid bench_pid;
-        gint bench_stdout;
-        GtkWidget *bench_dialog = NULL;
-        GtkWidget *bench_image;
-        BenchmarkDialog *benchmark_dialog = NULL;
-        GSpawnFlags spawn_flags = G_SPAWN_STDERR_TO_DEV_NULL;
-	gchar *bench_status;
-        GtkWidget *content_area, *box, *label;
-        bench_value r = EMPTY_BENCH_VALUE;
-        GIOChannel *channel=NULL;
-        guint watch_id;
-	gchar *title;
-        gboolean done=FALSE;
-	guint btimer_id=0;
-
-        bench_results[entry] = r;
-
-	bench_status = g_strdup_printf(_("Benchmarking: <b>%s</b>."), _(entries[entry].name));
-	btotaltimer=entries_btimer[entry];
-	btimer=entries_btimer[entry];
-	benchmark_update(NULL);
-        shell_status_update(bench_status);
-	g_free(bench_status);
-
-	title=g_strdup_printf(_("Benchmarking: %s"),_(entries[entry].name));
-	bench_dialog = shell_dialog_new(GTK_WINDOW(shell_get_main_shell()->transient_dialog),
-					title);
-	g_free(title);
-
-	content_area = shell_dialog_get_content_area(bench_dialog);
-
-        bench_image = icon_cache_get_image_at_size(entries[entry].icon, 64, 64);
-
-	box = gtk_box_new(GTK_ORIENTATION_HORIZONTAL, 1);
-	label = gtk_label_new (_("Please do not move your mouse\nor press any keys."));
-
-	gtk_widget_set_halign (bench_image, GTK_ALIGN_START);
-
-	gtk_box_append (GTK_BOX(box), bench_image);
-	gtk_box_append (GTK_BOX(box), label);
-	gtk_box_append (GTK_BOX(content_area), box);
-
-        shell_dialog_add_action_widget(bench_dialog,
-                                       gtk_button_new_with_mnemonic(_("_Stop")),
-                                       GTK_RESPONSE_ACCEPT);
-
-	gtk_window_set_deletable(GTK_WINDOW(bench_dialog), FALSE);
-
-        benchmark_dialog = g_new0(BenchmarkDialog, 1);
-        benchmark_dialog->dialog = bench_dialog;
-        benchmark_dialog->r = r;
-
-        if (!g_path_is_absolute(params.argv0)) {
-            spawn_flags |= G_SPAWN_SEARCH_PATH;
-        }
-
-        if (g_spawn_async_with_pipes(NULL, argv, NULL, spawn_flags, NULL, NULL,
-                                     &bench_pid, NULL, &bench_stdout, NULL,
-                                     NULL)) {
-	    btimer_id=g_timeout_add(1000,benchmark_update,NULL);
-
-            channel = g_io_channel_unix_new(bench_stdout);
-            watch_id = g_io_add_watch(channel, G_IO_IN, do_benchmark_handler, benchmark_dialog);
-
-            switch (shell_dialog_run(benchmark_dialog->dialog)) {
-            case GTK_RESPONSE_NONE:
-                if(benchmark_dialog) bench_results[entry] = benchmark_dialog->r;
-		done=TRUE;
-                break;
-	    case GTK_RESPONSE_ACCEPT:
-		break;
-	    }
-
-            if(!done) if(watch_id) g_source_remove(watch_id);
-            if(!done) kill(bench_pid, SIGINT);
-	    if(!done) params.aborting_benchmarks=1;
-
-            g_io_channel_unref(channel);
-            if(benchmark_dialog && benchmark_dialog->dialog) gtk_window_destroy(GTK_WINDOW(benchmark_dialog->dialog));
-            g_free(benchmark_dialog);
-	    g_source_remove(btimer_id);
-
-            return;
-        }
-        if(benchmark_dialog && benchmark_dialog->dialog) gtk_window_destroy(GTK_WINDOW(benchmark_dialog->dialog));
-        g_free(benchmark_dialog);
-	if(btimer_id) g_source_remove(btimer_id);
-        return;
-    }
-
+    int old_priority = getpriority(PRIO_PROCESS, 0);
     setpriority(PRIO_PROCESS, 0, -20);
     benchmark_function();
     setpriority(PRIO_PROCESS, 0, old_priority);
@@ -795,112 +667,6 @@ const ModuleAbout *hi_module_get_about(void)
     };
 
     return &ma;
-}
-
-static gchar *get_benchmark_results(gsize *len)
-{
-    void (*scan_callback)(gboolean);
-    JsonBuilder *builder;
-    JsonGenerator *generator;
-    bench_machine *this_machine;
-    gchar *out;
-    guint i;
-
-    for (i = 0; i < G_N_ELEMENTS(entries); i++) {
-        if (!entries[i].name || !entries[i].scan_callback)
-            continue;
-        if (entries[i].flags & MODULE_FLAG_HIDE)
-            continue;
-
-        scan_callback = entries[i].scan_callback;
-        if (scan_callback)
-            scan_callback(bench_results[i].result < 0.0);
-    }
-
-    this_machine = bench_machine_this();
-    if (!this_machine) {
-        if (len)
-            *len = 2;
-        return g_strdup("{}");
-    }
-    builder = json_builder_new();
-    json_builder_begin_object(builder);
-    for (i = 0; i < G_N_ELEMENTS(entries); i++) {
-        if (!entries[i].name || entries[i].flags & MODULE_FLAG_HIDE)
-            continue;
-        if (bench_results[i].result < 0.0) {
-            /* Benchmark failed? */
-            continue;
-        }
-
-        json_builder_set_member_name(builder, entries_english_name[i]);
-
-        json_builder_begin_object(builder);
-
-#define ADD_JSON_VALUE(type, name, value)                                      \
-    do {                                                                       \
-        json_builder_set_member_name(builder, (name));                         \
-        json_builder_add_##type##_value(builder, (value));                     \
-    } while (0)
-
-        ADD_JSON_VALUE(string, "Board", this_machine->board);
-        ADD_JSON_VALUE(int, "MemoryInKiB", this_machine->memory_kiB);
-        ADD_JSON_VALUE(string, "CpuName", this_machine->cpu_name);
-        ADD_JSON_VALUE(string, "CpuDesc", this_machine->cpu_desc);
-        ADD_JSON_VALUE(string, "CpuConfig", this_machine->cpu_config);
-        ADD_JSON_VALUE(string, "OpenGlRenderer", this_machine->ogl_renderer);
-        ADD_JSON_VALUE(string, "GpuDesc", this_machine->gpu_desc);
-        ADD_JSON_VALUE(int, "NumCpus", this_machine->processors);
-        ADD_JSON_VALUE(int, "NumCores", this_machine->cores);
-        ADD_JSON_VALUE(int, "NumNodes", this_machine->nodes);
-        ADD_JSON_VALUE(int, "NumThreads", this_machine->threads);
-        ADD_JSON_VALUE(string, "MachineId", this_machine->mid);
-        ADD_JSON_VALUE(int, "PointerBits", this_machine->ptr_bits);
-        ADD_JSON_VALUE(string, "HwCAPS", this_machine->cpu_hwcaps);
-        ADD_JSON_VALUE(boolean, "DataFromSuperUser", this_machine->is_su_data);
-        ADD_JSON_VALUE(int, "PhysicalMemoryInMiB",
-                       this_machine->memory_phys_MiB);
-        ADD_JSON_VALUE(string, "MemoryTypes", this_machine->ram_types);
-        ADD_JSON_VALUE(int, "MachineDataVersion",
-                       this_machine->machine_data_version);
-        ADD_JSON_VALUE(string, "MachineType", this_machine->machine_type);
-        ADD_JSON_VALUE(string, "LinuxKernel", this_machine->linux_kernel);
-        ADD_JSON_VALUE(string, "LinuxOS", this_machine->linux_os);
-        ADD_JSON_VALUE(boolean, "Legacy", FALSE);
-        ADD_JSON_VALUE(string, "ExtraInfo", bench_results[i].extra);
-	if(params.bench_user_note){
-            ADD_JSON_VALUE(string, "UserNote", params.bench_user_note);
-	}else{
-            ADD_JSON_VALUE(string, "UserNote", "");
-	}
-        ADD_JSON_VALUE(double, "BenchmarkResult", bench_results[i].result);
-        ADD_JSON_VALUE(double, "ElapsedTime", bench_results[i].elapsed_time);
-        ADD_JSON_VALUE(int, "UsedThreads", bench_results[i].threads_used);
-        ADD_JSON_VALUE(int, "BenchmarkVersion", bench_results[i].revision);
-        ADD_JSON_VALUE(string, "PowerState", this_machine->power_state);
-        ADD_JSON_VALUE(string, "GPU", this_machine->gpu_name);
-        ADD_JSON_VALUE(string, "Storage", this_machine->storage);
-        ADD_JSON_VALUE(string, "VulkanDriver", this_machine->vulkanDriver);
-        ADD_JSON_VALUE(string, "VulkanDevice", this_machine->vulkanDevice);
-        ADD_JSON_VALUE(string, "VulkanVersions", this_machine->vulkanVersions);
-
-#undef ADD_JSON_VALUE
-
-        json_builder_end_object(builder);
-    }
-    json_builder_end_object(builder);
-
-    generator = json_generator_new();
-    json_generator_set_root(generator, json_builder_get_root(builder));
-    json_generator_set_pretty(generator, TRUE);
-
-    out = json_generator_to_data(generator, len);
-
-    g_object_unref(generator);
-    g_object_unref(builder);
-    bench_machine_free(this_machine);
-
-    return out;
 }
 
 static gchar *run_benchmark(gchar *name)
@@ -951,22 +717,11 @@ void hi_module_deinit(void)
 
 void hi_module_init(void)
 {
-    static SyncEntry se[] = {
-        {
-            .name = N_("Send benchmark results"),
-            .file_name = "benchmark.json",
-            .generate_contents_for_upload = get_benchmark_results,
-	    .optional = FALSE,
-        },
-        {
-            .name = N_("Receive benchmark results"),
-            .file_name = "benchmark.json",
-	    .optional = FALSE,
-        },
+    static SyncEntry comparisons = {
+        .name = N_("Benchmark comparisons"),
+        .file_name = "benchmark.json",
     };
-
-    sync_manager_add_entry(&se[1]);
-    sync_manager_add_entry(&se[0]);
+    sync_manager_add_entry(&comparisons);
 
     guint i;
     for (i = 0; i < G_N_ELEMENTS(entries) - 1 /* account for NULL */; i++)

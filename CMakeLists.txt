@@ -18,7 +18,7 @@ project(hardinfo2)
 #Release settings
 set(HARDINFO2_VERSION "2.3.2")
 set(HARDINFO2_RELEASE_DATE "2026-07-03")
-set(HARDINFO2_RELEASE_NOTE_HTML "<p>Development</p><p>\nImprovements\nLots of minor fixes/maintenance/updates/cleanup\nFor details see homepage news.</p>")
+set(HARDINFO2_RELEASE_NOTE_HTML "<p>Adaptive GTK 4 interface for UFlinux with system overview, local benchmarks and download-only data updates.</p>")
 
 #Build settings
 option(HARDINFO2_SERVICE "Build with service support" 1)
@@ -41,7 +41,7 @@ SET(CMAKE_INSTALL_PREFIX "/usr")
 SET(HARDINFO2_SYSTEMV 0)
 SET(HARDINFO2_RUNIT 0)
 string(SUBSTRING ${HARDINFO2_RELEASE_DATE} 0 4 HARDINFO2_RELEASE_YEAR)
-file(READ "${CMAKE_CURRENT_SOURCE_DIR}/tools/org.hardinfo2.hardinfo2.metainfo.xml" METAINFO_CONTENT)
+file(READ "${CMAKE_CURRENT_SOURCE_DIR}/tools/org.uflinux.SystemInformation.metainfo.xml" METAINFO_CONTENT)
 string(REPLACE "VERSION" "${HARDINFO2_VERSION}" METAINFO_CONTENT "${METAINFO_CONTENT}" )
 string(REPLACE "RELEASE_DATE" "${HARDINFO2_RELEASE_DATE}" METAINFO_CONTENT "${METAINFO_CONTENT}" )
 string(REPLACE "DESCRIPTION" "${HARDINFO2_RELEASE_NOTE_HTML}" METAINFO_CONTENT "${METAINFO_CONTENT}" )
@@ -524,7 +524,7 @@ endif()
 include(FindPkgConfig)
 if (HARDINFO2_GTK4)
     message(STATUS "Building for GTK4")
-    pkg_check_modules(GTK REQUIRED gtk4>=4.12 cairo>=1.0 cairo-png>=1.0 gthread-2.0>=2.10 gmodule-export-2.0>=2.10)
+    pkg_check_modules(GTK REQUIRED gtk4>=4.24 libadwaita-1>=1.10 cairo>=1.0 cairo-png>=1.0 gthread-2.0>=2.10 gmodule-export-2.0>=2.10)
     add_definitions(-DGTK_DISABLE_SINGLE_INCLUDES)
     # Optional: GDK's X11 backend is used only to name the window manager.
     pkg_check_modules(GTK_X11 gtk4-x11)
@@ -535,7 +535,7 @@ if (HARDINFO2_GTK4)
         message(STATUS "GTK4 X11 backend not found: window manager detection disabled")
     endif()
 else()
-    message(FATAL_ERROR "GTK4 (>=4.12) is required: gtk4.0-dev on Alpine, libgtk-4-dev on Debian/Ubuntu, gtk4-devel on Fedora/openSUSE.")
+    message(FATAL_ERROR "GNOME 51 requires GTK 4.24 and libadwaita 1.10.")
 endif()
 
 if (${HARDINFO2_LIBSOUP3})
@@ -762,6 +762,8 @@ add_executable(hardinfo2
 	shell/report.c
 	shell/shell.c
 	shell/shellapp.c
+	shell/navigation.c
+	shell/benchmark-run.c
 	shell/syncmanager.c
 	shell/livegraph.c
 	shell/shellrows.c
@@ -796,7 +798,7 @@ if(${DEB})
     SET(PACK_REQ ${DEB_REQ})
 endif()
 configure_file(config.h.cmake ${CMAKE_BINARY_DIR}/config.h @ONLY)
-configure_file(hardinfo2.desktop.cmake ${CMAKE_BINARY_DIR}/hardinfo2.desktop @ONLY)
+configure_file(hardinfo2.desktop.cmake ${CMAKE_BINARY_DIR}/org.uflinux.SystemInformation.desktop @ONLY)
 
 if(HARDINFO2_SERVICE)
     #cannot use CMAKE_INSTALL_LIBDIR due to distros with dual lib (arch)-gnu-linux,lib64
@@ -818,10 +820,10 @@ endif()
 
 
 #AppStream MetaInfo
-file(WRITE "${CMAKE_CURRENT_BINARY_DIR}/org.hardinfo2.hardinfo2.metainfo.xml" "${METAINFO_CONTENT}")
-install(FILES ${CMAKE_CURRENT_BINARY_DIR}/org.hardinfo2.hardinfo2.metainfo.xml DESTINATION ${CMAKE_INSTALL_DATAROOTDIR}/metainfo/)
-execute_process(COMMAND appstream-util validate-relax --nonet ${CMAKE_CURRENT_BINARY_DIR}/org.hardinfo2.hardinfo2.metainfo.xml)
-execute_process(COMMAND appstreamcli validate --no-net ${CMAKE_CURRENT_BINARY_DIR}/org.hardinfo2.hardinfo2.metainfo.xml)
+file(WRITE "${CMAKE_CURRENT_BINARY_DIR}/org.uflinux.SystemInformation.metainfo.xml" "${METAINFO_CONTENT}")
+install(FILES ${CMAKE_CURRENT_BINARY_DIR}/org.uflinux.SystemInformation.metainfo.xml DESTINATION ${CMAKE_INSTALL_DATAROOTDIR}/metainfo/)
+execute_process(COMMAND appstream-util validate-relax --nonet ${CMAKE_CURRENT_BINARY_DIR}/org.uflinux.SystemInformation.metainfo.xml)
+execute_process(COMMAND appstreamcli validate --no-net ${CMAKE_CURRENT_BINARY_DIR}/org.uflinux.SystemInformation.metainfo.xml)
 
 install(FILES ${CMAKE_CURRENT_SOURCE_DIR}/tools/hwinfo2_fetch_sysdata DESTINATION ${CMAKE_INSTALL_BINDIR}
         PERMISSIONS OWNER_READ OWNER_WRITE OWNER_EXECUTE GROUP_READ GROUP_EXECUTE WORLD_READ WORLD_EXECUTE)
@@ -831,7 +833,7 @@ install(TARGETS hardinfo2 ${HARDINFO2_MODULES}
 	LIBRARY DESTINATION ${CMAKE_INSTALL_LIBDIR}/hardinfo2/modules
 	PERMISSIONS OWNER_READ OWNER_WRITE OWNER_EXECUTE GROUP_READ GROUP_EXECUTE WORLD_READ WORLD_EXECUTE
 )
-install(FILES ${CMAKE_BINARY_DIR}/hardinfo2.desktop
+install(FILES ${CMAKE_BINARY_DIR}/org.uflinux.SystemInformation.desktop
 	DESTINATION ${CMAKE_INSTALL_DATAROOTDIR}/applications
 	PERMISSIONS OWNER_READ OWNER_WRITE GROUP_READ WORLD_READ
 )
@@ -848,7 +850,7 @@ install(FILES ${HARDINFO2_MANPAGES}
 	DESTINATION ${CMAKE_INSTALL_MANDIR}/man1
 	PERMISSIONS OWNER_READ OWNER_WRITE GROUP_READ WORLD_READ
 )
-install(FILES pixmaps/hardinfo2.svg
+install(FILES pixmaps/org.uflinux.SystemInformation.svg
     DESTINATION ${CMAKE_INSTALL_DATAROOTDIR}/icons/hicolor/scalable/apps
 	PERMISSIONS OWNER_READ OWNER_WRITE GROUP_READ WORLD_READ
 )
@@ -895,7 +897,7 @@ if(${HARDINFO2_LIBSOUP3})
 else()
     SET(PACKAGE_LS "libsoup (>=${PACKAGE_LIBSOUP2_MINVERSION})")
 endif()
-SET(PACKAGE_GTK "libgtk-4-1 (>=4.12)")
+SET(PACKAGE_GTK "gtk4 >= 4.24, libadwaita >= 1.10")
 SET(CPACK_RPM_PACKAGE_DEPENDS "libjson-glib-1.0-0, zlib, ${PACKAGE_LS}, ${PACKAGE_GTK}, libglib2.0-0 (>=2.10)")
 #RPM-SERVICE
 if(HARDINFO2_SERVICE)
@@ -914,7 +916,7 @@ if(${HARDINFO2_LIBSOUP3})
 else()
     SET(PACKAGE_LS "libsoup2.4-1 (>=${PACKAGE_LIBSOUP2_MINVERSION})")
 endif()
-SET(PACKAGE_GTK "libgtk-4-1 (>=4.12)")
+SET(PACKAGE_GTK "libgtk-4-1 (>=4.24), libadwaita-1-0 (>=1.10)")
 SET(CPACK_DEBIAN_PACKAGE_DEPENDS "${DEB_REQ}, libjson-glib-1.0-0, zlib1g, ${PACKAGE_LS}, ${PACKAGE_GTK}")
 #DEB-SERVICE
 if(HARDINFO2_SERVICE)

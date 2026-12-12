@@ -60,7 +60,8 @@ BuildRequires:  cmake(Qt5Gui)
 BuildRequires:  cmake(Qt5Widgets)
 BuildRequires:  cmake(Qt5OpenGL)
 
-BuildRequires:  pkgconfig(gtk4)
+BuildRequires:  pkgconfig(gtk4) >= 4.24
+BuildRequires:  pkgconfig(libadwaita-1) >= 1.10
 BuildRequires:  pkgconfig(cairo)
 BuildRequires:  pkgconfig(cairo-png)
 BuildRequires:  pkgconfig(gthread-2.0)
@@ -140,14 +141,14 @@ appstream-util validate-relax --nonet %{buildroot}%{_metainfodir}/*.metainfo.xml
 %{_libdir}/hardinfo2/modules/devices.so
 %{_libdir}/hardinfo2/modules/network.so
 %{_libdir}/hardinfo2/modules/qgears2
-%{_metainfodir}/org.hardinfo2.hardinfo2.metainfo.xml
-%{_datadir}/applications/hardinfo2.desktop
+%{_metainfodir}/org.uflinux.SystemInformation.metainfo.xml
+%{_datadir}/applications/org.uflinux.SystemInformation.desktop
 %dir %{_datadir}/hardinfo2
 %{_datadir}/hardinfo2/*.ids
 %{_datadir}/hardinfo2/benchmark.data
 %{_datadir}/hardinfo2/*.json
 %{_datadir}/hardinfo2/pixmaps/
-%{_datadir}/icons/hicolor/scalable/apps/hardinfo2.svg
+%{_datadir}/icons/hicolor/scalable/apps/org.uflinux.SystemInformation.svg
 %{_mandir}/man1/hardinfo2.1*
 
 %changelog

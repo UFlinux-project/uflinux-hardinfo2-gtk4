@@ -26,7 +26,7 @@ void icon_cache_init(void)
 {
     if (!cache) {
         DEBUG("initializing icon cache");
-	cache = g_hash_table_new(g_str_hash, g_str_equal);
+	cache = g_hash_table_new_full(g_str_hash, g_str_equal, g_free, g_object_unref);
 	tex_cache = g_hash_table_new_full(g_str_hash, g_str_equal, g_free,
 					 g_object_unref);
     }
@@ -56,9 +56,10 @@ GdkPaintable *icon_cache_paintable_for_pixbuf(const GdkPixbuf *pixbuf)
 
     pixels = gdk_pixbuf_get_pixels_with_length(rgba, &length);
 
+    g_autoptr(GBytes) bytes = g_bytes_new(pixels, length);
     texture = GDK_PAINTABLE(gdk_memory_texture_new(
 	gdk_pixbuf_get_width(rgba), gdk_pixbuf_get_height(rgba),
-	GDK_MEMORY_R8G8B8A8, g_bytes_new(pixels, length),
+	GDK_MEMORY_R8G8B8A8, bytes,
 	gdk_pixbuf_get_rowstride(rgba)));
 
     g_object_unref(rgba);
@@ -103,7 +104,7 @@ GdkPixbuf *icon_cache_get_pixbuf(const gchar * file)
       
         path = g_build_filename(params.path_data, "pixmaps", file, NULL);
         icon = gdk_pixbuf_new_from_file_at_size(path, DEF_ICON_SIZE, DEF_ICON_SIZE, NULL);
-        g_hash_table_insert(cache, g_strdup(ikey), icon);
+        if (icon) g_hash_table_insert(cache, g_strdup(ikey), icon);
       
         g_free(path);
     }
@@ -158,7 +159,7 @@ GdkPixbuf *icon_cache_get_pixbuf_at_size(const gchar * file, gint wid, gint hei)
       
         path = g_build_filename(params.path_data, "pixmaps", file, NULL);
         icon = gdk_pixbuf_new_from_file_at_size(path, wid, hei, NULL);
-        g_hash_table_insert(cache, g_strdup(ikey), icon);
+        if (icon) g_hash_table_insert(cache, g_strdup(ikey), icon);
       
         g_free(path);
     }

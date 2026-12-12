@@ -71,7 +71,7 @@ void cb_sync_on_startup(gboolean setting)
 
 void cb_open_web_page(void)
 {
-    uri_open("https://www.hardinfo2.org");
+    uri_open(HI_PROJECT);
 }
 
 void cb_open_help_page(void)
@@ -81,34 +81,14 @@ void cb_open_help_page(void)
 
 void cb_open_updates_page(void)
 {
-    gchar *cmd_line, *err = NULL, *arch = NULL, *url, *distro = NULL;
-    gboolean spawned;
-
-    cmd_line = g_strdup("sh -c 'LC_ALL=C uname -m'");
-    spawned = g_spawn_command_line_sync(cmd_line, &arch, &err, NULL, NULL);
-    g_free(cmd_line);
-    if (!spawned || strlen(arch) < 1) {
-        if (arch) g_free(arch);
-        arch = g_strdup(HARDINFO2_ARCH);
-    }
-    if (!arch) arch = g_strdup("err");
-    if (err) g_free(err);
-
-    distro = module_call_method("computer::getOSshort");
-
-    url = g_strconcat("https://www.hardinfo2.org/updates?ver=", VERSION,
-                      "&arch=", arch, "&distro=", distro, NULL);
-    g_free(arch);
-    g_free(distro);
-
-    uri_open(url);
-
-    g_free(url);
+    GtkUriLauncher *launcher = gtk_uri_launcher_new("appstream://" HI_APP_ID);
+    gtk_uri_launcher_launch(launcher, GTK_WINDOW(shell_get_main_shell()->window), NULL, NULL, NULL);
+    g_object_unref(launcher);
 }
 
 void cb_report_bug(void)
 {
-    uri_open("https://github.com/hardinfo2/hardinfo2/issues");
+    uri_open(HI_PROJECT "/issues");
 }
 
 void cb_refresh(void)
@@ -215,101 +195,25 @@ void cb_about(void)
         "",
         NULL
     };
-    gchar *path;
-    unsigned int latest_ver = 0, u1 = 0, u2 = 0, u3 = 0, a1 = 0, a2 = 0, a3 = 0, app_ver = 0;
-    int fd = -1;
-    Shell *shell = shell_get_main_shell();
-    GtkWidget *about;
-    gchar *copyright;
-    gchar *version;
-    gboolean version_allocated = FALSE;
-
-    about = gtk_about_dialog_new();
-    gtk_window_set_transient_for(GTK_WINDOW(about), GTK_WINDOW(shell->window));
-    gtk_window_set_modal(GTK_WINDOW(about), TRUE);
-
-    gtk_about_dialog_set_program_name(GTK_ABOUT_DIALOG(about), "Hardinfo2");
-
-    copyright = g_strdup_printf("Copyright \302\251 2003-2023 L. A. F. Pereira\n"
-                                "Copyright \302\251 2024-%d Hardinfo2 Project",
-                                RELEASE_YEAR);
-
-    path = g_build_filename(g_get_user_config_dir(), "hardinfo2",
-                            "blobs-update-version.json", NULL);
-    fd = open(path, O_RDONLY);
-    if (fd >= 0) {
-        char *buf = NULL;
-        struct stat st;
-        stat(path, &st);
-        if (st.st_size > 0) {
-            buf = g_malloc(st.st_size + 1);
-            if (buf) {
-                int i = read(fd, buf, st.st_size);
-                if (i > 0) {
-                    buf[i] = 0;
-                    char *s = strstr(buf, "\"latest-program-version\"");
-                    if (s && sscanf(s, "\"latest-program-version\":\"%u.%u.%u\"",
-                                    &u1, &u2, &u3) == 3)
-                        latest_ver = u1 * 10000 + u2 * 100 + u3;
-                }
-            }
-            g_free(buf);
-        }
-        close(fd);
-    }
-    g_free(path);
-    if (sscanf(VERSION, "%u.%u.%u", &a1, &a2, &a3) == 3)
-        app_ver = a1 * 10000 + a2 * 100 + a3;
-    if (app_ver && (latest_ver > app_ver)) {
-        version = g_strdup_printf("%s (Update available: %u.%u.%u)", VERSION, u1, u2, u3);
-        version_allocated = TRUE;
-    } else {
-        version = (gchar *)VERSION;
-    }
-
-    gtk_about_dialog_set_version(GTK_ABOUT_DIALOG(about), version);
-    gtk_about_dialog_set_copyright(GTK_ABOUT_DIALOG(about), copyright);
-    gtk_about_dialog_set_comments(GTK_ABOUT_DIALOG(about),
-                                  _("System Information and Benchmark"));
-
-    GdkPaintable *logo = icon_cache_get_paintable_at_size("hardinfo2.svg", 144, 144);
-    if (logo) {
-        gtk_about_dialog_set_logo(GTK_ABOUT_DIALOG(about), logo);
-        g_object_unref(logo);
-    }
-
-    gtk_about_dialog_set_license(GTK_ABOUT_DIALOG(about),
-				 _("HardInfo2 is free software; you can redistribute it and/or modify "
-				 "it under the terms of the GNU General Public License as published by "
-				 "the Free Software Foundation, version 2 or later.\n\n"
-				 "This program is distributed in the hope that it will be useful, "
-				 "but WITHOUT ANY WARRANTY; without even the implied warranty of "
-				 "MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the "
-				 "GNU General Public License for more details.\n\n"
-				 "You should have received a copy of the GNU General Public License "
-				 "along with this program; if not, write to the Free Software "
-				 "Foundation, Inc., 51 Franklin St, Fifth Floor, Boston, MA  02110-1301 USA"));
-    gtk_about_dialog_set_wrap_license(GTK_ABOUT_DIALOG(about), TRUE);
-
-    gtk_about_dialog_set_authors(GTK_ABOUT_DIALOG(about), authors);
-
-    shell_run_dialog(about);
-
-    g_free(copyright);
-    if (version_allocated)
-        g_free(version);
+    AdwAboutDialog *about = ADW_ABOUT_DIALOG(adw_about_dialog_new());
+    adw_about_dialog_set_application_name(about, HI_APP_NAME);
+    adw_about_dialog_set_application_icon(about, HI_APP_ID);
+    adw_about_dialog_set_developer_name(about, "UFlinux");
+    adw_about_dialog_set_version(about, VERSION);
+    adw_about_dialog_set_comments(about, _("System information and benchmarks for UFlinux, based on HardInfo2."));
+    adw_about_dialog_set_copyright(about, "© 2003–2023 L. A. F. Pereira\n© 2024–2026 HardInfo2 Project\n© 2026 UFlinux contributors");
+    adw_about_dialog_set_license_type(about, GTK_LICENSE_GPL_2_0);
+    adw_about_dialog_set_developers(about, authors);
+    adw_about_dialog_set_website(about, HI_PROJECT);
+    adw_about_dialog_set_issue_url(about, HI_PROJECT "/issues");
+    adw_about_dialog_add_link(about, "HardInfo2", "https://hardinfo2.org");
+    adw_dialog_present(ADW_DIALOG(about), shell_get_main_shell()->window);
 }
 
 void cb_generate_report(void)
 {
     Shell *shell = shell_get_main_shell();
-    gboolean btn_refresh = shell_action_get_enabled(HI_ACT_REFRESH);
-    gboolean btn_copy = shell_action_get_enabled(HI_ACT_COPY);
-
-    report_dialog_show(shell->tree->items, shell->window);
-
-    shell_action_set_enabled(HI_ACT_REFRESH, btn_refresh);
-    shell_action_set_enabled(HI_ACT_COPY, btn_copy);
+    report_dialog_show(shell->modules, shell->window);
 }
 
 void cb_quit(void)

@@ -36,12 +36,11 @@ typedef enum {
     REPORT_COL_TEXTVALUE= 1<<4
 } ReportColumn;
 
-typedef struct _ReportDialog	ReportDialog;
 typedef struct _ReportContext	ReportContext;
 
 struct _ReportContext {
   ShellModuleEntry	*entry;
-  gchar			*output;
+  GString               *output;
 
   void (*header)      	(ReportContext *ctx);
   void (*footer)      	(ReportContext *ctx);
@@ -68,20 +67,7 @@ struct _ReportContext {
   GHashTable *icon_data;
 };
 
-struct _ReportDialog {
-  GtkWidget *dialog;
-  GtkWidget *filechooser;
-  GtkWidget *btn_cancel;
-  GtkWidget *btn_generate;
-  GtkWidget *btn_sel_all;
-  GtkWidget *btn_sel_none;
-  GtkWidget *treeview;
-
-  /* rows of the sidebar, shared with ShellTree::items */
-  GListStore *model;
-};
-
-void		 report_dialog_show(GListStore *model, GtkWidget *parent);
+void report_dialog_show(GSList *modules, GtkWidget *parent);
 
 ReportContext	*report_context_html_new();
 ReportContext	*report_context_text_new();

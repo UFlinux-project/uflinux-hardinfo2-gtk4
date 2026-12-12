@@ -26,20 +26,18 @@
 #include <hardinfo.h>
 #include <config.h>
 #include "uri_handler.h"
-#include "shellrows.h"
+#include "menu.h"
 
 gint columns=0;//set by subtitle and propagates down
 gint cols=0;//set by details and propagates down
 
-static ReportDialog *report_dialog_new(GListStore * model,
-				       GtkWidget * parent);
-static void set_all_active(ReportDialog * rd, gboolean setting);
-
-static FileTypes file_types[] = {
-    {"HTML (*.html)", "text/html", ".html", report_context_html_new},
-    {"Plain Text (*.txt)", "text/plain", ".txt", report_context_text_new},
-    {"Shell Dump (*.txt)", "text/plain", ".txt", report_context_shell_new},
-    {NULL, NULL, NULL, NULL}
+static const struct {
+    const char *extension;
+    ReportContext *(*create)(void);
+} file_types[N_REPORT_FORMAT] = {
+    [REPORT_FORMAT_HTML]  = {".html", report_context_html_new},
+    [REPORT_FORMAT_TEXT]  = {".txt", report_context_text_new},
+    [REPORT_FORMAT_SHELL] = {".txt", report_context_shell_new},
 };
 
 /* virtual functions */
@@ -142,10 +140,7 @@ void report_context_configure(ReportContext * ctx, GKeyFile * keyfile)
     gchar **keys;
     const gchar *group = "$ShellParam$";
 
-    if (ctx->icon_refs) {
-        g_hash_table_remove_all(ctx->icon_refs);
-        ctx->icon_refs = NULL;
-    }
+    g_clear_pointer(&ctx->icon_refs, g_hash_table_unref);
     ctx->icon_refs = g_hash_table_new_full(g_str_hash, g_str_equal, g_free, g_free);
 
     keys = g_key_file_get_keys(keyfile, group, NULL, NULL);
@@ -184,7 +179,7 @@ void report_context_configure(ReportContext * ctx, GKeyFile * keyfile)
           }
 
           g_hash_table_replace(ctx->column_titles,
-                               g_strdup(title), g_strdup(value));
+                               g_strdup(title), value);
         } else if (g_str_equal(key, "ViewType")) {
           if (g_key_file_get_integer(keyfile, group, "ViewType", NULL) == SHELL_VIEW_PROGRESS) {
             ctx->columns &= ~REPORT_COL_VALUE;
@@ -209,11 +204,11 @@ static void report_html_details_start(ReportContext *ctx, gchar *key, gchar *val
     report_key_value(ctx, key, value, longest_key);
     ctx->parent_columns = ctx->columns;
     ctx->columns = REPORT_COL_VALUE;
-    ctx->output = h_strdup_cprintf("<tr><td colspan=\"%d\"><table class=\"details\">\n", ctx->output, columns+1);//above
+    g_string_append_printf(ctx->output, "<tr><td colspan=\"%d\"><table class=\"details\">\n", columns+1);//above
 }
 
 static void report_html_details_end(ReportContext *ctx) {
-    ctx->output = h_strdup_cprintf("</table></td></tr>\n", ctx->output);
+    g_string_append_printf(ctx->output, "</table></td></tr>\n");
     ctx->columns = ctx->parent_columns;
     ctx->parent_columns = 0;
 }
@@ -309,19 +304,20 @@ static void report_table_shell_dump(ReportContext *ctx, gchar *key_file_str, int
                 *eq = 0;
                 key = p; value = eq + 1;
 
-                ctx->output = h_strdup_cprintf("%s%s=%s\n", ctx->output, indent, key, value);
-                if (key_wants_details(key) || params.force_all_details) {
+                g_string_append_printf(ctx->output, "%s%s=%s\n", indent, key, value);
+                if (ctx->entry->morefunc && key_is_flagged(key) && (key_wants_details(key) || params.force_all_details)) {
                     gchar *mi_tag = key_mi_tag(key);
                     gchar *mi_data = ctx->entry->morefunc(mi_tag); /*const*/
 
-                    if (mi_data)
+                    if (mi_data && level < 8)
                         report_table_shell_dump(ctx, mi_data, level + 1);
+                    g_free(mi_data);
 
                     g_free(mi_tag);
                 }
 
             } else
-                ctx->output = h_strdup_cprintf("%s%s\n", ctx->output, indent, p);
+                g_string_append_printf(ctx->output, "%s%s\n", indent, p);
             p = next_nl + 1;
         }
     }
@@ -406,7 +402,7 @@ void report_table(ReportContext * ctx, gchar * text)
                     gchar *mi_tag = key_mi_tag(key);
                     gchar *mi_data = NULL; /*const*/
 
-                    if (key_wants_details(key) || params.force_all_details)
+                    if (ctx->entry->morefunc && (key_wants_details(key) || params.force_all_details))
                         mi_data = ctx->entry->morefunc(mi_tag);
 
                     if (mi_data)
@@ -437,11 +433,8 @@ void report_table(ReportContext * ctx, gchar * text)
 
 static void report_html_header(ReportContext * ctx)
 {
-    g_free(ctx->output);
-
-    ctx->output = g_strdup_printf
-        ("<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0 Final//EN\">\n"
-	 "<html><head>\n" "<title>HardInfo (%s) System Report</title>\n"
+    g_string_printf(ctx->output, "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0 Final//EN\">\n"
+	 "<html><head>\n" "<title>UFlinux System Information (%s)</title>\n"
 	 "<meta http-equiv=\"Content-Type\" content=\"text/html; charset=utf-8\">\n"
 	 "<style>\n"
 	 "    body { background: #003B46 }\n"
@@ -477,28 +470,28 @@ static void report_html_header(ReportContext * ctx)
 
 static void report_html_footer(ReportContext * ctx)
 {
-    ctx->output = h_strconcat(ctx->output, "</table>", NULL);
-    ctx->output = h_strconcat(ctx->output, "<style>\n", NULL);
+    g_string_append(ctx->output, "</table>");
+    g_string_append(ctx->output, "<style>\n");
     GList *l = NULL, *keys = g_hash_table_get_keys(ctx->icon_data);
     for(l = keys; l; l = l->next) {
         gchar *data = g_hash_table_lookup(ctx->icon_data, (gchar*)l->data);
         if (data)
-            ctx->output = h_strconcat(ctx->output, data, NULL);
+            g_string_append(ctx->output, data);
     }
     g_list_free(keys);
-    ctx->output = h_strconcat(ctx->output, "</style>\n", NULL);
-    ctx->output = h_strconcat(ctx->output, "</html>", NULL);
+    g_string_append(ctx->output, "</style>\n");
+    g_string_append(ctx->output, "</html>");
 }
 
 static void report_html_title(ReportContext * ctx, gchar * text)
 {
     if (!ctx->first_table) {
-        ctx->output = h_strdup_cprintf("</table>", ctx->output);
+        g_string_append_printf(ctx->output, "</table>");
     } else {
         ctx->first_table = FALSE;
     }
 
-    ctx->output = h_strdup_cprintf("<h1 class=\"title\">%s</h1>", ctx->output, text);
+    g_string_append_printf(ctx->output, "<h1 class=\"title\">%s</h1>", text);
 }
 
 static void report_html_subtitle(ReportContext * ctx, gchar * text)
@@ -506,7 +499,7 @@ static void report_html_subtitle(ReportContext * ctx, gchar * text)
     columns = strstr(text,"GPUs")?2:strstr(text,"Memory Device List")?4:(strstr(text,"Processor")?4:report_get_visible_columns(ctx));
 
     if (!ctx->first_sub_table) {
-      ctx->output = h_strdup_cprintf("</table>", ctx->output);
+      g_string_append_printf(ctx->output, "</table>");
     } else {
       ctx->first_sub_table = FALSE;
     }
@@ -520,8 +513,7 @@ static void report_html_subtitle(ReportContext * ctx, gchar * text)
         icon = g_strdup("");
     }
 
-    ctx->output = h_strdup_cprintf("<table><tr><td class=\"icon_subtitle\">%s</td><td colspan=\"%d\" class=\"stitle\">%s</td></tr>\n",
-				   ctx->output,
+    g_string_append_printf(ctx->output, "<table><tr><td class=\"icon_subtitle\">%s</td><td colspan=\"%d\" class=\"stitle\">%s</td></tr>\n",
 				   icon,
 				   columns,
 				   text);
@@ -530,16 +522,14 @@ static void report_html_subtitle(ReportContext * ctx, gchar * text)
 
 static void report_html_subsubtitle(ReportContext * ctx, gchar * text)
 {
-    ctx->output = h_strdup_cprintf("<tr><td colspan=\"%d\" class=\"sstitle\">%s</td></tr>\n",
-				  ctx->output,
+    g_string_append_printf(ctx->output, "<tr><td colspan=\"%d\" class=\"sstitle\">%s</td></tr>\n",
 				  columns+1,
 				  text);
 }
 
 static void report_html_details_subsubtitle(ReportContext * ctx, gchar * text)
 {
-    ctx->output = h_strdup_cprintf("<tr><td colspan=\"%d\" class=\"sstitle\">%s</td></tr>\n",
-				  ctx->output,
+    g_string_append_printf(ctx->output, "<tr><td colspan=\"%d\" class=\"sstitle\">%s</td></tr>\n",
 				  cols+1,
 				  text);
 }
@@ -564,9 +554,8 @@ static void report_html_key_value(ReportContext * ctx, gchar *key, gchar *value,
     gchar *name = (gchar*)key_get_name(key);
 
     if (columns == 2) {
-      ctx->output = h_strdup_cprintf("<tr><td class=\"icon\">%s</td><td class=\"%s\">%s</td>"
+      g_string_append_printf(ctx->output, "<tr><td class=\"icon\">%s</td><td class=\"%s\">%s</td>"
 				     "<td class=\"%s\">%s</td></tr>\n",
-				     ctx->output,
 				     icon,
 				     highlight ? "hilight" : "field",
 				     name,
@@ -576,15 +565,14 @@ static void report_html_key_value(ReportContext * ctx, gchar *key, gchar *value,
       values = g_strsplit(value, "|", columns);
       mc = g_strv_length(values) - 1;
 
-      ctx->output = h_strdup_cprintf("\n<tr>\n<td class=\"icon\">%s</td><td class=\"%s\">%s</td>", ctx->output, icon, highlight ? "hilight" : "field", name);
+      g_string_append_printf(ctx->output, "\n<tr>\n<td class=\"icon\">%s</td><td class=\"%s\">%s</td>", icon, highlight ? "hilight" : "field", name);
 
       for (i = columns-2; i >= 0; i--) {
-        ctx->output = h_strdup_cprintf("<td class=\"value\">%s</td>",
-                                       ctx->output,
+        g_string_append_printf(ctx->output, "<td class=\"value\">%s</td>",
                                        (i<=mc)?values[i]:"");
       }
 
-      ctx->output = h_strdup_cprintf("</tr>\n", ctx->output);
+      g_string_append_printf(ctx->output, "</tr>\n");
 
       g_strfreev(values);
     }
@@ -611,24 +599,22 @@ static void report_html_details_key_value(ReportContext * ctx, gchar *key, gchar
     gchar *name = (gchar*)key_get_name(key);
 
     if (columns == 2) {
-      ctx->output = h_strdup_cprintf("<tr%s><td class=\"icon\">%s</td><td class=\"field\">%s</td>"
+      g_string_append_printf(ctx->output, "<tr%s><td class=\"icon\">%s</td><td class=\"field\">%s</td>"
                                     "<td class=\"value\">%s</td></tr>\n",
-                                    ctx->output,
                                     highlight ? " class=\"hilight\"" : "",
                                     icon, name, value);
     } else {
       values = g_strsplit(value, "|", cols);
       mc = g_strv_length(values) - 1;
 
-      ctx->output = h_strdup_cprintf("\n<tr%s>\n<td class=\"icon\">%s</td><td class=\"field\">%s</td>", ctx->output, highlight ? " class=\"hilight\"" : "", icon, name);
+      g_string_append_printf(ctx->output, "\n<tr%s>\n<td class=\"icon\">%s</td><td class=\"field\">%s</td>", highlight ? " class=\"hilight\"" : "", icon, name);
 
       for (i = cols-2; i >= 0; i--) {
-        ctx->output = h_strdup_cprintf("<td class=\"value\">%s</td>",
-                                       ctx->output,
+        g_string_append_printf(ctx->output, "<td class=\"value\">%s</td>",
                                        (i<=mc)?values[i]:"");
       }
 
-      ctx->output = h_strdup_cprintf("</tr>\n", ctx->output);
+      g_string_append_printf(ctx->output, "</tr>\n");
 
       g_strfreev(values);
     }
@@ -637,9 +623,7 @@ static void report_html_details_key_value(ReportContext * ctx, gchar *key, gchar
 
 static void report_text_header(ReportContext * ctx)
 {
-    g_free(ctx->output);
-
-    ctx->output = g_strdup("");
+    g_string_truncate(ctx->output, 0);
 }
 
 static void report_text_footer(ReportContext * ctx)
@@ -648,28 +632,14 @@ static void report_text_footer(ReportContext * ctx)
 
 static void report_text_title(ReportContext * ctx, gchar * text)
 {
-    gchar *str = (gchar *) ctx->output;
-    int i = strlen(text);
-
-    str = h_strdup_cprintf("\n%s\n", str, text);
-    for (; i; i--)
-	str = h_strconcat(str, "*", NULL);
-
-    str = h_strconcat(str, "\n\n", NULL);
-    ctx->output = str;
+    g_autofree char *rule = g_strnfill(strlen(text), '*');
+    g_string_append_printf(ctx->output, "\n%s\n%s\n\n", text, rule);
 }
 
 static void report_text_subtitle(ReportContext * ctx, gchar * text)
 {
-    gchar *str = ctx->output;
-    int i = strlen(text);
-
-    str = h_strdup_cprintf("\n%s\n", str, text);
-    for (; i; i--)
-	str = h_strconcat(str, "-", NULL);
-
-    str = h_strconcat(str, "\n\n", NULL);
-    ctx->output = str;
+    g_autofree char *rule = g_strnfill(strlen(text), '-');
+    g_string_append_printf(ctx->output, "\n%s\n%s\n\n", text, rule);
 }
 
 static void report_text_subsubtitle(ReportContext * ctx, gchar * text)
@@ -677,7 +647,7 @@ static void report_text_subsubtitle(ReportContext * ctx, gchar * text)
     gchar indent[10] = "   ";
     if (!ctx->in_details)
         indent[0] = 0;
-    ctx->output = h_strdup_cprintf("%s-%s-\n", ctx->output, indent, text);
+    g_string_append_printf(ctx->output, "%s-%s-\n", indent, text);
 }
 
 static void report_text_key_value(ReportContext * ctx, gchar *key, gchar *value, gsize longest_key)
@@ -712,77 +682,34 @@ static void report_text_key_value(ReportContext * ctx, gchar *key, gchar *value,
               gchar **lines = g_strsplit(value, "\n", 0);
               for(i=0; lines[i]; i++) {
                   if (i == 0)
-                      ctx->output = h_strdup_cprintf("%s%s : %s\n", ctx->output, pf, rjname, lines[i]);
+                      g_string_append_printf(ctx->output, "%s%s : %s\n", pf, rjname, lines[i]);
                   else
-                      ctx->output = h_strdup_cprintf("%s%s   %s\n", ctx->output, pf, field_spacer, lines[i]);
+                      g_string_append_printf(ctx->output, "%s%s   %s\n", pf, field_spacer, lines[i]);
               }
               g_strfreev(lines);
           } else {
-              ctx->output = h_strdup_cprintf("%s%s : %s\n", ctx->output, pf, rjname, value);
+              g_string_append_printf(ctx->output, "%s%s : %s\n", pf, rjname, value);
           }
       } else
-          ctx->output = h_strdup_cprintf("%s%s\n", ctx->output, pf, rjname);
+          g_string_append_printf(ctx->output, "%s%s\n", pf, rjname);
     } else {
       values = g_strsplit(value, "|", columns);
       mc = g_strv_length(values) - 1;
 
-      ctx->output = h_strdup_cprintf("%s%s", ctx->output, pf, rjname);
+      g_string_append_printf(ctx->output, "%s%s", pf, rjname);
 
       for (i = mc; i >= 0; i--) {
-        ctx->output = h_strdup_cprintf("\t%s",
-                                       ctx->output,
+        g_string_append_printf(ctx->output, "\t%s",
                                        values[i]);
       }
 
-      ctx->output = h_strdup_cprintf("\n", ctx->output);
+      g_string_append_printf(ctx->output, "\n");
 
       g_strfreev(values);
     }
     g_free(pf);
     g_free(short_name);
     g_free(rjname);
-}
-
-static GSList *report_create_module_list_from_dialog(ReportDialog * rd)
-{
-    GListStore *model = rd->model;
-    GSList *modules = NULL;
-
-    for (guint i = 0; i < g_list_model_get_n_items(G_LIST_MODEL(model)); i++) {
-        HiTreeItem *item = g_list_model_get_item(G_LIST_MODEL(model), i);
-        ShellModule *module;
-        GListStore *children;
-
-        if (!item)
-            continue;
-
-        if (!hi_tree_item_get_selected(item)) {
-            g_object_unref(item);
-            continue;
-        }
-
-        module = g_new0(ShellModule, 1);
-        module->name = g_strdup(hi_tree_item_get_module(item)->name);
-        module->entries = NULL;
-
-        children = hi_tree_item_get_children(item);
-        for (guint j = 0; children &&
-             j < g_list_model_get_n_items(G_LIST_MODEL(children)); j++) {
-            HiTreeItem *child = g_list_model_get_item(G_LIST_MODEL(children), j);
-
-            if (child) {
-                if (hi_tree_item_get_selected(child))
-                    module->entries = g_slist_append(module->entries,
-                                    hi_tree_item_get_entry(child));
-                g_object_unref(child);
-            }
-        }
-
-        modules = g_slist_append(modules, module);
-        g_object_unref(item);
-    }
-
-    return modules;
 }
 
 static void
@@ -814,7 +741,9 @@ report_create_inner_from_module_list(ReportContext * ctx, GSList * modules)
 	    ctx->entry = entry;
 	    report_subtitle(ctx, entry->name);
 	    //Rescan Boots - filter for reports
-            if (strstr(entry->icon_file,"boot")) {
+            if (params.gui_running && (entry->flags & MODULE_FLAG_BENCHMARK)) {
+                report_table(ctx, module_entry_function(entry));
+            } else if (strstr(entry->icon_file,"boot")) {
 		entry->scan_func(TRUE);
 	        report_table(ctx, module_entry_function(entry));
 	    //Filter benchmarkresults for reports
@@ -843,52 +772,10 @@ void report_module_list_free(GSList * modules)
 
 	g_free(module->name);
 	g_slist_free(module->entries);
+        g_free(module);
     }
 
     g_slist_free(modules);
-}
-
-static gchar *report_get_filename(void)
-{
-    GtkFileDialog *dialog;
-    GListStore *filters;
-    GtkFileFilter *default_filter;
-    GFile *file;
-    gchar *filename = NULL;
-    gchar *chosen;
-    const gchar *ext;
-
-    dialog = gtk_file_dialog_new();
-    gtk_file_dialog_set_title(dialog, _("Save File"));
-    gtk_file_dialog_set_modal(dialog, TRUE);
-    gtk_file_dialog_set_initial_name(dialog, "hardinfo2_report");
-
-    filters = file_types_build_filters(file_types);
-    gtk_file_dialog_set_filters(dialog, G_LIST_MODEL(filters));
-    default_filter = GTK_FILE_FILTER(g_list_model_get_item(G_LIST_MODEL(filters), 0));
-    gtk_file_dialog_set_default_filter(dialog, default_filter);
-
-    file = shell_file_dialog_run_save(dialog, GTK_WINDOW(shell_get_main_shell()->window));
-    g_clear_object(&default_filter);
-    g_object_unref(filters);
-    g_object_unref(dialog);
-
-    if (!file)
-        return NULL;
-
-    chosen = g_file_get_path(file);
-    g_object_unref(file);
-
-    /* GtkFileDialog does not say which filter was active, so trust the name the
-     * user typed and fall back to the default type. */
-    ext = file_types_extension_for_filename(file_types, chosen);
-    if (!ext)
-        ext = file_types[0].extension;
-
-    filename = file_chooser_build_filename(chosen, ext);
-    g_free(chosen);
-
-    return filename;
 }
 
 ReportContext *report_context_html_new()
@@ -908,7 +795,7 @@ ReportContext *report_context_html_new()
     ctx->details_keyvalue = report_html_details_key_value;
     ctx->details_end = report_html_details_end;
 
-    ctx->output = g_strdup("");
+    ctx->output = g_string_sized_new(8192);
     ctx->format = REPORT_FORMAT_HTML;
 
     ctx->column_titles = g_hash_table_new_full(g_str_hash, g_str_equal,
@@ -938,7 +825,7 @@ ReportContext *report_context_text_new()
     ctx->details_keyvalue = report_text_key_value;
     ctx->details_end = report_text_footer; /* nothing */
 
-    ctx->output = g_strdup("");
+    ctx->output = g_string_sized_new(8192);
     ctx->format = REPORT_FORMAT_TEXT;
 
     ctx->column_titles = g_hash_table_new_full(g_str_hash, g_str_equal,
@@ -962,7 +849,7 @@ ReportContext *report_context_shell_new()
     /* special format handled in report_table(),
      * doesn't need the others. */
 
-    ctx->output = g_strdup("");
+    ctx->output = g_string_sized_new(8192);
     ctx->format = REPORT_FORMAT_SHELL;
 
     ctx->column_titles = g_hash_table_new_full(g_str_hash, g_str_equal,
@@ -980,388 +867,227 @@ void report_context_free(ReportContext * ctx)
         g_hash_table_destroy(ctx->icon_refs);
     if(ctx->icon_data)
         g_hash_table_destroy(ctx->icon_data);
-    g_free(ctx->output);
+    if (ctx->output)
+        g_string_free(ctx->output, TRUE);
     g_free(ctx);
 }
 
 void report_create_from_module_list(ReportContext * ctx, GSList * modules)
 {
-    if (ctx->format == REPORT_FORMAT_HTML)
-        params.fmt_opts = FMT_OPT_HTML;
+    int previous_format = params.fmt_opts;
+    params.fmt_opts = ctx->format == REPORT_FORMAT_HTML ? FMT_OPT_HTML : FMT_OPT_NONE;
 
     report_header(ctx);
 
     report_create_inner_from_module_list(ctx, modules);
-    if(params.gui_running) report_module_list_free(modules);
+
 
     report_footer(ctx);
+    params.fmt_opts = previous_format;
 }
 
 gchar *report_create_from_module_list_format(GSList * modules,
 					     ReportFormat format)
 {
-    ReportContext *(*create_context) ();
-    ReportContext *ctx;
+    if ((guint)format >= N_REPORT_FORMAT)
+        return NULL;
+
+    ReportContext *ctx = file_types[format].create();
     gchar *retval;
-
-    if (format >= N_REPORT_FORMAT)
-	return NULL;
-
-    create_context = file_types[format].data;
-    if (!create_context)
-	return NULL;
-
-    ctx = create_context();
-
     report_create_from_module_list(ctx, modules);
-    retval = g_strdup(ctx->output);
+    retval = g_string_free(g_steal_pointer(&ctx->output), FALSE);
 
     report_context_free(ctx);
 
     return retval;
 }
 
-static gboolean report_generate(GSList * modules)
+typedef struct {
+    AdwDialog *dialog;
+    AdwComboRow *format;
+    GPtrArray *checks;
+    GtkWidget *save;
+} Picker;
+
+typedef struct {
+    GSList *modules;
+    ReportFormat format;
+    GFile *file;
+    GError *error;
+} Export;
+
+static void export_free(gpointer data)
 {
-    ReportContext *ctx;
-    ReportContext *(*create_context) ();
-    gchar *file;
-    FILE *stream;
-
-    int old_fmt_opts = params.fmt_opts;
-    params.fmt_opts = FMT_OPT_NONE;
-
-    if (!(file = report_get_filename()))
-	return FALSE;
-
-    if (!(stream = fopen(file, "w+"))) {
-	g_free(file);
-	return FALSE;
-    }
-
-    create_context = file_types_get_data_by_name(file_types, file);
-
-    if (!create_context) {
-	g_warning(_("Cannot create ReportContext. Programming bug?"));
-	g_free(file);
-	fclose(stream);
-    params.fmt_opts = old_fmt_opts;
-	return FALSE;
-    }
-
-    ctx = create_context();
-
-    report_create_from_module_list(ctx, modules);
-    fputs(ctx->output, stream);
-    fclose(stream);
-
-    if (ctx->format == REPORT_FORMAT_HTML) {
-        const char *buttons[] = { _("_No"), _("_Open") };
-        GtkAlertDialog *dialog;
-
-        dialog = gtk_alert_dialog_new("%s",
-                                      _("Open the report with your web browser?"));
-        gtk_alert_dialog_set_modal(dialog, TRUE);
-        gtk_alert_dialog_set_buttons(dialog, buttons);
-        gtk_alert_dialog_set_cancel_button(dialog, 0);
-        gtk_alert_dialog_set_default_button(dialog, 1);
-
-        if (shell_alert_dialog_run(dialog,
-                                   GTK_WINDOW(shell_get_main_shell()->window)) == 1) {
-            gchar *temp = g_strdup_printf("file://%s", file);
-
-            uri_open(temp);
-
-            g_free(temp);
-        }
-
-        g_object_unref(dialog);
-    }
-
-    report_context_free(ctx);
-    g_free(file);
-
-    params.fmt_opts = old_fmt_opts;
-    return TRUE;
+    Export *job = data;
+    report_module_list_free(job->modules);
+    g_clear_object(&job->file);
+    g_clear_error(&job->error);
+    g_free(job);
 }
 
-void report_dialog_show(GListStore * model, GtkWidget * parent)
+static void export_work(gpointer data)
 {
-    gboolean success = FALSE;
-    ReportDialog *rd = report_dialog_new(model, parent);
-    GSList *modules = NULL;
-
-    /* shell_run_dialog() destroys the dialog; the toggles live in the shared
-     * sidebar model, so the selection survives and can be read afterwards. */
-    if (shell_run_dialog(rd->dialog) == GTK_RESPONSE_ACCEPT) {
-	modules = report_create_module_list_from_dialog(rd);
-
-	shell_status_update(_("Generating report..."));
-	shell_view_set_enabled(FALSE);
-	shell_status_set_enabled(TRUE);
-
-	success = report_generate(modules);
-
-	shell_status_set_enabled(FALSE);
-
-	if (success)
-	    shell_status_update(_("Report saved."));
-	else
-	    shell_status_update(_("Error while creating the report."));
-    }
-
-    set_all_active(rd, FALSE);
-    g_free(rd);
-}
-
-static void set_children_active(HiTreeItem * item, gboolean setting)
-{
-    GListStore *children = hi_tree_item_get_children(item);
-
-    if (!children)
+    Export *job = data;
+    g_autofree char *text = report_create_from_module_list_format(job->modules, job->format);
+    if (!text) {
+        g_set_error_literal(&job->error, G_IO_ERROR, G_IO_ERROR_FAILED, _("Could not generate the report"));
         return;
-
-    hi_tree_item_set_selected(item, setting);
-
-    for (guint i = 0; i < g_list_model_get_n_items(G_LIST_MODEL(children)); i++) {
-        HiTreeItem *child = g_list_model_get_item(G_LIST_MODEL(children), i);
-
-        if (child) {
-            hi_tree_item_set_selected(child, setting);
-            g_object_unref(child);
-        }
     }
+    g_file_replace_contents(job->file, text, strlen(text), NULL, FALSE,
+                            G_FILE_CREATE_PRIVATE, NULL, NULL, &job->error);
 }
 
-static void set_all_active(ReportDialog * rd, gboolean setting)
+static void open_report(AdwToast *toast, GFile *file)
 {
-    GListStore *model = rd->model;
-
-    for (guint i = 0; i < g_list_model_get_n_items(G_LIST_MODEL(model)); i++) {
-        HiTreeItem *item = g_list_model_get_item(G_LIST_MODEL(model), i);
-
-        if (item) {
-            set_children_active(item, setting);
-            g_object_unref(item);
-        }
-    }
+    g_autoptr(GtkFileLauncher) launcher = gtk_file_launcher_new(file);
+    gtk_file_launcher_launch(launcher, GTK_WINDOW(shell_get_main_shell()->window), NULL, NULL, NULL);
 }
 
-static void report_dialog_sel_none(GtkWidget * widget, ReportDialog * rd)
+static void export_done(gpointer data)
 {
-    set_all_active(rd, FALSE);
-}
-
-static void report_dialog_sel_all(GtkWidget * widget, ReportDialog * rd)
-{
-    set_all_active(rd, TRUE);
-}
-
-/* Rows are recycled, so the item a check button stands for is stashed on the
- * widget for as long as the row is bound. */
-static void report_dialog_sel_toggled(GtkCheckButton * check, gpointer data)
-{
-    ReportDialog *rd = (ReportDialog *)data;
-    HiTreeItem *item = g_object_get_data(G_OBJECT(check), "report-row");
-    GListStore *model = rd->model;
-    guint pos;
-
-    if (!item)
+    Export *job = data;
+    shell_action_set_enabled(HI_ACT_REPORT, TRUE);
+    if (job->error) {
+        AdwDialog *error = adw_alert_dialog_new(_("Could not save report"), job->error->message);
+        adw_alert_dialog_add_response(ADW_ALERT_DIALOG(error), "close", _("_Close"));
+        adw_dialog_present(error, shell_get_main_shell()->window);
         return;
+    }
+    AdwToast *toast = adw_toast_new(_("Report saved"));
+    adw_toast_set_button_label(toast, _("Open"));
+    g_object_set_data_full(G_OBJECT(toast), "file", g_object_ref(job->file), g_object_unref);
+    g_signal_connect(toast, "button-clicked", G_CALLBACK(open_report), job->file);
+    adw_toast_overlay_add_toast(ADW_TOAST_OVERLAY(shell_get_main_shell()->toasts), toast);
+}
 
-    const gboolean active = gtk_check_button_get_active(check);
+static void destination_ready(GObject *source, GAsyncResult *res, gpointer data)
+{
+    Export *job = data;
+    job->file = gtk_file_dialog_save_finish(GTK_FILE_DIALOG(source), res, &job->error);
+    if (!job->file || shell_get_main_shell()->closing) {
+        if (job->error && !g_error_matches(job->error, GTK_DIALOG_ERROR, GTK_DIALOG_ERROR_DISMISSED))
+            shell_toast(job->error->message);
+        export_free(job);
+        return;
+    }
+    shell_toast(_("Generating report…"));
+    shell_action_set_enabled(HI_ACT_REPORT, FALSE);
+    shell_queue(NULL, export_work, export_done, job, export_free);
+}
 
-    set_children_active(item, active);
+static void save_report(GtkButton *button, Picker *picker)
+{
+    Export *job = g_new0(Export, 1);
+    job->format = adw_combo_row_get_selected(picker->format);
+    ShellModule *last = NULL, *copy = NULL;
+    for (guint i = 0; i < picker->checks->len; i++) {
+        GtkCheckButton *check = g_ptr_array_index(picker->checks, i);
+        if (!gtk_check_button_get_active(check))
+            continue;
+        ShellModule *module = g_object_get_data(G_OBJECT(check), "module");
+        if (module != last) {
+            last = module;
+            copy = g_new0(ShellModule, 1);
+            copy->name = g_strdup(module->name);
+            job->modules = g_slist_append(job->modules, copy);
+        }
+        copy->entries = g_slist_append(copy->entries, g_object_get_data(G_OBJECT(check), "entry"));
+    }
+    g_autoptr(GtkFileDialog) dialog = gtk_file_dialog_new();
+    gtk_file_dialog_set_title(dialog, _("Save Report"));
+    g_autofree char *name = g_strconcat("system-information", file_types[job->format].extension, NULL);
+    gtk_file_dialog_set_initial_name(dialog, name);
+    adw_dialog_close(picker->dialog);
+    gtk_file_dialog_save(dialog, GTK_WINDOW(shell_get_main_shell()->window), NULL, destination_ready, job);
+}
 
-    /* Selecting an entry has to select its module as well. */
-    if (active && !g_list_store_find(model, item, &pos)) {
-        for (guint i = 0; i < g_list_model_get_n_items(G_LIST_MODEL(model)); i++) {
-            HiTreeItem *mod = g_list_model_get_item(G_LIST_MODEL(model), i);
-            GListStore *kids = mod ? hi_tree_item_get_children(mod) : NULL;
-            const gboolean found = kids && g_list_store_find(kids, item, &pos);
+static void update_save(GtkCheckButton *check, Picker *picker)
+{
+    for (guint i = 0; i < picker->checks->len; i++)
+        if (gtk_check_button_get_active(g_ptr_array_index(picker->checks, i))) {
+            gtk_widget_set_sensitive(picker->save, TRUE);
+            return;
+        }
+    gtk_widget_set_sensitive(picker->save, FALSE);
+}
 
-            if (found)
-                hi_tree_item_set_selected(mod, TRUE);
+static void select_entries(GtkButton *button, Picker *picker)
+{
+    gboolean active = !!g_object_get_data(G_OBJECT(button), "all");
+    for (guint i = 0; i < picker->checks->len; i++)
+        gtk_check_button_set_active(g_ptr_array_index(picker->checks, i), active);
+}
 
-            g_clear_object(&mod);
-            if (found)
-                break;
+static void picker_free(gpointer data)
+{
+    Picker *picker = data;
+    g_ptr_array_unref(picker->checks);
+    g_free(picker);
+}
+
+void report_dialog_show(GSList *modules, GtkWidget *parent)
+{
+    Picker *picker = g_new0(Picker, 1);
+    picker->checks = g_ptr_array_new();
+    picker->dialog = adw_dialog_new();
+    g_object_set_data_full(G_OBJECT(picker->dialog), "picker", picker, picker_free);
+    adw_dialog_set_title(picker->dialog, _("Generate Report"));
+    adw_dialog_set_content_width(picker->dialog, 480);
+    adw_dialog_set_content_height(picker->dialog, 560);
+    AdwToolbarView *view = ADW_TOOLBAR_VIEW(adw_toolbar_view_new());
+    AdwHeaderBar *bar = ADW_HEADER_BAR(adw_header_bar_new());
+    picker->save = gtk_button_new_with_mnemonic(_("_Save…"));
+    gtk_widget_add_css_class(picker->save, "suggested-action");
+    g_signal_connect(picker->save, "clicked", G_CALLBACK(save_report), picker);
+    adw_header_bar_pack_end(bar, picker->save);
+    adw_toolbar_view_add_top_bar(view, GTK_WIDGET(bar));
+    AdwPreferencesPage *page = ADW_PREFERENCES_PAGE(adw_preferences_page_new());
+    AdwPreferencesGroup *options = ADW_PREFERENCES_GROUP(adw_preferences_group_new());
+    picker->format = ADW_COMBO_ROW(adw_combo_row_new());
+    const char *formats[] = { "HTML", _("Plain Text"), _("Shell Dump"), NULL };
+    g_autoptr(GtkStringList) names = gtk_string_list_new(formats);
+    adw_combo_row_set_model(picker->format, G_LIST_MODEL(names));
+    adw_preferences_row_set_title(ADW_PREFERENCES_ROW(picker->format), _("Format"));
+    adw_preferences_group_add(options, GTK_WIDGET(picker->format));
+    adw_preferences_page_add(page, options);
+    AdwPreferencesGroup *group = ADW_PREFERENCES_GROUP(adw_preferences_group_new());
+    adw_preferences_group_set_title(group, _("Sections"));
+    adw_preferences_group_set_description(group, _("Reports may contain personal data. Only existing benchmark results are included."));
+    GtkWidget *buttons = gtk_box_new(GTK_ORIENTATION_HORIZONTAL, 0);
+    gtk_widget_add_css_class(buttons, "linked");
+    gtk_widget_set_valign(buttons, GTK_ALIGN_CENTER);
+    for (int i = 0; i < 2; i++) {
+        GtkWidget *button = gtk_button_new_with_label(i ? _("None") : _("All"));
+        g_object_set_data(G_OBJECT(button), "all", GINT_TO_POINTER(!i));
+        g_signal_connect(button, "clicked", G_CALLBACK(select_entries), picker);
+        gtk_box_append(GTK_BOX(buttons), button);
+    }
+    adw_preferences_group_set_header_suffix(group, buttons);
+    for (GSList *m = modules; m; m = m->next) {
+        ShellModule *module = m->data;
+        AdwExpanderRow *section = ADW_EXPANDER_ROW(adw_expander_row_new());
+        adw_preferences_row_set_title(ADW_PREFERENCES_ROW(section), module->name);
+        adw_preferences_group_add(group, GTK_WIDGET(section));
+        for (GSList *e = module->entries; e; e = e->next) {
+            ShellModuleEntry *entry = e->data;
+            if (entry->flags & MODULE_FLAG_HIDE)
+                continue;
+            GtkWidget *row = adw_action_row_new();
+            adw_preferences_row_set_use_markup(ADW_PREFERENCES_ROW(row), FALSE);
+            adw_preferences_row_set_title(ADW_PREFERENCES_ROW(row), entry->name);
+            GtkWidget *check = gtk_check_button_new();
+            g_object_set_data(G_OBJECT(check), "module", module);
+            g_object_set_data(G_OBJECT(check), "entry", entry);
+            gtk_check_button_set_active(GTK_CHECK_BUTTON(check), TRUE);
+            g_signal_connect(check, "toggled", G_CALLBACK(update_save), picker);
+            g_ptr_array_add(picker->checks, check);
+            adw_action_row_add_prefix(ADW_ACTION_ROW(row), check);
+            adw_action_row_set_activatable_widget(ADW_ACTION_ROW(row), check);
+            adw_expander_row_add_row(section, row);
         }
     }
-}
-
-static void report_row_setup(GtkSignalListItemFactory * f, GtkListItem * li,
-			     gpointer data)
-{
-    (void)f;
-
-    GtkWidget *expander = gtk_tree_expander_new();
-    GtkWidget *box = gtk_box_new(GTK_ORIENTATION_HORIZONTAL, 6);
-    GtkWidget *check = gtk_check_button_new();
-    GtkWidget *image = gtk_image_new();
-    GtkWidget *label = gtk_label_new(NULL);
-
-    gtk_widget_set_valign(check, GTK_ALIGN_CENTER);
-    gtk_box_append(GTK_BOX(box), check);
-    gtk_box_append(GTK_BOX(box), image);
-    gtk_box_append(GTK_BOX(box), label);
-    gtk_tree_expander_set_child(GTK_TREE_EXPANDER(expander), box);
-    gtk_list_item_set_child(li, expander);
-
-    g_object_set_data(G_OBJECT(li), "report-dialog", data);
-    g_signal_connect(check, "toggled", G_CALLBACK(report_dialog_sel_toggled), data);
-}
-
-static void report_row_bind(GtkSignalListItemFactory * f, GtkListItem * li,
-			    gpointer data)
-{
-    (void)f;
-    (void)data;
-
-    GtkTreeListRow *row = GTK_TREE_LIST_ROW(gtk_list_item_get_item(li));
-    HiTreeItem *item = HI_TREE_ITEM(gtk_tree_list_row_get_item(row));
-    GtkWidget *expander = gtk_list_item_get_child(li);
-    GtkWidget *box = gtk_tree_expander_get_child(GTK_TREE_EXPANDER(expander));
-    GtkWidget *check = gtk_widget_get_first_child(box);
-    GtkWidget *image = gtk_widget_get_next_sibling(check);
-    GtkWidget *label = gtk_widget_get_next_sibling(image);
-
-    gtk_tree_expander_set_list_row(GTK_TREE_EXPANDER(expander), row);
-    gtk_image_set_pixel_size(GTK_IMAGE(image), 16);
-    GdkPaintable *icon = hi_tree_item_get_icon(item);
-    if (icon)
-        gtk_image_set_from_paintable(GTK_IMAGE(image), icon);
-    else
-        gtk_image_set_from_icon_name(GTK_IMAGE(image),
-                                     "application-x-executable-symbolic");
-    gtk_label_set_markup(GTK_LABEL(label), hi_tree_item_get_markup(item));
-    gtk_check_button_set_active(GTK_CHECK_BUTTON(check),
-                                hi_tree_item_get_selected(item));
-
-    g_object_set_data_full(G_OBJECT(check), "report-row",
-                           g_object_ref(item), g_object_unref);
-    g_object_unref(item);
-}
-
-static void report_row_unbind(GtkSignalListItemFactory * f, GtkListItem * li,
-			      gpointer data)
-{
-    (void)f;
-    (void)data;
-
-    GtkWidget *expander = gtk_list_item_get_child(li);
-    GtkWidget *box = expander ?
-        gtk_tree_expander_get_child(GTK_TREE_EXPANDER(expander)) : NULL;
-
-    if (box) {
-        GtkWidget *check = gtk_widget_get_first_child(box);
-
-        g_object_set_data(G_OBJECT(check), "report-row", NULL);
-        gtk_image_set_from_paintable(GTK_IMAGE(gtk_widget_get_next_sibling(check)),
-                                     NULL);
-    }
-}
-
-static ReportDialog
-    * report_dialog_new(GListStore * model, GtkWidget * parent)
-{
-    ReportDialog *rd;
-    GtkWidget *dialog;
-    GtkWidget *content_area;
-    GtkWidget *scrolledwindow2;
-    GtkWidget *treeview2;
-    GtkWidget *vbuttonbox3;
-    GtkWidget *button3;
-    GtkWidget *button6;
-    GtkWidget *button8;
-    GtkWidget *button7;
-    GtkWidget *label;
-    GtkWidget *hbox;
-    GtkTreeListModel *tree_model;
-
-    rd = g_new0(ReportDialog, 1);
-
-    dialog = shell_dialog_new(parent ? GTK_WINDOW(parent) : NULL, _("Generate Report"));
-    gtk_window_set_icon_name(GTK_WINDOW(dialog), "hardinfo2");
-    gtk_window_set_default_size(GTK_WINDOW(dialog), 420, 260);
-
-    content_area = shell_dialog_get_content_area(dialog);
-    gtk_box_set_spacing(GTK_BOX(content_area), 5);
-
-    hbox = gtk_box_new(GTK_ORIENTATION_HORIZONTAL, 5);
-    gtk_box_append(GTK_BOX(content_area), hbox);
-
-    label = gtk_label_new(_("<big><b>Generate Report</b></big>\n"
-			  "Please choose the information that you wish "
-			  "to view in your report:"));
-    gtk_label_set_wrap(GTK_LABEL(label), TRUE);
-    gtk_label_set_use_markup(GTK_LABEL(label), TRUE);
-    gtk_widget_set_valign(label, GTK_ALIGN_CENTER);
-
-    gtk_box_append(GTK_BOX(hbox), icon_cache_get_image_at_size("report.svg", 64, 64));
-    gtk_box_append(GTK_BOX(hbox), label);
-
-    hbox = gtk_box_new(GTK_ORIENTATION_HORIZONTAL, 5);
-    gtk_box_append(GTK_BOX(content_area), hbox);
-
-    scrolledwindow2 = gtk_scrolled_window_new();
-    gtk_box_append(GTK_BOX(hbox), scrolledwindow2);
-    gtk_widget_set_vexpand(scrolledwindow2, TRUE);
-    gtk_widget_set_size_request(scrolledwindow2, -1, 200);
-    gtk_scrolled_window_set_policy(GTK_SCROLLED_WINDOW(scrolledwindow2),
-				   GTK_POLICY_AUTOMATIC,
-				   GTK_POLICY_AUTOMATIC);
-    gtk_scrolled_window_set_has_frame(GTK_SCROLLED_WINDOW(scrolledwindow2), TRUE);
-
-    /* The dialog edits the very same rows as the sidebar, so the choices made
-     * here survive and can be read back by the report generator. */
-    /* The model belongs to the sidebar, so hand over an extra ref:
-     * gtk_tree_list_model_new() takes one. */
-    tree_model = gtk_tree_list_model_new(G_LIST_MODEL(g_object_ref(model)),
-					 FALSE, FALSE,
-					 hi_tree_item_child_model, NULL, NULL);
-
-    GtkListItemFactory *fac = gtk_signal_list_item_factory_new();
-    g_signal_connect(fac, "setup", G_CALLBACK(report_row_setup), rd);
-    g_signal_connect(fac, "bind", G_CALLBACK(report_row_bind), rd);
-    g_signal_connect(fac, "unbind", G_CALLBACK(report_row_unbind), rd);
-
-    /* gtk_single_selection_new(), gtk_list_view_new() and the factory argument
-     * all consume their references. */
-    GtkSingleSelection *sel = gtk_single_selection_new(G_LIST_MODEL(tree_model));
-    treeview2 = gtk_list_view_new(GTK_SELECTION_MODEL(sel), fac);
-    gtk_list_view_set_show_separators(GTK_LIST_VIEW(treeview2), TRUE);
-    gtk_scrolled_window_set_child(GTK_SCROLLED_WINDOW(scrolledwindow2), treeview2);
-
-    vbuttonbox3 = gtk_box_new(GTK_ORIENTATION_VERTICAL, 5);
-    gtk_box_append(GTK_BOX(hbox), vbuttonbox3);
-
-    button3 = gtk_button_new_with_mnemonic(_("Select _None"));
-    gtk_box_append(GTK_BOX(vbuttonbox3), button3);
-    g_signal_connect(button3, "clicked",
-		     G_CALLBACK(report_dialog_sel_none), rd);
-
-    button6 = gtk_button_new_with_mnemonic(_("Select _All"));
-    gtk_box_append(GTK_BOX(vbuttonbox3), button6);
-    g_signal_connect(button6, "clicked", G_CALLBACK(report_dialog_sel_all),
-		     rd);
-
-    button8 = gtk_button_new_with_mnemonic(_("_Cancel"));
-    shell_dialog_add_action_widget(dialog, button8, GTK_RESPONSE_CANCEL);
-
-    button7 = gtk_button_new_with_mnemonic(_("_Generate"));
-    shell_dialog_add_action_widget(dialog, button7, GTK_RESPONSE_ACCEPT);
-    shell_dialog_set_default_response(dialog, GTK_RESPONSE_ACCEPT);
-
-    rd->dialog = dialog;
-    rd->btn_cancel = button8;
-    rd->btn_generate = button7;
-    rd->btn_sel_all = button6;
-    rd->btn_sel_none = button3;
-    rd->treeview = treeview2;
-    rd->model = model;
-
-    set_all_active(rd, TRUE);
-
-    return rd;
+    adw_preferences_page_add(page, group);
+    adw_toolbar_view_set_content(view, GTK_WIDGET(page));
+    adw_dialog_set_child(picker->dialog, GTK_WIDGET(view));
+    adw_dialog_present(picker->dialog, parent);
 }
