@@ -521,13 +521,13 @@ msgstr ""
 "Franklin St, Fifth Floor, Boston, MA 02110-1301 USA"
 
 msgid "_Generate Report"
-msgstr ""
+msgstr "Générer un rapport"
 
 msgid "_Synchronize"
 msgstr "_Synchronisation"
 
 msgid "_Copy to Clipboard"
-msgstr ""
+msgstr "Copier dans le presse-papiers"
 
 msgid "_Quit"
 msgstr "_Quitter"
@@ -536,10 +536,10 @@ msgid "_Refresh"
 msgstr "_Rafraichir"
 
 msgid "Show _Side Pane"
-msgstr ""
+msgstr "Afficher le panneau latéral"
 
 msgid "_Search"
-msgstr ""
+msgstr "Rechercher"
 
 msgid "Synchronize On _Startup"
 msgstr ""
@@ -575,7 +575,7 @@ msgid "Search"
 msgstr "Rechercher"
 
 msgid "Main Menu"
-msgstr ""
+msgstr "Menu principal"
 
 msgid "Save File"
 msgstr "Sauvegarder le fichier"
@@ -630,7 +630,7 @@ msgid "Benchmark"
 msgstr "Outil d'évaluation"
 
 msgid "Dismiss"
-msgstr ""
+msgstr "Ignorer"
 
 #, c-format
 msgid "%s - System Information and Benchmark"
@@ -686,22 +686,22 @@ msgid "Updating..."
 msgstr "Mise à jour..."
 
 msgid "Progress"
-msgstr ""
+msgstr "Progression"
 
 msgid "Name"
 msgstr "Nom"
 
 msgid "Extra1"
-msgstr ""
+msgstr "Colonne supplémentaire 1"
 
 msgid "Extra2"
-msgstr ""
+msgstr "Colonne supplémentaire 2"
 
 msgid "Value"
 msgstr "Valeur"
 
 msgid "_Close"
-msgstr ""
+msgstr "Fermer"
 
 msgid ""
 "<big><b>Synchronize with Central Database</b></big>\n"
@@ -778,7 +778,7 @@ msgstr ""
 "ni appuyer sur aucune touche."
 
 msgid "_Stop"
-msgstr ""
+msgstr "Arrêter"
 
 msgid "Benchmarks"
 msgstr "Benchmarks"
@@ -1016,7 +1016,7 @@ msgid "Results in FPS. Higher is better."
 msgstr "Résultats en FPS. Plus la valeur est élevée, mieux c'est."
 
 msgid "GPU Benchmarking..."
-msgstr ""
+msgstr "Évaluation des performances du GPU…"
 
 msgid "Summary"
 msgstr "Résumé"
@@ -5608,3 +5608,185 @@ msgstr "RAM"
 
 #~ msgid "Stop"
 #~ msgstr "Arrêtez"
+
+msgid "Cancel"
+msgstr "Annuler"
+
+msgid "Hardware"
+msgstr "Matériel"
+
+msgid "No matches"
+msgstr "Aucun résultat"
+
+msgid "Overview"
+msgstr "Vue d’ensemble"
+
+msgid "Software"
+msgstr "Logiciel"
+
+msgid "Deprecated. Benchmark uploads have been removed."
+msgstr ""
+"Obsolète. Les téléversements d'évaluations de performances ont été "
+"supprimés."
+
+msgid ""
+"The --user-note option is ignored. Benchmark uploads have been removed."
+msgstr ""
+"L'option --user-note est ignorée. Les téléversements d'évaluations de "
+"performances ont été supprimés."
+
+msgid "UFlinux System Information"
+msgstr "Informations système de UFlinux"
+
+msgid "Benchmark comparisons"
+msgstr "Comparaisons d'évaluations de performances"
+
+msgid "Benchmark stopped"
+msgstr "Évaluation de performances arrêtée"
+
+msgid "Benchmark failed. Check that the required tools are installed."
+msgstr ""
+"Échec de l'évaluation de performances. Vérifiez que les outils requis sont "
+"installés."
+
+msgid "Running benchmark…"
+msgstr "Exécution de l'évaluation de performances…"
+
+msgid "System information and benchmarks for UFlinux, based on HardInfo2."
+msgstr ""
+"Informations système et évaluations de performances pour UFlinux, basées sur"
+" HardInfo2."
+
+msgid "_Download Data…"
+msgstr "Télécharger les données…"
+
+msgid "Search _Pages"
+msgstr "Rechercher des _pages"
+
+msgid "Download Data on _Startup"
+msgstr "Télécharger les données au _démarrage"
+
+msgid "Project _Website"
+msgstr "Site _web du projet"
+
+msgid "HardInfo2 User _Guide"
+msgstr "_Guide de l'utilisateur HardInfo2"
+
+msgid "Open in _Store"
+msgstr "Ouvrir dans le _magasin"
+
+msgid "_About System Information"
+msgstr "À propos des informations système"
+
+msgid "Toggle Sidebar"
+msgstr "Afficher/Masquer la barre latérale"
+
+msgid "Find in Table"
+msgstr "Rechercher dans le tableau"
+
+msgid "Find in table"
+msgstr "Rechercher dans le tableau"
+
+msgid "Search pages"
+msgstr "Rechercher des pages"
+
+msgid "No matching pages"
+msgstr "Aucune page correspondante"
+
+msgid "Could not generate the report"
+msgstr "Impossible de générer le rapport"
+
+msgid "Could not save report"
+msgstr "Impossible d'enregistrer le rapport"
+
+msgid "Report saved"
+msgstr "Rapport enregistré"
+
+msgid "Open"
+msgstr "Ouvrir"
+
+msgid "Generating report…"
+msgstr "Génération du rapport…"
+
+msgid "Save Report"
+msgstr "Enregistrer le rapport"
+
+msgid "_Save…"
+msgstr "_Enregistrer…"
+
+msgid "Plain Text"
+msgstr "Texte brut"
+
+msgid "Shell Dump"
+msgstr "Dump Shell"
+
+msgid "Format"
+msgstr "Format"
+
+msgid "Sections"
+msgstr "Sections"
+
+msgid ""
+"Reports may contain personal data. Only existing benchmark results are "
+"included."
+msgstr ""
+"Les rapports peuvent contenir des données personnelles. Seuls les résultats "
+"de benchmark existants sont inclus."
+
+msgid "All"
+msgstr "Tous"
+
+msgid "Copied to clipboard"
+msgstr "Copié dans le presse-papiers"
+
+msgid "Copy All Text"
+msgstr "Copier tout le texte"
+
+msgid "Copy Selected Row"
+msgstr "Copier la ligne sélectionnée"
+
+msgid "Copy All Rows"
+msgstr "Copier toutes les lignes"
+
+msgid "Unavailable"
+msgstr "Indisponible"
+
+msgid "No information available"
+msgstr "Aucune information disponible"
+
+msgid "System Overview"
+msgstr "Aperçu du système"
+
+msgid "Information unavailable"
+msgstr "Informations indisponibles"
+
+msgid "Run Benchmark"
+msgstr "Lancer le benchmark"
+
+msgid "No data available"
+msgstr "Aucune donnée disponible"
+
+msgid "No entries were found for this section. Refresh to check again."
+msgstr ""
+"Aucune entrée n'a été trouvée pour cette section. Actualisez pour vérifier à"
+" nouveau."
+
+#, c-format
+msgid "Invalid download for %s"
+msgstr "Téléchargement invalide pour %s"
+
+msgid "Data downloaded"
+msgstr "Données téléchargées"
+
+msgid "Download Data"
+msgstr "Télécharger les données"
+
+msgid "Download"
+msgstr "Télécharger"
+
+msgid ""
+"Download databases from HardInfo2. Hardware details and benchmark results "
+"stay on this computer."
+msgstr ""
+"Télécharger les bases de données depuis HardInfo2. Les détails du matériel "
+"et les résultats des tests de référence restent sur cet ordinateur."

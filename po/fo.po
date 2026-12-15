@@ -12,67 +12,67 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 msgid "Little Endian"
-msgstr ""
+msgstr "Lítill Endian"
 
 msgid "Big Endian"
-msgstr ""
+msgstr "Stór Endian"
 
 msgid "Frequency Scaling"
-msgstr ""
+msgstr "Tíðniskala"
 
 msgid "Minimum"
-msgstr ""
+msgstr "Lágmark"
 
 msgid "kHz"
-msgstr ""
+msgstr "kHz"
 
 msgid "Maximum"
-msgstr ""
+msgstr "Hámark"
 
 msgid "Current"
-msgstr ""
+msgstr "Núverandi"
 
 msgid "Transition Latency"
-msgstr ""
+msgstr "Yfirgangstafsetning"
 
 msgid "ns"
-msgstr ""
+msgstr "ns"
 
 msgid "Governor"
-msgstr ""
+msgstr "Stýrisviður"
 
 msgid "Driver"
-msgstr ""
+msgstr "Drivar"
 
 msgid "(Not Available)"
-msgstr ""
+msgstr "(Ekki tiltækt)"
 
 msgid "Socket"
-msgstr ""
+msgstr "Sokkel"
 
 msgid "Core"
-msgstr ""
+msgstr "Kjarni"
 
 msgid "Book"
-msgstr ""
+msgstr "Bók"
 
 msgid "Drawer"
-msgstr ""
+msgstr "Skúffa"
 
 msgid "Topology"
-msgstr ""
+msgstr "Topologi"
 
 msgid "ID"
-msgstr ""
+msgstr "ID"
 
 msgid "BIOS Information"
-msgstr ""
+msgstr "BIOS Upplýsingar"
 
 msgid "System"
-msgstr ""
+msgstr "Kerfi"
 
 msgid "Base Board"
-msgstr ""
+msgstr "Grunnplata"
 
 msgid "Chassis"
 msgstr ""
@@ -82,129 +82,129 @@ msgid "Processor"
 msgstr "Geril"
 
 msgid "Memory Controller"
-msgstr ""
+msgstr "Minni-stýrisvið"
 
 msgid "Memory Module"
-msgstr ""
+msgstr "Minnimódul"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Cache"
 msgstr "Kovi"
 
 msgid "Port Connector"
-msgstr ""
+msgstr "Porttengi"
 
 msgid "System Slots"
-msgstr ""
+msgstr "Kerfisslotar"
 
 msgid "On Board Devices"
-msgstr ""
+msgstr "Tæki á borðinu"
 
 msgid "OEM Strings"
-msgstr ""
+msgstr "OEM-straumar"
 
 msgid "System Configuration Options"
-msgstr ""
+msgstr "Valkostir fyrir kerfiskonfigurering"
 
 msgid "BIOS Language"
-msgstr ""
+msgstr "BIOS Tungumál"
 
 msgid "Group Associations"
-msgstr ""
+msgstr "Hópavistengingar"
 
 msgid "System Event Log"
-msgstr ""
+msgstr "Kerfisviðburðarlóg"
 
 msgid "Physical Memory Array"
-msgstr ""
+msgstr "Fysisk minnisröð"
 
 msgid "Memory Device"
-msgstr ""
+msgstr "Minnistæki"
 
 msgid "32-bit Memory Error"
-msgstr ""
+msgstr "32-bita minnisskekkja"
 
 msgid "Memory Array Mapped Address"
-msgstr ""
+msgstr "Kartlagt adressi fyrir minnisröð"
 
 msgid "Memory Device Mapped Address"
-msgstr ""
+msgstr "Kartlagt adressi fyrir minnistæki"
 
 msgid "Built-in Pointing Device"
-msgstr ""
+msgstr "Innbyggt peikingartæki"
 
 msgid "Portable Battery"
-msgstr ""
+msgstr "Færanlegur rafhlaða"
 
 msgid "System Reset"
-msgstr ""
+msgstr "Kerfisnýtt"
 
 msgid "Hardware Security"
-msgstr ""
+msgstr "Vélbúnaöryggi"
 
 msgid "System Power Controls"
-msgstr ""
+msgstr "Stýringar av straumnum til kerfisins"
 
 msgid "Voltage Probe"
-msgstr ""
+msgstr "Spennupróba"
 
 msgid "Cooling Device"
-msgstr ""
+msgstr "Kølingartæki"
 
 msgid "Temperature Probe"
-msgstr ""
+msgstr "Temperaturspóra"
 
 msgid "Electrical Current Probe"
-msgstr ""
+msgstr "Straumspóra"
 
 msgid "Out-of-band Remote Access"
-msgstr ""
+msgstr "Fjartenging utanfor band"
 
 msgid "Boot Integrity Services"
-msgstr ""
+msgstr "Teningarheilindistjónustur"
 
 msgid "System Boot"
-msgstr ""
+msgstr "Tening av kerfinu"
 
 msgid "64-bit Memory Error"
-msgstr ""
+msgstr "Minnisvilla í 64 bit"
 
 msgid "Management Device"
-msgstr ""
+msgstr "Stýritæki"
 
 msgid "Management Device Component"
-msgstr ""
+msgstr "Íhlutur í stýritæki"
 
 msgid "Management Device Threshold Data"
-msgstr ""
+msgstr "Skilagongsgrænsegögn fyrir stýribúnað"
 
 msgid "Memory Channel"
-msgstr ""
+msgstr "Minnisrás"
 
 msgid "IPMI Device"
-msgstr ""
+msgstr "IPMI-búnaður"
 
 msgid "Power Supply"
-msgstr ""
+msgstr "Straumforsyning"
 
 msgid "Additional Information"
-msgstr ""
+msgstr "Viðbótarupplýsingar"
 
 msgid "Onboard Device"
-msgstr ""
+msgstr "Innbyggður búnaður"
 
 msgid "Invalid chassis type (0)"
-msgstr ""
+msgstr "Ógildur skápategund (0)"
 
 msgid "Unknown chassis type"
-msgstr ""
+msgstr "Óþekktur skápategund"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Desktop"
 msgstr "Skriviborð"
 
 msgid "Low-profile Desktop"
-msgstr ""
+msgstr "Lágprofilskrivstøð"
 
 msgid "Pizza Box"
 msgstr ""
@@ -216,98 +216,100 @@ msgid "Tower"
 msgstr ""
 
 msgid "Portable"
-msgstr ""
+msgstr "Føribart"
 
 msgid "Laptop"
 msgstr ""
 
 msgid "Notebook"
-msgstr ""
+msgstr "Notbók"
 
 msgid "Handheld"
 msgstr ""
 
 msgid "Docking Station"
-msgstr ""
+msgstr "Dockingstasjon"
 
 msgid "All-in-one"
 msgstr ""
 
 msgid "Subnotebook"
-msgstr ""
+msgstr "Subnotbók"
 
 msgid "Space-saving"
-msgstr ""
+msgstr "Rýmisnýtandi"
 
 msgid "Lunch Box"
-msgstr ""
+msgstr "Máltíðarkassa"
 
 msgid "Main Server Chassis"
-msgstr ""
+msgstr "Aðalserverchassi"
 
 msgid "Expansion Chassis"
-msgstr ""
+msgstr "Utviklingschassi"
 
 msgid "Sub Chassis"
-msgstr ""
+msgstr "Subchassi"
 
 msgid "Bus Expansion Chassis"
-msgstr ""
+msgstr "Bus-útvíkkunarchassi"
 
 msgid "Peripheral Chassis"
-msgstr ""
+msgstr "Perifert chassi"
 
 msgid "RAID Chassis"
-msgstr ""
+msgstr "RAID-chassi"
 
 msgid "Rack Mount Chassis"
-msgstr ""
+msgstr "Rackmontað chassi"
 
 msgid "Sealed-case PC"
-msgstr ""
+msgstr "PC í lokaðum kassa"
 
 msgid "Multi-system"
-msgstr ""
+msgstr "Fjölkerfis-"
 
 msgid "CompactPCI"
-msgstr ""
+msgstr "CompactPCI"
 
 msgid "AdvancedTCA"
-msgstr ""
+msgstr "AdvancedTCA"
 
 msgid "Blade"
 msgstr ""
 
 msgid "Blade Enclosing"
-msgstr ""
+msgstr "Blade-omslutningur"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Tablet"
 msgstr "Teldil"
 
 msgid "Convertible"
-msgstr ""
+msgstr "Umbreytanlegur"
 
 msgid "Detachable"
-msgstr ""
+msgstr "Aftakbar"
 
 msgid "IoT Gateway"
-msgstr ""
+msgstr "IoT-gátt"
 
 msgid "Embedded PC"
-msgstr ""
+msgstr "Innbygdur PC"
 
 msgid "Mini PC"
-msgstr ""
+msgstr "Mini-PC"
 
 msgid "Stick PC"
-msgstr ""
+msgstr "Stick-PC"
 
 #, c-format
 msgid ""
 "Copyright (C) 2003-2023 L. A. F. Pereira. 2024-%d Hardinfo2 Project.\n"
 "\n"
 msgstr ""
+"Höfundarréttur (C) 2003-2023 L. A. F. Pereira. 2024-%d Hardinfo2 Project.\n"
+"\n"
 
 #, c-format
 msgid ""
@@ -325,295 +327,305 @@ msgstr ""
 
 #, c-format
 msgid "Unknown benchmark ``%s''\n"
-msgstr ""
+msgstr "Ókunnugur benchmark ``%s''\n"
 
 msgid "Don't know what to do. Exiting."
-msgstr ""
+msgstr "Veit ikki hvað ég á að gera. Verði út."
 
 msgid "(None)"
-msgstr ""
+msgstr "(Ekkert)"
 
 #, c-format
 msgid "%d day"
 msgid_plural "%d days"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d dagur"
+msgstr[1] "%d dagar"
 
 #, c-format
 msgid "%d hour"
 msgid_plural "%d hours"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d klukkustund"
+msgstr[1] "%d klukkustundir"
 
 #, c-format
 msgid "%d minute"
 msgid_plural "%d minutes"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d mínúta"
+msgstr[1] "%d mínútur"
 
 #, c-format
 msgid "%d second"
 msgid_plural "%d seconds"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d sekund"
+msgstr[1] "%d sekundir"
 
 #, c-format
 msgid "%.1f B"
-msgstr ""
+msgstr "%.1f B"
 
 #, c-format
 msgid "%.1f KiB"
-msgstr ""
+msgstr "%.1f KiB"
 
 #, c-format
 msgid "%.1f MiB"
-msgstr ""
+msgstr "%.1f MiB"
 
 #, c-format
 msgid "%.1f GiB"
-msgstr ""
+msgstr "%.1f GiB"
 
 #, c-format
 msgid "%.1f TiB"
-msgstr ""
+msgstr "%.1f TiB"
 
 #, c-format
 msgid "%.1f PiB"
-msgstr ""
+msgstr "%.1f PiB"
 
 msgid "do not print status messages to standard output"
-msgstr ""
+msgstr "skrivar ekki stöðuskilaboð út á staðlaða úttak"
 
 msgid "creates a report and prints to standard output"
-msgstr ""
+msgstr "býr til skýrslu og skrivar út á staðlaða úttak"
 
 msgid "chooses a report format ([text], html)"
-msgstr ""
+msgstr "velur skýrslusnið ([text], html)"
 
 msgid "search for a topic in CLI report (-t getlist shows available)"
-msgstr ""
+msgstr "leitar að efniviði í CLI-skýrslu (-t getlist sýnir tiltæka)"
 
 msgid "search for a topic in Cached CLI report (-t getlist shows available)"
-msgstr ""
+msgstr "leitar að efniviði í Cached CLI-skýrslu (-t getlist sýnir tiltæka)"
 
 msgid "run single benchmark eg. -b 'FPU FFT' (Default all Benchmarks runs)"
 msgstr ""
+"keyrir einn benchmark t.d. -b 'FPU FFT' (Sjálfgefið eru allir benchmarkar "
+"keyrdir)"
 
 msgid "Deprecated. Benchmark uploads have been removed."
-msgstr ""
+msgstr "Ónýtt. Benchmark-upploðingar hava verið fjarlægðar."
 
 msgid "benchmark result format ([short], conf, shell)"
-msgstr ""
+msgstr "snið fyrir benchmark-úrslit ([short], conf, shell)"
 
 msgid ""
 "maximum number of benchmark results to include (-1 for no limit, default is "
 "250)"
 msgstr ""
+"hámarkstal á benchmark-úrslit sem skulu taka með (-1 fyrir enga takmörkun, "
+"sjálfgefið er 250)"
 
 msgid "shows program version and quit"
-msgstr ""
+msgstr "sýnir forritsútgáfu og hættir"
 
 msgid "do not run benchmarks"
-msgstr ""
+msgstr "keyr ikki benchmarkar"
 
 msgid "show all details"
-msgstr ""
+msgstr "sýn allar upplýsingar"
 
 msgid "- System Information and Benchmark"
-msgstr ""
+msgstr "- Kerfisupplýsingar og benchmark"
 
 #, c-format
 msgid ""
 "Unrecognized arguments.\n"
 "Try ``%s --help'' for more information.\n"
 msgstr ""
+"Ókend argument.\n"
+"Próvaðu ``%s --help'' fyrir meiri upplýsingar.\n"
 
 msgid "The --user-note option is ignored. Benchmark uploads have been removed."
 msgstr ""
+"--user-note valkostin er ikki tekin oman. Benchmark-upploðingar hava verið "
+"fjarlægdir."
 
 #, c-format
 msgid "Scanning: %s..."
-msgstr ""
+msgstr "Skanning: %s..."
 
 msgid "Done."
-msgstr ""
+msgstr "Klárað."
 
 msgid "Update vendor list"
-msgstr ""
+msgstr "Uppfærðu leverandarahellina"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Unknown"
 msgstr "Ókent"
 
 msgid "(Unknown)"
-msgstr ""
+msgstr "(Óþekkt)"
 
 msgid "UFlinux System Information"
-msgstr ""
+msgstr "UFlinux Kerfisupplýsingar"
 
 msgid "RAM"
-msgstr ""
+msgstr "RAM"
 
 msgid "This Machine"
-msgstr ""
+msgstr "Þessi vél"
 
 msgid "Results"
-msgstr ""
+msgstr "Niðurstöður"
 
 msgid "GPU"
-msgstr ""
+msgstr "GPU"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Storage"
 msgstr "Goymsla"
 
 msgid "CPU Config"
-msgstr ""
+msgstr "CPU-stillingar"
 
 msgid "CPU"
-msgstr ""
+msgstr "CPU"
 
 msgid "Benchmarks"
-msgstr ""
+msgstr "Benchmarkar"
 
 msgid "Perform tasks and compare with other systems"
-msgstr ""
+msgstr "Framkvæmdu verkefni og berðu saman við önnur kerfi"
 
 msgid "Benchmark comparisons"
-msgstr ""
+msgstr "Samanburðir á benchmarkum"
 
 msgid "MHz"
-msgstr ""
+msgstr "MHz"
 
 #, c-format
 msgid "%d physical processor"
 msgid_plural "%d physical processors"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d fysisk prosessor"
+msgstr[1] "%d fysiske prosessorar"
 
 #, c-format
 msgid "%d core"
 msgid_plural "%d cores"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d kjarni"
+msgstr[1] "%d kjarnar"
 
 #, c-format
 msgid "%d thread"
 msgid_plural "%d threads"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d tråður"
+msgstr[1] "%d tråðir"
 
 #, c-format
 msgid "%d NUMA node"
 msgid_plural "%d NUMA nodes"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d NUMA-nóð"
+msgstr[1] "%d NUMA-nóðir"
 
 #, c-format
 msgid "%s; %s across %s; %s"
-msgstr ""
+msgstr "%s; %s yvir %s; %s"
 
 #, c-format
 msgid "%s; %s; %s"
-msgstr ""
+msgstr "%s; %s; %s"
 
 msgid "MiB"
-msgstr ""
+msgstr "MiB"
 
 msgid "kiB"
-msgstr ""
+msgstr "kiB"
 
 #, c-format
 msgid "%d-bit"
 msgstr ""
 
 msgid "Benchmark Result"
-msgstr ""
+msgstr "Benchmark-result"
 
 msgid "Threads"
-msgstr ""
+msgstr "Trådar"
 
 msgid "Elapsed Time"
-msgstr ""
+msgstr "Liðinn tími"
 
 # Matched against installed GNOME translation catalogs.
 msgid "seconds"
 msgstr "sekundir"
 
 msgid "Revision"
-msgstr ""
+msgstr "Revisjon"
 
 msgid "Extra Information"
-msgstr ""
+msgstr "Aukarinning"
 
 msgid "Note"
-msgstr ""
+msgstr "Merking"
 
 msgid ""
 "This result is from an old version of HardInfo. Results might not be "
 "comparable to current version. Some details are missing."
 msgstr ""
+"Þetta resultat kemur frá gamalli útgávu af HardInfo. Niðurstöðurnar kunna "
+"ekki að vera sambærilegar við núverandi útgáfu. Sumir smáatriðir vantar."
 
 msgid "Machine"
-msgstr ""
+msgstr "Vél"
 
 msgid "Board"
-msgstr ""
+msgstr "Borð"
 
 msgid "Machine Type"
-msgstr ""
+msgstr "Tegund vélar"
 
 msgid "CPU Name"
-msgstr ""
+msgstr "Nafn CPU"
 
 msgid "CPU Description"
-msgstr ""
+msgstr "Lýsing á CPU"
 
 msgid "Threads Available"
-msgstr ""
+msgstr "Tæð tilgjørg"
 
 msgid "OpenGL Renderer"
-msgstr ""
+msgstr "OpenGL-renderari"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Memory"
 msgstr "Minni"
 
 msgid "Pointer Size"
-msgstr ""
+msgstr "Størð á peikara"
 
 msgid "Benchmark"
 msgstr ""
 
 msgid "Result"
-msgstr ""
+msgstr "Niðurstaða"
 
 msgid "Linux Kernel"
-msgstr ""
+msgstr "Linux-kjarni"
 
 msgid "Linux OS"
-msgstr ""
+msgstr "Linux-stýrikerfi"
 
 msgid "Physical Memory"
-msgstr ""
+msgstr "Fysisk minni"
 
 msgid "Handles"
-msgstr ""
+msgstr "Handlar"
 
 msgid "mid"
 msgstr ""
 
 msgid "cfg_val"
-msgstr ""
+msgstr "cfg_val"
 
 msgid "CPU Blowfish (Single-thread)"
-msgstr ""
+msgstr "CPU Blowfish (eintætt)"
 
 msgid "CPU Blowfish (Multi-thread)"
-msgstr ""
+msgstr "CPU Blowfish (Fleirtread)"
 
 msgid "CPU Blowfish (Multi-core)"
-msgstr ""
+msgstr "CPU Blowfish (Fleirkjarna)"
 
 msgid "CPU Zlib"
 msgstr ""
@@ -628,78 +640,80 @@ msgid "CPU N-Queens"
 msgstr ""
 
 msgid "FPU FFT"
-msgstr ""
+msgstr "FPU FFT"
 
 msgid "FPU Raytracing (Single-thread)"
-msgstr ""
+msgstr "FPU Raytracing (Eintrad)"
 
 msgid "Internal Network Speed"
-msgstr ""
+msgstr "Inntrekkjarhastigheit á netinu"
 
 msgid "SysBench CPU (Single-thread)"
-msgstr ""
+msgstr "SysBench CPU (Eintrad)"
 
 msgid "SysBench CPU (Multi-thread)"
-msgstr ""
+msgstr "SysBench CPU (Fleirtread)"
 
 msgid "SysBench CPU (Four threads)"
-msgstr ""
+msgstr "SysBench CPU (Fjórir trådar)"
 
 msgid "SysBench Memory (Single-thread)"
-msgstr ""
+msgstr "SysBench Minni (Eintrad)"
 
 msgid "SysBench Memory (Two threads)"
-msgstr ""
+msgstr "SysBench Memory (Tveir þræðir)"
 
 msgid "SysBench Memory (Quad threads)"
-msgstr ""
+msgstr "SysBench Memory (Fjórir þræðir)"
 
 msgid "SysBench Memory (Multi-thread)"
-msgstr ""
+msgstr "SysBench Memory (Fjölþráður)"
 
 msgid "GPU Drawing"
-msgstr ""
+msgstr "GPU-teikning"
 
 msgid "GPU OpenGL Drawing"
-msgstr ""
+msgstr "GPU OpenGL-teikning"
 
 msgid "GPU OpenGL Drawing2"
-msgstr ""
+msgstr "GPU OpenGL-teikning2"
 
 msgid "GPU Vulkan Drawing"
-msgstr ""
+msgstr "GPU Vulkan-teikning"
 
 msgid "Storage R/W Speed"
-msgstr ""
+msgstr "Hraði inn-/útskriftar á geymslu"
 
 msgid "Cache/Memory"
-msgstr ""
+msgstr "Skyndiminni/Minni"
 
 msgid "Results in events/second. Higher is better."
-msgstr ""
+msgstr "Niðurstöður í atburðum/sekúndu. Hærra er betra."
 
 msgid "Results in MiB/second. Higher is better."
-msgstr ""
+msgstr "Niðurstöður í MiB/sekúndu. Hærra er betra."
 
 msgid "Results in Gbits/s. Higher is better."
-msgstr ""
+msgstr "Niðurstöður í Gbits/s. Hærra er betra."
 
 msgid "Results in HIMarks. Higher is better."
-msgstr ""
+msgstr "Niðurstöður í HIMarks. Hærra er betra."
 
 msgid ""
 "Results in HIMarks. Higher is better.\n"
 "Many Desktop Environments only uses software."
 msgstr ""
+"Niðurstöður í HIMarks. Hærra er betra.\n"
+"Margar skjáborðsumhverfi nota bara hugbúnað."
 
 msgid "Results in MB/s. Higher is better."
-msgstr ""
+msgstr "Niðurstöður í MB/s. Hærra er betra."
 
 msgid "Results in FPS. Higher is better."
-msgstr ""
+msgstr "Niðurstöður í FPS. Hærra er betra."
 
 msgid "GPU Benchmarking..."
-msgstr ""
+msgstr "GPU-benchmarking..."
 
 # Matched against installed GNOME translation catalogs.
 msgid "Summary"
@@ -714,160 +728,160 @@ msgid "Security"
 msgstr "Trygd"
 
 msgid "Kernel Modules"
-msgstr ""
+msgstr "Kernelmodular"
 
 msgid "Boots"
-msgstr ""
+msgstr "Ræsingar"
 
 msgid "Languages"
-msgstr ""
+msgstr "Tungumál"
 
 msgid "Memory Usage"
-msgstr ""
+msgstr "Minnisnotkun"
 
 msgid "Filesystems"
-msgstr ""
+msgstr "Skráarkerfi"
 
 msgid "Display"
-msgstr ""
+msgstr "Skjár"
 
 msgid "Environment Variables"
-msgstr ""
+msgstr "Umhverfisbreytur"
 
 msgid "Development"
-msgstr ""
+msgstr "Menning"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Users"
 msgstr "Brúkarar"
 
 msgid "Groups"
-msgstr ""
+msgstr "Gruppar"
 
 #, c-format
 msgid "%dMB (%dMB used, %dMB compressed)"
-msgstr ""
+msgstr "%dMB (%dMB nýtt, %dMB samanþjappað)"
 
 #, c-format
 msgid "%dMB (%dMB used)"
-msgstr ""
+msgstr "%dMB (%dMB nýtt)"
 
 msgid "Uptime"
-msgstr ""
+msgstr "Tíðni í gangi"
 
 msgid "Date/Time"
-msgstr ""
+msgstr "Dagsetning/Tími"
 
 msgid "Load Average"
-msgstr ""
+msgstr "Meðalbyrða"
 
 msgid "Scripting Languages"
-msgstr ""
+msgstr "Skriftamál"
 
 msgid "Gambas3 (gbr3)"
-msgstr ""
+msgstr "Gambas3 (gbr3)"
 
 msgid "Python (default)"
-msgstr ""
+msgstr "Python (sjálfgefið)"
 
 msgid "Python2"
-msgstr ""
+msgstr "Python2"
 
 msgid "Python3"
-msgstr ""
+msgstr "Python3"
 
 msgid "Perl"
-msgstr ""
+msgstr "Perl"
 
 msgid "Rakudo (Perl6)"
-msgstr ""
+msgstr "Rakudo (Perl6)"
 
 msgid "PHP"
-msgstr ""
+msgstr "PHP"
 
 msgid "Ruby"
-msgstr ""
+msgstr "Ruby"
 
 msgid "Bash"
-msgstr ""
+msgstr "Bash"
 
 msgid "JavaScript (Node.js)"
-msgstr ""
+msgstr "JavaScript (Node.js)"
 
 msgid "awk"
-msgstr ""
+msgstr "awk"
 
 msgid "Compilers"
-msgstr ""
+msgstr "Kompilatorar"
 
 msgid "C (GCC)"
-msgstr ""
+msgstr "C (GCC)"
 
 msgid "C (Clang)"
-msgstr ""
+msgstr "C (Clang)"
 
 msgid "D (dmd)"
-msgstr ""
+msgstr "D (dmd)"
 
 msgid "Gambas3 (gbc3)"
-msgstr ""
+msgstr "Gambas3 (gbc3)"
 
 msgid "Java"
-msgstr ""
+msgstr "Java"
 
 msgid ".NET"
-msgstr ""
+msgstr ".NET"
 
 msgid "Vala"
-msgstr ""
+msgstr "Vala"
 
 msgid "Haskell (GHC)"
-msgstr ""
+msgstr "Haskell (GHC)"
 
 msgid "FreePascal"
-msgstr ""
+msgstr "FreePascal"
 
 msgid "Go"
-msgstr ""
+msgstr "Go"
 
 msgid "Rust"
-msgstr ""
+msgstr "Rust"
 
 msgid "Tools"
-msgstr ""
+msgstr "Verkfæri"
 
 msgid "make"
-msgstr ""
+msgstr "make"
 
 msgid "ninja"
-msgstr ""
+msgstr "ninja"
 
 msgid "GDB"
-msgstr ""
+msgstr "GDB"
 
 msgid "LLDB"
-msgstr ""
+msgstr "LLDB"
 
 msgid "strace"
-msgstr ""
+msgstr "strace"
 
 msgid "valgrind"
-msgstr ""
+msgstr "valgrind"
 
 msgid "QMake"
-msgstr ""
+msgstr "QMake"
 
 msgid "CMake"
-msgstr ""
+msgstr "CMake"
 
 msgid "Gambas3 IDE"
-msgstr ""
+msgstr "Gambas3 IDE"
 
 msgid "Radare2"
-msgstr ""
+msgstr "Radare2"
 
 msgid "ltrace"
-msgstr ""
+msgstr "ltrace"
 
 msgid "Powershell"
 msgstr ""
@@ -881,139 +895,139 @@ msgid "Program"
 msgstr "Forrit"
 
 msgid "Version"
-msgstr ""
+msgstr "Útgáva"
 
 msgid "Field"
-msgstr ""
+msgstr "Felt"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Description"
 msgstr "Frágreiðing"
 
 msgid "Value"
-msgstr ""
+msgstr "Gildi"
 
 msgid "Virtual (Xen)"
-msgstr ""
+msgstr "Virtuelt (Xen)"
 
 msgid "Virtual (VirtualBox)"
-msgstr ""
+msgstr "Virtuelt (VirtualBox)"
 
 msgid "Virtual (VMware)"
-msgstr ""
+msgstr "Virtuelt (VMware)"
 
 msgid "Virtual (QEMU)"
-msgstr ""
+msgstr "Virtuelt (QEMU)"
 
 msgid "Virtual (WSL2)"
-msgstr ""
+msgstr "Virtuelt (WSL2)"
 
 msgid "Single-board computer"
-msgstr ""
+msgstr "Einstakborðstölvu"
 
 msgid "Unknown physical machine type"
-msgstr ""
+msgstr "Ókunnugur typur av líkamlegum vél"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Computer"
 msgstr "Telda"
 
 msgid "User Name"
-msgstr ""
+msgstr "Notandanavn"
 
 msgid "Resolution"
-msgstr ""
+msgstr "Upplausn"
 
 #, c-format
 msgid "%dx%d pixels"
-msgstr ""
+msgstr "%dx%d pixlar"
 
 msgid "Display Adapter"
-msgstr ""
+msgstr "Skjáadapter"
 
 msgid "Session Display Server"
-msgstr ""
+msgstr "Skjáserverur fyrir sessjon"
 
 msgid "Audio Devices"
-msgstr ""
+msgstr "Tónlistartæki"
 
 msgid "Input Devices"
-msgstr ""
+msgstr "Inntakstæki"
 
 msgid "Kernel"
-msgstr ""
+msgstr "Kjarni"
 
 msgid "Command Line"
-msgstr ""
+msgstr "Kommandolinja"
 
 msgid "C Library"
-msgstr ""
+msgstr "C-bókasafn"
 
 msgid "Distribution"
-msgstr ""
+msgstr "DISTRIBÚSJON"
 
 msgid "Current Session"
-msgstr ""
+msgstr "Núverandi sessjon"
 
 msgid "Computer Name"
-msgstr ""
+msgstr "Tölvunavn"
 
 msgid "Language"
-msgstr ""
+msgstr "Mál"
 
 msgid "Home Directory"
-msgstr ""
+msgstr "Heimamappa"
 
 msgid "Desktop Environment"
-msgstr ""
+msgstr "Skjáborðsumhverfi"
 
 msgid "Misc"
-msgstr ""
+msgstr "Ýmislegt"
 
 msgid "Memory Compression (ZRam)"
-msgstr ""
+msgstr "Minniskompressjon (ZRam)"
 
 msgid "Compression"
-msgstr ""
+msgstr "Kompressjon"
 
 msgid "N/A"
-msgstr ""
+msgstr "N/A"
 
 msgid "Compression Ratio"
-msgstr ""
+msgstr "Kompressjonshlutfall"
 
 msgid "Disk Size"
-msgstr ""
+msgstr "Diskstørrelse"
 
 msgid "Data Size"
-msgstr ""
+msgstr "Gagnastørrelse"
 
 msgid "Compressed Size"
-msgstr ""
+msgstr "Komprimerað stærð"
 
 msgid "Total Size"
-msgstr ""
+msgstr "Heildarstørrelse"
 
 msgid "Memory Compression (ZSwap)"
-msgstr ""
+msgstr "Minniskompression (ZSwap)"
 
 msgid "Shrinker Enabled"
-msgstr ""
+msgstr "Shrinker virkt"
 
 msgid "Yes"
-msgstr ""
+msgstr "Já"
 
 msgid "No"
-msgstr ""
+msgstr "Nei"
 
 msgid "Maximum Pool Percent"
-msgstr ""
+msgstr "Hámarkspersentað av poolinum"
 
 msgid "Accept Threshold Percent"
-msgstr ""
+msgstr "Aksepttröskuldpersenta"
 
 msgid "Memory Compression (ZSwap/ZRam)"
-msgstr ""
+msgstr "Minniskompression (ZSwap/ZRam)"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Disabled"
@@ -1023,79 +1037,79 @@ msgid "Logo"
 msgstr ""
 
 msgid "belongs to distro and may be reg. trademark"
-msgstr ""
+msgstr "tilheyrir distro og kann vera skrásett vörumerki"
 
 msgid "Root Only System"
-msgstr ""
+msgstr "Aðeins root-kerfi"
 
 msgid "Single User System"
-msgstr ""
+msgstr "Einbrukararskipan"
 
 msgid "Multi User System"
-msgstr ""
+msgstr "Flerbrukararskipan"
 
 msgid "HardInfo2"
-msgstr ""
+msgstr "HardInfo2"
 
 msgid "HardInfo2 running as"
-msgstr ""
+msgstr "HardInfo2 keyrður sem"
 
 msgid "Superuser"
-msgstr ""
+msgstr "Superbrukari"
 
 msgid "User"
-msgstr ""
+msgstr "Brukari"
 
 msgid "User System Type"
-msgstr ""
+msgstr "Týpa brukararskipan"
 
 msgid "Hardinfo2 Service not enabled/started"
-msgstr ""
+msgstr "Hardinfo2-tenesta ikki virkjað/byrjað"
 
 msgid "Linux Boot"
-msgstr ""
+msgstr "Linux-boot"
 
 msgid "Secure Boot State"
-msgstr ""
+msgstr "Tilstandur tryggðs boot"
 
 msgid "Boot Certificates"
-msgstr ""
+msgstr "Boot-sertifikat"
 
 msgid "Health"
-msgstr ""
+msgstr "Heilsa"
 
 msgid "Available entropy in /dev/random"
-msgstr ""
+msgstr "Tiltækt entropi í /dev/random"
 
 msgid "Hardening Features"
-msgstr ""
+msgstr "Herteningareiginleikar"
 
 msgid "ASLR"
-msgstr ""
+msgstr "ASLR"
 
 msgid "dmesg"
-msgstr ""
+msgstr "dmesg"
 
 msgid "Linux Security Modules"
-msgstr ""
+msgstr "Linux-tryggleikamodular"
 
 msgid "Modules available"
-msgstr ""
+msgstr "Tiltækar modular"
 
 msgid "SELinux status"
-msgstr ""
+msgstr "SELinux-støða"
 
 msgid "Landlock ABI version"
-msgstr ""
+msgstr "Landlock-ABI-útgáva"
 
 msgid "CPU Vulnerabilities"
-msgstr ""
+msgstr "CPU-vulnerabilitetir"
 
 msgid "Loaded Modules"
-msgstr ""
+msgstr "Laddaðir modular"
 
 msgid "Name"
-msgstr ""
+msgstr "Navn"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Date & Time"
@@ -1106,22 +1120,22 @@ msgid "Kernel Version"
 msgstr "Kjarnuútgáva"
 
 msgid "Available Languages"
-msgstr ""
+msgstr "Tiltækar tungumál"
 
 msgid "Language Code"
-msgstr ""
+msgstr "Tungumálkóði"
 
 msgid "Mounted File Systems"
-msgstr ""
+msgstr "Monterað skráarkerfi"
 
 msgid "Mount Point"
-msgstr ""
+msgstr "Montepunktur"
 
 msgid "Usage"
-msgstr ""
+msgstr "Notkun"
 
 msgid "Device"
-msgstr ""
+msgstr "Tæki"
 
 msgid "Session"
 msgstr ""
@@ -1131,122 +1145,122 @@ msgid "Type"
 msgstr "Slag"
 
 msgid "Wayland"
-msgstr ""
+msgstr "Wayland"
 
 msgid "Current Display Name"
-msgstr ""
+msgstr "Núverandi skjánavn"
 
 msgid "X Server"
-msgstr ""
+msgstr "X-tjónustuvél"
 
 msgid "Vendor"
-msgstr ""
+msgstr "Leverandør"
 
 msgid "Release Number"
-msgstr ""
+msgstr "Útgáfunúmer"
 
 msgid "Screens"
-msgstr ""
+msgstr "Skjár"
 
 msgid "Disconnected"
-msgstr ""
+msgstr "Koplað frá"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Connected"
 msgstr "Sambundi"
 
 msgid "Unused"
-msgstr ""
+msgstr "Ongytt"
 
 #, c-format
 msgid "%dx%d pixels, offset (%d, %d)"
-msgstr ""
+msgstr "%dx%d pikslar, offset (%d, %d)"
 
 msgid "Outputs (XRandR)"
-msgstr ""
+msgstr "Utgangar (XRandR)"
 
 msgid "OpenGL (GLX)"
-msgstr ""
+msgstr "OpenGL (GLX)"
 
 msgid "Renderer"
-msgstr ""
+msgstr "Renderari"
 
 msgid "Direct Rendering"
-msgstr ""
+msgstr "Bein rendering"
 
 msgid "Version (Compatibility)"
-msgstr ""
+msgstr "Útgáva (Samræmi)"
 
 msgid "Shading Language Version (Compatibility)"
-msgstr ""
+msgstr "Útgáva av Skuggunarmálinum (Samræmi)"
 
 msgid "Version (Core)"
-msgstr ""
+msgstr "Útgáva (Kjarni)"
 
 msgid "Shading Language Version (Core)"
-msgstr ""
+msgstr "Útgáva av Skuggunarmálinum (Kjarni)"
 
 msgid "Version (ES)"
-msgstr ""
+msgstr "Útgáva (ES)"
 
 msgid "Shading Language Version (ES)"
-msgstr ""
+msgstr "Útgáva av Skuggunarmálinum (ES)"
 
 msgid "GLX Version"
-msgstr ""
+msgstr "GLX-útgáva"
 
 msgid "Vulkan"
-msgstr ""
+msgstr "Vulkan"
 
 msgid "Instance Version"
-msgstr ""
+msgstr "Instansútgáva"
 
 msgid "Api Version"
-msgstr ""
+msgstr "API-útgáva"
 
 msgid "Driver Version"
-msgstr ""
+msgstr "Drivarútgáva"
 
 msgid "Device Type"
-msgstr ""
+msgstr "Týpa tækis"
 
 msgid "Device Name"
-msgstr ""
+msgstr "Nafn tækis"
 
 msgid "Driver Name"
-msgstr ""
+msgstr "Navn á keyparanum"
 
 msgid "Driver Info"
-msgstr ""
+msgstr "Upplýsingar um keyparan"
 
 msgid "Conformance Version"
-msgstr ""
+msgstr "Útgáva av samræmi"
 
 msgid "Login"
-msgstr ""
+msgstr "Innskráning"
 
 msgid "User ID"
-msgstr ""
+msgstr "Notandanúmer"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Group"
 msgstr "Bólkur"
 
 msgid "Group ID"
-msgstr ""
+msgstr "Hópnúmer"
 
 #, c-format
 msgid "%0.1f %s available to Linux"
-msgstr ""
+msgstr "%0.1f %s tiltækt fyrir Linux"
 
 msgid "GiB"
-msgstr ""
+msgstr "GiB"
 
 msgid "KiB"
-msgstr ""
+msgstr "KiB"
 
 msgid "Motherboard"
-msgstr ""
+msgstr "Móðurborð"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Graphics"
@@ -1261,408 +1275,423 @@ msgid "Audio"
 msgstr "Ljóð"
 
 msgid "Gathers high-level computer information"
-msgstr ""
+msgstr "Safnar upplýsingum um tölvan á hægri stigi"
 
 msgid "<i><b>lsmod</b></i> is required."
-msgstr ""
+msgstr "<i><b>lsmod</b></i> er nauðsynlegt."
 
 msgid ""
 "X.org's <i><b>xrandr</b></i> utility provides additional details when "
 "available."
 msgstr ""
+"Tólìðin <i><b>xrandr</b></i> hjá X.org veitir viðbótarupplýsingar þegar hún "
+"er tiltæk."
 
 msgid ""
 "Mesa's <i><b>glxinfo</b></i> utility is required for OpenGL information."
 msgstr ""
+"Tólìðin <i><b>glxinfo</b></i> hjá Mesa er nauðsynleg fyrir OpenGL-"
+"upplýsingar."
 
 msgid ""
 "Vulkan's <i><b>vulkaninfo</b></i> utility is required for Vulkan information."
 msgstr ""
 
 msgid "Audio Adapter"
-msgstr ""
+msgstr "Tónlistaradapter"
 
 msgid "Variable"
-msgstr ""
+msgstr "Broytiligt"
 
 msgid "Filesystem"
-msgstr ""
+msgstr "Skráarkerfi"
 
 msgid "Mounted As"
-msgstr ""
+msgstr "Monterað sem"
 
 msgid "Read-Write"
-msgstr ""
+msgstr "Lesa- og skrifa"
 
 msgid "Read-Only"
-msgstr ""
+msgstr "Aðeins lesa"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Size"
 msgstr "Stødd"
 
 msgid "Used"
-msgstr ""
+msgstr "Notað"
 
 msgid "Available"
-msgstr ""
+msgstr "Til ræðis"
 
 msgid "None"
-msgstr ""
+msgstr "Ekkert"
 
 msgid "Group Information"
-msgstr ""
+msgstr "Hópupplýsingar"
 
 msgid "Group Name"
-msgstr ""
+msgstr "Hópnafn"
 
 msgid "Members"
-msgstr ""
+msgstr "Meðlimir"
 
 msgid "Locale Information"
-msgstr ""
+msgstr "Stadsetningarupplýsingar"
 
 msgid "Source"
-msgstr ""
+msgstr "Kelda"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Address"
 msgstr "Atsetur"
 
 msgid "E-mail"
-msgstr ""
+msgstr "E-post"
 
 msgid "Territory"
-msgstr ""
+msgstr "Territorium"
 
 msgid "Date"
-msgstr ""
+msgstr "Dagsetning"
 
 msgid "Codeset"
-msgstr ""
+msgstr "Kóðasett"
 
 msgid "Couldn't obtain load average"
-msgstr ""
+msgstr "Kunni ekki at fá load average"
 
 msgid "Total physical memory usable by the system"
-msgstr ""
+msgstr "Heildarleg líkamleg minni sem kerfið kann at nýta"
 
 msgid "Free memory which is not used for anything"
-msgstr ""
+msgstr "Frítt minni sem er ekki notað til neitt"
 
 msgid "Virtual memory, total swap space available"
-msgstr ""
+msgstr "Virtuelt minni, heildarswap-rom tilgjengegt"
 
 msgid "Virtual memory, remaining swap space available"
-msgstr ""
+msgstr "Virtuelt minni, afgangur swap-roms tilgjengegt"
 
 msgid "Memory present within main memory and in the swapfile"
-msgstr ""
+msgstr "Minni sem er til staðar í hovudminninum og í swapfile-inum"
 
 msgid "HighTotal value can vary based on the type of kernel used"
 msgstr ""
+"Gildið HighTotal kann at variera eftir tegundina av kjerna sem er notuð"
 
 msgid "Amount of memory that is not directly mapped into kernel space"
-msgstr ""
+msgstr "Magnið av minni sem er ekki beint kortlagt inn í kjernarrommet"
 
 msgid "LowTotal value can vary based on the type of kernel used"
 msgstr ""
+"Gildið LowTotal getur verið breytilegt eftir tegundinni á kjarnanum sem "
+"notast er við"
 
 msgid "Total and free memory directly mapped into kernel space"
-msgstr ""
+msgstr "Heildarminni og frjálst minni, beint kortlagt í kjarnarýmið"
 
 msgid "Available memory for allocation to any process, without swapping"
-msgstr ""
+msgstr "Tiltækt minni til úthlutunar til hvers kyns ferli, án swapping"
 
 msgid "Memory in buffer cache, temporary storage for raw disk blocks"
-msgstr ""
+msgstr "Minni í buffer-cache, tímabundið geymslurými fyrir ráa diskblokkir"
 
 msgid "Memory in the page cache (diskcache, shared memory, tmpfs and shmem)"
-msgstr ""
+msgstr "Minni í síðucache (diskcache, shared memory, tmpfs og shmem)"
 
 msgid "Memory used more recently and not swapped out or reclaimed"
-msgstr ""
+msgstr "Minni sem nýlega hefur verið notað og ikki swapað út eða endurheimt"
 
 msgid "Memory not been used recently and can be swapped out or reclaimed"
 msgstr ""
+"Minni sem ikki hefur verið notað nýlega og getur verið swapað út eða "
+"endurheimt"
 
 msgid "Anonymous memory used more recently and not swapped out"
-msgstr ""
+msgstr "Nafnlaust minni sem nýlega hefur verið notað og ikki swapað út"
 
 msgid "Anonymous memory not been used and can be swapped out"
-msgstr ""
+msgstr "Nafnlaust minni sem ikki hefur verið notað og getur verið swapað út"
 
 msgid "Pagecache memory been used more recently and not reclaimed"
-msgstr ""
+msgstr "Síðucache-minni sem nýlega hefur verið notað og ikki endurheimt"
 
 msgid "Pagecache memory reclaimable without huge performance impact"
 msgstr ""
+"Síðucache-minni er hægt að endurheimta án mikils áhrifa á frammistöðuna"
 
 msgid "Unevictable pages can't be swapped out for a variety of reasons"
-msgstr ""
+msgstr "Óútrýmanlegar síður geta ekki verið swapaðar út af ýmsum ástæðum"
 
 msgid "Pages locked to memory using the mlock() system call"
-msgstr ""
+msgstr "Sidur læst inn í minnið með mlock() kerfiskalli"
 
 msgid "Memory consumed by the zswap backend (compressed size)"
-msgstr ""
+msgstr "Minni som zswap-bakendið notar (komprimerað stærð)"
 
 msgid "Amount of anonymous memory stored in zswap (original size)"
-msgstr ""
+msgstr "Magn av anonymu minni som er geymt í zswap (upprunaleg stærð)"
 
 msgid "Memory waiting to be written back to disk"
-msgstr ""
+msgstr "Minni som ventar á at verða skrivað aftur á disk"
 
 msgid "Memory which is actively being written back to disk"
-msgstr ""
+msgstr "Minni som verður aktivt skrivað aftur á disk"
 
 msgid "Non-file backed pages mapped into userspace page tables"
 msgstr ""
+"Sidur som ikki eru bakkaðir við skrár og eru kortlagdir í sidutöflurnar í "
+"notandarýmið"
 
 msgid "Files which have been mmapped, such as libraries"
-msgstr ""
+msgstr "Skrár sum hava verið mmappaðar, til dømis bókasöfn"
 
 msgid "Total memory used by shared memory (shmem) and tmpfs"
-msgstr ""
+msgstr "Heildarminni som er notað av deilt minni (shmem) og tmpfs"
 
 msgid "Kernel allocations reclaimable under memory pressure"
-msgstr ""
+msgstr "Kernel-tildelingar som kunna endurheimast undir minnispressu"
 
 msgid "In-kernel data structures cache"
-msgstr ""
+msgstr "Skyndiminni fyrir gagnastruktúrur í kjarnanum"
 
 msgid "Part of Slab, that might be reclaimed, such as caches"
-msgstr ""
+msgstr "Partur av Slab, sum kann endurheimast, til dømis skyndiminni"
 
 msgid "Part of Slab, that cannot be reclaimed on memory pressure"
-msgstr ""
+msgstr "Partur av Slab, sum ikki kann endurheimast undir minnispressu"
 
 msgid "Memory consumed by the kernel stacks of all tasks"
-msgstr ""
+msgstr "Minnið sem er brúkt av kjernestakkunum hjá öllum uppgávum"
 
 msgid "Memory consumed by userspace page tables"
-msgstr ""
+msgstr "Minnið sem er brúkt av pages-tabellunum í userspace"
 
 msgid "Memory consumed by secondary page tables"
-msgstr ""
+msgstr "Minnið sem er brúkt av sekundære pages-tabellum"
 
 msgid "Previous counted pages which had been written to the server"
-msgstr ""
+msgstr "Fyrra talda síðurnar sem høvdu verið skrivnar til serverin"
 
 msgid "Memory used for block device bounce buffers"
-msgstr ""
+msgstr "Minnið sem er brúkt fyrir bounce-buffur hjá blokkapparat"
 
 msgid "Memory used by FUSE for temporary writeback buffers"
-msgstr ""
+msgstr "Minnið sem FUSE brúkar fyrir tímabundnar writeback-buffur"
 
 msgid "Total memory currently available to be allocated on the system"
-msgstr ""
+msgstr "Heildarminnið som er no tiltækt til úthlutun á kerfinum"
 
 msgid "The amount of memory presently allocated on the system"
-msgstr ""
+msgstr "Magnið av minni som er no úthlutað á kerfinum"
 
 msgid "Total size of vmalloc virtual address space"
-msgstr ""
+msgstr "Heildarstørðin av vmalloc-virkilegu adresserýminu"
 
 msgid "Amount of vmalloc area which is used"
-msgstr ""
+msgstr "Magnið av vmalloc-områdeið som er brúkt"
 
 msgid "Largest contiguous block of vmalloc area which is free"
-msgstr ""
+msgstr "Størsti samanhengjandi blokkur av vmalloc-områdeið som er frí"
 
 msgid "Memory allocated to the percpu allocator"
-msgstr ""
+msgstr "Minnið som er úthlutað til percpu-úthlutaraninum"
 
 msgid "Amount of memory the kernel identifies as corrupted"
-msgstr ""
+msgstr "Magnið av minni sem kjarninurin kennir som skemmt"
 
 msgid "Non-file backed huge pages mapped into userspace page tables"
 msgstr ""
+"Risastórar síður, ikki studdar av skrám, kortlagdar í síðutabellurnar í "
+"notandarýmið"
 
 msgid "Memory used by shmem and tmpfs allocated with huge pages"
-msgstr ""
+msgstr "Minni brúkt av shmem og tmpfs, úthlutað með risastórum síðum"
 
 msgid "Shared memory mapped into userspace with huge pages"
-msgstr ""
+msgstr "Deilt minni kortlagt í notandarýmið með risastórum síðum"
 
 msgid "Memory used for fs data (page cache) allocated with huge pages"
-msgstr ""
+msgstr "Minni brúkt fyrir fs-gagn (síðukæli), úthlutað með risastórum síðum"
 
 msgid "Page cache mapped into userspace with huge pages"
-msgstr ""
+msgstr "Síðukæli kortlagt í notandarýmið með risastórum síðum"
 
 msgid "Memory reserved for the Contiguous Memory Allocator (CMA)"
-msgstr ""
+msgstr "Minni reserverað fyrir Contiguous Memory Allocator (CMA)"
 
 msgid "Free remaining memory in the CMA reserves"
-msgstr ""
+msgstr "Frítt afgangsminni í CMA-reservunum"
 
 msgid "Amount of unaccepted memory usable by the kernel"
-msgstr ""
+msgstr "Magnið av óviðtekinu minni sem kjarninurin kann at brúka"
 
 msgid "Size of the pool of huge pages"
-msgstr ""
+msgstr "Størðin á poolinum av risastórum síðum"
 
 msgid "Number of huge pages available"
-msgstr ""
+msgstr "Talan á risastórum síðum tilgjengegar"
 
 msgid "Number of huge pages reserved"
-msgstr ""
+msgstr "Talan á risastórum síðum reserveraðar"
 
 msgid "Number of huge pages surplus"
-msgstr ""
+msgstr "Tal av overskot av risastórar síður"
 
 msgid "Huge page size, used in conjunction with hugepages parameter"
-msgstr ""
+msgstr "Stór síðustørð, notuð saman við hugepages-parametrinum"
 
 msgid "Total amount of memory consumed by huge pages of all sizes"
 msgstr ""
+"Heildarmagnið av minni sem verður brúkt av risastórum síðum av öllum støðum"
 
 msgid "Breakdown of page table sizes of 4k size"
-msgstr ""
+msgstr "Uppskrift yfir síðutabellustørðir á 4k-størð"
 
 msgid "Breakdown of page table sizes of 2M size"
-msgstr ""
+msgstr "Uppskrift yfir síðutabellustørðir á 2M-størð"
 
 msgid "Breakdown of page table sizes of 1G size"
-msgstr ""
+msgstr "Uppskrift yfir síðutabellustørðir á 1G-størð"
 
 msgid "Update kernel module icon table"
-msgstr ""
+msgstr "Uppfæra táknatabelluna fyrir kjarnemodul"
 
 msgid "[Parameters]\n"
 msgstr ""
 
 msgid "(Not available)"
-msgstr ""
+msgstr "(Ekki tiltækt)"
 
 msgid "Module Information"
-msgstr ""
+msgstr "Upplýsingar um modul"
 
 msgid "Path"
-msgstr ""
+msgstr "Slóð"
 
 msgid "Used Memory"
-msgstr ""
+msgstr "Notað minni"
 
 msgid "Version Magic"
 msgstr ""
 
 msgid "In Linus' Tree"
-msgstr ""
+msgstr "Í Linus' Tree"
 
 msgid "Retpoline Enabled"
-msgstr ""
+msgstr "Retpoline virkt"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Copyright"
 msgstr "Upphavsrættindi"
 
 msgid "Author"
-msgstr ""
+msgstr "Höfundur"
 
 msgid "License"
-msgstr ""
+msgstr "Leyfi"
 
 msgid "Dependencies"
-msgstr ""
+msgstr "Avhengnir"
 
 msgid "GNU C Library"
-msgstr ""
+msgstr "GNU C-bókasafn"
 
 msgid "musl C Library"
-msgstr ""
+msgstr "musl C-bókasafn"
 
 msgid "uClibc or uClibc-ng"
-msgstr ""
+msgstr "uClibc eða uClibc-ng"
 
 msgid "diet libc"
-msgstr ""
+msgstr "diet libc"
 
 msgid "GNOME Shell "
 msgstr ""
 
 msgid "Version: "
-msgstr ""
+msgstr "Útgáfa: "
 
 msgid "MATE Desktop Environment "
 msgstr ""
 
 #, c-format
 msgid "Unknown (Window Manager: %s)"
-msgstr ""
+msgstr "Óþekkt (Window Manager: %s)"
 
 #, c-format
 msgid "%s on %s"
-msgstr ""
+msgstr "%s á %s"
 
 msgid "Terminal"
-msgstr ""
+msgstr "Terminalur"
 
 msgid "User access allowed"
-msgstr ""
+msgstr "Notandainngangur leyftur"
 
 msgid "User access forbidden"
-msgstr ""
+msgstr "Notandainngangur bannaður"
 
 msgid "Access allowed (running as superuser)"
-msgstr ""
+msgstr "Inngangur leyftur (keyrir sem superuser)"
 
 msgid "Access forbidden? (running as superuser)"
-msgstr ""
+msgstr "Inngangur bannaður? (keyrir sem superuser)"
 
 msgid "Partially enabled (mmap base+stack+VDSO base)"
-msgstr ""
+msgstr "Að hluta til virkt (mmap base+stack+VDSO base)"
 
 msgid "Fully enabled (mmap base+stack+VDSO base+heap)"
-msgstr ""
+msgstr "Fullkomlega virkt (mmap base+stack+VDSO base+heap)"
 
 msgid "(None or not available)"
-msgstr ""
+msgstr "(Ekkert eða ekki tiltækt)"
 
 #, c-format
 msgid "%d bits (low)"
-msgstr ""
+msgstr "%d bitar (lág)"
 
 #, c-format
 msgid "%d bits (medium)"
-msgstr ""
+msgstr "%d bitar (miðlungs)"
 
 #, c-format
 msgid "%d bits (healthy)"
-msgstr ""
+msgstr "%d bitar (heilbrigður)"
 
 msgid "Not installed"
-msgstr ""
+msgstr "Ekki uppsett"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Enabled"
 msgstr "Virkt"
 
 msgid "Not built with Landlock support"
-msgstr ""
+msgstr "Ekki byggt með Landlock-stuðningi"
 
 #, c-format
 msgid "Version %d"
-msgstr ""
+msgstr "Útgáfa %d"
 
 msgid "User Information"
-msgstr ""
+msgstr "Notandainniheldur"
 
 msgid "Default Shell"
-msgstr ""
+msgstr "Sjálfgefið skel"
 
 msgid "Graphics Processors"
-msgstr ""
+msgstr "Grafískir örgjörvar"
 
 msgid "Monitors"
-msgstr ""
+msgstr "Skjáir"
 
 msgid "PCI Devices"
-msgstr ""
+msgstr "PCI-tæki"
 
 msgid "USB Devices"
-msgstr ""
+msgstr "USB-tæki"
 
 msgid "Firmware"
 msgstr ""
@@ -1672,186 +1701,195 @@ msgid "Battery"
 msgstr "Battarí"
 
 msgid "Sensors"
-msgstr ""
+msgstr "Skynjarar"
 
 msgid "System DMI"
 msgstr ""
 
 msgid "Memory Devices"
-msgstr ""
+msgstr "Minnitæki"
 
 msgid "Device Tree"
 msgstr ""
 
 msgid "Resources"
-msgstr ""
+msgstr "Auðlindir"
 
 msgid "Released"
-msgstr ""
+msgstr "Utgjeven"
 
 msgid "Release Date"
-msgstr ""
+msgstr "Utgávudagur"
 
 msgid "Distro and CPU Supported Profiles"
-msgstr ""
+msgstr "Profilar studdir av distribúsjon og CPU"
 
 msgid "WSL2"
-msgstr ""
+msgstr "WSL2"
 
 msgid "Sensor"
-msgstr ""
+msgstr "Skynjari"
 
 msgid "Serial Number"
-msgstr ""
+msgstr "Serienúmer"
 
 msgid "Model"
-msgstr ""
+msgstr "Módel"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Devices"
 msgstr "Tól"
 
 msgid "Update CPU database"
-msgstr ""
+msgstr "Uppfærðu CPU-databasen"
 
 msgid "Update PCI ID listing"
-msgstr ""
+msgstr "Uppfærðu PCI-ID-listan"
 
 msgid "Update USB ID listing"
-msgstr ""
+msgstr "Uppfærðu USB-ID-listan"
 
 msgid "Update EDID vendor codes"
-msgstr ""
+msgstr "Uppfærðu EDID-veitandakóðurnar"
 
 msgid "Update IEEE OUI vendor codes"
-msgstr ""
+msgstr "Uppfærðu IEEE OUI-veitandakóðurnar"
 
 msgid "Update SD card manufacturer information"
-msgstr ""
+msgstr "Uppfærðu upplýsingarnar um SD-kortframleiðara"
 
 msgid "Update CPU flags database"
-msgstr ""
+msgstr "Uppfærðu CPU-flaggadatabasen"
 
 msgid "Gathers information about hardware devices"
-msgstr ""
+msgstr "Safnar upplýsingum um vélbúnaðartæki"
 
 msgid "A copy of <i><b>pci.ids</b></i> is not available on the system."
-msgstr ""
+msgstr "Eitt afrit av <i><b>pci.ids</b></i> er ekki tiltækt á kerfinu."
 
 msgid "A full <i><b>pci.ids</b></i> is not available on the system."
-msgstr ""
+msgstr "Ein heil <i><b>pci.ids</b></i> er ekki tiltækt á kerfinu."
 
 msgid ""
 "Ensure hardinfo2 service is enabled+started: sudo systemctl enable hardinfo2 "
 "--now (systemd distro)"
 msgstr ""
+"Tryggðu at hardinfo2-tenestan er virkjuð+byrjað: sudo systemctl enable "
+"hardinfo2 --now (systemd distro)"
 
 msgid ""
 "Add yourself to hardinfo2 group:\n"
 "sudo usermod -a -G hardinfo2 $USER\n"
 "Logout/Reboot for groups to be updated..."
 msgstr ""
+"Bættu þér við hardinfo2-gruppa:\n"
+"sudo usermod -a -G hardinfo2 $USER\n"
+"Signaðu út/endurræstu so gruppurnar verða uppfærðar..."
 
 msgid ""
 "Any NVMe storage devices present are not listed.\n"
 "<b><i>udisks2</i></b> is required for NVMe devices."
 msgstr ""
+"Allir NVMe-lagringartæki sem eru til staðar, eru ekki skráð.\n"
+"<b><i>udisks2</i></b> er nauðsynlegt fyrir NVMe-tæki."
 
 msgid "Platform String"
-msgstr ""
+msgstr "Platformstreng"
 
 msgid "Frequency"
-msgstr ""
+msgstr "Tíðni"
 
 msgid "BogoMips"
-msgstr ""
+msgstr "BogoMips"
 
 msgid "Byte Order"
-msgstr ""
+msgstr "Byte-røð"
 
 msgctxt "arm-flag"
 msgid "SWP instruction (atomic read-modify-write)"
-msgstr ""
+msgstr "SWP-instruksjon (atómisk les-modifiser-skriv)"
 
 msgctxt "arm-flag"
 msgid "Half-word loads and stores"
-msgstr ""
+msgstr "Hálvord-loddingar og -storingar"
 
 msgctxt "arm-flag"
 msgid "Thumb (16-bit instruction set)"
-msgstr ""
+msgstr "Thumb (16-bit instruksjonssett)"
 
 msgctxt "arm-flag"
 msgid "26-Bit Model (Processor status register folded into program counter)"
-msgstr ""
+msgstr "26-bit-módel (prosessorstatusregister foldað inn í programmteljaran)"
 
 msgctxt "arm-flag"
 msgid "32x32->64-bit multiplication"
-msgstr ""
+msgstr "32x32->64-bit multiplikasjon"
 
 msgctxt "arm-flag"
 msgid "Floating point accelerator"
-msgstr ""
+msgstr "Flotpunktakselerator"
 
 msgctxt "arm-flag"
 msgid "VFP (early SIMD vector floating point instructions)"
-msgstr ""
+msgstr "VFP (fyrstu SIMD-vektorflotpunktinstruksjonir)"
 
 msgctxt "arm-flag"
 msgid "DSP extensions (the 'e' variant of the ARM9 CPUs, and all others above)"
 msgstr ""
+"DSP-útvíkingar ('e'-variantin av ARM9-prosessorunum, og allar aðrar "
+"ovanfyri)"
 
 msgctxt "arm-flag"
 msgid "Jazelle (Java bytecode accelerator)"
-msgstr ""
+msgstr "Jazelle (Java-bytekodakselerator)"
 
 msgctxt "arm-flag"
 msgid "SIMD instructions similar to Intel MMX"
-msgstr ""
+msgstr "SIMD-instruksjonir svære til Intel MMX"
 
 msgctxt "arm-flag"
 msgid "MaverickCrunch coprocessor (if kernel support enabled)"
-msgstr ""
+msgstr "MaverickCrunch-koprosessor (efst kjernustøðta er virkjað)"
 
 msgctxt "arm-flag"
 msgid "ThumbEE"
-msgstr ""
+msgstr "ThumbEE"
 
 msgctxt "arm-flag"
 msgid "Advanced SIMD/NEON on AArch32"
-msgstr ""
+msgstr "Avansert SIMD/NEON á AArch32"
 
 msgctxt "arm-flag"
 msgid "Kernel event stream using generic architected timer"
-msgstr ""
+msgstr "Kjernuhendingastrøymur með almennum arkitektúr-tímara"
 
 msgctxt "arm-flag"
 msgid "VFP version 3"
-msgstr ""
+msgstr "VFP útgáva 3"
 
 msgctxt "arm-flag"
 msgid "VFP version 3 with 16 D-registers"
-msgstr ""
+msgstr "VFP útgáva 3 með 16 D-registrar"
 
 msgctxt "arm-flag"
 msgid "VFP version 4 with fast context switching"
-msgstr ""
+msgstr "VFP útgáva 4 með hraðri samhengisvæxlun"
 
 msgctxt "arm-flag"
 msgid "VFP with 32 D-registers"
-msgstr ""
+msgstr "VFP með 32 D-registrar"
 
 msgctxt "arm-flag"
 msgid "TLS register"
-msgstr ""
+msgstr "TLS-register"
 
 msgctxt "arm-flag"
 msgid "SDIV and UDIV hardware division in ARM mode"
-msgstr ""
+msgstr "SDIV og UDIV-vélbúnaðardivisjon í ARM-tilstandi"
 
 msgctxt "arm-flag"
 msgid "SDIV and UDIV hardware division in Thumb mode"
-msgstr ""
+msgstr "SDIV og UDIV-vélbúnaðardivisjon í Thumb-tilstandi"
 
 msgctxt "arm-flag"
 msgid "40-bit Large Physical Address Extension"
@@ -1859,154 +1897,154 @@ msgstr ""
 
 msgctxt "arm-flag"
 msgid "64x64->128-bit F2m multiplication (arch>=8)"
-msgstr ""
+msgstr "64x64->128-bit F2m margfelling (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Crypto:AES (arch>=8)"
-msgstr ""
+msgstr "Kryptografi:AES (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Crypto:SHA1 (arch>=8)"
-msgstr ""
+msgstr "Kryptografi:SHA1 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Crypto:SHA2 (arch>=8)"
-msgstr ""
+msgstr "Kryptografi:SHA2 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "CRC32 checksum instructions (arch>=8)"
-msgstr ""
+msgstr "CRC32 checksum-instruksjonir (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Floating-point on AArch64 (arch>=8)"
-msgstr ""
+msgstr "Flotande punkt á AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Advanced SIMD/NEON on AArch64 (arch>=8)"
-msgstr ""
+msgstr "Avansert SIMD/NEON á AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Atomic instructions on AArch64 (arch>=8)"
-msgstr ""
+msgstr "Atomiske instruksjonir á AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Half precision floating point on AArch64 (arch>=8)"
-msgstr ""
+msgstr "Halvprecisions flotande punkt á AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Advanced SIMD with BFloat16 on AArch64 (arch>=8)"
-msgstr ""
+msgstr "Avansert SIMD með BFloat16 á AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "CPU features can be read on AArch64 (arch>=8)"
-msgstr ""
+msgstr "CPU-eiginleikar kunna að verða lesnir á AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Advanced SIMD rounding Double MulAcc on AArch64 (arch>=8)"
-msgstr ""
+msgstr "Avansert SIMD-runding Double MulAcc á AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "JacaScript conversion on AArch64 (arch>=8)"
-msgstr ""
+msgstr "JacaScript-umvandling á AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Complex number SIMD on AArch64 (arch>=8)"
-msgstr ""
+msgstr "SIMD fyrir komplekse talur á AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Weak release consistency on AArch64 (arch>=8)"
-msgstr ""
+msgstr "Veik útgáfuáreiðanleiki á AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Data cache clean to Point of Persistence on AArch64 (arch>=8)"
-msgstr ""
+msgstr "Hreinsun gagnakælis til Point of Persistence á AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "SHA-3 instructions on AArch64 (arch>=8)"
-msgstr ""
+msgstr "SHA-3-instruksjonir á AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "SM3 instructions on AArch64 (arch>=8)"
-msgstr ""
+msgstr "SM3-instruksjonir á AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "SM4 instructions on AArch64 (arch>=8)"
-msgstr ""
+msgstr "SM4-instruksjonir á AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "SIMD Dot Product on AArch64 (arch>=8)"
-msgstr ""
+msgstr "SIMD Dot Product á AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "SHA512 instructions on AArch64 (arch>=8)"
-msgstr ""
+msgstr "SHA512-instruksjonir á AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Scalable Vector Extension on AArch64 (arch>=8)"
-msgstr ""
+msgstr "Scalable Vector Extension á AArch64 (arch>=8)"
 
 msgid "Cache information not available=\n"
-msgstr ""
+msgstr "Kæshupplýsingar ekki tiltækar=\n"
 
 #, c-format
 msgid "Level %d (%s)=%d-way set-associative, %d sets, %dKB size\n"
-msgstr ""
+msgstr "Stig %d (%s)=%d-vegs sett-assosiativ, %d settir, %dKB-størð\n"
 
 msgid "Caches"
-msgstr ""
+msgstr "Kæchar"
 
 #, c-format
 msgid "Level %d (%s)#%d=%dx %dKB (%dKB), %d-way set-associative, %d sets\n"
-msgstr ""
+msgstr "Stig %d (%s)#%d=%dx %dKB (%dKB), %d-vegs sett-assosiativ, %d settir\n"
 
 msgid "ARM Processor"
-msgstr ""
+msgstr "ARM-processor"
 
 msgid "Empty List"
-msgstr ""
+msgstr "Tómur listi"
 
 msgid "Clocks"
-msgstr ""
+msgstr "Klokkar"
 
 #, c-format
 msgid "%.2f-%.2f %s=%dx\n"
-msgstr ""
+msgstr "%.2f-%.2f %s=%dx\n"
 
 msgid "Linux Name"
-msgstr ""
+msgstr "Linux-navn"
 
 msgid "Decoded Name"
-msgstr ""
+msgstr "Avkóðað nafn"
 
 msgid "Mode"
-msgstr ""
+msgstr "Modus"
 
 msgid "ARM"
-msgstr ""
+msgstr "ARM"
 
 msgid "Implementer"
-msgstr ""
+msgstr "Útførari"
 
 msgid "Part"
 msgstr ""
 
 msgid "Architecture"
-msgstr ""
+msgstr "Arkitektúr"
 
 msgid "Variant"
 msgstr ""
 
 msgid "Capabilities"
-msgstr ""
+msgstr "Möguleikar"
 
 msgid "SOC/Package"
-msgstr ""
+msgstr "SOC/pakki"
 
 msgid "Logical CPU Config"
-msgstr ""
+msgstr "Logisk CPU-konfigurasjon"
 
 msgid "Socket:Core"
-msgstr ""
+msgstr "Sokkel:Kjerna"
 
 #, c-format
 msgid ""
@@ -2037,6 +2075,10 @@ msgid ""
 "Online=%s\n"
 "AC Power Type=%s\n"
 msgstr ""
+"\n"
+"[AC-straumforsyning: %s]\n"
+"Online=%s\n"
+"AC-straumtyp=%s\n"
 
 #, c-format
 msgid ""
@@ -2083,216 +2125,226 @@ msgid ""
 "[No batteries]\n"
 "No batteries found on this system=\n"
 msgstr ""
+"[Engar batteríur]\n"
+"Engar batteríur fundust á þessu kerfi=\n"
 
 msgid "Compatible"
-msgstr ""
+msgstr "Samræmdur"
 
 msgid "Memory Map"
-msgstr ""
+msgstr "Minniskort"
 
 msgid "IRQ Map"
-msgstr ""
+msgstr "IRQ-kort"
 
 msgid "Alias Map"
-msgstr ""
+msgstr "Alias-kort"
 
 msgid "Symbol Map"
-msgstr ""
+msgstr "Táknkort"
 
 msgid "Product"
-msgstr ""
+msgstr "Produkt"
 
 msgid "Family"
-msgstr ""
+msgstr "Fjölskylda"
 
 msgid "SKU"
-msgstr ""
+msgstr "SKU"
 
 msgid "BIOS"
-msgstr ""
+msgstr "BIOS"
 
 msgid "Asset Tag"
-msgstr ""
+msgstr "Eignatagg"
 
 msgid "DMI Unavailable"
-msgstr ""
+msgstr "DMI ótilgjengegt"
 
 msgid "DMI is not available. Perhaps this platform does not provide DMI."
-msgstr ""
+msgstr "DMI er ekki tilgjengegt. Kannski veitir þessi pallur ekki DMI."
 
 msgid "Memory Device List"
-msgstr ""
+msgstr "Listi yfir minnisinnretningar"
 
 msgid "Memory Array"
-msgstr ""
+msgstr "Minnisfylki"
 
 msgid "DMI Handle"
-msgstr ""
+msgstr "DMI-handtak"
 
 msgid "Locator"
-msgstr ""
+msgstr "Lokator"
 
 msgid "Use"
-msgstr ""
+msgstr "Notkun"
 
 msgid "Error Correction Type"
-msgstr ""
+msgstr "Týpa villuleiðréttingar"
 
 msgid "Size (Present / Max)"
-msgstr ""
+msgstr "Størð (Núverandi / Maks.)"
 
 msgid "Devices (Populated / Sockets)"
-msgstr ""
+msgstr "Tæki (Fyld / Sokkar)"
 
 msgid "Types Present"
-msgstr ""
+msgstr "Týpar til staðar"
 
 msgid "ROM Size"
-msgstr ""
+msgstr "ROM-størð"
 
 msgid "Memory Socket"
-msgstr ""
+msgstr "Minnissocket"
 
 msgid "DMI Handles (Array, Socket)"
-msgstr ""
+msgstr "DMI-handtak (Fylki, Socket)"
 
 msgid "Bank Locator"
-msgstr ""
+msgstr "Bankalokator"
 
 msgid "Form Factor"
-msgstr ""
+msgstr "Formfaktor"
 
 msgid "Part Number"
-msgstr ""
+msgstr "Partinúmer"
 
 msgid "Rated Speed"
-msgstr ""
+msgstr "Nominell hraði"
 
 msgid "Configured Speed"
-msgstr ""
+msgstr "Konfigureraður hraði"
 
 msgid "Data Width/Total Width"
-msgstr ""
+msgstr "Gagnabreiðd/Heildarbreiðd"
 
 msgid "Rank"
-msgstr ""
+msgstr "Rang"
 
 msgid "Minimum Voltage"
-msgstr ""
+msgstr "Lágmarksspenna"
 
 msgid "Maximum Voltage"
-msgstr ""
+msgstr "Hámarksspenna"
 
 msgid "Configured Voltage"
-msgstr ""
+msgstr "Konfigurerað spennu"
 
 msgid "(Empty)"
-msgstr ""
+msgstr "(Tómt)"
 
 msgid "Serial Presence Detect (SPD) Summary"
-msgstr ""
+msgstr "Samantekt yfir Serial Presence Detect (SPD)"
 
 msgid "(Not available - See hint box below)"
-msgstr ""
+msgstr "(Ekki tiltækt - Sjá ábendingarkassa niðanfyri)"
 
 msgid "No DMI available"
-msgstr ""
+msgstr "Engin DMI tiltækt"
 
 msgid "<b><i>dmidecode</i></b> package installed"
-msgstr ""
+msgstr "<b><i>dmidecode</i></b> pakkið er sett upp"
 
 msgid ""
 "Add yourself to hardinfo2 group: sudo usermod -a -G hardinfo2 $USER\n"
 "Logout/Reboot for groups to be updated..."
 msgstr ""
+"Bættu þig við hardinfo2-gruppa: sudo usermod -a -G hardinfo2 $USER\n"
+"Útskráðu/Endurræstu so gruppurnar verða uppfærðar..."
 
 msgid "Memory Information requires more Setup:"
-msgstr ""
+msgstr "Minnisupplýsingar krevja meiri uppsetning:"
 
 msgid ""
 "\"More often than not, information contained in the DMI tables is inaccurate,\n"
 "incomplete or simply wrong.\" -<i><b>dmidecode</b></i> manual page"
 msgstr ""
+"\"Oftast er upplýsingarnar í DMI-tøflunum ónákvæmar,\n"
+"ófullkomnar eða einfaldlega rangar.\" -<i><b>dmidecode</b></i> handbókarsíða"
 
 msgctxt "cache-type"
 msgid "Data"
-msgstr ""
+msgstr "Gagn"
 
 msgctxt "cache-type"
 msgid "Instruction"
-msgstr ""
+msgstr "Leiðbeining"
 
 msgctxt "cache-type"
 msgid "Unified"
-msgstr ""
+msgstr "Eintreytt"
 
 msgid "Device cannot be removed easily"
-msgstr ""
+msgstr "Tækið kann ekki auðveldlega að verða fjarlægt"
 
 msgid "Device is updatable in this or any other mode"
-msgstr ""
+msgstr "Tækið er uppfærilegt í þessari eða einhverri annarri ham"
 
 msgid "Update can only be done from offline mode"
-msgstr ""
+msgstr "Uppfærsla er aðeins hægt að gera úr offline-ham"
 
 msgid "Requires AC power"
-msgstr ""
+msgstr "Krefst AC-straums"
 
 msgid "Is locked and can be unlocked"
-msgstr ""
+msgstr "Er læst og kann að verða opnað"
 
 msgid "Is found in current metadata"
-msgstr ""
+msgstr "Finnst í núverandi metadata"
 
 msgid "Requires a bootloader mode to be manually enabled by the user"
 msgstr ""
+"Krefst þess að bootloader-hamur verði handvirkt virkjaður af notandanum"
 
 msgid "Has been registered with other plugins"
-msgstr ""
+msgstr "Hefur verið skráð með öðrum plugins"
 
 msgid "Requires a reboot to apply firmware or to reload hardware"
 msgstr ""
+"Krefst endurræsingar til að setja firmware í gildi eða endurlaða vélbúnað"
 
 msgid "Requires system shutdown to apply firmware"
-msgstr ""
+msgstr "Krevur at systemið verður slökkt til að setja firmware í verk"
 
 msgid "Has been reported to a metadata server"
-msgstr ""
+msgstr "Hevur verið tilkent til einn metadataveitara"
 
 msgid "User has been notified"
-msgstr ""
+msgstr "Notandinum hevur verið tilkent"
 
 msgid "Always use the runtime version rather than the bootloader"
-msgstr ""
+msgstr "Brúk alltaf keyrsluútgávuna í staðin fyri bootloaderin"
 
 msgid "Install composite firmware on the parent before the child"
-msgstr ""
+msgstr "Settu samansett firmware á foreldrið áður en barnið"
 
 msgid "Is currently in bootloader mode"
-msgstr ""
+msgstr "Er í øyroyði í bootloaderham"
 
 msgid "The hardware is waiting to be replugged"
-msgstr ""
+msgstr "Vélbúnaðurin bíður eftir at verða endurtengdur"
 
 msgid "Ignore validation safety checks when flashing this device"
-msgstr ""
+msgstr "Ignorera valideringaröryggiskontrollurnar við at flasha þetta tæki"
 
 msgid "Requires the update to be retried with a new plugin"
-msgstr ""
+msgstr "Krevur at uppfærsluna verður reynd aftur með nýjum plugin"
 
 msgid "Do not add instance IDs from the device baseclass"
-msgstr ""
+msgstr "Bættu ekki við instance-ID-ar frá device-baseclassinum"
 
 msgid "Device update needs to be separately activated"
-msgstr ""
+msgstr "Tækuuppfærslan þarf at verða virkjað sérstaklega"
 
 msgid ""
 "Ensure the version is a valid semantic version, e.g. numbers separated with "
 "dots"
 msgstr ""
+"Tryggjaðu at útgávan er gyldug semantisk útgáva, t.d. talnir skildar með "
+"punktum"
 
 msgid "Extra metadata can be exposed about this device"
-msgstr ""
+msgstr "Ytterligari metadatur kann verða opinberað um þetta tæki"
 
 msgid "DeviceId"
 msgstr ""
@@ -2332,7 +2384,7 @@ msgid "Firmware List"
 msgstr ""
 
 msgid "Requires the <i><b>fwupd</b></i> daemon."
-msgstr ""
+msgstr "Krevur <i><b>fwupd</b></i> daemonin."
 
 msgid "SVendor"
 msgstr ""
@@ -2341,124 +2393,124 @@ msgid "SDevice"
 msgstr ""
 
 msgid "PCI Express"
-msgstr ""
+msgstr "PCI Express"
 
 msgid "Maximum Link Width"
-msgstr ""
+msgstr "Hámarksbandbreidd á tenging"
 
 msgid "Maximum Link Speed"
-msgstr ""
+msgstr "Hámarkshastig á tenging"
 
 msgid "GT/s"
-msgstr ""
+msgstr "GT/s"
 
 msgid "NVIDIA"
-msgstr ""
+msgstr "NVIDIA"
 
 msgid "BIOS Version"
-msgstr ""
+msgstr "BIOS Útgáva"
 
 msgid "UUID"
-msgstr ""
+msgstr "UUID"
 
 msgid "VRAM"
-msgstr ""
+msgstr "VRAM"
 
 msgid "Device Information"
-msgstr ""
+msgstr "Upplýsingar um tækið"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Location"
 msgstr "Atsetur"
 
 msgid "DRM Device"
-msgstr ""
+msgstr "DRM-tæki"
 
 msgid "Class"
-msgstr ""
+msgstr "Klasi"
 
 msgid "In Use"
-msgstr ""
+msgstr "Í notkun"
 
 msgid "Unknown integrated GPU"
-msgstr ""
+msgstr "Óþekkt samþætt GPU"
 
 msgid "clock-frequency property"
-msgstr ""
+msgstr "clock-frequency eigind"
 
 msgid "Operating Points (OPPv1)"
-msgstr ""
+msgstr "Drifspunktir (OPPv1)"
 
 msgid "Operating Points (OPPv2)"
-msgstr ""
+msgstr "Drifspunktir (OPPv2)"
 
 msgid "Device Tree Node"
-msgstr ""
+msgstr "Tækiðregróttnóður"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Status"
 msgstr "Støða"
 
 msgid "GPUs"
-msgstr ""
+msgstr "GPU-ar"
 
 msgid "No GPU devices found"
-msgstr ""
+msgstr "Engin GPU-tæki fundin"
 
 msgid "IA64 Processor"
-msgstr ""
+msgstr "IA64-processor"
 
 msgid "Architecture Revision"
-msgstr ""
+msgstr "Arkitektúrútgáfa"
 
 msgid "CPU regs"
-msgstr ""
+msgstr "CPU-registrar"
 
 msgid "Features"
-msgstr ""
+msgstr "Eiginleikar"
 
 msgid "Bus"
 msgstr ""
 
 msgid "Connected to"
-msgstr ""
+msgstr "Tengt við"
 
 msgid "InfraRed port"
-msgstr ""
+msgstr "InfraRed-port"
 
 msgid "System Type"
-msgstr ""
+msgstr "Kerfistegund"
 
 msgid "BogoMIPS"
-msgstr ""
+msgstr "BogoMIPS"
 
 msgid "MMU"
-msgstr ""
+msgstr "MMU"
 
 msgid "FPU"
-msgstr ""
+msgstr "FPU"
 
 msgid "Calibration"
-msgstr ""
+msgstr "Kalibrering"
 
 msgid "(Unspecified)"
-msgstr ""
+msgstr "(Ótilgreint)"
 
 #, c-format
 msgid "Week %d of %d"
-msgstr ""
+msgstr "Vika %d av %d"
 
 msgid "Ok"
-msgstr ""
+msgstr "Iðgjört"
 
 msgid "Fail"
-msgstr ""
+msgstr "Mistak"
 
 msgid "(Empty List)"
-msgstr ""
+msgstr "(Tómur listi)"
 
 msgid "Signal Type"
-msgstr ""
+msgstr "Signaltýpa"
 
 msgid "Digital"
 msgstr ""
@@ -2467,25 +2519,25 @@ msgid "Analog"
 msgstr ""
 
 msgid "Interface"
-msgstr ""
+msgstr "Viðmót"
 
 msgid "Bits per Color Channel"
-msgstr ""
+msgstr "Bitar á litkanal"
 
 msgid "Speaker Allocation"
-msgstr ""
+msgstr "Tilknyting hátalar"
 
 msgid "Output (Max)"
 msgstr ""
 
 msgid "EDID Device"
-msgstr ""
+msgstr "EDID-tæki"
 
 msgid "Serial"
 msgstr ""
 
 msgid "Manufacture Date"
-msgstr ""
+msgstr "Framleiðsludagur"
 
 msgid "EDID Meta"
 msgstr ""
@@ -2495,40 +2547,40 @@ msgid "bytes"
 msgstr "být"
 
 msgid "Extension Blocks"
-msgstr ""
+msgstr "Utskotablokkir"
 
 msgid "Extended to"
-msgstr ""
+msgstr "Utskotað til"
 
 msgid "EDID Descriptors"
-msgstr ""
+msgstr "EDID-skildarar"
 
 msgid "Detailed Timing Descriptors (DTD)"
-msgstr ""
+msgstr "Ítarlegir tímasetningarskildarar (DTD)"
 
 msgid "Established Timings Bitmap (ETB)"
-msgstr ""
+msgstr "Stofnað tímasetningarbitmap (ETB)"
 
 msgid "Standard Timings (STD)"
-msgstr ""
+msgstr "Standardtímasetningar (STD)"
 
 msgid "E-EDID Extension Blocks"
-msgstr ""
+msgstr "E-EDID-utskotablokkir"
 
 msgid "EIA/CEA-861 Data Blocks"
-msgstr ""
+msgstr "EIA/CEA-861-gagnablokkir"
 
 msgid "EIA/CEA-861 Short Audio Descriptors"
-msgstr ""
+msgstr "EIA/CEA-861-stuttir hljóðskildarar"
 
 msgid "EIA/CEA-861 Short Video Descriptors"
-msgstr ""
+msgstr "EIA/CEA-861-stuttir myndskildarar"
 
 msgid "DisplayID Timings"
-msgstr ""
+msgstr "DisplayID-tímasetningar"
 
 msgid "DisplayID Strings"
-msgstr ""
+msgstr "DisplayID-strengir"
 
 msgid "Hex Dump"
 msgstr ""
@@ -2538,13 +2590,13 @@ msgid "Data"
 msgstr "Dátur"
 
 msgid "Connection"
-msgstr ""
+msgstr "Tenging"
 
 msgid "DRM"
-msgstr ""
+msgstr "DRM"
 
 msgid "PA-RISC Processor"
-msgstr ""
+msgstr "PA-RISC-prosessari"
 
 msgid "HVersion"
 msgstr ""
@@ -2553,61 +2605,63 @@ msgid "SVersion"
 msgstr ""
 
 msgid "Link Width"
-msgstr ""
+msgstr "Tengibreiðd"
 
 msgid "Link Speed"
-msgstr ""
+msgstr "Tengihraði"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Domain"
 msgstr "Økisnavn"
 
 msgid "Function"
-msgstr ""
+msgstr "Funktion"
 
 msgid "No PCI devices found"
-msgstr ""
+msgstr "Eng PCI-tæki fundust ekki"
 
 msgid "POWER Processor"
 msgstr ""
 
 msgid "⚬ Can do black and white printing=\n"
-msgstr ""
+msgstr "⚬ Kann gera ta prentun í svart og hvítt=\n"
 
 msgid "⚬ Can do color printing=\n"
-msgstr ""
+msgstr "⚬ Kann gera fargaframleiðsla=\n"
 
 msgid "⚬ Can do duplexing=\n"
-msgstr ""
+msgstr "⚬ Kann gera duplексing=\n"
 
 msgid "⚬ Can do staple output=\n"
-msgstr ""
+msgstr "⚬ Kann gera góða úttak=\n"
 
 msgid "⚬ Can do copies=\n"
-msgstr ""
+msgstr "⚬ Kann gera kopior=\n"
 
 msgid "⚬ Can collate copies=\n"
-msgstr ""
+msgstr "⚬ Kann samanbera kopior=\n"
 
 msgid "⚬ Printer is rejecting jobs=\n"
-msgstr ""
+msgstr "⚬ Prentaraninum avvisar verk=\n"
 
 msgid "⚬ Printer was automatically discovered and added=\n"
-msgstr ""
+msgstr "⚬ Prentaran var automatiskt uppgövt og bætt við=\n"
 
 msgid "Idle"
-msgstr ""
+msgstr "Óvirkin"
 
 msgid "Printing a Job"
-msgstr ""
+msgstr "At prenta ein verk"
 
 msgid "Stopped"
-msgstr ""
+msgstr "Stoppað"
 
 msgid ""
 "[Printers]\n"
 "No suitable CUPS library found="
 msgstr ""
+"[Prentarar]\n"
+"Eng hentug CUPS-bókasafn fannst="
 
 msgid "[Printers (CUPS)]\n"
 msgstr ""
@@ -2616,6 +2670,8 @@ msgid ""
 "[Printers]\n"
 "No printers found=\n"
 msgstr ""
+"[Prentarar]\n"
+"Engin prentar fundust=\n"
 
 msgid "uarch"
 msgstr ""
@@ -2634,414 +2690,418 @@ msgstr ""
 
 msgctxt "rv-ext"
 msgid "Base embedded integer instructions (15 registers)"
-msgstr ""
+msgstr "Grunninnsettar heiltalsskipanir (15 rekkjar)"
 
 msgctxt "rv-ext"
 msgid "Base integer instructions (31 registers)"
-msgstr ""
+msgstr "Grunnheiltalsskipanir (31 rekkjar)"
 
 msgctxt "rv-ext"
 msgid "Hardware integer multiply and divide"
-msgstr ""
+msgstr "Vélbúnaðar margfalding og deiling av heiltölum"
 
 msgctxt "rv-ext"
 msgid "Atomic memory operations"
-msgstr ""
+msgstr "Atómiske minnisoperasjonir"
 
 msgctxt "rv-ext"
 msgid "Compressed 16-bit instructions"
-msgstr ""
+msgstr "Kompreseraðar 16-bitarskipanir"
 
 msgctxt "rv-ext"
 msgid "Floating-point instructions, single-precision"
-msgstr ""
+msgstr "Flotpunktsskipanir, einn nákvæmni"
 
 msgctxt "rv-ext"
 msgid "Floating-point instructions, double-precision"
-msgstr ""
+msgstr "Flotpunktsskipanir, tvöfaldur nákvæmni"
 
 msgctxt "rv-ext"
 msgid "Floating-point instructions, quad-precision"
-msgstr ""
+msgstr "Flotpunktsskipanir, fjórfaldur nákvæmni"
 
 msgctxt "rv-ext"
 msgid "Bit manipulation instructions"
-msgstr ""
+msgstr "Instruksjonir til bitmanipulering"
 
 msgctxt "rv-ext"
 msgid "Vector operations"
-msgstr ""
+msgstr "Vektoroperasjonir"
 
 msgctxt "rv-ext"
 msgid "Scalar Cryptography"
-msgstr ""
+msgstr "Skalarkryptografi"
 
 msgctxt "rv-ext"
 msgid "Base Counters and Timers"
-msgstr ""
+msgstr "Grunnleggjandi teljarar og taimarar"
 
 msgctxt "rv-ext"
 msgid "Control and Status Register"
-msgstr ""
+msgstr "Stýri- og statusregister"
 
 msgctxt "rv-ext"
 msgid "Instruction-Fetch Fence"
-msgstr ""
+msgstr "Instruksjonsinnhentingsskiljevegg"
 
 msgctxt "rv-ext"
 msgid "Hardware performance counters"
-msgstr ""
+msgstr "Hardvaruprestasjonsteljarar"
 
 msgctxt "rv-ext"
 msgid "Accell Index addresses"
-msgstr ""
+msgstr "Accell-indexadressar"
 
 msgctxt "rv-ext"
 msgid "Basic bit-manipulation"
-msgstr ""
+msgstr "Grunnleggjandi bitmanipulering"
 
 msgctxt "rv-ext"
 msgid "Supervisor-level Instructions"
-msgstr ""
+msgstr "Instruksjonir á supervisornivå"
 
 msgctxt "rv-ext"
 msgid "User Mode"
-msgstr ""
+msgstr "Notandamódus"
 
 msgctxt "rv-ext"
 msgid "Transactional memory"
-msgstr ""
+msgstr "Transaksjonsminni"
 
 msgctxt "rv-ext"
 msgid "Packed SIMD instructions"
-msgstr ""
+msgstr "Pakkaðar SIMD-instruksjonir"
 
 msgctxt "rv-ext"
 msgid "Decimal floating-point instructions"
-msgstr ""
+msgstr "Desimala flotpunktinstruksjonir"
 
 msgctxt "rv-ext"
 msgid "Dynamically translated languages"
-msgstr ""
+msgstr "Dynamiskt omsettar tungumál"
 
 msgctxt "rv-ext"
 msgid "User-level interrupts"
-msgstr ""
+msgstr "Brak úr notandastigi"
 
 msgid "S390 Processor"
-msgstr ""
+msgstr "S390-prosessari"
 
 msgid "ID String"
-msgstr ""
+msgstr "ID-streng"
 
 msgid "SuperH Processor"
-msgstr ""
+msgstr "SuperH-prosessari"
 
 msgid "Bus Frequency"
-msgstr ""
+msgstr "Busstíðni"
 
 msgid "Module Frequency"
-msgstr ""
+msgstr "Modultíðni"
 
 msgid "Unspecified"
-msgstr ""
+msgstr "Ótilgreint"
 
 msgid "Invalid"
-msgstr ""
+msgstr "Ógilt"
 
 msgid "Row address bits"
-msgstr ""
+msgstr "Radadrættibit"
 
 msgid "Column address bits"
-msgstr ""
+msgstr "Bitar fyrir dálkadrætti"
 
 msgid "Number of rows"
-msgstr ""
+msgstr "Fjöldi raða"
 
 msgid "Data width"
-msgstr ""
+msgstr "Gagnabreiðd"
 
 msgid "Interface signal levels"
-msgstr ""
+msgstr "Signálnivå í grensesnittinu"
 
 msgid "Configuration type"
-msgstr ""
+msgstr "Konfigureringartegund"
 
 msgid "Refresh"
-msgstr ""
+msgstr "Endurskoða"
 
 msgid "Timings"
-msgstr ""
+msgstr "Tímasetningar"
 
 msgid "Voltage"
-msgstr ""
+msgstr "Spenna"
 
 msgid "JEDEC Timings"
-msgstr ""
+msgstr "JEDEC-tímasetningar"
 
 msgid "Ranks"
-msgstr ""
+msgstr "Röðir"
 
 msgid "IO Pins per Chip"
-msgstr ""
+msgstr "IO-pinna á hverjum chip"
 
 msgid "Die count"
-msgstr ""
+msgstr "Fjöldi die"
 
 msgid "Thermal Sensor"
-msgstr ""
+msgstr "Hitaskynjari"
 
 msgid "Present"
-msgstr ""
+msgstr "Tilstaddur"
 
 msgid "Not present"
-msgstr ""
+msgstr "Ikki tilstaddur"
 
 msgid "Supported Voltages"
-msgstr ""
+msgstr "Studd spennur"
 
 msgid "Supported CAS Latencies"
-msgstr ""
+msgstr "Studd CAS-latensar"
 
 msgid "XMP Profile"
-msgstr ""
+msgstr "XMP-profil"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Speed"
 msgstr "Ferð"
 
 msgid "XMP Timings"
-msgstr ""
+msgstr "XMP-timingar"
 
 msgid "XMP"
-msgstr ""
+msgstr "XMP"
 
 msgid "Serial Presence Detect (SPD)"
 msgstr ""
 
 msgid "SPD Revision"
-msgstr ""
+msgstr "SPD-útgáva"
 
 msgid "Module Vendor"
-msgstr ""
+msgstr "Moduleverkandi"
 
 msgid "DRAM Vendor"
-msgstr ""
+msgstr "DRAM-verkandi"
 
 msgid "Manufacturing Date (Year / Week)"
-msgstr ""
+msgstr "Framleiðsludagur (Ár / Vika)"
 
 msgid "NVMe Controller"
-msgstr ""
+msgstr "NVMe-stýri"
 
 msgid "Read Error Rate"
-msgstr ""
+msgstr "Lestringsvillaði"
 
 msgid "Throughput Performance"
-msgstr ""
+msgstr "Gjennomstrøymisframmistaða"
 
 msgid "Spin-Up Time"
-msgstr ""
+msgstr "Spinnuppstund"
 
 msgid "Start/Stop Count"
-msgstr ""
+msgstr "Start/Stop-tal"
 
 msgid "Reallocated Sector Count"
-msgstr ""
+msgstr "Tal á endurúthlutaðum sektorar"
 
 msgid "Read Channel Margin"
-msgstr ""
+msgstr "Lestringskanalsmarginal"
 
 msgid "Seek Error Rate"
-msgstr ""
+msgstr "Seek-villaði"
 
 msgid "Seek Timer Performance"
-msgstr ""
+msgstr "Seek-tímarammaframmistaða"
 
 msgid "Power-On Hours"
-msgstr ""
+msgstr "Tímar í gangi"
 
 msgid "Spin Retry Count"
-msgstr ""
+msgstr "Tal á spinnuppréttingum"
 
 msgid "Calibration Retry Count"
-msgstr ""
+msgstr "Tal á kalibreringsuppréttingum"
 
 msgid "Power Cycle Count"
-msgstr ""
+msgstr "Tal á straumcyklar"
 
 msgid "Soft Read Error Rate"
-msgstr ""
+msgstr "Háttur á villum við mjúka lesningu"
 
 msgid "Runtime Bad Block"
-msgstr ""
+msgstr "Vondur blokk í keyrslutíð"
 
 msgid "End-to-End error"
-msgstr ""
+msgstr "Villa frá byrjun til enda"
 
 msgid "Reported Uncorrectable Errors"
-msgstr ""
+msgstr "Tilkynntar órettarvinnanlegar villur"
 
 msgid "Command Timeout"
-msgstr ""
+msgstr "Tímamörk fyrir skipan"
 
 msgid "High Fly Writes"
-msgstr ""
+msgstr "Fleygskrivingar í miklu magni"
 
 msgid "Airflow Temperature"
-msgstr ""
+msgstr "Loftstraumshitastig"
 
 msgid "G-sense Error Rate"
-msgstr ""
+msgstr "Háttur á G-sensurvillum"
 
 msgid "Power-off Retract Count"
-msgstr ""
+msgstr "Tal av inndragingum við aflslökkingu"
 
 msgid "Load Cycle Count"
-msgstr ""
+msgstr "Tal av hleðslusyklum"
 
 msgid "Temperature"
-msgstr ""
+msgstr "Hitastig"
 
 msgid "Hardware ECC Recovered"
-msgstr ""
+msgstr "Varnir með vélbúnaðar-ECC endurheimtar"
 
 msgid "Reallocation Event Count"
-msgstr ""
+msgstr "Tal fyri endurúthlutunaratburðir"
 
 msgid "Current Pending Sector Count"
-msgstr ""
+msgstr "Núverandi tal óavklaraðra sektorar"
 
 msgid "Uncorrectable Sector Count"
-msgstr ""
+msgstr "Tal órettbarra sektorar"
 
 msgid "UltraDMA CRC Error Count"
-msgstr ""
+msgstr "Tal UltraDMA CRC-villur"
 
 msgid "Multi-Zone Error Rate"
-msgstr ""
+msgstr "Villuhlutfall í fleiri sonum"
 
 msgid "Run Out Cancel"
-msgstr ""
+msgstr "Avbrot vegna uppskotans"
 
 msgid "Flying Height"
-msgstr ""
+msgstr "Fljughæð"
 
 msgid "Spin High Current"
-msgstr ""
+msgstr "Há straum við snúning"
 
 msgid "Spin Buzz"
-msgstr ""
+msgstr "Snúningsbrum"
 
 msgid "Offline Seek Performance"
-msgstr ""
+msgstr "Yfirlýsingarframmistaða við seek utan nett"
 
 msgid "Disk Shift"
 msgstr ""
 
 msgid "G-Sense Error Rate"
-msgstr ""
+msgstr "Villuhlutfall í G-Sense"
 
 msgid "Loaded Hours"
-msgstr ""
+msgstr "Laddaðar tímar"
 
 msgid "Load/Unload Retry Count"
-msgstr ""
+msgstr "Tal fyri endurtilraunir við loading/unloading"
 
 msgid "Load Friction"
-msgstr ""
+msgstr "Laddingsnúningur"
 
 msgid "Load/Unload Cycle Count"
-msgstr ""
+msgstr "Tal fyri loading/unloading-syklusar"
 
 msgid "Load-in time"
-msgstr ""
+msgstr "Laddingstími"
 
 msgid "Torque Amplification Count"
-msgstr ""
+msgstr "Tal fyri togmagnsforstærking"
 
 msgid "Power-Off Retract Count"
-msgstr ""
+msgstr "Tal fyri tilbaketrekking við straumavirkjun"
 
 msgid "GMR Head Amplitude"
-msgstr ""
+msgstr "Amplitúd GMR-hovud"
 
 msgid "Endurance Remaining"
-msgstr ""
+msgstr "Úthald eftir"
 
 msgid "Good Block Rate"
-msgstr ""
+msgstr "Góður blokkhlutfall"
 
 msgid "Head Flying Hours"
-msgstr ""
+msgstr "Flugtímar hovuds"
 
 msgid "Read Error Retry Rate"
-msgstr ""
+msgstr "Endurtilraunahlutfall við lesivillu"
 
 msgid "Total LBAs Written"
-msgstr ""
+msgstr "Heildar LBAs skrivaðar"
 
 msgid "Total LBAs Read"
-msgstr ""
+msgstr "Heildar LBAs lesnar"
 
 msgid "Wear leveling Count"
-msgstr ""
+msgstr "Tal av wear leveling"
 
 msgid "Total Used Reserved Block Count"
-msgstr ""
+msgstr "Heildartal av nýttu reserveblaðum"
 
 msgid "Total Program Fail Count"
-msgstr ""
+msgstr "Heildartal av programmisbrotum"
 
 msgid "Total Erase Fail Count"
-msgstr ""
+msgstr "Heildartal av eyðingarsbrotum"
 
 msgid "Available Reserved Space"
-msgstr ""
+msgstr "Tiltækt reservepláss"
 
 msgid "Program Fail Count"
-msgstr ""
+msgstr "Tal av programmisbrotum"
 
 msgid "Erase Fail Count"
-msgstr ""
+msgstr "Tal av eyðingarsbrotum"
 
 msgid "TA Counter Increased"
-msgstr ""
+msgstr "TA-teljarin aukin"
 
 msgid "Total Unused Reserved Block Count"
-msgstr ""
+msgstr "Heildartal av ónýttu reserveblaðum"
 
 msgid ""
 "\n"
 "[UDisks2]\n"
 msgstr ""
+"\n"
+"[UDisks2]\n"
 
 msgid "Removable"
-msgstr ""
+msgstr "Fjarlægjanleg"
 
 msgid "Fixed"
-msgstr ""
+msgstr "Fastur"
 
 msgid "Ejectable"
-msgstr ""
+msgstr "Útstøðanlegur"
 
 msgid "Self-monitoring (S.M.A.R.T.)"
-msgstr ""
+msgstr "Sjálvomonitoring (S.M.A.R.T.)"
 
 msgid "Power Management"
-msgstr ""
+msgstr "Straumstýring"
 
 msgid "Advanced Power Management"
-msgstr ""
+msgstr "Avansert straumstýring"
 
 msgid "Automatic Acoustic Management"
-msgstr ""
+msgstr "Automatisk akústisk stýring"
 
 #, c-format
 msgid ""
 "[Drive Information]\n"
 "Model=%s\n"
 msgstr ""
+"[Drivainføring]\n"
+"Modell=%s\n"
 
 #, c-format
 msgid ""
@@ -3051,54 +3111,61 @@ msgid ""
 "Size=%s\n"
 "Features=%s\n"
 msgstr ""
+"Revision=%s\n"
+"Block Device=%s\n"
+"Serial=%s\n"
+"Størð=%s\n"
+"Eiginleikar=%s\n"
 
 #, c-format
 msgid "Rotation Rate=%d RPM\n"
-msgstr ""
+msgstr "Rotasjonshraði=%d RPM\n"
 
 #, c-format
 msgid ""
 "Media=%s\n"
 "Media compatibility=%s\n"
 msgstr ""
+"Media=%s\n"
+"Media-samræmi=%s\n"
 
 #, c-format
 msgid "I/F Speed=%s, %s (%llu MHz)\n"
-msgstr ""
+msgstr "I/F Hraði=%s, %s (%llu MHz)\n"
 
 #, c-format
 msgid "Connection bus=%s\n"
-msgstr ""
+msgstr "Tilkoplingsbuss=%s\n"
 
 msgid "WWN"
-msgstr ""
+msgstr "WWN"
 
 msgid "EUI "
-msgstr ""
+msgstr "EUI "
 
 msgid "WWN / EUI"
-msgstr ""
+msgstr "WWN / EUI"
 
 #, c-format
 msgid "$^$%s=[%s] %s\n"
-msgstr ""
+msgstr "$^$%s=[%s] %s\n"
 
 msgid "IEEE OUI"
-msgstr ""
+msgstr "IEEE OUI"
 
 msgid "Lifetime exceeded"
-msgstr ""
+msgstr "Lívslengd yvirtik"
 
 msgid "Normal"
-msgstr ""
+msgstr "Normalt"
 
 #, c-format
 msgid "Warning >80%% used"
-msgstr ""
+msgstr "Viðvörun >80%% nýtt"
 
 #, c-format
 msgid "Failing >90%% used"
-msgstr ""
+msgstr "Bilun >90%% nýtt"
 
 #, c-format
 msgid ""
@@ -3108,6 +3175,11 @@ msgid ""
 "MLC Flash Status=%s\n"
 "Pre EOL Status=%s\n"
 msgstr ""
+"[Selvomonitoring ExtCSD]\n"
+"Produksjonsdato=%s\n"
+"SLC Flash-støða=%s\n"
+"MLC Flash-støða=%s\n"
+"Støða fyrir EOL=%s\n"
 
 #, c-format
 msgid ""
@@ -3117,46 +3189,57 @@ msgid ""
 "Power on time=%lld days %lld hours\n"
 "Temperature=%d°C\n"
 msgstr ""
+"[Sjálvomonitoring (S.M.A.R.T.)]\n"
+"Status=%s\n"
+"Slæmir sektorar=%lld\n"
+"Tími í virkni=%lld dagar %lld tímar\n"
+"Temperatur=%d°C\n"
 
 msgid "Failing"
-msgstr ""
+msgstr "Mistakast"
 
 msgid "OK"
-msgstr ""
+msgstr "OK"
 
 msgid ""
 "[S.M.A.R.T. Attributes]\n"
 "Attribute=<tt>Value</tt>\n"
 msgstr ""
+"[S.M.A.R.T.-eiginleikar]\n"
+"Eiginleiki=<tt>Gildi</tt>\n"
 
 msgid ""
 "[S.M.A.R.T. Attributes]\n"
 "Attribute=<tt>Value      / Normalized / Worst / Threshold</tt>\n"
 msgstr ""
+"[S.M.A.R.T.-eiginleikar]\n"
+"Eiginleiki=<tt>Gildi      / Normaliserað / Versta / Skilagongd</tt>\n"
 
 #, c-format
 msgid "%lld sector"
 msgid_plural "%lld sectors"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%lld sektor"
+msgstr[1] "%lld sektorar"
 
 #, c-format
 msgid "%s=<tt>%s</tt>\n"
-msgstr ""
+msgstr "%s=<tt>%s</tt>\n"
 
 #, c-format
 msgid "(%d) %s=<tt>%s</tt>\n"
-msgstr ""
+msgstr "(%d) %s=<tt>%s</tt>\n"
 
 #, c-format
 msgid ""
 "[Partition table]\n"
 "Type=%s\n"
 msgstr ""
+"[Partisjonstabell]\n"
+"Type=%s\n"
 
 #, c-format
 msgid "Partition %s=%s\n"
-msgstr ""
+msgstr "Partisjon %s=%s\n"
 
 msgid ""
 "\n"
@@ -3168,6 +3251,8 @@ msgid ""
 "[Device Information]\n"
 "Model=%s\n"
 msgstr ""
+"[Tækjainformation]\n"
+"Módel=%s\n"
 
 #, c-format
 msgid ""
@@ -3195,6 +3280,9 @@ msgid ""
 "Media=%s\n"
 "Cache=%dkb\n"
 msgstr ""
+"Tækið nafn=hd%c\n"
+"Media=%s\n"
+"Cache=%dkb\n"
 
 #, c-format
 msgid ""
@@ -3202,106 +3290,113 @@ msgid ""
 "Physical=%s\n"
 "Logical=%s\n"
 msgstr ""
+"[Geometri]\n"
+"Fysisk=%s\n"
+"Logisk=%s\n"
 
 #, c-format
 msgid ""
 "[Capabilities]\n"
 "%s"
 msgstr ""
+"[Möguleikar]\n"
+"%s"
 
 #, c-format
 msgid ""
 "[Speeds]\n"
 "%s"
 msgstr ""
+"[Hraðir]\n"
+"%s"
 
 msgid "Sub-class"
-msgstr ""
+msgstr "Undirflokkur"
 
 msgid "Mb/s"
-msgstr ""
+msgstr "Mb/s"
 
 msgid "Manufacturer"
-msgstr ""
+msgstr "Framleiðari"
 
 msgid "Max Current"
-msgstr ""
+msgstr "Hámarkstraumur"
 
 msgid "mA"
-msgstr ""
+msgstr "mA"
 
 msgid "USB Version"
-msgstr ""
+msgstr "USB-útgáfa"
 
 msgid "Device Version"
-msgstr ""
+msgstr "Tækiútgáfa"
 
 msgid "No USB devices found."
-msgstr ""
+msgstr "Engin USB-tæki fundin."
 
 msgid "Model Name"
-msgstr ""
+msgstr "Lýsing á gerð"
 
 msgid "Family, model, stepping"
-msgstr ""
+msgstr "Fjölskylda, gerð, stepping"
 
 msgid "Microcode Version"
-msgstr ""
+msgstr "Mikrokóðaútgáfa"
 
 msgid "Configuration"
-msgstr ""
+msgstr "Stillingar"
 
 msgid "Cache Size"
-msgstr ""
+msgstr "Størð á skyndiminni"
 
 msgid "kb"
-msgstr ""
+msgstr "kb"
 
 msgid "Bug Workarounds"
-msgstr ""
+msgstr "Løysingar á villum"
 
 msgid "Socket Information"
-msgstr ""
+msgstr "Upplýsingar um sokk"
 
 msgid "CPU Socket"
-msgstr ""
+msgstr "CPU-sokk"
 
 msgid "External Clock"
-msgstr ""
+msgstr "Utanverandi klokka"
 
 msgid "Max Frequency"
-msgstr ""
+msgstr "Hámarksfrekvens"
 
 msgid "Package Information"
-msgstr ""
+msgstr "Upplýsingar um pakka"
 
 msgctxt "x86-flag"
 msgid "Onboard FPU (floating point support)"
-msgstr ""
+msgstr "Onboard FPU (støða fyrir flotpunktar)"
 
 msgctxt "x86-flag"
 msgid "Virtual 8086 mode enhancements"
-msgstr ""
+msgstr "Bætur í virtu 8086-haminum"
 
 msgctxt "x86-flag"
 msgid "Debugging Extensions (CR4.DE)"
-msgstr ""
+msgstr "Viðbótir til avleiðingar (CR4.DE)"
 
 msgctxt "x86-flag"
 msgid "Page Size Extensions (4MB memory pages)"
-msgstr ""
+msgstr "Viðbótir fyrir síðustærð (minnis síður á 4 MB)"
 
 msgctxt "x86-flag"
 msgid "Time Stamp Counter (RDTSC)"
-msgstr ""
+msgstr "Tímastempel-talari (RDTSC)"
 
 msgctxt "x86-flag"
 msgid "Model-Specific Registers (RDMSR, WRMSR)"
-msgstr ""
+msgstr "Modellssérstakir reknarar (RDMSR, WRMSR)"
 
 msgctxt "x86-flag"
 msgid "Physical Address Extensions (support for more than 4GB of RAM)"
-msgstr ""
+msgstr "Viðbótir fyrir líkamlega adressu (støða fyrir meira en 4 GB RAM)"
 
 msgctxt "x86-flag"
 msgid "Machine Check Exception"
@@ -3309,7 +3404,7 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "CMPXCHG8 instruction (64-bit compare-and-swap)"
-msgstr ""
+msgstr "CMPXCHG8-instruksjon (64-bit samanlikning og skifte)"
 
 msgctxt "x86-flag"
 msgid "Onboard APIC"
@@ -3317,15 +3412,15 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "SYSENTER/SYSEXIT"
-msgstr ""
+msgstr "SYSENTER/SYSEXIT"
 
 msgctxt "x86-flag"
 msgid "Memory Type Range Registers"
-msgstr ""
+msgstr "Minnistýpibilsvarsregister"
 
 msgctxt "x86-flag"
 msgid "Page Global Enable (global bit in PDEs and PTEs)"
-msgstr ""
+msgstr "Page Global Enable (global bit í PDEs og PTEs)"
 
 msgctxt "x86-flag"
 msgid "Machine Check Architecture"
@@ -3333,7 +3428,7 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "CMOV instructions (conditional move) (also FCMOV)"
-msgstr ""
+msgstr "CMOV-instruksjonir (kondisjonalt flytting) (også FCMOV)"
 
 msgctxt "x86-flag"
 msgid "Page Attribute Table"
@@ -3341,45 +3436,47 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "36-bit PSEs (huge pages)"
-msgstr ""
+msgstr "36-bit PSEs (risastórar síður)"
 
 msgctxt "x86-flag"
 msgid "Processor serial number"
-msgstr ""
+msgstr "Serienúmer á prosessaranum"
 
 msgctxt "x86-flag"
 msgid "Cache Line Flush instruction"
-msgstr ""
+msgstr "Cache Line Flush-instruksjon"
 
 msgctxt "x86-flag"
 msgid ""
 "Debug Store (buffer for debugging and profiling instructions), or "
 "alternately: digital thermal sensor"
 msgstr ""
+"Debug Store (buffer fyrir debugging- og profiling-instruksjonir), eða "
+"annars: stafrænn varmasensor"
 
 msgctxt "x86-flag"
 msgid "ACPI via MSR (temperature monitoring and clock speed modulation)"
-msgstr ""
+msgstr "ACPI via MSR (temperaturskoðun og klokkhastigsmodulering)"
 
 msgctxt "x86-flag"
 msgid "Multimedia Extensions"
-msgstr ""
+msgstr "Multimedieutvidingar"
 
 msgctxt "x86-flag"
 msgid "FXSAVE/FXRSTOR, CR4.OSFXSR"
-msgstr ""
+msgstr "FXSAVE/FXRSTOR, CR4.OSFXSR"
 
 msgctxt "x86-flag"
 msgid "Intel SSE vector instructions"
-msgstr ""
+msgstr "Intel SSE-vektorskipanir"
 
 msgctxt "x86-flag"
 msgid "SSE2"
-msgstr ""
+msgstr "SSE2"
 
 msgctxt "x86-flag"
 msgid "CPU self snoop"
-msgstr ""
+msgstr "CPU sjálfsnøp"
 
 msgctxt "x86-flag"
 msgid "Hyper-Threading"
@@ -3387,25 +3484,28 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "Automatic clock control (Thermal Monitor)"
-msgstr ""
+msgstr "Automatisk klokkestýring (Thermal Monitor)"
 
 msgctxt "x86-flag"
 msgid ""
 "Intel Itanium Architecture 64-bit (not to be confused with Intel's 64-bit x86"
 " architecture with flag x86-64 or \"AMD64\" bit indicated by flag lm)"
 msgstr ""
+"Intel Itanium-arkitektur 64-bit (ekki skal ruglast saman við Intels 64-bit "
+"x86-arkitektur með flaggið x86-64 eða \"AMD64\"-bitið sem er tikið fram með "
+"flagginu lm)"
 
 msgctxt "x86-flag"
 msgid "Pending Break Enable (PBE# pin) wakeup support"
-msgstr ""
+msgstr "Støðna støðvunarvirkjun (PBE# pin) – stuðningur við vakning"
 
 msgctxt "x86-flag"
 msgid "SYSCALL (Fast System Call) and SYSRET (Return From Fast System Call)"
-msgstr ""
+msgstr "SYSCALL (Fast System Call) og SYSRET (Return From Fast System Call)"
 
 msgctxt "x86-flag"
 msgid "Multiprocessing Capable."
-msgstr ""
+msgstr "Fær um fleirvinnslu."
 
 msgctxt "x86-flag"
 msgid "Execute Disable"
@@ -3413,55 +3513,55 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "AMD MMX extensions"
-msgstr ""
+msgstr "AMD MMX-utvidingar"
 
 msgctxt "x86-flag"
 msgid "FXSAVE/FXRSTOR optimizations"
-msgstr ""
+msgstr "FXSAVE/FXRSTOR-optimaliseringar"
 
 msgctxt "x86-flag"
 msgid "One GB pages (allows hugepagesz=1G)"
-msgstr ""
+msgstr "Ein GB-síður (løtur hugepagesz=1G)"
 
 msgctxt "x86-flag"
 msgid "Read Time-Stamp Counter and Processor ID"
-msgstr ""
+msgstr "Lesa tímstempselta og prosessor-ID"
 
 msgctxt "x86-flag"
 msgid "Long Mode (x86-64: amd64, also known as Intel 64, i.e. 64-bit capable)"
-msgstr ""
+msgstr "Long Mode (x86-64: amd64, einnig kallað Intel 64, dvs. 64-bit-førtug)"
 
 msgctxt "x86-flag"
 msgid "3DNow! (AMD vector instructions, competing with Intel's SSE1)"
-msgstr ""
+msgstr "3DNow! (AMD-vektorinstruksjonar, samkeppnandi við Intels SSE1)"
 
 msgctxt "x86-flag"
 msgid "AMD 3DNow! extensions"
-msgstr ""
+msgstr "AMD 3DNow!-útvíkingar"
 
 msgctxt "x86-flag"
 msgid "CPU in recovery mode"
-msgstr ""
+msgstr "CPU í endurheimtarmódi"
 
 msgctxt "x86-flag"
 msgid "Longrun power control"
-msgstr ""
+msgstr "Longrun-straumstýring"
 
 msgctxt "x86-flag"
 msgid "LongRun table interface"
-msgstr ""
+msgstr "LongRun-tabellviðmót"
 
 msgctxt "x86-flag"
 msgid "Cyrix MMX extensions"
-msgstr ""
+msgstr "Cyrix MMX-útvíkingar"
 
 msgctxt "x86-flag"
 msgid "AMD K6 nonstandard MTRRs"
-msgstr ""
+msgstr "AMD K6 óstandard MTRR-ar"
 
 msgctxt "x86-flag"
 msgid "Cyrix ARRs (= MTRRs)"
-msgstr ""
+msgstr "Cyrix ARR-ar (= MTRR-ar)"
 
 msgctxt "x86-flag"
 msgid "Centaur MCRs (= MTRRs)"
@@ -3469,11 +3569,11 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "TSC ticks at a constant rate"
-msgstr ""
+msgstr "TSC tikkar við fastan hraða"
 
 msgctxt "x86-flag"
 msgid "SMP kernel running on UP"
-msgstr ""
+msgstr "SMP-kjarni sem keyrir á UP"
 
 msgctxt "x86-flag"
 msgid "Always-Running Timer"
@@ -3493,59 +3593,59 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "rep microcode works well"
-msgstr ""
+msgstr "rep-mikrokóði virkar vel"
 
 msgctxt "x86-flag"
 msgid "AMD accumulated power mechanism"
-msgstr ""
+msgstr "AMD-akkumuleraður orkumekanismi"
 
 msgctxt "x86-flag"
 msgid "The NOPL (0F 1F) instructions"
-msgstr ""
+msgstr "NOPL (0F 1F)-skipanirnar"
 
 msgctxt "x86-flag"
 msgid "cpu topology enum extensions"
-msgstr ""
+msgstr "cpu-topologi enum-útvíkkunir"
 
 msgctxt "x86-flag"
 msgid "TSC is known to be reliable"
-msgstr ""
+msgstr "TSC er vitað að vera áreiðanlegur"
 
 msgctxt "x86-flag"
 msgid "TSC does not stop in C states"
-msgstr ""
+msgstr "TSC stoppar ekki í C-tilstandi"
 
 msgctxt "x86-flag"
 msgid "CPU has CPUID instruction itself"
-msgstr ""
+msgstr "CPU hevur sjálvt CPUID-instruksjonin"
 
 msgctxt "x86-flag"
 msgid "has extended APICID (8 bits)"
-msgstr ""
+msgstr "hevur útvíkkað APICID (8 bit)"
 
 msgctxt "x86-flag"
 msgid "multi-node processor"
-msgstr ""
+msgstr "fjölnode-prosessor"
 
 msgctxt "x86-flag"
 msgid "APERFMPERF"
-msgstr ""
+msgstr "APERFMPERF"
 
 msgctxt "x86-flag"
 msgid "Non lazy FPU restore"
-msgstr ""
+msgstr "Non lazy FPU-avgerð"
 
 msgctxt "x86-flag"
 msgid "TSC doesn't stop in S3 state"
-msgstr ""
+msgstr "TSC stoppar ekki í S3-tilstandi"
 
 msgctxt "x86-flag"
 msgid "TSC has known frequency"
-msgstr ""
+msgstr "TSC hevur kunna tíðni"
 
 msgctxt "x86-flag"
 msgid "CPU has recoverable machine checks"
-msgstr ""
+msgstr "CPU hevur endurheimtanlegar vélaprófanir"
 
 msgctxt "x86-flag"
 msgid "SSE-3 (\"Prescott New Instructions\")"
@@ -3556,6 +3656,8 @@ msgid ""
 "Perform a Carry-Less Multiplication of Quadword instruction - accelerator for"
 " GCM)"
 msgstr ""
+"Framkvæmdu Carry-Less Multiplication av Quadword-instruksjon - akcelerator "
+"fyrir GCM)"
 
 msgctxt "x86-flag"
 msgid "64-bit Debug Store"
@@ -3563,7 +3665,7 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "Monitor/Mwait support (Intel SSE3 supplements)"
-msgstr ""
+msgstr "Støða til Monitor/Mwait (Intel SSE3-bótareglur)"
 
 msgctxt "x86-flag"
 msgid "CPL Qual. Debug Store"
@@ -3571,15 +3673,15 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "Hardware virtualization, Intel VMX"
-msgstr ""
+msgstr "Virtuellisering av vélbúnaði, Intel VMX"
 
 msgctxt "x86-flag"
 msgid "Safer mode TXT (TPM support)"
-msgstr ""
+msgstr "Tryggari hamn TXT (støða til TPM)"
 
 msgctxt "x86-flag"
 msgid "Enhanced SpeedStep"
-msgstr ""
+msgstr "Forbetrað SpeedStep"
 
 msgctxt "x86-flag"
 msgid "Thermal Monitor 2"
@@ -3603,7 +3705,7 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "CMPXCHG16B"
-msgstr ""
+msgstr "CMPXCHG16B"
 
 msgctxt "x86-flag"
 msgid "Send Task Priority Messages"
@@ -3611,7 +3713,7 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "Performance Capabilities"
-msgstr ""
+msgstr "Yvirtøkumöguleikar"
 
 msgctxt "x86-flag"
 msgid "Process Context Identifiers"
@@ -3619,33 +3721,35 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "Direct Cache Access"
-msgstr ""
+msgstr "Beinleiður að skyndiminni"
 
 msgctxt "x86-flag"
 msgid "SSE-4.1"
-msgstr ""
+msgstr "SSE-4.1"
 
 msgctxt "x86-flag"
 msgid "SSE-4.2"
-msgstr ""
+msgstr "SSE-4.2"
 
 msgctxt "x86-flag"
 msgid "x2APIC"
-msgstr ""
+msgstr "x2APIC"
 
 msgctxt "x86-flag"
 msgid "Move Data After Swapping Bytes instruction"
-msgstr ""
+msgstr "Skipunin Move Data After Swapping Bytes"
 
 msgctxt "x86-flag"
 msgid ""
 "Return the Count of Number of Bits Set to 1 instruction (Hamming weight, i.e."
 " bit count)"
 msgstr ""
+"Skipunin Return the Count of Number of Bits Set to 1 (Hamming weight, t.d. "
+"bitatal)"
 
 msgctxt "x86-flag"
 msgid "Tsc deadline timer"
-msgstr ""
+msgstr "Tsc deadline-tímari"
 
 msgctxt "x86-flag"
 msgid "Advanced Encryption Standard"
@@ -3653,11 +3757,12 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "Advanced Encryption Standard (New Instructions)"
-msgstr ""
+msgstr "Advanced Encryption Standard (Nýjar skipanir)"
 
 msgctxt "x86-flag"
 msgid "Save Processor Extended States: also provides XGETBY,XRSTOR,XSETBY"
 msgstr ""
+"Vistaðu útvíkkaða stöður örgjörvans: veitir einnig XGETBY, XRSTOR, XSETBY"
 
 msgctxt "x86-flag"
 msgid "Advanced Vector Extensions"
@@ -3665,127 +3770,131 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "16-bit fp conversions (CVT16)"
-msgstr ""
+msgstr "16-bit fp-umreikningar (CVT16)"
 
 msgctxt "x86-flag"
 msgid "Read Random Number from hardware random number generator instruction"
-msgstr ""
+msgstr "Skipunin Read Random Number from hardware random number generator"
 
 msgctxt "x86-flag"
 msgid "Running on a hypervisor"
-msgstr ""
+msgstr "Keyrir á hypervisor"
 
 msgctxt "x86-flag"
 msgid "Random Number Generator present (xstore)"
-msgstr ""
+msgstr "Random Number Generator til staðar (xstore)"
 
 msgctxt "x86-flag"
 msgid "Random Number Generator enabled"
-msgstr ""
+msgstr "Slútill turðatalsgenerator er virkt"
 
 msgctxt "x86-flag"
 msgid "on-CPU crypto (xcrypt)"
-msgstr ""
+msgstr "Kryptografi á CPU (xcrypt)"
 
 msgctxt "x86-flag"
 msgid "on-CPU crypto enabled"
-msgstr ""
+msgstr "Kryptografi á CPU er virkt"
 
 msgctxt "x86-flag"
 msgid "Advanced Cryptography Engine v2"
-msgstr ""
+msgstr "Avansert kryptografivél v2"
 
 msgctxt "x86-flag"
 msgid "ACE v2 enabled"
-msgstr ""
+msgstr "ACE v2 er virkt"
 
 msgctxt "x86-flag"
 msgid "PadLock Hash Engine"
-msgstr ""
+msgstr "PadLock-hashvél"
 
 msgctxt "x86-flag"
 msgid "PHE enabled"
-msgstr ""
+msgstr "PHE er virkt"
 
 msgctxt "x86-flag"
 msgid "PadLock Montgomery Multiplier"
-msgstr ""
+msgstr "PadLock-Montgomery-malari"
 
 msgctxt "x86-flag"
 msgid "PMM enabled"
-msgstr ""
+msgstr "PMM er virkt"
 
 msgctxt "x86-flag"
 msgid "Load AH from Flags (LAHF) and Store AH into Flags (SAHF) in long mode"
-msgstr ""
+msgstr "Hlað AH úr flaggum (LAHF) og geymdu AH í flaggum (SAHF) í long-modus"
 
 msgctxt "x86-flag"
 msgid "If yes HyperThreading not valid"
-msgstr ""
+msgstr "Ef já, er HyperThreading ekki gilt"
 
 msgctxt "x86-flag"
 msgid "\"Secure virtual machine\": AMD-V"
-msgstr ""
+msgstr "\"Tryggur virtur vél\": AMD-V"
 
 msgctxt "x86-flag"
 msgid "Extended APIC space"
-msgstr ""
+msgstr "Utvida APIC-rom"
 
 msgctxt "x86-flag"
 msgid "CR8 in 32-bit mode"
-msgstr ""
+msgstr "CR8 í 32-bitastillingi"
 
 msgctxt "x86-flag"
 msgid "Advanced Bit Manipulation"
-msgstr ""
+msgstr "Avansert bitmanipulering"
 
 msgctxt "x86-flag"
 msgid "SSE-4A"
-msgstr ""
+msgstr "SSE-4A"
 
 msgctxt "x86-flag"
 msgid ""
 "indicates if a GP exception is generated when some legacy SSE instructions "
 "operate on unaligned data"
 msgstr ""
+"viser om ein GP-undantak verður skapað þegar sumar gamaldags SSE-"
+"instruksjonir virka á óútrædda gögn"
 
 msgctxt "x86-flag"
 msgid "3DNow prefetch instructions"
-msgstr ""
+msgstr "3DNow-forspurnarinstruksjonir"
 
 msgctxt "x86-flag"
 msgid ""
 "indicates OS Visible Workaround, which allows the OS to work around processor"
 " errata."
 msgstr ""
+"viser OS Visible Workaround, sem gerir stýrikerfinu kleift að koma í kringum"
+" processorerrata."
 
 msgctxt "x86-flag"
 msgid "Instruction Based Sampling"
-msgstr ""
+msgstr "Instruksjonsbundið úrtak"
 
 msgctxt "x86-flag"
 msgid "extended AVX instructions"
-msgstr ""
+msgstr "utvida AVX-instruksjonir"
 
 msgctxt "x86-flag"
 msgid "SKINIT/STGI instructions"
-msgstr ""
+msgstr "SKINIT/STGI-instruksjonir"
 
 msgctxt "x86-flag"
 msgid "Watchdog timer"
-msgstr ""
+msgstr "Watchdog-tímari"
 
 msgctxt "x86-flag"
 msgid "Light Weight Profiling"
-msgstr ""
+msgstr "Léttvigt prófílun"
 
 msgctxt "x86-flag"
 msgid "4 operands MAC instructions"
-msgstr ""
+msgstr "4 operandar MAC-instruksjonir"
 
 msgctxt "x86-flag"
 msgid "translation cache extension"
-msgstr ""
+msgstr "útvíkkun á umsetningarkælinum"
 
 msgctxt "x86-flag"
 msgid "NodeId MSR"
@@ -3793,35 +3902,35 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "Trailing Bit Manipulation"
-msgstr ""
+msgstr "Manipulering av afturstandandi bit"
 
 msgctxt "x86-flag"
 msgid "Topology Extensions CPUID leafs"
-msgstr ""
+msgstr "Topologíútvíkkanir CPUID leafs"
 
 msgctxt "x86-flag"
 msgid "Core Performance Counter Extensions"
-msgstr ""
+msgstr "Útvíkkanir á kjarnayfirlitsmælum"
 
 msgctxt "x86-flag"
 msgid "NB Performance Counter Extensions"
-msgstr ""
+msgstr "Útvíkkanir á NB-yfirlitsmælum"
 
 msgctxt "x86-flag"
 msgid "data breakpoint extension"
-msgstr ""
+msgstr "útvíkkun á gagnabrotapunkti"
 
 msgctxt "x86-flag"
 msgid "performance time-stamp counter"
-msgstr ""
+msgstr "yfirlitsmæli með tímastimplu fyrir frammistöðu"
 
 msgctxt "x86-flag"
 msgid "L2 Performance Counter Extensions"
-msgstr ""
+msgstr "Útvíkkanir á L2-yfirlitsmælum"
 
 msgctxt "x86-flag"
 msgid "MWAIT extension (MONITORX/MWAITX)"
-msgstr ""
+msgstr "MWAIT-útvíkkun (MONITORX/MWAITX)"
 
 msgctxt "x86-flag"
 msgid "Intel CPUID Faulting"
@@ -3833,7 +3942,7 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "IA32_ENERGY_PERF_BIAS support"
-msgstr ""
+msgstr "IA32_ENERGY_PERF_BIAS stuðningur"
 
 msgctxt "x86-flag"
 msgid "AMD HW-PState"
@@ -3849,15 +3958,15 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "Kernel PAge Table Isolation Enabled"
-msgstr ""
+msgstr "Kernel PAge Table Isolation virkt"
 
 msgctxt "x86-flag"
 msgid "Set/clear IBRS on kernel entry/exit"
-msgstr ""
+msgstr "Setja/afmaka IBRS við inngang/útgang úr kjarnanum"
 
 msgctxt "x86-flag"
 msgid "Speculative Store Bypass Disable"
-msgstr ""
+msgstr "Speculative Store Bypass óvirkt"
 
 msgctxt "x86-flag"
 msgid "Indirect Branch Restricted Speculation"
@@ -3865,7 +3974,7 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "Indirect Branch Prediction Barrier without guaranteed RSB flush"
-msgstr ""
+msgstr "Indirect Branch Prediction Barrier án tryggðs RSB flush"
 
 msgctxt "x86-flag"
 msgid "Single Thread Indirect Branch Predictors"
@@ -3897,7 +4006,7 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "prefer VMMCALL to VMCALL"
-msgstr ""
+msgstr "prefer VMMCALL fram VMCALL"
 
 msgctxt "x86-flag"
 msgid "Intel Extended Page Table access-dirty bit"
@@ -3905,11 +4014,11 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "AVX512 BFLOAT16 instructions"
-msgstr ""
+msgstr "AVX512 BFLOAT16 instruksjonir"
 
 msgctxt "x86-flag"
 msgid "{RD/WR}{FS/GS}BASE instructions"
-msgstr ""
+msgstr "{RD/WR}{FS/GS}BASE instruksjonir"
 
 msgctxt "x86-flag"
 msgid "TSC adjustment MSR"
@@ -3921,7 +4030,7 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "1st group bit manipulation extensions"
-msgstr ""
+msgstr "1. gruppa bitmanipuleringar-útvíkingar"
 
 msgctxt "x86-flag"
 msgid "Hardware Lock Elision"
@@ -3929,7 +4038,7 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "AVX2 instructions"
-msgstr ""
+msgstr "AVX2-instruksjonir"
 
 msgctxt "x86-flag"
 msgid "Supervisor Mode Execution Protection"
@@ -3937,95 +4046,95 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "2nd group bit manipulation extensions"
-msgstr ""
+msgstr "2. grupp bitmanipuleringarframlengingar"
 
 msgctxt "x86-flag"
 msgid "Enhanced REP MOVSB/STOSB"
-msgstr ""
+msgstr "Forbetra REP MOVSB/STOSB"
 
 msgctxt "x86-flag"
 msgid "Invalidate Processor Context ID"
-msgstr ""
+msgstr "Ogyldiggjer Processor Context ID"
 
 msgctxt "x86-flag"
 msgid "Invalidate Processor Context ID (Single)"
-msgstr ""
+msgstr "Ogyldiggjer Processor Context ID (Single)"
 
 msgctxt "x86-flag"
 msgid "Restricted Transactional Memory"
-msgstr ""
+msgstr "Avgrensa Transactional Memory"
 
 msgctxt "x86-flag"
 msgid "Cache QoS Monitoring"
-msgstr ""
+msgstr "Cache QoS-øving"
 
 msgctxt "x86-flag"
 msgid "Memory Protection Extension"
-msgstr ""
+msgstr "Minnisskyddarframlenging"
 
 msgctxt "x86-flag"
 msgid "AVX-512 foundation"
-msgstr ""
+msgstr "AVX-512-grunnlag"
 
 msgctxt "x86-flag"
 msgid "AVX-512 Double/Quad instructions"
-msgstr ""
+msgstr "AVX-512 Double/Quad-instruksjonir"
 
 msgctxt "x86-flag"
 msgid "The RDSEED instruction"
-msgstr ""
+msgstr "RDSEED-instruksjonin"
 
 msgctxt "x86-flag"
 msgid "The ADCX and ADOX instructions"
-msgstr ""
+msgstr "ADCX- og ADOX-instruksjonirnar"
 
 msgctxt "x86-flag"
 msgid "Supervisor Mode Access Prevention"
-msgstr ""
+msgstr "Forbygging av aðgang í Supervisor Mode"
 
 msgctxt "x86-flag"
 msgid "AVX-512 Integer Fused Multiply-Add instructions"
-msgstr ""
+msgstr "AVX-512-heiltalafused multiply-add-instruksjonir"
 
 msgctxt "x86-flag"
 msgid "CLFLUSHOPT instruction"
-msgstr ""
+msgstr "CLFLUSHOPT-instruksjonin"
 
 msgctxt "x86-flag"
 msgid "CLWB instruction"
-msgstr ""
+msgstr "CLWB-instruksjonin"
 
 msgctxt "x86-flag"
 msgid "AVX-512 Prefetch"
-msgstr ""
+msgstr "AVX-512-prefetch"
 
 msgctxt "x86-flag"
 msgid "AVX-512 Exponential and Reciprocal"
-msgstr ""
+msgstr "AVX-512-exponentiell og omvendt"
 
 msgctxt "x86-flag"
 msgid "AVX-512 Conflict Detection"
-msgstr ""
+msgstr "AVX-512-konfliktuppgáva"
 
 msgctxt "x86-flag"
 msgid "SHA1/SHA256 Instruction Extensions"
-msgstr ""
+msgstr "SHA1/SHA256-instruksjonsútvíkkingar"
 
 msgctxt "x86-flag"
 msgid "AVX-512 Byte/Word instructions"
-msgstr ""
+msgstr "AVX-512-byte/ord-instruksjonir"
 
 msgctxt "x86-flag"
 msgid "AVX-512 128/256 Vector Length extensions"
-msgstr ""
+msgstr "AVX-512-útvíkkingar fyrir vektorlengd 128/256"
 
 msgctxt "x86-flag"
 msgid "VERW clears CPU buffers"
-msgstr ""
+msgstr "VERW reinser CPU-buffurin"
 
 msgctxt "x86-flag"
 msgid "Flush L1D cache"
-msgstr ""
+msgstr "Hreinsa L1D-cache"
 
 msgctxt "x86-flag"
 msgid "IA32_ARCH_CAPABILITIES MSR (Intel)"
@@ -4033,19 +4142,19 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "Optimized XSAVE"
-msgstr ""
+msgstr "Optimaliserað XSAVE"
 
 msgctxt "x86-flag"
 msgid "XSAVEC"
-msgstr ""
+msgstr "XSAVEC"
 
 msgctxt "x86-flag"
 msgid "XGETBV with ECX = 1"
-msgstr ""
+msgstr "XGETBV með ECX = 1"
 
 msgctxt "x86-flag"
 msgid "XSAVES/XRSTORS"
-msgstr ""
+msgstr "XSAVES/XRSTORS"
 
 msgctxt "x86-flag"
 msgid "LLC QoS"
@@ -4053,39 +4162,39 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "LLC occupancy monitoring"
-msgstr ""
+msgstr "Yvirvaking av LLC-upptöku"
 
 msgctxt "x86-flag"
 msgid "LLC total MBM monitoring"
-msgstr ""
+msgstr "Yvirvaking av heildar-LLC MBM"
 
 msgctxt "x86-flag"
 msgid "LLC local MBM monitoring"
-msgstr ""
+msgstr "Yvirvaking av lokal LLC MBM"
 
 msgctxt "x86-flag"
 msgid "AC for split lock"
-msgstr ""
+msgstr "AC fyrir split lock"
 
 msgctxt "x86-flag"
 msgid "CLZERO instruction"
-msgstr ""
+msgstr "CLZERO-instruksjon"
 
 msgctxt "x86-flag"
 msgid "instructions retired performance counter"
-msgstr ""
+msgstr "instruksjonir, retired performance counter"
 
 msgctxt "x86-flag"
 msgid "Always save/restore FP error pointers"
-msgstr ""
+msgstr "Alltaf vista/endurheimta FP-villupinnum"
 
 msgctxt "x86-flag"
 msgid "WBNOINVD instruction"
-msgstr ""
+msgstr "WBNOINVD-instruksjon"
 
 msgctxt "x86-flag"
 msgid "digital thermal sensor"
-msgstr ""
+msgstr "digitalur varmismiðill"
 
 msgctxt "x86-flag"
 msgid "Intel Dynamic Acceleration"
@@ -4109,7 +4218,7 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "HWP notification"
-msgstr ""
+msgstr "HWP-tilkynning"
 
 msgctxt "x86-flag"
 msgid "HWP Activity Window"
@@ -4121,15 +4230,15 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "HWP package-level request"
-msgstr ""
+msgstr "HWP pakkestigsbeiðni"
 
 msgctxt "x86-flag"
 msgid "AMD Nested Page Table support"
-msgstr ""
+msgstr "AMD Nested Page Table-støða"
 
 msgctxt "x86-flag"
 msgid "AMD LBR Virtualization support"
-msgstr ""
+msgstr "Støða fyrir AMD LBR virtualisering"
 
 msgctxt "x86-flag"
 msgid "AMD SVM locking MSR"
@@ -4141,19 +4250,19 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "AMD TSC scaling support"
-msgstr ""
+msgstr "Støða fyrir AMD TSC scaling"
 
 msgctxt "x86-flag"
 msgid "AMD VMCB clean bits support"
-msgstr ""
+msgstr "Støða fyrir AMD VMCB clean bits"
 
 msgctxt "x86-flag"
 msgid "AMD flush-by-ASID support"
-msgstr ""
+msgstr "Støða fyrir AMD flush-by-ASID"
 
 msgctxt "x86-flag"
 msgid "AMD Decode Assists support"
-msgstr ""
+msgstr "Støða fyrir AMD Decode Assists"
 
 msgctxt "x86-flag"
 msgid "AMD filtered pause intercept"
@@ -4177,47 +4286,47 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "User Mode Instruction Protection"
-msgstr ""
+msgstr "Vernd av instruksjonir í notandamóði"
 
 msgctxt "x86-flag"
 msgid "Protection Keys for Userspace"
-msgstr ""
+msgstr "Verndarlyklar fyrir notandarýmið"
 
 msgctxt "x86-flag"
 msgid "OS Protection Keys Enable"
-msgstr ""
+msgstr "OS-verndarlyklar virkaðir"
 
 msgctxt "x86-flag"
 msgid "Additional AVX512 Vector Bit Manipulation instructions"
-msgstr ""
+msgstr "Aukar instruksjonir fyrir vektorbitahandtering AVX512"
 
 msgctxt "x86-flag"
 msgid "Galois Field New instructions"
-msgstr ""
+msgstr "Nýjar instruksjonir fyrir Galois-fiell"
 
 msgctxt "x86-flag"
 msgid "Vector AES"
-msgstr ""
+msgstr "Vektor-AES"
 
 msgctxt "x86-flag"
 msgid "Carry-Less Multiplication Double QuadWord"
-msgstr ""
+msgstr "Multiplikasjon án carry, dobbelt QuadWord"
 
 msgctxt "x86-flag"
 msgid "Vector Neural Network Instructions"
-msgstr ""
+msgstr "Vektorinstruksjonir fyrir neyralnet"
 
 msgctxt "x86-flag"
 msgid "Support for VPOPCNT[B,W] and VPSHUF-BITQMB instructions"
-msgstr ""
+msgstr "Støða fyrir instruksjonunum VPOPCNT[B,W] og VPSHUF-BITQMB"
 
 msgctxt "x86-flag"
 msgid "POPCNT for vectors of DW/DQ"
-msgstr ""
+msgstr "POPCNT fyrir vektur av DW/DQ"
 
 msgctxt "x86-flag"
 msgid "RDPID instruction"
-msgstr ""
+msgstr "RDPID-instruksjonin"
 
 msgctxt "x86-flag"
 msgid "Software Guard Extensions Launch Control"
@@ -4225,15 +4334,15 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "MCA overflow recovery support"
-msgstr ""
+msgstr "Støða til endurheimt av MCA-overfløði"
 
 msgctxt "x86-flag"
 msgid "uncorrectable error containment and recovery"
-msgstr ""
+msgstr "Innkapsling og endurheimt av órettbar villu"
 
 msgctxt "x86-flag"
 msgid "Scalable MCA"
-msgstr ""
+msgstr "Skalabel MCA"
 
 msgctxt "x86-flag"
 msgid "Fast Short Rep Mov"
@@ -4241,11 +4350,11 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "Intel F00F bug"
-msgstr ""
+msgstr "Intel F00F-galli"
 
 msgctxt "x86-flag"
 msgid "FPU FDIV"
-msgstr ""
+msgstr "FPU FDIV"
 
 msgctxt "x86-flag"
 msgid "Cyrix 6x86 coma"
@@ -4261,92 +4370,94 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "Bad local APIC aka 11AP"
-msgstr ""
+msgstr "Dårlegur lokal APIC, aka 11AP"
 
 msgctxt "x86-flag"
 msgid "FXSAVE leaks FOP/FIP/FOP"
-msgstr ""
+msgstr "FXSAVE lekkar FOP/FIP/FOP"
 
 msgctxt "x86-flag"
 msgid "AAI65, CLFLUSH required before MONITOR"
-msgstr ""
+msgstr "AAI65, CLFLUSH krevst áður en MONITOR"
 
 msgctxt "x86-flag"
 msgid "SYSRET doesn't fix up SS attrs"
-msgstr ""
+msgstr "SYSRET lagar ekki SS-attributtin"
 
 msgctxt "x86-flag"
 msgid "IRET to 16-bit SS corrupts ESP/RSP high bits"
-msgstr ""
+msgstr "IRET til 16-bit SS skemmir høga bitin í ESP/RSP"
 
 msgctxt "x86-flag"
 msgid "Nulling a selector preserves the base"
-msgstr ""
+msgstr "At nulla ein valari varðveitir grunninum"
 
 msgctxt "x86-flag"
 msgid "SWAPGS without input dep on GS"
-msgstr ""
+msgstr "SWAPGS án inntaks er avhengig av GS"
 
 msgctxt "x86-flag"
 msgid "IPI required to wake up remote CPU"
-msgstr ""
+msgstr "IPI er nauðsynlegt til at vakna fjarn-CPU"
 
 msgctxt "x86-flag"
 msgid ""
 "CPU is affected by meltdown attack and needs kernel page table isolation"
 msgstr ""
+"CPU verður áverkaður av meltdown-árás og þarf einingarblaðsíðutöflu-"
+"isolering"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by Spectre variant 1 attack with conditional branches"
-msgstr ""
+msgstr "CPU verður áverkaður av Spectre-variant 1-árás með skilyrtum greinum"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by Spectre variant 2 attack with indirect branches"
-msgstr ""
+msgstr "CPU verður áverkaður av Spectre-variant 2-árás með óbeinum greinum"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by speculative store bypass attack"
-msgstr ""
+msgstr "CPU verður áverkaður av spekulatívri store-bypass-árás"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by L1 Terminal Fault"
-msgstr ""
+msgstr "CPU verður áverkaður av L1 Terminal Fault"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by Microarchitectual data sampling"
-msgstr ""
+msgstr "CPU verður áverkaður av gagnasýni í mikroarkitektúr"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by speculation through SWAPGS"
-msgstr ""
+msgstr "CPU verður áverkaður av spekulering í gegnum SWAPGS"
 
 msgctxt "x86-flag"
 msgid "CPU may incur MCE during certain page attribute changes"
-msgstr ""
+msgstr "CPU kann fá MCE við ákveðnum breytingum á blaðeiginleikum"
 
 msgctxt "x86-flag"
 msgid "CPU may leak RNG bits if not mitigated"
-msgstr ""
+msgstr "CPU kann leka RNG-bitir ef ekki verður lagað við"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by Proccesor MMIO Stale Data vulnerbilities"
-msgstr ""
+msgstr "CPU er áverkaður af Proccesor MMIO Stale Data-vulnerabilitetum"
 
 msgctxt "x86-flag"
 msgid "MMIO State Data status is unknown"
-msgstr ""
+msgstr "Stöðu-MMIO-gagnin eru óþekkt"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by RETBleed"
-msgstr ""
+msgstr "CPU er áverkaður af RETBleed"
 
 msgctxt "x86-flag"
 msgid "EIBRS is vulnerable to Post Barrier Address Predictions"
-msgstr ""
+msgstr "EIBRS er viðkvæmur fyrir Post Barrier Address Predictions"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by Gather Data Sampling"
-msgstr ""
+msgstr "CPU er áverkaður af Gather Data Sampling"
 
 msgctxt "x86-flag"
 msgid "AMD BTB untrain RETs"
@@ -4354,67 +4465,67 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "CPU is affected by Branch History Injection"
-msgstr ""
+msgstr "CPU er áverkaður af Branch History Injection"
 
 msgctxt "x86-flag"
 msgid "IBPB omits return target predictions"
-msgstr ""
+msgstr "IBPB sleppur return-target-spádómum"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by Spectre variant 2 attack between user processes"
-msgstr ""
+msgstr "CPU er áverkaður af Spectre-variant 2-árás milli notandaprósessa"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by Indirect Target Selection"
-msgstr ""
+msgstr "CPU er áverkaður af Indirect Target Selection"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by ITS, VMX is not affected"
-msgstr ""
+msgstr "CPU er áverkaður af ITS, VMX er ekki áverkaður"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by Transient Scheduler Attacks"
-msgstr ""
+msgstr "CPU verður fyrir áhrifum frá tímabundnum Scheduler-árásum"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by VMSCAPE attacks from guests"
-msgstr ""
+msgstr "CPU verður fyrir áhrifum frá VMSCAPE-árásum frá gestum"
 
 msgctxt "x86-flag"
 msgid "temperature sensor"
-msgstr ""
+msgstr "hitastigsskynjari"
 
 msgctxt "x86-flag"
 msgid "frequency id control"
-msgstr ""
+msgstr "tíðnistýring"
 
 msgctxt "x86-flag"
 msgid "voltage id control"
-msgstr ""
+msgstr "spennustýring"
 
 msgctxt "x86-flag"
 msgid "thermal trip"
-msgstr ""
+msgstr "varmaleiðsluavstenging"
 
 msgctxt "x86-flag"
 msgid "hardware thermal control"
-msgstr ""
+msgstr "vélbúnaðarvarmastýring"
 
 msgctxt "x86-flag"
 msgid "software thermal control"
-msgstr ""
+msgstr "hugbúnaðarvarmastýring"
 
 msgctxt "x86-flag"
 msgid "100 MHz multiplier control"
-msgstr ""
+msgstr "stýring á 100 MHz margfaldara"
 
 msgctxt "x86-flag"
 msgid "hardware P-state control"
-msgstr ""
+msgstr "vélbúnaðarstýring á P-ástandi"
 
 msgctxt "x86-flag"
 msgid "core performance boost"
-msgstr ""
+msgstr "frammistöðuaukning fyrir kjarna"
 
 msgctxt "x86-flag"
 msgid "Readonly aperf/mperf"
@@ -4422,82 +4533,82 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "processor feedback interface"
-msgstr ""
+msgstr "viðmót fyrir endurgjöf frá örgjörva"
 
 msgctxt "x86-flag"
 msgid "accumulated power mechanism"
-msgstr ""
+msgstr "virkni fyrir uppsafnaða orku"
 
 msgid "Interfaces"
-msgstr ""
+msgstr "Viðmót"
 
 msgid "IP Connections"
-msgstr ""
+msgstr "IP-tengingar"
 
 msgid "Routing Table"
-msgstr ""
+msgstr "Leiðartabla"
 
 msgid "ARP Table"
-msgstr ""
+msgstr "ARP-tabla"
 
 msgid "DNS Servers"
-msgstr ""
+msgstr "DNS-teningar"
 
 msgid "Statistics"
-msgstr ""
+msgstr "Tölfræði"
 
 msgid "Shared Directories"
-msgstr ""
+msgstr "Deildir möppur"
 
 # Matched against installed GNOME translation catalogs.
 msgid "IP Address"
 msgstr "IP-atsetur"
 
 msgid "MAC Address"
-msgstr ""
+msgstr "MAC-adrés"
 
 msgid "SAMBA"
-msgstr ""
+msgstr "SAMBA"
 
 msgid "NFS"
-msgstr ""
+msgstr "NFS"
 
 msgid "Name Servers"
-msgstr ""
+msgstr "Nafnsteningar"
 
 msgid "Connections"
-msgstr ""
+msgstr "Tengingar"
 
 msgid "Local Address"
-msgstr ""
+msgstr "Lokaladrés"
 
 msgid "Foreign Address"
-msgstr ""
+msgstr "Utlandsstovan"
 
 msgid "State"
-msgstr ""
+msgstr "Stat"
 
 msgid "Sent"
-msgstr ""
+msgstr "Sendt"
 
 msgid "Received"
-msgstr ""
+msgstr "Móttekið"
 
 msgid "IP routing table"
-msgstr ""
+msgstr "IP-rutingartabell"
 
 msgid "Destination/Gateway"
-msgstr ""
+msgstr "Destinatio/Gateway"
 
 msgid "Mask"
-msgstr ""
+msgstr "Maska"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Network"
 msgstr "Net"
 
 msgid "Gathers information about this computer's network connection"
-msgstr ""
+msgstr "Samlar upplýsingar um nettenginguna hjá þessum tölva"
 
 msgctxt "wi-op-mode"
 msgid "Auto"
@@ -4509,7 +4620,7 @@ msgstr ""
 
 msgctxt "wi-op-mode"
 msgid "Managed"
-msgstr ""
+msgstr "Stýrt"
 
 msgctxt "wi-op-mode"
 msgid "Master"
@@ -4517,15 +4628,15 @@ msgstr ""
 
 msgctxt "wi-op-mode"
 msgid "Repeater"
-msgstr ""
+msgstr "Endurtekjarar"
 
 msgctxt "wi-op-mode"
 msgid "Secondary"
-msgstr ""
+msgstr "Sekundær"
 
 msgctxt "wi-op-mode"
 msgid "(Unknown)"
-msgstr ""
+msgstr "(Óþekkt)"
 
 msgctxt "net-if-type"
 msgid "Ethernet"
@@ -4537,15 +4648,15 @@ msgstr ""
 
 msgctxt "net-if-type"
 msgid "Point-to-Point"
-msgstr ""
+msgstr "Punkt-til-punkt"
 
 msgctxt "net-if-type"
 msgid "Wireless"
-msgstr ""
+msgstr "Tråðlaust"
 
 msgctxt "net-if-type"
 msgid "Virtual Point-to-Point (TUN)"
-msgstr ""
+msgstr "Virtuelt punkt-til-punkt (TUN)"
 
 msgctxt "net-if-type"
 msgid "Ethernet (TAP)"
@@ -4557,7 +4668,7 @@ msgstr ""
 
 msgctxt "net-if-type"
 msgid "Infrared"
-msgstr ""
+msgstr "Infraraudt"
 
 msgctxt "net-if-type"
 msgid "Serial Line Internet Protocol"
@@ -4565,7 +4676,7 @@ msgstr ""
 
 msgctxt "net-if-type"
 msgid "Integrated Services Digital Network"
-msgstr ""
+msgstr "Integrerað net fyrir stafrænar teningar"
 
 msgctxt "net-if-type"
 msgid "IPv6-over-IPv4 Tunnel"
@@ -4585,7 +4696,7 @@ msgstr ""
 
 msgctxt "net-if-type"
 msgid "Bluetooth"
-msgstr ""
+msgstr "Bluetooth"
 
 msgctxt "net-if-type"
 msgid "Bridge Interface"
@@ -4617,183 +4728,184 @@ msgstr ""
 
 msgctxt "net-if-type"
 msgid "Wireless (WAN)"
-msgstr ""
+msgstr "Tråðlaust (WAN)"
 
 msgctxt "net-if-type"
 msgid "(Unknown)"
-msgstr ""
+msgstr "(Óþekkt)"
 
 msgid "Network Interfaces"
-msgstr ""
+msgstr "Netværksgrænssnit"
 
 msgid "None Found"
-msgstr ""
+msgstr "Ekkert funnið"
 
 msgid "Network Adapter Properties"
-msgstr ""
+msgstr "Eigenskaper hjá netadapterinum"
 
 msgid "Interface Type"
-msgstr ""
+msgstr "Grænssnittstýpa"
 
 msgid "Hardware Address (MAC)"
-msgstr ""
+msgstr "Vélbúnaðaradresse (MAC)"
 
 msgid "MTU"
-msgstr ""
+msgstr "MTU"
 
 msgid "Transfer Details"
-msgstr ""
+msgstr "Yfirførsludetaljar"
 
 msgid "Bytes Received"
-msgstr ""
+msgstr "Bajtar mótteknir"
 
 msgid "Bytes Sent"
-msgstr ""
+msgstr "Bajtar sendir"
 
 msgid "dBm"
-msgstr ""
+msgstr "dBm"
 
 msgid "mW"
-msgstr ""
+msgstr "mW"
 
 msgid "Wireless Properties"
-msgstr ""
+msgstr "Eigenskaper hjá trådlause sambandi"
 
 msgid "Network Name (SSID)"
-msgstr ""
+msgstr "Netnavn (SSID)"
 
 msgid "Bit Rate"
-msgstr ""
+msgstr "Bitahastig"
 
 msgid "Transmission Power"
-msgstr ""
+msgstr "Sendimagt"
 
 msgid "Link Quality"
-msgstr ""
+msgstr "Tengslagæði"
 
 msgid "Signal / Noise"
-msgstr ""
+msgstr "Signal / Støy"
 
 msgid "Internet Protocol (IPv4)"
-msgstr ""
+msgstr "Internetprotokoll (IPv4)"
 
 msgid "(Not set)"
-msgstr ""
+msgstr "(Ikki stillt)"
 
 msgid "Broadcast Address"
-msgstr ""
+msgstr "Utsendingaradressa"
 
 msgid "Benchmark stopped"
-msgstr ""
+msgstr "Benchmark stansaður"
 
 msgid "Benchmark failed. Check that the required tools are installed."
 msgstr ""
+"Benchmark mistókst. Kontrollera at nauðsynlegu verkfærin eru sett upp."
 
 msgid "Running benchmark…"
-msgstr ""
+msgstr "Keyrir benchmark…"
 
 # Matched against installed GNOME translation catalogs.
 msgid "_Stop"
 msgstr "_Steðga"
 
 msgid "System information and benchmarks for UFlinux, based on HardInfo2."
-msgstr ""
+msgstr "Kerfisupplýsingar og benchmarks fyrir UFlinux, bygd á HardInfo2."
 
 msgid "_Generate Report"
-msgstr ""
+msgstr "_Búð til skýrslu"
 
 msgid "_Download Data…"
-msgstr ""
+msgstr "_Hlað niður gögnum…"
 
 msgid "_Copy to Clipboard"
-msgstr ""
+msgstr "_Afrita í klippiborðið"
 
 msgid "Search _Pages"
-msgstr ""
+msgstr "Leita í _síðum"
 
 msgid "_Refresh"
-msgstr ""
+msgstr "_Frisa"
 
 msgid "Show _Side Pane"
-msgstr ""
+msgstr "Sýna _hliðarpanel"
 
 # Matched against installed GNOME translation catalogs.
 msgid "_Search"
 msgstr "_Leita"
 
 msgid "Download Data on _Startup"
-msgstr ""
+msgstr "Hlaða niður gögnum við _ræsing"
 
 msgid "Project _Website"
-msgstr ""
+msgstr "Projekt _vefsíða"
 
 msgid "HardInfo2 User _Guide"
-msgstr ""
+msgstr "HardInfo2 notendu_leiðbeiningar (_G)"
 
 msgid "Open in _Store"
-msgstr ""
+msgstr "Opna í _butikinum"
 
 msgid "_Report bug"
-msgstr ""
+msgstr "_Tilkynna galla"
 
 msgid "_About System Information"
-msgstr ""
+msgstr "_Um kerfisupplýsingar"
 
 msgid "_Quit"
-msgstr ""
+msgstr "_Hætta"
 
 msgid "Overview"
-msgstr ""
+msgstr "Yfirlit"
 
 msgid "Toggle Sidebar"
-msgstr ""
+msgstr "Skifta um hliðarlist"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Main Menu"
 msgstr "Høvuðsvalmynd"
 
 msgid "Find in Table"
-msgstr ""
+msgstr "Finna í tabellu"
 
 msgid "Find in table"
-msgstr ""
+msgstr "Finna í tabellu"
 
 msgid "Search pages"
-msgstr ""
+msgstr "Leita í síðum"
 
 msgid "No matching pages"
-msgstr ""
+msgstr "Engin samsvarandi síður"
 
 msgid "Could not generate the report"
-msgstr ""
+msgstr "Kunni ekki at búa til skýrsluna"
 
 msgid "Could not save report"
-msgstr ""
+msgstr "Kunni ekki at vista skýrsluna"
 
 msgid "_Close"
-msgstr ""
+msgstr "_Lukka"
 
 msgid "Report saved"
-msgstr ""
+msgstr "Skýrsla vistuð"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Open"
 msgstr "Opna"
 
 msgid "Generating report…"
-msgstr ""
+msgstr "Er að búa til skýrslu…"
 
 msgid "Save Report"
-msgstr ""
+msgstr "Vista skýrslu"
 
 msgid "Generate Report"
-msgstr ""
+msgstr "Búðu til skýrslu"
 
 msgid "_Save…"
-msgstr ""
+msgstr "_Vista…"
 
 msgid "Plain Text"
-msgstr ""
+msgstr "Einfaldur texti"
 
 msgid "Shell Dump"
 msgstr ""
@@ -4803,42 +4915,44 @@ msgid "Format"
 msgstr "Snið"
 
 msgid "Sections"
-msgstr ""
+msgstr "Seksjonir"
 
 msgid ""
 "Reports may contain personal data. Only existing benchmark results are "
 "included."
 msgstr ""
+"Skýrslur kunna innihalda persónupplýsingar. Aðeins núverandi benchmark-"
+"resultat eru meðtalin."
 
 msgid "All"
-msgstr ""
+msgstr "Alt"
 
 msgid "No matches"
-msgstr ""
+msgstr "Einki avrik"
 
 msgid "Copied to clipboard"
-msgstr ""
+msgstr "Kopíerað til klippiborðs"
 
 msgid "Copy All Text"
-msgstr ""
+msgstr "Kopíera allan texta"
 
 msgid "Copy Selected Row"
-msgstr ""
+msgstr "Kopíera valda röð"
 
 msgid "Copy All Rows"
-msgstr ""
+msgstr "Kopíera allar röðir"
 
 msgid "URL"
-msgstr ""
+msgstr "URL"
 
 msgid "Support URL"
-msgstr ""
+msgstr "Stuðningur við URL"
 
 msgid "Wikipedia"
-msgstr ""
+msgstr "Wikipedia"
 
 msgid "Progress"
-msgstr ""
+msgstr "Framvinda"
 
 msgid "Extra1"
 msgstr ""
@@ -4851,50 +4965,53 @@ msgid "Unavailable"
 msgstr "Ikki tøkt"
 
 msgid "No information available"
-msgstr ""
+msgstr "Engar upplýsingar tiltækar"
 
 msgid "System Overview"
-msgstr ""
+msgstr "Yfirlit yfir kerfið"
 
 msgid "Hardware"
-msgstr ""
+msgstr "Vélbúnaður"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Software"
 msgstr "Ritbúnaður"
 
 msgid "Information unavailable"
-msgstr ""
+msgstr "Upplýsingar eru ekki tiltækar"
 
 msgid "Dismiss"
-msgstr ""
+msgstr "Loka"
 
 msgid "Run Benchmark"
-msgstr ""
+msgstr "Keyr benchmark"
 
 msgid "No data available"
-msgstr ""
+msgstr "Engin gögn eru tiltæk"
 
 msgid "No entries were found for this section. Refresh to check again."
 msgstr ""
+"Engin færslur fundust fyrir þennan hluta. Endurnýja til að athuga aftur."
 
 #, c-format
 msgid "Invalid download for %s"
-msgstr ""
+msgstr "Ógilt niðurhald fyrir %s"
 
 msgid "Data downloaded"
-msgstr ""
+msgstr "Gögn niðurhaldin"
 
 msgid "Cancel"
-msgstr ""
+msgstr "Avlýs"
 
 msgid "Download Data"
-msgstr ""
+msgstr "Niðurhal gögna"
 
 msgid "Download"
-msgstr ""
+msgstr "Niðurtøka"
 
 msgid ""
 "Download databases from HardInfo2. Hardware details and benchmark results "
 "stay on this computer."
 msgstr ""
+"Niðurhal gagnagrunna frá HardInfo2. Tæknilegar upplýsingar og benchmark-"
+"úrslit verða á þessum tölva."

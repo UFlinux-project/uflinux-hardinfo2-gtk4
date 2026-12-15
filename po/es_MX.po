@@ -473,7 +473,7 @@ msgid "UFlinux System Information"
 msgstr ""
 
 msgid "RAM"
-msgstr ""
+msgstr "RAM"
 
 msgid "This Machine"
 msgstr "Esta máquina"
@@ -482,7 +482,7 @@ msgid "Results"
 msgstr "Resultados"
 
 msgid "GPU"
-msgstr ""
+msgstr "GPU"
 
 msgid "Storage"
 msgstr "Almacenamiento"
@@ -491,7 +491,7 @@ msgid "CPU Config"
 msgstr "Características de la CPU"
 
 msgid "CPU"
-msgstr ""
+msgstr "CPU"
 
 msgid "Benchmarks"
 msgstr "Pruebas de rendimiento"
@@ -653,7 +653,7 @@ msgid "CPU N-Queens"
 msgstr "CPU N-Reinas"
 
 msgid "FPU FFT"
-msgstr ""
+msgstr "FPU FFT"
 
 msgid "FPU Raytracing (Single-thread)"
 msgstr "Trazado de rayos con la unidad de coma flotante (un solo hilo)"
@@ -808,7 +808,7 @@ msgid "Rakudo (Perl6)"
 msgstr "Rakudo (Perl 6)"
 
 msgid "PHP"
-msgstr ""
+msgstr "PHP"
 
 msgid "Ruby"
 msgstr "Rubí"
@@ -841,7 +841,7 @@ msgid "Java"
 msgstr ""
 
 msgid ".NET"
-msgstr ""
+msgstr ".NET"
 
 msgid "Vala"
 msgstr ""
@@ -868,10 +868,10 @@ msgid "ninja"
 msgstr ""
 
 msgid "GDB"
-msgstr ""
+msgstr "GDB"
 
 msgid "LLDB"
-msgstr ""
+msgstr "LLDB"
 
 msgid "strace"
 msgstr ""
@@ -1091,7 +1091,7 @@ msgid "Hardening Features"
 msgstr "Funciones de protección"
 
 msgid "ASLR"
-msgstr ""
+msgstr "ASLR"
 
 msgid "dmesg"
 msgstr ""
@@ -1749,7 +1749,7 @@ msgid "Distro and CPU Supported Profiles"
 msgstr "Distribuciones y perfiles de CPU compatibles"
 
 msgid "WSL2"
-msgstr ""
+msgstr "WSL2"
 
 msgid "Sensor"
 msgstr ""
@@ -2048,7 +2048,7 @@ msgid "Mode"
 msgstr "Modo"
 
 msgid "ARM"
-msgstr ""
+msgstr "ARM"
 
 msgid "Implementer"
 msgstr "Implementador"
@@ -2221,10 +2221,10 @@ msgid "Family"
 msgstr "Familia"
 
 msgid "SKU"
-msgstr ""
+msgstr "SKU"
 
 msgid "BIOS"
-msgstr ""
+msgstr "BIOS"
 
 msgid "Asset Tag"
 msgstr "Etiqueta de propiedad"
@@ -2483,16 +2483,16 @@ msgid "GT/s"
 msgstr "Gigatransferencias por segundo"
 
 msgid "NVIDIA"
-msgstr ""
+msgstr "NVIDIA"
 
 msgid "BIOS Version"
 msgstr "Versión del BIOS"
 
 msgid "UUID"
-msgstr ""
+msgstr "UUID"
 
 msgid "VRAM"
-msgstr ""
+msgstr "VRAM"
 
 msgid "Device Information"
 msgstr "Información del dispositivo"
@@ -2561,10 +2561,10 @@ msgid "BogoMIPS"
 msgstr ""
 
 msgid "MMU"
-msgstr ""
+msgstr "MMU"
 
 msgid "FPU"
-msgstr ""
+msgstr "FPU"
 
 msgid "Calibration"
 msgstr "Calibración"
@@ -2667,7 +2667,7 @@ msgid "Connection"
 msgstr "Conexión"
 
 msgid "DRM"
-msgstr ""
+msgstr "DRM"
 
 msgid "PA-RISC Processor"
 msgstr "Procesador PA-RISC"
@@ -2942,7 +2942,7 @@ msgid "XMP Timings"
 msgstr "Temporizaciones XMP"
 
 msgid "XMP"
-msgstr ""
+msgstr "XMP"
 
 msgid "Serial Presence Detect (SPD)"
 msgstr "Detección de presencia física (SPD)"
@@ -3210,20 +3210,20 @@ msgid "Connection bus=%s\n"
 msgstr "Bus de conexión=%s\n"
 
 msgid "WWN"
-msgstr ""
+msgstr "WWN"
 
 msgid "EUI "
-msgstr ""
+msgstr "EUI "
 
 msgid "WWN / EUI"
-msgstr ""
+msgstr "WWN / EUI"
 
 #, c-format
 msgid "$^$%s=[%s] %s\n"
 msgstr ""
 
 msgid "IEEE OUI"
-msgstr ""
+msgstr "IEEE OUI"
 
 msgid "Lifetime exceeded"
 msgstr "Se ha superado el límite de tiempo"
@@ -3496,7 +3496,7 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "SYSENTER/SYSEXIT"
-msgstr ""
+msgstr "SYSENTER/SYSEXIT"
 
 msgctxt "x86-flag"
 msgid "Memory Type Range Registers"
@@ -3554,7 +3554,7 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "SSE2"
-msgstr ""
+msgstr "SSE2"
 
 msgctxt "x86-flag"
 msgid "CPU self snoop"
@@ -3708,7 +3708,7 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "APERFMPERF"
-msgstr ""
+msgstr "APERFMPERF"
 
 msgctxt "x86-flag"
 msgid "Non lazy FPU restore"
@@ -3782,7 +3782,7 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "CMPXCHG16B"
-msgstr ""
+msgstr "CMPXCHG16B"
 
 msgctxt "x86-flag"
 msgid "Send Task Priority Messages"
@@ -3802,11 +3802,11 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "SSE-4.1"
-msgstr ""
+msgstr "SSE-4.1"
 
 msgctxt "x86-flag"
 msgid "SSE-4.2"
-msgstr ""
+msgstr "SSE-4.2"
 
 msgctxt "x86-flag"
 msgid "x2APIC"
@@ -3920,7 +3920,7 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "SSE-4A"
-msgstr ""
+msgstr "SSE-4A"
 
 msgctxt "x86-flag"
 msgid ""
@@ -4216,7 +4216,7 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "XSAVEC"
-msgstr ""
+msgstr "XSAVEC"
 
 msgctxt "x86-flag"
 msgid "XGETBV with ECX = 1"
@@ -4224,7 +4224,7 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "XSAVES/XRSTORS"
-msgstr ""
+msgstr "XSAVES/XRSTORS"
 
 msgctxt "x86-flag"
 msgid "LLC QoS"
@@ -4424,7 +4424,7 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "FPU FDIV"
-msgstr ""
+msgstr "FPU FDIV"
 
 msgctxt "x86-flag"
 msgid "Cyrix 6x86 coma"
@@ -4635,10 +4635,10 @@ msgid "MAC Address"
 msgstr "Dirección MAC"
 
 msgid "SAMBA"
-msgstr ""
+msgstr "SAMBA"
 
 msgid "NFS"
-msgstr ""
+msgstr "NFS"
 
 msgid "Name Servers"
 msgstr "Servidores de nombres"
@@ -4816,7 +4816,7 @@ msgid "Hardware Address (MAC)"
 msgstr "Dirección física (MAC)"
 
 msgid "MTU"
-msgstr ""
+msgstr "MTU"
 
 msgid "Transfer Details"
 msgstr "Detalles de la transferencia"

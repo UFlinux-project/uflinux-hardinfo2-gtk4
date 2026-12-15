@@ -508,13 +508,13 @@ msgstr ""
 "Franklin St, Fifth Floor, Boston, MA 02110-1301 USA）으로 문의하십시오"
 
 msgid "_Generate Report"
-msgstr ""
+msgstr "보고서 생성(_G)"
 
 msgid "_Synchronize"
 msgstr "동기화（_S）"
 
 msgid "_Copy to Clipboard"
-msgstr ""
+msgstr "클립보드에 복사(_C)"
 
 msgid "_Quit"
 msgstr "끝내기（_Q）"
@@ -523,10 +523,10 @@ msgid "_Refresh"
 msgstr "새로고침（_R）"
 
 msgid "Show _Side Pane"
-msgstr ""
+msgstr "사이드 패널 표시(_S)"
 
 msgid "_Search"
-msgstr ""
+msgstr "검색(_S)"
 
 msgid "Synchronize On _Startup"
 msgstr ""
@@ -562,7 +562,7 @@ msgid "Search"
 msgstr "검색"
 
 msgid "Main Menu"
-msgstr ""
+msgstr "주 메뉴"
 
 msgid "Save File"
 msgstr "파일을 저장"
@@ -617,7 +617,7 @@ msgid "Benchmark"
 msgstr "벤치마크"
 
 msgid "Dismiss"
-msgstr ""
+msgstr "닫기"
 
 #, c-format
 msgid "%s - System Information and Benchmark"
@@ -673,22 +673,22 @@ msgid "Updating..."
 msgstr "업데이트 중..."
 
 msgid "Progress"
-msgstr ""
+msgstr "진행 상황"
 
 msgid "Name"
 msgstr "이름"
 
 msgid "Extra1"
-msgstr ""
+msgstr "추가1"
 
 msgid "Extra2"
-msgstr ""
+msgstr "추가2"
 
 msgid "Value"
 msgstr "값"
 
 msgid "_Close"
-msgstr ""
+msgstr "닫기(_C)"
 
 msgid ""
 "<big><b>Synchronize with Central Database</b></big>\n"
@@ -763,7 +763,7 @@ msgid ""
 msgstr "마우스 움직임이나 키 입력을 삼가 주십시오."
 
 msgid "_Stop"
-msgstr ""
+msgstr "중지(_S)"
 
 msgid "Benchmarks"
 msgstr "벤치마크"
@@ -993,7 +993,7 @@ msgid "Results in FPS. Higher is better."
 msgstr "결과는 FPS 단위로 표시됩니다. 값이 높을수록 좋습니다."
 
 msgid "GPU Benchmarking..."
-msgstr ""
+msgstr "GPU 벤치마크 실행 중..."
 
 msgid "Summary"
 msgstr "요약"
@@ -5476,3 +5476,171 @@ msgstr "램"
 
 #~ msgid "Stop"
 #~ msgstr "멈춰"
+
+msgid "Cancel"
+msgstr "취소"
+
+msgid "Overview"
+msgstr "개요"
+
+msgid "Software"
+msgstr "소프트웨어"
+
+msgid "Deprecated. Benchmark uploads have been removed."
+msgstr "사용 중단됨. 벤치마크 업로드가 제거되었습니다."
+
+msgid ""
+"The --user-note option is ignored. Benchmark uploads have been removed."
+msgstr "--user-note 옵션은 무시됩니다. 벤치마크 업로드 기능이 제거되었습니다."
+
+msgid "UFlinux System Information"
+msgstr "UFlinux 시스템 정보"
+
+msgid "Benchmark comparisons"
+msgstr "벤치마크 비교"
+
+msgid "Benchmark stopped"
+msgstr "벤치마크가 중지되었습니다"
+
+msgid "Benchmark failed. Check that the required tools are installed."
+msgstr "벤치마크 실패. 필요한 도구가 설치되어 있는지 확인하십시오."
+
+msgid "Running benchmark…"
+msgstr "벤치마크 실행 중…"
+
+msgid "System information and benchmarks for UFlinux, based on HardInfo2."
+msgstr "HardInfo2를 기반으로 한 UFlinux 시스템 정보 및 벤치마크 도구입니다."
+
+msgid "_Download Data…"
+msgstr "데이터 _다운로드…"
+
+msgid "Search _Pages"
+msgstr "_페이지 검색"
+
+msgid "Download Data on _Startup"
+msgstr "_시작 시 데이터 다운로드"
+
+msgid "Project _Website"
+msgstr "프로젝트 _웹사이트"
+
+msgid "HardInfo2 User _Guide"
+msgstr "HardInfo2 사용자 안내서(_G)"
+
+msgid "Open in _Store"
+msgstr "_스토어에서 열기"
+
+msgid "_About System Information"
+msgstr "시스템 정보 _정보"
+
+msgid "Toggle Sidebar"
+msgstr "사이드바 전환"
+
+msgid "Find in Table"
+msgstr "표에서 찾기"
+
+msgid "Find in table"
+msgstr "표에서 찾기"
+
+msgid "Search pages"
+msgstr "페이지 검색"
+
+msgid "No matching pages"
+msgstr "일치하는 페이지 없음"
+
+msgid "Could not generate the report"
+msgstr "리포트를 생성할 수 없습니다"
+
+msgid "Could not save report"
+msgstr "리포트를 저장할 수 없습니다"
+
+msgid "Report saved"
+msgstr "리포트가 저장되었습니다"
+
+msgid "Open"
+msgstr "열기"
+
+msgid "Generating report…"
+msgstr "리포트 생성 중…"
+
+msgid "Save Report"
+msgstr "리포트 저장"
+
+msgid "_Save…"
+msgstr "_저장…"
+
+msgid "Plain Text"
+msgstr "평문"
+
+msgid "Shell Dump"
+msgstr "셸 덤프"
+
+msgid "Format"
+msgstr "형식"
+
+msgid "Sections"
+msgstr "섹션"
+
+msgid ""
+"Reports may contain personal data. Only existing benchmark results are "
+"included."
+msgstr "보고서에는 개인 데이터가 포함될 수 있습니다. 기존 벤치마크 결과만 포함됩니다."
+
+msgid "All"
+msgstr "전체"
+
+msgid "No matches"
+msgstr "일치 항목 없음"
+
+msgid "Copied to clipboard"
+msgstr "클립보드에 복사됨"
+
+msgid "Copy All Text"
+msgstr "모든 텍스트 복사"
+
+msgid "Copy Selected Row"
+msgstr "선택된 행 복사"
+
+msgid "Copy All Rows"
+msgstr "모든 행 복사"
+
+msgid "Unavailable"
+msgstr "사용할 수 없음"
+
+msgid "No information available"
+msgstr "사용 가능한 정보 없음"
+
+msgid "System Overview"
+msgstr "시스템 개요"
+
+msgid "Hardware"
+msgstr "하드웨어"
+
+msgid "Information unavailable"
+msgstr "정보를 사용할 수 없습니다"
+
+msgid "Run Benchmark"
+msgstr "벤치마크 실행"
+
+msgid "No data available"
+msgstr "사용 가능한 데이터 없음"
+
+msgid "No entries were found for this section. Refresh to check again."
+msgstr "이 섹션에 대한 항목을 찾을 수 없습니다. 다시 확인하려면 새로고침을 하십시오."
+
+#, c-format
+msgid "Invalid download for %s"
+msgstr "%s에 대한 잘못된 다운로드"
+
+msgid "Data downloaded"
+msgstr "데이터 다운로드됨"
+
+msgid "Download Data"
+msgstr "데이터 다운로드"
+
+msgid "Download"
+msgstr "다운로드"
+
+msgid ""
+"Download databases from HardInfo2. Hardware details and benchmark results "
+"stay on this computer."
+msgstr "HardInfo2에서 데이터베이스를 다운로드합니다. 하드웨어 세부 정보 및 벤치마크 결과는 이 컴퓨터에 유지됩니다."

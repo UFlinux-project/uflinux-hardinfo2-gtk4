@@ -12,304 +12,306 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=n % 10 == 1 && n % 100 != 11 ? 0 : n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14) ? 1 : 2;\n"
 
 msgid "Little Endian"
-msgstr ""
+msgstr "Mały Endian"
 
 msgid "Big Endian"
-msgstr ""
+msgstr "Vialiki Endian"
 
 msgid "Frequency Scaling"
-msgstr ""
+msgstr "Pierapadnaja škała"
 
 msgid "Minimum"
-msgstr ""
+msgstr "Minimum"
 
 msgid "kHz"
-msgstr ""
+msgstr "kHz"
 
 msgid "Maximum"
-msgstr ""
+msgstr "Maksimum"
 
 msgid "Current"
-msgstr ""
+msgstr "Biahučy"
 
 msgid "Transition Latency"
-msgstr ""
+msgstr "Łatencyja pierachodu"
 
 msgid "ns"
-msgstr ""
+msgstr "ns"
 
 msgid "Governor"
-msgstr ""
+msgstr "Haviernior"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Driver"
 msgstr "Drajvier"
 
 msgid "(Not Available)"
-msgstr ""
+msgstr "(Niedastupna)"
 
 msgid "Socket"
-msgstr ""
+msgstr "Sokiet"
 
 msgid "Core"
-msgstr ""
+msgstr "Jadro"
 
 msgid "Book"
-msgstr ""
+msgstr "Kniha"
 
 msgid "Drawer"
-msgstr ""
+msgstr "Dzviarka"
 
 msgid "Topology"
-msgstr ""
+msgstr "Topałohija"
 
 msgid "ID"
-msgstr ""
+msgstr "Identyfikatar"
 
 msgid "BIOS Information"
-msgstr ""
+msgstr "BIOS Infarmacyja"
 
 # Matched against installed GNOME translation catalogs.
 msgid "System"
 msgstr "Sistema"
 
 msgid "Base Board"
-msgstr ""
+msgstr "Bazavaja płata"
 
 msgid "Chassis"
-msgstr ""
+msgstr "Šasica"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Processor"
 msgstr "Pracesar"
 
 msgid "Memory Controller"
-msgstr ""
+msgstr "Kantroler pamiaci"
 
 msgid "Memory Module"
-msgstr ""
+msgstr "Modul pamiaci"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Cache"
 msgstr "Keš"
 
 msgid "Port Connector"
-msgstr ""
+msgstr "Port-złučalnik"
 
 msgid "System Slots"
-msgstr ""
+msgstr "Sistemnyja słoty"
 
 msgid "On Board Devices"
-msgstr ""
+msgstr "Blikaty na płatie"
 
 msgid "OEM Strings"
-msgstr ""
+msgstr "Тэксты OEM"
 
 msgid "System Configuration Options"
-msgstr ""
+msgstr "Varyjanty kanfihuracyi sistemy"
 
 msgid "BIOS Language"
-msgstr ""
+msgstr "BIOS Mova"
 
 msgid "Group Associations"
-msgstr ""
+msgstr "Hrupavyja asacyjacyi"
 
 msgid "System Event Log"
-msgstr ""
+msgstr "Žurnał sistemnych padziej"
 
 msgid "Physical Memory Array"
-msgstr ""
+msgstr "Fizičnaja masavaja karta pamiaci"
 
 msgid "Memory Device"
-msgstr ""
+msgstr "Pryłada pamiaci"
 
 msgid "32-bit Memory Error"
-msgstr ""
+msgstr "Pamiatka 32-bitnaha pamiatkovaha pamyłki"
 
 msgid "Memory Array Mapped Address"
-msgstr ""
+msgstr "Adras masavaj karty pamiaci"
 
 msgid "Memory Device Mapped Address"
-msgstr ""
+msgstr "Adras pryłady pamiaci"
 
 msgid "Built-in Pointing Device"
-msgstr ""
+msgstr "Ustalavanaja pryłada nakiravannia"
 
 msgid "Portable Battery"
-msgstr ""
+msgstr "Pieranosnaja batareja"
 
 msgid "System Reset"
-msgstr ""
+msgstr "Sistemnaje adklučennie"
 
 msgid "Hardware Security"
-msgstr ""
+msgstr "Biaspieka aparatnaha zabiespiačennia"
 
 msgid "System Power Controls"
-msgstr ""
+msgstr "Kantrol siłkavannia sistemy"
 
 msgid "Voltage Probe"
-msgstr ""
+msgstr "Vyprabavalnik napružannia"
 
 msgid "Cooling Device"
-msgstr ""
+msgstr "Abstalavannie achaładžennia"
 
 msgid "Temperature Probe"
-msgstr ""
+msgstr "Vyprabavalnik tempieratury"
 
 msgid "Electrical Current Probe"
-msgstr ""
+msgstr "Vyprabavalnik elektryčnaha toku"
 
 msgid "Out-of-band Remote Access"
-msgstr ""
+msgstr "Dystancyjny dostup pa zonie vychadu"
 
 msgid "Boot Integrity Services"
-msgstr ""
+msgstr "Słužby intehrytesci zapusku"
 
 msgid "System Boot"
-msgstr ""
+msgstr "Zapusk sistemy"
 
 msgid "64-bit Memory Error"
-msgstr ""
+msgstr "Pamiatkavaja pamiać 64-bitnaha typu"
 
 msgid "Management Device"
-msgstr ""
+msgstr "Abstalavannie kiravannia"
 
 msgid "Management Device Component"
-msgstr ""
+msgstr "Kompanient abstalavannia kiravannia"
 
 msgid "Management Device Threshold Data"
-msgstr ""
+msgstr "Danyja paroha abstalavannia kiravannia"
 
 msgid "Memory Channel"
-msgstr ""
+msgstr "Kanał pamiaci"
 
 msgid "IPMI Device"
-msgstr ""
+msgstr "Прылада IPMI"
 
 msgid "Power Supply"
-msgstr ""
+msgstr "Siłkavannia"
 
 msgid "Additional Information"
-msgstr ""
+msgstr "Dadatkovaja infarmacyja"
 
 msgid "Onboard Device"
-msgstr ""
+msgstr "Ubudavanaja pryłada"
 
 msgid "Invalid chassis type (0)"
-msgstr ""
+msgstr "Nievyznačany typ šasi (0)"
 
 msgid "Unknown chassis type"
-msgstr ""
+msgstr "Nievyznačany typ šasi"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Desktop"
 msgstr "Stoł"
 
 msgid "Low-profile Desktop"
-msgstr ""
+msgstr "Płoski nastolny pracesar"
 
 msgid "Pizza Box"
-msgstr ""
+msgstr "Kiejs dla picy"
 
 msgid "Mini Tower"
-msgstr ""
+msgstr "Mini-bašnia"
 
 msgid "Tower"
-msgstr ""
+msgstr "Bašnia"
 
 msgid "Portable"
-msgstr ""
+msgstr "Pieranosny"
 
 msgid "Laptop"
-msgstr ""
+msgstr "Noŭtbuk"
 
 msgid "Notebook"
-msgstr ""
+msgstr "Dyskietka"
 
 msgid "Handheld"
-msgstr ""
+msgstr "Pieranosny"
 
 msgid "Docking Station"
-msgstr ""
+msgstr "Dokinh-stancyja"
 
 msgid "All-in-one"
-msgstr ""
+msgstr "Usie ŭ adnym"
 
 msgid "Subnotebook"
-msgstr ""
+msgstr "Subdyskietka"
 
 msgid "Space-saving"
-msgstr ""
+msgstr "Ekanomnaje vykarystannie prastory"
 
 msgid "Lunch Box"
-msgstr ""
+msgstr "Kantejnier dla abiedu"
 
 msgid "Main Server Chassis"
-msgstr ""
+msgstr "Hałoŭny šasi sierviera"
 
 msgid "Expansion Chassis"
-msgstr ""
+msgstr "Ekspaniavalnaje šasi"
 
 msgid "Sub Chassis"
-msgstr ""
+msgstr "Subšasi"
 
 msgid "Bus Expansion Chassis"
-msgstr ""
+msgstr "Ekspaniavalnaje šasi šyny"
 
 msgid "Peripheral Chassis"
-msgstr ""
+msgstr "Pieramykalnaja šasica"
 
 msgid "RAID Chassis"
-msgstr ""
+msgstr "Шасі RAID"
 
 msgid "Rack Mount Chassis"
-msgstr ""
+msgstr "Šasica dla mantažu ŭ rak"
 
 msgid "Sealed-case PC"
-msgstr ""
+msgstr "PK z hiermietyčnaj kiejsam"
 
 msgid "Multi-system"
-msgstr ""
+msgstr "Multysistema"
 
 msgid "CompactPCI"
-msgstr ""
+msgstr "CompactPCI"
 
 msgid "AdvancedTCA"
-msgstr ""
+msgstr "AdvancedTCA"
 
 msgid "Blade"
-msgstr ""
+msgstr "Blejd"
 
 msgid "Blade Enclosing"
-msgstr ""
+msgstr "Abarona blejda"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Tablet"
 msgstr "Płanšet"
 
 msgid "Convertible"
-msgstr ""
+msgstr "Pieraŭtvaralny"
 
 msgid "Detachable"
-msgstr ""
+msgstr "Detachularny"
 
 msgid "IoT Gateway"
-msgstr ""
+msgstr "IoT-шлюз"
 
 msgid "Embedded PC"
-msgstr ""
+msgstr "Ubudavany PK"
 
 msgid "Mini PC"
-msgstr ""
+msgstr "MiniPK"
 
 msgid "Stick PC"
-msgstr ""
+msgstr "PK na asnovie płanšeta"
 
 #, c-format
 msgid ""
 "Copyright (C) 2003-2023 L. A. F. Pereira. 2024-%d Hardinfo2 Project.\n"
 "\n"
 msgstr ""
+"Аўтарскае права (C) 2003–2023 L. A. F. Pereira. 2024–%d Праект Hardinfo2.\n"
+"\n"
 
 #, c-format
 msgid ""
@@ -324,13 +326,23 @@ msgid ""
 "  Locale         :  %s\n"
 "  Compiled for   :  %s\n"
 msgstr ""
+"Выбары на момант компіляцыі:\n"
+" Версія выпуску:  %s (%s)\n"
+" Версія LibSoup:  %s\n"
+" Версія OpenGL :  %s\n"
+" Версія Vulkan :  %s\n"
+" Версія GTK    :  %s\n"
+" Даны           :  %s\n"
+" Бібліятэка        :  %s\n"
+" Лакальнасць         :  %s\n"
+" Компіляваны для   :  %s\n"
 
 #, c-format
 msgid "Unknown benchmark ``%s''\n"
-msgstr ""
+msgstr "Nieviadomy bienčmark ``%s''\n"
 
 msgid "Don't know what to do. Exiting."
-msgstr ""
+msgstr "Nie viedaju, što rabić. Vychad."
 
 # Matched against installed GNOME translation catalogs.
 msgid "(None)"
@@ -339,291 +351,301 @@ msgstr "(niama)"
 #, c-format
 msgid "%d day"
 msgid_plural "%d days"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "(kolkasć 1, 21, 31, 41, 51, 61, 71, 81) %d dzień"
+msgstr[1] "(kolkasć 2, 3, 4, 22, 23, 24, 32, 33) %d dzień"
+msgstr[2] "(kolkasć 0, 5, 6, 7, 8, 9, 10, 11) %d dzień"
 
 #, c-format
 msgid "%d hour"
 msgid_plural "%d hours"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%d hadzin"
+msgstr[1] "%d hadzin"
+msgstr[2] "%d hadzin"
 
 #, c-format
 msgid "%d minute"
 msgid_plural "%d minutes"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "(kolkasć 1, 21, 31, 41, 51, 61, 71, 81) %d chviliny"
+msgstr[1] "(kolkasć 2, 3, 4, 22, 23, 24, 32, 33) %d chviliny"
+msgstr[2] "(kolkasć 0, 5, 6, 7, 8, 9, 10, 11) %d chviliny"
 
 #, c-format
 msgid "%d second"
 msgid_plural "%d seconds"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "(kolkasć 1, 21, 31, 41, 51, 61, 71, 81) %d siekundy"
+msgstr[1] "(kolkasć 2, 3, 4, 22, 23, 24, 32, 33) %d siekundy"
+msgstr[2] "(kolkasć 0, 5, 6, 7, 8, 9, 10, 11) %d siekundy"
 
 #, c-format
 msgid "%.1f B"
-msgstr ""
+msgstr "%.1f B"
 
 #, c-format
 msgid "%.1f KiB"
-msgstr ""
+msgstr "%.1f KiB"
 
 #, c-format
 msgid "%.1f MiB"
-msgstr ""
+msgstr "%.1f MiB"
 
 #, c-format
 msgid "%.1f GiB"
-msgstr ""
+msgstr "%.1f GiB"
 
 #, c-format
 msgid "%.1f TiB"
-msgstr ""
+msgstr "%.1f TiB"
 
 #, c-format
 msgid "%.1f PiB"
-msgstr ""
+msgstr "%.1f PiB"
 
 msgid "do not print status messages to standard output"
-msgstr ""
+msgstr "nie vydavać paviedamlenni stanu ŭ standartny vyvad"
 
 msgid "creates a report and prints to standard output"
-msgstr ""
+msgstr "stvaraje spravazdaču i vydaje ŭ standartny vyvad"
 
 msgid "chooses a report format ([text], html)"
-msgstr ""
+msgstr "выбірае фармат справаздачы ([text], html)"
 
 msgid "search for a topic in CLI report (-t getlist shows available)"
-msgstr ""
+msgstr "шукае тэму ў справаздачы CLI (-t getlist паказвае даступныя)"
 
 msgid "search for a topic in Cached CLI report (-t getlist shows available)"
 msgstr ""
+"шукае тэму ў спампаванай справаздачы CLI (-t getlist паказвае даступныя)"
 
 msgid "run single benchmark eg. -b 'FPU FFT' (Default all Benchmarks runs)"
 msgstr ""
+"запускае адзіны бенчмарк, напр. -b 'FPU FFT' (Па змаўчанні запускаюцца ўсе "
+"бенчмаркі)"
 
 msgid "Deprecated. Benchmark uploads have been removed."
-msgstr ""
+msgstr "Užyvannie zabaroniena. Apłatka bienčmarkaŭ była vydalena."
 
 msgid "benchmark result format ([short], conf, shell)"
-msgstr ""
+msgstr "фармат выніку бенчмарка ([short], conf, shell)"
 
 msgid ""
 "maximum number of benchmark results to include (-1 for no limit, default is "
 "250)"
 msgstr ""
+"maksimalnaja kolkasć vynikaŭ bienčmarkaŭ dla ŭklučennia (-1 — biez "
+"abmiežavanniaŭ; pa zmaŭčanni — 250)"
 
 msgid "shows program version and quit"
-msgstr ""
+msgstr "pakazvaje viersiju prahramy i vychad"
 
 msgid "do not run benchmarks"
-msgstr ""
+msgstr "nie zapuskać bienčmarki"
 
 msgid "show all details"
-msgstr ""
+msgstr "pakazać usie detali"
 
 msgid "- System Information and Benchmark"
-msgstr ""
+msgstr "- Sistemnaja infarmacyja i bienčmark"
 
 #, c-format
 msgid ""
 "Unrecognized arguments.\n"
 "Try ``%s --help'' for more information.\n"
 msgstr ""
+"Nieŭcharaktaryzavanyja arhumienty.\n"
+"Sprobać ``%s --help'' dla atrymannia dadatkovaj infarmacyi.\n"
 
-msgid "The --user-note option is ignored. Benchmark uploads have been removed."
-msgstr ""
+msgid ""
+"The --user-note option is ignored. Benchmark uploads have been removed."
+msgstr "Varyjant --user-note ihnarujecca. Zapisy bienčmarki vydaleny."
 
 #, c-format
 msgid "Scanning: %s..."
-msgstr ""
+msgstr "Skanavannie: %s..."
 
 msgid "Done."
-msgstr ""
+msgstr "Zavieršana."
 
 msgid "Update vendor list"
-msgstr ""
+msgstr "Abnaŭlennie spisu pradaŭcoŭ"
 
 msgid "Unknown"
-msgstr ""
+msgstr "Nieviadoma"
 
 msgid "(Unknown)"
-msgstr ""
+msgstr "(Nie viadoma)"
 
 msgid "UFlinux System Information"
-msgstr ""
+msgstr "UFlinux Infarmacyja ab sistemie"
 
 msgid "RAM"
-msgstr ""
+msgstr "RAM"
 
 msgid "This Machine"
-msgstr ""
+msgstr "Hetaja mašyna"
 
 msgid "Results"
-msgstr ""
+msgstr "Vyniki"
 
 msgid "GPU"
-msgstr ""
+msgstr "GPU"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Storage"
 msgstr "Schovišča"
 
 msgid "CPU Config"
-msgstr ""
+msgstr "Канфігурацыя CPU"
 
 msgid "CPU"
-msgstr ""
+msgstr "CPU"
 
 msgid "Benchmarks"
-msgstr ""
+msgstr "Bienčmarki"
 
 msgid "Perform tasks and compare with other systems"
-msgstr ""
+msgstr "Vykonvać zadačy i paraŭnoŭvać z inšymi sistemami"
 
 msgid "Benchmark comparisons"
-msgstr ""
+msgstr "Paraŭnanni bienčmarki"
 
 msgid "MHz"
-msgstr ""
+msgstr "MHz"
 
 #, c-format
 msgid "%d physical processor"
 msgid_plural "%d physical processors"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "(kolkasć 1, 21, 31, 41, 51, 61, 71, 81) %d fizičnyja pracesary"
+msgstr[1] "(kolkasć 2, 3, 4, 22, 23, 24, 32, 33) %d fizičnyja pracesary"
+msgstr[2] "(kolkasć 0, 5, 6, 7, 8, 9, 10, 11) %d fizičnyja pracesary"
 
 #, c-format
 msgid "%d core"
 msgid_plural "%d cores"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "(kolkasć 1, 21, 31, 41, 51, 61, 71, 81) %d jadraŭ"
+msgstr[1] "(kolkasć 2, 3, 4, 22, 23, 24, 32, 33) %d jadraŭ"
+msgstr[2] "(kolkasć 0, 5, 6, 7, 8, 9, 10, 11) %d jadraŭ"
 
 #, c-format
 msgid "%d thread"
 msgid_plural "%d threads"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "(kolkasć 1, 21, 31, 41, 51, 61, 71, 81) %d pracesy"
+msgstr[1] "(kolkasć 2, 3, 4, 22, 23, 24, 32, 33) %d pracesy"
+msgstr[2] "(kolkasć 0, 5, 6, 7, 8, 9, 10, 11) %d pracesy"
 
 #, c-format
 msgid "%d NUMA node"
 msgid_plural "%d NUMA nodes"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "(колькасць 1, 21, 31, 41, 51, 61, 71, 81) %d NUMA узелі"
+msgstr[1] "(колькасць 2, 3, 4, 22, 23, 24, 32, 33) %d NUMA узелі"
+msgstr[2] "(колькасць 0, 5, 6, 7, 8, 9, 10, 11) %d NUMA узелі"
 
 #, c-format
 msgid "%s; %s across %s; %s"
-msgstr ""
+msgstr "%s; %s praz %s; %s"
 
 #, c-format
 msgid "%s; %s; %s"
-msgstr ""
+msgstr "%s; %s; %s"
 
 msgid "MiB"
-msgstr ""
+msgstr "MiB"
 
 msgid "kiB"
-msgstr ""
+msgstr "kiB"
 
 #, c-format
 msgid "%d-bit"
-msgstr ""
+msgstr "%d-bit"
 
 msgid "Benchmark Result"
-msgstr ""
+msgstr "Vynik bienčmarku"
 
 msgid "Threads"
-msgstr ""
+msgstr "Viarški"
 
 msgid "Elapsed Time"
-msgstr ""
+msgstr "Prahavy čas"
 
 # Matched against installed GNOME translation catalogs.
 msgid "seconds"
 msgstr "siekund"
 
 msgid "Revision"
-msgstr ""
+msgstr "Revizija"
 
 msgid "Extra Information"
-msgstr ""
+msgstr "Dadatkovaja infarmacyja"
 
 msgid "Note"
-msgstr ""
+msgstr "Zaŭvaha"
 
 msgid ""
 "This result is from an old version of HardInfo. Results might not be "
 "comparable to current version. Some details are missing."
 msgstr ""
+"Гэты вынік з старай версіі HardInfo. Вынікі могуць не быць параўнальнымі з "
+"бягучай версіяй. Некае дэталі адсутнічаюць."
 
 msgid "Machine"
-msgstr ""
+msgstr "Mašyna"
 
 msgid "Board"
-msgstr ""
+msgstr "Doška"
 
 msgid "Machine Type"
-msgstr ""
+msgstr "Typ mašyny"
 
 msgid "CPU Name"
-msgstr ""
+msgstr "Nazva CP"
 
 msgid "CPU Description"
-msgstr ""
+msgstr "Apisannie CPU"
 
 msgid "Threads Available"
-msgstr ""
+msgstr "Dastupnyja vobłasci"
 
 msgid "OpenGL Renderer"
-msgstr ""
+msgstr "Рэндэр OpenGL"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Memory"
 msgstr "Pamiać"
 
 msgid "Pointer Size"
-msgstr ""
+msgstr "Pamier ukazalnika"
 
 msgid "Benchmark"
-msgstr ""
+msgstr "Testavannie"
 
 msgid "Result"
-msgstr ""
+msgstr "Vynik"
 
 msgid "Linux Kernel"
-msgstr ""
+msgstr "Ядро Linux"
 
 msgid "Linux OS"
-msgstr ""
+msgstr "Сістэма Linux"
 
 msgid "Physical Memory"
-msgstr ""
+msgstr "Fizičnaja pamiać"
 
 msgid "Handles"
-msgstr ""
+msgstr "Chendły"
 
 msgid "mid"
-msgstr ""
+msgstr "siaredzina"
 
 msgid "cfg_val"
-msgstr ""
+msgstr "cfg_val"
 
 msgid "CPU Blowfish (Single-thread)"
-msgstr ""
+msgstr "CPU Blowfish (адна вобласць)"
 
 msgid "CPU Blowfish (Multi-thread)"
-msgstr ""
+msgstr "CPU Blowfish (Многабітныя вобласці)"
 
 msgid "CPU Blowfish (Multi-core)"
-msgstr ""
+msgstr "CPU Blowfish (Многакірусны)"
 
 msgid "CPU Zlib"
 msgstr ""
@@ -638,78 +660,80 @@ msgid "CPU N-Queens"
 msgstr ""
 
 msgid "FPU FFT"
-msgstr ""
+msgstr "FPU FFT"
 
 msgid "FPU Raytracing (Single-thread)"
-msgstr ""
+msgstr "FPU Raytracing (Аднабітная вобласць)"
 
 msgid "Internal Network Speed"
-msgstr ""
+msgstr "Internet-chutkasć"
 
 msgid "SysBench CPU (Single-thread)"
-msgstr ""
+msgstr "SysBench CPU (Аднабітная вобласць)"
 
 msgid "SysBench CPU (Multi-thread)"
-msgstr ""
+msgstr "SysBench CPU (Многабітныя вобласці)"
 
 msgid "SysBench CPU (Four threads)"
-msgstr ""
+msgstr "SysBench CPU (Чатыры вобласці)"
 
 msgid "SysBench Memory (Single-thread)"
-msgstr ""
+msgstr "SysBench памяць (Аднабітная вобласць)"
 
 msgid "SysBench Memory (Two threads)"
-msgstr ""
+msgstr "SysBench памяць (два працэсы)"
 
 msgid "SysBench Memory (Quad threads)"
-msgstr ""
+msgstr "SysBench памяць (квадратныя працэсы)"
 
 msgid "SysBench Memory (Multi-thread)"
-msgstr ""
+msgstr "SysBench памяць (мультыпрацэсавы)"
 
 msgid "GPU Drawing"
-msgstr ""
+msgstr "Размалёўванне GPU"
 
 msgid "GPU OpenGL Drawing"
-msgstr ""
+msgstr "Размалёўванне GPU OpenGL"
 
 msgid "GPU OpenGL Drawing2"
-msgstr ""
+msgstr "Размалёўванне GPU OpenGL2"
 
 msgid "GPU Vulkan Drawing"
-msgstr ""
+msgstr "Размалёўванне GPU Vulkan"
 
 msgid "Storage R/W Speed"
-msgstr ""
+msgstr "Chutkasć zapaŭniennia/vydalennia z chranałaha"
 
 msgid "Cache/Memory"
-msgstr ""
+msgstr "Keš/pamiać"
 
 msgid "Results in events/second. Higher is better."
-msgstr ""
+msgstr "Вынікі ў падзей/sekунду. Што вышэй — тое лепш."
 
 msgid "Results in MiB/second. Higher is better."
-msgstr ""
+msgstr "Вынікі ў MiB/sekунду. Што вышэй — тое лепш."
 
 msgid "Results in Gbits/s. Higher is better."
-msgstr ""
+msgstr "Вынікі ў Gbits/s. Што вышэй — тое лепш."
 
 msgid "Results in HIMarks. Higher is better."
-msgstr ""
+msgstr "Вынікі ў HIMarks. Што вышэй — тое лепш."
 
 msgid ""
 "Results in HIMarks. Higher is better.\n"
 "Many Desktop Environments only uses software."
 msgstr ""
+"Вынікі ў HIMarks. Што вышэй — тое лепш.\n"
+"Многія настольныя асяроддзі выкарыстоўваюць толькі праграмнае забеспячэнне."
 
 msgid "Results in MB/s. Higher is better."
-msgstr ""
+msgstr "Vyniki ŭ MB/s. Čym vyšej — tym lepš."
 
 msgid "Results in FPS. Higher is better."
-msgstr ""
+msgstr "Вынікі ў FPS. Чым вышэй — тым лепш."
 
 msgid "GPU Benchmarking..."
-msgstr ""
+msgstr "Бенчмаркінг GPU..."
 
 # Matched against installed GNOME translation catalogs.
 msgid "Summary"
@@ -724,163 +748,163 @@ msgid "Security"
 msgstr "Biaspieka"
 
 msgid "Kernel Modules"
-msgstr ""
+msgstr "Moduli jadra"
 
 msgid "Boots"
-msgstr ""
+msgstr "Zapuski"
 
 msgid "Languages"
-msgstr ""
+msgstr "Movy"
 
 msgid "Memory Usage"
-msgstr ""
+msgstr "Vykarystannie pamiaci"
 
 msgid "Filesystems"
-msgstr ""
+msgstr "Fajłavyja sistemy"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Display"
 msgstr "Pakazvaj"
 
 msgid "Environment Variables"
-msgstr ""
+msgstr "Zmiennyja asiaroddzia"
 
 msgid "Development"
-msgstr ""
+msgstr "Raspracoŭka"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Users"
 msgstr "Karystalniki"
 
 msgid "Groups"
-msgstr ""
+msgstr "Hrupy"
 
 #, c-format
 msgid "%dMB (%dMB used, %dMB compressed)"
-msgstr ""
+msgstr "%dMB (%dMB vykarystany, %dMB spluščany)"
 
 #, c-format
 msgid "%dMB (%dMB used)"
-msgstr ""
+msgstr "%dMB (%dMB vykarystany)"
 
 msgid "Uptime"
-msgstr ""
+msgstr "Adnaŭlennie"
 
 msgid "Date/Time"
-msgstr ""
+msgstr "Data/Čas"
 
 msgid "Load Average"
-msgstr ""
+msgstr "Siaredniaje nahruzka"
 
 msgid "Scripting Languages"
-msgstr ""
+msgstr "Movy skryptavannia"
 
 msgid "Gambas3 (gbr3)"
-msgstr ""
+msgstr "Gambas3 (gbr3)"
 
 msgid "Python (default)"
-msgstr ""
+msgstr "Python (за задачай)"
 
 msgid "Python2"
-msgstr ""
+msgstr "Python2"
 
 msgid "Python3"
-msgstr ""
+msgstr "Python3"
 
 msgid "Perl"
-msgstr ""
+msgstr "Perl"
 
 msgid "Rakudo (Perl6)"
-msgstr ""
+msgstr "Rakudo (Perl6)"
 
 msgid "PHP"
-msgstr ""
+msgstr "PHP"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Ruby"
 msgstr "Rubin"
 
 msgid "Bash"
-msgstr ""
+msgstr "Bash"
 
 msgid "JavaScript (Node.js)"
-msgstr ""
+msgstr "JavaScript (Node.js)"
 
 msgid "awk"
-msgstr ""
+msgstr "awk"
 
 msgid "Compilers"
-msgstr ""
+msgstr "Kampiłatary"
 
 msgid "C (GCC)"
-msgstr ""
+msgstr "C (GCC)"
 
 msgid "C (Clang)"
-msgstr ""
+msgstr "C (Clang)"
 
 msgid "D (dmd)"
-msgstr ""
+msgstr "D (dmd)"
 
 msgid "Gambas3 (gbc3)"
-msgstr ""
+msgstr "Gambas3 (gbc3)"
 
 msgid "Java"
-msgstr ""
+msgstr "Java"
 
 msgid ".NET"
-msgstr ""
+msgstr ".NET"
 
 msgid "Vala"
-msgstr ""
+msgstr "Vala"
 
 msgid "Haskell (GHC)"
-msgstr ""
+msgstr "Haskell (GHC)"
 
 msgid "FreePascal"
-msgstr ""
+msgstr "FreePascal"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Go"
 msgstr "Pačni"
 
 msgid "Rust"
-msgstr ""
+msgstr "Rust"
 
 msgid "Tools"
-msgstr ""
+msgstr "Instrumienty"
 
 msgid "make"
-msgstr ""
+msgstr "make"
 
 msgid "ninja"
-msgstr ""
+msgstr "ninja"
 
 msgid "GDB"
-msgstr ""
+msgstr "GDB"
 
 msgid "LLDB"
-msgstr ""
+msgstr "LLDB"
 
 msgid "strace"
-msgstr ""
+msgstr "strace"
 
 msgid "valgrind"
-msgstr ""
+msgstr "valgrind"
 
 msgid "QMake"
-msgstr ""
+msgstr "QMake"
 
 msgid "CMake"
-msgstr ""
+msgstr "CMake"
 
 msgid "Gambas3 IDE"
-msgstr ""
+msgstr "Gambas3 IDE"
 
 msgid "Radare2"
-msgstr ""
+msgstr "Radare2"
 
 msgid "ltrace"
-msgstr ""
+msgstr "ltrace"
 
 msgid "Powershell"
 msgstr ""
@@ -890,47 +914,47 @@ msgid "Not found"
 msgstr "Nie znojdziena"
 
 msgid "Program"
-msgstr ""
+msgstr "Prahrama"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Version"
 msgstr "Viersija"
 
 msgid "Field"
-msgstr ""
+msgstr "Pole"
 
 msgid "Description"
-msgstr ""
+msgstr "Apisannie"
 
 msgid "Value"
-msgstr ""
+msgstr "Značennie"
 
 msgid "Virtual (Xen)"
-msgstr ""
+msgstr "Віртуальнае (Xen)"
 
 msgid "Virtual (VirtualBox)"
-msgstr ""
+msgstr "Віртуальнае (VirtualBox)"
 
 msgid "Virtual (VMware)"
-msgstr ""
+msgstr "Віртуальнае (VMware)"
 
 msgid "Virtual (QEMU)"
-msgstr ""
+msgstr "Віртуальны (QEMU)"
 
 msgid "Virtual (WSL2)"
-msgstr ""
+msgstr "Віртуальны (WSL2)"
 
 msgid "Single-board computer"
-msgstr ""
+msgstr "Kompjutar na asnovie odnaj płaty"
 
 msgid "Unknown physical machine type"
-msgstr ""
+msgstr "Nieviadomy typ fizičnaj mašyny"
 
 msgid "Computer"
-msgstr ""
+msgstr "Kampjutar"
 
 msgid "User Name"
-msgstr ""
+msgstr "Imia karystalnika"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Resolution"
@@ -938,80 +962,80 @@ msgstr "Razroźnieńnie"
 
 #, c-format
 msgid "%dx%d pixels"
-msgstr ""
+msgstr "%d×%d piksielaŭ"
 
 msgid "Display Adapter"
-msgstr ""
+msgstr "Adaptar dyspleja"
 
 msgid "Session Display Server"
-msgstr ""
+msgstr "Siervier dyspleju sieansu"
 
 msgid "Audio Devices"
-msgstr ""
+msgstr "Aŭdyjavydavalniki"
 
 msgid "Input Devices"
-msgstr ""
+msgstr "Pryłady ŭvodu"
 
 msgid "Kernel"
-msgstr ""
+msgstr "Jadro"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Command Line"
 msgstr "Zahadny radok"
 
 msgid "C Library"
-msgstr ""
+msgstr "Бібліятэка C"
 
 msgid "Distribution"
-msgstr ""
+msgstr "Dystrybutcyja"
 
 msgid "Current Session"
-msgstr ""
+msgstr "Biahučaja siesija"
 
 msgid "Computer Name"
-msgstr ""
+msgstr "Nazva kampjutara"
 
 msgid "Language"
-msgstr ""
+msgstr "Mova"
 
 msgid "Home Directory"
-msgstr ""
+msgstr "Dadatkovy katałoh"
 
 msgid "Desktop Environment"
-msgstr ""
+msgstr "Asiaroddzie pracoŭnaha stała"
 
 msgid "Misc"
-msgstr ""
+msgstr "Raznastajnaje"
 
 msgid "Memory Compression (ZRam)"
-msgstr ""
+msgstr "Сцісканне памяці (ZRam)"
 
 msgid "Compression"
-msgstr ""
+msgstr "Sciskannie"
 
 msgid "N/A"
-msgstr ""
+msgstr "Ničoha"
 
 msgid "Compression Ratio"
-msgstr ""
+msgstr "Spadzieł sciskannia"
 
 msgid "Disk Size"
-msgstr ""
+msgstr "Pamier dyska"
 
 msgid "Data Size"
-msgstr ""
+msgstr "Pamier danych"
 
 msgid "Compressed Size"
-msgstr ""
+msgstr "Pamier pasla sciskannia"
 
 msgid "Total Size"
-msgstr ""
+msgstr "Ahulny pamier"
 
 msgid "Memory Compression (ZSwap)"
-msgstr ""
+msgstr "Сцісканне памяці (ZSwap)"
 
 msgid "Shrinker Enabled"
-msgstr ""
+msgstr "Shrinker уключаны"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Yes"
@@ -1022,91 +1046,91 @@ msgid "No"
 msgstr "Nie"
 
 msgid "Maximum Pool Percent"
-msgstr ""
+msgstr "Maksimalny pracent puła"
 
 msgid "Accept Threshold Percent"
-msgstr ""
+msgstr "Pracent poroha pryniaccia"
 
 msgid "Memory Compression (ZSwap/ZRam)"
-msgstr ""
+msgstr "Сцісканне памяці (ZSwap/ZRam)"
 
 msgid "Disabled"
-msgstr ""
+msgstr "Adklučana"
 
 msgid "Logo"
-msgstr ""
+msgstr "Łahatyp"
 
 msgid "belongs to distro and may be reg. trademark"
-msgstr ""
+msgstr "naležyć da dystrybuta i moža być reh. toryčnym znakam"
 
 msgid "Root Only System"
-msgstr ""
+msgstr "Сістэма толькі Root"
 
 msgid "Single User System"
-msgstr ""
+msgstr "Sistema adnaho karystalnika"
 
 msgid "Multi User System"
-msgstr ""
+msgstr "Sistema mnohich karystalnikaŭ"
 
 msgid "HardInfo2"
-msgstr ""
+msgstr "HardInfo2"
 
 msgid "HardInfo2 running as"
-msgstr ""
+msgstr "HardInfo2 працуе як"
 
 msgid "Superuser"
-msgstr ""
+msgstr "Supierkarystalnik"
 
 msgid "User"
-msgstr ""
+msgstr "Karystalnik"
 
 msgid "User System Type"
-msgstr ""
+msgstr "Typ sistemy karystalnika"
 
 msgid "Hardinfo2 Service not enabled/started"
-msgstr ""
+msgstr "Служба Hardinfo2 не ўключана/не запушчана"
 
 msgid "Linux Boot"
-msgstr ""
+msgstr "Запуск Linux"
 
 msgid "Secure Boot State"
-msgstr ""
+msgstr "Status Secure Boot"
 
 msgid "Boot Certificates"
-msgstr ""
+msgstr "Siertyfikaty zapusku"
 
 msgid "Health"
-msgstr ""
+msgstr "Zdaroŭje"
 
 msgid "Available entropy in /dev/random"
-msgstr ""
+msgstr "Dastupnaja entropija u /dev/random"
 
 msgid "Hardening Features"
-msgstr ""
+msgstr "Funkcyi ŭzmacniennia biaspieki"
 
 msgid "ASLR"
-msgstr ""
+msgstr "ASLR"
 
 msgid "dmesg"
-msgstr ""
+msgstr "dmesg"
 
 msgid "Linux Security Modules"
-msgstr ""
+msgstr "Модулі бяспекі Linux"
 
 msgid "Modules available"
-msgstr ""
+msgstr "Adkrytyja moduli"
 
 msgid "SELinux status"
-msgstr ""
+msgstr "Статус SELinux"
 
 msgid "Landlock ABI version"
-msgstr ""
+msgstr "Версія Landlock ABI"
 
 msgid "CPU Vulnerabilities"
-msgstr ""
+msgstr "Уразлівасці CPU"
 
 msgid "Loaded Modules"
-msgstr ""
+msgstr "Zahružanyja moduli"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Name"
@@ -1121,147 +1145,147 @@ msgid "Kernel Version"
 msgstr "Viersija jadra"
 
 msgid "Available Languages"
-msgstr ""
+msgstr "Dastupnyja movy"
 
 msgid "Language Code"
-msgstr ""
+msgstr "Kod movy"
 
 msgid "Mounted File Systems"
-msgstr ""
+msgstr "Montažavanyja fajłavyja sistemy"
 
 msgid "Mount Point"
-msgstr ""
+msgstr "Punkt montažu"
 
 msgid "Usage"
-msgstr ""
+msgstr "Vykarystannie"
 
 msgid "Device"
-msgstr ""
+msgstr "Pryłada"
 
 msgid "Session"
-msgstr ""
+msgstr "Siesija"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Type"
 msgstr "Typ"
 
 msgid "Wayland"
-msgstr ""
+msgstr "Wayland"
 
 msgid "Current Display Name"
-msgstr ""
+msgstr "Biahučaje nazvannie adlustravannia"
 
 msgid "X Server"
-msgstr ""
+msgstr "X сервер"
 
 msgid "Vendor"
-msgstr ""
+msgstr "Viadomasć vytvorcy"
 
 msgid "Release Number"
-msgstr ""
+msgstr "Numar vypusku"
 
 msgid "Screens"
-msgstr ""
+msgstr "Ekrany"
 
 msgid "Disconnected"
-msgstr ""
+msgstr "Adklučana"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Connected"
 msgstr "Złučana"
 
 msgid "Unused"
-msgstr ""
+msgstr "Niedabytyja"
 
 #, c-format
 msgid "%dx%d pixels, offset (%d, %d)"
-msgstr ""
+msgstr "%dx%d пікселяў, адхіленне (%d, %d)"
 
 msgid "Outputs (XRandR)"
-msgstr ""
+msgstr "Выходы (XRandR)"
 
 msgid "OpenGL (GLX)"
-msgstr ""
+msgstr "OpenGL (GLX)"
 
 msgid "Renderer"
-msgstr ""
+msgstr "Srodak vizualizacyi"
 
 msgid "Direct Rendering"
-msgstr ""
+msgstr "Priamaja renderynh"
 
 msgid "Version (Compatibility)"
-msgstr ""
+msgstr "Viersija (Sumiaščalnasć)"
 
 msgid "Shading Language Version (Compatibility)"
-msgstr ""
+msgstr "Viersija movy afarboŭvannia (Sumiaščalnasć)"
 
 msgid "Version (Core)"
-msgstr ""
+msgstr "Viersija (Kor)"
 
 msgid "Shading Language Version (Core)"
-msgstr ""
+msgstr "Viersija movy afarboŭvannia (Kor)"
 
 msgid "Version (ES)"
-msgstr ""
+msgstr "Версія (ES)"
 
 msgid "Shading Language Version (ES)"
-msgstr ""
+msgstr "Версія мовы афарбоўвання (ES)"
 
 msgid "GLX Version"
-msgstr ""
+msgstr "Версія GLX"
 
 msgid "Vulkan"
-msgstr ""
+msgstr "Vulkan"
 
 msgid "Instance Version"
-msgstr ""
+msgstr "Viersija instancyi"
 
 msgid "Api Version"
-msgstr ""
+msgstr "Версія API"
 
 msgid "Driver Version"
-msgstr ""
+msgstr "Viersija drajviera"
 
 msgid "Device Type"
-msgstr ""
+msgstr "Typ pryłady"
 
 msgid "Device Name"
-msgstr ""
+msgstr "Nazva pryłady"
 
 msgid "Driver Name"
-msgstr ""
+msgstr "Nazva drajviera"
 
 msgid "Driver Info"
-msgstr ""
+msgstr "Infarmacyja pra drajvier"
 
 msgid "Conformance Version"
-msgstr ""
+msgstr "Viersija adpaviednasci"
 
 msgid "Login"
-msgstr ""
+msgstr "Uvachod"
 
 msgid "User ID"
-msgstr ""
+msgstr "ID карыстальніка"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Group"
 msgstr "Hrupa"
 
 msgid "Group ID"
-msgstr ""
+msgstr "ID групы"
 
 #, c-format
 msgid "%0.1f %s available to Linux"
-msgstr ""
+msgstr "%0.1f %s даступны для Linux"
 
 msgid "GiB"
-msgstr ""
+msgstr "HiB"
 
 msgid "KiB"
-msgstr ""
+msgstr "KiB"
 
 msgid "Motherboard"
-msgstr ""
+msgstr "Matčbord"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Graphics"
@@ -1272,454 +1296,489 @@ msgid "Printers"
 msgstr "Pryntary"
 
 msgid "Audio"
-msgstr ""
+msgstr "Aŭdyja"
 
 msgid "Gathers high-level computer information"
-msgstr ""
+msgstr "Zbiraje infarmacyju pra kampjutar u vysokim uzroŭni"
 
 msgid "<i><b>lsmod</b></i> is required."
-msgstr ""
+msgstr "<i><b>lsmod</b></i> неабходны."
 
 msgid ""
 "X.org's <i><b>xrandr</b></i> utility provides additional details when "
 "available."
 msgstr ""
+"Інструмент <i><b>xrandr</b></i> X.org дае дадатковыя дэталі, калі яны "
+"даступныя."
 
 msgid ""
 "Mesa's <i><b>glxinfo</b></i> utility is required for OpenGL information."
 msgstr ""
+"Інструмент <i><b>glxinfo</b></i> Mesa неабходны для інфармацыі пра OpenGL."
 
 msgid ""
-"Vulkan's <i><b>vulkaninfo</b></i> utility is required for Vulkan information."
+"Vulkan's <i><b>vulkaninfo</b></i> utility is required for Vulkan "
+"information."
 msgstr ""
+"Інструмент <i><b>vulkaninfo</b></i> Vulkan неабходны для інфармацыі пра "
+"Vulkan."
 
 msgid "Audio Adapter"
-msgstr ""
+msgstr "Aŭdyjaadaptar"
 
 msgid "Variable"
-msgstr ""
+msgstr "Zmiennaja"
 
 msgid "Filesystem"
-msgstr ""
+msgstr "Fajłavy sistema"
 
 msgid "Mounted As"
-msgstr ""
+msgstr "Montaž u roli"
 
 msgid "Read-Write"
 msgstr ""
 
 msgid "Read-Only"
-msgstr ""
+msgstr "Tolki čytannie"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Size"
 msgstr "Pamier"
 
 msgid "Used"
-msgstr ""
+msgstr "Vykarystoŭvajecca"
 
 msgid "Available"
-msgstr ""
+msgstr "Dastupna"
 
 # Matched against installed GNOME translation catalogs.
 msgid "None"
 msgstr "Niama"
 
 msgid "Group Information"
-msgstr ""
+msgstr "Infarmacyja pra hrupu"
 
 msgid "Group Name"
-msgstr ""
+msgstr "Nazva hrupy"
 
 msgid "Members"
-msgstr ""
+msgstr "Učastniki"
 
 msgid "Locale Information"
-msgstr ""
+msgstr "Infarmacyja ab miascovasci"
 
 msgid "Source"
-msgstr ""
+msgstr "Krynica"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Address"
 msgstr "Adras"
 
 msgid "E-mail"
-msgstr ""
+msgstr "Elektronnaja pošta"
 
 msgid "Territory"
-msgstr ""
+msgstr "Terytoryja"
 
 msgid "Date"
-msgstr ""
+msgstr "Data"
 
 msgid "Codeset"
-msgstr ""
+msgstr "Kodny sietka"
 
 msgid "Couldn't obtain load average"
-msgstr ""
+msgstr "Nie ŭdałosia atrymać suadnosiny nahruzki"
 
 msgid "Total physical memory usable by the system"
-msgstr ""
+msgstr "Ahulnaja fizičnaja pamiać, jakaja dastupnaja sistemie"
 
 msgid "Free memory which is not used for anything"
-msgstr ""
+msgstr "Svobodnaja pamiać, jakaja nie vykarystoŭvajecca dla čaho-niebudź"
 
 msgid "Virtual memory, total swap space available"
 msgstr ""
+"Virtualnaja pamiać, ahulny prastory dla zmianšennia (swap space) dastupnyja"
 
 msgid "Virtual memory, remaining swap space available"
 msgstr ""
+"Virtualnaja pamiać, reštka prastory dla zmianšennia (swap space) dastupnyja"
 
 msgid "Memory present within main memory and in the swapfile"
-msgstr ""
+msgstr "Памяць, якая знаходзіцца ў асноўнай памяці і ў swapfile"
 
 msgid "HighTotal value can vary based on the type of kernel used"
 msgstr ""
+"Значэнне HighTotal можа змяняцца ў залежнасці ад тыпу карэты, які "
+"выкарыстоўваецца"
 
 msgid "Amount of memory that is not directly mapped into kernel space"
-msgstr ""
+msgstr "Kolkasć pamiaci, jakaja nie prama karektyrujecca ŭ prastoru jadra"
 
 msgid "LowTotal value can vary based on the type of kernel used"
 msgstr ""
+"Значэнне LowTotal можа змяняцца ў залежнасці ад тыпу карэты, які "
+"выкарыстоўваецца"
 
 msgid "Total and free memory directly mapped into kernel space"
-msgstr ""
+msgstr "Usia pamiać i volnaja pamiać, prama karektavanyja ŭ prastoru jadra"
 
 msgid "Available memory for allocation to any process, without swapping"
-msgstr ""
+msgstr "Dastupnaja pamiać dla abjezdu lubym pracesam biez zmianšennia"
 
 msgid "Memory in buffer cache, temporary storage for raw disk blocks"
 msgstr ""
+"Pamiać u bufiernym kešy — časovaja pamiać dla błokaŭ nažnych dyskavych detak"
 
 msgid "Memory in the page cache (diskcache, shared memory, tmpfs and shmem)"
 msgstr ""
+"Памяць у кэшы старонак (diskcache, размеркаваная памяць, tmpfs і shmem)"
 
 msgid "Memory used more recently and not swapped out or reclaimed"
 msgstr ""
+"Pamiać, jakaja vykarystoŭvałasia niadaŭna i nie była zmianšana abo adnaŭlena"
 
 msgid "Memory not been used recently and can be swapped out or reclaimed"
 msgstr ""
+"Pamiać, jakaja niadaŭna nie vykarystoŭvałasia i moža być zmianšana abo "
+"adnaŭlena"
 
 msgid "Anonymous memory used more recently and not swapped out"
 msgstr ""
+"Ananimnaja pamiać, jakaja vykarystoŭvałasia niadaŭna i nie była zmianšana"
 
 msgid "Anonymous memory not been used and can be swapped out"
-msgstr ""
+msgstr "Ananimnaja pamiać, jakaja nie vykarystoŭvałasia i moža być zmianšana"
 
 msgid "Pagecache memory been used more recently and not reclaimed"
-msgstr ""
+msgstr "Памяць Pagecache была выкарыстана нядаўна і не адноўлена"
 
 msgid "Pagecache memory reclaimable without huge performance impact"
 msgstr ""
+"Памяць Pagecache можна адноўліць без вялікага ўплыву на прадукцыйнасць"
 
 msgid "Unevictable pages can't be swapped out for a variety of reasons"
 msgstr ""
+"Nie vyzvalajemyja staronki nie mohuć być zamianianyja z roznych pryčyn"
 
 msgid "Pages locked to memory using the mlock() system call"
-msgstr ""
+msgstr "Старонкі заблакаваныя ў памяці з дапамогай сістэмнага выкліку mlock()"
 
 msgid "Memory consumed by the zswap backend (compressed size)"
-msgstr ""
+msgstr "Памяць, якую спажывае zswap бэкенда (сціснутая памер)"
 
 msgid "Amount of anonymous memory stored in zswap (original size)"
-msgstr ""
+msgstr "Колькасць ананімнай памяці, захаванай у zswap (першапачатковая памер)"
 
 msgid "Memory waiting to be written back to disk"
-msgstr ""
+msgstr "Pamiać, jakaja čakaje zapisu nazad na dysk"
 
 msgid "Memory which is actively being written back to disk"
-msgstr ""
+msgstr "Pamiać, jakaja aktyŭna zapisvajecca nazad na dysk"
 
 msgid "Non-file backed pages mapped into userspace page tables"
 msgstr ""
+"Staronki, jakija nie apracoŭvajucca fajłami i mapavanyja ŭ tablicy staronak "
+"karystalnikavoha prastoru"
 
 msgid "Files which have been mmapped, such as libraries"
-msgstr ""
+msgstr "Файлы, якія былі mmapped, напрыклад бібліятэкі"
 
 msgid "Total memory used by shared memory (shmem) and tmpfs"
 msgstr ""
+"Агульная памяць, выкарыстаная шырока размешчанай памяцю (shmem) і tmpfs"
 
 msgid "Kernel allocations reclaimable under memory pressure"
-msgstr ""
+msgstr "Ałokacyi jadra, jakija možna adnaŭlać pry cisku na pamiać"
 
 msgid "In-kernel data structures cache"
-msgstr ""
+msgstr "Keš struktur danych unutry jadra"
 
 msgid "Part of Slab, that might be reclaimed, such as caches"
-msgstr ""
+msgstr "Частка Slab, якая можа быць аднаўлена, напрыклад кэшы"
 
 msgid "Part of Slab, that cannot be reclaimed on memory pressure"
-msgstr ""
+msgstr "Частка Slab, якую нельга аднавіць пры падцісканні памяці"
 
 msgid "Memory consumed by the kernel stacks of all tasks"
-msgstr ""
+msgstr "Pamiać, spažyvanaja stekami jadra dla ŭsich zadač"
 
 msgid "Memory consumed by userspace page tables"
-msgstr ""
+msgstr "Pamiać, spažyvanaja tablicami staronak paloŭ pamiaci karystalnika"
 
 msgid "Memory consumed by secondary page tables"
-msgstr ""
+msgstr "Pamiać, spažyvanaja druhasnymi tablicami staronak"
 
 msgid "Previous counted pages which had been written to the server"
-msgstr ""
+msgstr "Papiaredni padličanyja staronki, jakija byli zapisany na siervier"
 
 msgid "Memory used for block device bounce buffers"
-msgstr ""
+msgstr "Pamiać, vykarystoŭvanaja dla bufieraŭ błokavych pryład"
 
 msgid "Memory used by FUSE for temporary writeback buffers"
-msgstr ""
+msgstr "Памяць, якую FUSE выкарыстоўвае для часовых буфераў запісу назад"
 
 msgid "Total memory currently available to be allocated on the system"
-msgstr ""
+msgstr "Ahulnaja pamiać, jakaja zaraz dastupnaja dla vydzialennia na sistemie"
 
 msgid "The amount of memory presently allocated on the system"
-msgstr ""
+msgstr "Kolkasć pamiaci, jakaja ŭ ciapierašni čas vydzielena na sistemie"
 
 msgid "Total size of vmalloc virtual address space"
-msgstr ""
+msgstr "Агульны памер віртуальнага проста адраса vmalloc"
 
 msgid "Amount of vmalloc area which is used"
-msgstr ""
+msgstr "Колькасць зоны vmalloc, якая выкарыстоўваецца"
 
 msgid "Largest contiguous block of vmalloc area which is free"
-msgstr ""
+msgstr "Найбуйнейшы блок зоны vmalloc, які ёсць свабодны"
 
 msgid "Memory allocated to the percpu allocator"
-msgstr ""
+msgstr "Памяць, выдзеленая для асайцэнтару percpu"
 
 msgid "Amount of memory the kernel identifies as corrupted"
-msgstr ""
+msgstr "Kolkasć pamiaci, jakuju jadro vyznačaje jak paškodžanuju"
 
 msgid "Non-file backed huge pages mapped into userspace page tables"
 msgstr ""
+"Vialikija staronki, nie abaznačanyja fajłami, karektavanyja ŭ tablicy "
+"staronak karystalnickaha prastoru"
 
 msgid "Memory used by shmem and tmpfs allocated with huge pages"
 msgstr ""
+"Памяць, якую выкарыстоўваюць shmem і tmpfs, выдзеленыя з выкарыстаннем "
+"вялікіх старонак"
 
 msgid "Shared memory mapped into userspace with huge pages"
 msgstr ""
+"Ahulnaja pamiać, karektavanaja ŭ karystalnicki prastoru z vialikimi "
+"staronkami"
 
 msgid "Memory used for fs data (page cache) allocated with huge pages"
 msgstr ""
+"Памяць, выкарыстоўваная для даных fs (кэш старонак) — выдзеленая з "
+"выкарыстаннем вялікіх старонак"
 
 msgid "Page cache mapped into userspace with huge pages"
 msgstr ""
+"Tablica kieša staronak, karektavanaja ŭ karystalnicki prastoru z vialikimi "
+"staronkami"
 
 msgid "Memory reserved for the Contiguous Memory Allocator (CMA)"
-msgstr ""
+msgstr "Памяць, выдзеленая для асайцэнтару Contiguous Memory Allocator (CMA)"
 
 msgid "Free remaining memory in the CMA reserves"
-msgstr ""
+msgstr "Свабодная памяць, якая засталася ў рэзервах CMA"
 
 msgid "Amount of unaccepted memory usable by the kernel"
-msgstr ""
+msgstr "Kolkasć niepryniataj pamiaci, jakuju moža vykarystoŭvać jadro"
 
 msgid "Size of the pool of huge pages"
-msgstr ""
+msgstr "Pamier pułu vialikich staronak"
 
 msgid "Number of huge pages available"
-msgstr ""
+msgstr "Kolkasć dastupnych vialikich staronak"
 
 msgid "Number of huge pages reserved"
-msgstr ""
+msgstr "Kolkasć vydzielenych vialikich staronak"
 
 msgid "Number of huge pages surplus"
-msgstr ""
+msgstr "Kolkasć pieracentavanych vialikich staronak"
 
 msgid "Huge page size, used in conjunction with hugepages parameter"
 msgstr ""
+"Памер велізарнай старонкі, які выкарыстоўваецца разам з параметрам hugepages"
 
 msgid "Total amount of memory consumed by huge pages of all sizes"
 msgstr ""
+"Ahulnaja kolkasć pamiaci, spažytaj vialikimi staronkami lubych pamieraŭ"
 
 msgid "Breakdown of page table sizes of 4k size"
-msgstr ""
+msgstr "Razbiralnik pamieraŭ tablic staronak pamieram 4k"
 
 msgid "Breakdown of page table sizes of 2M size"
-msgstr ""
+msgstr "Razbiralnik pamieraŭ tablic staronak pamieram 2M"
 
 msgid "Breakdown of page table sizes of 1G size"
-msgstr ""
+msgstr "Razbiralnik pamieraŭ tablic staronak pamieram 1G"
 
 msgid "Update kernel module icon table"
-msgstr ""
+msgstr "Abnaŭlennie tablicy ikon kłastara jadra"
 
 msgid "[Parameters]\n"
 msgstr ""
 
 msgid "(Not available)"
-msgstr ""
+msgstr "(Niedastupna)"
 
 msgid "Module Information"
-msgstr ""
+msgstr "Infarmacyja pra modul"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Path"
 msgstr "Šlach"
 
 msgid "Used Memory"
-msgstr ""
+msgstr "Vykarystanaje pamiać"
 
 msgid "Version Magic"
-msgstr ""
+msgstr "Viersijnaja mahija"
 
 msgid "In Linus' Tree"
-msgstr ""
+msgstr "У дрэве Linus"
 
 msgid "Retpoline Enabled"
-msgstr ""
+msgstr "Retpoline уключаны"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Copyright"
 msgstr "Aŭtarskija pravy"
 
 msgid "Author"
-msgstr ""
+msgstr "Aŭtar"
 
 # Matched against installed GNOME translation catalogs.
 msgid "License"
 msgstr "Licenzija"
 
 msgid "Dependencies"
-msgstr ""
+msgstr "Zaležnasci"
 
 msgid "GNU C Library"
-msgstr ""
+msgstr "Бібліятэка GNU C"
 
 msgid "musl C Library"
-msgstr ""
+msgstr "бібліятэка musl C"
 
 msgid "uClibc or uClibc-ng"
-msgstr ""
+msgstr "uClibc або uClibc-ng"
 
 msgid "diet libc"
-msgstr ""
+msgstr "diet libc"
 
 msgid "GNOME Shell "
 msgstr ""
 
 msgid "Version: "
-msgstr ""
+msgstr "Viersija: "
 
 msgid "MATE Desktop Environment "
-msgstr ""
+msgstr "MATE nastolnaje asiaroddzie "
 
 #, c-format
 msgid "Unknown (Window Manager: %s)"
-msgstr ""
+msgstr "Невядома (Window Manager: %s)"
 
 #, c-format
 msgid "%s on %s"
-msgstr ""
+msgstr "%s na %s"
 
 msgid "Terminal"
-msgstr ""
+msgstr "Terminał"
 
 msgid "User access allowed"
-msgstr ""
+msgstr "Dazvoł dostupu karystalnika"
 
 msgid "User access forbidden"
-msgstr ""
+msgstr "Zabaronieny dostup karystalnika"
 
 msgid "Access allowed (running as superuser)"
-msgstr ""
+msgstr "Dazvoł dostupu (pierabirajecca jak supierpadklučannie)"
 
 msgid "Access forbidden? (running as superuser)"
-msgstr ""
+msgstr "Zabaronieny dostup? (pierabirajecca jak supierpadklučannie)"
 
 msgid "Partially enabled (mmap base+stack+VDSO base)"
-msgstr ""
+msgstr "Часткова ўключана (mmap base+stack+VDSO base)"
 
 msgid "Fully enabled (mmap base+stack+VDSO base+heap)"
-msgstr ""
+msgstr "Поўна ўключана (mmap base+stack+VDSO base+heap)"
 
 msgid "(None or not available)"
-msgstr ""
+msgstr "(Ničoha abo nie dastupna)"
 
 #, c-format
 msgid "%d bits (low)"
-msgstr ""
+msgstr "%d bitaŭ (nizki)"
 
 #, c-format
 msgid "%d bits (medium)"
-msgstr ""
+msgstr "%d bitaŭ (siaredni)"
 
 #, c-format
 msgid "%d bits (healthy)"
-msgstr ""
+msgstr "%d bitaŭ (zdarovy)"
 
 msgid "Not installed"
-msgstr ""
+msgstr "Nie ŭstalavany"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Enabled"
 msgstr "Uklučana"
 
 msgid "Not built with Landlock support"
-msgstr ""
+msgstr "Не распрацаваны з падтрымкай Landlock"
 
 #, c-format
 msgid "Version %d"
-msgstr ""
+msgstr "Viersija %d"
 
 msgid "User Information"
-msgstr ""
+msgstr "Infarmacyja karystalnika"
 
 msgid "Default Shell"
-msgstr ""
+msgstr "Стандартны Shell"
 
 msgid "Graphics Processors"
-msgstr ""
+msgstr "Hrafičnyja pracesary"
 
 msgid "Monitors"
-msgstr ""
+msgstr "Manitory"
 
 msgid "PCI Devices"
-msgstr ""
+msgstr "Прылады PCI"
 
 msgid "USB Devices"
-msgstr ""
+msgstr "Прылады USB"
 
 msgid "Firmware"
-msgstr ""
+msgstr "Firmvar"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Battery"
 msgstr "Batareja"
 
 msgid "Sensors"
-msgstr ""
+msgstr "Siensary"
 
 msgid "System DMI"
-msgstr ""
+msgstr "Сістэмны DMI"
 
 msgid "Memory Devices"
-msgstr ""
+msgstr "Dyskretnyja pryłady"
 
 msgid "Device Tree"
-msgstr ""
+msgstr "Drejv-tryje"
 
 msgid "Resources"
-msgstr ""
+msgstr "Riesursy"
 
 msgid "Released"
-msgstr ""
+msgstr "Vypuščana"
 
 msgid "Release Date"
-msgstr ""
+msgstr "Data vypusku"
 
 msgid "Distro and CPU Supported Profiles"
-msgstr ""
+msgstr "Прафілі, падтрымліваныя дыстрыбутамі і CPU"
 
 msgid "WSL2"
-msgstr ""
+msgstr "WSL2"
 
 msgid "Sensor"
-msgstr ""
+msgstr "Siensar"
 
 msgid "Serial Number"
-msgstr ""
+msgstr "Sieryjny numar"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Model"
@@ -1730,154 +1789,164 @@ msgid "Devices"
 msgstr "Pryłady"
 
 msgid "Update CPU database"
-msgstr ""
+msgstr "Абнаўленне базы даных CPU"
 
 msgid "Update PCI ID listing"
-msgstr ""
+msgstr "Абнаўленне спісу PCI ID"
 
 msgid "Update USB ID listing"
-msgstr ""
+msgstr "Абнаўленне спісу USB ID"
 
 msgid "Update EDID vendor codes"
-msgstr ""
+msgstr "Абнаўленне кодаў вытворцаў EDID"
 
 msgid "Update IEEE OUI vendor codes"
-msgstr ""
+msgstr "Абнаўленне кодаў вытворцаў IEEE OUI"
 
 msgid "Update SD card manufacturer information"
-msgstr ""
+msgstr "Абнаўленне інфармацыі пра вытворца карты SD"
 
 msgid "Update CPU flags database"
-msgstr ""
+msgstr "Абнаўленне базы даных флагаў CPU"
 
 msgid "Gathers information about hardware devices"
-msgstr ""
+msgstr "Zbor infarmacyi pra aparatnyja pryłady"
 
 msgid "A copy of <i><b>pci.ids</b></i> is not available on the system."
-msgstr ""
+msgstr "Копія <i><b>pci.ids</b></i> не даступная ў сістэме."
 
 msgid "A full <i><b>pci.ids</b></i> is not available on the system."
-msgstr ""
+msgstr "Поўная <i><b>pci.ids</b></i> не даступная ў сістэме."
 
 msgid ""
-"Ensure hardinfo2 service is enabled+started: sudo systemctl enable hardinfo2 "
-"--now (systemd distro)"
+"Ensure hardinfo2 service is enabled+started: sudo systemctl enable hardinfo2"
+" --now (systemd distro)"
 msgstr ""
+"Пераканацца, што паслуга hardinfo2 уключаны і запушчаны: sudo systemctl "
+"enable hardinfo2 --now (сістэма systemd)"
 
 msgid ""
 "Add yourself to hardinfo2 group:\n"
 "sudo usermod -a -G hardinfo2 $USER\n"
 "Logout/Reboot for groups to be updated..."
 msgstr ""
+"Далучыце сябе да групы hardinfo2:\n"
+"sudo usermod -a -G hardinfo2 $USER\n"
+"Выход/Перазапуск для абнаўлення груп..."
 
 msgid ""
 "Any NVMe storage devices present are not listed.\n"
 "<b><i>udisks2</i></b> is required for NVMe devices."
 msgstr ""
+"Усё прысутнічальныя прылады захоўвання NVMe не ўключаны ў спіс.\n"
+"<b><i>udisks2</i></b> патрабуецца для прылад NVMe."
 
 msgid "Platform String"
-msgstr ""
+msgstr "Stryčka płatformy"
 
 msgid "Frequency"
-msgstr ""
+msgstr "Častata"
 
 msgid "BogoMips"
-msgstr ""
+msgstr "BogoMips"
 
 msgid "Byte Order"
-msgstr ""
+msgstr "Pasladoŭnasć bajtaŭ"
 
 msgctxt "arm-flag"
 msgid "SWP instruction (atomic read-modify-write)"
-msgstr ""
+msgstr "Інструкцыя SWP (атамічнае чытанне-мадыфікаванне-запис)"
 
 msgctxt "arm-flag"
 msgid "Half-word loads and stores"
-msgstr ""
+msgstr "Zapaŭniennie i zachavannie pałovak słova"
 
 msgctxt "arm-flag"
 msgid "Thumb (16-bit instruction set)"
-msgstr ""
+msgstr "Thumb (16-бітны набор інструкцый)"
 
 msgctxt "arm-flag"
 msgid "26-Bit Model (Processor status register folded into program counter)"
 msgstr ""
+"26-bitnaja madel (rehistr stanu pracesara, zlitany ŭ kantrolščyt prahramy)"
 
 msgctxt "arm-flag"
 msgid "32x32->64-bit multiplication"
-msgstr ""
+msgstr "Множанне 32x32->64 біт"
 
 msgctxt "arm-flag"
 msgid "Floating point accelerator"
-msgstr ""
+msgstr "Aksieleratar z płavajučymi likimi"
 
 msgctxt "arm-flag"
 msgid "VFP (early SIMD vector floating point instructions)"
-msgstr ""
+msgstr "VFP (раннія інструкцыі SIMD вектараў для плаваючых лікіў)"
 
 msgctxt "arm-flag"
-msgid "DSP extensions (the 'e' variant of the ARM9 CPUs, and all others above)"
-msgstr ""
+msgid ""
+"DSP extensions (the 'e' variant of the ARM9 CPUs, and all others above)"
+msgstr "Дадаткі DSP (варыант 'e' ARM9 ЦП і ўсе астатнія вышэй)"
 
 msgctxt "arm-flag"
 msgid "Jazelle (Java bytecode accelerator)"
-msgstr ""
+msgstr "Jazelle (акселератар Java байткода)"
 
 msgctxt "arm-flag"
 msgid "SIMD instructions similar to Intel MMX"
-msgstr ""
+msgstr "Інструкцыі SIMD, падобныя да Intel MMX"
 
 msgctxt "arm-flag"
 msgid "MaverickCrunch coprocessor (if kernel support enabled)"
-msgstr ""
+msgstr "Капрацесор MaverickCrunch (калі даступнасць ядра ўключана)"
 
 msgctxt "arm-flag"
 msgid "ThumbEE"
-msgstr ""
+msgstr "ThumbEE"
 
 msgctxt "arm-flag"
 msgid "Advanced SIMD/NEON on AArch32"
-msgstr ""
+msgstr "Пашыраны SIMD/NEON на AArch32"
 
 msgctxt "arm-flag"
 msgid "Kernel event stream using generic architected timer"
 msgstr ""
+"Sciana deviejsaŭ jadra z vykarystanniem ahulnaha architekturnaha tajmiera"
 
 msgctxt "arm-flag"
 msgid "VFP version 3"
-msgstr ""
+msgstr "VFP версія 3"
 
 msgctxt "arm-flag"
 msgid "VFP version 3 with 16 D-registers"
-msgstr ""
+msgstr "VFP версія 3 з 16 D-рэгістрамі"
 
 msgctxt "arm-flag"
 msgid "VFP version 4 with fast context switching"
-msgstr ""
+msgstr "VFP версія 4 з хуткім пераключэннем кантэкстаў"
 
 msgctxt "arm-flag"
 msgid "VFP with 32 D-registers"
-msgstr ""
+msgstr "VFP з 32 D-рэгістрамі"
 
 msgctxt "arm-flag"
 msgid "TLS register"
-msgstr ""
+msgstr "Рэгістр TLS"
 
 msgctxt "arm-flag"
 msgid "SDIV and UDIV hardware division in ARM mode"
-msgstr ""
+msgstr "Апаратнае дзеленне SDIV і UDIV у рэжыме ARM"
 
 msgctxt "arm-flag"
 msgid "SDIV and UDIV hardware division in Thumb mode"
-msgstr ""
+msgstr "Апаратнае дзеленне SDIV і UDIV у рэжыме Thumb"
 
 msgctxt "arm-flag"
 msgid "40-bit Large Physical Address Extension"
-msgstr ""
+msgstr "40-bitnaja pašyranaja fizičnaja adrasnaja ekspansija"
 
 msgctxt "arm-flag"
 msgid "64x64->128-bit F2m multiplication (arch>=8)"
-msgstr ""
+msgstr "Мультыплікацыя F2m 64x64->128-бітная (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Crypto:AES (arch>=8)"
@@ -1893,138 +1962,142 @@ msgstr ""
 
 msgctxt "arm-flag"
 msgid "CRC32 checksum instructions (arch>=8)"
-msgstr ""
+msgstr "Інструкцыі CRC32 чыку (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Floating-point on AArch64 (arch>=8)"
-msgstr ""
+msgstr "Плавальныя лікі на AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Advanced SIMD/NEON on AArch64 (arch>=8)"
-msgstr ""
+msgstr "Пашыраны SIMD/NEON на AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Atomic instructions on AArch64 (arch>=8)"
-msgstr ""
+msgstr "Атамныя інструкцыі на AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Half precision floating point on AArch64 (arch>=8)"
-msgstr ""
+msgstr "Плавальныя лікі па напружанасці паловы на AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Advanced SIMD with BFloat16 on AArch64 (arch>=8)"
-msgstr ""
+msgstr "Пашыраны SIMD з BFloat16 на AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "CPU features can be read on AArch64 (arch>=8)"
-msgstr ""
+msgstr "Характарыстыкі CPU можна прачытаць на AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Advanced SIMD rounding Double MulAcc on AArch64 (arch>=8)"
-msgstr ""
+msgstr "Пашыраны SIMD абрэзанне Double MulAcc на AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "JacaScript conversion on AArch64 (arch>=8)"
-msgstr ""
+msgstr "Пераўтварэнне JacaScript на AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Complex number SIMD on AArch64 (arch>=8)"
-msgstr ""
+msgstr "SIMD для складаных лікаў на AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Weak release consistency on AArch64 (arch>=8)"
-msgstr ""
+msgstr "Слабая адпаведнасць выпускаў на AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Data cache clean to Point of Persistence on AArch64 (arch>=8)"
-msgstr ""
+msgstr "Ачыстка кэша даных да моманту пастаяннасці на AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "SHA-3 instructions on AArch64 (arch>=8)"
-msgstr ""
+msgstr "Інструкцыі SHA-3 на AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "SM3 instructions on AArch64 (arch>=8)"
-msgstr ""
+msgstr "Інструкцыі SM3 на AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "SM4 instructions on AArch64 (arch>=8)"
-msgstr ""
+msgstr "Інструкцыі SM4 на AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "SIMD Dot Product on AArch64 (arch>=8)"
-msgstr ""
+msgstr "Dot Product SIMD на AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "SHA512 instructions on AArch64 (arch>=8)"
-msgstr ""
+msgstr "Інструкцыі SHA512 на AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Scalable Vector Extension on AArch64 (arch>=8)"
-msgstr ""
+msgstr "Scalable Vector Extension на AArch64 (arch>=8)"
 
 msgid "Cache information not available=\n"
-msgstr ""
+msgstr "Infarmacyja kešu niedastupnaja=\n"
 
 #, c-format
 msgid "Level %d (%s)=%d-way set-associative, %d sets, %dKB size\n"
 msgstr ""
+"Uzrovień %d (%s)=%d-sistema asocyjacyjnasci pa kanałach, %d sistemy, %d "
+"razmier u KB\n"
 
 msgid "Caches"
-msgstr ""
+msgstr "Kešy"
 
 #, c-format
 msgid "Level %d (%s)#%d=%dx %dKB (%dKB), %d-way set-associative, %d sets\n"
 msgstr ""
+"Uzrovień %d (%s)#%d=%dx %dKB (%dKB), %d-sistema set-associative, %d "
+"sistemy\n"
 
 msgid "ARM Processor"
-msgstr ""
+msgstr "Працэсар ARM"
 
 msgid "Empty List"
-msgstr ""
+msgstr "Pustyja spisy"
 
 msgid "Clocks"
-msgstr ""
+msgstr "Hadzilnyja časy"
 
 #, c-format
 msgid "%.2f-%.2f %s=%dx\n"
-msgstr ""
+msgstr "%.2f-%.2f %s=%dx\n"
 
 msgid "Linux Name"
-msgstr ""
+msgstr "Назва Linux"
 
 msgid "Decoded Name"
-msgstr ""
+msgstr "Razbitaja nazva"
 
 msgid "Mode"
-msgstr ""
+msgstr "Režym"
 
 msgid "ARM"
-msgstr ""
+msgstr "ARM"
 
 msgid "Implementer"
-msgstr ""
+msgstr "Implemientar"
 
 msgid "Part"
-msgstr ""
+msgstr "Častka"
 
 msgid "Architecture"
-msgstr ""
+msgstr "Architektura"
 
 msgid "Variant"
-msgstr ""
+msgstr "Varyjant"
 
 msgid "Capabilities"
-msgstr ""
+msgstr "Mahčymasci"
 
 msgid "SOC/Package"
-msgstr ""
+msgstr "SOC/Пакет"
 
 msgid "Logical CPU Config"
-msgstr ""
+msgstr "Логічная канфігурацыя CPU"
 
 msgid "Socket:Core"
-msgstr ""
+msgstr "Sokiet:Kor"
 
 #, c-format
 msgid ""
@@ -2055,6 +2128,10 @@ msgid ""
 "Online=%s\n"
 "AC Power Type=%s\n"
 msgstr ""
+"\n"
+"[Asira siłkavannia: %s]\n"
+"Adkryty=%s\n"
+"Typ siłkavannia zmiaščenniem=%s\n"
 
 #, c-format
 msgid ""
@@ -2101,129 +2178,133 @@ msgid ""
 "[No batteries]\n"
 "No batteries found on this system=\n"
 msgstr ""
+"[Batarej nie znojdziena]\n"
+"Na hetym sistemie batarej nie znojdziena=\n"
 
 msgid "Compatible"
-msgstr ""
+msgstr "Sumiaščalnasć"
 
 msgid "Memory Map"
-msgstr ""
+msgstr "Karta pamiaci"
 
 msgid "IRQ Map"
-msgstr ""
+msgstr "Карта IRQ"
 
 msgid "Alias Map"
-msgstr ""
+msgstr "Карта alias"
 
 msgid "Symbol Map"
-msgstr ""
+msgstr "Karta simvałaŭ"
 
 msgid "Product"
-msgstr ""
+msgstr "Pradukt"
 
 msgid "Family"
-msgstr ""
+msgstr "Siamiejstva"
 
 msgid "SKU"
-msgstr ""
+msgstr "SKU"
 
 msgid "BIOS"
-msgstr ""
+msgstr "BIOS"
 
 msgid "Asset Tag"
-msgstr ""
+msgstr "Teh abjekta"
 
 msgid "DMI Unavailable"
-msgstr ""
+msgstr "DMI недаступна"
 
 msgid "DMI is not available. Perhaps this platform does not provide DMI."
-msgstr ""
+msgstr "DMI недаступны. Магчыма, гэтая платформа не прадастаўляе DMI."
 
 msgid "Memory Device List"
-msgstr ""
+msgstr "Spis pryład pamiaci"
 
 msgid "Memory Array"
-msgstr ""
+msgstr "Masiva pamiaci"
 
 msgid "DMI Handle"
-msgstr ""
+msgstr "Ručka DMI"
 
 msgid "Locator"
-msgstr ""
+msgstr "Łakatar"
 
 msgid "Use"
-msgstr ""
+msgstr "Vykarystannie"
 
 msgid "Error Correction Type"
-msgstr ""
+msgstr "Typ vypraŭki pamyłki"
 
 msgid "Size (Present / Max)"
-msgstr ""
+msgstr "Pamier (dastupny / maksimum)"
 
 msgid "Devices (Populated / Sockets)"
-msgstr ""
+msgstr "Adredy (zapoŭnienyja / sokiety)"
 
 msgid "Types Present"
-msgstr ""
+msgstr "Dastupnyja typy"
 
 msgid "ROM Size"
-msgstr ""
+msgstr "Памер ROM"
 
 msgid "Memory Socket"
-msgstr ""
+msgstr "Sokiet pamiaci"
 
 msgid "DMI Handles (Array, Socket)"
-msgstr ""
+msgstr "DMI Handles (масіва, сокет)"
 
 msgid "Bank Locator"
-msgstr ""
+msgstr "Łakatar banka"
 
 msgid "Form Factor"
-msgstr ""
+msgstr "Format"
 
 msgid "Part Number"
-msgstr ""
+msgstr "Numar častki"
 
 msgid "Rated Speed"
-msgstr ""
+msgstr "Naminalnaja chutkasć"
 
 msgid "Configured Speed"
-msgstr ""
+msgstr "Nałažonaja chutkasć"
 
 msgid "Data Width/Total Width"
-msgstr ""
+msgstr "Šyrynia danych/Ahulnaja šyrynia"
 
 msgid "Rank"
-msgstr ""
+msgstr "Ranh"
 
 msgid "Minimum Voltage"
-msgstr ""
+msgstr "Minimalnaje napružannie"
 
 msgid "Maximum Voltage"
-msgstr ""
+msgstr "Maksimalnaje napružannie"
 
 msgid "Configured Voltage"
-msgstr ""
+msgstr "Nałažanaje napružannie"
 
 # Matched against installed GNOME translation catalogs.
 msgid "(Empty)"
 msgstr "(Pusty)"
 
 msgid "Serial Presence Detect (SPD) Summary"
-msgstr ""
+msgstr "Агляд Detect Serial Presence (SPD)"
 
 msgid "(Not available - See hint box below)"
-msgstr ""
+msgstr "(Niedastupna — hł. pole padkazak nižej)"
 
 msgid "No DMI available"
-msgstr ""
+msgstr "DMI niedastupny"
 
 msgid "<b><i>dmidecode</i></b> package installed"
-msgstr ""
+msgstr "<b><i>dmidecode</i></b> пакет усталяваны"
 
 msgid ""
 "Add yourself to hardinfo2 group: sudo usermod -a -G hardinfo2 $USER\n"
 "Logout/Reboot for groups to be updated..."
 msgstr ""
+"Далучыце сябе да групы hardinfo2: sudo usermod -a -G hardinfo2 $USER\n"
+"Выход/Перазапуск для абнаўлення груп..."
 
 msgid "Memory Information requires more Setup:"
 msgstr ""
@@ -2232,86 +2313,93 @@ msgid ""
 "\"More often than not, information contained in the DMI tables is inaccurate,\n"
 "incomplete or simply wrong.\" -<i><b>dmidecode</b></i> manual page"
 msgstr ""
+"Часцей за ўсё інфармацыя, якая змяшчаецца ў табліцах DMI, непраўдзівая,\n"
+"недастатковая або проста няправільная. -<i><b>dmidecode</b></i> старонка даведачкі"
 
 msgctxt "cache-type"
 msgid "Data"
-msgstr ""
+msgstr "Danyja"
 
 msgctxt "cache-type"
 msgid "Instruction"
-msgstr ""
+msgstr "Instrukcyja"
 
 msgctxt "cache-type"
 msgid "Unified"
-msgstr ""
+msgstr "Adzinaje"
 
 msgid "Device cannot be removed easily"
-msgstr ""
+msgstr "Pryłada nie moža być lohka vyniata"
 
 msgid "Device is updatable in this or any other mode"
-msgstr ""
+msgstr "Pryłada moža być abnaŭlalnaja ŭ hetym abo lubym inšym režymie"
 
 msgid "Update can only be done from offline mode"
-msgstr ""
+msgstr "Abnaŭlennie možna vykanać tolki z režymu adklučanaha dostupu"
 
 msgid "Requires AC power"
-msgstr ""
+msgstr "Patrabuje siłkavannia ad sietki 220 V"
 
 msgid "Is locked and can be unlocked"
-msgstr ""
+msgstr "Zakryta i moža być razbłakavana"
 
 msgid "Is found in current metadata"
-msgstr ""
+msgstr "Biarecca ŭ biahučych mietadanychach"
 
 msgid "Requires a bootloader mode to be manually enabled by the user"
-msgstr ""
+msgstr "Patrabuje, kab režym zahruzki byli ŭručnuju ŭklučany karystalnikam"
 
 msgid "Has been registered with other plugins"
-msgstr ""
+msgstr "Byŭ zariehistravany z inšymi płahinami"
 
 msgid "Requires a reboot to apply firmware or to reload hardware"
 msgstr ""
+"Patrabuje pierazahruzki dla ŭkładvannia firmvieru abo pierazahruzki "
+"aparatnaha zabiespiačennia"
 
 msgid "Requires system shutdown to apply firmware"
-msgstr ""
+msgstr "Patrabuje zaviaršennia vyklučennia sistemy dla ŭkaraniennia firmvieru"
 
 msgid "Has been reported to a metadata server"
-msgstr ""
+msgstr "Było paviedamlena mietadanymamu siervieru"
 
 msgid "User has been notified"
-msgstr ""
+msgstr "Ułasnik byŭ paviedamleny"
 
 msgid "Always use the runtime version rather than the bootloader"
-msgstr ""
+msgstr "Zavodzicie zaŭsiody režym vykanannia, a nie zahruzčyk"
 
 msgid "Install composite firmware on the parent before the child"
-msgstr ""
+msgstr "Ustalujcie kampazitny firmvier na baćku pierad dziciačym elemientam"
 
 msgid "Is currently in bootloader mode"
-msgstr ""
+msgstr "U ciapierašni čas znachodzicca ŭ režymie zahruzčyka"
 
 msgid "The hardware is waiting to be replugged"
-msgstr ""
+msgstr "Chardyravy abjekt čakaje ŭviadziennia znoŭ u schiemu"
 
 msgid "Ignore validation safety checks when flashing this device"
 msgstr ""
+"Ihnarujcie pravierki biaspieki validnasci pry fłeš-pieradačy hetaha pryłady"
 
 msgid "Requires the update to be retried with a new plugin"
-msgstr ""
+msgstr "Patrabuje paŭtornaha vykanannia abnaŭlennia z novym płahinom"
 
 msgid "Do not add instance IDs from the device baseclass"
-msgstr ""
+msgstr "Не дадавайце ID інстанцый з базавай класа прылады"
 
 msgid "Device update needs to be separately activated"
-msgstr ""
+msgstr "Abnaŭlennie pryłady treba aktyvavać asobna"
 
 msgid ""
 "Ensure the version is a valid semantic version, e.g. numbers separated with "
 "dots"
 msgstr ""
+"Pierakanacca, što viersija — validnaja siemantyčnaja viersija, naprykład, "
+"ličby razmieščanyja z kropkami"
 
 msgid "Extra metadata can be exposed about this device"
-msgstr ""
+msgstr "Možna vykarystać dadatkovyja mietadanni pra hety prybor"
 
 msgid "DeviceId"
 msgstr ""
@@ -2320,10 +2408,10 @@ msgid "Guid"
 msgstr ""
 
 msgid "Plugin"
-msgstr ""
+msgstr "Płahin"
 
 msgid "Flags"
-msgstr ""
+msgstr "Sciahi"
 
 msgid "VendorId"
 msgstr ""
@@ -2339,19 +2427,19 @@ msgid "InstallDuration"
 msgstr ""
 
 msgid "Created"
-msgstr ""
+msgstr "Stvorana"
 
 msgid "Checksum"
 msgstr ""
 
 msgid "Protocol"
-msgstr ""
+msgstr "Pratakoł"
 
 msgid "Firmware List"
-msgstr ""
+msgstr "Спіс Firmware"
 
 msgid "Requires the <i><b>fwupd</b></i> daemon."
-msgstr ""
+msgstr "Патрабуе даемана <i><b>fwupd</b></i>."
 
 msgid "SVendor"
 msgstr ""
@@ -2360,209 +2448,209 @@ msgid "SDevice"
 msgstr ""
 
 msgid "PCI Express"
-msgstr ""
+msgstr "PCI Express"
 
 msgid "Maximum Link Width"
-msgstr ""
+msgstr "Maksimalnaja šyrynia suviazi"
 
 msgid "Maximum Link Speed"
-msgstr ""
+msgstr "Maksimalnaja chutkasć suviazi"
 
 msgid "GT/s"
-msgstr ""
+msgstr "GT/s"
 
 msgid "NVIDIA"
-msgstr ""
+msgstr "NVIDIA"
 
 msgid "BIOS Version"
-msgstr ""
+msgstr "BIOS viersija"
 
 msgid "UUID"
-msgstr ""
+msgstr "UUID"
 
 msgid "VRAM"
-msgstr ""
+msgstr "VRAM"
 
 msgid "Device Information"
-msgstr ""
+msgstr "Infarmacyja pra pryładu"
 
 msgid "Location"
-msgstr ""
+msgstr "Miescaznachodžannie"
 
 msgid "DRM Device"
-msgstr ""
+msgstr "Прылада DRM"
 
 msgid "Class"
-msgstr ""
+msgstr "Kłas"
 
 msgid "In Use"
-msgstr ""
+msgstr "U vykarystanni"
 
 msgid "Unknown integrated GPU"
-msgstr ""
+msgstr "Невядомая інтэграваная GPU"
 
 msgid "clock-frequency property"
-msgstr ""
+msgstr "ułasnasć častaty hałački"
 
 msgid "Operating Points (OPPv1)"
-msgstr ""
+msgstr "Пункты эксплуатацыі (OPPv1)"
 
 msgid "Operating Points (OPPv2)"
-msgstr ""
+msgstr "Аперацыйныя пункты (OPPv2)"
 
 msgid "Device Tree Node"
-msgstr ""
+msgstr "Вузел Device Tree"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Status"
 msgstr "Stan"
 
 msgid "GPUs"
-msgstr ""
+msgstr "GPU"
 
 msgid "No GPU devices found"
-msgstr ""
+msgstr "Не знойдзены прылады з GPU"
 
 msgid "IA64 Processor"
-msgstr ""
+msgstr "Працэсар IA64"
 
 msgid "Architecture Revision"
-msgstr ""
+msgstr "Revizija architektury"
 
 msgid "CPU regs"
-msgstr ""
+msgstr "Рэгістры CPU"
 
 msgid "Features"
-msgstr ""
+msgstr "Funkcyi"
 
 msgid "Bus"
-msgstr ""
+msgstr "Šyńka"
 
 msgid "Connected to"
-msgstr ""
+msgstr "Złučany z"
 
 msgid "InfraRed port"
-msgstr ""
+msgstr "Порт InfraRed"
 
 msgid "System Type"
-msgstr ""
+msgstr "Typ sistemy"
 
 msgid "BogoMIPS"
-msgstr ""
+msgstr "BogoMIPS"
 
 msgid "MMU"
-msgstr ""
+msgstr "MMU"
 
 msgid "FPU"
-msgstr ""
+msgstr "FPU"
 
 msgid "Calibration"
-msgstr ""
+msgstr "Kalibracyja"
 
 msgid "(Unspecified)"
-msgstr ""
+msgstr "(Nie vyznačana)"
 
 #, c-format
 msgid "Week %d of %d"
-msgstr ""
+msgstr "Tydzień %d z %d"
 
 msgid "Ok"
-msgstr ""
+msgstr "Dobra"
 
 msgid "Fail"
-msgstr ""
+msgstr "Nie ŭdałosia"
 
 msgid "(Empty List)"
-msgstr ""
+msgstr "(Pustaja spis)"
 
 msgid "Signal Type"
-msgstr ""
+msgstr "Typ sihnału"
 
 msgid "Digital"
-msgstr ""
+msgstr "Centralny"
 
 msgid "Analog"
-msgstr ""
+msgstr "Anałahavy"
 
 msgid "Interface"
-msgstr ""
+msgstr "Interfiejs"
 
 msgid "Bits per Color Channel"
-msgstr ""
+msgstr "Bity na kanał koleru"
 
 msgid "Speaker Allocation"
-msgstr ""
+msgstr "Razmierkavannie hukavych datčykaŭ"
 
 msgid "Output (Max)"
-msgstr ""
+msgstr "Vychad (maks.)"
 
 msgid "EDID Device"
-msgstr ""
+msgstr "EDID прылады"
 
 msgid "Serial"
-msgstr ""
+msgstr "Sieryjny"
 
 msgid "Manufacture Date"
-msgstr ""
+msgstr "Data vytvorčasci"
 
 msgid "EDID Meta"
-msgstr ""
+msgstr "EDID метадыя"
 
 # Matched against installed GNOME translation catalogs.
 msgid "bytes"
 msgstr "bajtaŭ"
 
 msgid "Extension Blocks"
-msgstr ""
+msgstr "Ekspancyjnyja błoki"
 
 msgid "Extended to"
-msgstr ""
+msgstr "Pašyrana da"
 
 msgid "EDID Descriptors"
-msgstr ""
+msgstr "EDID адпіснікі"
 
 msgid "Detailed Timing Descriptors (DTD)"
-msgstr ""
+msgstr "Падрабязныя таймінгавыя адпіснікі (DTD)"
 
 msgid "Established Timings Bitmap (ETB)"
-msgstr ""
+msgstr "Бітмап усталяваных таймінгаў (ETB)"
 
 msgid "Standard Timings (STD)"
-msgstr ""
+msgstr "Стандартныя таймінгі (STD)"
 
 msgid "E-EDID Extension Blocks"
-msgstr ""
+msgstr "Э-EDID экспанцыйныя блокі"
 
 msgid "EIA/CEA-861 Data Blocks"
-msgstr ""
+msgstr "Дадзеныя блокі EIA/CEA-861"
 
 msgid "EIA/CEA-861 Short Audio Descriptors"
-msgstr ""
+msgstr "EIA/CEA-861 кароткія аўдыявыя апісанні"
 
 msgid "EIA/CEA-861 Short Video Descriptors"
-msgstr ""
+msgstr "EIA/CEA-861 кароткія відэавыя апісанні"
 
 msgid "DisplayID Timings"
-msgstr ""
+msgstr "Таймінгі DisplayID"
 
 msgid "DisplayID Strings"
-msgstr ""
+msgstr "Стрычкі DisplayID"
 
 msgid "Hex Dump"
-msgstr ""
+msgstr "Hex дамп"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Data"
 msgstr "Danyja"
 
 msgid "Connection"
-msgstr ""
+msgstr "Złučennie"
 
 msgid "DRM"
-msgstr ""
+msgstr "DRM"
 
 msgid "PA-RISC Processor"
-msgstr ""
+msgstr "Працэсар PA-RISC"
 
 msgid "HVersion"
 msgstr ""
@@ -2571,61 +2659,63 @@ msgid "SVersion"
 msgstr ""
 
 msgid "Link Width"
-msgstr ""
+msgstr "Šyrynia linii"
 
 msgid "Link Speed"
-msgstr ""
+msgstr "Chutkasć linii"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Domain"
 msgstr "Damien"
 
 msgid "Function"
-msgstr ""
+msgstr "Funkcyja"
 
 msgid "No PCI devices found"
-msgstr ""
+msgstr "Не знойдзены прылады PCI"
 
 msgid "POWER Processor"
-msgstr ""
+msgstr "Працэсар POWER"
 
 msgid "⚬ Can do black and white printing=\n"
-msgstr ""
+msgstr "⚬ Možna vydavać čarno-bieły drukavany materyjał=\n"
 
 msgid "⚬ Can do color printing=\n"
-msgstr ""
+msgstr "⚬ Možna vydavać kalarovy drukavany materyjał=\n"
 
 msgid "⚬ Can do duplexing=\n"
-msgstr ""
+msgstr "⚬ Možna rabić dupleksavannie=\n"
 
 msgid "⚬ Can do staple output=\n"
-msgstr ""
+msgstr "⚬ Možna atrymać standartny vychad=\n"
 
 msgid "⚬ Can do copies=\n"
-msgstr ""
+msgstr "⚬ Možna rabić kopii=\n"
 
 msgid "⚬ Can collate copies=\n"
-msgstr ""
+msgstr "⚬ Možna kałancavać kopii=\n"
 
 msgid "⚬ Printer is rejecting jobs=\n"
-msgstr ""
+msgstr "⚬ Pryntier adchilaje zakavy=\n"
 
 msgid "⚬ Printer was automatically discovered and added=\n"
-msgstr ""
+msgstr "⚬ Pryntar aŭtamatyčna byŭ vyjaŭleny i dadany=\n"
 
 msgid "Idle"
-msgstr ""
+msgstr "Biazdziejnasć"
 
 msgid "Printing a Job"
-msgstr ""
+msgstr "Drukavannie zakaza"
 
 msgid "Stopped"
-msgstr ""
+msgstr "Spyniena"
 
 msgid ""
 "[Printers]\n"
 "No suitable CUPS library found="
 msgstr ""
+"[Прынтары]\n"
+"Не знойдзена падходная бібліятэка CUPS="
 
 msgid "[Printers (CUPS)]\n"
 msgstr ""
@@ -2634,432 +2724,438 @@ msgid ""
 "[Printers]\n"
 "No printers found=\n"
 msgstr ""
+"[Pryntiery]\n"
+"Nie znojdzieny pryntary=\n"
 
 msgid "uarch"
-msgstr ""
+msgstr "uarch"
 
 msgctxt "rv-ext"
 msgid "RISC-V 32-bit"
-msgstr ""
+msgstr "RISC-V 32-бітны"
 
 msgctxt "rv-ext"
 msgid "RISC-V 64-bit"
-msgstr ""
+msgstr "RISC-V 64-бітны"
 
 msgctxt "rv-ext"
 msgid "RISC-V 128-bit"
-msgstr ""
+msgstr "RISC-V 128-бітны"
 
 msgctxt "rv-ext"
 msgid "Base embedded integer instructions (15 registers)"
-msgstr ""
+msgstr "Bazavyja ŭstalavanyja cełasnyja instrukcyi (15 rehistraŭ)"
 
 msgctxt "rv-ext"
 msgid "Base integer instructions (31 registers)"
-msgstr ""
+msgstr "Bazavyja cełasnyja instrukcyi (31 rehistar)"
 
 msgctxt "rv-ext"
 msgid "Hardware integer multiply and divide"
-msgstr ""
+msgstr "Aparatnaje množennie i dzielennie cełasnych likoŭ"
 
 msgctxt "rv-ext"
 msgid "Atomic memory operations"
-msgstr ""
+msgstr "Atamnyja apieracyi pamiaci"
 
 msgctxt "rv-ext"
 msgid "Compressed 16-bit instructions"
-msgstr ""
+msgstr "Skaročanyja 16-bitnyja instrukcyi"
 
 msgctxt "rv-ext"
 msgid "Floating-point instructions, single-precision"
-msgstr ""
+msgstr "Instrukcyi z płavajučymi likami, adnapradumavanasć"
 
 msgctxt "rv-ext"
 msgid "Floating-point instructions, double-precision"
-msgstr ""
+msgstr "Instrukcyi z płavajučymi likami, dvapradumavanasć"
 
 msgctxt "rv-ext"
 msgid "Floating-point instructions, quad-precision"
-msgstr ""
+msgstr "Instrukcyi z płavajučymi likami, čatyrpradumavanasć"
 
 msgctxt "rv-ext"
 msgid "Bit manipulation instructions"
-msgstr ""
+msgstr "Instrukcyi pa apracoŭcy bitavych značenniaŭ"
 
 msgctxt "rv-ext"
 msgid "Vector operations"
-msgstr ""
+msgstr "Apieracyi viektaraŭ"
 
 msgctxt "rv-ext"
 msgid "Scalar Cryptography"
-msgstr ""
+msgstr "Skaralnaja kryptahrafija"
 
 msgctxt "rv-ext"
 msgid "Base Counters and Timers"
-msgstr ""
+msgstr "Bazavyja ličylniki i tajmieravy"
 
 msgctxt "rv-ext"
 msgid "Control and Status Register"
-msgstr ""
+msgstr "Rehistr kiravannia i stanu"
 
 msgctxt "rv-ext"
 msgid "Instruction-Fetch Fence"
-msgstr ""
+msgstr "Abarona dla zapaminannia instrukcyj"
 
 msgctxt "rv-ext"
 msgid "Hardware performance counters"
-msgstr ""
+msgstr "Ličylniki pradukcyjnasci aparatnaha zabiespiačennia"
 
 msgctxt "rv-ext"
 msgid "Accell Index addresses"
-msgstr ""
+msgstr "Адрасы індэкса Accell"
 
 msgctxt "rv-ext"
 msgid "Basic bit-manipulation"
-msgstr ""
+msgstr "Bazavaja apracoŭka bitavych značenniaŭ"
 
 msgctxt "rv-ext"
 msgid "Supervisor-level Instructions"
-msgstr ""
+msgstr "Instrukcyi ŭzroŭniu supiervizara"
 
 msgctxt "rv-ext"
 msgid "User Mode"
-msgstr ""
+msgstr "Režym karystalnika"
 
 msgctxt "rv-ext"
 msgid "Transactional memory"
-msgstr ""
+msgstr "Pamiać tranzakcyjnaj"
 
 msgctxt "rv-ext"
 msgid "Packed SIMD instructions"
-msgstr ""
+msgstr "Упакаваныя SIMD інструкцыі"
 
 msgctxt "rv-ext"
 msgid "Decimal floating-point instructions"
-msgstr ""
+msgstr "Desiatkavyja płavajučy-značnyja instrukcyi"
 
 msgctxt "rv-ext"
 msgid "Dynamically translated languages"
-msgstr ""
+msgstr "Łakoŭki z dynamičnym pierakładanniem"
 
 msgctxt "rv-ext"
 msgid "User-level interrupts"
-msgstr ""
+msgstr "Interupty na ŭzroŭni karystalnika"
 
 msgid "S390 Processor"
-msgstr ""
+msgstr "Працэсар S390"
 
 msgid "ID String"
-msgstr ""
+msgstr "Сцяжка ID"
 
 msgid "SuperH Processor"
-msgstr ""
+msgstr "Працэсар SuperH"
 
 msgid "Bus Frequency"
-msgstr ""
+msgstr "Častata šyny"
 
 msgid "Module Frequency"
-msgstr ""
+msgstr "Častata modula"
 
 msgid "Unspecified"
-msgstr ""
+msgstr "Nie vyznačana"
 
 msgid "Invalid"
-msgstr ""
+msgstr "Niedapuščalnaje"
 
 msgid "Row address bits"
-msgstr ""
+msgstr "Bity adrasa radka"
 
 msgid "Column address bits"
-msgstr ""
+msgstr "Bity adrasa słupka"
 
 msgid "Number of rows"
-msgstr ""
+msgstr "Kolkasć radkoŭ"
 
 msgid "Data width"
-msgstr ""
+msgstr "Šyrynia danych"
 
 msgid "Interface signal levels"
-msgstr ""
+msgstr "Uzroŭni sihnała interfiejsu"
 
 msgid "Configuration type"
-msgstr ""
+msgstr "Typ kanfihuracyi"
 
 msgid "Refresh"
-msgstr ""
+msgstr "Abnavić"
 
 msgid "Timings"
-msgstr ""
+msgstr "Časavyja paramietry"
 
 msgid "Voltage"
-msgstr ""
+msgstr "Napružannie"
 
 msgid "JEDEC Timings"
-msgstr ""
+msgstr "JEDEC-часавыя параметры"
 
 msgid "Ranks"
-msgstr ""
+msgstr "Ranki"
 
 msgid "IO Pins per Chip"
-msgstr ""
+msgstr "Піны IO на чип"
 
 msgid "Die count"
-msgstr ""
+msgstr "Kolkasć płastivych płat"
 
 msgid "Thermal Sensor"
-msgstr ""
+msgstr "Termičny datčyk"
 
 msgid "Present"
-msgstr ""
+msgstr "Biahučy"
 
 msgid "Not present"
-msgstr ""
+msgstr "Niama"
 
 msgid "Supported Voltages"
-msgstr ""
+msgstr "Padtrymany napružanni"
 
 msgid "Supported CAS Latencies"
-msgstr ""
+msgstr "Падтрыманы часы затрымаку CAS"
 
 msgid "XMP Profile"
-msgstr ""
+msgstr "Прафіль XMP"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Speed"
 msgstr "Chutkasć"
 
 msgid "XMP Timings"
-msgstr ""
+msgstr "Часы XMP"
 
 msgid "XMP"
-msgstr ""
+msgstr "XMP"
 
 msgid "Serial Presence Detect (SPD)"
-msgstr ""
+msgstr "Дэтэкт сістэмнага прысутнасці (SPD)"
 
 msgid "SPD Revision"
-msgstr ""
+msgstr "Рэвізія SPD"
 
 msgid "Module Vendor"
-msgstr ""
+msgstr "Pastaŭščyk modula"
 
 msgid "DRAM Vendor"
-msgstr ""
+msgstr "Пастаўшчык DRAM"
 
 msgid "Manufacturing Date (Year / Week)"
-msgstr ""
+msgstr "Data vytvorčasci (hod / tydzień)"
 
 msgid "NVMe Controller"
-msgstr ""
+msgstr "Кантролер NVMe"
 
 msgid "Read Error Rate"
-msgstr ""
+msgstr "Čaščynia pamyłak čytannia"
 
 msgid "Throughput Performance"
-msgstr ""
+msgstr "Ahulnaja pradukcyjnasć dyska"
 
 msgid "Spin-Up Time"
-msgstr ""
+msgstr "Čas zapusku spina"
 
 msgid "Start/Stop Count"
-msgstr ""
+msgstr "Kolkasć zapuskaŭ/spynienniaŭ"
 
 msgid "Reallocated Sector Count"
-msgstr ""
+msgstr "Kolkasć pierarazmierkavanych siektaraŭ"
 
 msgid "Read Channel Margin"
-msgstr ""
+msgstr "Šyrynia kanała čytannia"
 
 msgid "Seek Error Rate"
-msgstr ""
+msgstr "Čaščynia pamyłak pazicyjanavannia"
 
 msgid "Seek Timer Performance"
-msgstr ""
+msgstr "Pradukcyjnasć pazicyjanavannia"
 
 msgid "Power-On Hours"
-msgstr ""
+msgstr "Adpracavanyja hadziny"
 
 msgid "Spin Retry Count"
-msgstr ""
+msgstr "Kolkasć paŭtornych sprob spinavannia"
 
 msgid "Calibration Retry Count"
-msgstr ""
+msgstr "Kolkasć paŭtoraŭ kalibravannia"
 
 msgid "Power Cycle Count"
-msgstr ""
+msgstr "Kolkasć uklučenniaŭ"
 
 msgid "Soft Read Error Rate"
-msgstr ""
+msgstr "Čaščynia prahramnych pamyłak čytannia"
 
 msgid "Runtime Bad Block"
-msgstr ""
+msgstr "Niapravilny błok u časie pracy"
 
 msgid "End-to-End error"
-msgstr ""
+msgstr "Pamyłka ad pačatku da kanca"
 
 msgid "Reported Uncorrectable Errors"
-msgstr ""
+msgstr "Kolkasć niepapraŭnych pamyłak"
 
 msgid "Command Timeout"
-msgstr ""
+msgstr "Tajm-aŭtmark na kamandu"
 
 msgid "High Fly Writes"
-msgstr ""
+msgstr "Kolkasć vyletaŭ hałoŭki"
 
 msgid "Airflow Temperature"
-msgstr ""
+msgstr "Tempieratura pavietra"
 
 msgid "G-sense Error Rate"
-msgstr ""
+msgstr "Čaščynia pamyłak pierahruzak"
 
 msgid "Power-off Retract Count"
-msgstr ""
+msgstr "Kolkasć avaryjnych vyklučenniaŭ"
 
 msgid "Load Cycle Count"
-msgstr ""
+msgstr "Kolkasć cykłaŭ zahruzki"
 
 msgid "Temperature"
-msgstr ""
+msgstr "Tempieratura"
 
 msgid "Hardware ECC Recovered"
-msgstr ""
+msgstr "Kolkasć aparatna vypraŭlenych pamyłak"
 
 msgid "Reallocation Event Count"
-msgstr ""
+msgstr "Kolkasć padziej pierarehulavannia"
 
 msgid "Current Pending Sector Count"
-msgstr ""
+msgstr "Kolkasć siektaraŭ u čakanni"
 
 msgid "Uncorrectable Sector Count"
-msgstr ""
+msgstr "Kolkasć niepapraŭnych siektaraŭ"
 
 msgid "UltraDMA CRC Error Count"
-msgstr ""
+msgstr "Колькасць памылак CRC UltraDMA"
 
 msgid "Multi-Zone Error Rate"
-msgstr ""
+msgstr "Ščylnasć pamyłak u mnohazonnym režymie"
 
 msgid "Run Out Cancel"
-msgstr ""
+msgstr "Kolkasć skasavanniaŭ raskručvannia"
 
 msgid "Flying Height"
-msgstr ""
+msgstr "Vyšynia hałoŭki"
 
 msgid "Spin High Current"
-msgstr ""
+msgstr "Siła toku raskručvannia"
 
 msgid "Spin Buzz"
-msgstr ""
+msgstr "Niedachop toku pry raskručvanni"
 
 msgid "Offline Seek Performance"
-msgstr ""
+msgstr "Pradukcyjnasć aŭtanomnaha pazicyjanavannia"
 
 msgid "Disk Shift"
-msgstr ""
+msgstr "Zruch dyska"
 
 msgid "G-Sense Error Rate"
-msgstr ""
+msgstr "Шчыльнасць памылак G-Sense"
 
 msgid "Loaded Hours"
-msgstr ""
+msgstr "Kolkasć hadzin nahruzki"
 
 msgid "Load/Unload Retry Count"
-msgstr ""
+msgstr "Kolkasć sprob zahruzki i vyhruzki"
 
 msgid "Load Friction"
-msgstr ""
+msgstr "Nahruzka šaravanniem"
 
 msgid "Load/Unload Cycle Count"
-msgstr ""
+msgstr "Kolkasć cykłaŭ zahruzki/vyhruzki"
 
 msgid "Load-in time"
-msgstr ""
+msgstr "Čas zahruzki"
 
 msgid "Torque Amplification Count"
-msgstr ""
+msgstr "Kolkasć vyraŭnoŭvanniaŭ chutkasciaŭ dyskaŭ"
 
 msgid "Power-Off Retract Count"
-msgstr ""
+msgstr "Kolkasć adciahvannia pry vyklučenni siłkavannia"
 
 msgid "GMR Head Amplitude"
-msgstr ""
+msgstr "Amplituda GMR-hałoŭki"
 
 msgid "Endurance Remaining"
-msgstr ""
+msgstr "Zapas tryvałasci"
 
 msgid "Good Block Rate"
-msgstr ""
+msgstr "Acenka dobrych błokaŭ"
 
 msgid "Head Flying Hours"
-msgstr ""
+msgstr "Hadziny pazicyjanavannia hałoŭki"
 
 msgid "Read Error Retry Rate"
-msgstr ""
+msgstr "Čaščynia paŭtornych čytanniaŭ"
 
 msgid "Total LBAs Written"
-msgstr ""
+msgstr "Ahułam zapisana LBA"
 
 msgid "Total LBAs Read"
-msgstr ""
+msgstr "Ahułam pračytana LBA"
 
 msgid "Wear leveling Count"
-msgstr ""
+msgstr "Kolkasć uzmacniennia znosu"
 
 msgid "Total Used Reserved Block Count"
-msgstr ""
+msgstr "Ahulnaja kolkasć vykarystanych zarieziervavanych błokaŭ"
 
 msgid "Total Program Fail Count"
-msgstr ""
+msgstr "Ahulnaja kolkasć pamyłak prahramy"
 
 msgid "Total Erase Fail Count"
-msgstr ""
+msgstr "Ahulnaja kolkasć pamyłak vydalennia"
 
 msgid "Available Reserved Space"
-msgstr ""
+msgstr "Dastupnaje zarieziervavanaje miesca"
 
 msgid "Program Fail Count"
-msgstr ""
+msgstr "Kolkasć pamyłak prahramy"
 
 msgid "Erase Fail Count"
-msgstr ""
+msgstr "Kolkasć pamyłak vydalennia"
 
 msgid "TA Counter Increased"
-msgstr ""
+msgstr "Колькасць TA павялічана"
 
 msgid "Total Unused Reserved Block Count"
-msgstr ""
+msgstr "Ahulnaja kolkasć nievykarystanych zarieziervavanych błokaŭ"
 
 msgid ""
 "\n"
 "[UDisks2]\n"
 msgstr ""
+"\n"
+"[UDisks2]\n"
 
 msgid "Removable"
-msgstr ""
+msgstr "Zdymny"
 
 msgid "Fixed"
-msgstr ""
+msgstr "Niezdymny"
 
 msgid "Ejectable"
-msgstr ""
+msgstr "Mahčymaje vydalennie"
 
 msgid "Self-monitoring (S.M.A.R.T.)"
-msgstr ""
+msgstr "Самападтрымка (S.M.A.R.T.)"
 
 msgid "Power Management"
-msgstr ""
+msgstr "Kiravannie siłkavanniem"
 
 msgid "Advanced Power Management"
-msgstr ""
+msgstr "Pašyranaje kiravannie siłkavanniem"
 
 msgid "Automatic Acoustic Management"
-msgstr ""
+msgstr "Aŭtamatyčnaje akustyčnaje kiravannie"
 
 #, c-format
 msgid ""
 "[Drive Information]\n"
 "Model=%s\n"
 msgstr ""
+"[Infarmacyja pra dysk]\n"
+"Madel=%s\n"
 
 #, c-format
 msgid ""
@@ -3072,51 +3168,53 @@ msgstr ""
 
 #, c-format
 msgid "Rotation Rate=%d RPM\n"
-msgstr ""
+msgstr "Хуткасць вярчэння=%d RPM\n"
 
 #, c-format
 msgid ""
 "Media=%s\n"
 "Media compatibility=%s\n"
 msgstr ""
+"Media=%s\n"
+"Сумяшчальнасць Media=%s\n"
 
 #, c-format
 msgid "I/F Speed=%s, %s (%llu MHz)\n"
-msgstr ""
+msgstr "I/F хуткасць=%s, %s (%llu МГц)\n"
 
 #, c-format
 msgid "Connection bus=%s\n"
-msgstr ""
+msgstr "Сувязь bus=%s\n"
 
 msgid "WWN"
-msgstr ""
+msgstr "WWN"
 
 msgid "EUI "
-msgstr ""
+msgstr "EUI "
 
 msgid "WWN / EUI"
-msgstr ""
+msgstr "WWN / EUI"
 
 #, c-format
 msgid "$^$%s=[%s] %s\n"
-msgstr ""
+msgstr "$^$%s=[%s] %s\n"
 
 msgid "IEEE OUI"
-msgstr ""
+msgstr "IEEE OUI"
 
 msgid "Lifetime exceeded"
-msgstr ""
+msgstr "Termin słužby pieravyšany"
 
 msgid "Normal"
-msgstr ""
+msgstr "Normalna"
 
 #, c-format
 msgid "Warning >80%% used"
-msgstr ""
+msgstr "Papiaredžannie: vykarystana >80%%"
 
 #, c-format
 msgid "Failing >90%% used"
-msgstr ""
+msgstr "Niedastatkova: vykarystana >90%%"
 
 #, c-format
 msgid ""
@@ -3126,6 +3224,11 @@ msgid ""
 "MLC Flash Status=%s\n"
 "Pre EOL Status=%s\n"
 msgstr ""
+"[Сама-маніторынг ExtCSD]\n"
+"Дата вытворчасці=%s\n"
+"Статус SLC Flash=%s\n"
+"Статус MLC Flash=%s\n"
+"Статус перад EOL=%s\n"
 
 #, c-format
 msgid ""
@@ -3135,47 +3238,58 @@ msgid ""
 "Power on time=%lld days %lld hours\n"
 "Temperature=%d°C\n"
 msgstr ""
+"[Сама маніторызацыя (S.M.A.R.T.)]\n"
+"Статус=%s\n"
+"Парушаны секторы=%lld\n"
+"Час запуску=%lld дзён %lld гадзін\n"
+"Тэмпература=%d°C\n"
 
 msgid "Failing"
-msgstr ""
+msgstr "Niaŭdača"
 
 msgid "OK"
-msgstr ""
+msgstr "OK"
 
 msgid ""
 "[S.M.A.R.T. Attributes]\n"
 "Attribute=<tt>Value</tt>\n"
 msgstr ""
+"[Свойствы S.M.A.R.T.]\n"
+"Свойства=<tt>Значэнне</tt>\n"
 
 msgid ""
 "[S.M.A.R.T. Attributes]\n"
 "Attribute=<tt>Value      / Normalized / Worst / Threshold</tt>\n"
 msgstr ""
+"[Свойствы S.M.A.R.T.]\n"
+"Свойства=<tt>Значэнне      / Нормалізаванае / Найгоршае / Пралічэнне</tt>\n"
 
 #, c-format
 msgid "%lld sector"
 msgid_plural "%lld sectors"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "(kolkasć 1, 21, 31, 41, 51, 61, 71, 81) %lld siektory"
+msgstr[1] "(kolkasć 2, 3, 4, 22, 23, 24, 32, 33) %lld siektory"
+msgstr[2] "(kolkasć 0, 5, 6, 7, 8, 9, 10, 11) %lld siektory"
 
 #, c-format
 msgid "%s=<tt>%s</tt>\n"
-msgstr ""
+msgstr "%s=<tt>%s</tt>\n"
 
 #, c-format
 msgid "(%d) %s=<tt>%s</tt>\n"
-msgstr ""
+msgstr "(%d) %s=<tt>%s</tt>\n"
 
 #, c-format
 msgid ""
 "[Partition table]\n"
 "Type=%s\n"
 msgstr ""
+"[Tablica partyc]\n"
+"Typ=%s\n"
 
 #, c-format
 msgid "Partition %s=%s\n"
-msgstr ""
+msgstr "Partcyja %s=%s\n"
 
 msgid ""
 "\n"
@@ -3187,6 +3301,8 @@ msgid ""
 "[Device Information]\n"
 "Model=%s\n"
 msgstr ""
+"[Infarmacyja pra pryładu]\n"
+"Madel=%s\n"
 
 #, c-format
 msgid ""
@@ -3206,7 +3322,7 @@ msgstr ""
 
 #, c-format
 msgid "Driver=%s\n"
-msgstr ""
+msgstr "Drajvier=%s\n"
 
 #, c-format
 msgid ""
@@ -3214,6 +3330,9 @@ msgid ""
 "Media=%s\n"
 "Cache=%dkb\n"
 msgstr ""
+"Назва прылады=hd%c\n"
+"Медыя=%s\n"
+"Кэш=%dкб\n"
 
 #, c-format
 msgid ""
@@ -3221,211 +3340,225 @@ msgid ""
 "Physical=%s\n"
 "Logical=%s\n"
 msgstr ""
+"[Hieamietryja]\n"
+"Fizičny=%s\n"
+"Łahičny=%s\n"
 
 #, c-format
 msgid ""
 "[Capabilities]\n"
 "%s"
 msgstr ""
+"[Mahčymasci]\n"
+"%s"
 
 #, c-format
 msgid ""
 "[Speeds]\n"
 "%s"
 msgstr ""
+"[Chutkasci]\n"
+"%s"
 
 msgid "Sub-class"
-msgstr ""
+msgstr "Padkłas"
 
 msgid "Mb/s"
-msgstr ""
+msgstr "Mb/s"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Manufacturer"
 msgstr "Vytvorca"
 
 msgid "Max Current"
-msgstr ""
+msgstr "Maksimalny tok"
 
 msgid "mA"
-msgstr ""
+msgstr "mA"
 
 msgid "USB Version"
-msgstr ""
+msgstr "Версія USB"
 
 msgid "Device Version"
-msgstr ""
+msgstr "Viersija pryłady"
 
 msgid "No USB devices found."
-msgstr ""
+msgstr "Не знойдзены прылады USB."
 
 msgid "Model Name"
-msgstr ""
+msgstr "Nazva madeli"
 
 msgid "Family, model, stepping"
-msgstr ""
+msgstr "Siamja, madel, šah"
 
 msgid "Microcode Version"
-msgstr ""
+msgstr "Viersija mikrakoda"
 
 msgid "Configuration"
-msgstr ""
+msgstr "Kanfihuracyja"
 
 msgid "Cache Size"
-msgstr ""
+msgstr "Pamiać kieša"
 
 msgid "kb"
-msgstr ""
+msgstr "kb"
 
 msgid "Bug Workarounds"
-msgstr ""
+msgstr "Zapuščanyja sposaby vyrašennia bahav"
 
 msgid "Socket Information"
-msgstr ""
+msgstr "Infarmacyja ab sokietach"
 
 msgid "CPU Socket"
-msgstr ""
+msgstr "Сокет CPU"
 
 msgid "External Clock"
-msgstr ""
+msgstr "Zniešni hadzinnicy"
 
 msgid "Max Frequency"
-msgstr ""
+msgstr "Maksimalnaja častata"
 
 msgid "Package Information"
-msgstr ""
+msgstr "Infarmacyja pra pakiet"
 
 msgctxt "x86-flag"
 msgid "Onboard FPU (floating point support)"
-msgstr ""
+msgstr "Наборны FPU (падтрымка плаваючых лік)"
 
 msgctxt "x86-flag"
 msgid "Virtual 8086 mode enhancements"
-msgstr ""
+msgstr "Udaskanalenni virtualnaha režymu 8086"
 
 msgctxt "x86-flag"
 msgid "Debugging Extensions (CR4.DE)"
-msgstr ""
+msgstr "Дадаткі для дыбейгу (CR4.DE)"
 
 msgctxt "x86-flag"
 msgid "Page Size Extensions (4MB memory pages)"
-msgstr ""
+msgstr "Dadatki pamieru staronak (pamiacavyja staronki 4 MB)"
 
 msgctxt "x86-flag"
 msgid "Time Stamp Counter (RDTSC)"
-msgstr ""
+msgstr "Лічыльнік часавых штампаў (RDTSC)"
 
 msgctxt "x86-flag"
 msgid "Model-Specific Registers (RDMSR, WRMSR)"
-msgstr ""
+msgstr "Рэгістры, спецыфічныя для мадэлі (RDMSR, WRMSR)"
 
 msgctxt "x86-flag"
 msgid "Physical Address Extensions (support for more than 4GB of RAM)"
-msgstr ""
+msgstr "Дадаткі фізічнага адраса (падтрымка больш за 4 ГБ RAM)"
 
 msgctxt "x86-flag"
 msgid "Machine Check Exception"
-msgstr ""
+msgstr "Adrefiekt pierahladu mašyny"
 
 msgctxt "x86-flag"
 msgid "CMPXCHG8 instruction (64-bit compare-and-swap)"
-msgstr ""
+msgstr "Інструкцыя CMPXCHG8 (параўнанне і змена на 64 бітаў)"
 
 msgctxt "x86-flag"
 msgid "Onboard APIC"
-msgstr ""
+msgstr "Набойны APIC"
 
 msgctxt "x86-flag"
 msgid "SYSENTER/SYSEXIT"
-msgstr ""
+msgstr "SYSENTER/SYSEXIT"
 
 msgctxt "x86-flag"
 msgid "Memory Type Range Registers"
-msgstr ""
+msgstr "Rehistry dyjapazonaŭ typu pamiaci"
 
 msgctxt "x86-flag"
 msgid "Page Global Enable (global bit in PDEs and PTEs)"
-msgstr ""
+msgstr "Уключэнне глабальнай старонкі (глобальны біт у PDEs і PTEs)"
 
 msgctxt "x86-flag"
 msgid "Machine Check Architecture"
-msgstr ""
+msgstr "Architektura mašynnaha kantrolu"
 
 msgctxt "x86-flag"
 msgid "CMOV instructions (conditional move) (also FCMOV)"
-msgstr ""
+msgstr "Інструкцыі CMOV (условнае перамяшчэнне) (таксама FCMOV)"
 
 msgctxt "x86-flag"
 msgid "Page Attribute Table"
-msgstr ""
+msgstr "Tablica atrybutuŭ staronki"
 
 msgctxt "x86-flag"
 msgid "36-bit PSEs (huge pages)"
-msgstr ""
+msgstr "36-бітныя PSEs (велізарныя старонкі)"
 
 msgctxt "x86-flag"
 msgid "Processor serial number"
-msgstr ""
+msgstr "Sieryjny numar pracesara"
 
 msgctxt "x86-flag"
 msgid "Cache Line Flush instruction"
-msgstr ""
+msgstr "Інструкцыя Flush лініі кэшу"
 
 msgctxt "x86-flag"
 msgid ""
 "Debug Store (buffer for debugging and profiling instructions), or "
 "alternately: digital thermal sensor"
 msgstr ""
+"Debug Store (буфер для інструкцый дыбельінгу і профіліроўкі), або "
+"альтэрнатыўна: лічбавы тэрмічны датчык"
 
 msgctxt "x86-flag"
 msgid "ACPI via MSR (temperature monitoring and clock speed modulation)"
-msgstr ""
+msgstr "ACPI праз MSR (маніторынг тэмпературы і модуляцыя хуткасці галачкі)"
 
 msgctxt "x86-flag"
 msgid "Multimedia Extensions"
-msgstr ""
+msgstr "Multymiedyjanyja pašyrenni"
 
 msgctxt "x86-flag"
 msgid "FXSAVE/FXRSTOR, CR4.OSFXSR"
-msgstr ""
+msgstr "FXSAVE/FXRSTOR, CR4.OSFXSR"
 
 msgctxt "x86-flag"
 msgid "Intel SSE vector instructions"
-msgstr ""
+msgstr "Інструкцыі вектараў Intel SSE"
 
 msgctxt "x86-flag"
 msgid "SSE2"
-msgstr ""
+msgstr "SSE2"
 
 msgctxt "x86-flag"
 msgid "CPU self snoop"
-msgstr ""
+msgstr "Самаагляд CPU"
 
 msgctxt "x86-flag"
 msgid "Hyper-Threading"
-msgstr ""
+msgstr "Hipier-teksturavannie"
 
 msgctxt "x86-flag"
 msgid "Automatic clock control (Thermal Monitor)"
-msgstr ""
+msgstr "Aŭtamatyčnaje kiravannie hadzinkaj (Thermal Monitor)"
 
 msgctxt "x86-flag"
 msgid ""
-"Intel Itanium Architecture 64-bit (not to be confused with Intel's 64-bit x86"
-" architecture with flag x86-64 or \"AMD64\" bit indicated by flag lm)"
+"Intel Itanium Architecture 64-bit (not to be confused with Intel's 64-bit "
+"x86 architecture with flag x86-64 or \"AMD64\" bit indicated by flag lm)"
 msgstr ""
+"Архітэктура Intel Itanium 64-бітная (не палічыць падобнай да 64-бітнай "
+"архітэктуры x86 Intel з флагам x86-64 або бітам \"AMD64\", які указваецца "
+"флагам lm)"
 
 msgctxt "x86-flag"
 msgid "Pending Break Enable (PBE# pin) wakeup support"
-msgstr ""
+msgstr "Падтрымка пробуджэння праз Enable Pending Break (PBE# pin)"
 
 msgctxt "x86-flag"
 msgid "SYSCALL (Fast System Call) and SYSRET (Return From Fast System Call)"
 msgstr ""
+"SYSCALL (Хуткі сістэмны выклік) і SYSRET (Вяртанне ад хуткага сістэмнага "
+"выкліку)"
 
 msgctxt "x86-flag"
 msgid "Multiprocessing Capable."
-msgstr ""
+msgstr "Mahčymasć multypracesavannia."
 
 msgctxt "x86-flag"
 msgid "Execute Disable"
@@ -3433,71 +3566,73 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "AMD MMX extensions"
-msgstr ""
+msgstr "Пашырэнні AMD MMX"
 
 msgctxt "x86-flag"
 msgid "FXSAVE/FXRSTOR optimizations"
-msgstr ""
+msgstr "Аптымізацыі FXSAVE/FXRSTOR"
 
 msgctxt "x86-flag"
 msgid "One GB pages (allows hugepagesz=1G)"
-msgstr ""
+msgstr "Адзін ГБ старонак (дазваляе hugepagesz=1G)"
 
 msgctxt "x86-flag"
 msgid "Read Time-Stamp Counter and Processor ID"
-msgstr ""
+msgstr "Чытанне Countdown Time-Stamp і ID працэсара"
 
 msgctxt "x86-flag"
 msgid "Long Mode (x86-64: amd64, also known as Intel 64, i.e. 64-bit capable)"
 msgstr ""
+"Long Mode (x86-64: amd64, таксама вядомы як Intel 64, гэта значыць здольны "
+"да 64-бітнага працыянальнага аператару)"
 
 msgctxt "x86-flag"
 msgid "3DNow! (AMD vector instructions, competing with Intel's SSE1)"
-msgstr ""
+msgstr "3DNow! (адраджэнныя інструкцыі AMD, канкуруючы з SSE1 Intel)"
 
 msgctxt "x86-flag"
 msgid "AMD 3DNow! extensions"
-msgstr ""
+msgstr "Дадаткі 3DNow! AMD"
 
 msgctxt "x86-flag"
 msgid "CPU in recovery mode"
-msgstr ""
+msgstr "CPU ў рэжыме аднаўлення"
 
 msgctxt "x86-flag"
 msgid "Longrun power control"
-msgstr ""
+msgstr "Кантроль сілкавання LongRun"
 
 msgctxt "x86-flag"
 msgid "LongRun table interface"
-msgstr ""
+msgstr "Інтэрфейс табліцы LongRun"
 
 msgctxt "x86-flag"
 msgid "Cyrix MMX extensions"
-msgstr ""
+msgstr "Дадаткі MMX Cyrix"
 
 msgctxt "x86-flag"
 msgid "AMD K6 nonstandard MTRRs"
-msgstr ""
+msgstr "Нестандартныя MTRRs AMD K6"
 
 msgctxt "x86-flag"
 msgid "Cyrix ARRs (= MTRRs)"
-msgstr ""
+msgstr "ARR Cyrix (= MTRRs)"
 
 msgctxt "x86-flag"
 msgid "Centaur MCRs (= MTRRs)"
-msgstr ""
+msgstr "MCR Centaur (= MTRRs)"
 
 msgctxt "x86-flag"
 msgid "TSC ticks at a constant rate"
-msgstr ""
+msgstr "TSC тіктуе з пастаяльнай хуткасцю"
 
 msgctxt "x86-flag"
 msgid "SMP kernel running on UP"
-msgstr ""
+msgstr "SMP ядро працуе на UP"
 
 msgctxt "x86-flag"
 msgid "Always-Running Timer"
-msgstr ""
+msgstr "Tajmier zaŭsiody pracoŭny"
 
 msgctxt "x86-flag"
 msgid "Intel Architectural PerfMon"
@@ -3505,67 +3640,67 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "Precise-Event Based Sampling"
-msgstr ""
+msgstr "Vybarka na asnovie dakładnych padziej"
 
 msgctxt "x86-flag"
 msgid "Branch Trace Store"
-msgstr ""
+msgstr "Schovišča trasie vietviaŭ"
 
 msgctxt "x86-flag"
 msgid "rep microcode works well"
-msgstr ""
+msgstr "rep мікракод працуе добра"
 
 msgctxt "x86-flag"
 msgid "AMD accumulated power mechanism"
-msgstr ""
+msgstr "Механізм назапашвання сілы AMD"
 
 msgctxt "x86-flag"
 msgid "The NOPL (0F 1F) instructions"
-msgstr ""
+msgstr "Інструкцыі NOPL (0F 1F)"
 
 msgctxt "x86-flag"
 msgid "cpu topology enum extensions"
-msgstr ""
+msgstr "Экспандыцыі enum топалогіі cpu"
 
 msgctxt "x86-flag"
 msgid "TSC is known to be reliable"
-msgstr ""
+msgstr "TSC вядомы як надзейны"
 
 msgctxt "x86-flag"
 msgid "TSC does not stop in C states"
-msgstr ""
+msgstr "TSC не спыняецца ў C-станах"
 
 msgctxt "x86-flag"
 msgid "CPU has CPUID instruction itself"
-msgstr ""
+msgstr "CPU мае саму інструкцыю CPUID"
 
 msgctxt "x86-flag"
 msgid "has extended APICID (8 bits)"
-msgstr ""
+msgstr "мае пашыраны APICID (8 бітаў)"
 
 msgctxt "x86-flag"
 msgid "multi-node processor"
-msgstr ""
+msgstr "multy-kantrolny pracesar"
 
 msgctxt "x86-flag"
 msgid "APERFMPERF"
-msgstr ""
+msgstr "APERFMPERF"
 
 msgctxt "x86-flag"
 msgid "Non lazy FPU restore"
-msgstr ""
+msgstr "аднаўленне FPU без лагацыі"
 
 msgctxt "x86-flag"
 msgid "TSC doesn't stop in S3 state"
-msgstr ""
+msgstr "TSC не спыняецца ў стане S3"
 
 msgctxt "x86-flag"
 msgid "TSC has known frequency"
-msgstr ""
+msgstr "TSC мае вядомую частату"
 
 msgctxt "x86-flag"
 msgid "CPU has recoverable machine checks"
-msgstr ""
+msgstr "CPU мае аднаўляльныя машынныя праверкі"
 
 msgctxt "x86-flag"
 msgid "SSE-3 (\"Prescott New Instructions\")"
@@ -3573,17 +3708,18 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid ""
-"Perform a Carry-Less Multiplication of Quadword instruction - accelerator for"
-" GCM)"
+"Perform a Carry-Less Multiplication of Quadword instruction - accelerator "
+"for GCM)"
 msgstr ""
+"Выкананне множання з меншым карытам інструкцыі Quadword — актыватар для GCM)"
 
 msgctxt "x86-flag"
 msgid "64-bit Debug Store"
-msgstr ""
+msgstr "64-бітны Debug Store"
 
 msgctxt "x86-flag"
 msgid "Monitor/Mwait support (Intel SSE3 supplements)"
-msgstr ""
+msgstr "падтрымка Monitor/Mwait (дапаўненні Intel SSE3)"
 
 msgctxt "x86-flag"
 msgid "CPL Qual. Debug Store"
@@ -3591,141 +3727,146 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "Hardware virtualization, Intel VMX"
-msgstr ""
+msgstr "Віртуалізацыя апаратнага забеспячэння, Intel VMX"
 
 msgctxt "x86-flag"
 msgid "Safer mode TXT (TPM support)"
-msgstr ""
+msgstr "Безпечны рэжым TXT (падтрымка TPM)"
 
 msgctxt "x86-flag"
 msgid "Enhanced SpeedStep"
-msgstr ""
+msgstr "Удасканалены SpeedStep"
 
 msgctxt "x86-flag"
 msgid "Thermal Monitor 2"
-msgstr ""
+msgstr "Termalny manitor 2"
 
 msgctxt "x86-flag"
 msgid "Supplemental SSE-3"
-msgstr ""
+msgstr "Дадатковы SSE-3"
 
 msgctxt "x86-flag"
 msgid "Context ID"
-msgstr ""
+msgstr "Контэкстны ID"
 
 msgctxt "x86-flag"
 msgid "silicon debug"
-msgstr ""
+msgstr "dyblinh na kredycie"
 
 msgctxt "x86-flag"
 msgid "Fused multiply-add"
-msgstr ""
+msgstr "zlitaje multyplikavaje plus-addzialennie"
 
 msgctxt "x86-flag"
 msgid "CMPXCHG16B"
-msgstr ""
+msgstr "CMPXCHG16B"
 
 msgctxt "x86-flag"
 msgid "Send Task Priority Messages"
-msgstr ""
+msgstr "Pierasyłka paviedamlenniaŭ pryjarytetu zadač"
 
 msgctxt "x86-flag"
 msgid "Performance Capabilities"
-msgstr ""
+msgstr "Mahčymasci pradukcyjnasci"
 
 msgctxt "x86-flag"
 msgid "Process Context Identifiers"
-msgstr ""
+msgstr "Idenfikatary kantekstu pracesaŭ"
 
 msgctxt "x86-flag"
 msgid "Direct Cache Access"
-msgstr ""
+msgstr "Dastup da keša ŭpramuju"
 
 msgctxt "x86-flag"
 msgid "SSE-4.1"
-msgstr ""
+msgstr "SSE-4.1"
 
 msgctxt "x86-flag"
 msgid "SSE-4.2"
-msgstr ""
+msgstr "SSE-4.2"
 
 msgctxt "x86-flag"
 msgid "x2APIC"
-msgstr ""
+msgstr "x2APIC"
 
 msgctxt "x86-flag"
 msgid "Move Data After Swapping Bytes instruction"
-msgstr ""
+msgstr "Instrukcyja pieramiaščennia danych pasla abmienu bajtami"
 
 msgctxt "x86-flag"
 msgid ""
-"Return the Count of Number of Bits Set to 1 instruction (Hamming weight, i.e."
-" bit count)"
+"Return the Count of Number of Bits Set to 1 instruction (Hamming weight, "
+"i.e. bit count)"
 msgstr ""
+"Viartać kolkasć instrukcyj, u jakich kolkasć bitoŭ, ustalavanych na 1 (vaha "
+"Cheminha, heta značyć kolkasć bitoŭ)"
 
 msgctxt "x86-flag"
 msgid "Tsc deadline timer"
-msgstr ""
+msgstr "Таймер тэрміну Tsc"
 
 msgctxt "x86-flag"
 msgid "Advanced Encryption Standard"
-msgstr ""
+msgstr "Standart pašyranaj zašyfroŭki"
 
 msgctxt "x86-flag"
 msgid "Advanced Encryption Standard (New Instructions)"
-msgstr ""
+msgstr "Standart pašyranaj zašyfroŭki (Novyja instrukcyi)"
 
 msgctxt "x86-flag"
 msgid "Save Processor Extended States: also provides XGETBY,XRSTOR,XSETBY"
 msgstr ""
+"Сачыць пашыраныя станы працэсара: таксама забяспечвае XGETBY, XRSTOR, XSETBY"
 
 msgctxt "x86-flag"
 msgid "Advanced Vector Extensions"
-msgstr ""
+msgstr "Pašyranyja viektarnyja pašyrenni"
 
 msgctxt "x86-flag"
 msgid "16-bit fp conversions (CVT16)"
-msgstr ""
+msgstr "Пераўтварэнні 16-бітных fp (CVT16)"
 
 msgctxt "x86-flag"
 msgid "Read Random Number from hardware random number generator instruction"
 msgstr ""
+"Instrukcyja čytannia vypadkovaha liku z hienieratara vypadkovych likoŭ "
+"aparaturazdzieła"
 
 msgctxt "x86-flag"
 msgid "Running on a hypervisor"
-msgstr ""
+msgstr "Ruch u chipiervizary"
 
 msgctxt "x86-flag"
 msgid "Random Number Generator present (xstore)"
-msgstr ""
+msgstr "Генератар выпадковых лікоў даступны (xstore)"
 
 msgctxt "x86-flag"
 msgid "Random Number Generator enabled"
-msgstr ""
+msgstr "Hienieratar vypadkovych likoŭ uklučany"
 
 msgctxt "x86-flag"
 msgid "on-CPU crypto (xcrypt)"
-msgstr ""
+msgstr "крыптакіраванне на CPU (xcrypt)"
 
 msgctxt "x86-flag"
 msgid "on-CPU crypto enabled"
-msgstr ""
+msgstr "крыптакіраванне на CPU ўключанае"
 
 msgctxt "x86-flag"
 msgid "Advanced Cryptography Engine v2"
-msgstr ""
+msgstr "Пашыраная крыпталагічная магутнасць v2"
 
 msgctxt "x86-flag"
 msgid "ACE v2 enabled"
-msgstr ""
+msgstr "ACE v2 уключанае"
 
 msgctxt "x86-flag"
 msgid "PadLock Hash Engine"
-msgstr ""
+msgstr "Hash-механізм PadLock"
 
 msgctxt "x86-flag"
 msgid "PHE enabled"
-msgstr ""
+msgstr "PHE уключанае"
 
 msgctxt "x86-flag"
 msgid "PadLock Montgomery Multiplier"
@@ -3733,79 +3874,84 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "PMM enabled"
-msgstr ""
+msgstr "PMM уключанае"
 
 msgctxt "x86-flag"
 msgid "Load AH from Flags (LAHF) and Store AH into Flags (SAHF) in long mode"
 msgstr ""
+"Запампоўванне AH з Flags (LAHF) і захаванне AH у Flags (SAHF) у long-рэжыме"
 
 msgctxt "x86-flag"
 msgid "If yes HyperThreading not valid"
-msgstr ""
+msgstr "Калі так, HyperThreading не дазволены"
 
 msgctxt "x86-flag"
 msgid "\"Secure virtual machine\": AMD-V"
-msgstr ""
+msgstr "\"Бяспечная віртуальная машына\": AMD-V"
 
 msgctxt "x86-flag"
 msgid "Extended APIC space"
-msgstr ""
+msgstr "Пашыраныя прасторы APIC"
 
 msgctxt "x86-flag"
 msgid "CR8 in 32-bit mode"
-msgstr ""
+msgstr "CR8 у 32-бітным рэжыме"
 
 msgctxt "x86-flag"
 msgid "Advanced Bit Manipulation"
-msgstr ""
+msgstr "Pašyranaja apracoŭka bitavych elemientaŭ"
 
 msgctxt "x86-flag"
 msgid "SSE-4A"
-msgstr ""
+msgstr "SSE-4A"
 
 msgctxt "x86-flag"
 msgid ""
 "indicates if a GP exception is generated when some legacy SSE instructions "
 "operate on unaligned data"
 msgstr ""
+"паказвае, ці ўзнікае выключэнне GP, калі некаторыя легіярныя інструкцыі SSE "
+"абрабляюць даныя без выраўноўвання"
 
 msgctxt "x86-flag"
 msgid "3DNow prefetch instructions"
-msgstr ""
+msgstr "інструкцыі перазапасу 3DNow"
 
 msgctxt "x86-flag"
 msgid ""
-"indicates OS Visible Workaround, which allows the OS to work around processor"
-" errata."
+"indicates OS Visible Workaround, which allows the OS to work around "
+"processor errata."
 msgstr ""
+"паказвае OS Visible Workaround, які дазваляе OS адаптавацца да памылак "
+"працэсара."
 
 msgctxt "x86-flag"
 msgid "Instruction Based Sampling"
-msgstr ""
+msgstr "Vybarka na asnovie instrukcyj"
 
 msgctxt "x86-flag"
 msgid "extended AVX instructions"
-msgstr ""
+msgstr "пашыраныя інструкцыі AVX"
 
 msgctxt "x86-flag"
 msgid "SKINIT/STGI instructions"
-msgstr ""
+msgstr "інструкцыі SKINIT/STGI"
 
 msgctxt "x86-flag"
 msgid "Watchdog timer"
-msgstr ""
+msgstr "таймер Watchdog"
 
 msgctxt "x86-flag"
 msgid "Light Weight Profiling"
-msgstr ""
+msgstr "Lohkaje profiliravannie"
 
 msgctxt "x86-flag"
 msgid "4 operands MAC instructions"
-msgstr ""
+msgstr "інструкцыі MAC з 4 аперандамі"
 
 msgctxt "x86-flag"
 msgid "translation cache extension"
-msgstr ""
+msgstr "pašyrennie kešu pieraŭtvarenniaŭ"
 
 msgctxt "x86-flag"
 msgid "NodeId MSR"
@@ -3813,47 +3959,47 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "Trailing Bit Manipulation"
-msgstr ""
+msgstr "Manipulacyja bitami ŭ kaniec"
 
 msgctxt "x86-flag"
 msgid "Topology Extensions CPUID leafs"
-msgstr ""
+msgstr "Дадаткі топалогіі CPUID leafs"
 
 msgctxt "x86-flag"
 msgid "Core Performance Counter Extensions"
-msgstr ""
+msgstr "Dadatki dla sčietčyka pradukcyjnasci jadra"
 
 msgctxt "x86-flag"
 msgid "NB Performance Counter Extensions"
-msgstr ""
+msgstr "Дадаткі для счетчыка прадукцыйнасці NB"
 
 msgctxt "x86-flag"
 msgid "data breakpoint extension"
-msgstr ""
+msgstr "dadatak dla pieraryvu danych"
 
 msgctxt "x86-flag"
 msgid "performance time-stamp counter"
-msgstr ""
+msgstr "sčietčyk čas-stempa pradukcyjnasci"
 
 msgctxt "x86-flag"
 msgid "L2 Performance Counter Extensions"
-msgstr ""
+msgstr "Дадаткі для счетчыка прадукцыйнасці L2"
 
 msgctxt "x86-flag"
 msgid "MWAIT extension (MONITORX/MWAITX)"
-msgstr ""
+msgstr "дадатак MWAIT (MONITORX/MWAITX)"
 
 msgctxt "x86-flag"
 msgid "Intel CPUID Faulting"
-msgstr ""
+msgstr "Парушэнні CPUID Intel"
 
 msgctxt "x86-flag"
 msgid "AMD Core Performance Boost"
-msgstr ""
+msgstr "Павышэнне прадукцыйнасці ядра AMD"
 
 msgctxt "x86-flag"
 msgid "IA32_ENERGY_PERF_BIAS support"
-msgstr ""
+msgstr "падтрымка IA32_ENERGY_PERF_BIAS"
 
 msgctxt "x86-flag"
 msgid "AMD HW-PState"
@@ -3865,35 +4011,37 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "Intel Processor Tracing"
-msgstr ""
+msgstr "Adsočvannie pracesaraŭ Intel"
 
 msgctxt "x86-flag"
 msgid "Kernel PAge Table Isolation Enabled"
-msgstr ""
+msgstr "Ізоляцыя табліцы PAge Kernel уключана"
 
 msgctxt "x86-flag"
 msgid "Set/clear IBRS on kernel entry/exit"
-msgstr ""
+msgstr "Усталяванне/чыстка IBRS пры ўваходзе/выходзе з kernel"
 
 msgctxt "x86-flag"
 msgid "Speculative Store Bypass Disable"
-msgstr ""
+msgstr "Adklučennie pierasoŭvannia spiekulatyŭnaha schovišča"
 
 msgctxt "x86-flag"
 msgid "Indirect Branch Restricted Speculation"
-msgstr ""
+msgstr "Spiekulacyja z abmiežavanniem niepasrednych kryteryjaŭ pierachodu"
 
 msgctxt "x86-flag"
 msgid "Indirect Branch Prediction Barrier without guaranteed RSB flush"
 msgstr ""
+"Бар'ер прадказання непрамых крытэрыяў пераходу без гарантаванага вымацавання"
+" RSB"
 
 msgctxt "x86-flag"
 msgid "Single Thread Indirect Branch Predictors"
-msgstr ""
+msgstr "Pradkazalniki niepasrednych kryteryjaŭ pierachodu dla adnaho pracesu"
 
 msgctxt "x86-flag"
 msgid "Enhanced IBRS"
-msgstr ""
+msgstr "Удасканалены IBRS"
 
 msgctxt "x86-flag"
 msgid "Intel TPR Shadow"
@@ -3917,23 +4065,23 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "prefer VMMCALL to VMCALL"
-msgstr ""
+msgstr "prefer VMMCALL да VMCALL"
 
 msgctxt "x86-flag"
 msgid "Intel Extended Page Table access-dirty bit"
-msgstr ""
+msgstr "Intel Extended Page Table access-dirty біт"
 
 msgctxt "x86-flag"
 msgid "AVX512 BFLOAT16 instructions"
-msgstr ""
+msgstr "AVX512 BFLOAT16 інструкцыі"
 
 msgctxt "x86-flag"
 msgid "{RD/WR}{FS/GS}BASE instructions"
-msgstr ""
+msgstr "{RD/WR}{FS/GS}BASE інструкцыі"
 
 msgctxt "x86-flag"
 msgid "TSC adjustment MSR"
-msgstr ""
+msgstr "TSC адаптацыя MSR"
 
 msgctxt "x86-flag"
 msgid "Software Guard Extensions"
@@ -3941,111 +4089,112 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "1st group bit manipulation extensions"
-msgstr ""
+msgstr "pašyrenni apracoŭki bitaŭ 1-j hrupy"
 
 msgctxt "x86-flag"
 msgid "Hardware Lock Elision"
-msgstr ""
+msgstr "Elision aparatnaha zabłakiravannia"
 
 msgctxt "x86-flag"
 msgid "AVX2 instructions"
-msgstr ""
+msgstr "AVX2 інструкцыі"
 
 msgctxt "x86-flag"
 msgid "Supervisor Mode Execution Protection"
-msgstr ""
+msgstr "Abarona vykanannia ŭ režymie supiervizara"
 
 msgctxt "x86-flag"
 msgid "2nd group bit manipulation extensions"
-msgstr ""
+msgstr "Dadatki da apracoŭki bitaŭ druhoj hrupy"
 
 msgctxt "x86-flag"
 msgid "Enhanced REP MOVSB/STOSB"
-msgstr ""
+msgstr "Удасканалены REP MOVSB/STOSB"
 
 msgctxt "x86-flag"
 msgid "Invalidate Processor Context ID"
-msgstr ""
+msgstr "Прыпыненне значэння ID кантэксту працэсара"
 
 msgctxt "x86-flag"
 msgid "Invalidate Processor Context ID (Single)"
-msgstr ""
+msgstr "Прыпыненне значэння ID кантэксту працэсара (адзінкавы)"
 
 msgctxt "x86-flag"
 msgid "Restricted Transactional Memory"
-msgstr ""
+msgstr "Abmiežavanaja tranzakcyjnaja pamiać"
 
 msgctxt "x86-flag"
 msgid "Cache QoS Monitoring"
-msgstr ""
+msgstr "Маніторынг QoS кэша"
 
 msgctxt "x86-flag"
 msgid "Memory Protection Extension"
-msgstr ""
+msgstr "Dadatak da abarony pamiaci"
 
 msgctxt "x86-flag"
 msgid "AVX-512 foundation"
-msgstr ""
+msgstr "Аснова AVX-512"
 
 msgctxt "x86-flag"
 msgid "AVX-512 Double/Quad instructions"
-msgstr ""
+msgstr "Інструкцыі AVX-512 Double/Quad"
 
 msgctxt "x86-flag"
 msgid "The RDSEED instruction"
-msgstr ""
+msgstr "Інструкцыя RDSEED"
 
 msgctxt "x86-flag"
 msgid "The ADCX and ADOX instructions"
-msgstr ""
+msgstr "Інструкцыі ADCX і ADOX"
 
 msgctxt "x86-flag"
 msgid "Supervisor Mode Access Prevention"
-msgstr ""
+msgstr "Praduchilennie dostupu ŭ režym supiervizara"
 
 msgctxt "x86-flag"
 msgid "AVX-512 Integer Fused Multiply-Add instructions"
 msgstr ""
+"Інструкцыі AVX-512 для пералічэння з зліццю з множаннем і даданнем цэлага"
 
 msgctxt "x86-flag"
 msgid "CLFLUSHOPT instruction"
-msgstr ""
+msgstr "Інструкцыя CLFLUSHOPT"
 
 msgctxt "x86-flag"
 msgid "CLWB instruction"
-msgstr ""
+msgstr "Інструкцыя CLWB"
 
 msgctxt "x86-flag"
 msgid "AVX-512 Prefetch"
-msgstr ""
+msgstr "Перазавантажэнне AVX-512"
 
 msgctxt "x86-flag"
 msgid "AVX-512 Exponential and Reciprocal"
-msgstr ""
+msgstr "Экспоненцыйныя і адваротныя функцыі AVX-512"
 
 msgctxt "x86-flag"
 msgid "AVX-512 Conflict Detection"
-msgstr ""
+msgstr "Выяўленне канфліктаў AVX-512"
 
 msgctxt "x86-flag"
 msgid "SHA1/SHA256 Instruction Extensions"
-msgstr ""
+msgstr "Дадаткі да інструкцый SHA1/SHA256"
 
 msgctxt "x86-flag"
 msgid "AVX-512 Byte/Word instructions"
-msgstr ""
+msgstr "Інструкцыі AVX-512 для байтаў/словаў"
 
 msgctxt "x86-flag"
 msgid "AVX-512 128/256 Vector Length extensions"
-msgstr ""
+msgstr "Дадаткі да даўжыні вектараў AVX-512 128/256"
 
 msgctxt "x86-flag"
 msgid "VERW clears CPU buffers"
-msgstr ""
+msgstr "VERW вымае буферы CPU"
 
 msgctxt "x86-flag"
 msgid "Flush L1D cache"
-msgstr ""
+msgstr "Выпампванне кэша L1D"
 
 msgctxt "x86-flag"
 msgid "IA32_ARCH_CAPABILITIES MSR (Intel)"
@@ -4053,19 +4202,19 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "Optimized XSAVE"
-msgstr ""
+msgstr "Аптымаванае XSAVE"
 
 msgctxt "x86-flag"
 msgid "XSAVEC"
-msgstr ""
+msgstr "XSAVEC"
 
 msgctxt "x86-flag"
 msgid "XGETBV with ECX = 1"
-msgstr ""
+msgstr "XGETBV з ECX = 1"
 
 msgctxt "x86-flag"
 msgid "XSAVES/XRSTORS"
-msgstr ""
+msgstr "XSAVES/XRSTORS"
 
 msgctxt "x86-flag"
 msgid "LLC QoS"
@@ -4073,39 +4222,39 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "LLC occupancy monitoring"
-msgstr ""
+msgstr "Назіранне за займальнасцю LLC"
 
 msgctxt "x86-flag"
 msgid "LLC total MBM monitoring"
-msgstr ""
+msgstr "Назіранне агульнага MBM LLC"
 
 msgctxt "x86-flag"
 msgid "LLC local MBM monitoring"
-msgstr ""
+msgstr "Лакальнае назіранне MBM LLC"
 
 msgctxt "x86-flag"
 msgid "AC for split lock"
-msgstr ""
+msgstr "AC для split lock"
 
 msgctxt "x86-flag"
 msgid "CLZERO instruction"
-msgstr ""
+msgstr "Інструкцыя CLZERO"
 
 msgctxt "x86-flag"
 msgid "instructions retired performance counter"
-msgstr ""
+msgstr "sčytč pa pradukcyjnasci, vyviedzienyja instrukcyi"
 
 msgctxt "x86-flag"
 msgid "Always save/restore FP error pointers"
-msgstr ""
+msgstr "Заўсёды захоўваць/перазапамінаць маркеры памылак FP"
 
 msgctxt "x86-flag"
 msgid "WBNOINVD instruction"
-msgstr ""
+msgstr "Інструкцыя WBNOINVD"
 
 msgctxt "x86-flag"
 msgid "digital thermal sensor"
-msgstr ""
+msgstr "ličbavy termalny datčyk"
 
 msgctxt "x86-flag"
 msgid "Intel Dynamic Acceleration"
@@ -4113,7 +4262,7 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "Always Running APIC Timer"
-msgstr ""
+msgstr "APIC Timer, заўсёды працуючы"
 
 msgctxt "x86-flag"
 msgid "Intel Power Limit Notification"
@@ -4125,151 +4274,151 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "Intel Hardware P-states"
-msgstr ""
+msgstr "P-stany aparatnaha zabiespiačennia Intel"
 
 msgctxt "x86-flag"
 msgid "HWP notification"
-msgstr ""
+msgstr "Paviedamlennie HWP"
 
 msgctxt "x86-flag"
 msgid "HWP Activity Window"
-msgstr ""
+msgstr "Vokna aktyŭnasci HWP"
 
 msgctxt "x86-flag"
 msgid "HWP Energy Performance Preference"
-msgstr ""
+msgstr "Pieravaha enierhietyčnych pakazčykaŭ HWP"
 
 msgctxt "x86-flag"
 msgid "HWP package-level request"
-msgstr ""
+msgstr "Zapyt na ŭzroŭni pakieta HWP"
 
 msgctxt "x86-flag"
 msgid "AMD Nested Page Table support"
-msgstr ""
+msgstr "Padtrymka ŭkładzienych tablic staronak AMD"
 
 msgctxt "x86-flag"
 msgid "AMD LBR Virtualization support"
-msgstr ""
+msgstr "Padtrymka virtualizacyi LBR AMD"
 
 msgctxt "x86-flag"
 msgid "AMD SVM locking MSR"
-msgstr ""
+msgstr "Запарушэнне MSR праз AMD SVM"
 
 msgctxt "x86-flag"
 msgid "AMD SVM next_rip save"
-msgstr ""
+msgstr "Сачынка next_rip у AMD SVM"
 
 msgctxt "x86-flag"
 msgid "AMD TSC scaling support"
-msgstr ""
+msgstr "Падтрымка масштабавання TSC"
 
 msgctxt "x86-flag"
 msgid "AMD VMCB clean bits support"
-msgstr ""
+msgstr "Падтрымка чыстых бітов VMCB"
 
 msgctxt "x86-flag"
 msgid "AMD flush-by-ASID support"
-msgstr ""
+msgstr "Падтрымка flush-by-ASID у AMD"
 
 msgctxt "x86-flag"
 msgid "AMD Decode Assists support"
-msgstr ""
+msgstr "Падтрымка Decode Assists у AMD"
 
 msgctxt "x86-flag"
 msgid "AMD filtered pause intercept"
-msgstr ""
+msgstr "Interpiektavana pieraspracoŭka pa paŭzy z filtram"
 
 msgctxt "x86-flag"
 msgid "AMD pause filter threshold"
-msgstr ""
+msgstr "Пралічэнне фільтра паўзы у AMD"
 
 msgctxt "x86-flag"
 msgid "Virtual Interrupt Controller"
-msgstr ""
+msgstr "Virtualny kantroler intervału"
 
 msgctxt "x86-flag"
 msgid "Virtual VMSAVE VMLOAD"
-msgstr ""
+msgstr "Віртуальная VMSAVE, VMLOAD"
 
 msgctxt "x86-flag"
 msgid "AVX512 Vector Bit Manipulation instructions"
-msgstr ""
+msgstr "Інструкцыі маніпуляцыі вектаральнымі бітамі AVX512"
 
 msgctxt "x86-flag"
 msgid "User Mode Instruction Protection"
-msgstr ""
+msgstr "Abarona instrukcyj u režymie karystalnika"
 
 msgctxt "x86-flag"
 msgid "Protection Keys for Userspace"
-msgstr ""
+msgstr "Klučy abarony dla pality karystalnikaŭ"
 
 msgctxt "x86-flag"
 msgid "OS Protection Keys Enable"
-msgstr ""
+msgstr "Uklučennie klučoŭ abarony OS"
 
 msgctxt "x86-flag"
 msgid "Additional AVX512 Vector Bit Manipulation instructions"
-msgstr ""
+msgstr "Дадатковыя інструкцыі маніпуляцыі вектарамі AVX512"
 
 msgctxt "x86-flag"
 msgid "Galois Field New instructions"
-msgstr ""
+msgstr "Novyja instrukcyi pola Hałaj"
 
 msgctxt "x86-flag"
 msgid "Vector AES"
-msgstr ""
+msgstr "Вектор AES"
 
 msgctxt "x86-flag"
 msgid "Carry-Less Multiplication Double QuadWord"
-msgstr ""
+msgstr "Pamnožennie z mienšym pieranosam, dvuchkvadryvalnaje"
 
 msgctxt "x86-flag"
 msgid "Vector Neural Network Instructions"
-msgstr ""
+msgstr "Instrukcyi viektarnych niejronnych sietak"
 
 msgctxt "x86-flag"
 msgid "Support for VPOPCNT[B,W] and VPSHUF-BITQMB instructions"
-msgstr ""
+msgstr "Падтрымка інструкцый VPOPCNT[B,W] і VPSHUF-BITQMB"
 
 msgctxt "x86-flag"
 msgid "POPCNT for vectors of DW/DQ"
-msgstr ""
+msgstr "POPCNT для вектараў DW/DQ"
 
 msgctxt "x86-flag"
 msgid "RDPID instruction"
-msgstr ""
+msgstr "Інструкцыя RDPID"
 
 msgctxt "x86-flag"
 msgid "Software Guard Extensions Launch Control"
-msgstr ""
+msgstr "Launch Control экспансій праграмнага кантролю абароны"
 
 msgctxt "x86-flag"
 msgid "MCA overflow recovery support"
-msgstr ""
+msgstr "Падтрымка аднаўлення пераліваў MCA"
 
 msgctxt "x86-flag"
 msgid "uncorrectable error containment and recovery"
-msgstr ""
+msgstr "Zachavannie i adnaŭlennie niepieraadołnaha pamyłkaŭ"
 
 msgctxt "x86-flag"
 msgid "Scalable MCA"
-msgstr ""
+msgstr "Маштабавальная MCA"
 
 msgctxt "x86-flag"
 msgid "Fast Short Rep Mov"
-msgstr ""
+msgstr "Хуткае кароткае Rep Move"
 
 msgctxt "x86-flag"
 msgid "Intel F00F bug"
-msgstr ""
+msgstr "Баг Intel F00F"
 
 msgctxt "x86-flag"
 msgid "FPU FDIV"
-msgstr ""
+msgstr "FPU FDIV"
 
 msgctxt "x86-flag"
 msgid "Cyrix 6x86 coma"
-msgstr ""
+msgstr "Кома Cyrix 6x86"
 
 msgctxt "x86-flag"
 msgid "AMD Erratum 383"
@@ -4281,248 +4430,250 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "Bad local APIC aka 11AP"
-msgstr ""
+msgstr "Шкодны лакальны APIC, або 11AP"
 
 msgctxt "x86-flag"
 msgid "FXSAVE leaks FOP/FIP/FOP"
-msgstr ""
+msgstr "Праліванні FXSAVE FOP/FIP/FOP"
 
 msgctxt "x86-flag"
 msgid "AAI65, CLFLUSH required before MONITOR"
-msgstr ""
+msgstr "AAI65, CLFLUSH неабходны перад MONITOR"
 
 msgctxt "x86-flag"
 msgid "SYSRET doesn't fix up SS attrs"
-msgstr ""
+msgstr "SYSRET не выпраўляе SS атрыбуты"
 
 msgctxt "x86-flag"
 msgid "IRET to 16-bit SS corrupts ESP/RSP high bits"
-msgstr ""
+msgstr "IRET у 16-бітны SS парушае высокія біты ESP/RSP"
 
 msgctxt "x86-flag"
 msgid "Nulling a selector preserves the base"
-msgstr ""
+msgstr "Nulling selector захоўвае базу"
 
 msgctxt "x86-flag"
 msgid "SWAPGS without input dep on GS"
-msgstr ""
+msgstr "SWAPGS без ўваходных дэп на GS"
 
 msgctxt "x86-flag"
 msgid "IPI required to wake up remote CPU"
-msgstr ""
+msgstr "IPI патрабуецца для разбуджэння аддаленай CPU"
 
 msgctxt "x86-flag"
 msgid ""
 "CPU is affected by meltdown attack and needs kernel page table isolation"
 msgstr ""
+"CPU пацярпеў ад атакі meltdown і патрабуе ізаляцыі табліцы старонак ядра"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by Spectre variant 1 attack with conditional branches"
-msgstr ""
+msgstr "CPU пацярпеў ад атакі Spectre variant 1 з умовнымі ветвленнямі"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by Spectre variant 2 attack with indirect branches"
-msgstr ""
+msgstr "CPU пацярпеў ад атакі Spectre variant 2 з непрамымі ветвленнямі"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by speculative store bypass attack"
-msgstr ""
+msgstr "CPU пацярпеў ад атакі байпасу спекулятыўнага складу"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by L1 Terminal Fault"
-msgstr ""
+msgstr "CPU пацярпеў ад L1 Terminal Fault"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by Microarchitectual data sampling"
-msgstr ""
+msgstr "CPU пацярпеў ад микраархітэктурнага вымярэння даных"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by speculation through SWAPGS"
-msgstr ""
+msgstr "CPU пацярпеў ад спекуляцыі праз SWAPGS"
 
 msgctxt "x86-flag"
 msgid "CPU may incur MCE during certain page attribute changes"
-msgstr ""
+msgstr "CPU можа атрымаць MCE падчас пэўных змен атрыбуту старонкі"
 
 msgctxt "x86-flag"
 msgid "CPU may leak RNG bits if not mitigated"
-msgstr ""
+msgstr "CPU можа праліваць біты RNG, калі не ўжываюцца сродкі памяншэння"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by Proccesor MMIO Stale Data vulnerbilities"
-msgstr ""
+msgstr "CPU пацярпеў з-за ўразлівасцей Proccesor MMIO Stale Data"
 
 msgctxt "x86-flag"
 msgid "MMIO State Data status is unknown"
-msgstr ""
+msgstr "Статус даных MMIO невядомы"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by RETBleed"
-msgstr ""
+msgstr "CPU пацярпеў ад RETBleed"
 
 msgctxt "x86-flag"
 msgid "EIBRS is vulnerable to Post Barrier Address Predictions"
-msgstr ""
+msgstr "EIBRS уразлівы да Post Barrier Address Predictions"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by Gather Data Sampling"
-msgstr ""
+msgstr "CPU пацярпеў ад Gather Data Sampling"
 
 msgctxt "x86-flag"
 msgid "AMD BTB untrain RETs"
-msgstr ""
+msgstr "AMD BTB не трэніруе RETs"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by Branch History Injection"
-msgstr ""
+msgstr "CPU пацярпеў ад Branch History Injection"
 
 msgctxt "x86-flag"
 msgid "IBPB omits return target predictions"
-msgstr ""
+msgstr "IBPB прапускае прадказанні мэт вяртання"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by Spectre variant 2 attack between user processes"
 msgstr ""
+"CPU пацярпеў ад нападу Spectre variant 2 паміж працэсамі карыстальніка"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by Indirect Target Selection"
-msgstr ""
+msgstr "CPU пацярпеў ад непасрэднага выбару мэт"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by ITS, VMX is not affected"
-msgstr ""
+msgstr "CPU пацярпеў ад ITS, VMX не пацярпеў"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by Transient Scheduler Attacks"
-msgstr ""
+msgstr "CPU пацярпеў ад транзіентных нападак на распарадчык"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by VMSCAPE attacks from guests"
-msgstr ""
+msgstr "CPU пацярпваецца ад нападаў VMSCAPE з боку гостаў"
 
 msgctxt "x86-flag"
 msgid "temperature sensor"
-msgstr ""
+msgstr "datčyk tempieratury"
 
 msgctxt "x86-flag"
 msgid "frequency id control"
-msgstr ""
+msgstr "кіраванне частатой ID"
 
 msgctxt "x86-flag"
 msgid "voltage id control"
-msgstr ""
+msgstr "кіраванне напружаннем ID"
 
 msgctxt "x86-flag"
 msgid "thermal trip"
-msgstr ""
+msgstr "termičny pryvid"
 
 msgctxt "x86-flag"
 msgid "hardware thermal control"
-msgstr ""
+msgstr "termičnaje kiravannie aparatnymi kampanientami"
 
 msgctxt "x86-flag"
 msgid "software thermal control"
-msgstr ""
+msgstr "termičnaje kiravannie prahramnymi kampanientami"
 
 msgctxt "x86-flag"
 msgid "100 MHz multiplier control"
-msgstr ""
+msgstr "kiravannie multyplikataram 100 MHc"
 
 msgctxt "x86-flag"
 msgid "hardware P-state control"
-msgstr ""
+msgstr "кіраванне станам P апаратных кампанентаў"
 
 msgctxt "x86-flag"
 msgid "core performance boost"
-msgstr ""
+msgstr "pavyšennie pradukcyjnasci jadra"
 
 msgctxt "x86-flag"
 msgid "Readonly aperf/mperf"
-msgstr ""
+msgstr "Tolki dla čytannia aperf/mperf"
 
 msgctxt "x86-flag"
 msgid "processor feedback interface"
-msgstr ""
+msgstr "interfiejs zvarotnych sihnałaŭ pracesara"
 
 msgctxt "x86-flag"
 msgid "accumulated power mechanism"
-msgstr ""
+msgstr "miechanizm nazapašvannia siłkavannia"
 
 msgid "Interfaces"
-msgstr ""
+msgstr "Interfiejsy"
 
 msgid "IP Connections"
-msgstr ""
+msgstr "IP-злучэнні"
 
 msgid "Routing Table"
-msgstr ""
+msgstr "Tablica maršrutyvannia"
 
 msgid "ARP Table"
-msgstr ""
+msgstr "Табліца ARP"
 
 msgid "DNS Servers"
-msgstr ""
+msgstr "DNS-серверы"
 
 msgid "Statistics"
-msgstr ""
+msgstr "Statystyka"
 
 msgid "Shared Directories"
-msgstr ""
+msgstr "Ahulnyja katałohi"
 
 # Matched against installed GNOME translation catalogs.
 msgid "IP Address"
 msgstr "IP-adras"
 
 msgid "MAC Address"
-msgstr ""
+msgstr "MAC-адрас"
 
 msgid "SAMBA"
-msgstr ""
+msgstr "SAMBA"
 
 msgid "NFS"
-msgstr ""
+msgstr "NFS"
 
 msgid "Name Servers"
-msgstr ""
+msgstr "Sierviery imionaŭ"
 
 msgid "Connections"
-msgstr ""
+msgstr "Złučenni"
 
 msgid "Local Address"
-msgstr ""
+msgstr "Łakalny adras"
 
 msgid "Foreign Address"
-msgstr ""
+msgstr "Zniešni adras"
 
 # Matched against installed GNOME translation catalogs.
 msgid "State"
 msgstr "Stan"
 
 msgid "Sent"
-msgstr ""
+msgstr "Pošli"
 
 msgid "Received"
-msgstr ""
+msgstr "Pryniata"
 
 msgid "IP routing table"
-msgstr ""
+msgstr "Табліца маршрутывання IP"
 
 msgid "Destination/Gateway"
-msgstr ""
+msgstr "Meta/Šluz"
 
 msgid "Mask"
-msgstr ""
+msgstr "Maska"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Network"
 msgstr "Sietka"
 
 msgid "Gathers information about this computer's network connection"
-msgstr ""
+msgstr "Zbiraje infarmacyju pra sietkavy złučennie hetaj kampjutarnaj pryłady"
 
 msgctxt "wi-op-mode"
 msgid "Auto"
-msgstr ""
+msgstr "Aŭto"
 
 msgctxt "wi-op-mode"
 msgid "Ad-Hoc"
@@ -4530,23 +4681,23 @@ msgstr ""
 
 msgctxt "wi-op-mode"
 msgid "Managed"
-msgstr ""
+msgstr "Kiravanaje"
 
 msgctxt "wi-op-mode"
 msgid "Master"
-msgstr ""
+msgstr "Mastar"
 
 msgctxt "wi-op-mode"
 msgid "Repeater"
-msgstr ""
+msgstr "Pieradačnik"
 
 msgctxt "wi-op-mode"
 msgid "Secondary"
-msgstr ""
+msgstr "Druhasny"
 
 msgctxt "wi-op-mode"
 msgid "(Unknown)"
-msgstr ""
+msgstr "(Nie viadoma)"
 
 msgctxt "net-if-type"
 msgid "Ethernet"
@@ -4554,311 +4705,315 @@ msgstr ""
 
 msgctxt "net-if-type"
 msgid "Loopback"
-msgstr ""
+msgstr "Łupbek"
 
 msgctxt "net-if-type"
 msgid "Point-to-Point"
-msgstr ""
+msgstr "Ad kropki da kropki"
 
 msgctxt "net-if-type"
 msgid "Wireless"
-msgstr ""
+msgstr "Biespravadny"
 
 msgctxt "net-if-type"
 msgid "Virtual Point-to-Point (TUN)"
-msgstr ""
+msgstr "Віртуальны Point-to-Point (TUN)"
 
 msgctxt "net-if-type"
 msgid "Ethernet (TAP)"
-msgstr ""
+msgstr "Eterniet (TAP)"
 
 msgctxt "net-if-type"
 msgid "Parallel Line Internet Protocol"
-msgstr ""
+msgstr "Paralelny lininh Internet-pratakoł"
 
 msgctxt "net-if-type"
 msgid "Infrared"
-msgstr ""
+msgstr "Infračyrvony"
 
 msgctxt "net-if-type"
 msgid "Serial Line Internet Protocol"
-msgstr ""
+msgstr "Sieryjny lininh Internet-pratakoł"
 
 msgctxt "net-if-type"
 msgid "Integrated Services Digital Network"
-msgstr ""
+msgstr "Intehravanaja sietka padtrymki dyskretnych technałohij"
 
 msgctxt "net-if-type"
 msgid "IPv6-over-IPv4 Tunnel"
-msgstr ""
+msgstr "Тунель IPv6-over-IPv4"
 
 msgctxt "net-if-type"
 msgid "VMWare Virtual Network Interface (NAT)"
-msgstr ""
+msgstr "VMWare віртуальны інтэрфейс сеткі (NAT)"
 
 msgctxt "net-if-type"
 msgid "VMWare Virtual Network Interface"
-msgstr ""
+msgstr "VMWare віртуальны інтэрфейс сеткі"
 
 msgctxt "net-if-type"
 msgid "Personal Area Network (PAN)"
-msgstr ""
+msgstr "Персанальная сетка аб'ёму (PAN)"
 
 msgctxt "net-if-type"
 msgid "Bluetooth"
-msgstr ""
+msgstr "Bluetooth"
 
 msgctxt "net-if-type"
 msgid "Bridge Interface"
-msgstr ""
+msgstr "Interfiejs mosta"
 
 msgctxt "net-if-type"
 msgid "Hamachi Virtual Personal Network"
-msgstr ""
+msgstr "Віртуальная персанальная сетка Hamachi"
 
 msgctxt "net-if-type"
 msgid "Intermediate Functional Block"
-msgstr ""
+msgstr "Siaredni funkcyjanalny błok"
 
 msgctxt "net-if-type"
 msgid "GRE Network Tunnel"
-msgstr ""
+msgstr "GRE-канал сеткі"
 
 msgctxt "net-if-type"
 msgid "Mesh Network"
-msgstr ""
+msgstr "Miešavaja sietka"
 
 msgctxt "net-if-type"
 msgid "Wireless Master Interface"
-msgstr ""
+msgstr "Biespravadny mastier-interfiejs"
 
 msgctxt "net-if-type"
 msgid "VirtualBox Virtual Network Interface"
-msgstr ""
+msgstr "Віртуальны інтэрфейс сеткі VirtualBox"
 
 msgctxt "net-if-type"
 msgid "Wireless (WAN)"
-msgstr ""
+msgstr "Бесправадны (WAN)"
 
 msgctxt "net-if-type"
 msgid "(Unknown)"
-msgstr ""
+msgstr "(Nie viadoma)"
 
 msgid "Network Interfaces"
-msgstr ""
+msgstr "Interfiejsy sietki"
 
 msgid "None Found"
-msgstr ""
+msgstr "Nie znojdziena"
 
 msgid "Network Adapter Properties"
-msgstr ""
+msgstr "Ułascivasci pryłady sietki"
 
 msgid "Interface Type"
-msgstr ""
+msgstr "Typ interfiejsu"
 
 msgid "Hardware Address (MAC)"
-msgstr ""
+msgstr "Адрас апаратнай часткі (MAC)"
 
 msgid "MTU"
-msgstr ""
+msgstr "MTU"
 
 msgid "Transfer Details"
-msgstr ""
+msgstr "Detali pieradačy"
 
 msgid "Bytes Received"
-msgstr ""
+msgstr "Pryniatyja bajty"
 
 msgid "Bytes Sent"
-msgstr ""
+msgstr "Pošlity bajty"
 
 msgid "dBm"
-msgstr ""
+msgstr "dBm"
 
 msgid "mW"
-msgstr ""
+msgstr "mW"
 
 msgid "Wireless Properties"
-msgstr ""
+msgstr "Ułascivasci biespravadnaha srodku"
 
 msgid "Network Name (SSID)"
-msgstr ""
+msgstr "Nazva sietki (SSID)"
 
 msgid "Bit Rate"
-msgstr ""
+msgstr "Ščylnasć bitavych pieradač"
 
 msgid "Transmission Power"
-msgstr ""
+msgstr "Mahutnasć pieradačy"
 
 msgid "Link Quality"
-msgstr ""
+msgstr "Jakasć złučennia"
 
 msgid "Signal / Noise"
-msgstr ""
+msgstr "Sihnał / šum"
 
 msgid "Internet Protocol (IPv4)"
-msgstr ""
+msgstr "Інтэрнэт-працэдуры (IPv4)"
 
 msgid "(Not set)"
-msgstr ""
+msgstr "(Nie zadadziena)"
 
 msgid "Broadcast Address"
-msgstr ""
+msgstr "Adras pieradačy"
 
 msgid "Benchmark stopped"
-msgstr ""
+msgstr "Bienčmark spynieny"
 
 msgid "Benchmark failed. Check that the required tools are installed."
 msgstr ""
+"Bienčmark nie ŭdalaŭsia. Praviercie, što nieabchodnyja instrumienty "
+"ustalavany."
 
 msgid "Running benchmark…"
-msgstr ""
+msgstr "Ruchajecca bienčmark…"
 
 # Matched against installed GNOME translation catalogs.
 msgid "_Stop"
 msgstr "S_pyni"
 
 msgid "System information and benchmarks for UFlinux, based on HardInfo2."
-msgstr ""
+msgstr "Інфармацыя сістэмы і бенчмаркі для UFlinux, на аснове HardInfo2."
 
 msgid "_Generate Report"
-msgstr ""
+msgstr "_Stvaryć spravazdaču"
 
 msgid "_Download Data…"
-msgstr ""
+msgstr "_Skarystać danyja…"
 
 msgid "_Copy to Clipboard"
-msgstr ""
+msgstr "_Zaŭvažyć u bufier transpartu"
 
 msgid "Search _Pages"
-msgstr ""
+msgstr "Pošuk _Staronak"
 
 msgid "_Refresh"
-msgstr ""
+msgstr "_Abnavić"
 
 msgid "Show _Side Pane"
-msgstr ""
+msgstr "Pakazać _Bokavuju panel"
 
 msgid "_Search"
-msgstr ""
+msgstr "_Pošuk"
 
 msgid "Download Data on _Startup"
-msgstr ""
+msgstr "Скачыце даныя на _Startup"
 
 msgid "Project _Website"
-msgstr ""
+msgstr "Prajekt _Veb-sajt"
 
 msgid "HardInfo2 User _Guide"
-msgstr ""
+msgstr "HardInfo2 карыстальніцкі _Кіраўнік"
 
 msgid "Open in _Store"
-msgstr ""
+msgstr "Adkryć u _Sajuz"
 
 msgid "_Report bug"
-msgstr ""
+msgstr "_Dakładzić bah"
 
 msgid "_About System Information"
-msgstr ""
+msgstr "_Ab infarmacyi sistemy"
 
 msgid "_Quit"
-msgstr ""
+msgstr "_Vyjsci"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Overview"
 msgstr "Ahlad"
 
 msgid "Toggle Sidebar"
-msgstr ""
+msgstr "Pieraklučyć bakavuju panel"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Main Menu"
 msgstr "Hałoŭnaje mieniu"
 
 msgid "Find in Table"
-msgstr ""
+msgstr "Znajsci ŭ tablicy"
 
 msgid "Find in table"
-msgstr ""
+msgstr "Znajsci ŭ tablicy"
 
 msgid "Search pages"
-msgstr ""
+msgstr "Pošuk staronak"
 
 msgid "No matching pages"
-msgstr ""
+msgstr "Niama adpaviednych staronak"
 
 msgid "Could not generate the report"
-msgstr ""
+msgstr "Nie ŭdałosia stvaryć dakład"
 
 msgid "Could not save report"
-msgstr ""
+msgstr "Nie ŭdałosia zachavać dakład"
 
 msgid "_Close"
-msgstr ""
+msgstr "_Zakryć"
 
 msgid "Report saved"
-msgstr ""
+msgstr "Report zachavany"
 
 msgid "Open"
-msgstr ""
+msgstr "_Adkryć"
 
 msgid "Generating report…"
-msgstr ""
+msgstr "Hienieracyja reparta…"
 
 msgid "Save Report"
-msgstr ""
+msgstr "Zachavać repart"
 
 msgid "Generate Report"
-msgstr ""
+msgstr "Hienieryravać repart"
 
 msgid "_Save…"
-msgstr ""
+msgstr "_Zachavać…"
 
 msgid "Plain Text"
-msgstr ""
+msgstr "Prosty tekst"
 
 msgid "Shell Dump"
-msgstr ""
+msgstr "Vyvad šełu"
 
 msgid "Format"
-msgstr ""
+msgstr "Farmatavannie"
 
 msgid "Sections"
-msgstr ""
+msgstr "Razdzieły"
 
 msgid ""
 "Reports may contain personal data. Only existing benchmark results are "
 "included."
 msgstr ""
+"Reparty mohuć zmiaščać asabistyja danyja. Uklučany tolki isnujučyja vyniki "
+"bienčmarku."
 
 msgid "All"
-msgstr ""
+msgstr "Usie"
 
 msgid "No matches"
-msgstr ""
+msgstr "Niama adpaviednych padačy"
 
 msgid "Copied to clipboard"
-msgstr ""
+msgstr "Skapijavana ŭ bufier abmienu"
 
 msgid "Copy All Text"
-msgstr ""
+msgstr "Kapijavać uvieś tekst"
 
 msgid "Copy Selected Row"
-msgstr ""
+msgstr "Kapijavać vybrany radok"
 
 msgid "Copy All Rows"
-msgstr ""
+msgstr "Kapijavać usie radki"
 
 # Matched against installed GNOME translation catalogs.
 msgid "URL"
 msgstr "URL-adras"
 
 msgid "Support URL"
-msgstr ""
+msgstr "Падтрымка URL"
 
 msgid "Wikipedia"
-msgstr ""
+msgstr "Wikipedia"
 
 msgid "Progress"
-msgstr ""
+msgstr "Prahres"
 
 msgid "Extra1"
 msgstr ""
@@ -4871,50 +5026,54 @@ msgid "Unavailable"
 msgstr "Niedastupna"
 
 msgid "No information available"
-msgstr ""
+msgstr "Niama dastupnaj infarmacyi"
 
 msgid "System Overview"
-msgstr ""
+msgstr "Ahlad sistemy"
 
 msgid "Hardware"
-msgstr ""
+msgstr "Aparatnaje zabiespiačennie"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Software"
 msgstr "Prahrama"
 
 msgid "Information unavailable"
-msgstr ""
+msgstr "Infarmacyja niedastupnaja"
 
 msgid "Dismiss"
-msgstr ""
+msgstr "Zaviaršyć"
 
 msgid "Run Benchmark"
-msgstr ""
+msgstr "Zapuscić bienčmark"
 
 msgid "No data available"
-msgstr ""
+msgstr "Niama danych"
 
 msgid "No entries were found for this section. Refresh to check again."
 msgstr ""
+"Dla hetaha razdzieła nie znojdzieny zapisy. Abnavicie, kab pierahlanuć jašče"
+" raz."
 
 #, c-format
 msgid "Invalid download for %s"
-msgstr ""
+msgstr "Niapravilnaja spampoŭka dla %s"
 
 msgid "Data downloaded"
-msgstr ""
+msgstr "Danyja spampavanyja"
 
 msgid "Cancel"
-msgstr ""
+msgstr "Skasavać"
 
 msgid "Download Data"
-msgstr ""
+msgstr "Zdabyccio danych"
 
 msgid "Download"
-msgstr ""
+msgstr "Zapampavać"
 
 msgid ""
 "Download databases from HardInfo2. Hardware details and benchmark results "
 "stay on this computer."
 msgstr ""
+"Спампоўка баз даных з HardInfo2. Дэталі абсталявання і вынікі бенчмаркінгу "
+"застаюцца на гэтым камп'ютары."

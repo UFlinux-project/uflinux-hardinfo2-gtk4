@@ -18,13 +18,13 @@ msgid "Big Endian"
 msgstr ""
 
 msgid "Frequency Scaling"
-msgstr ""
+msgstr "Scalation de Frequencia"
 
 msgid "Minimum"
 msgstr ""
 
 msgid "kHz"
-msgstr ""
+msgstr "kHz"
 
 msgid "Maximum"
 msgstr ""
@@ -33,10 +33,10 @@ msgid "Current"
 msgstr ""
 
 msgid "Transition Latency"
-msgstr ""
+msgstr "Latentia de Transizione"
 
 msgid "ns"
-msgstr ""
+msgstr "ns"
 
 msgid "Governor"
 msgstr ""
@@ -45,7 +45,7 @@ msgid "Driver"
 msgstr ""
 
 msgid "(Not Available)"
-msgstr ""
+msgstr "(Non Disponibile)"
 
 msgid "Socket"
 msgstr ""
@@ -54,16 +54,16 @@ msgid "Core"
 msgstr ""
 
 msgid "Book"
-msgstr ""
+msgstr "Libro"
 
 msgid "Drawer"
-msgstr ""
+msgstr "Cassettone"
 
 msgid "Topology"
-msgstr ""
+msgstr "Topologia"
 
 msgid "ID"
-msgstr ""
+msgstr "ID"
 
 msgid "BIOS Information"
 msgstr ""
@@ -73,240 +73,242 @@ msgid "System"
 msgstr "Sistema"
 
 msgid "Base Board"
-msgstr ""
+msgstr "Placa Base"
 
 msgid "Chassis"
 msgstr ""
 
 msgid "Processor"
-msgstr ""
+msgstr "Processore"
 
 msgid "Memory Controller"
-msgstr ""
+msgstr "Controller di Memoria"
 
 msgid "Memory Module"
-msgstr ""
+msgstr "Modulo di Memoria"
 
 msgid "Cache"
 msgstr ""
 
 msgid "Port Connector"
-msgstr ""
+msgstr "Connettore di Porta"
 
 msgid "System Slots"
-msgstr ""
+msgstr "Slot di Sistema"
 
 msgid "On Board Devices"
-msgstr ""
+msgstr "Dispositivos a Bordu"
 
 msgid "OEM Strings"
-msgstr ""
+msgstr "Stringos OEM"
 
 msgid "System Configuration Options"
-msgstr ""
+msgstr "Optionis de Configuratione Systematica"
 
 msgid "BIOS Language"
-msgstr ""
+msgstr "BIOS Lingua"
 
 msgid "Group Associations"
-msgstr ""
+msgstr "Associationes de Groupus"
 
 msgid "System Event Log"
-msgstr ""
+msgstr "Logu de Eventus Systematicus"
 
 msgid "Physical Memory Array"
-msgstr ""
+msgstr "Array de Memoria Physica"
 
 msgid "Memory Device"
-msgstr ""
+msgstr "Dispositivu de Memoria"
 
 msgid "32-bit Memory Error"
-msgstr ""
+msgstr "Errore de Memoria 32-bit"
 
 msgid "Memory Array Mapped Address"
-msgstr ""
+msgstr "Addresso Mappatu de Array de Memoria"
 
 msgid "Memory Device Mapped Address"
-msgstr ""
+msgstr "Addresso Mappatu de Dispositivu de Memoria"
 
 msgid "Built-in Pointing Device"
-msgstr ""
+msgstr "Dispositivu Pointante Integratu"
 
 msgid "Portable Battery"
-msgstr ""
+msgstr "Batteria Portatila"
 
 msgid "System Reset"
-msgstr ""
+msgstr "Reset del Sistema"
 
 msgid "Hardware Security"
-msgstr ""
+msgstr "Securitate Hardware"
 
 msgid "System Power Controls"
-msgstr ""
+msgstr "Controles de Potentia del Sistema"
 
 msgid "Voltage Probe"
-msgstr ""
+msgstr "Sonda de Tensio"
 
 msgid "Cooling Device"
-msgstr ""
+msgstr "Dispositivo de Refrigeration"
 
 msgid "Temperature Probe"
-msgstr ""
+msgstr "Sonda de Temperature"
 
 msgid "Electrical Current Probe"
-msgstr ""
+msgstr "Sonda de Current Electrico"
 
 msgid "Out-of-band Remote Access"
-msgstr ""
+msgstr "Accesso Remoto Extra-banda"
 
 msgid "Boot Integrity Services"
-msgstr ""
+msgstr "Servicios de Integritate del Boot"
 
 msgid "System Boot"
-msgstr ""
+msgstr "Boot del Sistema"
 
 msgid "64-bit Memory Error"
-msgstr ""
+msgstr "Errore de Memoria 64-bit"
 
 msgid "Management Device"
-msgstr ""
+msgstr "Dispositivo de Gestione"
 
 msgid "Management Device Component"
-msgstr ""
+msgstr "Componente del Dispositivo di Gestione"
 
 msgid "Management Device Threshold Data"
-msgstr ""
+msgstr "Dati di Limite del Dispositivo di Gestione"
 
 msgid "Memory Channel"
-msgstr ""
+msgstr "Canale di Memoria"
 
 msgid "IPMI Device"
-msgstr ""
+msgstr "Dispositivo IPMI"
 
 msgid "Power Supply"
-msgstr ""
+msgstr "Fonte di Alimentazione"
 
 msgid "Additional Information"
-msgstr ""
+msgstr "Informazioni Aggiuntive"
 
 msgid "Onboard Device"
-msgstr ""
+msgstr "Dispositivo Onboard"
 
 msgid "Invalid chassis type (0)"
-msgstr ""
+msgstr "Tipo di Chassis Invalido (0)"
 
 msgid "Unknown chassis type"
-msgstr ""
+msgstr "Tipo di Chassis Sconosciuto"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Desktop"
 msgstr "Pupitre"
 
 msgid "Low-profile Desktop"
-msgstr ""
+msgstr "Desktop a Profilo Basso"
 
 msgid "Pizza Box"
-msgstr ""
+msgstr "Scatola Pizza"
 
 msgid "Mini Tower"
-msgstr ""
+msgstr "Mini-Turris"
 
 msgid "Tower"
-msgstr ""
+msgstr "Turris"
 
 msgid "Portable"
-msgstr ""
+msgstr "Portatil"
 
 msgid "Laptop"
 msgstr ""
 
 msgid "Notebook"
-msgstr ""
+msgstr "Notabook"
 
 msgid "Handheld"
-msgstr ""
+msgstr "Manuportabil"
 
 msgid "Docking Station"
-msgstr ""
+msgstr "Statio de Docking"
 
 msgid "All-in-one"
-msgstr ""
+msgstr "Omnia-in-unum"
 
 msgid "Subnotebook"
-msgstr ""
+msgstr "Subnotabook"
 
 msgid "Space-saving"
-msgstr ""
+msgstr "Spatiomodificante"
 
 msgid "Lunch Box"
-msgstr ""
+msgstr "Scatola de Pranzo"
 
 msgid "Main Server Chassis"
-msgstr ""
+msgstr "Chassis de Servidor Principal"
 
 msgid "Expansion Chassis"
-msgstr ""
+msgstr "Chassis de expansion"
 
 msgid "Sub Chassis"
-msgstr ""
+msgstr "Subchassis"
 
 msgid "Bus Expansion Chassis"
-msgstr ""
+msgstr "Chassis de expansion de bus"
 
 msgid "Peripheral Chassis"
-msgstr ""
+msgstr "Chassis periferic"
 
 msgid "RAID Chassis"
-msgstr ""
+msgstr "Chassis RAID"
 
 msgid "Rack Mount Chassis"
-msgstr ""
+msgstr "Chassis per montaje en rack"
 
 msgid "Sealed-case PC"
-msgstr ""
+msgstr "PC in casu sigillatu"
 
 msgid "Multi-system"
-msgstr ""
+msgstr "Multi-sistema"
 
 msgid "CompactPCI"
-msgstr ""
+msgstr "CompactPCI"
 
 msgid "AdvancedTCA"
-msgstr ""
+msgstr "AdvancedTCA"
 
 msgid "Blade"
-msgstr ""
+msgstr "Lame"
 
 msgid "Blade Enclosing"
-msgstr ""
+msgstr "Encapsulament de lame"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Tablet"
 msgstr "Tabulette"
 
 msgid "Convertible"
-msgstr ""
+msgstr "Convertibile"
 
 msgid "Detachable"
 msgstr ""
 
 msgid "IoT Gateway"
-msgstr ""
+msgstr "Gateway IoT"
 
 msgid "Embedded PC"
-msgstr ""
+msgstr "PC incorporato"
 
 msgid "Mini PC"
 msgstr ""
 
 msgid "Stick PC"
-msgstr ""
+msgstr "PC stick"
 
 #, c-format
 msgid ""
 "Copyright (C) 2003-2023 L. A. F. Pereira. 2024-%d Hardinfo2 Project.\n"
 "\n"
 msgstr ""
+"Copyright (C) 2003-2023 L. A. F. Pereira. 2024-%d Progetto Hardinfo2.\n"
+"\n"
 
 #, c-format
 msgid ""
@@ -321,13 +323,23 @@ msgid ""
 "  Locale         :  %s\n"
 "  Compiled for   :  %s\n"
 msgstr ""
+"Optiones tempore compilationis:\n"
+" Versione release: %s (%s)\n"
+" Versione LibSoup: %s\n"
+" Versione OpenGL: %s\n"
+" Versione Vulkan: %s\n"
+" Versione GTK: %s\n"
+" Dati: %s\n"
+" Biblioteca: %s\n"
+" Locale: %s\n"
+" Compilato per: %s\n"
 
 #, c-format
 msgid "Unknown benchmark ``%s''\n"
-msgstr ""
+msgstr "Benchmark ignotus ``%s''\n"
 
 msgid "Don't know what to do. Exiting."
-msgstr ""
+msgstr "Non scio quid facere. Exiens."
 
 # Matched against installed GNOME translation catalogs.
 msgid "(None)"
@@ -336,267 +348,278 @@ msgstr "(Null)"
 #, c-format
 msgid "%d day"
 msgid_plural "%d days"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d di"
+msgstr[1] "%d di"
 
 #, c-format
 msgid "%d hour"
 msgid_plural "%d hours"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d ora"
+msgstr[1] "%d ores"
 
 #, c-format
 msgid "%d minute"
 msgid_plural "%d minutes"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d minuto"
+msgstr[1] "%d minuti"
 
 #, c-format
 msgid "%d second"
 msgid_plural "%d seconds"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d secundo"
+msgstr[1] "%d secundos"
 
 #, c-format
 msgid "%.1f B"
-msgstr ""
+msgstr "%.1f B"
 
 #, c-format
 msgid "%.1f KiB"
-msgstr ""
+msgstr "%.1f KiB"
 
 #, c-format
 msgid "%.1f MiB"
-msgstr ""
+msgstr "%.1f MiB"
 
 #, c-format
 msgid "%.1f GiB"
-msgstr ""
+msgstr "%.1f GiB"
 
 #, c-format
 msgid "%.1f TiB"
-msgstr ""
+msgstr "%.1f TiB"
 
 #, c-format
 msgid "%.1f PiB"
-msgstr ""
+msgstr "%.1f PiB"
 
 msgid "do not print status messages to standard output"
-msgstr ""
+msgstr "non stampa messagii de statu in output standard"
 
 msgid "creates a report and prints to standard output"
-msgstr ""
+msgstr "crea un rapporto e stampa in output standard"
 
 msgid "chooses a report format ([text], html)"
-msgstr ""
+msgstr "elige un formatu de rapporto ([text], html)"
 
 msgid "search for a topic in CLI report (-t getlist shows available)"
-msgstr ""
+msgstr "cerca un topic in rapporto CLI (-t getlist mostra disponibile)"
 
 msgid "search for a topic in Cached CLI report (-t getlist shows available)"
-msgstr ""
+msgstr "cerca un topic in rapporto CLI cached (-t getlist mostra disponibile)"
 
 msgid "run single benchmark eg. -b 'FPU FFT' (Default all Benchmarks runs)"
 msgstr ""
+"esegue un singulu benchmark, p.e. -b 'FPU FFT' (Per default tutti i "
+"benchmark si eseguono)"
 
 msgid "Deprecated. Benchmark uploads have been removed."
-msgstr ""
+msgstr "Obsoleto. I caricamenti de benchmark son stati rimossi."
 
 msgid "benchmark result format ([short], conf, shell)"
-msgstr ""
+msgstr "formatu de risultatu de benchmark ([short], conf, shell)"
 
 msgid ""
 "maximum number of benchmark results to include (-1 for no limit, default is "
 "250)"
 msgstr ""
+"numeru massimu de risultati de benchmark da includere (-1 per nullo limite, "
+"per default 250)"
 
 msgid "shows program version and quit"
-msgstr ""
+msgstr "mostra la versione del programma e esci"
 
 msgid "do not run benchmarks"
-msgstr ""
+msgstr "non esegue i benchmark"
 
 msgid "show all details"
-msgstr ""
+msgstr "monstra omnes detalias"
 
 msgid "- System Information and Benchmark"
-msgstr ""
+msgstr "- Informationes de Systema et Benchmark"
 
 #, c-format
 msgid ""
 "Unrecognized arguments.\n"
 "Try ``%s --help'' for more information.\n"
 msgstr ""
+"Argumentos non recognitos.\n"
+"Prova ``%s --help'' pro plu informazioni.\n"
 
 msgid "The --user-note option is ignored. Benchmark uploads have been removed."
 msgstr ""
+"L'--user-note opzione est ignorata. I caricamenti de benchmark son stati "
+"remossi."
 
 #, c-format
 msgid "Scanning: %s..."
-msgstr ""
+msgstr "Scanamento: %s..."
 
 msgid "Done."
-msgstr ""
+msgstr "Finito."
 
 msgid "Update vendor list"
-msgstr ""
+msgstr "Aggiornare la lista de fornitori"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Unknown"
 msgstr "Ínconosset"
 
 msgid "(Unknown)"
-msgstr ""
+msgstr "(Sconosciuto)"
 
 msgid "UFlinux System Information"
-msgstr ""
+msgstr "UFlinux Information de sistema"
 
 msgid "RAM"
-msgstr ""
+msgstr "RAM"
 
 msgid "This Machine"
-msgstr ""
+msgstr "Questa machina"
 
 msgid "Results"
-msgstr ""
+msgstr "Resultati"
 
 msgid "GPU"
-msgstr ""
+msgstr "GPU"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Storage"
 msgstr "Magasinage"
 
 msgid "CPU Config"
-msgstr ""
+msgstr "Configurazione CPU"
 
 msgid "CPU"
-msgstr ""
+msgstr "CPU"
 
 msgid "Benchmarks"
-msgstr ""
+msgstr "Benchmark"
 
 msgid "Perform tasks and compare with other systems"
-msgstr ""
+msgstr "Eseguire task e comparare cun altri sistemi"
 
 msgid "Benchmark comparisons"
-msgstr ""
+msgstr "Comparazioni de benchmark"
 
 msgid "MHz"
-msgstr ""
+msgstr "MHz"
 
 #, c-format
 msgid "%d physical processor"
 msgid_plural "%d physical processors"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d processeur physique"
+msgstr[1] "%d processeurs physiques"
 
 #, c-format
 msgid "%d core"
 msgid_plural "%d cores"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d nucleo"
+msgstr[1] "%d nuclei"
 
 #, c-format
 msgid "%d thread"
 msgid_plural "%d threads"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d filo"
+msgstr[1] "%d filos"
 
 #, c-format
 msgid "%d NUMA node"
 msgid_plural "%d NUMA nodes"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d nodo NUMA"
+msgstr[1] "%d nodi NUMA"
 
 #, c-format
 msgid "%s; %s across %s; %s"
-msgstr ""
+msgstr "%s; %s transversalmente a %s; %s"
 
 #, c-format
 msgid "%s; %s; %s"
-msgstr ""
+msgstr "%s; %s; %s"
 
 # Matched against installed GNOME translation catalogs.
 msgid "MiB"
 msgstr "Mio"
 
 msgid "kiB"
-msgstr ""
+msgstr "kiB"
 
 #, c-format
 msgid "%d-bit"
 msgstr ""
 
 msgid "Benchmark Result"
-msgstr ""
+msgstr "Resultato de Benchmark"
 
 msgid "Threads"
-msgstr ""
+msgstr "Filos"
 
 msgid "Elapsed Time"
-msgstr ""
+msgstr "Tempo Elapsus"
 
 # Matched against installed GNOME translation catalogs.
 msgid "seconds"
 msgstr "secondes"
 
 msgid "Revision"
-msgstr ""
+msgstr "Revisione"
 
 msgid "Extra Information"
-msgstr ""
+msgstr "Information Extra"
 
 msgid "Note"
-msgstr ""
+msgstr "Nota"
 
 msgid ""
 "This result is from an old version of HardInfo. Results might not be "
 "comparable to current version. Some details are missing."
 msgstr ""
+"Questo resultato proviene da una versione vecchia di HardInfo. I risultati "
+"potrebbero non esse comparabili con la versione attuale. Alcuni dettagli "
+"mancano."
 
 msgid "Machine"
-msgstr ""
+msgstr "Macchina"
 
 msgid "Board"
-msgstr ""
+msgstr "Tabula"
 
 msgid "Machine Type"
-msgstr ""
+msgstr "Tipo di Macchina"
 
 msgid "CPU Name"
-msgstr ""
+msgstr "Nome CPU"
 
 msgid "CPU Description"
-msgstr ""
+msgstr "Descriptio de CPU"
 
 msgid "Threads Available"
-msgstr ""
+msgstr "Filos Disponibiles"
 
 msgid "OpenGL Renderer"
-msgstr ""
+msgstr "Renderer OpenGL"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Memory"
 msgstr "Memorie"
 
 msgid "Pointer Size"
-msgstr ""
+msgstr "Magnitudo de Pointer"
 
 msgid "Benchmark"
 msgstr ""
 
 msgid "Result"
-msgstr ""
+msgstr "Resultato"
 
 msgid "Linux Kernel"
-msgstr ""
+msgstr "Nucleo Linux"
 
 msgid "Linux OS"
-msgstr ""
+msgstr "SO Linux"
 
 msgid "Physical Memory"
-msgstr ""
+msgstr "Memoria Fisica"
 
 msgid "Handles"
 msgstr ""
@@ -605,10 +628,10 @@ msgid "mid"
 msgstr ""
 
 msgid "cfg_val"
-msgstr ""
+msgstr "cfg_val"
 
 msgid "CPU Blowfish (Single-thread)"
-msgstr ""
+msgstr "CPU Blowfish (Filus Singulus)"
 
 msgid "CPU Blowfish (Multi-thread)"
 msgstr ""
@@ -629,13 +652,13 @@ msgid "CPU N-Queens"
 msgstr ""
 
 msgid "FPU FFT"
-msgstr ""
+msgstr "FPU FFT"
 
 msgid "FPU Raytracing (Single-thread)"
 msgstr ""
 
 msgid "Internal Network Speed"
-msgstr ""
+msgstr "Velocitate de rete interna"
 
 msgid "SysBench CPU (Single-thread)"
 msgstr ""
@@ -644,63 +667,65 @@ msgid "SysBench CPU (Multi-thread)"
 msgstr ""
 
 msgid "SysBench CPU (Four threads)"
-msgstr ""
+msgstr "SysBench CPU (Quattro fili)"
 
 msgid "SysBench Memory (Single-thread)"
 msgstr ""
 
 msgid "SysBench Memory (Two threads)"
-msgstr ""
+msgstr "Memoria SysBench (Duos filamentos)"
 
 msgid "SysBench Memory (Quad threads)"
-msgstr ""
+msgstr "Memoria SysBench (Quadri filamentos)"
 
 msgid "SysBench Memory (Multi-thread)"
-msgstr ""
+msgstr "Memoria SysBench (Multi-filamento)"
 
 msgid "GPU Drawing"
-msgstr ""
+msgstr "Desenho GPU"
 
 msgid "GPU OpenGL Drawing"
-msgstr ""
+msgstr "Desenho OpenGL GPU"
 
 msgid "GPU OpenGL Drawing2"
-msgstr ""
+msgstr "Desenho OpenGL GPU2"
 
 msgid "GPU Vulkan Drawing"
-msgstr ""
+msgstr "Desenho Vulkan GPU"
 
 msgid "Storage R/W Speed"
-msgstr ""
+msgstr "Velocitate R/W de almacenamento"
 
 msgid "Cache/Memory"
-msgstr ""
+msgstr "Cache/Memoria"
 
 msgid "Results in events/second. Higher is better."
-msgstr ""
+msgstr "Resultatos in eventos/secondo. Maior est melior."
 
 msgid "Results in MiB/second. Higher is better."
-msgstr ""
+msgstr "Resultatos in MiB/secondo. Maior est melior."
 
 msgid "Results in Gbits/s. Higher is better."
-msgstr ""
+msgstr "Resultatos in Gbits/s. Maior est melior."
 
 msgid "Results in HIMarks. Higher is better."
-msgstr ""
+msgstr "Resultados in HIMarks. Plus altu est plus bonu."
 
 msgid ""
 "Results in HIMarks. Higher is better.\n"
 "Many Desktop Environments only uses software."
 msgstr ""
+"Resultados in HIMarks. Plus altu est plus bonu.\n"
+"Multas Ambientes de Escritorio solamente usan software."
 
 msgid "Results in MB/s. Higher is better."
-msgstr ""
+msgstr "Resultatos in MB/s. Plus altu es melior."
 
 msgid "Results in FPS. Higher is better."
-msgstr ""
+msgstr "Resultatos in FPS. Plus altu es melior."
 
 msgid "GPU Benchmarking..."
-msgstr ""
+msgstr "Benchmarking de GPU..."
 
 # Matched against installed GNOME translation catalogs.
 msgid "Summary"
@@ -715,176 +740,176 @@ msgid "Security"
 msgstr "Securitá"
 
 msgid "Kernel Modules"
-msgstr ""
+msgstr "Modulos de Kernel"
 
 msgid "Boots"
-msgstr ""
+msgstr "Inicios"
 
 msgid "Languages"
-msgstr ""
+msgstr "Linguos"
 
 msgid "Memory Usage"
-msgstr ""
+msgstr "Uso de Memoria"
 
 msgid "Filesystems"
-msgstr ""
+msgstr "Sistemas de Ficheros"
 
 msgid "Display"
-msgstr ""
+msgstr "Monitor"
 
 msgid "Environment Variables"
-msgstr ""
+msgstr "Variables d'Ambiente"
 
 msgid "Development"
-msgstr ""
+msgstr "Desveloppamento"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Users"
 msgstr "Usatores"
 
 msgid "Groups"
-msgstr ""
+msgstr "Grupos"
 
 #, c-format
 msgid "%dMB (%dMB used, %dMB compressed)"
-msgstr ""
+msgstr "%dMB (%dMB usados, %dMB comprimidos)"
 
 #, c-format
 msgid "%dMB (%dMB used)"
-msgstr ""
+msgstr "%dMB (%dMB usados)"
 
 msgid "Uptime"
-msgstr ""
+msgstr "Tempu de funzionamento"
 
 msgid "Date/Time"
-msgstr ""
+msgstr "Data/Ora"
 
 msgid "Load Average"
-msgstr ""
+msgstr "Media di carico"
 
 msgid "Scripting Languages"
-msgstr ""
+msgstr "Linguages de script"
 
 msgid "Gambas3 (gbr3)"
-msgstr ""
+msgstr "Gambas3 (gbr3)"
 
 msgid "Python (default)"
-msgstr ""
+msgstr "Python (predefinito)"
 
 msgid "Python2"
-msgstr ""
+msgstr "Python2"
 
 msgid "Python3"
-msgstr ""
+msgstr "Python3"
 
 msgid "Perl"
-msgstr ""
+msgstr "Perl"
 
 msgid "Rakudo (Perl6)"
-msgstr ""
+msgstr "Rakudo (Perl6)"
 
 msgid "PHP"
-msgstr ""
+msgstr "PHP"
 
 msgid "Ruby"
-msgstr ""
+msgstr "Ruby"
 
 msgid "Bash"
-msgstr ""
+msgstr "Bash"
 
 msgid "JavaScript (Node.js)"
-msgstr ""
+msgstr "JavaScript (Node.js)"
 
 msgid "awk"
-msgstr ""
+msgstr "awk"
 
 msgid "Compilers"
-msgstr ""
+msgstr "Compiladores"
 
 msgid "C (GCC)"
-msgstr ""
+msgstr "C (GCC)"
 
 msgid "C (Clang)"
-msgstr ""
+msgstr "C (Clang)"
 
 msgid "D (dmd)"
-msgstr ""
+msgstr "D (dmd)"
 
 msgid "Gambas3 (gbc3)"
-msgstr ""
+msgstr "Gambas3 (gbc3)"
 
 msgid "Java"
-msgstr ""
+msgstr "Java"
 
 msgid ".NET"
-msgstr ""
+msgstr ".NET"
 
 msgid "Vala"
-msgstr ""
+msgstr "Vala"
 
 msgid "Haskell (GHC)"
-msgstr ""
+msgstr "Haskell (GHC)"
 
 msgid "FreePascal"
-msgstr ""
+msgstr "FreePascal"
 
 msgid "Go"
-msgstr ""
+msgstr "Go"
 
 msgid "Rust"
-msgstr ""
+msgstr "Rust"
 
 msgid "Tools"
-msgstr ""
+msgstr "Instrumentos"
 
 msgid "make"
-msgstr ""
+msgstr "make"
 
 msgid "ninja"
-msgstr ""
+msgstr "ninja"
 
 msgid "GDB"
-msgstr ""
+msgstr "GDB"
 
 msgid "LLDB"
-msgstr ""
+msgstr "LLDB"
 
 msgid "strace"
-msgstr ""
+msgstr "strace"
 
 msgid "valgrind"
-msgstr ""
+msgstr "valgrind"
 
 msgid "QMake"
-msgstr ""
+msgstr "QMake"
 
 msgid "CMake"
-msgstr ""
+msgstr "CMake"
 
 msgid "Gambas3 IDE"
-msgstr ""
+msgstr "Gambas3 IDE"
 
 msgid "Radare2"
-msgstr ""
+msgstr "Radare2"
 
 msgid "ltrace"
-msgstr ""
+msgstr "ltrace"
 
 msgid "Powershell"
 msgstr ""
 
 msgid "Not found"
-msgstr ""
+msgstr "Non trovato"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Program"
 msgstr "Programma"
 
 msgid "Version"
-msgstr ""
+msgstr "Versione"
 
 msgid "Field"
-msgstr ""
+msgstr "Campo"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Description"
@@ -895,7 +920,7 @@ msgid "Value"
 msgstr "Valore"
 
 msgid "Virtual (Xen)"
-msgstr ""
+msgstr "Virtuale (Xen)"
 
 msgid "Virtual (VirtualBox)"
 msgstr ""
@@ -910,10 +935,10 @@ msgid "Virtual (WSL2)"
 msgstr ""
 
 msgid "Single-board computer"
-msgstr ""
+msgstr "Computer de placa singula"
 
 msgid "Unknown physical machine type"
-msgstr ""
+msgstr "Typus physica machina ignotus"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Computer"
@@ -931,172 +956,172 @@ msgid "%dx%d pixels"
 msgstr ""
 
 msgid "Display Adapter"
-msgstr ""
+msgstr "Adaptatore display"
 
 msgid "Session Display Server"
-msgstr ""
+msgstr "Server display sessionis"
 
 msgid "Audio Devices"
-msgstr ""
+msgstr "Dispositivos audio"
 
 msgid "Input Devices"
-msgstr ""
+msgstr "Dispositivos input"
 
 msgid "Kernel"
-msgstr ""
+msgstr "Nucleo"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Command Line"
 msgstr "Linea de comandes"
 
 msgid "C Library"
-msgstr ""
+msgstr "Biblioteca C"
 
 msgid "Distribution"
-msgstr ""
+msgstr "Distribuzione"
 
 msgid "Current Session"
-msgstr ""
+msgstr "Sessione currente"
 
 msgid "Computer Name"
-msgstr ""
+msgstr "Nomen de computatore"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Language"
 msgstr "Lingue"
 
 msgid "Home Directory"
-msgstr ""
+msgstr "Directorio home"
 
 msgid "Desktop Environment"
-msgstr ""
+msgstr "Ambiente desktop"
 
 msgid "Misc"
-msgstr ""
+msgstr "Miscellanea"
 
 msgid "Memory Compression (ZRam)"
-msgstr ""
+msgstr "Compressione de memoria (ZRam)"
 
 msgid "Compression"
-msgstr ""
+msgstr "Compressione"
 
 msgid "N/A"
-msgstr ""
+msgstr "N/A"
 
 msgid "Compression Ratio"
-msgstr ""
+msgstr "Ratio de compressione"
 
 msgid "Disk Size"
-msgstr ""
+msgstr "Magnitudine de disco"
 
 msgid "Data Size"
-msgstr ""
+msgstr "Magnitudine de dati"
 
 msgid "Compressed Size"
-msgstr ""
+msgstr "Magnitudo Compressa"
 
 msgid "Total Size"
-msgstr ""
+msgstr "Magnitudo Totala"
 
 msgid "Memory Compression (ZSwap)"
-msgstr ""
+msgstr "Compressione de Memoria (ZSwap)"
 
 msgid "Shrinker Enabled"
-msgstr ""
+msgstr "Shrinker Activato"
 
 msgid "Yes"
-msgstr ""
+msgstr "Si"
 
 msgid "No"
-msgstr ""
+msgstr "No"
 
 msgid "Maximum Pool Percent"
-msgstr ""
+msgstr "Percentate Maximo de Piscina"
 
 msgid "Accept Threshold Percent"
-msgstr ""
+msgstr "Percentate de Limite de Acceptation"
 
 msgid "Memory Compression (ZSwap/ZRam)"
-msgstr ""
+msgstr "Compressione de Memoria (ZSwap/ZRam)"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Disabled"
 msgstr "Despermisset"
 
 msgid "Logo"
-msgstr ""
+msgstr "Logotipo"
 
 msgid "belongs to distro and may be reg. trademark"
-msgstr ""
+msgstr "pertinet al distributore e pò esse marca registrata"
 
 msgid "Root Only System"
-msgstr ""
+msgstr "Sistema Solum Root"
 
 msgid "Single User System"
-msgstr ""
+msgstr "Sistema Unico Utente"
 
 msgid "Multi User System"
-msgstr ""
+msgstr "Sistema Multi-utente"
 
 msgid "HardInfo2"
-msgstr ""
+msgstr "HardInfo2"
 
 msgid "HardInfo2 running as"
-msgstr ""
+msgstr "HardInfo2 funzionante como"
 
 msgid "Superuser"
-msgstr ""
+msgstr "Superusuari"
 
 msgid "User"
-msgstr ""
+msgstr "Usuari"
 
 msgid "User System Type"
-msgstr ""
+msgstr "Tipu de System de User"
 
 msgid "Hardinfo2 Service not enabled/started"
-msgstr ""
+msgstr "Servicio Hardinfo2 non activatu/iniciatu"
 
 msgid "Linux Boot"
-msgstr ""
+msgstr "Avviamento de Linux"
 
 msgid "Secure Boot State"
-msgstr ""
+msgstr "Statu di Secure Boot"
 
 msgid "Boot Certificates"
-msgstr ""
+msgstr "Certificati di Avviamento"
 
 msgid "Health"
-msgstr ""
+msgstr "Salute"
 
 msgid "Available entropy in /dev/random"
-msgstr ""
+msgstr "Entropia dispunibile in /dev/random"
 
 msgid "Hardening Features"
-msgstr ""
+msgstr "Caratteristiche di Rafforzamento"
 
 msgid "ASLR"
-msgstr ""
+msgstr "ASLR"
 
 msgid "dmesg"
-msgstr ""
+msgstr "dmesg"
 
 msgid "Linux Security Modules"
-msgstr ""
+msgstr "Moduli di Securitate de Linux"
 
 msgid "Modules available"
-msgstr ""
+msgstr "Moduli disponibiles"
 
 msgid "SELinux status"
-msgstr ""
+msgstr "Statu SELinux"
 
 msgid "Landlock ABI version"
-msgstr ""
+msgstr "Version ABI Landlock"
 
 msgid "CPU Vulnerabilities"
-msgstr ""
+msgstr "Vulnerabilitates CPU"
 
 msgid "Loaded Modules"
-msgstr ""
+msgstr "Moduli caricatos"
 
 msgid "Name"
 msgstr "Nómine"
@@ -1106,143 +1131,143 @@ msgid "Date & Time"
 msgstr "Date e hora"
 
 msgid "Kernel Version"
-msgstr ""
+msgstr "Version Kernel"
 
 msgid "Available Languages"
-msgstr ""
+msgstr "Linguas disponibiles"
 
 msgid "Language Code"
-msgstr ""
+msgstr "Codice lingua"
 
 msgid "Mounted File Systems"
-msgstr ""
+msgstr "Sistemas de ficheros montatos"
 
 msgid "Mount Point"
-msgstr ""
+msgstr "Punto de montaggio"
 
 msgid "Usage"
-msgstr ""
+msgstr "Uso"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Device"
 msgstr "Aparate"
 
 msgid "Session"
-msgstr ""
+msgstr "Sessione"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Type"
 msgstr "Tip"
 
 msgid "Wayland"
-msgstr ""
+msgstr "Wayland"
 
 msgid "Current Display Name"
-msgstr ""
+msgstr "Nomen Currente de Display"
 
 msgid "X Server"
-msgstr ""
+msgstr "Server X"
 
 msgid "Vendor"
-msgstr ""
+msgstr "Fornitore"
 
 msgid "Release Number"
-msgstr ""
+msgstr "Numerus de Release"
 
 msgid "Screens"
-msgstr ""
+msgstr "Schermi"
 
 msgid "Disconnected"
-msgstr ""
+msgstr "Disconnectato"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Connected"
 msgstr "Conexet"
 
 msgid "Unused"
-msgstr ""
+msgstr "Non Usato"
 
 #, c-format
 msgid "%dx%d pixels, offset (%d, %d)"
-msgstr ""
+msgstr "%dx%d pixel, offset (%d, %d)"
 
 msgid "Outputs (XRandR)"
-msgstr ""
+msgstr "Output (XRandR)"
 
 msgid "OpenGL (GLX)"
-msgstr ""
+msgstr "OpenGL (GLX)"
 
 msgid "Renderer"
 msgstr ""
 
 msgid "Direct Rendering"
-msgstr ""
+msgstr "Rendering Directo"
 
 msgid "Version (Compatibility)"
-msgstr ""
+msgstr "Versione (Compatibilitate)"
 
 msgid "Shading Language Version (Compatibility)"
-msgstr ""
+msgstr "Version de Lingua de Sombras (Compatibilitate)"
 
 msgid "Version (Core)"
-msgstr ""
+msgstr "Versione (Core)"
 
 msgid "Shading Language Version (Core)"
-msgstr ""
+msgstr "Version de Lingua de Sombras (Core)"
 
 msgid "Version (ES)"
-msgstr ""
+msgstr "Versione (ES)"
 
 msgid "Shading Language Version (ES)"
-msgstr ""
+msgstr "Version de Lingua de Sombras (ES)"
 
 msgid "GLX Version"
-msgstr ""
+msgstr "Version GLX"
 
 msgid "Vulkan"
-msgstr ""
+msgstr "Vulkan"
 
 msgid "Instance Version"
-msgstr ""
+msgstr "Version de Instance"
 
 msgid "Api Version"
-msgstr ""
+msgstr "Version API"
 
 msgid "Driver Version"
-msgstr ""
+msgstr "Version de Driver"
 
 msgid "Device Type"
-msgstr ""
+msgstr "Tipus de Dispositivo"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Device Name"
 msgstr "Nómine de aparate"
 
 msgid "Driver Name"
-msgstr ""
+msgstr "Nomen de Driver"
 
 msgid "Driver Info"
-msgstr ""
+msgstr "Info de Driver"
 
 msgid "Conformance Version"
-msgstr ""
+msgstr "Version de Conformité"
 
 msgid "Login"
 msgstr ""
 
 msgid "User ID"
-msgstr ""
+msgstr "ID de Utilizatore"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Group"
 msgstr "Gruppe"
 
 msgid "Group ID"
-msgstr ""
+msgstr "ID de Grupo"
 
 #, c-format
 msgid "%0.1f %s available to Linux"
-msgstr ""
+msgstr "%0.1f %s disponibile pro Linux"
 
 # Matched against installed GNOME translation catalogs.
 msgid "GiB"
@@ -1253,7 +1278,7 @@ msgid "KiB"
 msgstr "Kio"
 
 msgid "Motherboard"
-msgstr ""
+msgstr "Placa Madre"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Graphics"
@@ -1267,41 +1292,47 @@ msgid "Audio"
 msgstr ""
 
 msgid "Gathers high-level computer information"
-msgstr ""
+msgstr "Collecta informationes de nivel alto de computatore"
 
 msgid "<i><b>lsmod</b></i> is required."
-msgstr ""
+msgstr "<i><b>lsmod</b></i> es necessario."
 
 msgid ""
 "X.org's <i><b>xrandr</b></i> utility provides additional details when "
 "available."
 msgstr ""
+"L'utilitato <i><b>xrandr</b></i> de X.org furnisce detaliis addicionalis "
+"quando es disponibile."
 
 msgid ""
 "Mesa's <i><b>glxinfo</b></i> utility is required for OpenGL information."
 msgstr ""
+"L'utilitato <i><b>glxinfo</b></i> de Mesa es necessario pro informationes de"
+" OpenGL."
 
 msgid ""
 "Vulkan's <i><b>vulkaninfo</b></i> utility is required for Vulkan information."
 msgstr ""
+"L'utilitato <i><b>vulkaninfo</b></i> de Vulkan es necessario pro "
+"informationes de Vulkan."
 
 msgid "Audio Adapter"
-msgstr ""
+msgstr "Adaptatore Audio"
 
 msgid "Variable"
-msgstr ""
+msgstr "Variabile"
 
 msgid "Filesystem"
-msgstr ""
+msgstr "Sistema de Ficheros"
 
 msgid "Mounted As"
-msgstr ""
+msgstr "Montato Como"
 
 msgid "Read-Write"
-msgstr ""
+msgstr "Legi-Escribi"
 
 msgid "Read-Only"
-msgstr ""
+msgstr "Solo Legi"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Size"
@@ -1312,23 +1343,23 @@ msgid "Used"
 msgstr "Ocupat"
 
 msgid "Available"
-msgstr ""
+msgstr "Disponibile"
 
 # Matched against installed GNOME translation catalogs.
 msgid "None"
 msgstr "Null"
 
 msgid "Group Information"
-msgstr ""
+msgstr "Information de Grupo"
 
 msgid "Group Name"
-msgstr ""
+msgstr "Nome de Grupo"
 
 msgid "Members"
-msgstr ""
+msgstr "Membri"
 
 msgid "Locale Information"
-msgstr ""
+msgstr "Information de Locale"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Source"
@@ -1342,253 +1373,267 @@ msgid "E-mail"
 msgstr ""
 
 msgid "Territory"
-msgstr ""
+msgstr "Territorio"
 
 msgid "Date"
-msgstr ""
+msgstr "Data"
 
 msgid "Codeset"
-msgstr ""
+msgstr "Codicet"
 
 msgid "Couldn't obtain load average"
-msgstr ""
+msgstr "Non potui obtinere mediam onus"
 
 msgid "Total physical memory usable by the system"
-msgstr ""
+msgstr "Memoria physica totala utilis per sistema"
 
 msgid "Free memory which is not used for anything"
-msgstr ""
+msgstr "Memoria libera quae non utitur pro aliquo"
 
 msgid "Virtual memory, total swap space available"
-msgstr ""
+msgstr "Memoria virtuala, spatio totale swap disponibile"
 
 msgid "Virtual memory, remaining swap space available"
-msgstr ""
+msgstr "Memoria virtuala, spatio swap restante disponibile"
 
 msgid "Memory present within main memory and in the swapfile"
-msgstr ""
+msgstr "Memoria praesente intra memoriam principalem et in swapfile"
 
 msgid "HighTotal value can vary based on the type of kernel used"
-msgstr ""
+msgstr "Valore HighTotal potest variari secundum genus kernel usatum"
 
 msgid "Amount of memory that is not directly mapped into kernel space"
-msgstr ""
+msgstr "Quantitate memoriae quae non est directe mappata in spatio kernel"
 
 msgid "LowTotal value can vary based on the type of kernel used"
-msgstr ""
+msgstr "Valore LowTotal potest variari secundum genus kernel usatum"
 
 msgid "Total and free memory directly mapped into kernel space"
-msgstr ""
+msgstr "Memoria totala et libera directe mappata in spatio kernel"
 
 msgid "Available memory for allocation to any process, without swapping"
 msgstr ""
+"Memoria disponibile pro allocatione ad aliquem processum, sine swapping"
 
 msgid "Memory in buffer cache, temporary storage for raw disk blocks"
 msgstr ""
+"Memoria in buffer cache, almacenamento temporale per blocchi grezzi di disco"
 
 msgid "Memory in the page cache (diskcache, shared memory, tmpfs and shmem)"
 msgstr ""
+"Memoria in la pagina cache (diskcache, memoria condivisa, tmpfs e shmem)"
 
 msgid "Memory used more recently and not swapped out or reclaimed"
-msgstr ""
+msgstr "Memoria usata recentemente e non scambiata fora ne recuperata"
 
 msgid "Memory not been used recently and can be swapped out or reclaimed"
 msgstr ""
+"Memoria non usata recentemente e potestia esse scambiata fora ne recuperata"
 
 msgid "Anonymous memory used more recently and not swapped out"
-msgstr ""
+msgstr "Memoria anonima usata recentemente e non scambiata fora"
 
 msgid "Anonymous memory not been used and can be swapped out"
-msgstr ""
+msgstr "Memoria anonima non usata e potestia esse scambiata fora"
 
 msgid "Pagecache memory been used more recently and not reclaimed"
-msgstr ""
+msgstr "Memoria de pagina cache usata recentemente e non recuperata"
 
 msgid "Pagecache memory reclaimable without huge performance impact"
 msgstr ""
+"Memoria de pagina cache recuperabile senz'esse grande impatto su le "
+"prestazioni"
 
 msgid "Unevictable pages can't be swapped out for a variety of reasons"
-msgstr ""
+msgstr "Pagine inevitabili non ponno esse scambiate fora per diverse ragiones"
 
 msgid "Pages locked to memory using the mlock() system call"
-msgstr ""
+msgstr "Pagine bloccate in memoria mediante la chiamada system mlock()"
 
 msgid "Memory consumed by the zswap backend (compressed size)"
-msgstr ""
+msgstr "Memoria consumata dal backend zswap (dimensione compressa)"
 
 msgid "Amount of anonymous memory stored in zswap (original size)"
 msgstr ""
+"Quantitate de memoria anonima almacenata in zswap (dimensione originale)"
 
 msgid "Memory waiting to be written back to disk"
-msgstr ""
+msgstr "Memoria expectante de esse scrivita retro al disco"
 
 msgid "Memory which is actively being written back to disk"
-msgstr ""
+msgstr "Memoria que active es scrivita retro al disco"
 
 msgid "Non-file backed pages mapped into userspace page tables"
 msgstr ""
+"Paginas non sustentate per ficheros, mapeate in tabulas de paginas de spaziu"
+" utente"
 
 msgid "Files which have been mmapped, such as libraries"
-msgstr ""
+msgstr "Ficheros que son stati mmapeati, tal como bibliotecas"
 
 msgid "Total memory used by shared memory (shmem) and tmpfs"
-msgstr ""
+msgstr "Memoria totale usata da memoria condivisa (shmem) e tmpfs"
 
 msgid "Kernel allocations reclaimable under memory pressure"
-msgstr ""
+msgstr "Allocazioni del nucleo recuperabili sub pressione di memoria"
 
 msgid "In-kernel data structures cache"
-msgstr ""
+msgstr "Cache de strutture de dati intra-nucleo"
 
 msgid "Part of Slab, that might be reclaimed, such as caches"
-msgstr ""
+msgstr "Parte de Slab, que pòt esse recuperata, tal como caches"
 
 msgid "Part of Slab, that cannot be reclaimed on memory pressure"
-msgstr ""
+msgstr "Parte de Slab, que non pòt esse recuperata sub pressione di memoria"
 
 msgid "Memory consumed by the kernel stacks of all tasks"
-msgstr ""
+msgstr "Memoria consumata da pile del nucleo de tutti i task"
 
 msgid "Memory consumed by userspace page tables"
-msgstr ""
+msgstr "Memoria consumata da tabulas de paginas de spaziu utente"
 
 msgid "Memory consumed by secondary page tables"
-msgstr ""
+msgstr "Memoria consumata da tabulas de paginas secundarie"
 
 msgid "Previous counted pages which had been written to the server"
-msgstr ""
+msgstr "Paginas precedentemente contate quae fuerant scriptae ad servatorem"
 
 msgid "Memory used for block device bounce buffers"
-msgstr ""
+msgstr "Memoria usata pro bufferis bounce de dispositivo block"
 
 msgid "Memory used by FUSE for temporary writeback buffers"
-msgstr ""
+msgstr "Memoria usata per FUSE pro bufferis temporealis writeback"
 
 msgid "Total memory currently available to be allocated on the system"
-msgstr ""
+msgstr "Memoria totalis nunc disponibilis ad allocandum in systema"
 
 msgid "The amount of memory presently allocated on the system"
-msgstr ""
+msgstr "Quantitas memorie nunc allocate in systema"
 
 msgid "Total size of vmalloc virtual address space"
-msgstr ""
+msgstr "Magnitudo totalis spatii adressarii virtualis vmalloc"
 
 msgid "Amount of vmalloc area which is used"
-msgstr ""
+msgstr "Quantitas areae vmalloc quae est usata"
 
 msgid "Largest contiguous block of vmalloc area which is free"
-msgstr ""
+msgstr "Maximus blocus contiguus areae vmalloc qui est liber"
 
 msgid "Memory allocated to the percpu allocator"
-msgstr ""
+msgstr "Memoria allocate ad allocator percpu"
 
 msgid "Amount of memory the kernel identifies as corrupted"
-msgstr ""
+msgstr "Quantitas memorie quam kernel identificat ut corrupta"
 
 msgid "Non-file backed huge pages mapped into userspace page tables"
 msgstr ""
+"Paginas huge non sustentate per file, mapate in tabulas paginarum userspace"
 
 msgid "Memory used by shmem and tmpfs allocated with huge pages"
-msgstr ""
+msgstr "Memoria usata per shmem et tmpfs allocate cum paginis huge"
 
 msgid "Shared memory mapped into userspace with huge pages"
 msgstr ""
+"Memoria compartita mappata in spaziu de l'utilizatore cun pagine enorme"
 
 msgid "Memory used for fs data (page cache) allocated with huge pages"
 msgstr ""
+"Memoria usata per dati de FS (cache de pagine) allocata cun pagine enorme"
 
 msgid "Page cache mapped into userspace with huge pages"
-msgstr ""
+msgstr "Cache de pagine mappata in spaziu de l'utilizatore cun pagine enorme"
 
 msgid "Memory reserved for the Contiguous Memory Allocator (CMA)"
-msgstr ""
+msgstr "Memoria riservata per l'Allocatore de Memoria Contigua (CMA)"
 
 msgid "Free remaining memory in the CMA reserves"
-msgstr ""
+msgstr "Memoria libera restante in le reserve de CMA"
 
 msgid "Amount of unaccepted memory usable by the kernel"
-msgstr ""
+msgstr "Quantitate de memoria non accettata utilisabile per il nucleo"
 
 msgid "Size of the pool of huge pages"
-msgstr ""
+msgstr "Grandeza del pool de pagine enorme"
 
 msgid "Number of huge pages available"
-msgstr ""
+msgstr "Numeru de pagine enorme dispunibule"
 
 msgid "Number of huge pages reserved"
-msgstr ""
+msgstr "Numeru de pagine enorme riservate"
 
 msgid "Number of huge pages surplus"
-msgstr ""
+msgstr "Numeru de pagine enorme in surplus"
 
 msgid "Huge page size, used in conjunction with hugepages parameter"
 msgstr ""
+"Grandeza de pagina enorme, usata in coniunctione cun il parametro hugepages"
 
 msgid "Total amount of memory consumed by huge pages of all sizes"
 msgstr ""
+"Quantitate totale de memoria consumata da pagine enorme de tutte le grandeze"
 
 msgid "Breakdown of page table sizes of 4k size"
-msgstr ""
+msgstr "Dispartitiono de grandoros de tabulas de paginas de grandor 4k"
 
 msgid "Breakdown of page table sizes of 2M size"
-msgstr ""
+msgstr "Dispartitiono de grandoros de tabulas de paginas de grandor 2M"
 
 msgid "Breakdown of page table sizes of 1G size"
-msgstr ""
+msgstr "Dispartitiono de grandoros de tabulas de paginas de grandor 1G"
 
 msgid "Update kernel module icon table"
-msgstr ""
+msgstr "Actualizatio de tabula de icones de modulo del nucleo"
 
 msgid "[Parameters]\n"
 msgstr ""
 
 msgid "(Not available)"
-msgstr ""
+msgstr "(Non dispunibile)"
 
 msgid "Module Information"
-msgstr ""
+msgstr "Information de modulo"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Path"
 msgstr "Rute"
 
 msgid "Used Memory"
-msgstr ""
+msgstr "Memoria usata"
 
 msgid "Version Magic"
-msgstr ""
+msgstr "Magia de Version"
 
 msgid "In Linus' Tree"
-msgstr ""
+msgstr "In l'Arbor de Linus"
 
 msgid "Retpoline Enabled"
-msgstr ""
+msgstr "Retpoline activato"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Copyright"
 msgstr "Jure editorial"
 
 msgid "Author"
-msgstr ""
+msgstr "Autor"
 
 # Matched against installed GNOME translation catalogs.
 msgid "License"
 msgstr "Licentie"
 
 msgid "Dependencies"
-msgstr ""
+msgstr "Dependencias"
 
 msgid "GNU C Library"
-msgstr ""
+msgstr "Biblioteca C GNU"
 
 msgid "musl C Library"
-msgstr ""
+msgstr "Biblioteca C musl"
 
 msgid "uClibc or uClibc-ng"
-msgstr ""
+msgstr "uClibc o uClibc-ng"
 
 msgid "diet libc"
-msgstr ""
+msgstr "diet libc"
 
 msgid "GNOME Shell "
 msgstr ""
@@ -1597,43 +1642,43 @@ msgid "Version: "
 msgstr ""
 
 msgid "MATE Desktop Environment "
-msgstr ""
+msgstr "Ambiente de scrinaria MATE "
 
 #, c-format
 msgid "Unknown (Window Manager: %s)"
-msgstr ""
+msgstr "Ignotum (Gestor de fenestras: %s)"
 
 #, c-format
 msgid "%s on %s"
-msgstr ""
+msgstr "%s su %s"
 
 msgid "Terminal"
-msgstr ""
+msgstr "Terminal"
 
 msgid "User access allowed"
-msgstr ""
+msgstr "Accessu ad usatoris permittitur"
 
 msgid "User access forbidden"
-msgstr ""
+msgstr "Accessu ad usatoris prohibetur"
 
 msgid "Access allowed (running as superuser)"
-msgstr ""
+msgstr "Accessus permittitur (funzionante ut superuser)"
 
 msgid "Access forbidden? (running as superuser)"
-msgstr ""
+msgstr "Accessus prohibetur? (funzionante ut superuser)"
 
 msgid "Partially enabled (mmap base+stack+VDSO base)"
-msgstr ""
+msgstr "Parcialmente activatum (mmap base+stack+VDSO base)"
 
 msgid "Fully enabled (mmap base+stack+VDSO base+heap)"
-msgstr ""
+msgstr "Plene activatum (mmap base+stack+VDSO base+heap)"
 
 msgid "(None or not available)"
-msgstr ""
+msgstr "(Nullum vel non disponibile)"
 
 #, c-format
 msgid "%d bits (low)"
-msgstr ""
+msgstr "%d bit (humilis)"
 
 #, c-format
 msgid "%d bits (medium)"
@@ -1644,36 +1689,36 @@ msgid "%d bits (healthy)"
 msgstr ""
 
 msgid "Not installed"
-msgstr ""
+msgstr "Non installato"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Enabled"
 msgstr "Permisset"
 
 msgid "Not built with Landlock support"
-msgstr ""
+msgstr "Non construito cun supporto Landlock"
 
 #, c-format
 msgid "Version %d"
-msgstr ""
+msgstr "Versione %d"
 
 msgid "User Information"
-msgstr ""
+msgstr "Information de l'usuari"
 
 msgid "Default Shell"
-msgstr ""
+msgstr "Shell predefinito"
 
 msgid "Graphics Processors"
-msgstr ""
+msgstr "Processors graficos"
 
 msgid "Monitors"
-msgstr ""
+msgstr "Monitor"
 
 msgid "PCI Devices"
-msgstr ""
+msgstr "Dispositivos PCI"
 
 msgid "USB Devices"
-msgstr ""
+msgstr "Dispositivos USB"
 
 msgid "Firmware"
 msgstr ""
@@ -1683,32 +1728,32 @@ msgid "Battery"
 msgstr "Batterie"
 
 msgid "Sensors"
-msgstr ""
+msgstr "Sensori"
 
 msgid "System DMI"
-msgstr ""
+msgstr "DMI del sistema"
 
 msgid "Memory Devices"
-msgstr ""
+msgstr "Dispositivos de memoria"
 
 msgid "Device Tree"
-msgstr ""
+msgstr "Arbo de dispositivos"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Resources"
 msgstr "Ressurses"
 
 msgid "Released"
-msgstr ""
+msgstr "Liberato"
 
 msgid "Release Date"
-msgstr ""
+msgstr "Data di liberazione"
 
 msgid "Distro and CPU Supported Profiles"
-msgstr ""
+msgstr "Profili sustentati da distribuzione e CPU"
 
 msgid "WSL2"
-msgstr ""
+msgstr "WSL2"
 
 msgid "Sensor"
 msgstr ""
@@ -1726,154 +1771,165 @@ msgid "Devices"
 msgstr "Aparates"
 
 msgid "Update CPU database"
-msgstr ""
+msgstr "Aggiornare la database di CPU"
 
 msgid "Update PCI ID listing"
-msgstr ""
+msgstr "Aggiornare l'elenco di ID PCI"
 
 msgid "Update USB ID listing"
-msgstr ""
+msgstr "Aggiornare l'elenco di ID USB"
 
 msgid "Update EDID vendor codes"
-msgstr ""
+msgstr "Aggiornare i codici del fornitore EDID"
 
 msgid "Update IEEE OUI vendor codes"
-msgstr ""
+msgstr "Actualiza codices de fornitor IEEE OUI"
 
 msgid "Update SD card manufacturer information"
-msgstr ""
+msgstr "Actualiza information de fabricante de cartas SD"
 
 msgid "Update CPU flags database"
-msgstr ""
+msgstr "Actualiza database de flagos CPU"
 
 msgid "Gathers information about hardware devices"
-msgstr ""
+msgstr "Collecta information sobre dispositivos hardware"
 
 msgid "A copy of <i><b>pci.ids</b></i> is not available on the system."
-msgstr ""
+msgstr "Una copia de <i><b>pci.ids</b></i> non est dispunibile in il sistema."
 
 msgid "A full <i><b>pci.ids</b></i> is not available on the system."
-msgstr ""
+msgstr "Un <i><b>pci.ids</b></i> plenari non est dispunibile in il sistema."
 
 msgid ""
 "Ensure hardinfo2 service is enabled+started: sudo systemctl enable hardinfo2 "
 "--now (systemd distro)"
 msgstr ""
+"Assicura che il servizio hardinfo2 sia activato+avviato: sudo systemctl "
+"enable hardinfo2 --now (distro systemd)"
 
 msgid ""
 "Add yourself to hardinfo2 group:\n"
 "sudo usermod -a -G hardinfo2 $USER\n"
 "Logout/Reboot for groups to be updated..."
 msgstr ""
+"Agrega te ipsum al gruppo hardinfo2:\n"
+"sudo usermod -a -G hardinfo2 $USER\n"
+"Esci/Restarta pro che i gruppi sint actualizati..."
 
 msgid ""
 "Any NVMe storage devices present are not listed.\n"
 "<b><i>udisks2</i></b> is required for NVMe devices."
 msgstr ""
+"Nisciun dispositivo de almacenamento NVMe presente non est listà.\n"
+"<b><i>udisks2</i></b> est necessari pro i dispositivos NVMe."
 
 msgid "Platform String"
-msgstr ""
+msgstr "Stringa de platforma"
 
 msgid "Frequency"
-msgstr ""
+msgstr "Frequenza"
 
 msgid "BogoMips"
-msgstr ""
+msgstr "BogoMips"
 
 msgid "Byte Order"
-msgstr ""
+msgstr "Ordine de byte"
 
 msgctxt "arm-flag"
 msgid "SWP instruction (atomic read-modify-write)"
-msgstr ""
+msgstr "Instructione SWP (lectura-modificazione-scrittura atomica)"
 
 msgctxt "arm-flag"
 msgid "Half-word loads and stores"
-msgstr ""
+msgstr "Caricamenti e salvamenti de mezza parola"
 
 msgctxt "arm-flag"
 msgid "Thumb (16-bit instruction set)"
-msgstr ""
+msgstr "Thumb (set de instructiones de 16 bit)"
 
 msgctxt "arm-flag"
 msgid "26-Bit Model (Processor status register folded into program counter)"
 msgstr ""
+"Modello de 26 bit (registro de statu de procesor pliato in contatore de "
+"programma)"
 
 msgctxt "arm-flag"
 msgid "32x32->64-bit multiplication"
-msgstr ""
+msgstr "Multiplicazione de 32x32->64 bit"
 
 msgctxt "arm-flag"
 msgid "Floating point accelerator"
-msgstr ""
+msgstr "Acceleratore de punte flottanti"
 
 msgctxt "arm-flag"
 msgid "VFP (early SIMD vector floating point instructions)"
-msgstr ""
+msgstr "VFP (prime instructiones SIMD de punte flottanti vectoriales)"
 
 msgctxt "arm-flag"
 msgid "DSP extensions (the 'e' variant of the ARM9 CPUs, and all others above)"
 msgstr ""
+"Extensiones DSP (la variante 'e' de los CPUs ARM9, e totes las altras "
+"superiores)"
 
 msgctxt "arm-flag"
 msgid "Jazelle (Java bytecode accelerator)"
-msgstr ""
+msgstr "Jazelle (acceleratore de bytecode Java)"
 
 msgctxt "arm-flag"
 msgid "SIMD instructions similar to Intel MMX"
-msgstr ""
+msgstr "Instructiones SIMD similes ad Intel MMX"
 
 msgctxt "arm-flag"
 msgid "MaverickCrunch coprocessor (if kernel support enabled)"
-msgstr ""
+msgstr "Coprocessor MaverickCrunch (si sustentatio kernel activata)"
 
 msgctxt "arm-flag"
 msgid "ThumbEE"
-msgstr ""
+msgstr "ThumbEE"
 
 msgctxt "arm-flag"
 msgid "Advanced SIMD/NEON on AArch32"
-msgstr ""
+msgstr "SIMD/NEON provectus in AArch32"
 
 msgctxt "arm-flag"
 msgid "Kernel event stream using generic architected timer"
-msgstr ""
+msgstr "Flumen eventorum kernel utens timer architecturatum genericum"
 
 msgctxt "arm-flag"
 msgid "VFP version 3"
-msgstr ""
+msgstr "VFP versione 3"
 
 msgctxt "arm-flag"
 msgid "VFP version 3 with 16 D-registers"
-msgstr ""
+msgstr "VFP versione 3 cum 16 registros D"
 
 msgctxt "arm-flag"
 msgid "VFP version 4 with fast context switching"
-msgstr ""
+msgstr "VFP versione 4 cum commutatione contextus rapida"
 
 msgctxt "arm-flag"
 msgid "VFP with 32 D-registers"
-msgstr ""
+msgstr "VFP cum 32 registros D"
 
 msgctxt "arm-flag"
 msgid "TLS register"
-msgstr ""
+msgstr "Register TLS"
 
 msgctxt "arm-flag"
 msgid "SDIV and UDIV hardware division in ARM mode"
-msgstr ""
+msgstr "Divisione hardware SDIV et UDIV in modo ARM"
 
 msgctxt "arm-flag"
 msgid "SDIV and UDIV hardware division in Thumb mode"
-msgstr ""
+msgstr "Divisione hardware SDIV et UDIV in modo Thumb"
 
 msgctxt "arm-flag"
 msgid "40-bit Large Physical Address Extension"
-msgstr ""
+msgstr "Extensione Addresso Physico Grande de 40 bitos"
 
 msgctxt "arm-flag"
 msgid "64x64->128-bit F2m multiplication (arch>=8)"
-msgstr ""
+msgstr "Multiplication F2m 64x64->128-bit (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Crypto:AES (arch>=8)"
@@ -1889,135 +1945,136 @@ msgstr ""
 
 msgctxt "arm-flag"
 msgid "CRC32 checksum instructions (arch>=8)"
-msgstr ""
+msgstr "Instructiones checksum CRC32 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Floating-point on AArch64 (arch>=8)"
-msgstr ""
+msgstr "Punctum flottante in AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Advanced SIMD/NEON on AArch64 (arch>=8)"
-msgstr ""
+msgstr "SIMD/NEON avansate in AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Atomic instructions on AArch64 (arch>=8)"
-msgstr ""
+msgstr "Instructiones atomicas in AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Half precision floating point on AArch64 (arch>=8)"
-msgstr ""
+msgstr "Punctum flottante de precisione media in AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Advanced SIMD with BFloat16 on AArch64 (arch>=8)"
-msgstr ""
+msgstr "SIMD avansate cun BFloat16 in AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "CPU features can be read on AArch64 (arch>=8)"
-msgstr ""
+msgstr "Features de CPU poden esse lete in AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Advanced SIMD rounding Double MulAcc on AArch64 (arch>=8)"
-msgstr ""
+msgstr "Rounding Double MulAcc SIMD avansate in AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "JacaScript conversion on AArch64 (arch>=8)"
-msgstr ""
+msgstr "Conversion JacaScript su AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Complex number SIMD on AArch64 (arch>=8)"
-msgstr ""
+msgstr "Numeri complexi SIMD su AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Weak release consistency on AArch64 (arch>=8)"
-msgstr ""
+msgstr "Consistenza de release debile su AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Data cache clean to Point of Persistence on AArch64 (arch>=8)"
 msgstr ""
+"Purificazione de cache de dati a Point of Persistence su AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "SHA-3 instructions on AArch64 (arch>=8)"
-msgstr ""
+msgstr "Instructiones SHA-3 su AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "SM3 instructions on AArch64 (arch>=8)"
-msgstr ""
+msgstr "Instructiones SM3 su AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "SM4 instructions on AArch64 (arch>=8)"
-msgstr ""
+msgstr "Instructiones SM4 su AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "SIMD Dot Product on AArch64 (arch>=8)"
-msgstr ""
+msgstr "Dot Product SIMD su AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "SHA512 instructions on AArch64 (arch>=8)"
-msgstr ""
+msgstr "Instructiones SHA512 su AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Scalable Vector Extension on AArch64 (arch>=8)"
-msgstr ""
+msgstr "Scalable Vector Extension su AArch64 (arch>=8)"
 
 msgid "Cache information not available=\n"
-msgstr ""
+msgstr "Informazioni de cache non dispunibiles=\n"
 
 #, c-format
 msgid "Level %d (%s)=%d-way set-associative, %d sets, %dKB size\n"
-msgstr ""
+msgstr "Nivello %d (%s)=%d-via set-associativo, %d seti, %d grandezza KB\n"
 
 msgid "Caches"
-msgstr ""
+msgstr "Cache"
 
 #, c-format
 msgid "Level %d (%s)#%d=%dx %dKB (%dKB), %d-way set-associative, %d sets\n"
-msgstr ""
+msgstr "Nivello %d (%s)#%d=%dx %dKB (%dKB), %d-via set-associativo, %d sets\n"
 
 msgid "ARM Processor"
-msgstr ""
+msgstr "Processore ARM"
 
 msgid "Empty List"
-msgstr ""
+msgstr "Lista vacua"
 
 msgid "Clocks"
-msgstr ""
+msgstr "Orologios"
 
 #, c-format
 msgid "%.2f-%.2f %s=%dx\n"
-msgstr ""
+msgstr "%.2f-%.2f %s=%dx\n"
 
 msgid "Linux Name"
-msgstr ""
+msgstr "Nome Linux"
 
 msgid "Decoded Name"
-msgstr ""
+msgstr "Nome decodificato"
 
 msgid "Mode"
-msgstr ""
+msgstr "Modo"
 
 msgid "ARM"
-msgstr ""
+msgstr "ARM"
 
 msgid "Implementer"
-msgstr ""
+msgstr "Implementatore"
 
 msgid "Part"
-msgstr ""
+msgstr "Parte"
 
 msgid "Architecture"
-msgstr ""
+msgstr "Architettura"
 
 msgid "Variant"
-msgstr ""
+msgstr "Variante"
 
 msgid "Capabilities"
-msgstr ""
+msgstr "Capacitates"
 
 msgid "SOC/Package"
-msgstr ""
+msgstr "SOC/Pacchetto"
 
 msgid "Logical CPU Config"
-msgstr ""
+msgstr "Configurazione Logica CPU"
 
 msgid "Socket:Core"
 msgstr ""
@@ -2043,6 +2100,12 @@ msgid ""
 "Voltage now=%.3f V\n"
 "Voltage max design=%.3f V\n"
 msgstr ""
+"\n"
+"[Alimentation AC: %s]\n"
+"Online=%s\n"
+"Tipo de alimentation AC=%s\n"
+"Tension actual=%.3f V\n"
+"Tension maxima de design=%.3f V\n"
 
 #, c-format
 msgid ""
@@ -2051,6 +2114,10 @@ msgid ""
 "Online=%s\n"
 "AC Power Type=%s\n"
 msgstr ""
+"\n"
+"[Alimentation electrica AC: %s]\n"
+"Online=%s\n"
+"Tipus de alimentation electrica AC=%s\n"
 
 #, c-format
 msgid ""
@@ -2097,136 +2164,143 @@ msgid ""
 "[No batteries]\n"
 "No batteries found on this system=\n"
 msgstr ""
+"[Nenhuns baterias]\n"
+"Nenhuns baterias trovados in questo sistema=\n"
 
 msgid "Compatible"
 msgstr ""
 
 msgid "Memory Map"
-msgstr ""
+msgstr "Mapa de Memoria"
 
 msgid "IRQ Map"
-msgstr ""
+msgstr "Mapa de IRQ"
 
 msgid "Alias Map"
-msgstr ""
+msgstr "Mapa de Alias"
 
 msgid "Symbol Map"
-msgstr ""
+msgstr "Mapa de Symbolos"
 
 msgid "Product"
 msgstr ""
 
 msgid "Family"
-msgstr ""
+msgstr "Familia"
 
 msgid "SKU"
-msgstr ""
+msgstr "SKU"
 
 msgid "BIOS"
-msgstr ""
+msgstr "BIOS"
 
 msgid "Asset Tag"
-msgstr ""
+msgstr "Tag de Asset"
 
 msgid "DMI Unavailable"
-msgstr ""
+msgstr "DMI Non Disponible"
 
 msgid "DMI is not available. Perhaps this platform does not provide DMI."
 msgstr ""
+"DMI non est dispunibile. Probabilemente questa platforma non furnisce DMI."
 
 msgid "Memory Device List"
-msgstr ""
+msgstr "Lista de Dispositivos de Memoria"
 
 msgid "Memory Array"
-msgstr ""
+msgstr "Array de Memoria"
 
 msgid "DMI Handle"
-msgstr ""
+msgstr "Manico DMI"
 
 msgid "Locator"
-msgstr ""
+msgstr "Locatore"
 
 msgid "Use"
-msgstr ""
+msgstr "Uso"
 
 msgid "Error Correction Type"
-msgstr ""
+msgstr "Tipus de Correctione d'Errores"
 
 msgid "Size (Present / Max)"
-msgstr ""
+msgstr "Dimensione (Presente / Max)"
 
 msgid "Devices (Populated / Sockets)"
-msgstr ""
+msgstr "Dispositivos (Populati / Socket)"
 
 msgid "Types Present"
-msgstr ""
+msgstr "Tipos Presentes"
 
 msgid "ROM Size"
-msgstr ""
+msgstr "Dimensione ROM"
 
 msgid "Memory Socket"
-msgstr ""
+msgstr "Socket de Memoria"
 
 msgid "DMI Handles (Array, Socket)"
-msgstr ""
+msgstr "Manicos DMI (Array, Socket)"
 
 msgid "Bank Locator"
-msgstr ""
+msgstr "Locatore di Banca"
 
 msgid "Form Factor"
-msgstr ""
+msgstr "Forma Fisica"
 
 msgid "Part Number"
-msgstr ""
+msgstr "Numeru de Parto"
 
 msgid "Rated Speed"
-msgstr ""
+msgstr "Velocitate Nominala"
 
 msgid "Configured Speed"
-msgstr ""
+msgstr "Velocitate Configurata"
 
 msgid "Data Width/Total Width"
-msgstr ""
+msgstr "Largheza de Data/Largheza Totala"
 
 msgid "Rank"
-msgstr ""
+msgstr "Rango"
 
 msgid "Minimum Voltage"
-msgstr ""
+msgstr "Tension Minima"
 
 msgid "Maximum Voltage"
-msgstr ""
+msgstr "Tension Maxima"
 
 msgid "Configured Voltage"
-msgstr ""
+msgstr "Tension Configurata"
 
 msgid "(Empty)"
-msgstr ""
+msgstr "(Vacu)"
 
 msgid "Serial Presence Detect (SPD) Summary"
-msgstr ""
+msgstr "Resumate de Serial Presence Detect (SPD)"
 
 msgid "(Not available - See hint box below)"
-msgstr ""
+msgstr "(Non dispunibile - Vide cassa de suggerimento subite)"
 
 msgid "No DMI available"
-msgstr ""
+msgstr "Neniu DMI dispunibile"
 
 msgid "<b><i>dmidecode</i></b> package installed"
-msgstr ""
+msgstr "<b><i>dmidecode</i></b> pacchete installate"
 
 msgid ""
 "Add yourself to hardinfo2 group: sudo usermod -a -G hardinfo2 $USER\n"
 "Logout/Reboot for groups to be updated..."
 msgstr ""
+"Agrega te ipsum al gruppo hardinfo2: sudo usermod -a -G hardinfo2 $USER\n"
+"Esci/Restarta pro quod gruppi sint actualizati..."
 
 msgid "Memory Information requires more Setup:"
-msgstr ""
+msgstr "Informazioni de Memoria requirite plu Setup:"
 
 msgid ""
 "\"More often than not, information contained in the DMI tables is inaccurate,\n"
 "incomplete or simply wrong.\" -<i><b>dmidecode</b></i> manual page"
 msgstr ""
+"\"Pli sovent quam non, l'informazione contenuta in i tabulas DMI es incorrecta,\n"
+"incompleta o simplemente errata.\" -<i><b>dmidecode</b></i> pagina manuale"
 
 msgctxt "cache-type"
 msgid "Data"
@@ -2241,72 +2315,76 @@ msgid "Unified"
 msgstr ""
 
 msgid "Device cannot be removed easily"
-msgstr ""
+msgstr "Dispositivo non potest esse removit faciliter"
 
 msgid "Device is updatable in this or any other mode"
-msgstr ""
+msgstr "Dispositivo potest esse actualizat in hoc vel in quovis alio modo"
 
 msgid "Update can only be done from offline mode"
-msgstr ""
+msgstr "Actualizatio potest esse facta solamente ex modo offline"
 
 msgid "Requires AC power"
-msgstr ""
+msgstr "Requiret potentiam AC"
 
 msgid "Is locked and can be unlocked"
-msgstr ""
+msgstr "Est clausum et potest esse aperitum"
 
 msgid "Is found in current metadata"
-msgstr ""
+msgstr "Invenitur in metadata currentia"
 
 msgid "Requires a bootloader mode to be manually enabled by the user"
-msgstr ""
+msgstr "Requiret ut modus bootloader sit manualiter activat per usorem"
 
 msgid "Has been registered with other plugins"
-msgstr ""
+msgstr "Fuit registratum cum aliis plugins"
 
 msgid "Requires a reboot to apply firmware or to reload hardware"
-msgstr ""
+msgstr "Requiret reboot ad applicandum firmware vel ad reloadedum hardware"
 
 msgid "Requires system shutdown to apply firmware"
-msgstr ""
+msgstr "Requiret shutdown del sistema per applicare il firmware"
 
 msgid "Has been reported to a metadata server"
-msgstr ""
+msgstr "Est stat reportà a un server de metadati"
 
 msgid "User has been notified"
-msgstr ""
+msgstr "L'utilizatore est stat notificà"
 
 msgid "Always use the runtime version rather than the bootloader"
-msgstr ""
+msgstr "Semper usà la versione de runtime invece del bootloader"
 
 msgid "Install composite firmware on the parent before the child"
-msgstr ""
+msgstr "Instalà il firmware composite sul parent prima che sul child"
 
 msgid "Is currently in bootloader mode"
-msgstr ""
+msgstr "Actualmente est in modalità bootloader"
 
 msgid "The hardware is waiting to be replugged"
-msgstr ""
+msgstr "L'hardware sta aspettando de esser reinserì"
 
 msgid "Ignore validation safety checks when flashing this device"
 msgstr ""
+"Ignorà i controlli de sicurezza de validazione quandu flasheghes questu "
+"dispositivu"
 
 msgid "Requires the update to be retried with a new plugin"
-msgstr ""
+msgstr "Requiret che l'aggiornamentu sia tentà de novo cun un novu plugin"
 
 msgid "Do not add instance IDs from the device baseclass"
-msgstr ""
+msgstr "Non aggiungere ID d'instance da la classe base del dispositivu"
 
 msgid "Device update needs to be separately activated"
-msgstr ""
+msgstr "L'aggiornamentu del dispositivu deve esser activà separatamente"
 
 msgid ""
 "Ensure the version is a valid semantic version, e.g. numbers separated with "
 "dots"
 msgstr ""
+"Assicurà che a versione sia una versione semantica valida, p.e. numeri "
+"separati cun punti"
 
 msgid "Extra metadata can be exposed about this device"
-msgstr ""
+msgstr "Meta-datos extra pòt esse espositi circa iste dispositivo"
 
 msgid "DeviceId"
 msgstr ""
@@ -2342,13 +2420,13 @@ msgid "Checksum"
 msgstr ""
 
 msgid "Protocol"
-msgstr ""
+msgstr "Protocolo"
 
 msgid "Firmware List"
-msgstr ""
+msgstr "Lista de Firmware"
 
 msgid "Requires the <i><b>fwupd</b></i> daemon."
-msgstr ""
+msgstr "Require el daemon <i><b>fwupd</b></i>."
 
 msgid "SVendor"
 msgstr ""
@@ -2357,59 +2435,59 @@ msgid "SDevice"
 msgstr ""
 
 msgid "PCI Express"
-msgstr ""
+msgstr "PCI Express"
 
 msgid "Maximum Link Width"
-msgstr ""
+msgstr "Latitudine Maxima de Link"
 
 msgid "Maximum Link Speed"
-msgstr ""
+msgstr "Velocitate Maxima de Link"
 
 msgid "GT/s"
-msgstr ""
+msgstr "GT/s"
 
 msgid "NVIDIA"
-msgstr ""
+msgstr "NVIDIA"
 
 msgid "BIOS Version"
-msgstr ""
+msgstr "BIOS Versione"
 
 msgid "UUID"
-msgstr ""
+msgstr "UUID"
 
 msgid "VRAM"
-msgstr ""
+msgstr "VRAM"
 
 msgid "Device Information"
-msgstr ""
+msgstr "Informationes de Dispositivo"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Location"
 msgstr "Localisation"
 
 msgid "DRM Device"
-msgstr ""
+msgstr "Dispositivo DRM"
 
 msgid "Class"
-msgstr ""
+msgstr "Classe"
 
 msgid "In Use"
-msgstr ""
+msgstr "In Uso"
 
 msgid "Unknown integrated GPU"
-msgstr ""
+msgstr "GPU integrata ignota"
 
 msgid "clock-frequency property"
-msgstr ""
+msgstr "proprietate de frequentia de oscillation"
 
 msgid "Operating Points (OPPv1)"
-msgstr ""
+msgstr "Puncti de Operatione (OPPv1)"
 
 msgid "Operating Points (OPPv2)"
-msgstr ""
+msgstr "Puncti de Operatione (OPPv2)"
 
 msgid "Device Tree Node"
-msgstr ""
+msgstr "Nodum de Arborescence de Dispositivos"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Status"
@@ -2419,147 +2497,147 @@ msgid "GPUs"
 msgstr ""
 
 msgid "No GPU devices found"
-msgstr ""
+msgstr "Nulli dispositivos GPU inventi"
 
 msgid "IA64 Processor"
-msgstr ""
+msgstr "Processore IA64"
 
 msgid "Architecture Revision"
-msgstr ""
+msgstr "Revisione de Architectura"
 
 msgid "CPU regs"
-msgstr ""
+msgstr "Registris de CPU"
 
 msgid "Features"
-msgstr ""
+msgstr "Caracteristicas"
 
 msgid "Bus"
 msgstr ""
 
 msgid "Connected to"
-msgstr ""
+msgstr "Conectatum ad"
 
 msgid "InfraRed port"
-msgstr ""
+msgstr "Portu InfraRed"
 
 msgid "System Type"
-msgstr ""
+msgstr "Tipus de Systema"
 
 msgid "BogoMIPS"
-msgstr ""
+msgstr "BogoMIPS"
 
 msgid "MMU"
-msgstr ""
+msgstr "MMU"
 
 msgid "FPU"
-msgstr ""
+msgstr "FPU"
 
 msgid "Calibration"
-msgstr ""
+msgstr "Calibratio"
 
 msgid "(Unspecified)"
-msgstr ""
+msgstr "(Non specificato)"
 
 #, c-format
 msgid "Week %d of %d"
-msgstr ""
+msgstr "Semana %d de %d"
 
 msgid "Ok"
 msgstr ""
 
 msgid "Fail"
-msgstr ""
+msgstr "Fallimento"
 
 msgid "(Empty List)"
-msgstr ""
+msgstr "(Lista vacua)"
 
 msgid "Signal Type"
-msgstr ""
+msgstr "Tipu de signalu"
 
 msgid "Digital"
 msgstr ""
 
 msgid "Analog"
-msgstr ""
+msgstr "Analogicu"
 
 msgid "Interface"
-msgstr ""
+msgstr "Interfaccia"
 
 msgid "Bits per Color Channel"
-msgstr ""
+msgstr "Bits per canale de colori"
 
 msgid "Speaker Allocation"
-msgstr ""
+msgstr "Allocazione de altavoces"
 
 msgid "Output (Max)"
 msgstr ""
 
 msgid "EDID Device"
-msgstr ""
+msgstr "Dispositivo EDID"
 
 msgid "Serial"
-msgstr ""
+msgstr "Seriale"
 
 msgid "Manufacture Date"
-msgstr ""
+msgstr "Data de Fabricatione"
 
 msgid "EDID Meta"
-msgstr ""
+msgstr "Meta EDID"
 
 # Matched against installed GNOME translation catalogs.
 msgid "bytes"
 msgstr "octetes"
 
 msgid "Extension Blocks"
-msgstr ""
+msgstr "Blocos de Extensione"
 
 msgid "Extended to"
-msgstr ""
+msgstr "Extendite ad"
 
 msgid "EDID Descriptors"
-msgstr ""
+msgstr "Descriptori EDID"
 
 msgid "Detailed Timing Descriptors (DTD)"
-msgstr ""
+msgstr "Descriptori Detallati di Temporisatione (DTD)"
 
 msgid "Established Timings Bitmap (ETB)"
-msgstr ""
+msgstr "Bitmap di Temporisationes Stabilite (ETB)"
 
 msgid "Standard Timings (STD)"
-msgstr ""
+msgstr "Temporisationes Standard (STD)"
 
 msgid "E-EDID Extension Blocks"
-msgstr ""
+msgstr "Blocos de Extensione E-EDID"
 
 msgid "EIA/CEA-861 Data Blocks"
-msgstr ""
+msgstr "Blocos de Dati EIA/CEA-861"
 
 msgid "EIA/CEA-861 Short Audio Descriptors"
-msgstr ""
+msgstr "EIA/CEA-861 Descriptori Audio Brevis"
 
 msgid "EIA/CEA-861 Short Video Descriptors"
-msgstr ""
+msgstr "EIA/CEA-861 Descriptori Video Brevis"
 
 msgid "DisplayID Timings"
-msgstr ""
+msgstr "Temporamenti DisplayID"
 
 msgid "DisplayID Strings"
-msgstr ""
+msgstr "Stringas DisplayID"
 
 msgid "Hex Dump"
-msgstr ""
+msgstr "Dump Hexadecimal"
 
 msgid "Data"
 msgstr ""
 
 msgid "Connection"
-msgstr ""
+msgstr "Connessione"
 
 msgid "DRM"
-msgstr ""
+msgstr "DRM"
 
 msgid "PA-RISC Processor"
-msgstr ""
+msgstr "Processore PA-RISC"
 
 msgid "HVersion"
 msgstr ""
@@ -2568,61 +2646,63 @@ msgid "SVersion"
 msgstr ""
 
 msgid "Link Width"
-msgstr ""
+msgstr "Latitudine Link"
 
 msgid "Link Speed"
-msgstr ""
+msgstr "Velocitate Link"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Domain"
 msgstr "Dominia"
 
 msgid "Function"
-msgstr ""
+msgstr "Funzione"
 
 msgid "No PCI devices found"
-msgstr ""
+msgstr "Nulli dispositivos PCI inventi"
 
 msgid "POWER Processor"
-msgstr ""
+msgstr "PROCESSOR POWER"
 
 msgid "⚬ Can do black and white printing=\n"
-msgstr ""
+msgstr "⚬ Pòt fàri stampa in nigro e bianco=\n"
 
 msgid "⚬ Can do color printing=\n"
-msgstr ""
+msgstr "⚬ Pòt fà stampa in color=\n"
 
 msgid "⚬ Can do duplexing=\n"
-msgstr ""
+msgstr "⚬ Pòt fà duplexing=\n"
 
 msgid "⚬ Can do staple output=\n"
-msgstr ""
+msgstr "⚬ Pòt fàre output staple=\n"
 
 msgid "⚬ Can do copies=\n"
-msgstr ""
+msgstr "⚬ Pòt fà copias=\n"
 
 msgid "⚬ Can collate copies=\n"
-msgstr ""
+msgstr "⚬ Pòt colligare copias=\n"
 
 msgid "⚬ Printer is rejecting jobs=\n"
-msgstr ""
+msgstr "⚬ La stampante rejeta i travagli=\n"
 
 msgid "⚬ Printer was automatically discovered and added=\n"
-msgstr ""
+msgstr "⚬ Impressora fuit automaticamente detectata e addita=\n"
 
 msgid "Idle"
-msgstr ""
+msgstr "Inactivate"
 
 msgid "Printing a Job"
-msgstr ""
+msgstr "Stampare un travaglio"
 
 msgid "Stopped"
-msgstr ""
+msgstr "Arrestate"
 
 msgid ""
 "[Printers]\n"
 "No suitable CUPS library found="
 msgstr ""
+"[Stampanti]\n"
+"Nunda biblioteca CUPS idonea trovata="
 
 msgid "[Printers (CUPS)]\n"
 msgstr ""
@@ -2631,6 +2711,8 @@ msgid ""
 "[Printers]\n"
 "No printers found=\n"
 msgstr ""
+"[Stampanti]\n"
+"Nessuna stampante trovata=\n"
 
 msgid "uarch"
 msgstr ""
@@ -2649,416 +2731,420 @@ msgstr ""
 
 msgctxt "rv-ext"
 msgid "Base embedded integer instructions (15 registers)"
-msgstr ""
+msgstr "Instructiones intereas embeditas basales (15 registros)"
 
 msgctxt "rv-ext"
 msgid "Base integer instructions (31 registers)"
-msgstr ""
+msgstr "Instructiones intereas basales (31 registros)"
 
 msgctxt "rv-ext"
 msgid "Hardware integer multiply and divide"
-msgstr ""
+msgstr "Multiplicatio et divisione interea per hardware"
 
 msgctxt "rv-ext"
 msgid "Atomic memory operations"
-msgstr ""
+msgstr "Operationes memorie atomicas"
 
 msgctxt "rv-ext"
 msgid "Compressed 16-bit instructions"
-msgstr ""
+msgstr "Instructiones 16-bit comprimatas"
 
 msgctxt "rv-ext"
 msgid "Floating-point instructions, single-precision"
-msgstr ""
+msgstr "Instructiones de puncto flottante, precisione singula"
 
 msgctxt "rv-ext"
 msgid "Floating-point instructions, double-precision"
-msgstr ""
+msgstr "Instructiones de puncto flottante, precisione dupla"
 
 msgctxt "rv-ext"
 msgid "Floating-point instructions, quad-precision"
-msgstr ""
+msgstr "Instructiones de puncto flottante, precisione quadra"
 
 msgctxt "rv-ext"
 msgid "Bit manipulation instructions"
-msgstr ""
+msgstr "Instructiones de manipulatione de biti"
 
 msgctxt "rv-ext"
 msgid "Vector operations"
-msgstr ""
+msgstr "Operationes vectoriales"
 
 msgctxt "rv-ext"
 msgid "Scalar Cryptography"
-msgstr ""
+msgstr "Cryptographia scalara"
 
 msgctxt "rv-ext"
 msgid "Base Counters and Timers"
-msgstr ""
+msgstr "Contadores et temporizatores basales"
 
 msgctxt "rv-ext"
 msgid "Control and Status Register"
-msgstr ""
+msgstr "Registrum de controllo et statu"
 
 msgctxt "rv-ext"
 msgid "Instruction-Fetch Fence"
-msgstr ""
+msgstr "Barriera de prelevamento di instructiones"
 
 msgctxt "rv-ext"
 msgid "Hardware performance counters"
-msgstr ""
+msgstr "Contadores de performance hardware"
 
 msgctxt "rv-ext"
 msgid "Accell Index addresses"
-msgstr ""
+msgstr "Addressos di indice Accell"
 
 msgctxt "rv-ext"
 msgid "Basic bit-manipulation"
-msgstr ""
+msgstr "Manipulatione basica de biti"
 
 msgctxt "rv-ext"
 msgid "Supervisor-level Instructions"
-msgstr ""
+msgstr "Instructiones a nivel supervisor"
 
 msgctxt "rv-ext"
 msgid "User Mode"
-msgstr ""
+msgstr "Modo utente"
 
 msgctxt "rv-ext"
 msgid "Transactional memory"
-msgstr ""
+msgstr "Memoria transactionale"
 
 msgctxt "rv-ext"
 msgid "Packed SIMD instructions"
-msgstr ""
+msgstr "Instructiones SIMD compactate"
 
 msgctxt "rv-ext"
 msgid "Decimal floating-point instructions"
-msgstr ""
+msgstr "Instructiones de punto flottante decimal"
 
 msgctxt "rv-ext"
 msgid "Dynamically translated languages"
-msgstr ""
+msgstr "Linguas dynamicamente traducte"
 
 msgctxt "rv-ext"
 msgid "User-level interrupts"
-msgstr ""
+msgstr "Interruptiones a nivel de usator"
 
 msgid "S390 Processor"
-msgstr ""
+msgstr "Processor S390"
 
 msgid "ID String"
-msgstr ""
+msgstr "String ID"
 
 msgid "SuperH Processor"
-msgstr ""
+msgstr "Processor SuperH"
 
 msgid "Bus Frequency"
-msgstr ""
+msgstr "Frequentia de bus"
 
 msgid "Module Frequency"
-msgstr ""
+msgstr "Frequentia de modulo"
 
 msgid "Unspecified"
-msgstr ""
+msgstr "Non specificate"
 
 msgid "Invalid"
-msgstr ""
+msgstr "Invalida"
 
 msgid "Row address bits"
-msgstr ""
+msgstr "Bits de adressa de fila"
 
 msgid "Column address bits"
-msgstr ""
+msgstr "Bits de indirizzo de colonna"
 
 msgid "Number of rows"
-msgstr ""
+msgstr "Numeru de righe"
 
 msgid "Data width"
-msgstr ""
+msgstr "Larghezza de dati"
 
 msgid "Interface signal levels"
-msgstr ""
+msgstr "Niveli de signalos de interfaccia"
 
 msgid "Configuration type"
-msgstr ""
+msgstr "Tipu de configurazione"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Refresh"
 msgstr "Refriscar"
 
 msgid "Timings"
-msgstr ""
+msgstr "Temporizazioni"
 
 msgid "Voltage"
-msgstr ""
+msgstr "Tensione"
 
 msgid "JEDEC Timings"
-msgstr ""
+msgstr "Temporizazioni JEDEC"
 
 msgid "Ranks"
-msgstr ""
+msgstr "Ranghi"
 
 msgid "IO Pins per Chip"
-msgstr ""
+msgstr "Pin IO per chip"
 
 msgid "Die count"
-msgstr ""
+msgstr "Numeru de die"
 
 msgid "Thermal Sensor"
-msgstr ""
+msgstr "Sensor termicu"
 
 msgid "Present"
-msgstr ""
+msgstr "Presente"
 
 msgid "Not present"
-msgstr ""
+msgstr "Non presente"
 
 msgid "Supported Voltages"
-msgstr ""
+msgstr "Tensiones sustentate"
 
 msgid "Supported CAS Latencies"
-msgstr ""
+msgstr "Latencies CAS sustentate"
 
 msgid "XMP Profile"
-msgstr ""
+msgstr "Profile XMP"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Speed"
 msgstr "Velocitá"
 
 msgid "XMP Timings"
-msgstr ""
+msgstr "Timings XMP"
 
 msgid "XMP"
-msgstr ""
+msgstr "XMP"
 
 msgid "Serial Presence Detect (SPD)"
 msgstr ""
 
 msgid "SPD Revision"
-msgstr ""
+msgstr "Revision SPD"
 
 msgid "Module Vendor"
-msgstr ""
+msgstr "Fornitore del modulo"
 
 msgid "DRAM Vendor"
-msgstr ""
+msgstr "Fornitore DRAM"
 
 msgid "Manufacturing Date (Year / Week)"
-msgstr ""
+msgstr "Data di fabricazione (Anno / Settimana)"
 
 msgid "NVMe Controller"
-msgstr ""
+msgstr "Controller NVMe"
 
 msgid "Read Error Rate"
-msgstr ""
+msgstr "Rate de Errores de Lectura"
 
 msgid "Throughput Performance"
-msgstr ""
+msgstr "Prestation de Throughput"
 
 msgid "Spin-Up Time"
-msgstr ""
+msgstr "Tempus de Spin-Up"
 
 msgid "Start/Stop Count"
-msgstr ""
+msgstr "Numeru de Start/Stop"
 
 msgid "Reallocated Sector Count"
-msgstr ""
+msgstr "Numeru de Settori Reallocati"
 
 msgid "Read Channel Margin"
-msgstr ""
+msgstr "Margine del Canale di Lectura"
 
 msgid "Seek Error Rate"
-msgstr ""
+msgstr "Rate de Errores de Seek"
 
 msgid "Seek Timer Performance"
-msgstr ""
+msgstr "Prestation del Timer de Seek"
 
 msgid "Power-On Hours"
-msgstr ""
+msgstr "Ore da Power-On"
 
 msgid "Spin Retry Count"
-msgstr ""
+msgstr "Numeru de Tentativi di Spin"
 
 msgid "Calibration Retry Count"
-msgstr ""
+msgstr "Numeru de Tentativi di Calibrazione"
 
 msgid "Power Cycle Count"
-msgstr ""
+msgstr "Numeru di Cicli di Potentia"
 
 msgid "Soft Read Error Rate"
-msgstr ""
+msgstr "Rate de Errores de Lectura Suave"
 
 msgid "Runtime Bad Block"
-msgstr ""
+msgstr "Bloco Malo durante l'Execuzione"
 
 msgid "End-to-End error"
-msgstr ""
+msgstr "Errore End-to-End"
 
 msgid "Reported Uncorrectable Errors"
-msgstr ""
+msgstr "Errores Non Corrigibiles Reportatos"
 
 msgid "Command Timeout"
-msgstr ""
+msgstr "Tempo Excedito de Comando"
 
 msgid "High Fly Writes"
-msgstr ""
+msgstr "Scrizioni Fly Altas"
 
 msgid "Airflow Temperature"
-msgstr ""
+msgstr "Temperature de Airflow"
 
 msgid "G-sense Error Rate"
-msgstr ""
+msgstr "Rate de Errores de G-sense"
 
 msgid "Power-off Retract Count"
-msgstr ""
+msgstr "Numeru de Retraction post-Spento"
 
 msgid "Load Cycle Count"
-msgstr ""
+msgstr "Numeru de Ciclos de Carico"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Temperature"
 msgstr "Temperatura"
 
 msgid "Hardware ECC Recovered"
-msgstr ""
+msgstr "ECC de Hardware Recuperato"
 
 msgid "Reallocation Event Count"
-msgstr ""
+msgstr "Numeru de Eventos de Reallocacion"
 
 msgid "Current Pending Sector Count"
-msgstr ""
+msgstr "Numeru actual de sectores pendentes"
 
 msgid "Uncorrectable Sector Count"
-msgstr ""
+msgstr "Numeru de sectores non corrigibiles"
 
 msgid "UltraDMA CRC Error Count"
-msgstr ""
+msgstr "Numeru de erros CRC UltraDMA"
 
 msgid "Multi-Zone Error Rate"
-msgstr ""
+msgstr "Rateo de erros multi-zona"
 
 msgid "Run Out Cancel"
-msgstr ""
+msgstr "Cancello per esaurimento"
 
 msgid "Flying Height"
-msgstr ""
+msgstr "Altezza de volo"
 
 msgid "Spin High Current"
-msgstr ""
+msgstr "Corrente alta de spin"
 
 msgid "Spin Buzz"
-msgstr ""
+msgstr "Buzz de spin"
 
 msgid "Offline Seek Performance"
-msgstr ""
+msgstr "Prestazione de seek offline"
 
 msgid "Disk Shift"
-msgstr ""
+msgstr "Disco Shift"
 
 msgid "G-Sense Error Rate"
-msgstr ""
+msgstr "Rateo de erros G-Sense"
 
 msgid "Loaded Hours"
-msgstr ""
+msgstr "Ore de funzionamento"
 
 msgid "Load/Unload Retry Count"
-msgstr ""
+msgstr "Numerus de Tentativos de Recarga/Scaricamento"
 
 msgid "Load Friction"
-msgstr ""
+msgstr "Friction de Recarga"
 
 msgid "Load/Unload Cycle Count"
-msgstr ""
+msgstr "Numerus de Ciclos de Recarga/Scaricamento"
 
 msgid "Load-in time"
-msgstr ""
+msgstr "Tempus de Inserimento"
 
 msgid "Torque Amplification Count"
-msgstr ""
+msgstr "Numerus de Amplification de Torque"
 
 msgid "Power-Off Retract Count"
-msgstr ""
+msgstr "Numerus de Retraction post Spegnimento"
 
 msgid "GMR Head Amplitude"
-msgstr ""
+msgstr "Amplitude de Capo GMR"
 
 msgid "Endurance Remaining"
-msgstr ""
+msgstr "Durabilitate Remanente"
 
 msgid "Good Block Rate"
-msgstr ""
+msgstr "Rate de Blocos Boni"
 
 msgid "Head Flying Hours"
-msgstr ""
+msgstr "Ore di Volo del Capo"
 
 msgid "Read Error Retry Rate"
-msgstr ""
+msgstr "Rate di Tentativi per Errore di Lettura"
 
 msgid "Total LBAs Written"
-msgstr ""
+msgstr "Total LBA Scritti"
 
 msgid "Total LBAs Read"
-msgstr ""
+msgstr "Total LBA lete"
 
 msgid "Wear leveling Count"
-msgstr ""
+msgstr "Numer de nivelamento de usura"
 
 msgid "Total Used Reserved Block Count"
-msgstr ""
+msgstr "Numer total de blocos reservatos usatos"
 
 msgid "Total Program Fail Count"
-msgstr ""
+msgstr "Numer total de fallas de programacion"
 
 msgid "Total Erase Fail Count"
-msgstr ""
+msgstr "Numer total de fallas de erasure"
 
 msgid "Available Reserved Space"
-msgstr ""
+msgstr "Spatio reservato disponibile"
 
 msgid "Program Fail Count"
-msgstr ""
+msgstr "Numer de fallas de programacion"
 
 msgid "Erase Fail Count"
-msgstr ""
+msgstr "Numer de fallas de erasure"
 
 msgid "TA Counter Increased"
-msgstr ""
+msgstr "Contador TA aumentato"
 
 msgid "Total Unused Reserved Block Count"
-msgstr ""
+msgstr "Numer total de blocos reservatos non usatos"
 
 msgid ""
 "\n"
 "[UDisks2]\n"
 msgstr ""
+"\n"
+"[UDisks2]\n"
 
 msgid "Removable"
-msgstr ""
+msgstr "Removibile"
 
 msgid "Fixed"
-msgstr ""
+msgstr "Fissato"
 
 msgid "Ejectable"
-msgstr ""
+msgstr "Ejectabile"
 
 msgid "Self-monitoring (S.M.A.R.T.)"
-msgstr ""
+msgstr "Auto-monitoramento (S.M.A.R.T.)"
 
 msgid "Power Management"
-msgstr ""
+msgstr "Gestion de energia"
 
 msgid "Advanced Power Management"
-msgstr ""
+msgstr "Gestion avansada de energia"
 
 msgid "Automatic Acoustic Management"
-msgstr ""
+msgstr "Gestion acustica automatica"
 
 #, c-format
 msgid ""
 "[Drive Information]\n"
 "Model=%s\n"
 msgstr ""
+"[Informazioni de Drive]\n"
+"Modelo=%s\n"
 
 #, c-format
 msgid ""
@@ -3068,54 +3154,61 @@ msgid ""
 "Size=%s\n"
 "Features=%s\n"
 msgstr ""
+"Revision=%s\n"
+"Dispositivo Block=%s\n"
+"Serial=%s\n"
+"Dimensione=%s\n"
+"Caracteristicas=%s\n"
 
 #, c-format
 msgid "Rotation Rate=%d RPM\n"
-msgstr ""
+msgstr "Rapido de Rotation=%d RPM\n"
 
 #, c-format
 msgid ""
 "Media=%s\n"
 "Media compatibility=%s\n"
 msgstr ""
+"Media=%s\n"
+"Compatibilitate media=%s\n"
 
 #, c-format
 msgid "I/F Speed=%s, %s (%llu MHz)\n"
-msgstr ""
+msgstr "I/F Velocitate=%s, %s (%llu MHz)\n"
 
 #, c-format
 msgid "Connection bus=%s\n"
-msgstr ""
+msgstr "Bus de connexion=%s\n"
 
 msgid "WWN"
-msgstr ""
+msgstr "WWN"
 
 msgid "EUI "
-msgstr ""
+msgstr "EUI "
 
 msgid "WWN / EUI"
-msgstr ""
+msgstr "WWN / EUI"
 
 #, c-format
 msgid "$^$%s=[%s] %s\n"
-msgstr ""
+msgstr "$^$%s=[%s] %s\n"
 
 msgid "IEEE OUI"
-msgstr ""
+msgstr "IEEE OUI"
 
 msgid "Lifetime exceeded"
-msgstr ""
+msgstr "Vita utile excedita"
 
 msgid "Normal"
 msgstr ""
 
 #, c-format
 msgid "Warning >80%% used"
-msgstr ""
+msgstr "Aviso >80%% usato"
 
 #, c-format
 msgid "Failing >90%% used"
-msgstr ""
+msgstr "Fallimento >90%% usato"
 
 #, c-format
 msgid ""
@@ -3125,6 +3218,11 @@ msgid ""
 "MLC Flash Status=%s\n"
 "Pre EOL Status=%s\n"
 msgstr ""
+"[Auto-monitoring ExtCSD]\n"
+"Data de Production=%s\n"
+"Statu Flash SLC=%s\n"
+"Statu Flash MLC=%s\n"
+"Statu Pre EOL=%s\n"
 
 #, c-format
 msgid ""
@@ -3134,42 +3232,53 @@ msgid ""
 "Power on time=%lld days %lld hours\n"
 "Temperature=%d°C\n"
 msgstr ""
+"[Automonitoraggio (S.M.A.R.T.)]\n"
+"Status=%s\n"
+"Settore malati=%lld\n"
+"Tempo di funzionamento=%lld dies%lld horas\n"
+"Temperature=%d°C\n"
 
 msgid "Failing"
-msgstr ""
+msgstr "Fallendo"
 
 msgid "OK"
-msgstr ""
+msgstr "OK"
 
 msgid ""
 "[S.M.A.R.T. Attributes]\n"
 "Attribute=<tt>Value</tt>\n"
 msgstr ""
+"[Attributos S.M.A.R.T.]\n"
+"Attributo=<tt>Valore</tt>\n"
 
 msgid ""
 "[S.M.A.R.T. Attributes]\n"
 "Attribute=<tt>Value      / Normalized / Worst / Threshold</tt>\n"
 msgstr ""
+"[Attributos S.M.A.R.T.]\n"
+"Attributo=<tt>Valore      / Normalizato / Pior / Limite</tt>\n"
 
 #, c-format
 msgid "%lld sector"
 msgid_plural "%lld sectors"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%lld sectoro"
+msgstr[1] "%lld sectoros"
 
 #, c-format
 msgid "%s=<tt>%s</tt>\n"
-msgstr ""
+msgstr "%s=<tt>%s</tt>\n"
 
 #, c-format
 msgid "(%d) %s=<tt>%s</tt>\n"
-msgstr ""
+msgstr "(%d) %s=<tt>%s</tt>\n"
 
 #, c-format
 msgid ""
 "[Partition table]\n"
 "Type=%s\n"
 msgstr ""
+"[Tabella de partition]\n"
+"Tipo=%s\n"
 
 #, c-format
 msgid "Partition %s=%s\n"
@@ -3185,6 +3294,8 @@ msgid ""
 "[Device Information]\n"
 "Model=%s\n"
 msgstr ""
+"[Informazioni de Dispositivo]\n"
+"Modelo=%s\n"
 
 #, c-format
 msgid ""
@@ -3212,6 +3323,9 @@ msgid ""
 "Media=%s\n"
 "Cache=%dkb\n"
 msgstr ""
+"Nome del dispositivo=hd%c\n"
+"Media=%s\n"
+"Cache=%dkb\n"
 
 #, c-format
 msgid ""
@@ -3219,132 +3333,139 @@ msgid ""
 "Physical=%s\n"
 "Logical=%s\n"
 msgstr ""
+"[Geometria]\n"
+"Fisicale=%s\n"
+"Logicale=%s\n"
 
 #, c-format
 msgid ""
 "[Capabilities]\n"
 "%s"
 msgstr ""
+"[Capacitates]\n"
+"%s"
 
 #, c-format
 msgid ""
 "[Speeds]\n"
 "%s"
 msgstr ""
+"[Velocitates]\n"
+"%s"
 
 msgid "Sub-class"
-msgstr ""
+msgstr "Subclasse"
 
 msgid "Mb/s"
-msgstr ""
+msgstr "Mb/s"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Manufacturer"
 msgstr "Fabricator"
 
 msgid "Max Current"
-msgstr ""
+msgstr "Corrente Maxima"
 
 msgid "mA"
-msgstr ""
+msgstr "mA"
 
 msgid "USB Version"
-msgstr ""
+msgstr "Versione USB"
 
 msgid "Device Version"
-msgstr ""
+msgstr "Versione Dispositivo"
 
 msgid "No USB devices found."
-msgstr ""
+msgstr "Nullos dispositivos USB inventi."
 
 msgid "Model Name"
-msgstr ""
+msgstr "Nome Modello"
 
 msgid "Family, model, stepping"
-msgstr ""
+msgstr "Familia, modello, stepping"
 
 msgid "Microcode Version"
-msgstr ""
+msgstr "Versione Microcode"
 
 msgid "Configuration"
 msgstr ""
 
 msgid "Cache Size"
-msgstr ""
+msgstr "Magnitudine Cache"
 
 # Matched against installed GNOME translation catalogs.
 msgid "kb"
 msgstr "ko"
 
 msgid "Bug Workarounds"
-msgstr ""
+msgstr "Soluciones Provisorias pro Bug"
 
 msgid "Socket Information"
-msgstr ""
+msgstr "Informatione Socket"
 
 msgid "CPU Socket"
-msgstr ""
+msgstr "Socket de CPU"
 
 msgid "External Clock"
-msgstr ""
+msgstr "Horologio externe"
 
 msgid "Max Frequency"
-msgstr ""
+msgstr "Frequenza maxima"
 
 msgid "Package Information"
-msgstr ""
+msgstr "Information de package"
 
 msgctxt "x86-flag"
 msgid "Onboard FPU (floating point support)"
-msgstr ""
+msgstr "FPU integrata (supporto per punti flottanti)"
 
 msgctxt "x86-flag"
 msgid "Virtual 8086 mode enhancements"
-msgstr ""
+msgstr "Miglioramenti del modo virtuale 8086"
 
 msgctxt "x86-flag"
 msgid "Debugging Extensions (CR4.DE)"
-msgstr ""
+msgstr "Extensiones de debugging (CR4.DE)"
 
 msgctxt "x86-flag"
 msgid "Page Size Extensions (4MB memory pages)"
-msgstr ""
+msgstr "Extensiones de grandezza de pagina (pagine de memoria de 4MB)"
 
 msgctxt "x86-flag"
 msgid "Time Stamp Counter (RDTSC)"
-msgstr ""
+msgstr "Contador de stampa temporela (RDTSC)"
 
 msgctxt "x86-flag"
 msgid "Model-Specific Registers (RDMSR, WRMSR)"
-msgstr ""
+msgstr "Register specifici de modello (RDMSR, WRMSR)"
 
 msgctxt "x86-flag"
 msgid "Physical Address Extensions (support for more than 4GB of RAM)"
-msgstr ""
+msgstr "Extensiones de adresse fisica (supporto per plus de 4GB de RAM)"
 
 msgctxt "x86-flag"
 msgid "Machine Check Exception"
-msgstr ""
+msgstr "Exception de controllo de machina"
 
 msgctxt "x86-flag"
 msgid "CMPXCHG8 instruction (64-bit compare-and-swap)"
-msgstr ""
+msgstr "Instruction CMPXCHG8 (compare-and-swap 64-bit)"
 
 msgctxt "x86-flag"
 msgid "Onboard APIC"
-msgstr ""
+msgstr "APIC integrata"
 
 msgctxt "x86-flag"
 msgid "SYSENTER/SYSEXIT"
-msgstr ""
+msgstr "SYSENTER/SYSEXIT"
 
 msgctxt "x86-flag"
 msgid "Memory Type Range Registers"
-msgstr ""
+msgstr "Registeri de gamma de tipus de memoria"
 
 msgctxt "x86-flag"
 msgid "Page Global Enable (global bit in PDEs and PTEs)"
-msgstr ""
+msgstr "Page Global Enable (bit global in PDEs e PTEs)"
 
 msgctxt "x86-flag"
 msgid "Machine Check Architecture"
@@ -3352,53 +3473,57 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "CMOV instructions (conditional move) (also FCMOV)"
-msgstr ""
+msgstr "Instructiones CMOV (move condicional) (ancora FCMOV)"
 
 msgctxt "x86-flag"
 msgid "Page Attribute Table"
-msgstr ""
+msgstr "Tabula de attributos de pagina"
 
 msgctxt "x86-flag"
 msgid "36-bit PSEs (huge pages)"
-msgstr ""
+msgstr "PSEs 36-bit (pages enormes)"
 
 msgctxt "x86-flag"
 msgid "Processor serial number"
-msgstr ""
+msgstr "Numeru serial de procesador"
 
 msgctxt "x86-flag"
 msgid "Cache Line Flush instruction"
-msgstr ""
+msgstr "Instruction de flush de linea de cache"
 
 msgctxt "x86-flag"
 msgid ""
 "Debug Store (buffer for debugging and profiling instructions), or "
 "alternately: digital thermal sensor"
 msgstr ""
+"Debug Store (buffer per instructiones de debugging e profiling), o "
+"alternativamente: sensor termic digital"
 
 msgctxt "x86-flag"
 msgid "ACPI via MSR (temperature monitoring and clock speed modulation)"
 msgstr ""
+"ACPI via MSR (monitoraggio de temperatura e modulazione de velocitate de "
+"orologio)"
 
 msgctxt "x86-flag"
 msgid "Multimedia Extensions"
-msgstr ""
+msgstr "Extensiones multimedia"
 
 msgctxt "x86-flag"
 msgid "FXSAVE/FXRSTOR, CR4.OSFXSR"
-msgstr ""
+msgstr "FXSAVE/FXRSTOR, CR4.OSFXSR"
 
 msgctxt "x86-flag"
 msgid "Intel SSE vector instructions"
-msgstr ""
+msgstr "Instructiones vectoriales Intel SSE"
 
 msgctxt "x86-flag"
 msgid "SSE2"
-msgstr ""
+msgstr "SSE2"
 
 msgctxt "x86-flag"
 msgid "CPU self snoop"
-msgstr ""
+msgstr "Auto-snoop de la CPU"
 
 msgctxt "x86-flag"
 msgid "Hyper-Threading"
@@ -3406,25 +3531,27 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "Automatic clock control (Thermal Monitor)"
-msgstr ""
+msgstr "Control automatico del clock (Monitor termic)"
 
 msgctxt "x86-flag"
 msgid ""
 "Intel Itanium Architecture 64-bit (not to be confused with Intel's 64-bit x86"
 " architecture with flag x86-64 or \"AMD64\" bit indicated by flag lm)"
 msgstr ""
+"Arquitectura Intel Itanium 64-bit (non confundire cun l'arquitectura x86 "
+"64-bit di Intel cun flag x86-64 o \"AMD64\" bit indicato per flag lm)"
 
 msgctxt "x86-flag"
 msgid "Pending Break Enable (PBE# pin) wakeup support"
-msgstr ""
+msgstr "Supporto a l'awakening di Pending Break Enable (pin PBE#)"
 
 msgctxt "x86-flag"
 msgid "SYSCALL (Fast System Call) and SYSRET (Return From Fast System Call)"
-msgstr ""
+msgstr "SYSCALL (Fast System Call) e SYSRET (Return From Fast System Call)"
 
 msgctxt "x86-flag"
 msgid "Multiprocessing Capable."
-msgstr ""
+msgstr "Capace de multiprocessamento."
 
 msgctxt "x86-flag"
 msgid "Execute Disable"
@@ -3432,71 +3559,73 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "AMD MMX extensions"
-msgstr ""
+msgstr "Extensiones AMD MMX"
 
 msgctxt "x86-flag"
 msgid "FXSAVE/FXRSTOR optimizations"
-msgstr ""
+msgstr "Optimizazioni FXSAVE/FXRSTOR"
 
 msgctxt "x86-flag"
 msgid "One GB pages (allows hugepagesz=1G)"
-msgstr ""
+msgstr "Un GB pages (permittit hugepagesz=1G)"
 
 msgctxt "x86-flag"
 msgid "Read Time-Stamp Counter and Processor ID"
-msgstr ""
+msgstr "Legi Tempus-Stampa Contador e Processor ID"
 
 msgctxt "x86-flag"
 msgid "Long Mode (x86-64: amd64, also known as Intel 64, i.e. 64-bit capable)"
 msgstr ""
+"Modo Longo (x86-64: amd64, anke conosciut como Intel 64, cioè capace a 64 "
+"bit)"
 
 msgctxt "x86-flag"
 msgid "3DNow! (AMD vector instructions, competing with Intel's SSE1)"
-msgstr ""
+msgstr "3DNow! (instructiones vectoriales AMD, competente cun SSE1 di Intel)"
 
 msgctxt "x86-flag"
 msgid "AMD 3DNow! extensions"
-msgstr ""
+msgstr "Extensiones AMD 3DNow!"
 
 msgctxt "x86-flag"
 msgid "CPU in recovery mode"
-msgstr ""
+msgstr "CPU in modo de recuperation"
 
 msgctxt "x86-flag"
 msgid "Longrun power control"
-msgstr ""
+msgstr "Control de energia Longrun"
 
 msgctxt "x86-flag"
 msgid "LongRun table interface"
-msgstr ""
+msgstr "Interfaccia de tabella LongRun"
 
 msgctxt "x86-flag"
 msgid "Cyrix MMX extensions"
-msgstr ""
+msgstr "Extensiones Cyrix MMX"
 
 msgctxt "x86-flag"
 msgid "AMD K6 nonstandard MTRRs"
-msgstr ""
+msgstr "MTRRs nonstandard AMD K6"
 
 msgctxt "x86-flag"
 msgid "Cyrix ARRs (= MTRRs)"
-msgstr ""
+msgstr "ARRs di Cyrix (= MTRRs)"
 
 msgctxt "x86-flag"
 msgid "Centaur MCRs (= MTRRs)"
-msgstr ""
+msgstr "MCRs di Centaur (= MTRRs)"
 
 msgctxt "x86-flag"
 msgid "TSC ticks at a constant rate"
-msgstr ""
+msgstr "TSC ticka à un ritmo constant"
 
 msgctxt "x86-flag"
 msgid "SMP kernel running on UP"
-msgstr ""
+msgstr "nucleo SMP funzionante su UP"
 
 msgctxt "x86-flag"
 msgid "Always-Running Timer"
-msgstr ""
+msgstr "Timer Sempre-In Funzionamento"
 
 msgctxt "x86-flag"
 msgid "Intel Architectural PerfMon"
@@ -3504,7 +3633,7 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "Precise-Event Based Sampling"
-msgstr ""
+msgstr "Sampling Basato su Eventi Precisi"
 
 msgctxt "x86-flag"
 msgid "Branch Trace Store"
@@ -3512,59 +3641,59 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "rep microcode works well"
-msgstr ""
+msgstr "microcode rep funziona bene"
 
 msgctxt "x86-flag"
 msgid "AMD accumulated power mechanism"
-msgstr ""
+msgstr "mecanismo di potenza accumulata AMD"
 
 msgctxt "x86-flag"
 msgid "The NOPL (0F 1F) instructions"
-msgstr ""
+msgstr "le istruzioni NOPL (0F 1F)"
 
 msgctxt "x86-flag"
 msgid "cpu topology enum extensions"
-msgstr ""
+msgstr "extensiones de enum de topologia CPU"
 
 msgctxt "x86-flag"
 msgid "TSC is known to be reliable"
-msgstr ""
+msgstr "TSC es noto esse reliable"
 
 msgctxt "x86-flag"
 msgid "TSC does not stop in C states"
-msgstr ""
+msgstr "TSC non si interrompe in stati C"
 
 msgctxt "x86-flag"
 msgid "CPU has CPUID instruction itself"
-msgstr ""
+msgstr "CPU habet ipsam instructionem CPUID"
 
 msgctxt "x86-flag"
 msgid "has extended APICID (8 bits)"
-msgstr ""
+msgstr "habet APICID extensum (8 bit)"
 
 msgctxt "x86-flag"
 msgid "multi-node processor"
-msgstr ""
+msgstr "processore multi-nodale"
 
 msgctxt "x86-flag"
 msgid "APERFMPERF"
-msgstr ""
+msgstr "APERFMPERF"
 
 msgctxt "x86-flag"
 msgid "Non lazy FPU restore"
-msgstr ""
+msgstr "Restauratio FPU non pigra"
 
 msgctxt "x86-flag"
 msgid "TSC doesn't stop in S3 state"
-msgstr ""
+msgstr "TSC non cessat in statu S3"
 
 msgctxt "x86-flag"
 msgid "TSC has known frequency"
-msgstr ""
+msgstr "TSC habet frequentiam notam"
 
 msgctxt "x86-flag"
 msgid "CPU has recoverable machine checks"
-msgstr ""
+msgstr "CPU habet machin-checks recuperabiles"
 
 msgctxt "x86-flag"
 msgid "SSE-3 (\"Prescott New Instructions\")"
@@ -3575,14 +3704,16 @@ msgid ""
 "Perform a Carry-Less Multiplication of Quadword instruction - accelerator for"
 " GCM)"
 msgstr ""
+"Perficite Multiplicationem sine Carry de instructione Quadword - accelerator"
+" pro GCM)"
 
 msgctxt "x86-flag"
 msgid "64-bit Debug Store"
-msgstr ""
+msgstr "Debug Store 64-bit"
 
 msgctxt "x86-flag"
 msgid "Monitor/Mwait support (Intel SSE3 supplements)"
-msgstr ""
+msgstr "Supporto Monitor/Mwait (supplementa Intel SSE3)"
 
 msgctxt "x86-flag"
 msgid "CPL Qual. Debug Store"
@@ -3590,77 +3721,79 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "Hardware virtualization, Intel VMX"
-msgstr ""
+msgstr "Virtualizazione hardware, Intel VMX"
 
 msgctxt "x86-flag"
 msgid "Safer mode TXT (TPM support)"
-msgstr ""
+msgstr "Modo plu secur, TXT (supporto TPM)"
 
 msgctxt "x86-flag"
 msgid "Enhanced SpeedStep"
-msgstr ""
+msgstr "SpeedStep ampliato"
 
 msgctxt "x86-flag"
 msgid "Thermal Monitor 2"
-msgstr ""
+msgstr "Monitor termic 2"
 
 msgctxt "x86-flag"
 msgid "Supplemental SSE-3"
-msgstr ""
+msgstr "SSE-3 supplementari"
 
 msgctxt "x86-flag"
 msgid "Context ID"
-msgstr ""
+msgstr "ID de context"
 
 msgctxt "x86-flag"
 msgid "silicon debug"
-msgstr ""
+msgstr "debug de silicio"
 
 msgctxt "x86-flag"
 msgid "Fused multiply-add"
-msgstr ""
+msgstr "Multiplicazione-addizione fusa"
 
 msgctxt "x86-flag"
 msgid "CMPXCHG16B"
-msgstr ""
+msgstr "CMPXCHG16B"
 
 msgctxt "x86-flag"
 msgid "Send Task Priority Messages"
-msgstr ""
+msgstr "Mandare messaġhi de prioritate de task"
 
 msgctxt "x86-flag"
 msgid "Performance Capabilities"
-msgstr ""
+msgstr "Capacitates de performance"
 
 msgctxt "x86-flag"
 msgid "Process Context Identifiers"
-msgstr ""
+msgstr "Identificadores de context de process"
 
 msgctxt "x86-flag"
 msgid "Direct Cache Access"
-msgstr ""
+msgstr "Access directo a cache"
 
 msgctxt "x86-flag"
 msgid "SSE-4.1"
-msgstr ""
+msgstr "SSE-4.1"
 
 msgctxt "x86-flag"
 msgid "SSE-4.2"
-msgstr ""
+msgstr "SSE-4.2"
 
 msgctxt "x86-flag"
 msgid "x2APIC"
-msgstr ""
+msgstr "x2APIC"
 
 msgctxt "x86-flag"
 msgid "Move Data After Swapping Bytes instruction"
-msgstr ""
+msgstr "Instruction \"Move Data After Swapping Bytes\""
 
 msgctxt "x86-flag"
 msgid ""
 "Return the Count of Number of Bits Set to 1 instruction (Hamming weight, i.e."
 " bit count)"
 msgstr ""
+"Instruction \"Return the Count of Number of Bits Set to 1\" (Hamming weight,"
+" i.e. bit count)"
 
 msgctxt "x86-flag"
 msgid "Tsc deadline timer"
@@ -3676,7 +3809,7 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "Save Processor Extended States: also provides XGETBY,XRSTOR,XSETBY"
-msgstr ""
+msgstr "Save Processor Extended States: anke provides XGETBY,XRSTOR,XSETBY"
 
 msgctxt "x86-flag"
 msgid "Advanced Vector Extensions"
@@ -3684,167 +3817,171 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "16-bit fp conversions (CVT16)"
-msgstr ""
+msgstr "Conversiones FP de 16 bit (CVT16)"
 
 msgctxt "x86-flag"
 msgid "Read Random Number from hardware random number generator instruction"
-msgstr ""
+msgstr "Instruction \"Read Random Number from hardware random number generator\""
 
 msgctxt "x86-flag"
 msgid "Running on a hypervisor"
-msgstr ""
+msgstr "Funzionamento su hypervisor"
 
 msgctxt "x86-flag"
 msgid "Random Number Generator present (xstore)"
-msgstr ""
+msgstr "Generatore di numeri casuali presente (xstore)"
 
 msgctxt "x86-flag"
 msgid "Random Number Generator enabled"
-msgstr ""
+msgstr "Generatore di numeri casuali activato"
 
 msgctxt "x86-flag"
 msgid "on-CPU crypto (xcrypt)"
-msgstr ""
+msgstr "crittografia su CPU (xcrypt)"
 
 msgctxt "x86-flag"
 msgid "on-CPU crypto enabled"
-msgstr ""
+msgstr "crittografia su CPU activata"
 
 msgctxt "x86-flag"
 msgid "Advanced Cryptography Engine v2"
-msgstr ""
+msgstr "Motor de Cryptografia Avansada v2"
 
 msgctxt "x86-flag"
 msgid "ACE v2 enabled"
-msgstr ""
+msgstr "ACE v2 activata"
 
 msgctxt "x86-flag"
 msgid "PadLock Hash Engine"
-msgstr ""
+msgstr "Motor Hash PadLock"
 
 msgctxt "x86-flag"
 msgid "PHE enabled"
-msgstr ""
+msgstr "PHE activata"
 
 msgctxt "x86-flag"
 msgid "PadLock Montgomery Multiplier"
-msgstr ""
+msgstr "Multiplicatore Montgomery PadLock"
 
 msgctxt "x86-flag"
 msgid "PMM enabled"
-msgstr ""
+msgstr "PMM activata"
 
 msgctxt "x86-flag"
 msgid "Load AH from Flags (LAHF) and Store AH into Flags (SAHF) in long mode"
-msgstr ""
+msgstr "Carica AH da Flags (LAHF) e Salva AH in Flags (SAHF) in modo long"
 
 msgctxt "x86-flag"
 msgid "If yes HyperThreading not valid"
-msgstr ""
+msgstr "Se si, HyperThreading non valid"
 
 msgctxt "x86-flag"
 msgid "\"Secure virtual machine\": AMD-V"
-msgstr ""
+msgstr "\"Macchina virtuale secura\": AMD-V"
 
 msgctxt "x86-flag"
 msgid "Extended APIC space"
-msgstr ""
+msgstr "Spatio APIC esteso"
 
 msgctxt "x86-flag"
 msgid "CR8 in 32-bit mode"
-msgstr ""
+msgstr "CR8 in modo 32-bit"
 
 msgctxt "x86-flag"
 msgid "Advanced Bit Manipulation"
-msgstr ""
+msgstr "Manipulazione Avanzata di Bit"
 
 msgctxt "x86-flag"
 msgid "SSE-4A"
-msgstr ""
+msgstr "SSE-4A"
 
 msgctxt "x86-flag"
 msgid ""
 "indicates if a GP exception is generated when some legacy SSE instructions "
 "operate on unaligned data"
 msgstr ""
+"indica se un'eccezione GP è generata quando alcune istruzioni SSE legacy "
+"operano su dati non allineati"
 
 msgctxt "x86-flag"
 msgid "3DNow prefetch instructions"
-msgstr ""
+msgstr "istruzioni di prefetch 3DNow"
 
 msgctxt "x86-flag"
 msgid ""
 "indicates OS Visible Workaround, which allows the OS to work around processor"
 " errata."
 msgstr ""
+"indica Workaround Visibile del SO, che permette al SO di aggirare gli errata"
+" del processore."
 
 msgctxt "x86-flag"
 msgid "Instruction Based Sampling"
-msgstr ""
+msgstr "Sampling Basato su Istruzioni"
 
 msgctxt "x86-flag"
 msgid "extended AVX instructions"
-msgstr ""
+msgstr "istruzioni AVX estese"
 
 msgctxt "x86-flag"
 msgid "SKINIT/STGI instructions"
-msgstr ""
+msgstr "istruzioni SKINIT/STGI"
 
 msgctxt "x86-flag"
 msgid "Watchdog timer"
-msgstr ""
+msgstr "timer Watchdog"
 
 msgctxt "x86-flag"
 msgid "Light Weight Profiling"
-msgstr ""
+msgstr "Profilazione Leggera"
 
 msgctxt "x86-flag"
 msgid "4 operands MAC instructions"
-msgstr ""
+msgstr "istruzioni MAC con 4 operandi"
 
 msgctxt "x86-flag"
 msgid "translation cache extension"
-msgstr ""
+msgstr "estensione della cache di traduzione"
 
 msgctxt "x86-flag"
 msgid "NodeId MSR"
-msgstr ""
+msgstr "MSR NodeId"
 
 msgctxt "x86-flag"
 msgid "Trailing Bit Manipulation"
-msgstr ""
+msgstr "Manipulazione de Bit Posteriori"
 
 msgctxt "x86-flag"
 msgid "Topology Extensions CPUID leafs"
-msgstr ""
+msgstr "Extensiones Topologicas de CPUID leafs"
 
 msgctxt "x86-flag"
 msgid "Core Performance Counter Extensions"
-msgstr ""
+msgstr "Extensiones de Contador de Rendimiento de Nucleo"
 
 msgctxt "x86-flag"
 msgid "NB Performance Counter Extensions"
-msgstr ""
+msgstr "Extensiones de Contador de Rendimiento NB"
 
 msgctxt "x86-flag"
 msgid "data breakpoint extension"
-msgstr ""
+msgstr "extension de breakpoint de data"
 
 msgctxt "x86-flag"
 msgid "performance time-stamp counter"
-msgstr ""
+msgstr "contador de stampa temporela de rendimiento"
 
 msgctxt "x86-flag"
 msgid "L2 Performance Counter Extensions"
-msgstr ""
+msgstr "Extensiones de Contador de Rendimiento L2"
 
 msgctxt "x86-flag"
 msgid "MWAIT extension (MONITORX/MWAITX)"
-msgstr ""
+msgstr "extension MWAIT (MONITORX/MWAITX)"
 
 msgctxt "x86-flag"
 msgid "Intel CPUID Faulting"
-msgstr ""
+msgstr "Faulting de Intel CPUID"
 
 msgctxt "x86-flag"
 msgid "AMD Core Performance Boost"
@@ -3852,7 +3989,7 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "IA32_ENERGY_PERF_BIAS support"
-msgstr ""
+msgstr "support IA32_ENERGY_PERF_BIAS"
 
 msgctxt "x86-flag"
 msgid "AMD HW-PState"
@@ -3868,31 +4005,31 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "Kernel PAge Table Isolation Enabled"
-msgstr ""
+msgstr "Isolamento de la Tabula PAge del Kernel Activado"
 
 msgctxt "x86-flag"
 msgid "Set/clear IBRS on kernel entry/exit"
-msgstr ""
+msgstr "Setiar/clarificar IBRS in l'ingresso/egresso del kernel"
 
 msgctxt "x86-flag"
 msgid "Speculative Store Bypass Disable"
-msgstr ""
+msgstr "Bypass de Store Speculativo Desactivato"
 
 msgctxt "x86-flag"
 msgid "Indirect Branch Restricted Speculation"
-msgstr ""
+msgstr "Speculazione Restricta per Branch Indirect"
 
 msgctxt "x86-flag"
 msgid "Indirect Branch Prediction Barrier without guaranteed RSB flush"
-msgstr ""
+msgstr "Barriera de Prediction de Branch Indirect senz'a flush RSB garantito"
 
 msgctxt "x86-flag"
 msgid "Single Thread Indirect Branch Predictors"
-msgstr ""
+msgstr "Predictor de Branch Indirect per Filo Singulo"
 
 msgctxt "x86-flag"
 msgid "Enhanced IBRS"
-msgstr ""
+msgstr "IBRS Enhanciato"
 
 msgctxt "x86-flag"
 msgid "Intel TPR Shadow"
@@ -3908,283 +4045,283 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "Intel Extended Page Table"
-msgstr ""
+msgstr "Tabula Paginarum Extensa Intel"
 
 msgctxt "x86-flag"
 msgid "Intel Virtual Processor ID"
-msgstr ""
+msgstr "ID Processoris Virtualis Intel"
 
 msgctxt "x86-flag"
 msgid "prefer VMMCALL to VMCALL"
-msgstr ""
+msgstr "prefer VMMCALL ad VMCALL"
 
 msgctxt "x86-flag"
 msgid "Intel Extended Page Table access-dirty bit"
-msgstr ""
+msgstr "bit de access-dirty de Intel Extended Page Table"
 
 msgctxt "x86-flag"
 msgid "AVX512 BFLOAT16 instructions"
-msgstr ""
+msgstr "instructiones AVX512 BFLOAT16"
 
 msgctxt "x86-flag"
 msgid "{RD/WR}{FS/GS}BASE instructions"
-msgstr ""
+msgstr "{RD/WR}{FS/GS}instructiones BASE"
 
 msgctxt "x86-flag"
 msgid "TSC adjustment MSR"
-msgstr ""
+msgstr "MSR de adjustment TSC"
 
 msgctxt "x86-flag"
 msgid "Software Guard Extensions"
-msgstr ""
+msgstr "Extensiones Guardiae Software"
 
 msgctxt "x86-flag"
 msgid "1st group bit manipulation extensions"
-msgstr ""
+msgstr "extensiones de manipulation de bit de 1ª gruppo"
 
 msgctxt "x86-flag"
 msgid "Hardware Lock Elision"
-msgstr ""
+msgstr "Elisione de Lock Hardware"
 
 msgctxt "x86-flag"
 msgid "AVX2 instructions"
-msgstr ""
+msgstr "instructiones AVX2"
 
 msgctxt "x86-flag"
 msgid "Supervisor Mode Execution Protection"
-msgstr ""
+msgstr "Protezione de l'Esecuzione in Modo Supervisor"
 
 msgctxt "x86-flag"
 msgid "2nd group bit manipulation extensions"
-msgstr ""
+msgstr "Extensiones de Manipulazione de Bits del Secundo Gruppo"
 
 msgctxt "x86-flag"
 msgid "Enhanced REP MOVSB/STOSB"
-msgstr ""
+msgstr "REP MOVSB/STOSB Ampliato"
 
 msgctxt "x86-flag"
 msgid "Invalidate Processor Context ID"
-msgstr ""
+msgstr "Invalidare l'ID de Contesto del Processore"
 
 msgctxt "x86-flag"
 msgid "Invalidate Processor Context ID (Single)"
-msgstr ""
+msgstr "Invalidare l'ID de Contesto del Processore (Singolo)"
 
 msgctxt "x86-flag"
 msgid "Restricted Transactional Memory"
-msgstr ""
+msgstr "Memoria Transazionale Restrita"
 
 msgctxt "x86-flag"
 msgid "Cache QoS Monitoring"
-msgstr ""
+msgstr "Monitoraggio de QoS del Cache"
 
 msgctxt "x86-flag"
 msgid "Memory Protection Extension"
-msgstr ""
+msgstr "Extensione de Protezione de Memoria"
 
 msgctxt "x86-flag"
 msgid "AVX-512 foundation"
-msgstr ""
+msgstr "Fondamento AVX-512"
 
 msgctxt "x86-flag"
 msgid "AVX-512 Double/Quad instructions"
-msgstr ""
+msgstr "Instructiones AVX-512 Double/Quad"
 
 msgctxt "x86-flag"
 msgid "The RDSEED instruction"
-msgstr ""
+msgstr "L'instructione RDSEED"
 
 msgctxt "x86-flag"
 msgid "The ADCX and ADOX instructions"
-msgstr ""
+msgstr "L'instructione ADCX e ADOX"
 
 msgctxt "x86-flag"
 msgid "Supervisor Mode Access Prevention"
-msgstr ""
+msgstr "Prevention de l'accesso al Modo Supervisor"
 
 msgctxt "x86-flag"
 msgid "AVX-512 Integer Fused Multiply-Add instructions"
-msgstr ""
+msgstr "Instructiones AVX-512 Integer Fused Multiply-Add"
 
 msgctxt "x86-flag"
 msgid "CLFLUSHOPT instruction"
-msgstr ""
+msgstr "Instructione CLFLUSHOPT"
 
 msgctxt "x86-flag"
 msgid "CLWB instruction"
-msgstr ""
+msgstr "Instructione CLWB"
 
 msgctxt "x86-flag"
 msgid "AVX-512 Prefetch"
-msgstr ""
+msgstr "Prefetch AVX-512"
 
 msgctxt "x86-flag"
 msgid "AVX-512 Exponential and Reciprocal"
-msgstr ""
+msgstr "Exponential e Reciprocal AVX-512"
 
 msgctxt "x86-flag"
 msgid "AVX-512 Conflict Detection"
-msgstr ""
+msgstr "Detection de conflictos AVX-512"
 
 msgctxt "x86-flag"
 msgid "SHA1/SHA256 Instruction Extensions"
-msgstr ""
+msgstr "Extensiones de instructiones SHA1/SHA256"
 
 msgctxt "x86-flag"
 msgid "AVX-512 Byte/Word instructions"
-msgstr ""
+msgstr "Instructiones Byte/Word AVX-512"
 
 msgctxt "x86-flag"
 msgid "AVX-512 128/256 Vector Length extensions"
-msgstr ""
+msgstr "Extensiones de longitudo de vector 128/256 AVX-512"
 
 msgctxt "x86-flag"
 msgid "VERW clears CPU buffers"
-msgstr ""
+msgstr "VERW purga i buffers de la CPU"
 
 msgctxt "x86-flag"
 msgid "Flush L1D cache"
-msgstr ""
+msgstr "Flush del cache L1D"
 
 msgctxt "x86-flag"
 msgid "IA32_ARCH_CAPABILITIES MSR (Intel)"
-msgstr ""
+msgstr "MSR IA32_ARCH_CAPABILITIES (Intel)"
 
 msgctxt "x86-flag"
 msgid "Optimized XSAVE"
-msgstr ""
+msgstr "XSAVE optimizato"
 
 msgctxt "x86-flag"
 msgid "XSAVEC"
-msgstr ""
+msgstr "XSAVEC"
 
 msgctxt "x86-flag"
 msgid "XGETBV with ECX = 1"
-msgstr ""
+msgstr "XGETBV cun ECX = 1"
 
 msgctxt "x86-flag"
 msgid "XSAVES/XRSTORS"
-msgstr ""
+msgstr "XSAVES/XRSTORS"
 
 msgctxt "x86-flag"
 msgid "LLC QoS"
-msgstr ""
+msgstr "QoS LLC"
 
 msgctxt "x86-flag"
 msgid "LLC occupancy monitoring"
-msgstr ""
+msgstr "Monitoraggio de l'occupazione LLC"
 
 msgctxt "x86-flag"
 msgid "LLC total MBM monitoring"
-msgstr ""
+msgstr "Monitoraggio totale de MBM LLC"
 
 msgctxt "x86-flag"
 msgid "LLC local MBM monitoring"
-msgstr ""
+msgstr "Monitoraggio locale de MBM LLC"
 
 msgctxt "x86-flag"
 msgid "AC for split lock"
-msgstr ""
+msgstr "AC per split lock"
 
 msgctxt "x86-flag"
 msgid "CLZERO instruction"
-msgstr ""
+msgstr "Instruction CLZERO"
 
 msgctxt "x86-flag"
 msgid "instructions retired performance counter"
-msgstr ""
+msgstr "Instruction de counter de performance retired"
 
 msgctxt "x86-flag"
 msgid "Always save/restore FP error pointers"
-msgstr ""
+msgstr "Sempre salva/restaura i pointer de errore FP"
 
 msgctxt "x86-flag"
 msgid "WBNOINVD instruction"
-msgstr ""
+msgstr "Instruction WBNOINVD"
 
 msgctxt "x86-flag"
 msgid "digital thermal sensor"
-msgstr ""
+msgstr "sensor termal digital"
 
 msgctxt "x86-flag"
 msgid "Intel Dynamic Acceleration"
-msgstr ""
+msgstr "Acceleration Dinamica Intel"
 
 msgctxt "x86-flag"
 msgid "Always Running APIC Timer"
-msgstr ""
+msgstr "Timer APIC Sempre in Funzionamento"
 
 msgctxt "x86-flag"
 msgid "Intel Power Limit Notification"
-msgstr ""
+msgstr "Notificazione Limite di Potenza Intel"
 
 msgctxt "x86-flag"
 msgid "Intel Package Thermal Status"
-msgstr ""
+msgstr "Statu Termal del Pacchetto Intel"
 
 msgctxt "x86-flag"
 msgid "Intel Hardware P-states"
-msgstr ""
+msgstr "Stati P di Hardware Intel"
 
 msgctxt "x86-flag"
 msgid "HWP notification"
-msgstr ""
+msgstr "notificazione HWP"
 
 msgctxt "x86-flag"
 msgid "HWP Activity Window"
-msgstr ""
+msgstr "Fenestra di Attività HWP"
 
 msgctxt "x86-flag"
 msgid "HWP Energy Performance Preference"
-msgstr ""
+msgstr "Preferentia de Performance Energetica HWP"
 
 msgctxt "x86-flag"
 msgid "HWP package-level request"
-msgstr ""
+msgstr "petizione a nivel de pacchetto HWP"
 
 msgctxt "x86-flag"
 msgid "AMD Nested Page Table support"
-msgstr ""
+msgstr "sustegno a Tabella de Pagine Nestata AMD"
 
 msgctxt "x86-flag"
 msgid "AMD LBR Virtualization support"
-msgstr ""
+msgstr "sustegno a Virtualizazione LBR AMD"
 
 msgctxt "x86-flag"
 msgid "AMD SVM locking MSR"
-msgstr ""
+msgstr "MSR de lock SVM AMD"
 
 msgctxt "x86-flag"
 msgid "AMD SVM next_rip save"
-msgstr ""
+msgstr "Salvamento next_rip SVM AMD"
 
 msgctxt "x86-flag"
 msgid "AMD TSC scaling support"
-msgstr ""
+msgstr "Supporto a scalatura TSC AMD"
 
 msgctxt "x86-flag"
 msgid "AMD VMCB clean bits support"
-msgstr ""
+msgstr "Supporto a biti clean VMCB AMD"
 
 msgctxt "x86-flag"
 msgid "AMD flush-by-ASID support"
-msgstr ""
+msgstr "Supporto a flush-by-ASID AMD"
 
 msgctxt "x86-flag"
 msgid "AMD Decode Assists support"
-msgstr ""
+msgstr "Supporto a Decode Assists AMD"
 
 msgctxt "x86-flag"
 msgid "AMD filtered pause intercept"
-msgstr ""
+msgstr "Interceptione de pause filtrata AMD"
 
 msgctxt "x86-flag"
 msgid "AMD pause filter threshold"
-msgstr ""
+msgstr "Limite de filtru de pause AMD"
 
 msgctxt "x86-flag"
 msgid "Virtual Interrupt Controller"
-msgstr ""
+msgstr "Controller Virtual de Interruzione"
 
 msgctxt "x86-flag"
 msgid "Virtual VMSAVE VMLOAD"
@@ -4192,337 +4329,341 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "AVX512 Vector Bit Manipulation instructions"
-msgstr ""
+msgstr "Instructiones de Manipulatione de Bitos Vectoriales AVX512"
 
 msgctxt "x86-flag"
 msgid "User Mode Instruction Protection"
-msgstr ""
+msgstr "Protectione de Instructiones in Modo Utente"
 
 msgctxt "x86-flag"
 msgid "Protection Keys for Userspace"
-msgstr ""
+msgstr "Claves de Protection pro Spatio de Usuari"
 
 msgctxt "x86-flag"
 msgid "OS Protection Keys Enable"
-msgstr ""
+msgstr "Activar Claves de Protection de OS"
 
 msgctxt "x86-flag"
 msgid "Additional AVX512 Vector Bit Manipulation instructions"
 msgstr ""
+"Instructiones addicionalis de Manipulation de Bitus Vectoriales AVX512"
 
 msgctxt "x86-flag"
 msgid "Galois Field New instructions"
-msgstr ""
+msgstr "Instructiones novas de Campo Galois"
 
 msgctxt "x86-flag"
 msgid "Vector AES"
-msgstr ""
+msgstr "AES Vectorial"
 
 msgctxt "x86-flag"
 msgid "Carry-Less Multiplication Double QuadWord"
-msgstr ""
+msgstr "Multiplicatione Sen Carry Double QuadWord"
 
 msgctxt "x86-flag"
 msgid "Vector Neural Network Instructions"
-msgstr ""
+msgstr "Instructiones de Retia Neuralia Vectorialia"
 
 msgctxt "x86-flag"
 msgid "Support for VPOPCNT[B,W] and VPSHUF-BITQMB instructions"
-msgstr ""
+msgstr "Supporto pro instructiones VPOPCNT[B,W] e VPSHUF-BITQMB"
 
 msgctxt "x86-flag"
 msgid "POPCNT for vectors of DW/DQ"
-msgstr ""
+msgstr "POPCNT pro vectoris de DW/DQ"
 
 msgctxt "x86-flag"
 msgid "RDPID instruction"
-msgstr ""
+msgstr "Instructione RDPID"
 
 msgctxt "x86-flag"
 msgid "Software Guard Extensions Launch Control"
-msgstr ""
+msgstr "Controllo de Lancemento de Extensiones de Guardia de Software"
 
 msgctxt "x86-flag"
 msgid "MCA overflow recovery support"
-msgstr ""
+msgstr "Supporto pro recuperatione de overflow MCA"
 
 msgctxt "x86-flag"
 msgid "uncorrectable error containment and recovery"
-msgstr ""
+msgstr "contenimentu e recuperatione di errore incorregibile"
 
 msgctxt "x86-flag"
 msgid "Scalable MCA"
-msgstr ""
+msgstr "MCA scalabile"
 
 msgctxt "x86-flag"
 msgid "Fast Short Rep Mov"
-msgstr ""
+msgstr "Mov breve rapido"
 
 msgctxt "x86-flag"
 msgid "Intel F00F bug"
-msgstr ""
+msgstr "bug Intel F00F"
 
 msgctxt "x86-flag"
 msgid "FPU FDIV"
-msgstr ""
+msgstr "FPU FDIV"
 
 msgctxt "x86-flag"
 msgid "Cyrix 6x86 coma"
-msgstr ""
+msgstr "coma Cyrix 6x86"
 
 msgctxt "x86-flag"
 msgid "AMD Erratum 383"
-msgstr ""
+msgstr "Erratum AMD 383"
 
 msgctxt "x86-flag"
 msgid "AMD Erratum 400"
-msgstr ""
+msgstr "Erratum AMD 400"
 
 msgctxt "x86-flag"
 msgid "Bad local APIC aka 11AP"
-msgstr ""
+msgstr "APIC local malvado alias 11AP"
 
 msgctxt "x86-flag"
 msgid "FXSAVE leaks FOP/FIP/FOP"
-msgstr ""
+msgstr "FXSAVE lecca FOP/FIP/FOP"
 
 msgctxt "x86-flag"
 msgid "AAI65, CLFLUSH required before MONITOR"
-msgstr ""
+msgstr "AAI65, CLFLUSH necessario ante MONITOR"
 
 msgctxt "x86-flag"
 msgid "SYSRET doesn't fix up SS attrs"
-msgstr ""
+msgstr "SYSRET non ripara l'attributi di SS"
 
 msgctxt "x86-flag"
 msgid "IRET to 16-bit SS corrupts ESP/RSP high bits"
-msgstr ""
+msgstr "IRET a SS a 16 bit corrompe i bit alti di ESP/RSP"
 
 msgctxt "x86-flag"
 msgid "Nulling a selector preserves the base"
-msgstr ""
+msgstr "Nullare un selector conserva la base"
 
 msgctxt "x86-flag"
 msgid "SWAPGS without input dep on GS"
-msgstr ""
+msgstr "SWAPGS senz’input depende de GS"
 
 msgctxt "x86-flag"
 msgid "IPI required to wake up remote CPU"
-msgstr ""
+msgstr "IPI necessario per svegliare CPU remota"
 
 msgctxt "x86-flag"
 msgid ""
 "CPU is affected by meltdown attack and needs kernel page table isolation"
 msgstr ""
+"CPU è affectata da attacco meltdown e ha bisogno di isolamento de tabella de"
+" pagine del kernel"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by Spectre variant 1 attack with conditional branches"
-msgstr ""
+msgstr "CPU è affectata da attacco Spectre variant 1 cun rami condizionali"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by Spectre variant 2 attack with indirect branches"
-msgstr ""
+msgstr "CPU è affectata da attacco Spectre variant 2 cun rami indiretti"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by speculative store bypass attack"
-msgstr ""
+msgstr "CPU è affectata da attacco speculative store bypass"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by L1 Terminal Fault"
-msgstr ""
+msgstr "CPU è affectata da L1 Terminal Fault"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by Microarchitectual data sampling"
-msgstr ""
+msgstr "CPU è affectata da campionamento de dati microarchitetturali"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by speculation through SWAPGS"
-msgstr ""
+msgstr "CPU è affectata da speculazione tramite SWAPGS"
 
 msgctxt "x86-flag"
 msgid "CPU may incur MCE during certain page attribute changes"
-msgstr ""
+msgstr "CPU pò incurire MCE durante certi cambiamenti de attributo de pagina"
 
 msgctxt "x86-flag"
 msgid "CPU may leak RNG bits if not mitigated"
-msgstr ""
+msgstr "CPU pò perdere bit RNG se non mitigato"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by Proccesor MMIO Stale Data vulnerbilities"
-msgstr ""
+msgstr "CPU est affectata per vulnerabilitates Proccesor MMIO Stale Data"
 
 msgctxt "x86-flag"
 msgid "MMIO State Data status is unknown"
-msgstr ""
+msgstr "Status de dati de statu MMIO est ignotus"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by RETBleed"
-msgstr ""
+msgstr "CPU est affectata per RETBleed"
 
 msgctxt "x86-flag"
 msgid "EIBRS is vulnerable to Post Barrier Address Predictions"
-msgstr ""
+msgstr "EIBRS est vulnerabile ad Predictiones de Addresso Post Barriera"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by Gather Data Sampling"
-msgstr ""
+msgstr "CPU est affectata per Gather Data Sampling"
 
 msgctxt "x86-flag"
 msgid "AMD BTB untrain RETs"
-msgstr ""
+msgstr "RETs non reentrenati de BTB AMD"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by Branch History Injection"
-msgstr ""
+msgstr "CPU est affectata per Injection de Historia de Branch"
 
 msgctxt "x86-flag"
 msgid "IBPB omits return target predictions"
-msgstr ""
+msgstr "IBPB omittit predictiones de targeto de returno"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by Spectre variant 2 attack between user processes"
 msgstr ""
+"CPU est affectata per attacco Spectre variant 2 inter processos de usuario"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by Indirect Target Selection"
-msgstr ""
+msgstr "CPU est affectata per Selectione Indirecta de Targeto"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by ITS, VMX is not affected"
-msgstr ""
+msgstr "CPU est affectata per ITS, VMX non est affectata"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by Transient Scheduler Attacks"
-msgstr ""
+msgstr "CPU est affectata per Attacchi Transient Scheduler"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by VMSCAPE attacks from guests"
-msgstr ""
+msgstr "CPU est affectata da attacchi VMSCAPE da parte de ospiti"
 
 msgctxt "x86-flag"
 msgid "temperature sensor"
-msgstr ""
+msgstr "sensor de temperatura"
 
 msgctxt "x86-flag"
 msgid "frequency id control"
-msgstr ""
+msgstr "controllo de identificatore de frequencia"
 
 msgctxt "x86-flag"
 msgid "voltage id control"
-msgstr ""
+msgstr "controllo de identificatore de tensione"
 
 msgctxt "x86-flag"
 msgid "thermal trip"
-msgstr ""
+msgstr "interrupcion termica"
 
 msgctxt "x86-flag"
 msgid "hardware thermal control"
-msgstr ""
+msgstr "controllo termic hardware"
 
 msgctxt "x86-flag"
 msgid "software thermal control"
-msgstr ""
+msgstr "controllo termic software"
 
 msgctxt "x86-flag"
 msgid "100 MHz multiplier control"
-msgstr ""
+msgstr "controllo de multiplicatore 100 MHz"
 
 msgctxt "x86-flag"
 msgid "hardware P-state control"
-msgstr ""
+msgstr "controllo de stato P hardware"
 
 msgctxt "x86-flag"
 msgid "core performance boost"
-msgstr ""
+msgstr "boost de performance de core"
 
 msgctxt "x86-flag"
 msgid "Readonly aperf/mperf"
-msgstr ""
+msgstr "aperf/mperf solamente lege"
 
 msgctxt "x86-flag"
 msgid "processor feedback interface"
-msgstr ""
+msgstr "interfaccia de feedback de processore"
 
 msgctxt "x86-flag"
 msgid "accumulated power mechanism"
-msgstr ""
+msgstr "mecanismo de potencia acumulata"
 
 msgid "Interfaces"
-msgstr ""
+msgstr "Interfacies"
 
 msgid "IP Connections"
-msgstr ""
+msgstr "Connessiones IP"
 
 msgid "Routing Table"
-msgstr ""
+msgstr "Tabula de Routing"
 
 msgid "ARP Table"
-msgstr ""
+msgstr "Tabula ARP"
 
 msgid "DNS Servers"
-msgstr ""
+msgstr "Servidores DNS"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Statistics"
 msgstr "Statistica"
 
 msgid "Shared Directories"
-msgstr ""
+msgstr "Directorios Compartitos"
 
 # Matched against installed GNOME translation catalogs.
 msgid "IP Address"
 msgstr "Adresse IP"
 
 msgid "MAC Address"
-msgstr ""
+msgstr "Indirizzo MAC"
 
 msgid "SAMBA"
-msgstr ""
+msgstr "SAMBA"
 
 msgid "NFS"
-msgstr ""
+msgstr "NFS"
 
 msgid "Name Servers"
-msgstr ""
+msgstr "Servidores de Nomi"
 
 msgid "Connections"
-msgstr ""
+msgstr "Connexiones"
 
 msgid "Local Address"
-msgstr ""
+msgstr "Indirizzo Locale"
 
 msgid "Foreign Address"
-msgstr ""
+msgstr "Indirizzo Estraneo"
 
 # Matched against installed GNOME translation catalogs.
 msgid "State"
 msgstr "Statu"
 
 msgid "Sent"
-msgstr ""
+msgstr "Enviat"
 
 msgid "Received"
-msgstr ""
+msgstr "Recevite"
 
 msgid "IP routing table"
-msgstr ""
+msgstr "Tabula de routing IP"
 
 msgid "Destination/Gateway"
-msgstr ""
+msgstr "Destinazione/Gateway"
 
 msgid "Mask"
-msgstr ""
+msgstr "Masca"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Network"
 msgstr "Rete"
 
 msgid "Gathers information about this computer's network connection"
-msgstr ""
+msgstr "Collecta informationes de la connexion de rete de iste computer"
 
 msgctxt "wi-op-mode"
 msgid "Auto"
-msgstr ""
+msgstr "Automatico"
 
 msgctxt "wi-op-mode"
 msgid "Ad-Hoc"
@@ -4530,23 +4671,23 @@ msgstr ""
 
 msgctxt "wi-op-mode"
 msgid "Managed"
-msgstr ""
+msgstr "Gestionate"
 
 msgctxt "wi-op-mode"
 msgid "Master"
-msgstr ""
+msgstr "Maestro"
 
 msgctxt "wi-op-mode"
 msgid "Repeater"
-msgstr ""
+msgstr "Ripetitore"
 
 msgctxt "wi-op-mode"
 msgid "Secondary"
-msgstr ""
+msgstr "Secundarie"
 
 msgctxt "wi-op-mode"
 msgid "(Unknown)"
-msgstr ""
+msgstr "(Sconosciuto)"
 
 msgctxt "net-if-type"
 msgid "Ethernet"
@@ -4558,15 +4699,15 @@ msgstr ""
 
 msgctxt "net-if-type"
 msgid "Point-to-Point"
-msgstr ""
+msgstr "Puncto-Puncto"
 
 msgctxt "net-if-type"
 msgid "Wireless"
-msgstr ""
+msgstr "Senza fili"
 
 msgctxt "net-if-type"
 msgid "Virtual Point-to-Point (TUN)"
-msgstr ""
+msgstr "Punto-a-punto virtuale (TUN)"
 
 msgctxt "net-if-type"
 msgid "Ethernet (TAP)"
@@ -4574,144 +4715,145 @@ msgstr ""
 
 msgctxt "net-if-type"
 msgid "Parallel Line Internet Protocol"
-msgstr ""
+msgstr "Protocollo Internet per linea parallela"
 
 msgctxt "net-if-type"
 msgid "Infrared"
-msgstr ""
+msgstr "Infrarosso"
 
 msgctxt "net-if-type"
 msgid "Serial Line Internet Protocol"
-msgstr ""
+msgstr "Protocollo Internet per linea seriale"
 
 msgctxt "net-if-type"
 msgid "Integrated Services Digital Network"
-msgstr ""
+msgstr "Rete digitale a servizi integrati"
 
 msgctxt "net-if-type"
 msgid "IPv6-over-IPv4 Tunnel"
-msgstr ""
+msgstr "Tunnel IPv6-over-IPv4"
 
 msgctxt "net-if-type"
 msgid "VMWare Virtual Network Interface (NAT)"
-msgstr ""
+msgstr "Interfaccia di rete virtuale VMWare (NAT)"
 
 msgctxt "net-if-type"
 msgid "VMWare Virtual Network Interface"
-msgstr ""
+msgstr "Interfaccia di rete virtuale VMWare"
 
 msgctxt "net-if-type"
 msgid "Personal Area Network (PAN)"
-msgstr ""
+msgstr "Rete Personale d'Area (PAN)"
 
 msgctxt "net-if-type"
 msgid "Bluetooth"
-msgstr ""
+msgstr "Bluetooth"
 
 msgctxt "net-if-type"
 msgid "Bridge Interface"
-msgstr ""
+msgstr "Interfaccia de Ponte"
 
 msgctxt "net-if-type"
 msgid "Hamachi Virtual Personal Network"
-msgstr ""
+msgstr "Rete Personale Virtuale Hamachi"
 
 msgctxt "net-if-type"
 msgid "Intermediate Functional Block"
-msgstr ""
+msgstr "Blocco Funzionale Intermedio"
 
 msgctxt "net-if-type"
 msgid "GRE Network Tunnel"
-msgstr ""
+msgstr "Tunnello de Rete GRE"
 
 msgctxt "net-if-type"
 msgid "Mesh Network"
-msgstr ""
+msgstr "Rete Mesh"
 
 msgctxt "net-if-type"
 msgid "Wireless Master Interface"
-msgstr ""
+msgstr "Interfaccia Mastra Senza Filo"
 
 msgctxt "net-if-type"
 msgid "VirtualBox Virtual Network Interface"
-msgstr ""
+msgstr "Interfaccia de Rete Virtuale VirtualBox"
 
 msgctxt "net-if-type"
 msgid "Wireless (WAN)"
-msgstr ""
+msgstr "Senza Filo (WAN)"
 
 msgctxt "net-if-type"
 msgid "(Unknown)"
-msgstr ""
+msgstr "(Sconosciuto)"
 
 msgid "Network Interfaces"
-msgstr ""
+msgstr "Interfacce de Rete"
 
 msgid "None Found"
-msgstr ""
+msgstr "Niente Trovato"
 
 msgid "Network Adapter Properties"
-msgstr ""
+msgstr "Proprietà de l'Adattatore de Rete"
 
 msgid "Interface Type"
-msgstr ""
+msgstr "Tipus de Interfaz"
 
 msgid "Hardware Address (MAC)"
-msgstr ""
+msgstr "Adressa Hardware (MAC)"
 
 msgid "MTU"
-msgstr ""
+msgstr "MTU"
 
 msgid "Transfer Details"
-msgstr ""
+msgstr "Detalios de Transferentia"
 
 msgid "Bytes Received"
-msgstr ""
+msgstr "Bytes Recevutos"
 
 msgid "Bytes Sent"
-msgstr ""
+msgstr "Bytes Envios"
 
 msgid "dBm"
-msgstr ""
+msgstr "dBm"
 
 msgid "mW"
-msgstr ""
+msgstr "mW"
 
 msgid "Wireless Properties"
-msgstr ""
+msgstr "Proprietates Wireless"
 
 msgid "Network Name (SSID)"
-msgstr ""
+msgstr "Nomen de Rete (SSID)"
 
 msgid "Bit Rate"
-msgstr ""
+msgstr "Rate de Bits"
 
 msgid "Transmission Power"
-msgstr ""
+msgstr "Potentia de Transmission"
 
 msgid "Link Quality"
-msgstr ""
+msgstr "Qualitate de Ligo"
 
 msgid "Signal / Noise"
-msgstr ""
+msgstr "Signal / Rumor"
 
 msgid "Internet Protocol (IPv4)"
-msgstr ""
+msgstr "Protocolo Internet (IPv4)"
 
 msgid "(Not set)"
-msgstr ""
+msgstr "(Non definit)"
 
 msgid "Broadcast Address"
-msgstr ""
+msgstr "Indirizzo di trasmissione"
 
 msgid "Benchmark stopped"
-msgstr ""
+msgstr "Benchmark interrompito"
 
 msgid "Benchmark failed. Check that the required tools are installed."
 msgstr ""
+"Benchmark fallit. Verifica che i instrumentos necessarios sint installatos."
 
 msgid "Running benchmark…"
-msgstr ""
+msgstr "Executando benchmark…"
 
 # Matched against installed GNOME translation catalogs.
 msgid "_Stop"
@@ -4719,147 +4861,150 @@ msgstr "_Stoppar"
 
 msgid "System information and benchmarks for UFlinux, based on HardInfo2."
 msgstr ""
+"Informationes de sistema e benchmarks per UFlinux, basatos in HardInfo2."
 
 msgid "_Generate Report"
-msgstr ""
+msgstr "_Genera Rapporto"
 
 msgid "_Download Data…"
-msgstr ""
+msgstr "_Descarga Datos…"
 
 msgid "_Copy to Clipboard"
-msgstr ""
+msgstr "_Copia in Clipboard"
 
 msgid "Search _Pages"
-msgstr ""
+msgstr "Cercate _Paginas"
 
 msgid "_Refresh"
-msgstr ""
+msgstr "_Rinnova"
 
 msgid "Show _Side Pane"
-msgstr ""
+msgstr "Mostra _Pannello Laterale"
 
 msgid "_Search"
-msgstr ""
+msgstr "_Querite"
 
 msgid "Download Data on _Startup"
-msgstr ""
+msgstr "Descargate dati su _Startup"
 
 msgid "Project _Website"
-msgstr ""
+msgstr "Sitio web del _Progetto"
 
 msgid "HardInfo2 User _Guide"
-msgstr ""
+msgstr "_Guida per l'usuari di HardInfo2"
 
 msgid "Open in _Store"
-msgstr ""
+msgstr "Apre in _Store"
 
 msgid "_Report bug"
-msgstr ""
+msgstr "_Raportate un bug"
 
 msgid "_About System Information"
-msgstr ""
+msgstr "_Informazioni sul sistema"
 
 msgid "_Quit"
-msgstr ""
+msgstr "_Esci"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Overview"
 msgstr "Compendie"
 
 msgid "Toggle Sidebar"
-msgstr ""
+msgstr "Alternar le barra lateral"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Main Menu"
 msgstr "Menú principal"
 
 msgid "Find in Table"
-msgstr ""
+msgstr "Trovate in tabella"
 
 msgid "Find in table"
-msgstr ""
+msgstr "Trovate in tabella"
 
 msgid "Search pages"
-msgstr ""
+msgstr "Querite pagine"
 
 msgid "No matching pages"
-msgstr ""
+msgstr "Nulle pagine correspondenti"
 
 msgid "Could not generate the report"
-msgstr ""
+msgstr "Non hò potuto generare il rapporto"
 
 msgid "Could not save report"
-msgstr ""
+msgstr "Non potui salvare il rapporto"
 
 # Matched against installed GNOME translation catalogs.
 msgid "_Close"
 msgstr "_Cluder"
 
 msgid "Report saved"
-msgstr ""
+msgstr "Rapporto salvato"
 
 msgid "Open"
 msgstr "_Aperter"
 
 msgid "Generating report…"
-msgstr ""
+msgstr "Generando rapporto…"
 
 msgid "Save Report"
-msgstr ""
+msgstr "Salvare Rapporto"
 
 msgid "Generate Report"
-msgstr ""
+msgstr "Generare Rapporto"
 
 msgid "_Save…"
-msgstr ""
+msgstr "_Salva…"
 
 msgid "Plain Text"
-msgstr ""
+msgstr "Testo semplice"
 
 msgid "Shell Dump"
-msgstr ""
+msgstr "Dump di shell"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Format"
 msgstr "Formate"
 
 msgid "Sections"
-msgstr ""
+msgstr "Sezioni"
 
 msgid ""
 "Reports may contain personal data. Only existing benchmark results are "
 "included."
 msgstr ""
+"I rapporti possunt contenere dati personali. Sont inclusi solamente i "
+"risultati esistenti di benchmark."
 
 msgid "All"
-msgstr ""
+msgstr "Omne"
 
 msgid "No matches"
-msgstr ""
+msgstr "Nullos matches"
 
 msgid "Copied to clipboard"
-msgstr ""
+msgstr "Copiato in clipboard"
 
 msgid "Copy All Text"
-msgstr ""
+msgstr "Copia tutto il testo"
 
 msgid "Copy Selected Row"
-msgstr ""
+msgstr "Copia la fila selectada"
 
 msgid "Copy All Rows"
-msgstr ""
+msgstr "Copia todas las filas"
 
 msgid "URL"
-msgstr ""
+msgstr "URL"
 
 msgid "Support URL"
 msgstr ""
 
 msgid "Wikipedia"
-msgstr ""
+msgstr "Wikipedia"
 
 msgid "Progress"
-msgstr ""
+msgstr "Progresso"
 
 msgid "Extra1"
 msgstr ""
@@ -4872,50 +5017,54 @@ msgid "Unavailable"
 msgstr "Índisponibil"
 
 msgid "No information available"
-msgstr ""
+msgstr "Nenhuna information disponibile"
 
 msgid "System Overview"
-msgstr ""
+msgstr "Overview del sistema"
 
 msgid "Hardware"
-msgstr ""
+msgstr "Hardware"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Software"
 msgstr "Programma"
 
 msgid "Information unavailable"
-msgstr ""
+msgstr "Information non disponibile"
 
 msgid "Dismiss"
-msgstr ""
+msgstr "Renuncia"
 
 msgid "Run Benchmark"
-msgstr ""
+msgstr "Exequite benchmark"
 
 msgid "No data available"
-msgstr ""
+msgstr "Nenhumos datos disponibile"
 
 msgid "No entries were found for this section. Refresh to check again."
 msgstr ""
+"Nenhunos entries trovados per questa section. Refresha per verificare de "
+"novo."
 
 #, c-format
 msgid "Invalid download for %s"
-msgstr ""
+msgstr "Descarga invalida pro %s"
 
 msgid "Data downloaded"
-msgstr ""
+msgstr "Data descargata"
 
 msgid "Cancel"
 msgstr "Anullar"
 
 msgid "Download Data"
-msgstr ""
+msgstr "Descargar data"
 
 msgid "Download"
-msgstr ""
+msgstr "Discargar"
 
 msgid ""
 "Download databases from HardInfo2. Hardware details and benchmark results "
 "stay on this computer."
 msgstr ""
+"Descargar bases de datos de HardInfo2. Detalios de hardware e resultatos de "
+"benchmark restan in questo computer."

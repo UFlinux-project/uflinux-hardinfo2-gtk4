@@ -526,13 +526,13 @@ msgstr ""
 "Fifth Floor, Boston, MA 02110-1301 USA"
 
 msgid "_Generate Report"
-msgstr ""
+msgstr "_რეპორტის გენერაცია"
 
 msgid "_Synchronize"
 msgstr "_სინქრონიზაცია"
 
 msgid "_Copy to Clipboard"
-msgstr ""
+msgstr "_კოპირება ბუფერში"
 
 msgid "_Quit"
 msgstr "გასვ_ლა"
@@ -541,10 +541,10 @@ msgid "_Refresh"
 msgstr "_განახლება"
 
 msgid "Show _Side Pane"
-msgstr ""
+msgstr "_გვერდითი პანელის ჩვენება"
 
 msgid "_Search"
-msgstr ""
+msgstr "_ძებნა"
 
 msgid "Synchronize On _Startup"
 msgstr ""
@@ -580,7 +580,7 @@ msgid "Search"
 msgstr "ძიება"
 
 msgid "Main Menu"
-msgstr ""
+msgstr "მთავარი მენიუ"
 
 msgid "Save File"
 msgstr "ფაილის შენახვა"
@@ -637,7 +637,7 @@ msgid "Benchmark"
 msgstr "ტესტირება"
 
 msgid "Dismiss"
-msgstr ""
+msgstr "დახურვა"
 
 #, c-format
 msgid "%s - System Information and Benchmark"
@@ -693,22 +693,22 @@ msgid "Updating..."
 msgstr "განახლება..."
 
 msgid "Progress"
-msgstr ""
+msgstr "პროგრესი"
 
 msgid "Name"
 msgstr "სახელი"
 
 msgid "Extra1"
-msgstr ""
+msgstr "დამატებითი 1"
 
 msgid "Extra2"
-msgstr ""
+msgstr "დამატებითი 2"
 
 msgid "Value"
 msgstr "მნიშვნელობა"
 
 msgid "_Close"
-msgstr ""
+msgstr "_დახურვა"
 
 msgid ""
 "<big><b>Synchronize with Central Database</b></big>\n"
@@ -783,7 +783,7 @@ msgid ""
 msgstr "გთხოვთ, არ გადაადგილოთ თქვენი თაგვი და არ დააწკაპუნოთ არც ერთ ღილაზე."
 
 msgid "_Stop"
-msgstr ""
+msgstr "_გაჩერება"
 
 msgid "Benchmarks"
 msgstr "წარმადობის შემოწმებები"
@@ -1017,7 +1017,7 @@ msgid "Results in FPS. Higher is better."
 msgstr "შედეგის ერთეულია კადრი/წმ. რაც მეტი, მით უკეთესი."
 
 msgid "GPU Benchmarking..."
-msgstr ""
+msgstr "GPU-ის ბენჩმარკინგი..."
 
 msgid "Summary"
 msgstr "შეჯამება"
@@ -5600,3 +5600,177 @@ msgstr "RAM"
 
 #~ msgid "Stop"
 #~ msgstr "გაჩერება"
+
+msgid "Cancel"
+msgstr "გაუქმება"
+
+msgid "Overview"
+msgstr "მიმოხილვა"
+
+msgid "Software"
+msgstr "პროგრამები"
+
+msgid "Deprecated. Benchmark uploads have been removed."
+msgstr "მოძველებული. ბენჩმარკის ატვირთვა წაიშალა."
+
+msgid ""
+"The --user-note option is ignored. Benchmark uploads have been removed."
+msgstr "--user-note ვარიანტი იგნორირდება. ბენჩმარკის ატვირთვა წაიშალა."
+
+msgid "UFlinux System Information"
+msgstr "UFlinux სისტემის ინფორმაცია"
+
+msgid "Benchmark comparisons"
+msgstr "ბენჩმარკის შედარებები"
+
+msgid "Benchmark stopped"
+msgstr "ბენჩმარკი შეწყდა"
+
+msgid "Benchmark failed. Check that the required tools are installed."
+msgstr ""
+"ბენჩმარკი ვერ შესრულდა. შეამოწმეთ, რომ საჭირო ინსტრუმენტები დაყენებულია."
+
+msgid "Running benchmark…"
+msgstr "ბენჩმარკი მიმდინარეობს…"
+
+msgid "System information and benchmarks for UFlinux, based on HardInfo2."
+msgstr ""
+"სისტემის ინფორმაცია და ბენჩმარკები UFlinux-ისთვის, HardInfo2-ზე დაფუძნებული."
+
+msgid "_Download Data…"
+msgstr "_მონაცემების ჩამოტვირთვა…"
+
+msgid "Search _Pages"
+msgstr "_გვერდების ძებნა"
+
+msgid "Download Data on _Startup"
+msgstr "მონაცემების ჩამოტვირთვა _შეწყობისას"
+
+msgid "Project _Website"
+msgstr "პროექტის _ვებგვერდი"
+
+msgid "HardInfo2 User _Guide"
+msgstr "HardInfo2 მომხმარებლის _მძღვანელი"
+
+msgid "Open in _Store"
+msgstr "_მაღაზიაში გახსნა"
+
+msgid "_About System Information"
+msgstr "სისტემის _ინფორმაცია შესახებ"
+
+msgid "Toggle Sidebar"
+msgstr "გვერდითი პანელის ჩართვა/გამორთვა"
+
+msgid "Find in Table"
+msgstr "ძებნა ცხრილში"
+
+msgid "Find in table"
+msgstr "ძებნა ცხრილში"
+
+msgid "Search pages"
+msgstr "გვერდების ძებნა"
+
+msgid "No matching pages"
+msgstr "მთხვევა გვერდები არ მოიძებნა"
+
+msgid "Could not generate the report"
+msgstr "რეპორტის გენერირება ვერ მოხერხდა"
+
+msgid "Could not save report"
+msgstr "რეპორტის შენახვა ვერ მოხერხდა"
+
+msgid "Report saved"
+msgstr "რეპორტი შენახულია"
+
+msgid "Open"
+msgstr "გახსნა"
+
+msgid "Generating report…"
+msgstr "რეპორტის გენერირება…"
+
+msgid "Save Report"
+msgstr "რეპორტის შენახვა"
+
+msgid "_Save…"
+msgstr "_შენახვა…"
+
+msgid "Plain Text"
+msgstr "მარტივი ტექსტი"
+
+msgid "Shell Dump"
+msgstr "Shell-ის გადმოტანა"
+
+msgid "Format"
+msgstr "ფორმატი"
+
+msgid "Sections"
+msgstr "სექციები"
+
+msgid ""
+"Reports may contain personal data. Only existing benchmark results are "
+"included."
+msgstr ""
+"რეპორტები შეიძლება შეიცავდეს პირად მონაცემებს. ჩართულია მხოლოდ არსებული "
+"ბენჩმარკის შედეგები."
+
+msgid "All"
+msgstr "ყველა"
+
+msgid "No matches"
+msgstr "მთხვევები არ მოიძებნა"
+
+msgid "Copied to clipboard"
+msgstr "დაკოპირდა ბუფერში"
+
+msgid "Copy All Text"
+msgstr "ყველა ტექსტის კოპირება"
+
+msgid "Copy Selected Row"
+msgstr "არჩეული სტრიქონის კოპირება"
+
+msgid "Copy All Rows"
+msgstr "ყველა სტრიქონის კოპირება"
+
+msgid "Unavailable"
+msgstr "ხელმისაწვდომი არაა"
+
+msgid "No information available"
+msgstr "ინფორმაცია ხელმისაწვდომი არაა"
+
+msgid "System Overview"
+msgstr "სისტემის მიმოხილვა"
+
+msgid "Hardware"
+msgstr "აპარატული უზრუნველყოფა"
+
+msgid "Information unavailable"
+msgstr "ინფორმაცია ხელმისაწვდომი არაა"
+
+msgid "Run Benchmark"
+msgstr "ბენჩმარკის გაშვება"
+
+msgid "No data available"
+msgstr "მონაცემები ხელმისაწვდომი არაა"
+
+msgid "No entries were found for this section. Refresh to check again."
+msgstr "ამ სექციაში ჩანაწერები არ მოიძებნა. განაახლეთ, რომ თავიდან შეამოწმოთ."
+
+#, c-format
+msgid "Invalid download for %s"
+msgstr "%s-ის არასწორი ჩამოტვირთვა"
+
+msgid "Data downloaded"
+msgstr "მონაცემები ჩამოტვირთულია"
+
+msgid "Download Data"
+msgstr "მონაცემების ჩამოტვირთვა"
+
+msgid "Download"
+msgstr "ჩამოტვირთვა"
+
+msgid ""
+"Download databases from HardInfo2. Hardware details and benchmark results "
+"stay on this computer."
+msgstr ""
+"HardInfo2-დან მონაცემთა ბაზების ჩამოტვირთვა. ჰარდვერის დეტალები და "
+"ბენჩმარკის შედეგები ამ კომპიუტერზე რჩება."

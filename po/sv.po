@@ -521,13 +521,13 @@ msgstr ""
 "Franklin St, Fifth Floor, Boston, MA 02110-1301 USA"
 
 msgid "_Generate Report"
-msgstr ""
+msgstr "_Generera rapport"
 
 msgid "_Synchronize"
 msgstr "_Synkronisera"
 
 msgid "_Copy to Clipboard"
-msgstr ""
+msgstr "_Kopiera till urklipp"
 
 msgid "_Quit"
 msgstr "A_vsluta"
@@ -536,10 +536,10 @@ msgid "_Refresh"
 msgstr "_Uppdatera"
 
 msgid "Show _Side Pane"
-msgstr ""
+msgstr "Visa _sidopanel"
 
 msgid "_Search"
-msgstr ""
+msgstr "_Sök"
 
 msgid "Synchronize On _Startup"
 msgstr ""
@@ -575,7 +575,7 @@ msgid "Search"
 msgstr "Sök"
 
 msgid "Main Menu"
-msgstr ""
+msgstr "Huvudmeny"
 
 msgid "Save File"
 msgstr "Spara fil"
@@ -630,7 +630,7 @@ msgid "Benchmark"
 msgstr "Benchmark"
 
 msgid "Dismiss"
-msgstr ""
+msgstr "Avvisa"
 
 #, c-format
 msgid "%s - System Information and Benchmark"
@@ -686,22 +686,22 @@ msgid "Updating..."
 msgstr "Uppdaterar..."
 
 msgid "Progress"
-msgstr ""
+msgstr "Förlopp"
 
 msgid "Name"
 msgstr "Namn"
 
 msgid "Extra1"
-msgstr ""
+msgstr "Extra kolumn 1"
 
 msgid "Extra2"
-msgstr ""
+msgstr "Extra kolumn 2"
 
 msgid "Value"
 msgstr "Värde"
 
 msgid "_Close"
-msgstr ""
+msgstr "_Stäng"
 
 msgid ""
 "<big><b>Synchronize with Central Database</b></big>\n"
@@ -778,7 +778,7 @@ msgstr ""
 "eller tryck på några tangenter."
 
 msgid "_Stop"
-msgstr ""
+msgstr "_Stoppa"
 
 msgid "Benchmarks"
 msgstr "Benchmarks"
@@ -1012,7 +1012,7 @@ msgid "Results in FPS. Higher is better."
 msgstr "Resultat i FPS. Högre är bättre."
 
 msgid "GPU Benchmarking..."
-msgstr ""
+msgstr "GPU-benchmark pågår..."
 
 msgid "Summary"
 msgstr "Sammanfattning"
@@ -5509,3 +5509,181 @@ msgstr "RAM"
 
 #~ msgid "Stop"
 #~ msgstr "Stoppa"
+
+msgid "Cancel"
+msgstr "Avbryt"
+
+msgid "Overview"
+msgstr "Översikt"
+
+msgid "Software"
+msgstr "Programvara"
+
+msgid "Deprecated. Benchmark uploads have been removed."
+msgstr "Föråldrat. Uppladdning av benchmarkar har tagits bort."
+
+msgid ""
+"The --user-note option is ignored. Benchmark uploads have been removed."
+msgstr ""
+"Alternativet --user-note ignoreras. Uppladdning av benchmarkar har tagits "
+"bort."
+
+msgid "UFlinux System Information"
+msgstr "Systeminformation för UFlinux"
+
+msgid "Benchmark comparisons"
+msgstr "Jämförelser av prestandatester"
+
+msgid "Benchmark stopped"
+msgstr "Prestandatest stoppat"
+
+msgid "Benchmark failed. Check that the required tools are installed."
+msgstr ""
+"Prestandatestet misslyckades. Kontrollera att de nödvändiga verktygen är "
+"installerade."
+
+msgid "Running benchmark…"
+msgstr "Kör prestandatest…"
+
+msgid "System information and benchmarks for UFlinux, based on HardInfo2."
+msgstr ""
+"Systeminformation och prestandatester för UFlinux, baserat på HardInfo2."
+
+msgid "_Download Data…"
+msgstr "_Hämta data…"
+
+msgid "Search _Pages"
+msgstr "Sök _sidor"
+
+msgid "Download Data on _Startup"
+msgstr "Hämta data vid _start"
+
+msgid "Project _Website"
+msgstr "Projektets _webbplats"
+
+msgid "HardInfo2 User _Guide"
+msgstr "Användar_guide för HardInfo2"
+
+msgid "Open in _Store"
+msgstr "Öppna i _butiken"
+
+msgid "_About System Information"
+msgstr "_Om systeminformation"
+
+msgid "Toggle Sidebar"
+msgstr "Visa/dölj sidopanel"
+
+msgid "Find in Table"
+msgstr "Hitta i tabell"
+
+msgid "Find in table"
+msgstr "Hitta i tabell"
+
+msgid "Search pages"
+msgstr "Sök sidor"
+
+msgid "No matching pages"
+msgstr "Inga matchande sidor"
+
+msgid "Could not generate the report"
+msgstr "Kunde inte generera rapporten"
+
+msgid "Could not save report"
+msgstr "Kunde inte spara rapporten"
+
+msgid "Report saved"
+msgstr "Rapporten sparad"
+
+msgid "Open"
+msgstr "Öppna"
+
+msgid "Generating report…"
+msgstr "Genererar rapport…"
+
+msgid "Save Report"
+msgstr "Spara rapport"
+
+msgid "_Save…"
+msgstr "_Spara…"
+
+msgid "Plain Text"
+msgstr "Ren text"
+
+msgid "Shell Dump"
+msgstr "Skalsdump"
+
+msgid "Format"
+msgstr "Format"
+
+msgid "Sections"
+msgstr "Avsnitt"
+
+msgid ""
+"Reports may contain personal data. Only existing benchmark results are "
+"included."
+msgstr ""
+"Rapporter kan innehålla personuppgifter. Endast befintliga benchmarkresultat"
+" ingår."
+
+msgid "All"
+msgstr "Alla"
+
+msgid "No matches"
+msgstr "Inga träffar"
+
+msgid "Copied to clipboard"
+msgstr "Kopierat till urklipp"
+
+msgid "Copy All Text"
+msgstr "Kopiera all text"
+
+msgid "Copy Selected Row"
+msgstr "Kopiera markerad rad"
+
+msgid "Copy All Rows"
+msgstr "Kopiera alla rader"
+
+msgid "Unavailable"
+msgstr "Inte tillgänglig"
+
+msgid "No information available"
+msgstr "Ingen information tillgänglig"
+
+msgid "System Overview"
+msgstr "Systemöversikt"
+
+msgid "Hardware"
+msgstr "Hårdvara"
+
+msgid "Information unavailable"
+msgstr "Information inte tillgänglig"
+
+msgid "Run Benchmark"
+msgstr "Kör benchmark"
+
+msgid "No data available"
+msgstr "Inga data tillgängliga"
+
+msgid "No entries were found for this section. Refresh to check again."
+msgstr ""
+"Inga poster hittades för detta avsnitt. Uppdatera för att kontrollera igen."
+
+#, c-format
+msgid "Invalid download for %s"
+msgstr "Ogiltig nedladdning för %s"
+
+msgid "Data downloaded"
+msgstr "Data har laddats ner"
+
+msgid "Download Data"
+msgstr "Ladda ner data"
+
+msgid "Download"
+msgstr "Ladda ner"
+
+msgid ""
+"Download databases from HardInfo2. Hardware details and benchmark results "
+"stay on this computer."
+msgstr ""
+"Ladda ner databaser från HardInfo2. Hardwaredetaljer och benchmarkresultat "
+"förblir på denna dator."

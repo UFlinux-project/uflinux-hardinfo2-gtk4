@@ -509,13 +509,13 @@ msgstr ""
 "基金会，地址为 51 Franklin St, Fifth Floor, Boston, MA 02110-1301 USA"
 
 msgid "_Generate Report"
-msgstr ""
+msgstr "生成报告(_G)"
 
 msgid "_Synchronize"
 msgstr "同步（_S）"
 
 msgid "_Copy to Clipboard"
-msgstr ""
+msgstr "复制到剪贴板(_C)"
 
 msgid "_Quit"
 msgstr "退出（_Q）"
@@ -524,10 +524,10 @@ msgid "_Refresh"
 msgstr "刷新（_R）"
 
 msgid "Show _Side Pane"
-msgstr ""
+msgstr "显示侧边栏(_S)"
 
 msgid "_Search"
-msgstr ""
+msgstr "搜索(_S)"
 
 msgid "Synchronize On _Startup"
 msgstr ""
@@ -563,7 +563,7 @@ msgid "Search"
 msgstr "搜索"
 
 msgid "Main Menu"
-msgstr ""
+msgstr "主菜单"
 
 msgid "Save File"
 msgstr "保存文件"
@@ -618,7 +618,7 @@ msgid "Benchmark"
 msgstr "基准测试"
 
 msgid "Dismiss"
-msgstr ""
+msgstr "关闭"
 
 #, c-format
 msgid "%s - System Information and Benchmark"
@@ -674,22 +674,22 @@ msgid "Updating..."
 msgstr "正在更新..."
 
 msgid "Progress"
-msgstr ""
+msgstr "进度"
 
 msgid "Name"
 msgstr "名称"
 
 msgid "Extra1"
-msgstr ""
+msgstr "附加项 1"
 
 msgid "Extra2"
-msgstr ""
+msgstr "附加项 2"
 
 msgid "Value"
 msgstr "值"
 
 msgid "_Close"
-msgstr ""
+msgstr "关闭(_C)"
 
 msgid ""
 "<big><b>Synchronize with Central Database</b></big>\n"
@@ -763,7 +763,7 @@ msgid ""
 msgstr "请不要移动鼠标或按任何键。"
 
 msgid "_Stop"
-msgstr ""
+msgstr "停止(_S)"
 
 msgid "Benchmarks"
 msgstr "基准测试"
@@ -992,7 +992,7 @@ msgid "Results in FPS. Higher is better."
 msgstr "结果以帧率为单位，越高越好。"
 
 msgid "GPU Benchmarking..."
-msgstr ""
+msgstr "正在运行 GPU 基准测试……"
 
 msgid "Summary"
 msgstr "概要"
@@ -5453,3 +5453,171 @@ msgstr "内存"
 
 #~ msgid "Stop"
 #~ msgstr "停止"
+
+msgid "Cancel"
+msgstr "取消"
+
+msgid "Hardware"
+msgstr "硬件"
+
+msgid "No matches"
+msgstr "无匹配项"
+
+msgid "Overview"
+msgstr "概览"
+
+msgid "Software"
+msgstr "软件"
+
+msgid "Deprecated. Benchmark uploads have been removed."
+msgstr "已弃用。基准测试上传功能已被移除。"
+
+msgid ""
+"The --user-note option is ignored. Benchmark uploads have been removed."
+msgstr "--user-note 选项将被忽略。基准测试上传功能已被移除。"
+
+msgid "UFlinux System Information"
+msgstr "UFlinux 系统信息"
+
+msgid "Benchmark comparisons"
+msgstr "基准测试对比"
+
+msgid "Benchmark stopped"
+msgstr "基准测试已停止"
+
+msgid "Benchmark failed. Check that the required tools are installed."
+msgstr "基准测试失败。请检查是否已安装所需的工具。"
+
+msgid "Running benchmark…"
+msgstr "正在运行基准测试……"
+
+msgid "System information and benchmarks for UFlinux, based on HardInfo2."
+msgstr "基于 HardInfo2 的 UFlinux 系统信息和基准测试。"
+
+msgid "_Download Data…"
+msgstr "下载数据…"
+
+msgid "Search _Pages"
+msgstr "搜索_页面"
+
+msgid "Download Data on _Startup"
+msgstr "启动时下载数据"
+
+msgid "Project _Website"
+msgstr "项目_网站"
+
+msgid "HardInfo2 User _Guide"
+msgstr "HardInfo2 用户指南(_G)"
+
+msgid "Open in _Store"
+msgstr "在_商店中打开"
+
+msgid "_About System Information"
+msgstr "关于系统信息"
+
+msgid "Toggle Sidebar"
+msgstr "切换侧边栏"
+
+msgid "Find in Table"
+msgstr "在表格中查找"
+
+msgid "Find in table"
+msgstr "在表格中查找"
+
+msgid "Search pages"
+msgstr "搜索页面"
+
+msgid "No matching pages"
+msgstr "没有匹配的页面"
+
+msgid "Could not generate the report"
+msgstr "无法生成报告"
+
+msgid "Could not save report"
+msgstr "无法保存报告"
+
+msgid "Report saved"
+msgstr "报告已保存"
+
+msgid "Open"
+msgstr "打开"
+
+msgid "Generating report…"
+msgstr "正在生成报告…"
+
+msgid "Save Report"
+msgstr "保存报告"
+
+msgid "_Save…"
+msgstr "保存…"
+
+msgid "Plain Text"
+msgstr "纯文本"
+
+msgid "Shell Dump"
+msgstr "Shell 转储"
+
+msgid "Format"
+msgstr "格式"
+
+msgid "Sections"
+msgstr "部分"
+
+msgid ""
+"Reports may contain personal data. Only existing benchmark results are "
+"included."
+msgstr "报告可能包含个人数据。仅包含现有的基准测试结果。"
+
+msgid "All"
+msgstr "全部"
+
+msgid "Copied to clipboard"
+msgstr "已复制到剪贴板"
+
+msgid "Copy All Text"
+msgstr "复制所有文本"
+
+msgid "Copy Selected Row"
+msgstr "复制选定行"
+
+msgid "Copy All Rows"
+msgstr "复制所有行"
+
+msgid "Unavailable"
+msgstr "不可用"
+
+msgid "No information available"
+msgstr "没有可用信息"
+
+msgid "System Overview"
+msgstr "系统概览"
+
+msgid "Information unavailable"
+msgstr "信息不可用"
+
+msgid "Run Benchmark"
+msgstr "运行基准测试"
+
+msgid "No data available"
+msgstr "没有可用数据"
+
+msgid "No entries were found for this section. Refresh to check again."
+msgstr "未找到此部分的条目。请刷新以重新检查。"
+
+#, c-format
+msgid "Invalid download for %s"
+msgstr "%s 的下载无效"
+
+msgid "Data downloaded"
+msgstr "数据已下载"
+
+msgid "Download Data"
+msgstr "下载数据"
+
+msgid "Download"
+msgstr "下载"
+
+msgid ""
+"Download databases from HardInfo2. Hardware details and benchmark results "
+"stay on this computer."
+msgstr "从 HardInfo2 下载数据库。硬件详情和基准测试结果将保留在此计算机上。"

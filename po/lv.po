@@ -12,304 +12,306 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=(n % 10 == 0 || n % 100 >= 11 && n % 100 <= 19 ? 0 : n % 10 == 1 && n % 100 != 11 ? 1 : 2);\n"
 
 msgid "Little Endian"
-msgstr ""
+msgstr "Mazais Endians"
 
 msgid "Big Endian"
-msgstr ""
+msgstr "Lielais Endians"
 
 msgid "Frequency Scaling"
-msgstr ""
+msgstr "Frekvences skalēšana"
 
 msgid "Minimum"
-msgstr ""
+msgstr "Minimums"
 
 msgid "kHz"
-msgstr ""
+msgstr "kHz"
 
 msgid "Maximum"
-msgstr ""
+msgstr "Maksimums"
 
 msgid "Current"
-msgstr ""
+msgstr "Pašreizējais"
 
 msgid "Transition Latency"
-msgstr ""
+msgstr "Pārejas aizkave"
 
 msgid "ns"
-msgstr ""
+msgstr "ns"
 
 msgid "Governor"
-msgstr ""
+msgstr "Regulators"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Driver"
 msgstr "Draiveris"
 
 msgid "(Not Available)"
-msgstr ""
+msgstr "(Nav pieejams)"
 
 msgid "Socket"
-msgstr ""
+msgstr "Sokets"
 
 msgid "Core"
-msgstr ""
+msgstr "Kodols"
 
 msgid "Book"
-msgstr ""
+msgstr "Grāmata"
 
 msgid "Drawer"
-msgstr ""
+msgstr "Dziļums"
 
 msgid "Topology"
-msgstr ""
+msgstr "Topoloģija"
 
 msgid "ID"
-msgstr ""
+msgstr "ID"
 
 msgid "BIOS Information"
-msgstr ""
+msgstr "BIOS Informācija"
 
 # Matched against installed GNOME translation catalogs.
 msgid "System"
 msgstr "Sistēma"
 
 msgid "Base Board"
-msgstr ""
+msgstr "Pamatplāksne"
 
 msgid "Chassis"
-msgstr ""
+msgstr "Korpusa karkass"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Processor"
 msgstr "Procesors"
 
 msgid "Memory Controller"
-msgstr ""
+msgstr "Atmiņas kontrolieris"
 
 msgid "Memory Module"
-msgstr ""
+msgstr "Atmiņas modulis"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Cache"
 msgstr "Kešatmiņa"
 
 msgid "Port Connector"
-msgstr ""
+msgstr "Porta savienotājs"
 
 msgid "System Slots"
-msgstr ""
+msgstr "Sistēmas sloti"
 
 msgid "On Board Devices"
-msgstr ""
+msgstr "Uz plāksnes iebūvētie ierīces"
 
 msgid "OEM Strings"
-msgstr ""
+msgstr "OEM virknes"
 
 msgid "System Configuration Options"
-msgstr ""
+msgstr "Sistēmas konfigurācijas opcijas"
 
 msgid "BIOS Language"
-msgstr ""
+msgstr "BIOS Valoda"
 
 msgid "Group Associations"
-msgstr ""
+msgstr "Grupu asociācijas"
 
 msgid "System Event Log"
-msgstr ""
+msgstr "Sistēmas notikumu žurnāls"
 
 msgid "Physical Memory Array"
-msgstr ""
+msgstr "Fiziskā atmiņas matrica"
 
 msgid "Memory Device"
-msgstr ""
+msgstr "Atmiņas ierīce"
 
 msgid "32-bit Memory Error"
-msgstr ""
+msgstr "32 bitu atmiņas kļūda"
 
 msgid "Memory Array Mapped Address"
-msgstr ""
+msgstr "Atmiņas matricas kartētais adrese"
 
 msgid "Memory Device Mapped Address"
-msgstr ""
+msgstr "Atmiņas ierīces kartētais adrese"
 
 msgid "Built-in Pointing Device"
-msgstr ""
+msgstr "Iebūvētā norādīšanas ierīce"
 
 msgid "Portable Battery"
-msgstr ""
+msgstr "Pārnēsājama baterija"
 
 msgid "System Reset"
-msgstr ""
+msgstr "Sistēmas atiestatīšana"
 
 msgid "Hardware Security"
-msgstr ""
+msgstr "Aparatūras drošība"
 
 msgid "System Power Controls"
-msgstr ""
+msgstr "Sistēmas barošanas vadība"
 
 msgid "Voltage Probe"
-msgstr ""
+msgstr "Sprieguma zonde"
 
 msgid "Cooling Device"
-msgstr ""
+msgstr "Dzesēšanas ierīce"
 
 msgid "Temperature Probe"
-msgstr ""
+msgstr "Temperatūras zonde"
 
 msgid "Electrical Current Probe"
-msgstr ""
+msgstr "Elektriskā strāvas zonde"
 
 msgid "Out-of-band Remote Access"
-msgstr ""
+msgstr "Tālvadības piekļuve ārpus joslas"
 
 msgid "Boot Integrity Services"
-msgstr ""
+msgstr "Palaišanas integritātes pakalpojumi"
 
 msgid "System Boot"
-msgstr ""
+msgstr "Sistēmas palaišana"
 
 msgid "64-bit Memory Error"
-msgstr ""
+msgstr "64-bitu atmiņas kļūda"
 
 msgid "Management Device"
-msgstr ""
+msgstr "Pārvaldības ierīce"
 
 msgid "Management Device Component"
-msgstr ""
+msgstr "Pārvaldības ierīces komponents"
 
 msgid "Management Device Threshold Data"
-msgstr ""
+msgstr "Pārvaldības ierīces sliekšņa dati"
 
 msgid "Memory Channel"
-msgstr ""
+msgstr "Atmiņas kanāls"
 
 msgid "IPMI Device"
-msgstr ""
+msgstr "IPMI ierīce"
 
 msgid "Power Supply"
-msgstr ""
+msgstr "Barošanas avots"
 
 msgid "Additional Information"
-msgstr ""
+msgstr "Papildu informācija"
 
 msgid "Onboard Device"
-msgstr ""
+msgstr "Uzplatēm montēta ierīce"
 
 msgid "Invalid chassis type (0)"
-msgstr ""
+msgstr "Neatbilstošs korpusa tips (0)"
 
 msgid "Unknown chassis type"
-msgstr ""
+msgstr "Nezināms korpusa tips"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Desktop"
 msgstr "Darbvirsma"
 
 msgid "Low-profile Desktop"
-msgstr ""
+msgstr "Zema profila biroja dators"
 
 msgid "Pizza Box"
-msgstr ""
+msgstr "Picas kaste"
 
 msgid "Mini Tower"
-msgstr ""
+msgstr "Mini torņa dators"
 
 msgid "Tower"
-msgstr ""
+msgstr "Torņa dators"
 
 msgid "Portable"
-msgstr ""
+msgstr "Pārnēsājams"
 
 msgid "Laptop"
-msgstr ""
+msgstr "Klēpjdators"
 
 msgid "Notebook"
-msgstr ""
+msgstr "Plānšķirsnis"
 
 msgid "Handheld"
-msgstr ""
+msgstr "Roču ierīce"
 
 msgid "Docking Station"
-msgstr ""
+msgstr "Dokstacija"
 
 msgid "All-in-one"
-msgstr ""
+msgstr "Viss vienā"
 
 msgid "Subnotebook"
-msgstr ""
+msgstr "Subplānšķirsnis"
 
 msgid "Space-saving"
-msgstr ""
+msgstr "Vietu taupošs"
 
 msgid "Lunch Box"
-msgstr ""
+msgstr "Brokastu kaste"
 
 msgid "Main Server Chassis"
-msgstr ""
+msgstr "Galvenā servera korpusa"
 
 msgid "Expansion Chassis"
-msgstr ""
+msgstr "Paplašinājuma korpusa"
 
 msgid "Sub Chassis"
-msgstr ""
+msgstr "Subkorpusa"
 
 msgid "Bus Expansion Chassis"
-msgstr ""
+msgstr "Busa paplašinājuma korpusa"
 
 msgid "Peripheral Chassis"
-msgstr ""
+msgstr "Perifērais korpusa tips"
 
 msgid "RAID Chassis"
-msgstr ""
+msgstr "RAID korpusa tips"
 
 msgid "Rack Mount Chassis"
-msgstr ""
+msgstr "Statīvā montējams korpusa tips"
 
 msgid "Sealed-case PC"
-msgstr ""
+msgstr "Noslēgta korpusa dators"
 
 msgid "Multi-system"
-msgstr ""
+msgstr "Daudzsistēmu"
 
 msgid "CompactPCI"
-msgstr ""
+msgstr "CompactPCI"
 
 msgid "AdvancedTCA"
-msgstr ""
+msgstr "AdvancedTCA"
 
 msgid "Blade"
-msgstr ""
+msgstr "Asmenis"
 
 msgid "Blade Enclosing"
-msgstr ""
+msgstr "Blade ietvars"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Tablet"
 msgstr "Planšete"
 
 msgid "Convertible"
-msgstr ""
+msgstr "Pārveidojams"
 
 msgid "Detachable"
-msgstr ""
+msgstr "Noņemams"
 
 msgid "IoT Gateway"
-msgstr ""
+msgstr "IoT vārti"
 
 msgid "Embedded PC"
-msgstr ""
+msgstr "Iebūvēts dators"
 
 msgid "Mini PC"
-msgstr ""
+msgstr "Mini dators"
 
 msgid "Stick PC"
-msgstr ""
+msgstr "Stieples PC"
 
 #, c-format
 msgid ""
 "Copyright (C) 2003-2023 L. A. F. Pereira. 2024-%d Hardinfo2 Project.\n"
 "\n"
 msgstr ""
+"Autortiesības (C) 2003–2023 L. A. F. Pereira. 2024–%d Hardinfo2 projekts.\n"
+"\n"
 
 #, c-format
 msgid ""
@@ -324,13 +326,23 @@ msgid ""
 "  Locale         :  %s\n"
 "  Compiled for   :  %s\n"
 msgstr ""
+"Kompilācijas laika opcijas:\n"
+"  Izlaiduma versija:  %s (%s)\n"
+"  LibSoup versija:  %s\n"
+"  OpenGL versija :  %s\n"
+"  Vulkan versija :  %s\n"
+"  GTK versija    :  %s\n"
+"  Dati           :  %s\n"
+"  Bibliotēka        :  %s\n"
+"  Lokālā vidē         :  %s\n"
+"  Kompilēts par   :  %s\n"
 
 #, c-format
 msgid "Unknown benchmark ``%s''\n"
-msgstr ""
+msgstr "Nezināmais atskaites punkts ``%s''\n"
 
 msgid "Don't know what to do. Exiting."
-msgstr ""
+msgstr "Nezinu, ko darīt. Iziešu."
 
 # Matched against installed GNOME translation catalogs.
 msgid "(None)"
@@ -339,293 +351,302 @@ msgstr "(Nekas)"
 #, c-format
 msgid "%d day"
 msgid_plural "%d days"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%d dienas"
+msgstr[1] "%d dienas"
+msgstr[2] "%d dienas"
 
 #, c-format
 msgid "%d hour"
 msgid_plural "%d hours"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%d stunda"
+msgstr[1] "%d stunda"
+msgstr[2] "%d stunda"
 
 #, c-format
 msgid "%d minute"
 msgid_plural "%d minutes"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%d minūte"
+msgstr[1] "%d minūte"
+msgstr[2] "%d minūte"
 
 #, c-format
 msgid "%d second"
 msgid_plural "%d seconds"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%d sekunde"
+msgstr[1] "%d sekunde"
+msgstr[2] "%d sekunde"
 
 #, c-format
 msgid "%.1f B"
-msgstr ""
+msgstr "%.1f B"
 
 #, c-format
 msgid "%.1f KiB"
-msgstr ""
+msgstr "%.1f KiB"
 
 #, c-format
 msgid "%.1f MiB"
-msgstr ""
+msgstr "%.1f MiB"
 
 #, c-format
 msgid "%.1f GiB"
-msgstr ""
+msgstr "%.1f GiB"
 
 #, c-format
 msgid "%.1f TiB"
-msgstr ""
+msgstr "%.1f TiB"
 
 #, c-format
 msgid "%.1f PiB"
-msgstr ""
+msgstr "%.1f PiB"
 
 msgid "do not print status messages to standard output"
-msgstr ""
+msgstr "neizdrukā statusa ziņojumus uz standarta izvadi"
 
 msgid "creates a report and prints to standard output"
-msgstr ""
+msgstr "izveido ziņojumu un izdrukā uz standarta izvadi"
 
 msgid "chooses a report format ([text], html)"
-msgstr ""
+msgstr "izvēlas ziņojuma formātu ([text], html)"
 
 msgid "search for a topic in CLI report (-t getlist shows available)"
-msgstr ""
+msgstr "meklē tēmu CLI ziņojumā (-t getlist parāda pieejamos)"
 
 msgid "search for a topic in Cached CLI report (-t getlist shows available)"
-msgstr ""
+msgstr "meklē tēmu Cacheētajā CLI ziņojumā (-t getlist parāda pieejamos)"
 
 msgid "run single benchmark eg. -b 'FPU FFT' (Default all Benchmarks runs)"
 msgstr ""
+"palaiž vienu benchmarku, piem., -b 'FPU FFT' (parasti tiek palaidīti visi "
+"benchmarki)"
 
 msgid "Deprecated. Benchmark uploads have been removed."
-msgstr ""
+msgstr "Novecojis. Benchmarku augšupielādes ir noņemtas."
 
 msgid "benchmark result format ([short], conf, shell)"
-msgstr ""
+msgstr "benchmarka rezultāta formāts ([short], conf, shell)"
 
 msgid ""
 "maximum number of benchmark results to include (-1 for no limit, default is "
 "250)"
 msgstr ""
+"maksimālais benchmarka rezultātu skaits, kas jāietver (-1 bez ierobežojuma, "
+"parasti 250)"
 
 msgid "shows program version and quit"
-msgstr ""
+msgstr "parāda programmas versiju un izieš"
 
 msgid "do not run benchmarks"
-msgstr ""
+msgstr "nepalaiž benchmarkus"
 
 msgid "show all details"
-msgstr ""
+msgstr "parādīt visus detaļas"
 
 msgid "- System Information and Benchmark"
-msgstr ""
+msgstr "- Sistēmas informācija un benchmark"
 
 #, c-format
 msgid ""
 "Unrecognized arguments.\n"
 "Try ``%s --help'' for more information.\n"
 msgstr ""
+"Neatpazīti argumenti.\n"
+"Lūdzu, izmēģiniet ``%s --help'', lai iegūtu papildu informāciju.\n"
 
 msgid "The --user-note option is ignored. Benchmark uploads have been removed."
 msgstr ""
+"--user-note opcija tiek ignorēta. Benchmark augšupielādes ir noņemtas."
 
 #, c-format
 msgid "Scanning: %s..."
-msgstr ""
+msgstr "Skenēšana: %s..."
 
 msgid "Done."
-msgstr ""
+msgstr "Pabeigts."
 
 msgid "Update vendor list"
-msgstr ""
+msgstr "Atjaunināt piegādātāju sarakstu"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Unknown"
 msgstr "Nezināms"
 
 msgid "(Unknown)"
-msgstr ""
+msgstr "(Nezināms)"
 
 msgid "UFlinux System Information"
-msgstr ""
+msgstr "UFlinux Sistēmas informācija"
 
 msgid "RAM"
-msgstr ""
+msgstr "RAM"
 
 msgid "This Machine"
-msgstr ""
+msgstr "Šī mašīna"
 
 msgid "Results"
-msgstr ""
+msgstr "Rezultāti"
 
 msgid "GPU"
-msgstr ""
+msgstr "GPU"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Storage"
 msgstr "Krātuve"
 
 msgid "CPU Config"
-msgstr ""
+msgstr "CPU konfigurācija"
 
 msgid "CPU"
-msgstr ""
+msgstr "CPU"
 
 msgid "Benchmarks"
-msgstr ""
+msgstr "Benchmarki"
 
 msgid "Perform tasks and compare with other systems"
-msgstr ""
+msgstr "Veikt uzdevumus un salīdzināt ar citām sistēmām"
 
 msgid "Benchmark comparisons"
-msgstr ""
+msgstr "Benchmark salīdzinājumi"
 
 msgid "MHz"
-msgstr ""
+msgstr "MHz"
 
 #, c-format
 msgid "%d physical processor"
 msgid_plural "%d physical processors"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%d fiziskie procesori"
+msgstr[1] "%d fiziskie procesori"
+msgstr[2] "%d fiziskie procesori"
 
 #, c-format
 msgid "%d core"
 msgid_plural "%d cores"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%d kodoli"
+msgstr[1] "%d kodoli"
+msgstr[2] "%d kodoli"
 
 #, c-format
 msgid "%d thread"
 msgid_plural "%d threads"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%d pavedieni"
+msgstr[1] "%d pavedieni"
+msgstr[2] "%d pavedieni"
 
 #, c-format
 msgid "%d NUMA node"
 msgid_plural "%d NUMA nodes"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%d NUMA mezgli"
+msgstr[1] "%d NUMA mezgli"
+msgstr[2] "%d NUMA mezgli"
 
 #, c-format
 msgid "%s; %s across %s; %s"
-msgstr ""
+msgstr "%s; %s pāri %s; %s"
 
 #, c-format
 msgid "%s; %s; %s"
-msgstr ""
+msgstr "%s; %s; %s"
 
 msgid "MiB"
-msgstr ""
+msgstr "MiB"
 
 msgid "kiB"
-msgstr ""
+msgstr "kiB"
 
 #, c-format
 msgid "%d-bit"
-msgstr ""
+msgstr "%d bitu"
 
 msgid "Benchmark Result"
-msgstr ""
+msgstr "Benchmark rezultāts"
 
 msgid "Threads"
-msgstr ""
+msgstr "pavedieni"
 
 msgid "Elapsed Time"
-msgstr ""
+msgstr "pagājis laiks"
 
 # Matched against installed GNOME translation catalogs.
 msgid "seconds"
 msgstr "sekundes"
 
 msgid "Revision"
-msgstr ""
+msgstr "revīzija"
 
 msgid "Extra Information"
-msgstr ""
+msgstr "papildu informācija"
 
 msgid "Note"
-msgstr ""
+msgstr "piezīme"
 
 msgid ""
 "This result is from an old version of HardInfo. Results might not be "
 "comparable to current version. Some details are missing."
 msgstr ""
+"Šis rezultāts ir no vecas HardInfo versijas. Rezultāti var nebūt salīdzināmi"
+" ar pašreizējo versiju. Daži detalji trūkst."
 
 msgid "Machine"
-msgstr ""
+msgstr "mašīna"
 
 msgid "Board"
-msgstr ""
+msgstr "Galds"
 
 msgid "Machine Type"
-msgstr ""
+msgstr "mašīnas tips"
 
 msgid "CPU Name"
-msgstr ""
+msgstr "CPU nosaukums"
 
 msgid "CPU Description"
-msgstr ""
+msgstr "CPU apraksts"
 
 msgid "Threads Available"
-msgstr ""
+msgstr "Pieejamie pavedieni"
 
 msgid "OpenGL Renderer"
-msgstr ""
+msgstr "OpenGL renderētājs"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Memory"
 msgstr "Atmiņa"
 
 msgid "Pointer Size"
-msgstr ""
+msgstr "Rādītāja lielums"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Benchmark"
 msgstr "Veiktspēja"
 
 msgid "Result"
-msgstr ""
+msgstr "Rezultāts"
 
 msgid "Linux Kernel"
-msgstr ""
+msgstr "Linux kodols"
 
 msgid "Linux OS"
-msgstr ""
+msgstr "Linux operētājsistēma"
 
 msgid "Physical Memory"
-msgstr ""
+msgstr "Fiziskā atmiņa"
 
 msgid "Handles"
-msgstr ""
+msgstr "Hanļi"
 
 msgid "mid"
-msgstr ""
+msgstr "vidus"
 
 msgid "cfg_val"
-msgstr ""
+msgstr "cfg_val"
 
 msgid "CPU Blowfish (Single-thread)"
-msgstr ""
+msgstr "CPU Blowfish (vienpavediena)"
 
 msgid "CPU Blowfish (Multi-thread)"
-msgstr ""
+msgstr "CPU Blowfish (daudzpavediena)"
 
 msgid "CPU Blowfish (Multi-core)"
-msgstr ""
+msgstr "CPU Blowfish (daudz kodolu)"
 
 msgid "CPU Zlib"
 msgstr ""
@@ -634,84 +655,86 @@ msgid "CPU CryptoHash"
 msgstr ""
 
 msgid "CPU Fibonacci"
-msgstr ""
+msgstr "CPU Fibonaccija"
 
 msgid "CPU N-Queens"
-msgstr ""
+msgstr "CPU N-karalienes"
 
 msgid "FPU FFT"
-msgstr ""
+msgstr "FPU FFT"
 
 msgid "FPU Raytracing (Single-thread)"
-msgstr ""
+msgstr "FPU staru traseēšana (vienkāršs pavediens)"
 
 msgid "Internal Network Speed"
-msgstr ""
+msgstr "Iekšējā tīkla ātrums"
 
 msgid "SysBench CPU (Single-thread)"
-msgstr ""
+msgstr "SysBench CPU (vienkāršs pavediens)"
 
 msgid "SysBench CPU (Multi-thread)"
-msgstr ""
+msgstr "SysBench CPU (daudzi pavedieni)"
 
 msgid "SysBench CPU (Four threads)"
-msgstr ""
+msgstr "SysBench CPU (četri pavedieni)"
 
 msgid "SysBench Memory (Single-thread)"
-msgstr ""
+msgstr "SysBench atmiņa (vienkāršs pavediens)"
 
 msgid "SysBench Memory (Two threads)"
-msgstr ""
+msgstr "SysBench atmiņa (divi pavedieni)"
 
 msgid "SysBench Memory (Quad threads)"
-msgstr ""
+msgstr "SysBench Atmiņa (četri pavedieni)"
 
 msgid "SysBench Memory (Multi-thread)"
-msgstr ""
+msgstr "SysBench Atmiņa (daudzpavedienu)"
 
 msgid "GPU Drawing"
-msgstr ""
+msgstr "GPU zīmēšana"
 
 msgid "GPU OpenGL Drawing"
-msgstr ""
+msgstr "GPU OpenGL zīmēšana"
 
 msgid "GPU OpenGL Drawing2"
-msgstr ""
+msgstr "GPU OpenGL zīmēšana2"
 
 msgid "GPU Vulkan Drawing"
-msgstr ""
+msgstr "GPU Vulkan zīmēšana"
 
 msgid "Storage R/W Speed"
-msgstr ""
+msgstr "Glabāšanas lasīšanas/rakstīšanas ātrums"
 
 msgid "Cache/Memory"
-msgstr ""
+msgstr "Kešatmiņa/Atmiņa"
 
 msgid "Results in events/second. Higher is better."
-msgstr ""
+msgstr "Rezultāti notikumos sekundē. Jo augstāks, jo labāk."
 
 msgid "Results in MiB/second. Higher is better."
-msgstr ""
+msgstr "Rezultāti MiB sekundē. Jo augstāks, jo labāk."
 
 msgid "Results in Gbits/s. Higher is better."
-msgstr ""
+msgstr "Rezultāti Gbits/s. Jo augstāks, jo labāk."
 
 msgid "Results in HIMarks. Higher is better."
-msgstr ""
+msgstr "Rezultāti HIMarks. Jo augstāks, jo labāk."
 
 msgid ""
 "Results in HIMarks. Higher is better.\n"
 "Many Desktop Environments only uses software."
 msgstr ""
+"Rezultāti HIMarks. Jo augstāks, jo labāk.\n"
+"Daudzi darbstaciju vides izmanto tikai programmatūru."
 
 msgid "Results in MB/s. Higher is better."
-msgstr ""
+msgstr "Rezultāti MB/s. Jo augstāks, jo labāk."
 
 msgid "Results in FPS. Higher is better."
-msgstr ""
+msgstr "Rezultāti FPS. Jo augstāks, jo labāk."
 
 msgid "GPU Benchmarking..."
-msgstr ""
+msgstr "GPU testēšana..."
 
 # Matched against installed GNOME translation catalogs.
 msgid "Summary"
@@ -726,161 +749,161 @@ msgid "Security"
 msgstr "Drošība"
 
 msgid "Kernel Modules"
-msgstr ""
+msgstr "Kernel moduļi"
 
 msgid "Boots"
-msgstr ""
+msgstr "Palaišana"
 
 msgid "Languages"
-msgstr ""
+msgstr "Valodas"
 
 msgid "Memory Usage"
-msgstr ""
+msgstr "Atmiņas izmantojums"
 
 msgid "Filesystems"
-msgstr ""
+msgstr "Failu sistēmas"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Display"
 msgstr "Displejs"
 
 msgid "Environment Variables"
-msgstr ""
+msgstr "Vides mainīgie"
 
 msgid "Development"
-msgstr ""
+msgstr "Izstrāde"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Users"
 msgstr "Lietotāji"
 
 msgid "Groups"
-msgstr ""
+msgstr "Grupas"
 
 #, c-format
 msgid "%dMB (%dMB used, %dMB compressed)"
-msgstr ""
+msgstr "%dMB (%dMB izmantots, %dMB saspiests)"
 
 #, c-format
 msgid "%dMB (%dMB used)"
-msgstr ""
+msgstr "%dMB (%dMB izmantots)"
 
 msgid "Uptime"
-msgstr ""
+msgstr "Darbības laiks"
 
 msgid "Date/Time"
-msgstr ""
+msgstr "Datums/laiks"
 
 msgid "Load Average"
-msgstr ""
+msgstr "Slodzes vidējā vērtība"
 
 msgid "Scripting Languages"
-msgstr ""
+msgstr "Skriptēšanas valodas"
 
 msgid "Gambas3 (gbr3)"
-msgstr ""
+msgstr "Gambas3 (gbr3)"
 
 msgid "Python (default)"
-msgstr ""
+msgstr "Python (pēc noklusējuma)"
 
 msgid "Python2"
-msgstr ""
+msgstr "Python2"
 
 msgid "Python3"
-msgstr ""
+msgstr "Python3"
 
 msgid "Perl"
-msgstr ""
+msgstr "Perl"
 
 msgid "Rakudo (Perl6)"
-msgstr ""
+msgstr "Rakudo (Perl6)"
 
 msgid "PHP"
-msgstr ""
+msgstr "PHP"
 
 msgid "Ruby"
-msgstr ""
+msgstr "Ruby"
 
 msgid "Bash"
-msgstr ""
+msgstr "Bash"
 
 msgid "JavaScript (Node.js)"
-msgstr ""
+msgstr "JavaScript (Node.js)"
 
 msgid "awk"
-msgstr ""
+msgstr "awk"
 
 msgid "Compilers"
-msgstr ""
+msgstr "Kompilatori"
 
 msgid "C (GCC)"
-msgstr ""
+msgstr "C (GCC)"
 
 msgid "C (Clang)"
-msgstr ""
+msgstr "C (Clang)"
 
 msgid "D (dmd)"
-msgstr ""
+msgstr "D (dmd)"
 
 msgid "Gambas3 (gbc3)"
-msgstr ""
+msgstr "Gambas3 (gbc3)"
 
 msgid "Java"
-msgstr ""
+msgstr "Java"
 
 msgid ".NET"
-msgstr ""
+msgstr ".NET"
 
 msgid "Vala"
-msgstr ""
+msgstr "Vala"
 
 msgid "Haskell (GHC)"
-msgstr ""
+msgstr "Haskell (GHC)"
 
 msgid "FreePascal"
-msgstr ""
+msgstr "FreePascal"
 
 msgid "Go"
-msgstr ""
+msgstr "Go"
 
 msgid "Rust"
-msgstr ""
+msgstr "Rust"
 
 msgid "Tools"
-msgstr ""
+msgstr "Rīki"
 
 msgid "make"
-msgstr ""
+msgstr "make"
 
 msgid "ninja"
-msgstr ""
+msgstr "ninja"
 
 msgid "GDB"
-msgstr ""
+msgstr "GDB"
 
 msgid "LLDB"
-msgstr ""
+msgstr "LLDB"
 
 msgid "strace"
-msgstr ""
+msgstr "strace"
 
 msgid "valgrind"
-msgstr ""
+msgstr "valgrind"
 
 msgid "QMake"
-msgstr ""
+msgstr "QMake"
 
 msgid "CMake"
-msgstr ""
+msgstr "CMake"
 
 msgid "Gambas3 IDE"
-msgstr ""
+msgstr "Gambas3 IDE"
 
 msgid "Radare2"
-msgstr ""
+msgstr "Radare2"
 
 msgid "ltrace"
-msgstr ""
+msgstr "ltrace"
 
 msgid "Powershell"
 msgstr ""
@@ -898,7 +921,7 @@ msgid "Version"
 msgstr "Versija"
 
 msgid "Field"
-msgstr ""
+msgstr "Lauks"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Description"
@@ -909,114 +932,114 @@ msgid "Value"
 msgstr "Vērtība"
 
 msgid "Virtual (Xen)"
-msgstr ""
+msgstr "Virtuāls (Xen)"
 
 msgid "Virtual (VirtualBox)"
-msgstr ""
+msgstr "Virtuāls (VirtualBox)"
 
 msgid "Virtual (VMware)"
-msgstr ""
+msgstr "Virtuāls (VMware)"
 
 msgid "Virtual (QEMU)"
-msgstr ""
+msgstr "Virtuāls (QEMU)"
 
 msgid "Virtual (WSL2)"
-msgstr ""
+msgstr "Virtuāls (WSL2)"
 
 msgid "Single-board computer"
-msgstr ""
+msgstr "Vienplāksnes dators"
 
 msgid "Unknown physical machine type"
-msgstr ""
+msgstr "Nezināma fiziskās mašīnas tips"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Computer"
 msgstr "Dators"
 
 msgid "User Name"
-msgstr ""
+msgstr "Lietotāja vārds"
 
 msgid "Resolution"
-msgstr ""
+msgstr "Izšķirtspēja"
 
 #, c-format
 msgid "%dx%d pixels"
-msgstr ""
+msgstr "%dx%d pikseļi"
 
 msgid "Display Adapter"
-msgstr ""
+msgstr "Displeja adapteris"
 
 msgid "Session Display Server"
-msgstr ""
+msgstr "Sesijas displeja serveris"
 
 msgid "Audio Devices"
-msgstr ""
+msgstr "Audio ierīces"
 
 msgid "Input Devices"
-msgstr ""
+msgstr "Ievades ierīces"
 
 msgid "Kernel"
-msgstr ""
+msgstr "Kodols"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Command Line"
 msgstr "Komandrinda"
 
 msgid "C Library"
-msgstr ""
+msgstr "C bibliotēka"
 
 msgid "Distribution"
-msgstr ""
+msgstr "Izplatīšana"
 
 msgid "Current Session"
-msgstr ""
+msgstr "Pašreizējā sesija"
 
 msgid "Computer Name"
-msgstr ""
+msgstr "Datora nosaukums"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Language"
 msgstr "Valoda"
 
 msgid "Home Directory"
-msgstr ""
+msgstr "Mājas direktorija"
 
 msgid "Desktop Environment"
-msgstr ""
+msgstr "Darbvirsmas vide"
 
 msgid "Misc"
-msgstr ""
+msgstr "Cits"
 
 msgid "Memory Compression (ZRam)"
-msgstr ""
+msgstr "Atmiņas kompresija (ZRam)"
 
 msgid "Compression"
-msgstr ""
+msgstr "Kompresija"
 
 # Matched against installed GNOME translation catalogs.
 msgid "N/A"
 msgstr "N/P"
 
 msgid "Compression Ratio"
-msgstr ""
+msgstr "Kompresijas koeficients"
 
 msgid "Disk Size"
-msgstr ""
+msgstr "Diska lielums"
 
 msgid "Data Size"
-msgstr ""
+msgstr "Datu lielums"
 
 msgid "Compressed Size"
-msgstr ""
+msgstr "Kompresētais lielums"
 
 msgid "Total Size"
-msgstr ""
+msgstr "Kopējais izmērs"
 
 msgid "Memory Compression (ZSwap)"
-msgstr ""
+msgstr "Atmiņas kompresija (ZSwap)"
 
 msgid "Shrinker Enabled"
-msgstr ""
+msgstr "Shrinker iespējots"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Yes"
@@ -1027,94 +1050,94 @@ msgid "No"
 msgstr "Nē"
 
 msgid "Maximum Pool Percent"
-msgstr ""
+msgstr "Maksimālais poola procentuālais daudzums"
 
 msgid "Accept Threshold Percent"
-msgstr ""
+msgstr "Pieņemšanas sliekšņa procentuālais daudzums"
 
 msgid "Memory Compression (ZSwap/ZRam)"
-msgstr ""
+msgstr "Atmiņas kompresija (ZSwap/ZRam)"
 
 msgid "Disabled"
-msgstr ""
+msgstr "Izslēgts"
 
 msgid "Logo"
-msgstr ""
+msgstr "Logotips"
 
 msgid "belongs to distro and may be reg. trademark"
-msgstr ""
+msgstr "pieder distro un var būt reģistrēts preču zīme"
 
 msgid "Root Only System"
-msgstr ""
+msgstr "Tikai root sistēma"
 
 msgid "Single User System"
-msgstr ""
+msgstr "Viena lietotāja sistēma"
 
 msgid "Multi User System"
-msgstr ""
+msgstr "Daudzu lietotāju sistēma"
 
 msgid "HardInfo2"
-msgstr ""
+msgstr "HardInfo2"
 
 msgid "HardInfo2 running as"
-msgstr ""
+msgstr "HardInfo2 darbojas kā"
 
 msgid "Superuser"
-msgstr ""
+msgstr "Superlietotājs"
 
 msgid "User"
-msgstr ""
+msgstr "Lietotājs"
 
 msgid "User System Type"
-msgstr ""
+msgstr "Lietotāja sistēmas tips"
 
 msgid "Hardinfo2 Service not enabled/started"
-msgstr ""
+msgstr "Hardinfo2 pakalpojums nav iespējots/palaists"
 
 msgid "Linux Boot"
-msgstr ""
+msgstr "Linux palaišana"
 
 msgid "Secure Boot State"
-msgstr ""
+msgstr "Drošās palaišanas stāvoklis"
 
 msgid "Boot Certificates"
-msgstr ""
+msgstr "Palaišanas sertifikāti"
 
 msgid "Health"
-msgstr ""
+msgstr "Veselība"
 
 msgid "Available entropy in /dev/random"
-msgstr ""
+msgstr "Pieejamā entropija /dev/random"
 
 msgid "Hardening Features"
-msgstr ""
+msgstr "Nodrošinājuma pastiprināšanas funkcijas"
 
 msgid "ASLR"
-msgstr ""
+msgstr "ASLR"
 
 msgid "dmesg"
-msgstr ""
+msgstr "dmesg"
 
 msgid "Linux Security Modules"
-msgstr ""
+msgstr "Linux drošības moduļi"
 
 msgid "Modules available"
-msgstr ""
+msgstr "Pieejamie moduļi"
 
 msgid "SELinux status"
-msgstr ""
+msgstr "SELinux statuss"
 
 msgid "Landlock ABI version"
-msgstr ""
+msgstr "Landlock ABI versija"
 
 msgid "CPU Vulnerabilities"
-msgstr ""
+msgstr "CPU vājības"
 
 msgid "Loaded Modules"
-msgstr ""
+msgstr "Ielādētie moduļi"
 
 msgid "Name"
-msgstr ""
+msgstr "Nosaukums"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Date & Time"
@@ -1125,149 +1148,149 @@ msgid "Kernel Version"
 msgstr "Kodola versija"
 
 msgid "Available Languages"
-msgstr ""
+msgstr "Pieejamās valodas"
 
 msgid "Language Code"
-msgstr ""
+msgstr "Valodas kods"
 
 msgid "Mounted File Systems"
-msgstr ""
+msgstr "Montētās failu sistēmas"
 
 msgid "Mount Point"
-msgstr ""
+msgstr "Montāžas punkts"
 
 msgid "Usage"
-msgstr ""
+msgstr "Izmantošana"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Device"
 msgstr "Ierīce"
 
 msgid "Session"
-msgstr ""
+msgstr "Sesija"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Type"
 msgstr "Tips"
 
 msgid "Wayland"
-msgstr ""
+msgstr "Wayland"
 
 msgid "Current Display Name"
-msgstr ""
+msgstr "Pašreizējais displeja nosaukums"
 
 msgid "X Server"
-msgstr ""
+msgstr "X serveris"
 
 msgid "Vendor"
-msgstr ""
+msgstr "Ražotājs"
 
 msgid "Release Number"
-msgstr ""
+msgstr "Izlaiduma numurs"
 
 msgid "Screens"
-msgstr ""
+msgstr "Ekrāni"
 
 msgid "Disconnected"
-msgstr ""
+msgstr "Atvienots"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Connected"
 msgstr "Savienots"
 
 msgid "Unused"
-msgstr ""
+msgstr "Neizmantots"
 
 #, c-format
 msgid "%dx%d pixels, offset (%d, %d)"
-msgstr ""
+msgstr "%dx%d pikseļi, nobīde (%d, %d)"
 
 msgid "Outputs (XRandR)"
-msgstr ""
+msgstr "Izejas (XRandR)"
 
 msgid "OpenGL (GLX)"
-msgstr ""
+msgstr "OpenGL (GLX)"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Renderer"
 msgstr "Renderētājs"
 
 msgid "Direct Rendering"
-msgstr ""
+msgstr "Tiešā renderēšana"
 
 msgid "Version (Compatibility)"
-msgstr ""
+msgstr "Versija (saderība)"
 
 msgid "Shading Language Version (Compatibility)"
-msgstr ""
+msgstr "Šeidinga valodas versija (saderība)"
 
 msgid "Version (Core)"
-msgstr ""
+msgstr "Versija (Core)"
 
 msgid "Shading Language Version (Core)"
-msgstr ""
+msgstr "Šeidinga valodas versija (Core)"
 
 msgid "Version (ES)"
-msgstr ""
+msgstr "Versija (ES)"
 
 msgid "Shading Language Version (ES)"
-msgstr ""
+msgstr "Šeidinga valodas versija (ES)"
 
 msgid "GLX Version"
-msgstr ""
+msgstr "GLX versija"
 
 msgid "Vulkan"
-msgstr ""
+msgstr "Vulkan"
 
 msgid "Instance Version"
-msgstr ""
+msgstr "Instances versija"
 
 msgid "Api Version"
-msgstr ""
+msgstr "API versija"
 
 msgid "Driver Version"
-msgstr ""
+msgstr "Draivera versija"
 
 msgid "Device Type"
-msgstr ""
+msgstr "Ierīces tips"
 
 msgid "Device Name"
-msgstr ""
+msgstr "Ierīces nosaukums"
 
 msgid "Driver Name"
-msgstr ""
+msgstr "Draivera nosaukums"
 
 msgid "Driver Info"
-msgstr ""
+msgstr "Draivera informācija"
 
 msgid "Conformance Version"
-msgstr ""
+msgstr "Atbilstības versija"
 
 msgid "Login"
-msgstr ""
+msgstr "Piekļuve"
 
 msgid "User ID"
-msgstr ""
+msgstr "Lietotāja ID"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Group"
 msgstr "Grupa"
 
 msgid "Group ID"
-msgstr ""
+msgstr "Grupas ID"
 
 #, c-format
 msgid "%0.1f %s available to Linux"
-msgstr ""
+msgstr "%0.1f %s pieejams Linux"
 
 msgid "GiB"
-msgstr ""
+msgstr "GiB"
 
 msgid "KiB"
-msgstr ""
+msgstr "KiB"
 
 msgid "Motherboard"
-msgstr ""
+msgstr "Dzelzsplate"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Graphics"
@@ -1281,38 +1304,42 @@ msgid "Audio"
 msgstr ""
 
 msgid "Gathers high-level computer information"
-msgstr ""
+msgstr "Vāc augstlīmeņa datora informāciju"
 
 msgid "<i><b>lsmod</b></i> is required."
-msgstr ""
+msgstr "<i><b>lsmod</b></i> ir nepieciešams."
 
 msgid ""
 "X.org's <i><b>xrandr</b></i> utility provides additional details when "
 "available."
 msgstr ""
+"X.org utilīta <i><b>xrandr</b></i> sniedz papildu detaļas, ja tā ir "
+"pieejama."
 
 msgid ""
 "Mesa's <i><b>glxinfo</b></i> utility is required for OpenGL information."
 msgstr ""
+"Mesa utilīta <i><b>glxinfo</b></i> ir nepieciešama OpenGL informācijai."
 
 msgid ""
 "Vulkan's <i><b>vulkaninfo</b></i> utility is required for Vulkan information."
 msgstr ""
+"Vulkan utilīta <i><b>vulkaninfo</b></i> ir nepieciešama Vulkan informācijai."
 
 msgid "Audio Adapter"
-msgstr ""
+msgstr "Audio adapteris"
 
 msgid "Variable"
-msgstr ""
+msgstr "Mainīgs"
 
 msgid "Filesystem"
-msgstr ""
+msgstr "Failu sistēma"
 
 msgid "Mounted As"
-msgstr ""
+msgstr "Montēts kā"
 
 msgid "Read-Write"
-msgstr ""
+msgstr "Lasīšana-rakstīšana"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Read-Only"
@@ -1327,22 +1354,22 @@ msgid "Used"
 msgstr "Izmantots"
 
 msgid "Available"
-msgstr ""
+msgstr "Pieejams"
 
 msgid "None"
-msgstr ""
+msgstr "Neviens"
 
 msgid "Group Information"
-msgstr ""
+msgstr "Grupas informācija"
 
 msgid "Group Name"
-msgstr ""
+msgstr "Grupas nosaukums"
 
 msgid "Members"
-msgstr ""
+msgstr "Locekļi"
 
 msgid "Locale Information"
-msgstr ""
+msgstr "Lokālās iestatījumu informācija"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Source"
@@ -1353,378 +1380,387 @@ msgid "Address"
 msgstr "Adrese"
 
 msgid "E-mail"
-msgstr ""
+msgstr "E-pasts"
 
 msgid "Territory"
-msgstr ""
+msgstr "Teritorija"
 
 msgid "Date"
-msgstr ""
+msgstr "Datums"
 
 msgid "Codeset"
-msgstr ""
+msgstr "Kodusēts"
 
 msgid "Couldn't obtain load average"
-msgstr ""
+msgstr "Neizdevās iegūt slodzes vidējo vērtību"
 
 msgid "Total physical memory usable by the system"
-msgstr ""
+msgstr "Kopējā fiziskā atmiņa, ko sistēma var izmantot"
 
 msgid "Free memory which is not used for anything"
-msgstr ""
+msgstr "Brīvā atmiņa, kas netiek izmantota nekam"
 
 msgid "Virtual memory, total swap space available"
-msgstr ""
+msgstr "Virtuālā atmiņa, kopējais pieejamais apmaiņas telpas apjoms"
 
 msgid "Virtual memory, remaining swap space available"
-msgstr ""
+msgstr "Virtuālā atmiņa, atlikusī pieejamā swap telpa"
 
 msgid "Memory present within main memory and in the swapfile"
-msgstr ""
+msgstr "Atmiņa, kas atrodas galvenajā atmiņā un swapfailā"
 
 msgid "HighTotal value can vary based on the type of kernel used"
 msgstr ""
+"HighTotal vērtība var mainīties atkarībā no izmantotās kodola versijas"
 
 msgid "Amount of memory that is not directly mapped into kernel space"
-msgstr ""
+msgstr "Atmiņas daudzums, kas nav tieši kartēts uz kodola telpu"
 
 msgid "LowTotal value can vary based on the type of kernel used"
-msgstr ""
+msgstr "LowTotal vērtība var mainīties atkarībā no izmantotās kodola versijas"
 
 msgid "Total and free memory directly mapped into kernel space"
-msgstr ""
+msgstr "Kopējā un brīvā atmiņa, kas tieši kartēta uz kodola telpu"
 
 msgid "Available memory for allocation to any process, without swapping"
-msgstr ""
+msgstr "Pieejamā atmiņa jebkura procesa alokācijai bez swapa"
 
 msgid "Memory in buffer cache, temporary storage for raw disk blocks"
-msgstr ""
+msgstr "Atmiņa bufera kešā, pagaidu glabāšana neapstrādātiem diska blokiem"
 
 msgid "Memory in the page cache (diskcache, shared memory, tmpfs and shmem)"
-msgstr ""
+msgstr "Atmiņa lappušu kešā (diskcache, shared memory, tmpfs un shmem)"
 
 msgid "Memory used more recently and not swapped out or reclaimed"
-msgstr ""
+msgstr "Nesen izmantotā atmiņa, kas nav swapēta ārā vai atgūta"
 
 msgid "Memory not been used recently and can be swapped out or reclaimed"
-msgstr ""
+msgstr "Nesen neizmantotā atmiņa, ko var swapēt ārā vai atgūt"
 
 msgid "Anonymous memory used more recently and not swapped out"
-msgstr ""
+msgstr "Anonīmā atmiņa, kas nesen izmantota un nav swapēta ārā"
 
 msgid "Anonymous memory not been used and can be swapped out"
-msgstr ""
+msgstr "Anonīmā atmiņa nav izmantota un to var izsviest ārpus atmiņas"
 
 msgid "Pagecache memory been used more recently and not reclaimed"
-msgstr ""
+msgstr "Lappuses kešatmiņa nesen ir izmantota un nav atgūta"
 
 msgid "Pagecache memory reclaimable without huge performance impact"
-msgstr ""
+msgstr "Lappuses kešatmiņu var atgūt bez ievērojamas veiktspējas ietekmes"
 
 msgid "Unevictable pages can't be swapped out for a variety of reasons"
 msgstr ""
+"Neizsviedamās lappuses dažādu iemeslu dēļ nevar izsviest ārpus atmiņas"
 
 msgid "Pages locked to memory using the mlock() system call"
 msgstr ""
+"Lappuses, kas aizslēgtas atmiņā, izmantojot mlock() sistēmas izsaukumu"
 
 msgid "Memory consumed by the zswap backend (compressed size)"
-msgstr ""
+msgstr "Atmiņa, ko patērē zswap backend (saspiedis apjoms)"
 
 msgid "Amount of anonymous memory stored in zswap (original size)"
-msgstr ""
+msgstr "Anonīmās atmiņas daudzums, kas glabājas zswap (sākotnējais apjoms)"
 
 msgid "Memory waiting to be written back to disk"
-msgstr ""
+msgstr "Atmiņa, kas gaida atgriešanu uz disku"
 
 msgid "Memory which is actively being written back to disk"
-msgstr ""
+msgstr "Atmiņa, kas aktīvi tiek atgriezta uz disku"
 
 msgid "Non-file backed pages mapped into userspace page tables"
 msgstr ""
+"Ne ar failiem atbalstītas lappuses, kas kartētas lietotāja telpas lappušu "
+"tabulās"
 
 msgid "Files which have been mmapped, such as libraries"
-msgstr ""
+msgstr "Faili, kas ir mmapped, piemēram, bibliotēkas"
 
 msgid "Total memory used by shared memory (shmem) and tmpfs"
-msgstr ""
+msgstr "Kopējā atmiņa, ko patērē kopīgā atmiņa (shmem) un tmpfs"
 
 msgid "Kernel allocations reclaimable under memory pressure"
-msgstr ""
+msgstr "Kodola alokācijas, kas var tikt atgūtas atmiņas spiediena apstākļos"
 
 msgid "In-kernel data structures cache"
-msgstr ""
+msgstr "Kodola iekšējo datu struktūru keša"
 
 msgid "Part of Slab, that might be reclaimed, such as caches"
-msgstr ""
+msgstr "Slab daļa, ko var atgūt, piemēram, keši"
 
 msgid "Part of Slab, that cannot be reclaimed on memory pressure"
-msgstr ""
+msgstr "Slab daļa, ko atmiņas spiediena apstākļos nevar atgūt"
 
 msgid "Memory consumed by the kernel stacks of all tasks"
-msgstr ""
+msgstr "Atmiņa, ko patērē visu uzdevumu kodola steki"
 
 msgid "Memory consumed by userspace page tables"
-msgstr ""
+msgstr "Atmiņa, ko patērē lietotāju telpas lappušu tabulas"
 
 msgid "Memory consumed by secondary page tables"
-msgstr ""
+msgstr "Atmiņa, ko patērē sekundārās lappušu tabulas"
 
 msgid "Previous counted pages which had been written to the server"
-msgstr ""
+msgstr "Iepriekš skaitītās lappuses, kas bija rakstītas uz serveri"
 
 msgid "Memory used for block device bounce buffers"
-msgstr ""
+msgstr "Atmiņa, kas izmantota blokierīču atstarošanas buferiem"
 
 msgid "Memory used by FUSE for temporary writeback buffers"
-msgstr ""
+msgstr "Atmiņa, ko FUSE izmanto pagaidu atpakaļrakstīšanas buferiem"
 
 msgid "Total memory currently available to be allocated on the system"
-msgstr ""
+msgstr "Kopējā atmiņa, kas pašlaik ir pieejama alokācijai sistēmā"
 
 msgid "The amount of memory presently allocated on the system"
-msgstr ""
+msgstr "Atmiņas daudzums, kas pašlaik ir alokēts sistēmā"
 
 msgid "Total size of vmalloc virtual address space"
-msgstr ""
+msgstr "vmalloc virtuālā adreses telpas kopējais lielums"
 
 msgid "Amount of vmalloc area which is used"
-msgstr ""
+msgstr "vmalloc apgabala daļa, kas tiek izmantota"
 
 msgid "Largest contiguous block of vmalloc area which is free"
-msgstr ""
+msgstr "Lielākais nepārtraukts vmalloc apgabala bloks, kas ir brīvs"
 
 msgid "Memory allocated to the percpu allocator"
-msgstr ""
+msgstr "Atmiņa, kas piešķirta percpu allokatoram"
 
 msgid "Amount of memory the kernel identifies as corrupted"
-msgstr ""
+msgstr "Atmiņas daudzums, ko kodols identificē kā bojātu"
 
 msgid "Non-file backed huge pages mapped into userspace page tables"
 msgstr ""
+"Ne ar failu atbalstītas milzīgās lapas, kas kartētas lietotājtelpas lapu "
+"tabulās"
 
 msgid "Memory used by shmem and tmpfs allocated with huge pages"
-msgstr ""
+msgstr "Atmiņa, ko izmanto shmem un tmpfs, kas piešķirti ar milzīgajām lapām"
 
 msgid "Shared memory mapped into userspace with huge pages"
-msgstr ""
+msgstr "Koplietotā atmiņa, kas kartēta lietotājtelpā ar milzīgajām lapām"
 
 msgid "Memory used for fs data (page cache) allocated with huge pages"
 msgstr ""
+"Atmiņa, kas izmantota fs datiem (lapu kešatmiņai), piešķirta ar milzīgajām "
+"lapām"
 
 msgid "Page cache mapped into userspace with huge pages"
-msgstr ""
+msgstr "Lapu kešatmiņa, kas kartēta lietotājtelpā ar milzīgajām lapām"
 
 msgid "Memory reserved for the Contiguous Memory Allocator (CMA)"
-msgstr ""
+msgstr "Atmiņa, kas rezervēta Nepārtrauktās atmiņas allokatoram (CMA)"
 
 msgid "Free remaining memory in the CMA reserves"
-msgstr ""
+msgstr "Brīvā atlikusī atmiņa CMA rezervēs"
 
 msgid "Amount of unaccepted memory usable by the kernel"
-msgstr ""
+msgstr "Neapstiprinātās atmiņas daudzums, ko var izmantot kodols"
 
 msgid "Size of the pool of huge pages"
-msgstr ""
+msgstr "Lielo lappušu kopas lielums"
 
 msgid "Number of huge pages available"
-msgstr ""
+msgstr "Pieejamo lielo lappušu skaits"
 
 msgid "Number of huge pages reserved"
-msgstr ""
+msgstr "Rezervēto lielo lappušu skaits"
 
 msgid "Number of huge pages surplus"
-msgstr ""
+msgstr "Pārpalikuma lielo lappušu skaits"
 
 msgid "Huge page size, used in conjunction with hugepages parameter"
-msgstr ""
+msgstr "Lielās lappuses lielums, kas izmantojams kopā ar hugepages parametru"
 
 msgid "Total amount of memory consumed by huge pages of all sizes"
-msgstr ""
+msgstr "Kopējais atmiņas daudzums, ko patērē visu lielumu lielās lappuses"
 
 msgid "Breakdown of page table sizes of 4k size"
-msgstr ""
+msgstr "4k lieluma lappušu tabulu lielumu sadalījums"
 
 msgid "Breakdown of page table sizes of 2M size"
-msgstr ""
+msgstr "2M lieluma lappušu tabulu lielumu sadalījums"
 
 msgid "Breakdown of page table sizes of 1G size"
-msgstr ""
+msgstr "1G lieluma lappušu tabulu lielumu sadalījums"
 
 msgid "Update kernel module icon table"
-msgstr ""
+msgstr "Kodola moduļa ikonu tabulas atjaunināšana"
 
 msgid "[Parameters]\n"
 msgstr ""
 
 msgid "(Not available)"
-msgstr ""
+msgstr "(Nav pieejams)"
 
 msgid "Module Information"
-msgstr ""
+msgstr "Moduļa informācija"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Path"
 msgstr "Ceļš"
 
 msgid "Used Memory"
-msgstr ""
+msgstr "Izmantotā atmiņa"
 
 msgid "Version Magic"
-msgstr ""
+msgstr "Versijas maģija"
 
 msgid "In Linus' Tree"
-msgstr ""
+msgstr "Linusa kokā"
 
 msgid "Retpoline Enabled"
-msgstr ""
+msgstr "Retpoline iespējots"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Copyright"
 msgstr "Autortiesības"
 
 msgid "Author"
-msgstr ""
+msgstr "Autors"
 
 # Matched against installed GNOME translation catalogs.
 msgid "License"
 msgstr "Licence"
 
 msgid "Dependencies"
-msgstr ""
+msgstr "Atkarības"
 
 msgid "GNU C Library"
-msgstr ""
+msgstr "GNU C bibliotēka"
 
 msgid "musl C Library"
-msgstr ""
+msgstr "musl C bibliotēka"
 
 msgid "uClibc or uClibc-ng"
-msgstr ""
+msgstr "uClibc vai uClibc-ng"
 
 msgid "diet libc"
-msgstr ""
+msgstr "diet libc"
 
 msgid "GNOME Shell "
 msgstr ""
 
 msgid "Version: "
-msgstr ""
+msgstr "Versija: "
 
 msgid "MATE Desktop Environment "
-msgstr ""
+msgstr "MATE darbstacijas vide "
 
 #, c-format
 msgid "Unknown (Window Manager: %s)"
-msgstr ""
+msgstr "Nezināms (logu pārvaldnieks: %s)"
 
 #, c-format
 msgid "%s on %s"
-msgstr ""
+msgstr "%s uz %s"
 
 msgid "Terminal"
-msgstr ""
+msgstr "Termināls"
 
 msgid "User access allowed"
-msgstr ""
+msgstr "Lietotāja piekļuve atļauta"
 
 msgid "User access forbidden"
-msgstr ""
+msgstr "Lietotāja piekļuve aizliegta"
 
 msgid "Access allowed (running as superuser)"
-msgstr ""
+msgstr "Piekļuve atļauta (darbojas kā superlietotājs)"
 
 msgid "Access forbidden? (running as superuser)"
-msgstr ""
+msgstr "Piekļuve aizliegta? (darbojas kā superlietotājs)"
 
 msgid "Partially enabled (mmap base+stack+VDSO base)"
-msgstr ""
+msgstr "Daļēji iespējots (mmap base+stack+VDSO base)"
 
 msgid "Fully enabled (mmap base+stack+VDSO base+heap)"
-msgstr ""
+msgstr "Pilnībā iespējots (mmap base+stack+VDSO base+heap)"
 
 msgid "(None or not available)"
-msgstr ""
+msgstr "(Nav vai nav pieejams)"
 
 #, c-format
 msgid "%d bits (low)"
-msgstr ""
+msgstr "%d bitsi (zems)"
 
 #, c-format
 msgid "%d bits (medium)"
-msgstr ""
+msgstr "%d bitsi (vidējs)"
 
 #, c-format
 msgid "%d bits (healthy)"
-msgstr ""
+msgstr "%d bitsi (vesels)"
 
 msgid "Not installed"
-msgstr ""
+msgstr "Nav instalēts"
 
 msgid "Enabled"
-msgstr ""
+msgstr "Aktivēts"
 
 msgid "Not built with Landlock support"
-msgstr ""
+msgstr "Nav izveidots ar Landlock atbalstu"
 
 #, c-format
 msgid "Version %d"
-msgstr ""
+msgstr "Versija %d"
 
 msgid "User Information"
-msgstr ""
+msgstr "Lietotāja informācija"
 
 msgid "Default Shell"
-msgstr ""
+msgstr "Parastā shell"
 
 msgid "Graphics Processors"
-msgstr ""
+msgstr "Grafikas procesori"
 
 msgid "Monitors"
-msgstr ""
+msgstr "Monitori"
 
 msgid "PCI Devices"
-msgstr ""
+msgstr "PCI ierīces"
 
 msgid "USB Devices"
-msgstr ""
+msgstr "USB ierīces"
 
 msgid "Firmware"
-msgstr ""
+msgstr "Firmvara"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Battery"
 msgstr "Baterija"
 
 msgid "Sensors"
-msgstr ""
+msgstr "Sensori"
 
 msgid "System DMI"
-msgstr ""
+msgstr "Sistēmas DMI"
 
 msgid "Memory Devices"
-msgstr ""
+msgstr "Atmiņas ierīces"
 
 msgid "Device Tree"
-msgstr ""
+msgstr "Ierīču koks"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Resources"
 msgstr "Resursi"
 
 msgid "Released"
-msgstr ""
+msgstr "Izlaists"
 
 msgid "Release Date"
-msgstr ""
+msgstr "Izlaiduma datums"
 
 msgid "Distro and CPU Supported Profiles"
-msgstr ""
+msgstr "Atbalstītie profili ar distro un CPU"
 
 msgid "WSL2"
-msgstr ""
+msgstr "WSL2"
 
 msgid "Sensor"
-msgstr ""
+msgstr "Sensors"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Serial Number"
@@ -1739,302 +1775,313 @@ msgid "Devices"
 msgstr "Ierīces"
 
 msgid "Update CPU database"
-msgstr ""
+msgstr "Atjaunināt CPU datubāzi"
 
 msgid "Update PCI ID listing"
-msgstr ""
+msgstr "Atjaunināt PCI ID sarakstu"
 
 msgid "Update USB ID listing"
-msgstr ""
+msgstr "Atjaunināt USB ID sarakstu"
 
 msgid "Update EDID vendor codes"
-msgstr ""
+msgstr "Atjaunināt EDID ražotāju kodus"
 
 msgid "Update IEEE OUI vendor codes"
-msgstr ""
+msgstr "Atjaunināt IEEE OUI ražotāju kodus"
 
 msgid "Update SD card manufacturer information"
-msgstr ""
+msgstr "Atjaunināt SD kartes ražotāja informāciju"
 
 msgid "Update CPU flags database"
-msgstr ""
+msgstr "Atjaunināt CPU flagu datubāzi"
 
 msgid "Gathers information about hardware devices"
-msgstr ""
+msgstr "Vāc informāciju par aparatūras ierīcēm"
 
 msgid "A copy of <i><b>pci.ids</b></i> is not available on the system."
-msgstr ""
+msgstr "Kopija <i><b>pci.ids</b></i> nav pieejama sistēmā."
 
 msgid "A full <i><b>pci.ids</b></i> is not available on the system."
-msgstr ""
+msgstr "Pilns <i><b>pci.ids</b></i> nav pieejams sistēmā."
 
 msgid ""
 "Ensure hardinfo2 service is enabled+started: sudo systemctl enable hardinfo2 "
 "--now (systemd distro)"
 msgstr ""
+"Pārliecinieties, ka hardinfo2 pakalpojums ir iespējots+startēts: sudo "
+"systemctl enable hardinfo2 --now (systemd distro)"
 
 msgid ""
 "Add yourself to hardinfo2 group:\n"
 "sudo usermod -a -G hardinfo2 $USER\n"
 "Logout/Reboot for groups to be updated..."
 msgstr ""
+"Pievieno sevi hardinfo2 grupai:\n"
+"sudo usermod -a -G hardinfo2 $USER\n"
+"Izlogies/pārstartē, lai grupas tiktu atjauninātas..."
 
 msgid ""
 "Any NVMe storage devices present are not listed.\n"
 "<b><i>udisks2</i></b> is required for NVMe devices."
 msgstr ""
+"Visi esošie NVMe uzglabāšanas ierīces nav uzskaitītas.\n"
+"<b><i>udisks2</i></b> ir nepieciešams NVMe ierīcēm."
 
 msgid "Platform String"
-msgstr ""
+msgstr "Platformas virkne"
 
 msgid "Frequency"
-msgstr ""
+msgstr "Frekvence"
 
 msgid "BogoMips"
-msgstr ""
+msgstr "BogoMips"
 
 msgid "Byte Order"
-msgstr ""
+msgstr "Baitu secība"
 
 msgctxt "arm-flag"
 msgid "SWP instruction (atomic read-modify-write)"
-msgstr ""
+msgstr "SWP instrukcija (atomāra lasīšana-modificēšana-rakstīšana)"
 
 msgctxt "arm-flag"
 msgid "Half-word loads and stores"
-msgstr ""
+msgstr "Pusvārda ielādes un saglabāšanas"
 
 msgctxt "arm-flag"
 msgid "Thumb (16-bit instruction set)"
-msgstr ""
+msgstr "Thumb (16 bitu instrukciju kopums)"
 
 msgctxt "arm-flag"
 msgid "26-Bit Model (Processor status register folded into program counter)"
 msgstr ""
+"26 bitu modelis (procesora statusa reģistrs sakrustots ar programmas "
+"skaitītāju)"
 
 msgctxt "arm-flag"
 msgid "32x32->64-bit multiplication"
-msgstr ""
+msgstr "32x32->64 bitu reizināšana"
 
 msgctxt "arm-flag"
 msgid "Floating point accelerator"
-msgstr ""
+msgstr "Flotācijas komatas paātrinātājs"
 
 msgctxt "arm-flag"
 msgid "VFP (early SIMD vector floating point instructions)"
-msgstr ""
+msgstr "VFP (agri SIMD vektoru flotācijas komatas instrukcijas)"
 
 msgctxt "arm-flag"
 msgid "DSP extensions (the 'e' variant of the ARM9 CPUs, and all others above)"
 msgstr ""
+"DSP paplašinājumi (ARM9 CPU 'e' variants un visi pārējie iepriekš minētie)"
 
 msgctxt "arm-flag"
 msgid "Jazelle (Java bytecode accelerator)"
-msgstr ""
+msgstr "Jazelle (Java bajtkoda paātrinātājs)"
 
 msgctxt "arm-flag"
 msgid "SIMD instructions similar to Intel MMX"
-msgstr ""
+msgstr "SIMD instrukcijas, līdzīgas Intel MMX"
 
 msgctxt "arm-flag"
 msgid "MaverickCrunch coprocessor (if kernel support enabled)"
 msgstr ""
+"MaverickCrunch kopprocesors (ja ir iespējota kodola atbalsta funkcija)"
 
 msgctxt "arm-flag"
 msgid "ThumbEE"
-msgstr ""
+msgstr "ThumbEE"
 
 msgctxt "arm-flag"
 msgid "Advanced SIMD/NEON on AArch32"
-msgstr ""
+msgstr "Uzlabots SIMD/NEON AArch32"
 
 msgctxt "arm-flag"
 msgid "Kernel event stream using generic architected timer"
-msgstr ""
+msgstr "Kodola notikumu plūsma, izmantojot universālu arhitektūras taimeri"
 
 msgctxt "arm-flag"
 msgid "VFP version 3"
-msgstr ""
+msgstr "VFP versija 3"
 
 msgctxt "arm-flag"
 msgid "VFP version 3 with 16 D-registers"
-msgstr ""
+msgstr "VFP versija 3 ar 16 D-reģistriem"
 
 msgctxt "arm-flag"
 msgid "VFP version 4 with fast context switching"
-msgstr ""
+msgstr "VFP versija 4 ar ātru konteksta maiņu"
 
 msgctxt "arm-flag"
 msgid "VFP with 32 D-registers"
-msgstr ""
+msgstr "VFP ar 32 D-reģistriem"
 
 msgctxt "arm-flag"
 msgid "TLS register"
-msgstr ""
+msgstr "TLS reģistrs"
 
 msgctxt "arm-flag"
 msgid "SDIV and UDIV hardware division in ARM mode"
-msgstr ""
+msgstr "SDIV un UDIV aparatūras dalīšana ARM režīmā"
 
 msgctxt "arm-flag"
 msgid "SDIV and UDIV hardware division in Thumb mode"
-msgstr ""
+msgstr "SDIV un UDIV aparatūras dalīšana Thumb režīmā"
 
 msgctxt "arm-flag"
 msgid "40-bit Large Physical Address Extension"
-msgstr ""
+msgstr "40 bitu lielā fiziskā adreses paplašinājums"
 
 msgctxt "arm-flag"
 msgid "64x64->128-bit F2m multiplication (arch>=8)"
-msgstr ""
+msgstr "64x64->128-bit F2m reizināšana (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Crypto:AES (arch>=8)"
-msgstr ""
+msgstr "Kriptogrāfija:AES (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Crypto:SHA1 (arch>=8)"
-msgstr ""
+msgstr "Kriptogrāfija:SHA1 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Crypto:SHA2 (arch>=8)"
-msgstr ""
+msgstr "Kriptogrāfija:SHA2 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "CRC32 checksum instructions (arch>=8)"
-msgstr ""
+msgstr "CRC32 pārbaudes summas instrukcijas (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Floating-point on AArch64 (arch>=8)"
-msgstr ""
+msgstr "Flotējošā komata reģistrs AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Advanced SIMD/NEON on AArch64 (arch>=8)"
-msgstr ""
+msgstr "Uzlabots SIMD/NEON AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Atomic instructions on AArch64 (arch>=8)"
-msgstr ""
+msgstr "Atomārās instrukcijas AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Half precision floating point on AArch64 (arch>=8)"
-msgstr ""
+msgstr "Pusprecīzijas flotējošais komats AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Advanced SIMD with BFloat16 on AArch64 (arch>=8)"
-msgstr ""
+msgstr "Uzlabots SIMD ar BFloat16 AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "CPU features can be read on AArch64 (arch>=8)"
-msgstr ""
+msgstr "CPU funkcijas var nolasīt AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Advanced SIMD rounding Double MulAcc on AArch64 (arch>=8)"
-msgstr ""
+msgstr "Uzlabots SIMD noapaļošanas Double MulAcc AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "JacaScript conversion on AArch64 (arch>=8)"
-msgstr ""
+msgstr "JacaScript konversija AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Complex number SIMD on AArch64 (arch>=8)"
-msgstr ""
+msgstr "Komplekso skaitļu SIMD AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Weak release consistency on AArch64 (arch>=8)"
-msgstr ""
+msgstr "Vāja izlaiduma konsekvence AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Data cache clean to Point of Persistence on AArch64 (arch>=8)"
-msgstr ""
+msgstr "Datu keša tīrīšana līdz noturības punktam AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "SHA-3 instructions on AArch64 (arch>=8)"
-msgstr ""
+msgstr "SHA-3 instrukcijas AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "SM3 instructions on AArch64 (arch>=8)"
-msgstr ""
+msgstr "SM3 instrukcijas AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "SM4 instructions on AArch64 (arch>=8)"
-msgstr ""
+msgstr "SM4 instrukcijas AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "SIMD Dot Product on AArch64 (arch>=8)"
-msgstr ""
+msgstr "SIMD dot produktu aprēķins AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "SHA512 instructions on AArch64 (arch>=8)"
-msgstr ""
+msgstr "SHA512 instrukcijas AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Scalable Vector Extension on AArch64 (arch>=8)"
-msgstr ""
+msgstr "Mērogojama vektoru paplašinājuma pakotne AArch64 (arch>=8)"
 
 msgid "Cache information not available=\n"
-msgstr ""
+msgstr "Kēša informācija nav pieejama=\n"
 
 #, c-format
 msgid "Level %d (%s)=%d-way set-associative, %d sets, %dKB size\n"
-msgstr ""
+msgstr "Līmenis %d (%s)=%d ceļu kopu asociatīvs, %d kopas, %d KB lielums\n"
 
 msgid "Caches"
-msgstr ""
+msgstr "Kešatmiņas"
 
 #, c-format
 msgid "Level %d (%s)#%d=%dx %dKB (%dKB), %d-way set-associative, %d sets\n"
-msgstr ""
+msgstr "Līmenis %d (%s)#%d=%dx %dKB (%dKB), %d-ceļu kopu asociatīvs, %d kopas\n"
 
 msgid "ARM Processor"
-msgstr ""
+msgstr "ARM procesors"
 
 msgid "Empty List"
-msgstr ""
+msgstr "Tukšs saraksts"
 
 msgid "Clocks"
-msgstr ""
+msgstr "Horloģi"
 
 #, c-format
 msgid "%.2f-%.2f %s=%dx\n"
-msgstr ""
+msgstr "%.2f-%.2f %s=%dx\n"
 
 msgid "Linux Name"
-msgstr ""
+msgstr "Linux nosaukums"
 
 msgid "Decoded Name"
-msgstr ""
+msgstr "Dekodētais nosaukums"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Mode"
 msgstr "Režīms"
 
 msgid "ARM"
-msgstr ""
+msgstr "ARM"
 
 msgid "Implementer"
-msgstr ""
+msgstr "Implementētājs"
 
 msgid "Part"
-msgstr ""
+msgstr "Daļa"
 
 msgid "Architecture"
-msgstr ""
+msgstr "Arhitektūra"
 
 msgid "Variant"
-msgstr ""
+msgstr "Variants"
 
 msgid "Capabilities"
-msgstr ""
+msgstr "Spējas"
 
 msgid "SOC/Package"
-msgstr ""
+msgstr "SOC/izpakojums"
 
 msgid "Logical CPU Config"
-msgstr ""
+msgstr "Loģiskā CPU konfigurācija"
 
 msgid "Socket:Core"
-msgstr ""
+msgstr "Sokets: kodols"
 
 #, c-format
 msgid ""
@@ -2065,6 +2112,10 @@ msgid ""
 "Online=%s\n"
 "AC Power Type=%s\n"
 msgstr ""
+"\n"
+"[MA barošanas avots: %s]\n"
+"Tīklā=%s\n"
+"MA barošanas veids=%s\n"
 
 #, c-format
 msgid ""
@@ -2111,216 +2162,224 @@ msgid ""
 "[No batteries]\n"
 "No batteries found on this system=\n"
 msgstr ""
+"[Baterijas nav]\n"
+"Šajā sistēmā netika atrastas baterijas=\n"
 
 msgid "Compatible"
-msgstr ""
+msgstr "Saderīgs"
 
 msgid "Memory Map"
-msgstr ""
+msgstr "Atmiņas karte"
 
 msgid "IRQ Map"
-msgstr ""
+msgstr "IRQ karte"
 
 msgid "Alias Map"
-msgstr ""
+msgstr "Aliasa karte"
 
 msgid "Symbol Map"
-msgstr ""
+msgstr "Simbolu karte"
 
 msgid "Product"
-msgstr ""
+msgstr "Produkts"
 
 msgid "Family"
-msgstr ""
+msgstr "Firma"
 
 msgid "SKU"
-msgstr ""
+msgstr "SKU"
 
 msgid "BIOS"
-msgstr ""
+msgstr "BIOS"
 
 msgid "Asset Tag"
-msgstr ""
+msgstr "Aktīva tag"
 
 msgid "DMI Unavailable"
-msgstr ""
+msgstr "DMI nav pieejams"
 
 msgid "DMI is not available. Perhaps this platform does not provide DMI."
-msgstr ""
+msgstr "DMI nav pieejams. Iespējams, šī platforma nepiedāvā DMI."
 
 msgid "Memory Device List"
-msgstr ""
+msgstr "Atmiņas ierīču saraksts"
 
 msgid "Memory Array"
-msgstr ""
+msgstr "Atmiņas masīvs"
 
 msgid "DMI Handle"
-msgstr ""
+msgstr "DMI rokturis"
 
 msgid "Locator"
-msgstr ""
+msgstr "Lokators"
 
 msgid "Use"
-msgstr ""
+msgstr "Izmantošana"
 
 msgid "Error Correction Type"
-msgstr ""
+msgstr "Kļūdu koriģēšanas tips"
 
 msgid "Size (Present / Max)"
-msgstr ""
+msgstr "Izmērs (pašreizējais / maksimālais)"
 
 msgid "Devices (Populated / Sockets)"
-msgstr ""
+msgstr "Ierīces (aizpildītas / ligzdas)"
 
 msgid "Types Present"
-msgstr ""
+msgstr "Pieejamie tipi"
 
 msgid "ROM Size"
-msgstr ""
+msgstr "ROM izmērs"
 
 msgid "Memory Socket"
-msgstr ""
+msgstr "Atmiņas ligzda"
 
 msgid "DMI Handles (Array, Socket)"
-msgstr ""
+msgstr "DMI rokturi (masīvs, ligzda)"
 
 msgid "Bank Locator"
-msgstr ""
+msgstr "Bankas lokators"
 
 msgid "Form Factor"
-msgstr ""
+msgstr "Formfaktors"
 
 msgid "Part Number"
-msgstr ""
+msgstr "Daļas numurs"
 
 msgid "Rated Speed"
-msgstr ""
+msgstr "Nominālā ātrums"
 
 msgid "Configured Speed"
-msgstr ""
+msgstr "Konfigurētais ātrums"
 
 msgid "Data Width/Total Width"
-msgstr ""
+msgstr "Datu platums/Kopējais platums"
 
 msgid "Rank"
-msgstr ""
+msgstr "Ranga numurs"
 
 msgid "Minimum Voltage"
-msgstr ""
+msgstr "Mīnimālais spriegums"
 
 msgid "Maximum Voltage"
-msgstr ""
+msgstr "Maksimālais spriegums"
 
 msgid "Configured Voltage"
-msgstr ""
+msgstr "Konfigurētais spriegums"
 
 msgid "(Empty)"
-msgstr ""
+msgstr "(Tukšs)"
 
 msgid "Serial Presence Detect (SPD) Summary"
-msgstr ""
+msgstr "Serial Presence Detect (SPD) kopsavilkums"
 
 msgid "(Not available - See hint box below)"
-msgstr ""
+msgstr "(Nav pieejams – skatiet norādes lodziņu zemāk)"
 
 msgid "No DMI available"
-msgstr ""
+msgstr "DMI nav pieejams"
 
 msgid "<b><i>dmidecode</i></b> package installed"
-msgstr ""
+msgstr "<b><i>dmidecode</i></b> pakotne instalēta"
 
 msgid ""
 "Add yourself to hardinfo2 group: sudo usermod -a -G hardinfo2 $USER\n"
 "Logout/Reboot for groups to be updated..."
 msgstr ""
+"Pievieno sevi hardinfo2 grupai: sudo usermod -a -G hardinfo2 $USER\n"
+"Izlogoties/pārstartēt, lai grupas tiktu atjauninātas..."
 
 msgid "Memory Information requires more Setup:"
-msgstr ""
+msgstr "Atmiņas informācijai ir nepieciešams vairāk iestatīšanas:"
 
 msgid ""
 "\"More often than not, information contained in the DMI tables is inaccurate,\n"
 "incomplete or simply wrong.\" -<i><b>dmidecode</b></i> manual page"
 msgstr ""
+"\"Biežāk nekā nē informācija, kas ietverta DMI tabulās, ir neprecīza,\n"
+"nepilnīga vai vienkārši nepareiza.\" -<i><b>dmidecode</b></i> rokasgrāmatas lappuse"
 
 msgctxt "cache-type"
 msgid "Data"
-msgstr ""
+msgstr "Dati"
 
 msgctxt "cache-type"
 msgid "Instruction"
-msgstr ""
+msgstr "Instrukcija"
 
 msgctxt "cache-type"
 msgid "Unified"
-msgstr ""
+msgstr "Vienotais"
 
 msgid "Device cannot be removed easily"
-msgstr ""
+msgstr "Ierīci nevar viegli noņemt"
 
 msgid "Device is updatable in this or any other mode"
-msgstr ""
+msgstr "Ierīci var atjaunināt šajā vai jebkurā citā režīmā"
 
 msgid "Update can only be done from offline mode"
-msgstr ""
+msgstr "Atjaunināšanu var veikt tikai no ārpus tīkla režīma"
 
 msgid "Requires AC power"
-msgstr ""
+msgstr "Prasa maiņstrāvas barošanu"
 
 msgid "Is locked and can be unlocked"
-msgstr ""
+msgstr "Ir aizslēgts un to var atbloķēt"
 
 msgid "Is found in current metadata"
-msgstr ""
+msgstr "Atrodas pašreizējā metadatos"
 
 msgid "Requires a bootloader mode to be manually enabled by the user"
-msgstr ""
+msgstr "Prasa, lai lietotājs manuāli iespējotu bootloadera režīmu"
 
 msgid "Has been registered with other plugins"
-msgstr ""
+msgstr "Ir reģistrēts ar citiem paplašinājumiem"
 
 msgid "Requires a reboot to apply firmware or to reload hardware"
-msgstr ""
+msgstr "Prasa pārstartēšanu, lai piemērotu firmwaru vai pārlādētu aparatūru"
 
 msgid "Requires system shutdown to apply firmware"
-msgstr ""
+msgstr "Lai piemērotu firmwaru, ir nepieciešams sistēmas izslēgšana"
 
 msgid "Has been reported to a metadata server"
-msgstr ""
+msgstr "Tas ir ziņots metadatu serverim"
 
 msgid "User has been notified"
-msgstr ""
+msgstr "Lietotājs ir informēts"
 
 msgid "Always use the runtime version rather than the bootloader"
-msgstr ""
+msgstr "Vienmēr izmantojiet darbības laika versiju, nevis bootloaderi"
 
 msgid "Install composite firmware on the parent before the child"
-msgstr ""
+msgstr "Instalējiet kompozīto firmwaru uz vecākā, pirms bērna"
 
 msgid "Is currently in bootloader mode"
-msgstr ""
+msgstr "Pašlaik atrodas bootloadera režīmā"
 
 msgid "The hardware is waiting to be replugged"
-msgstr ""
+msgstr "Aparatūra gaida atkārtotu pievienošanu"
 
 msgid "Ignore validation safety checks when flashing this device"
-msgstr ""
+msgstr "Flashējot šo ierīci, ignorējiet validācijas drošības pārbaudes"
 
 msgid "Requires the update to be retried with a new plugin"
-msgstr ""
+msgstr "Atjauninājumam ir jāpārkārto mēģinājums ar jaunu pluginu"
 
 msgid "Do not add instance IDs from the device baseclass"
-msgstr ""
+msgstr "Neievietojiet instance ID no ierīces baseclass"
 
 msgid "Device update needs to be separately activated"
-msgstr ""
+msgstr "Ierīces atjauninājumam ir jāaktivizē atsevišķi"
 
 msgid ""
 "Ensure the version is a valid semantic version, e.g. numbers separated with "
 "dots"
 msgstr ""
+"Pārliecinieties, ka versija ir derīga semantiskā versija, piem., cipari, kas"
+" atdalīti ar punktiem"
 
 msgid "Extra metadata can be exposed about this device"
-msgstr ""
+msgstr "Par šo ierīci var atklāt papildu metadatus"
 
 msgid "DeviceId"
 msgstr ""
@@ -2352,7 +2411,7 @@ msgid "Created"
 msgstr "Izveidots"
 
 msgid "Checksum"
-msgstr ""
+msgstr "Kontrolsumma"
 
 msgid "Protocol"
 msgstr ""
@@ -2361,7 +2420,7 @@ msgid "Firmware List"
 msgstr ""
 
 msgid "Requires the <i><b>fwupd</b></i> daemon."
-msgstr ""
+msgstr "Prasīts <i><b>fwupd</b></i> demons."
 
 msgid "SVendor"
 msgstr ""
@@ -2370,150 +2429,150 @@ msgid "SDevice"
 msgstr ""
 
 msgid "PCI Express"
-msgstr ""
+msgstr "PCI Express"
 
 msgid "Maximum Link Width"
-msgstr ""
+msgstr "Maksimālais saites platums"
 
 msgid "Maximum Link Speed"
-msgstr ""
+msgstr "Maksimālā saites ātrums"
 
 msgid "GT/s"
-msgstr ""
+msgstr "GT/s"
 
 msgid "NVIDIA"
-msgstr ""
+msgstr "NVIDIA"
 
 msgid "BIOS Version"
-msgstr ""
+msgstr "BIOS Versija"
 
 msgid "UUID"
-msgstr ""
+msgstr "UUID"
 
 msgid "VRAM"
-msgstr ""
+msgstr "VRAM"
 
 msgid "Device Information"
-msgstr ""
+msgstr "Ierīces informācija"
 
 msgid "Location"
-msgstr ""
+msgstr "Atrašanās vieta"
 
 msgid "DRM Device"
-msgstr ""
+msgstr "DRM ierīce"
 
 msgid "Class"
-msgstr ""
+msgstr "Klase"
 
 msgid "In Use"
-msgstr ""
+msgstr "Izmantošanā"
 
 msgid "Unknown integrated GPU"
-msgstr ""
+msgstr "Nezināma integrētā GPU"
 
 msgid "clock-frequency property"
-msgstr ""
+msgstr "taktsfrekvences īpašība"
 
 msgid "Operating Points (OPPv1)"
-msgstr ""
+msgstr "Darbības punkti (OPPv1)"
 
 msgid "Operating Points (OPPv2)"
-msgstr ""
+msgstr "Darbības punkti (OPPv2)"
 
 msgid "Device Tree Node"
-msgstr ""
+msgstr "Ierīču koka mezgs"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Status"
 msgstr "Statuss"
 
 msgid "GPUs"
-msgstr ""
+msgstr "GPU"
 
 msgid "No GPU devices found"
-msgstr ""
+msgstr "Nav atrasti GPU ierīces"
 
 msgid "IA64 Processor"
-msgstr ""
+msgstr "IA64 procesors"
 
 msgid "Architecture Revision"
-msgstr ""
+msgstr "Arhitektūras versija"
 
 msgid "CPU regs"
-msgstr ""
+msgstr "CPU reģistri"
 
 msgid "Features"
-msgstr ""
+msgstr "Funkcijas"
 
 msgid "Bus"
 msgstr ""
 
 msgid "Connected to"
-msgstr ""
+msgstr "Savienots ar"
 
 msgid "InfraRed port"
-msgstr ""
+msgstr "Infrasarkanais ports"
 
 msgid "System Type"
-msgstr ""
+msgstr "Sistēmas tips"
 
 msgid "BogoMIPS"
-msgstr ""
+msgstr "BogoMIPS"
 
 msgid "MMU"
-msgstr ""
+msgstr "MMU"
 
 msgid "FPU"
-msgstr ""
+msgstr "FPU"
 
 msgid "Calibration"
-msgstr ""
+msgstr "Kalibrēšana"
 
 msgid "(Unspecified)"
-msgstr ""
+msgstr "(Nav norādīts)"
 
 #, c-format
 msgid "Week %d of %d"
-msgstr ""
+msgstr "Nedēļa %d no %d"
 
 msgid "Ok"
-msgstr ""
+msgstr "Labi"
 
 msgid "Fail"
-msgstr ""
+msgstr "Neveiksme"
 
 msgid "(Empty List)"
-msgstr ""
+msgstr "(Tukšs saraksts)"
 
 msgid "Signal Type"
-msgstr ""
+msgstr "Signāla tips"
 
 msgid "Digital"
-msgstr ""
+msgstr "Digitāls"
 
 msgid "Analog"
-msgstr ""
+msgstr "Analogais"
 
 msgid "Interface"
-msgstr ""
+msgstr "Saskarne"
 
 msgid "Bits per Color Channel"
-msgstr ""
+msgstr "Biti uz krāsu kanālu"
 
 msgid "Speaker Allocation"
-msgstr ""
+msgstr "Dinamiku piešķiršana"
 
 msgid "Output (Max)"
-msgstr ""
+msgstr "Izeja (maks.)"
 
 msgid "EDID Device"
-msgstr ""
+msgstr "EDID ierīce"
 
 msgid "Serial"
-msgstr ""
+msgstr "Sekvenčais numurs"
 
 msgid "Manufacture Date"
-msgstr ""
+msgstr "Ražošanas datums"
 
 msgid "EDID Meta"
 msgstr ""
@@ -2523,40 +2582,40 @@ msgid "bytes"
 msgstr "baiti"
 
 msgid "Extension Blocks"
-msgstr ""
+msgstr "Paplašinājuma bloki"
 
 msgid "Extended to"
-msgstr ""
+msgstr "Paplašināts līdz"
 
 msgid "EDID Descriptors"
-msgstr ""
+msgstr "EDID deskriptori"
 
 msgid "Detailed Timing Descriptors (DTD)"
-msgstr ""
+msgstr "Detalizētie laika deskriptori (DTD)"
 
 msgid "Established Timings Bitmap (ETB)"
-msgstr ""
+msgstr "Noteikto laiku bitkarts (ETB)"
 
 msgid "Standard Timings (STD)"
-msgstr ""
+msgstr "Standarta laiki (STD)"
 
 msgid "E-EDID Extension Blocks"
-msgstr ""
+msgstr "E-EDID paplašinājuma bloki"
 
 msgid "EIA/CEA-861 Data Blocks"
-msgstr ""
+msgstr "EIA/CEA-861 datu bloki"
 
 msgid "EIA/CEA-861 Short Audio Descriptors"
-msgstr ""
+msgstr "EIA/CEA-861 īsie audio deskriptori"
 
 msgid "EIA/CEA-861 Short Video Descriptors"
-msgstr ""
+msgstr "EIA/CEA-861 īsu video aprakstītāji"
 
 msgid "DisplayID Timings"
-msgstr ""
+msgstr "DisplayID laika iestatījumi"
 
 msgid "DisplayID Strings"
-msgstr ""
+msgstr "DisplayID virknes"
 
 msgid "Hex Dump"
 msgstr ""
@@ -2566,13 +2625,13 @@ msgid "Data"
 msgstr "Dati"
 
 msgid "Connection"
-msgstr ""
+msgstr "Savienojums"
 
 msgid "DRM"
-msgstr ""
+msgstr "DRM"
 
 msgid "PA-RISC Processor"
-msgstr ""
+msgstr "PA-RISC procesors"
 
 msgid "HVersion"
 msgstr ""
@@ -2581,61 +2640,63 @@ msgid "SVersion"
 msgstr ""
 
 msgid "Link Width"
-msgstr ""
+msgstr "Saites platums"
 
 msgid "Link Speed"
-msgstr ""
+msgstr "Saites ātrums"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Domain"
 msgstr "Domēns"
 
 msgid "Function"
-msgstr ""
+msgstr "Funkcija"
 
 msgid "No PCI devices found"
-msgstr ""
+msgstr "PCI ierīces netika atrastas"
 
 msgid "POWER Processor"
-msgstr ""
+msgstr "POWER procesors"
 
 msgid "⚬ Can do black and white printing=\n"
-msgstr ""
+msgstr "⚬ Var veikt melnbaltu drukāšanu=\n"
 
 msgid "⚬ Can do color printing=\n"
-msgstr ""
+msgstr "⚬ Var veikt krāsainu drukāšanu=\n"
 
 msgid "⚬ Can do duplexing=\n"
-msgstr ""
+msgstr "⚬ Var veikt duplikāciju=\n"
 
 msgid "⚬ Can do staple output=\n"
-msgstr ""
+msgstr "⚬ Var veikt pamata izvadi=\n"
 
 msgid "⚬ Can do copies=\n"
-msgstr ""
+msgstr "⚬ Var veikt kopijas=\n"
 
 msgid "⚬ Can collate copies=\n"
-msgstr ""
+msgstr "⚬ Var sakārtot kopijas=\n"
 
 msgid "⚬ Printer is rejecting jobs=\n"
-msgstr ""
+msgstr "⚬ Printers noraida uzdevumus=\n"
 
 msgid "⚬ Printer was automatically discovered and added=\n"
-msgstr ""
+msgstr "⚬ Printers tika automātiski atklāts un pievienots=\n"
 
 msgid "Idle"
-msgstr ""
+msgstr "Gaidīšanas režīms"
 
 msgid "Printing a Job"
-msgstr ""
+msgstr "Darba drukāšana"
 
 msgid "Stopped"
-msgstr ""
+msgstr "Apturēts"
 
 msgid ""
 "[Printers]\n"
 "No suitable CUPS library found="
 msgstr ""
+"[Drukātāji]\n"
+"Nav atrasta piemērota CUPS bibliotēka="
 
 msgid "[Printers (CUPS)]\n"
 msgstr ""
@@ -2644,225 +2705,227 @@ msgid ""
 "[Printers]\n"
 "No printers found=\n"
 msgstr ""
+"[Drukātāji]\n"
+"Drukātāji nav atrasti=\n"
 
 msgid "uarch"
 msgstr ""
 
 msgctxt "rv-ext"
 msgid "RISC-V 32-bit"
-msgstr ""
+msgstr "RISC-V 32 biti"
 
 msgctxt "rv-ext"
 msgid "RISC-V 64-bit"
-msgstr ""
+msgstr "RISC-V 64 biti"
 
 msgctxt "rv-ext"
 msgid "RISC-V 128-bit"
-msgstr ""
+msgstr "RISC-V 128 biti"
 
 msgctxt "rv-ext"
 msgid "Base embedded integer instructions (15 registers)"
-msgstr ""
+msgstr "Pamata iekļautās veselo skaitļu instrukcijas (15 reģistri)"
 
 msgctxt "rv-ext"
 msgid "Base integer instructions (31 registers)"
-msgstr ""
+msgstr "Pamata veselo skaitļu instrukcijas (31 reģistrs)"
 
 msgctxt "rv-ext"
 msgid "Hardware integer multiply and divide"
-msgstr ""
+msgstr "Aparatūras veselo skaitļu reizināšana un dalīšana"
 
 msgctxt "rv-ext"
 msgid "Atomic memory operations"
-msgstr ""
+msgstr "Atomāras atmiņas operācijas"
 
 msgctxt "rv-ext"
 msgid "Compressed 16-bit instructions"
-msgstr ""
+msgstr "Saspiedtas 16 bitu instrukcijas"
 
 msgctxt "rv-ext"
 msgid "Floating-point instructions, single-precision"
-msgstr ""
+msgstr "Flotācijas komatu instrukcijas, vienvirziena precizitāte"
 
 msgctxt "rv-ext"
 msgid "Floating-point instructions, double-precision"
-msgstr ""
+msgstr "Flotācijas komatu instrukcijas, divvirziena precizitāte"
 
 msgctxt "rv-ext"
 msgid "Floating-point instructions, quad-precision"
-msgstr ""
+msgstr "Flotācijas komatu instrukcijas, četrvirziena precizitāte"
 
 msgctxt "rv-ext"
 msgid "Bit manipulation instructions"
-msgstr ""
+msgstr "Bitu manipulācijas instrukcijas"
 
 msgctxt "rv-ext"
 msgid "Vector operations"
-msgstr ""
+msgstr "Vektora operācijas"
 
 msgctxt "rv-ext"
 msgid "Scalar Cryptography"
-msgstr ""
+msgstr "Skalārā kriptogrāfija"
 
 msgctxt "rv-ext"
 msgid "Base Counters and Timers"
-msgstr ""
+msgstr "Bāzes skaitītāji un taimeri"
 
 msgctxt "rv-ext"
 msgid "Control and Status Register"
-msgstr ""
+msgstr "Vadības un statusa reģistrs"
 
 msgctxt "rv-ext"
 msgid "Instruction-Fetch Fence"
-msgstr ""
+msgstr "Instrukciju iegūšanas barjera"
 
 msgctxt "rv-ext"
 msgid "Hardware performance counters"
-msgstr ""
+msgstr "Aparatūras veiktspējas skaitītāji"
 
 msgctxt "rv-ext"
 msgid "Accell Index addresses"
-msgstr ""
+msgstr "Accell indeksa adreses"
 
 msgctxt "rv-ext"
 msgid "Basic bit-manipulation"
-msgstr ""
+msgstr "Pamata bitu manipulācija"
 
 msgctxt "rv-ext"
 msgid "Supervisor-level Instructions"
-msgstr ""
+msgstr "Supervizora līmeņa instrukcijas"
 
 msgctxt "rv-ext"
 msgid "User Mode"
-msgstr ""
+msgstr "Lietotāja režīms"
 
 msgctxt "rv-ext"
 msgid "Transactional memory"
-msgstr ""
+msgstr "Transakcionālā atmiņa"
 
 msgctxt "rv-ext"
 msgid "Packed SIMD instructions"
-msgstr ""
+msgstr "Iepakotās SIMD instrukcijas"
 
 msgctxt "rv-ext"
 msgid "Decimal floating-point instructions"
-msgstr ""
+msgstr "Dekimālās virpuļpunktu instrukcijas"
 
 msgctxt "rv-ext"
 msgid "Dynamically translated languages"
-msgstr ""
+msgstr "Dinamiski tulkotās valodas"
 
 msgctxt "rv-ext"
 msgid "User-level interrupts"
-msgstr ""
+msgstr "Lietotāja līmeņa pārtraukumi"
 
 msgid "S390 Processor"
-msgstr ""
+msgstr "S390 procesors"
 
 msgid "ID String"
-msgstr ""
+msgstr "ID virkne"
 
 msgid "SuperH Processor"
-msgstr ""
+msgstr "SuperH procesors"
 
 msgid "Bus Frequency"
-msgstr ""
+msgstr "Busa frekvence"
 
 msgid "Module Frequency"
-msgstr ""
+msgstr "Moduļa frekvence"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Unspecified"
 msgstr "Nav norādīts"
 
 msgid "Invalid"
-msgstr ""
+msgstr "Nevalids"
 
 msgid "Row address bits"
-msgstr ""
+msgstr "Rindas adreses biti"
 
 msgid "Column address bits"
-msgstr ""
+msgstr "Kolonnas adreses biti"
 
 msgid "Number of rows"
-msgstr ""
+msgstr "Rindu skaits"
 
 msgid "Data width"
-msgstr ""
+msgstr "Datu platums"
 
 msgid "Interface signal levels"
-msgstr ""
+msgstr "Saskarnes signālu līmeņi"
 
 msgid "Configuration type"
-msgstr ""
+msgstr "Konfigurācijas tips"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Refresh"
 msgstr "Atsvaidzināt"
 
 msgid "Timings"
-msgstr ""
+msgstr "Laika intervāli"
 
 msgid "Voltage"
-msgstr ""
+msgstr "Spriegums"
 
 msgid "JEDEC Timings"
-msgstr ""
+msgstr "JEDEC laika intervāli"
 
 msgid "Ranks"
-msgstr ""
+msgstr "Rangu"
 
 msgid "IO Pins per Chip"
-msgstr ""
+msgstr "IO kontakti uz čipa"
 
 msgid "Die count"
-msgstr ""
+msgstr "Čipu skaits"
 
 msgid "Thermal Sensor"
-msgstr ""
+msgstr "Termiskais sensors"
 
 msgid "Present"
-msgstr ""
+msgstr "Pieejams"
 
 msgid "Not present"
-msgstr ""
+msgstr "Nav pieejams"
 
 msgid "Supported Voltages"
-msgstr ""
+msgstr "Atbalstītie spriegumi"
 
 msgid "Supported CAS Latencies"
-msgstr ""
+msgstr "Atbalstītās CAS aizkavas"
 
 msgid "XMP Profile"
-msgstr ""
+msgstr "XMP profils"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Speed"
 msgstr "Ātrums"
 
 msgid "XMP Timings"
-msgstr ""
+msgstr "XMP laiki"
 
 msgid "XMP"
-msgstr ""
+msgstr "XMP"
 
 msgid "Serial Presence Detect (SPD)"
-msgstr ""
+msgstr "Seriālā klātbūtnes noteikšana (SPD)"
 
 msgid "SPD Revision"
-msgstr ""
+msgstr "SPD versija"
 
 msgid "Module Vendor"
-msgstr ""
+msgstr "Moduļa ražotājs"
 
 msgid "DRAM Vendor"
-msgstr ""
+msgstr "DRAM ražotājs"
 
 msgid "Manufacturing Date (Year / Week)"
-msgstr ""
+msgstr "Ražošanas datums (gads / nedēļa)"
 
 msgid "NVMe Controller"
-msgstr ""
+msgstr "NVMe kontrolieris"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Read Error Rate"
@@ -2873,7 +2936,7 @@ msgid "Throughput Performance"
 msgstr "Caurlaidspēja"
 
 msgid "Spin-Up Time"
-msgstr ""
+msgstr "Uzsākšanas laiks"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Start/Stop Count"
@@ -2900,7 +2963,7 @@ msgid "Power-On Hours"
 msgstr "Darbojas stundas"
 
 msgid "Spin Retry Count"
-msgstr ""
+msgstr "Griešanas atkārtojumu skaits"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Calibration Retry Count"
@@ -2915,17 +2978,17 @@ msgid "Soft Read Error Rate"
 msgstr "Programmatisko lasīšanas kļūdu biežums"
 
 msgid "Runtime Bad Block"
-msgstr ""
+msgstr "Darbības laika bojāts bloks"
 
 msgid "End-to-End error"
-msgstr ""
+msgstr "No sākuma līdz beigām kļūda"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Reported Uncorrectable Errors"
 msgstr "Ziņotās nelabojamās kļūdas"
 
 msgid "Command Timeout"
-msgstr ""
+msgstr "Komandas laika izbeigšanās"
 
 # Matched against installed GNOME translation catalogs.
 msgid "High Fly Writes"
@@ -2944,7 +3007,7 @@ msgid "Power-off Retract Count"
 msgstr "Izslēgšanās atraušanu skaits"
 
 msgid "Load Cycle Count"
-msgstr ""
+msgstr "Lādes ciklu skaits"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Temperature"
@@ -2955,7 +3018,7 @@ msgid "Hardware ECC Recovered"
 msgstr "Aparatūras ECC atgūtie"
 
 msgid "Reallocation Event Count"
-msgstr ""
+msgstr "Pārdalejas notikumu skaits"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Current Pending Sector Count"
@@ -2966,10 +3029,10 @@ msgid "Uncorrectable Sector Count"
 msgstr "Nelabojamo sektoru skaits"
 
 msgid "UltraDMA CRC Error Count"
-msgstr ""
+msgstr "UltraDMA CRC kļūdu skaits"
 
 msgid "Multi-Zone Error Rate"
-msgstr ""
+msgstr "Daudzzonas kļūdu līmenis"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Run Out Cancel"
@@ -2996,7 +3059,7 @@ msgid "Disk Shift"
 msgstr "Diska nobīde"
 
 msgid "G-Sense Error Rate"
-msgstr ""
+msgstr "G-Sense kļūdu līmenis"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Loaded Hours"
@@ -3015,14 +3078,14 @@ msgid "Load/Unload Cycle Count"
 msgstr "Uzlikšanas/noņemšanas ciklu skaits"
 
 msgid "Load-in time"
-msgstr ""
+msgstr "Ielādes laiks"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Torque Amplification Count"
 msgstr "Momenta pastiprināšanas skaits"
 
 msgid "Power-Off Retract Count"
-msgstr ""
+msgstr "Izslēgšanas laikā ievilkšanas skaits"
 
 # Matched against installed GNOME translation catalogs.
 msgid "GMR Head Amplitude"
@@ -3053,63 +3116,67 @@ msgid "Total LBAs Read"
 msgstr "Kopā nolasītie LBA"
 
 msgid "Wear leveling Count"
-msgstr ""
+msgstr "Nolietojuma izlīdzināšanas skaits"
 
 msgid "Total Used Reserved Block Count"
-msgstr ""
+msgstr "Kopējais izmantoto rezervēto bloku skaits"
 
 msgid "Total Program Fail Count"
-msgstr ""
+msgstr "Kopējais programmas kļūdu skaits"
 
 msgid "Total Erase Fail Count"
-msgstr ""
+msgstr "Kopējais dzēšanas kļūdu skaits"
 
 msgid "Available Reserved Space"
-msgstr ""
+msgstr "Pieejamā rezervētā vieta"
 
 msgid "Program Fail Count"
-msgstr ""
+msgstr "Programmas kļūdu skaits"
 
 msgid "Erase Fail Count"
-msgstr ""
+msgstr "Dzēšanas kļūdu skaits"
 
 msgid "TA Counter Increased"
-msgstr ""
+msgstr "TA skaitītājs palielināts"
 
 msgid "Total Unused Reserved Block Count"
-msgstr ""
+msgstr "Kopējais neizmantoto rezervēto bloku skaits"
 
 msgid ""
 "\n"
 "[UDisks2]\n"
 msgstr ""
+"\n"
+"[UDisks2]\n"
 
 msgid "Removable"
-msgstr ""
+msgstr "Noņemams"
 
 msgid "Fixed"
-msgstr ""
+msgstr "Fiksēts"
 
 msgid "Ejectable"
-msgstr ""
+msgstr "Izvelkams"
 
 msgid "Self-monitoring (S.M.A.R.T.)"
-msgstr ""
+msgstr "Pašuzraudzība (S.M.A.R.T.)"
 
 msgid "Power Management"
-msgstr ""
+msgstr "Barošanas pārvaldība"
 
 msgid "Advanced Power Management"
-msgstr ""
+msgstr "Uzlabota barošanas pārvaldība"
 
 msgid "Automatic Acoustic Management"
-msgstr ""
+msgstr "Automātiska akustiskā pārvaldība"
 
 #, c-format
 msgid ""
 "[Drive Information]\n"
 "Model=%s\n"
 msgstr ""
+"[Dzesēšanas šķidruma informācija]\n"
+"Modeļš=%s\n"
 
 #, c-format
 msgid ""
@@ -3119,54 +3186,61 @@ msgid ""
 "Size=%s\n"
 "Features=%s\n"
 msgstr ""
+"Revīzija=%s\n"
+"Bloka ierīce=%s\n"
+"Sērijveida=%s\n"
+"Izmērs=%s\n"
+"Funkcijas=%s\n"
 
 #, c-format
 msgid "Rotation Rate=%d RPM\n"
-msgstr ""
+msgstr "Griešanās ātrums=%d apgr./min\n"
 
 #, c-format
 msgid ""
 "Media=%s\n"
 "Media compatibility=%s\n"
 msgstr ""
+"Medija=%s\n"
+"Medija saderība=%s\n"
 
 #, c-format
 msgid "I/F Speed=%s, %s (%llu MHz)\n"
-msgstr ""
+msgstr "I/F ātrums=%s, %s (%llu MHz)\n"
 
 #, c-format
 msgid "Connection bus=%s\n"
-msgstr ""
+msgstr "Savienojuma autobuss=%s\n"
 
 msgid "WWN"
-msgstr ""
+msgstr "WWN"
 
 msgid "EUI "
-msgstr ""
+msgstr "EUI "
 
 msgid "WWN / EUI"
-msgstr ""
+msgstr "WWN / EUI"
 
 #, c-format
 msgid "$^$%s=[%s] %s\n"
-msgstr ""
+msgstr "$^$%s=[%s] %s\n"
 
 msgid "IEEE OUI"
-msgstr ""
+msgstr "IEEE OUI"
 
 msgid "Lifetime exceeded"
-msgstr ""
+msgstr "Kalpošanas laiks pārsniegts"
 
 msgid "Normal"
-msgstr ""
+msgstr "Normāli"
 
 #, c-format
 msgid "Warning >80%% used"
-msgstr ""
+msgstr "Brīdinājums >80%% izmantots"
 
 #, c-format
 msgid "Failing >90%% used"
-msgstr ""
+msgstr "Kļūda >90%% izmantots"
 
 #, c-format
 msgid ""
@@ -3176,6 +3250,11 @@ msgid ""
 "MLC Flash Status=%s\n"
 "Pre EOL Status=%s\n"
 msgstr ""
+"[Pašuzraudzība ExtCSD]\n"
+"Ražošanas datums=%s\n"
+"SLC flash statuss=%s\n"
+"MLC flash statuss=%s\n"
+"Pirms EOL statuss=%s\n"
 
 #, c-format
 msgid ""
@@ -3185,9 +3264,14 @@ msgid ""
 "Power on time=%lld days %lld hours\n"
 "Temperature=%d°C\n"
 msgstr ""
+"[Patsavaldība (S.M.A.R.T.)]\n"
+"Statuss=%s\n"
+"Bojātie sektori=%lld\n"
+"Ieslēgšanas laiks=%lld dienas %lld stundas\n"
+"Temperatūra=%d°C\n"
 
 msgid "Failing"
-msgstr ""
+msgstr "Neizdodas"
 
 # Matched against installed GNOME translation catalogs.
 msgid "OK"
@@ -3197,36 +3281,42 @@ msgid ""
 "[S.M.A.R.T. Attributes]\n"
 "Attribute=<tt>Value</tt>\n"
 msgstr ""
+"[S.M.A.R.T. atribūti]\n"
+"Atribūts=<tt>Vērtība</tt>\n"
 
 msgid ""
 "[S.M.A.R.T. Attributes]\n"
 "Attribute=<tt>Value      / Normalized / Worst / Threshold</tt>\n"
 msgstr ""
+"[S.M.A.R.T. atribūti]\n"
+"Atribūts=<tt>Vērtība      / Normalizēta / Sliktākā / Slieksnis</tt>\n"
 
 #, c-format
 msgid "%lld sector"
 msgid_plural "%lld sectors"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%lld sektori"
+msgstr[1] "%lld sektori"
+msgstr[2] "%lld sektori"
 
 #, c-format
 msgid "%s=<tt>%s</tt>\n"
-msgstr ""
+msgstr "%s=<tt>%s</tt>\n"
 
 #, c-format
 msgid "(%d) %s=<tt>%s</tt>\n"
-msgstr ""
+msgstr "(%d) %s=<tt>%s</tt>\n"
 
 #, c-format
 msgid ""
 "[Partition table]\n"
 "Type=%s\n"
 msgstr ""
+"[Partīciju tabula]\n"
+"Tips=%s\n"
 
 #, c-format
 msgid "Partition %s=%s\n"
-msgstr ""
+msgstr "Dalījums %s=%s\n"
 
 msgid ""
 "\n"
@@ -3238,6 +3328,8 @@ msgid ""
 "[Device Information]\n"
 "Model=%s\n"
 msgstr ""
+"[Ierīces informācija]\n"
+"Modeļš=%s\n"
 
 #, c-format
 msgid ""
@@ -3257,7 +3349,7 @@ msgstr ""
 
 #, c-format
 msgid "Driver=%s\n"
-msgstr ""
+msgstr "Drivers=%s\n"
 
 #, c-format
 msgid ""
@@ -3265,6 +3357,9 @@ msgid ""
 "Media=%s\n"
 "Cache=%dkb\n"
 msgstr ""
+"Ierīces nosaukums=hd%c\n"
+"Medija=%s\n"
+"Kēšatmiņa=%dkb\n"
 
 #, c-format
 msgid ""
@@ -3272,263 +3367,278 @@ msgid ""
 "Physical=%s\n"
 "Logical=%s\n"
 msgstr ""
+"[Geometrija]\n"
+"Fizisks=%s\n"
+"Loģisks=%s\n"
 
 #, c-format
 msgid ""
 "[Capabilities]\n"
 "%s"
 msgstr ""
+"[Iespējas]\n"
+"%s"
 
 #, c-format
 msgid ""
 "[Speeds]\n"
 "%s"
 msgstr ""
+"[Ātrumi]\n"
+"%s"
 
 msgid "Sub-class"
-msgstr ""
+msgstr "Apakšklase"
 
 msgid "Mb/s"
-msgstr ""
+msgstr "Mb/s"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Manufacturer"
 msgstr "Ražotājs"
 
 msgid "Max Current"
-msgstr ""
+msgstr "Maksimālais strāva"
 
 msgid "mA"
-msgstr ""
+msgstr "mA"
 
 msgid "USB Version"
-msgstr ""
+msgstr "USB versija"
 
 msgid "Device Version"
-msgstr ""
+msgstr "Ierīces versija"
 
 msgid "No USB devices found."
-msgstr ""
+msgstr "USB ierīces netika atrastas."
 
 msgid "Model Name"
-msgstr ""
+msgstr "Modeļa nosaukums"
 
 msgid "Family, model, stepping"
-msgstr ""
+msgstr "Famīlija, modelis, stepping"
 
 msgid "Microcode Version"
-msgstr ""
+msgstr "Mikrokoda versija"
 
 msgid "Configuration"
-msgstr ""
+msgstr "Konfigurācija"
 
 msgid "Cache Size"
-msgstr ""
+msgstr "Kešatmiņas lielums"
 
 msgid "kb"
-msgstr ""
+msgstr "kb"
 
 msgid "Bug Workarounds"
-msgstr ""
+msgstr "Kļūdu apietes paņēmieni"
 
 msgid "Socket Information"
-msgstr ""
+msgstr "Soketa informācija"
 
 msgid "CPU Socket"
-msgstr ""
+msgstr "CPU ligzda"
 
 msgid "External Clock"
-msgstr ""
+msgstr "Ārējais takts"
 
 msgid "Max Frequency"
-msgstr ""
+msgstr "Maksimālā frekvence"
 
 msgid "Package Information"
-msgstr ""
+msgstr "Korpusa informācija"
 
 msgctxt "x86-flag"
 msgid "Onboard FPU (floating point support)"
-msgstr ""
+msgstr "Integrēta FPU (float punktu atbalsts)"
 
 msgctxt "x86-flag"
 msgid "Virtual 8086 mode enhancements"
-msgstr ""
+msgstr "Virtuālā 8086 režīma uzlabojumi"
 
 msgctxt "x86-flag"
 msgid "Debugging Extensions (CR4.DE)"
-msgstr ""
+msgstr "Depurēšanas paplašinājumi (CR4.DE)"
 
 msgctxt "x86-flag"
 msgid "Page Size Extensions (4MB memory pages)"
-msgstr ""
+msgstr "Lappuses lieluma paplašinājumi (4 MB atmiņas lappuses)"
 
 msgctxt "x86-flag"
 msgid "Time Stamp Counter (RDTSC)"
-msgstr ""
+msgstr "Laika zīmoga skaitītājs (RDTSC)"
 
 msgctxt "x86-flag"
 msgid "Model-Specific Registers (RDMSR, WRMSR)"
-msgstr ""
+msgstr "Ar modeli saistītie reģistri (RDMSR, WRMSR)"
 
 msgctxt "x86-flag"
 msgid "Physical Address Extensions (support for more than 4GB of RAM)"
-msgstr ""
+msgstr "Fiziskās adreses paplašinājumi (atbalsts vairāk nekā 4 GB RAM)"
 
 msgctxt "x86-flag"
 msgid "Machine Check Exception"
-msgstr ""
+msgstr "Mašīnas pārbaudes izņēmums"
 
 msgctxt "x86-flag"
 msgid "CMPXCHG8 instruction (64-bit compare-and-swap)"
-msgstr ""
+msgstr "CMPXCHG8 instrukcija (64 bitu salīdzināšana un apmaiņa)"
 
 msgctxt "x86-flag"
 msgid "Onboard APIC"
-msgstr ""
+msgstr "Integrētais APIC"
 
 msgctxt "x86-flag"
 msgid "SYSENTER/SYSEXIT"
-msgstr ""
+msgstr "SYSENTER/SYSEXIT"
 
 msgctxt "x86-flag"
 msgid "Memory Type Range Registers"
-msgstr ""
+msgstr "Atmiņas tipa diapazona reģistri"
 
 msgctxt "x86-flag"
 msgid "Page Global Enable (global bit in PDEs and PTEs)"
-msgstr ""
+msgstr "Lappuses globālā iespējošana (globālais bits PDE un PTE)"
 
 msgctxt "x86-flag"
 msgid "Machine Check Architecture"
-msgstr ""
+msgstr "Mašīnas pārbaudes arhitektūra"
 
 msgctxt "x86-flag"
 msgid "CMOV instructions (conditional move) (also FCMOV)"
-msgstr ""
+msgstr "CMOV instrukcijas (nosacīta pārvietošana) (arī FCMOV)"
 
 msgctxt "x86-flag"
 msgid "Page Attribute Table"
-msgstr ""
+msgstr "Lappuses atribūtu tabula"
 
 msgctxt "x86-flag"
 msgid "36-bit PSEs (huge pages)"
-msgstr ""
+msgstr "36 bitu PSE (milzīgās lappuses)"
 
 msgctxt "x86-flag"
 msgid "Processor serial number"
-msgstr ""
+msgstr "Procesora sērijas numurs"
 
 msgctxt "x86-flag"
 msgid "Cache Line Flush instruction"
-msgstr ""
+msgstr "Keša rindas iztīrīšanas instrukcija"
 
 msgctxt "x86-flag"
 msgid ""
 "Debug Store (buffer for debugging and profiling instructions), or "
 "alternately: digital thermal sensor"
 msgstr ""
+"Debug Store (buferis atkļūdošanas un profilēšanas instrukcijām), vai "
+"alternatīvi: digitālais termiskais sensors"
 
 msgctxt "x86-flag"
 msgid "ACPI via MSR (temperature monitoring and clock speed modulation)"
-msgstr ""
+msgstr "ACPI caur MSR (temperatūras monitorings un takts ātruma modulācija)"
 
 msgctxt "x86-flag"
 msgid "Multimedia Extensions"
-msgstr ""
+msgstr "Multimedijsa paplašinājumi"
 
 msgctxt "x86-flag"
 msgid "FXSAVE/FXRSTOR, CR4.OSFXSR"
-msgstr ""
+msgstr "FXSAVE/FXRSTOR, CR4.OSFXSR"
 
 msgctxt "x86-flag"
 msgid "Intel SSE vector instructions"
-msgstr ""
+msgstr "Intel SSE vektoru instrukcijas"
 
 msgctxt "x86-flag"
 msgid "SSE2"
-msgstr ""
+msgstr "SSE2"
 
 msgctxt "x86-flag"
 msgid "CPU self snoop"
-msgstr ""
+msgstr "CPU pašuzraudzība"
 
 msgctxt "x86-flag"
 msgid "Hyper-Threading"
-msgstr ""
+msgstr "Hiper pavedieni"
 
 msgctxt "x86-flag"
 msgid "Automatic clock control (Thermal Monitor)"
-msgstr ""
+msgstr "Automātiska takta kontrole (Thermal Monitor)"
 
 msgctxt "x86-flag"
 msgid ""
 "Intel Itanium Architecture 64-bit (not to be confused with Intel's 64-bit x86"
 " architecture with flag x86-64 or \"AMD64\" bit indicated by flag lm)"
 msgstr ""
+"Intel Itanium arhitektūra 64 biti (nejaukt ar Intel 64-bitu x86 arhitektūru "
+"ar flagu x86-64 vai \"AMD64\" bitu, ko norāda flags lm)"
 
 msgctxt "x86-flag"
 msgid "Pending Break Enable (PBE# pin) wakeup support"
-msgstr ""
+msgstr "Atbalsts pamodināšanai ar Pending Break Enable (PBE# pin)"
 
 msgctxt "x86-flag"
 msgid "SYSCALL (Fast System Call) and SYSRET (Return From Fast System Call)"
 msgstr ""
+"SYSCALL (Ātra sistēmas izsaukums) un SYSRET (Atgriešanās no ātra sistēmas "
+"izsaukuma)"
 
 msgctxt "x86-flag"
 msgid "Multiprocessing Capable."
-msgstr ""
+msgstr "Spējīgs uz daudzprocesoru apstrādi."
 
 msgctxt "x86-flag"
 msgid "Execute Disable"
-msgstr ""
+msgstr "Izpildes atspējošana"
 
 msgctxt "x86-flag"
 msgid "AMD MMX extensions"
-msgstr ""
+msgstr "AMD MMX paplašinājumi"
 
 msgctxt "x86-flag"
 msgid "FXSAVE/FXRSTOR optimizations"
-msgstr ""
+msgstr "FXSAVE/FXRSTOR optimizācijas"
 
 msgctxt "x86-flag"
 msgid "One GB pages (allows hugepagesz=1G)"
-msgstr ""
+msgstr "Viena GB lappuses (ļauj hugepagesz=1G)"
 
 msgctxt "x86-flag"
 msgid "Read Time-Stamp Counter and Processor ID"
-msgstr ""
+msgstr "Lasīt laika zīmoga skaitītāju un procesora ID"
 
 msgctxt "x86-flag"
 msgid "Long Mode (x86-64: amd64, also known as Intel 64, i.e. 64-bit capable)"
 msgstr ""
+"Garais režīms (x86-64: amd64, pazīstams arī kā Intel 64, t.i., 64 bitu "
+"spējīgs)"
 
 msgctxt "x86-flag"
 msgid "3DNow! (AMD vector instructions, competing with Intel's SSE1)"
-msgstr ""
+msgstr "3DNow! (AMD vektorinstrukcijas, kas konkurē ar Intel SSE1)"
 
 msgctxt "x86-flag"
 msgid "AMD 3DNow! extensions"
-msgstr ""
+msgstr "AMD 3DNow! paplašinājumi"
 
 msgctxt "x86-flag"
 msgid "CPU in recovery mode"
-msgstr ""
+msgstr "CPU atjaunošanas režīmā"
 
 msgctxt "x86-flag"
 msgid "Longrun power control"
-msgstr ""
+msgstr "Ilgtermiņa barošanas vadība"
 
 msgctxt "x86-flag"
 msgid "LongRun table interface"
-msgstr ""
+msgstr "LongRun tabulas saskarne"
 
 msgctxt "x86-flag"
 msgid "Cyrix MMX extensions"
-msgstr ""
+msgstr "Cyrix MMX paplašinājumi"
 
 msgctxt "x86-flag"
 msgid "AMD K6 nonstandard MTRRs"
-msgstr ""
+msgstr "AMD K6 nestandarta MTRRs"
 
 msgctxt "x86-flag"
 msgid "Cyrix ARRs (= MTRRs)"
@@ -3540,15 +3650,15 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "TSC ticks at a constant rate"
-msgstr ""
+msgstr "TSC tikšķo ar nemainīgu ātrumu"
 
 msgctxt "x86-flag"
 msgid "SMP kernel running on UP"
-msgstr ""
+msgstr "SMP kodols, kas darbojas UP"
 
 msgctxt "x86-flag"
 msgid "Always-Running Timer"
-msgstr ""
+msgstr "Pastāvīgi darbojošais taimeris"
 
 msgctxt "x86-flag"
 msgid "Intel Architectural PerfMon"
@@ -3556,67 +3666,67 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "Precise-Event Based Sampling"
-msgstr ""
+msgstr "Precīzi uz notikumiem balstīta paraugu ņemšana"
 
 msgctxt "x86-flag"
 msgid "Branch Trace Store"
-msgstr ""
+msgstr "Zaru izsekošanas glabātava"
 
 msgctxt "x86-flag"
 msgid "rep microcode works well"
-msgstr ""
+msgstr "rep mikrokods darbojas labi"
 
 msgctxt "x86-flag"
 msgid "AMD accumulated power mechanism"
-msgstr ""
+msgstr "AMD akumulētās jaudas mehānisms"
 
 msgctxt "x86-flag"
 msgid "The NOPL (0F 1F) instructions"
-msgstr ""
+msgstr "NOPL (0F 1F) instrukcijas"
 
 msgctxt "x86-flag"
 msgid "cpu topology enum extensions"
-msgstr ""
+msgstr "cpu topology enum paplašinājumi"
 
 msgctxt "x86-flag"
 msgid "TSC is known to be reliable"
-msgstr ""
+msgstr "TSC ir zināms kā uzticams"
 
 msgctxt "x86-flag"
 msgid "TSC does not stop in C states"
-msgstr ""
+msgstr "TSC neapstājas C stāvokļos"
 
 msgctxt "x86-flag"
 msgid "CPU has CPUID instruction itself"
-msgstr ""
+msgstr "CPU pašam ir CPUID instrukcija"
 
 msgctxt "x86-flag"
 msgid "has extended APICID (8 bits)"
-msgstr ""
+msgstr "ir paplašināts APICID (8 biti)"
 
 msgctxt "x86-flag"
 msgid "multi-node processor"
-msgstr ""
+msgstr "daudzuzlu procesors"
 
 msgctxt "x86-flag"
 msgid "APERFMPERF"
-msgstr ""
+msgstr "APERFMPERF"
 
 msgctxt "x86-flag"
 msgid "Non lazy FPU restore"
-msgstr ""
+msgstr "Ne-lēns FPU atjaunošana"
 
 msgctxt "x86-flag"
 msgid "TSC doesn't stop in S3 state"
-msgstr ""
+msgstr "TSC neapstājas S3 stāvoklī"
 
 msgctxt "x86-flag"
 msgid "TSC has known frequency"
-msgstr ""
+msgstr "TSC ir zināma frekvence"
 
 msgctxt "x86-flag"
 msgid "CPU has recoverable machine checks"
-msgstr ""
+msgstr "CPU ir atjaunojami mašīnas pārbaudes"
 
 msgctxt "x86-flag"
 msgid "SSE-3 (\"Prescott New Instructions\")"
@@ -3627,6 +3737,7 @@ msgid ""
 "Perform a Carry-Less Multiplication of Quadword instruction - accelerator for"
 " GCM)"
 msgstr ""
+"Veikt bez pānesuma reizināšanu ar Quadword instrukciju - paātrinātājs GCM)"
 
 msgctxt "x86-flag"
 msgid "64-bit Debug Store"
@@ -3634,7 +3745,7 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "Monitor/Mwait support (Intel SSE3 supplements)"
-msgstr ""
+msgstr "Monitor/Mwait atbalsts (Intel SSE3 papildinājumi)"
 
 msgctxt "x86-flag"
 msgid "CPL Qual. Debug Store"
@@ -3642,81 +3753,83 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "Hardware virtualization, Intel VMX"
-msgstr ""
+msgstr "Aparatūras virtualizācija, Intel VMX"
 
 msgctxt "x86-flag"
 msgid "Safer mode TXT (TPM support)"
-msgstr ""
+msgstr "Drošāks režīms TXT (TPM atbalsts)"
 
 msgctxt "x86-flag"
 msgid "Enhanced SpeedStep"
-msgstr ""
+msgstr "Uzlabots SpeedStep"
 
 msgctxt "x86-flag"
 msgid "Thermal Monitor 2"
-msgstr ""
+msgstr "Termiskais monitors 2"
 
 msgctxt "x86-flag"
 msgid "Supplemental SSE-3"
-msgstr ""
+msgstr "Papildu SSE-3"
 
 msgctxt "x86-flag"
 msgid "Context ID"
-msgstr ""
+msgstr "Konteksta ID"
 
 msgctxt "x86-flag"
 msgid "silicon debug"
-msgstr ""
+msgstr "Silīcija depurēšana"
 
 msgctxt "x86-flag"
 msgid "Fused multiply-add"
-msgstr ""
+msgstr "Apvienota reizināšanas un pievienošanas operācija"
 
 msgctxt "x86-flag"
 msgid "CMPXCHG16B"
-msgstr ""
+msgstr "CMPXCHG16B"
 
 msgctxt "x86-flag"
 msgid "Send Task Priority Messages"
-msgstr ""
+msgstr "Uzdevuma prioritātes ziņojumu nosūtīšana"
 
 msgctxt "x86-flag"
 msgid "Performance Capabilities"
-msgstr ""
+msgstr "Veiktspējas iespējas"
 
 msgctxt "x86-flag"
 msgid "Process Context Identifiers"
-msgstr ""
+msgstr "Procesa konteksta identifikatori"
 
 msgctxt "x86-flag"
 msgid "Direct Cache Access"
-msgstr ""
+msgstr "Tieša kešatmiņas piekļuve"
 
 msgctxt "x86-flag"
 msgid "SSE-4.1"
-msgstr ""
+msgstr "SSE-4.1"
 
 msgctxt "x86-flag"
 msgid "SSE-4.2"
-msgstr ""
+msgstr "SSE-4.2"
 
 msgctxt "x86-flag"
 msgid "x2APIC"
-msgstr ""
+msgstr "x2APIC"
 
 msgctxt "x86-flag"
 msgid "Move Data After Swapping Bytes instruction"
-msgstr ""
+msgstr "Instrukcija \"Pārvietot datus pēc baitu apmaiņas\""
 
 msgctxt "x86-flag"
 msgid ""
 "Return the Count of Number of Bits Set to 1 instruction (Hamming weight, i.e."
 " bit count)"
 msgstr ""
+"Instrukcija \"Atgriezt 1 uzstādīto bitu skaitu\" (Hamminga svars, t.i., bitu"
+" skaits)"
 
 msgctxt "x86-flag"
 msgid "Tsc deadline timer"
-msgstr ""
+msgstr "Tsc termiņa timeris"
 
 msgctxt "x86-flag"
 msgid "Advanced Encryption Standard"
@@ -3724,11 +3837,13 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "Advanced Encryption Standard (New Instructions)"
-msgstr ""
+msgstr "Advanced Encryption Standard (jaunas instrukcijas)"
 
 msgctxt "x86-flag"
 msgid "Save Processor Extended States: also provides XGETBY,XRSTOR,XSETBY"
 msgstr ""
+"Procesora paplašināto stāvokļu saglabāšana: arī nodrošina XGETBY, XRSTOR, "
+"XSETBY"
 
 msgctxt "x86-flag"
 msgid "Advanced Vector Extensions"
@@ -3736,127 +3851,135 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "16-bit fp conversions (CVT16)"
-msgstr ""
+msgstr "16-bitu fp pārveides (CVT16)"
 
 msgctxt "x86-flag"
 msgid "Read Random Number from hardware random number generator instruction"
 msgstr ""
+"Instrukcija \"Nolasīt nejaušu skaitli no aparatūras nejaušo skaitļu "
+"ģeneratora\""
 
 msgctxt "x86-flag"
 msgid "Running on a hypervisor"
-msgstr ""
+msgstr "Darbošanās hipervizorā"
 
 msgctxt "x86-flag"
 msgid "Random Number Generator present (xstore)"
-msgstr ""
+msgstr "Nejaušo skaitļu ģenerators pieejams (xstore)"
 
 msgctxt "x86-flag"
 msgid "Random Number Generator enabled"
-msgstr ""
+msgstr "Nejaušo skaitļu ģenerators iespējots"
 
 msgctxt "x86-flag"
 msgid "on-CPU crypto (xcrypt)"
-msgstr ""
+msgstr "kriptogrāfija uz CPU (xcrypt)"
 
 msgctxt "x86-flag"
 msgid "on-CPU crypto enabled"
-msgstr ""
+msgstr "kriptogrāfija uz CPU iespējota"
 
 msgctxt "x86-flag"
 msgid "Advanced Cryptography Engine v2"
-msgstr ""
+msgstr "Uzlabotais kriptogrāfijas dzinējs v2"
 
 msgctxt "x86-flag"
 msgid "ACE v2 enabled"
-msgstr ""
+msgstr "ACE v2 iespējots"
 
 msgctxt "x86-flag"
 msgid "PadLock Hash Engine"
-msgstr ""
+msgstr "PadLock hasha dzinējs"
 
 msgctxt "x86-flag"
 msgid "PHE enabled"
-msgstr ""
+msgstr "PHE iespējots"
 
 msgctxt "x86-flag"
 msgid "PadLock Montgomery Multiplier"
-msgstr ""
+msgstr "PadLock Montgomery reizinātājs"
 
 msgctxt "x86-flag"
 msgid "PMM enabled"
-msgstr ""
+msgstr "PMM iespējots"
 
 msgctxt "x86-flag"
 msgid "Load AH from Flags (LAHF) and Store AH into Flags (SAHF) in long mode"
 msgstr ""
+"AH ielāde no flagu reģistra (LAHF) un AH saglabāšana flagu reģistrā (SAHF) "
+"ilgajā režīmā"
 
 msgctxt "x86-flag"
 msgid "If yes HyperThreading not valid"
-msgstr ""
+msgstr "Ja jā, HyperThreading nav derīgs"
 
 msgctxt "x86-flag"
 msgid "\"Secure virtual machine\": AMD-V"
-msgstr ""
+msgstr "\"Droša virtuālā mašīna\": AMD-V"
 
 msgctxt "x86-flag"
 msgid "Extended APIC space"
-msgstr ""
+msgstr "Paplašinātais APIC telpa"
 
 msgctxt "x86-flag"
 msgid "CR8 in 32-bit mode"
-msgstr ""
+msgstr "CR8 32-bitu režīmā"
 
 msgctxt "x86-flag"
 msgid "Advanced Bit Manipulation"
-msgstr ""
+msgstr "Uzlabota bitu manipulācija"
 
 msgctxt "x86-flag"
 msgid "SSE-4A"
-msgstr ""
+msgstr "SSE-4A"
 
 msgctxt "x86-flag"
 msgid ""
 "indicates if a GP exception is generated when some legacy SSE instructions "
 "operate on unaligned data"
 msgstr ""
+"norāda, vai tiek ģenerēta GP izņēmums, kad dažas vecās SSE instrukcijas "
+"darbojas ar neizlīdzinātiem datiem"
 
 msgctxt "x86-flag"
 msgid "3DNow prefetch instructions"
-msgstr ""
+msgstr "3DNow priekšuzņemšanas instrukcijas"
 
 msgctxt "x86-flag"
 msgid ""
 "indicates OS Visible Workaround, which allows the OS to work around processor"
 " errata."
 msgstr ""
+"norāda OS Visible Workaround, kas ļauj operētājsistēmai apiet procesora "
+"kļūdas"
 
 msgctxt "x86-flag"
 msgid "Instruction Based Sampling"
-msgstr ""
+msgstr "Instrukciju balstīta paraugu ņemšana"
 
 msgctxt "x86-flag"
 msgid "extended AVX instructions"
-msgstr ""
+msgstr "paplašinātas AVX instrukcijas"
 
 msgctxt "x86-flag"
 msgid "SKINIT/STGI instructions"
-msgstr ""
+msgstr "SKINIT/STGI instrukcijas"
 
 msgctxt "x86-flag"
 msgid "Watchdog timer"
-msgstr ""
+msgstr "Watchdog taimeris"
 
 msgctxt "x86-flag"
 msgid "Light Weight Profiling"
-msgstr ""
+msgstr "Viegls profilēšana"
 
 msgctxt "x86-flag"
 msgid "4 operands MAC instructions"
-msgstr ""
+msgstr "4 operandu MAC instrukcijas"
 
 msgctxt "x86-flag"
 msgid "translation cache extension"
-msgstr ""
+msgstr "tulkošanas kešatmiņas paplašinājums"
 
 msgctxt "x86-flag"
 msgid "NodeId MSR"
@@ -3864,39 +3987,39 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "Trailing Bit Manipulation"
-msgstr ""
+msgstr "Aizmugurējā bitu manipulācija"
 
 msgctxt "x86-flag"
 msgid "Topology Extensions CPUID leafs"
-msgstr ""
+msgstr "Topoloģijas paplašinājumi CPUID lapām"
 
 msgctxt "x86-flag"
 msgid "Core Performance Counter Extensions"
-msgstr ""
+msgstr "Kodola veiktspējas skaitītāja paplašinājumi"
 
 msgctxt "x86-flag"
 msgid "NB Performance Counter Extensions"
-msgstr ""
+msgstr "NB veiktspējas skaitītāja paplašinājumi"
 
 msgctxt "x86-flag"
 msgid "data breakpoint extension"
-msgstr ""
+msgstr "datu pārtraukuma punkta paplašinājums"
 
 msgctxt "x86-flag"
 msgid "performance time-stamp counter"
-msgstr ""
+msgstr "veiktspējas laika zīmoga skaitītājs"
 
 msgctxt "x86-flag"
 msgid "L2 Performance Counter Extensions"
-msgstr ""
+msgstr "L2 veiktspējas skaitītāja paplašinājumi"
 
 msgctxt "x86-flag"
 msgid "MWAIT extension (MONITORX/MWAITX)"
-msgstr ""
+msgstr "MWAIT paplašinājums (MONITORX/MWAITX)"
 
 msgctxt "x86-flag"
 msgid "Intel CPUID Faulting"
-msgstr ""
+msgstr "Intel CPUID kļūdu apstrāde"
 
 msgctxt "x86-flag"
 msgid "AMD Core Performance Boost"
@@ -3904,7 +4027,7 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "IA32_ENERGY_PERF_BIAS support"
-msgstr ""
+msgstr "IA32_ENERGY_PERF_BIAS atbalsts"
 
 msgctxt "x86-flag"
 msgid "AMD HW-PState"
@@ -3916,43 +4039,43 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "Intel Processor Tracing"
-msgstr ""
+msgstr "Intel procesora izsekošana"
 
 msgctxt "x86-flag"
 msgid "Kernel PAge Table Isolation Enabled"
-msgstr ""
+msgstr "Kernel PAge tabulas izolācija iespējota"
 
 msgctxt "x86-flag"
 msgid "Set/clear IBRS on kernel entry/exit"
-msgstr ""
+msgstr "IBRS iestatīšana/atcelšana kodola ieejā/iziešanā"
 
 msgctxt "x86-flag"
 msgid "Speculative Store Bypass Disable"
-msgstr ""
+msgstr "Spekulatīvās saglabāšanas apietšana atspējota"
 
 msgctxt "x86-flag"
 msgid "Indirect Branch Restricted Speculation"
-msgstr ""
+msgstr "Netiešo zaru ierobežota spekulācija"
 
 msgctxt "x86-flag"
 msgid "Indirect Branch Prediction Barrier without guaranteed RSB flush"
-msgstr ""
+msgstr "Indirect Branch Prediction Barrier bez garantēta RSB flush"
 
 msgctxt "x86-flag"
 msgid "Single Thread Indirect Branch Predictors"
-msgstr ""
+msgstr "Vienas pavedienu netiešo zaru prognozētāji"
 
 msgctxt "x86-flag"
 msgid "Enhanced IBRS"
-msgstr ""
+msgstr "Uzlabots IBRS"
 
 msgctxt "x86-flag"
 msgid "Intel TPR Shadow"
-msgstr ""
+msgstr "Intel TPR ēna"
 
 msgctxt "x86-flag"
 msgid "Intel Virtual NMI"
-msgstr ""
+msgstr "Intel virtuālais NMI"
 
 msgctxt "x86-flag"
 msgid "Intel FlexPriority"
@@ -3960,143 +4083,144 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "Intel Extended Page Table"
-msgstr ""
+msgstr "Intel paplašinātā lappušu tabula"
 
 msgctxt "x86-flag"
 msgid "Intel Virtual Processor ID"
-msgstr ""
+msgstr "Intel virtuālais procesora ID"
 
 msgctxt "x86-flag"
 msgid "prefer VMMCALL to VMCALL"
-msgstr ""
+msgstr "prefer VMMCALL pret VMCALL"
 
 msgctxt "x86-flag"
 msgid "Intel Extended Page Table access-dirty bit"
-msgstr ""
+msgstr "Intel Extended Page Table access-dirty bits"
 
 msgctxt "x86-flag"
 msgid "AVX512 BFLOAT16 instructions"
-msgstr ""
+msgstr "AVX512 BFLOAT16 instrukcijas"
 
 msgctxt "x86-flag"
 msgid "{RD/WR}{FS/GS}BASE instructions"
-msgstr ""
+msgstr "{RD/WR}{FS/GS}BASE instrukcijas"
 
 msgctxt "x86-flag"
 msgid "TSC adjustment MSR"
-msgstr ""
+msgstr "TSC korekcijas MSR"
 
 msgctxt "x86-flag"
 msgid "Software Guard Extensions"
-msgstr ""
+msgstr "Software Guard paplašinājumi"
 
 msgctxt "x86-flag"
 msgid "1st group bit manipulation extensions"
-msgstr ""
+msgstr "1. grupas bitu manipulācijas paplašinājumi"
 
 msgctxt "x86-flag"
 msgid "Hardware Lock Elision"
-msgstr ""
+msgstr "Aparatūras bloķējuma izlaidums"
 
 msgctxt "x86-flag"
 msgid "AVX2 instructions"
-msgstr ""
+msgstr "AVX2 instrukcijas"
 
 msgctxt "x86-flag"
 msgid "Supervisor Mode Execution Protection"
-msgstr ""
+msgstr "Supervizora režīma izpildes aizsardzība"
 
 msgctxt "x86-flag"
 msgid "2nd group bit manipulation extensions"
-msgstr ""
+msgstr "Otrās grupas bitu manipulācijas paplašinājumi"
 
 msgctxt "x86-flag"
 msgid "Enhanced REP MOVSB/STOSB"
-msgstr ""
+msgstr "Uzlabots REP MOVSB/STOSB"
 
 msgctxt "x86-flag"
 msgid "Invalidate Processor Context ID"
-msgstr ""
+msgstr "Atspējo procesora konteksta ID"
 
 msgctxt "x86-flag"
 msgid "Invalidate Processor Context ID (Single)"
-msgstr ""
+msgstr "Atspējo procesora konteksta ID (Vienkāršs)"
 
 msgctxt "x86-flag"
 msgid "Restricted Transactional Memory"
-msgstr ""
+msgstr "Ierobežota transakcionālā atmiņa"
 
 msgctxt "x86-flag"
 msgid "Cache QoS Monitoring"
-msgstr ""
+msgstr "Kešatmiņas QoS uzraudzība"
 
 msgctxt "x86-flag"
 msgid "Memory Protection Extension"
-msgstr ""
+msgstr "Atmiņas aizsardzības paplašinājums"
 
 msgctxt "x86-flag"
 msgid "AVX-512 foundation"
-msgstr ""
+msgstr "AVX-512 pamats"
 
 msgctxt "x86-flag"
 msgid "AVX-512 Double/Quad instructions"
-msgstr ""
+msgstr "AVX-512 dubultie/četrkāršie instrukcijas"
 
 msgctxt "x86-flag"
 msgid "The RDSEED instruction"
-msgstr ""
+msgstr "RDSEED instrukcija"
 
 msgctxt "x86-flag"
 msgid "The ADCX and ADOX instructions"
-msgstr ""
+msgstr "ADCX un ADOX instrukcijas"
 
 msgctxt "x86-flag"
 msgid "Supervisor Mode Access Prevention"
-msgstr ""
+msgstr "Pārraudzītāja režīma piekļuves novēršana"
 
 msgctxt "x86-flag"
 msgid "AVX-512 Integer Fused Multiply-Add instructions"
 msgstr ""
+"AVX-512 veselo skaitļu saplūdušās reizināšanas-un-pievienošanas instrukcijas"
 
 msgctxt "x86-flag"
 msgid "CLFLUSHOPT instruction"
-msgstr ""
+msgstr "CLFLUSHOPT instrukcija"
 
 msgctxt "x86-flag"
 msgid "CLWB instruction"
-msgstr ""
+msgstr "CLWB instrukcija"
 
 msgctxt "x86-flag"
 msgid "AVX-512 Prefetch"
-msgstr ""
+msgstr "AVX-512 priekšielāde"
 
 msgctxt "x86-flag"
 msgid "AVX-512 Exponential and Reciprocal"
-msgstr ""
+msgstr "AVX-512 eksponentiālās un reciprokās funkcijas"
 
 msgctxt "x86-flag"
 msgid "AVX-512 Conflict Detection"
-msgstr ""
+msgstr "AVX-512 konfliktu noteikšana"
 
 msgctxt "x86-flag"
 msgid "SHA1/SHA256 Instruction Extensions"
-msgstr ""
+msgstr "SHA1/SHA256 instrukciju paplašinājumi"
 
 msgctxt "x86-flag"
 msgid "AVX-512 Byte/Word instructions"
-msgstr ""
+msgstr "AVX-512 baitu/vārdu instrukcijas"
 
 msgctxt "x86-flag"
 msgid "AVX-512 128/256 Vector Length extensions"
-msgstr ""
+msgstr "AVX-512 128/256 vektora garuma paplašinājumi"
 
 msgctxt "x86-flag"
 msgid "VERW clears CPU buffers"
-msgstr ""
+msgstr "VERW tīra CPU buferus"
 
 msgctxt "x86-flag"
 msgid "Flush L1D cache"
-msgstr ""
+msgstr "Iztukšo L1D kešatmiņu"
 
 msgctxt "x86-flag"
 msgid "IA32_ARCH_CAPABILITIES MSR (Intel)"
@@ -4104,19 +4228,19 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "Optimized XSAVE"
-msgstr ""
+msgstr "Optimizēts XSAVE"
 
 msgctxt "x86-flag"
 msgid "XSAVEC"
-msgstr ""
+msgstr "XSAVEC"
 
 msgctxt "x86-flag"
 msgid "XGETBV with ECX = 1"
-msgstr ""
+msgstr "XGETBV ar ECX = 1"
 
 msgctxt "x86-flag"
 msgid "XSAVES/XRSTORS"
-msgstr ""
+msgstr "XSAVES/XRSTORS"
 
 msgctxt "x86-flag"
 msgid "LLC QoS"
@@ -4124,199 +4248,200 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "LLC occupancy monitoring"
-msgstr ""
+msgstr "LLC aizņemtības uzraudzība"
 
 msgctxt "x86-flag"
 msgid "LLC total MBM monitoring"
-msgstr ""
+msgstr "LLC kopējā MBM uzraudzība"
 
 msgctxt "x86-flag"
 msgid "LLC local MBM monitoring"
-msgstr ""
+msgstr "LLC lokālā MBM uzraudzība"
 
 msgctxt "x86-flag"
 msgid "AC for split lock"
-msgstr ""
+msgstr "AC split lock gadījumam"
 
 msgctxt "x86-flag"
 msgid "CLZERO instruction"
-msgstr ""
+msgstr "CLZERO instrukcija"
 
 msgctxt "x86-flag"
 msgid "instructions retired performance counter"
-msgstr ""
+msgstr "instrukcijas, kas atsauktas no veiktspējas skaitītāja"
 
 msgctxt "x86-flag"
 msgid "Always save/restore FP error pointers"
-msgstr ""
+msgstr "Vienmēr saglabā/atjauno FP kļūdu rādītājus"
 
 msgctxt "x86-flag"
 msgid "WBNOINVD instruction"
-msgstr ""
+msgstr "WBNOINVD instrukcija"
 
 msgctxt "x86-flag"
 msgid "digital thermal sensor"
-msgstr ""
+msgstr "digitālais termiskais sensors"
 
 msgctxt "x86-flag"
 msgid "Intel Dynamic Acceleration"
-msgstr ""
+msgstr "Intel dinamiskā paātrināšana"
 
 msgctxt "x86-flag"
 msgid "Always Running APIC Timer"
-msgstr ""
+msgstr "Pastāvīgi darbojošais APIC taimeris"
 
 msgctxt "x86-flag"
 msgid "Intel Power Limit Notification"
-msgstr ""
+msgstr "Intel jaudas ierobežojuma paziņojums"
 
 msgctxt "x86-flag"
 msgid "Intel Package Thermal Status"
-msgstr ""
+msgstr "Intel paketes termiskais stāvoklis"
 
 msgctxt "x86-flag"
 msgid "Intel Hardware P-states"
-msgstr ""
+msgstr "Intel aparatūras P-stāvokļi"
 
 msgctxt "x86-flag"
 msgid "HWP notification"
-msgstr ""
+msgstr "HWP paziņojums"
 
 msgctxt "x86-flag"
 msgid "HWP Activity Window"
-msgstr ""
+msgstr "HWP aktivitātes logs"
 
 msgctxt "x86-flag"
 msgid "HWP Energy Performance Preference"
-msgstr ""
+msgstr "HWP enerģijas veiktspējas preferences"
 
 msgctxt "x86-flag"
 msgid "HWP package-level request"
-msgstr ""
+msgstr "HWP pakotnes līmeņa pieprasījums"
 
 msgctxt "x86-flag"
 msgid "AMD Nested Page Table support"
-msgstr ""
+msgstr "AMD Nested Page Table atbalsts"
 
 msgctxt "x86-flag"
 msgid "AMD LBR Virtualization support"
-msgstr ""
+msgstr "AMD LBR virtualizācijas atbalsts"
 
 msgctxt "x86-flag"
 msgid "AMD SVM locking MSR"
-msgstr ""
+msgstr "AMD SVM MSR bloķēšana"
 
 msgctxt "x86-flag"
 msgid "AMD SVM next_rip save"
-msgstr ""
+msgstr "AMD SVM next_rip saglabāšana"
 
 msgctxt "x86-flag"
 msgid "AMD TSC scaling support"
-msgstr ""
+msgstr "AMD TSC skalēšanas atbalsts"
 
 msgctxt "x86-flag"
 msgid "AMD VMCB clean bits support"
-msgstr ""
+msgstr "AMD VMCB tīrīšanas bitu atbalsts"
 
 msgctxt "x86-flag"
 msgid "AMD flush-by-ASID support"
-msgstr ""
+msgstr "AMD flush-by-ASID atbalsts"
 
 msgctxt "x86-flag"
 msgid "AMD Decode Assists support"
-msgstr ""
+msgstr "AMD Decode Assists atbalsts"
 
 msgctxt "x86-flag"
 msgid "AMD filtered pause intercept"
-msgstr ""
+msgstr "AMD filtrēta pauzes pārtraukšana"
 
 msgctxt "x86-flag"
 msgid "AMD pause filter threshold"
-msgstr ""
+msgstr "AMD pauzes filtra slieksnis"
 
 msgctxt "x86-flag"
 msgid "Virtual Interrupt Controller"
-msgstr ""
+msgstr "Virtuālais pārtraukumu kontrolieris"
 
 msgctxt "x86-flag"
 msgid "Virtual VMSAVE VMLOAD"
-msgstr ""
+msgstr "Virtuālais VMSAVE VMLOAD"
 
 msgctxt "x86-flag"
 msgid "AVX512 Vector Bit Manipulation instructions"
-msgstr ""
+msgstr "AVX512 vektoru bitu manipulācijas instrukcijas"
 
 msgctxt "x86-flag"
 msgid "User Mode Instruction Protection"
-msgstr ""
+msgstr "Lietotāja režīma instrukciju aizsardzība"
 
 msgctxt "x86-flag"
 msgid "Protection Keys for Userspace"
-msgstr ""
+msgstr "Aizsardzības atslēgas lietotāju telpai"
 
 msgctxt "x86-flag"
 msgid "OS Protection Keys Enable"
-msgstr ""
+msgstr "OS aizsardzības atslēgu iespējošana"
 
 msgctxt "x86-flag"
 msgid "Additional AVX512 Vector Bit Manipulation instructions"
-msgstr ""
+msgstr "Papildu AVX512 vektoru bitu manipulācijas instrukcijas"
 
 msgctxt "x86-flag"
 msgid "Galois Field New instructions"
-msgstr ""
+msgstr "Galois lauka jaunas instrukcijas"
 
 msgctxt "x86-flag"
 msgid "Vector AES"
-msgstr ""
+msgstr "Vektoru AES"
 
 msgctxt "x86-flag"
 msgid "Carry-Less Multiplication Double QuadWord"
 msgstr ""
+"Rezultāta pārnese bez pārnesei pievienošanas reizināšana, divkāršs QuadWord"
 
 msgctxt "x86-flag"
 msgid "Vector Neural Network Instructions"
-msgstr ""
+msgstr "Vektoru neironu tīklu instrukcijas"
 
 msgctxt "x86-flag"
 msgid "Support for VPOPCNT[B,W] and VPSHUF-BITQMB instructions"
-msgstr ""
+msgstr "Atbalsts instrukcijām VPOPCNT[B,W] un VPSHUF-BITQMB"
 
 msgctxt "x86-flag"
 msgid "POPCNT for vectors of DW/DQ"
-msgstr ""
+msgstr "POPCNT vektoriem ar DW/DQ"
 
 msgctxt "x86-flag"
 msgid "RDPID instruction"
-msgstr ""
+msgstr "RDPID instrukcija"
 
 msgctxt "x86-flag"
 msgid "Software Guard Extensions Launch Control"
-msgstr ""
+msgstr "Software Guard Extensions palaišanas kontrole"
 
 msgctxt "x86-flag"
 msgid "MCA overflow recovery support"
-msgstr ""
+msgstr "MCA pārpildījuma atjaunošanas atbalsts"
 
 msgctxt "x86-flag"
 msgid "uncorrectable error containment and recovery"
-msgstr ""
+msgstr "Neizlabojama kļūdas ierobežošana un atjaunošana"
 
 msgctxt "x86-flag"
 msgid "Scalable MCA"
-msgstr ""
+msgstr "Mērogojams MCA"
 
 msgctxt "x86-flag"
 msgid "Fast Short Rep Mov"
-msgstr ""
+msgstr "Ātrs Short Rep Mov"
 
 msgctxt "x86-flag"
 msgid "Intel F00F bug"
-msgstr ""
+msgstr "Intel F00F kļūda"
 
 msgctxt "x86-flag"
 msgid "FPU FDIV"
-msgstr ""
+msgstr "FPU FDIV"
 
 msgctxt "x86-flag"
 msgid "Cyrix 6x86 coma"
@@ -4332,92 +4457,96 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "Bad local APIC aka 11AP"
-msgstr ""
+msgstr "Bojāts lokālais APIC, alias 11AP"
 
 msgctxt "x86-flag"
 msgid "FXSAVE leaks FOP/FIP/FOP"
-msgstr ""
+msgstr "FXSAVE noplūdina FOP/FIP/FOP"
 
 msgctxt "x86-flag"
 msgid "AAI65, CLFLUSH required before MONITOR"
-msgstr ""
+msgstr "AAI65, CLFLUSH nepieciešams pirms MONITOR"
 
 msgctxt "x86-flag"
 msgid "SYSRET doesn't fix up SS attrs"
-msgstr ""
+msgstr "SYSRET nekoriģē SS atribūtus"
 
 msgctxt "x86-flag"
 msgid "IRET to 16-bit SS corrupts ESP/RSP high bits"
-msgstr ""
+msgstr "IRET uz 16-bitu SS bojā ESP/RSP augšējos bitus"
 
 msgctxt "x86-flag"
 msgid "Nulling a selector preserves the base"
-msgstr ""
+msgstr "Selektora nullēšana saglabā bāzi"
 
 msgctxt "x86-flag"
 msgid "SWAPGS without input dep on GS"
-msgstr ""
+msgstr "SWAPGS bez ievades ir atkarīgs no GS"
 
 msgctxt "x86-flag"
 msgid "IPI required to wake up remote CPU"
-msgstr ""
+msgstr "IPI ir nepieciešams, lai pamodinātu attālo CPU"
 
 msgctxt "x86-flag"
 msgid ""
 "CPU is affected by meltdown attack and needs kernel page table isolation"
 msgstr ""
+"CPU tiek ietekmēts no meltdown uzbrukuma un tam nepieciešama kodola lappušu "
+"tabulas izolācija"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by Spectre variant 1 attack with conditional branches"
 msgstr ""
+"CPU tiek ietekmēts no Spectre 1. varianta uzbrukuma ar nosacītajiem zariem"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by Spectre variant 2 attack with indirect branches"
 msgstr ""
+"CPU tiek ietekmēts no Spectre 2. varianta uzbrukuma ar netiešajiem zariem"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by speculative store bypass attack"
-msgstr ""
+msgstr "CPU tiek ietekmēts no spekulatīvās glabāšanas apietes uzbrukuma"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by L1 Terminal Fault"
-msgstr ""
+msgstr "CPU tiek ietekmēts no L1 Terminal Fault"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by Microarchitectual data sampling"
-msgstr ""
+msgstr "CPU tiek ietekmēts no mikroarhitektūras datu paraugu ņemšanas"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by speculation through SWAPGS"
-msgstr ""
+msgstr "CPU tiek ietekmēts no spekulācijas caur SWAPGS"
 
 msgctxt "x86-flag"
 msgid "CPU may incur MCE during certain page attribute changes"
-msgstr ""
+msgstr "CPU var saņemt MCE noteiktu lappušu atribūtu maiņu laikā"
 
 msgctxt "x86-flag"
 msgid "CPU may leak RNG bits if not mitigated"
-msgstr ""
+msgstr "CPU var noplūdināt RNG bitus, ja tas netiek mazināts"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by Proccesor MMIO Stale Data vulnerbilities"
-msgstr ""
+msgstr "CPU ir ietekmēta ar Proccesor MMIO Stale Data vājībām"
 
 msgctxt "x86-flag"
 msgid "MMIO State Data status is unknown"
-msgstr ""
+msgstr "MMIO State Data statuss ir nezināms"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by RETBleed"
-msgstr ""
+msgstr "CPU ir ietekmēta ar RETBleed"
 
 msgctxt "x86-flag"
 msgid "EIBRS is vulnerable to Post Barrier Address Predictions"
-msgstr ""
+msgstr "EIBRS ir uzņēmīga pret Post Barrier Address Predictions"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by Gather Data Sampling"
-msgstr ""
+msgstr "CPU ir ietekmēta ar Gather Data Sampling"
 
 msgctxt "x86-flag"
 msgid "AMD BTB untrain RETs"
@@ -4425,156 +4554,157 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "CPU is affected by Branch History Injection"
-msgstr ""
+msgstr "CPU ir ietekmēta ar Branch History Injection"
 
 msgctxt "x86-flag"
 msgid "IBPB omits return target predictions"
-msgstr ""
+msgstr "IBPB izlaiž return target predictions"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by Spectre variant 2 attack between user processes"
 msgstr ""
+"CPU ir ietekmēta ar Spectre variant 2 uzbrukumu starp lietotāja procesiem"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by Indirect Target Selection"
-msgstr ""
+msgstr "CPU ir ietekmēta ar Indirect Target Selection"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by ITS, VMX is not affected"
-msgstr ""
+msgstr "CPU ir ietekmēta ar ITS, VMX nav ietekmēta"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by Transient Scheduler Attacks"
-msgstr ""
+msgstr "CPU ir ietekmēta ar Transient Scheduler Attacks"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by VMSCAPE attacks from guests"
-msgstr ""
+msgstr "CPU tiek ietekmēta ar VMSCAPE uzbrukumiem no viesu sistēmām"
 
 msgctxt "x86-flag"
 msgid "temperature sensor"
-msgstr ""
+msgstr "temperatūras sensors"
 
 msgctxt "x86-flag"
 msgid "frequency id control"
-msgstr ""
+msgstr "frekvences ID vadība"
 
 msgctxt "x86-flag"
 msgid "voltage id control"
-msgstr ""
+msgstr "sprieguma ID vadība"
 
 msgctxt "x86-flag"
 msgid "thermal trip"
-msgstr ""
+msgstr "termiskais izslēgšanas mehānisms"
 
 msgctxt "x86-flag"
 msgid "hardware thermal control"
-msgstr ""
+msgstr "aparatūras termiskā vadība"
 
 msgctxt "x86-flag"
 msgid "software thermal control"
-msgstr ""
+msgstr "programmatūras termiskā vadība"
 
 msgctxt "x86-flag"
 msgid "100 MHz multiplier control"
-msgstr ""
+msgstr "100 MHz reizinātāja vadība"
 
 msgctxt "x86-flag"
 msgid "hardware P-state control"
-msgstr ""
+msgstr "aparatūras P-stata vadība"
 
 msgctxt "x86-flag"
 msgid "core performance boost"
-msgstr ""
+msgstr "kodola veiktspējas uzlabošana"
 
 msgctxt "x86-flag"
 msgid "Readonly aperf/mperf"
-msgstr ""
+msgstr "Tikai lasāms aperf/mperf"
 
 msgctxt "x86-flag"
 msgid "processor feedback interface"
-msgstr ""
+msgstr "procesora atgriezeniskās saites saskarne"
 
 msgctxt "x86-flag"
 msgid "accumulated power mechanism"
-msgstr ""
+msgstr "uzkrātās jaudas mehānisms"
 
 msgid "Interfaces"
-msgstr ""
+msgstr "Saskarnes"
 
 msgid "IP Connections"
-msgstr ""
+msgstr "IP savienojumi"
 
 msgid "Routing Table"
-msgstr ""
+msgstr "Maršrutēšanas tabula"
 
 msgid "ARP Table"
-msgstr ""
+msgstr "ARP tabula"
 
 msgid "DNS Servers"
-msgstr ""
+msgstr "DNS serveri"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Statistics"
 msgstr "Statistika"
 
 msgid "Shared Directories"
-msgstr ""
+msgstr "Koplietotie direktoriji"
 
 # Matched against installed GNOME translation catalogs.
 msgid "IP Address"
 msgstr "IP adrese"
 
 msgid "MAC Address"
-msgstr ""
+msgstr "MAC adrese"
 
 msgid "SAMBA"
-msgstr ""
+msgstr "SAMBA"
 
 msgid "NFS"
-msgstr ""
+msgstr "NFS"
 
 msgid "Name Servers"
-msgstr ""
+msgstr "Vārdu serveri"
 
 msgid "Connections"
-msgstr ""
+msgstr "Savienojumi"
 
 msgid "Local Address"
-msgstr ""
+msgstr "Lokālā adrese"
 
 msgid "Foreign Address"
-msgstr ""
+msgstr "Ārējā adrese"
 
 # Matched against installed GNOME translation catalogs.
 msgid "State"
 msgstr "Stāvoklis"
 
 msgid "Sent"
-msgstr ""
+msgstr "Nosūtīts"
 
 msgid "Received"
-msgstr ""
+msgstr "Saņemts"
 
 msgid "IP routing table"
-msgstr ""
+msgstr "IP maršrutēšanas tabula"
 
 msgid "Destination/Gateway"
-msgstr ""
+msgstr "Galamērķis/Maršrutizators"
 
 msgid "Mask"
-msgstr ""
+msgstr "Maska"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Network"
 msgstr "Tīkls"
 
 msgid "Gathers information about this computer's network connection"
-msgstr ""
+msgstr "Vāc informāciju par šī datora tīkla savienojumu"
 
 msgctxt "wi-op-mode"
 msgid "Auto"
-msgstr ""
+msgstr "Automātisks"
 
 msgctxt "wi-op-mode"
 msgid "Ad-Hoc"
@@ -4582,23 +4712,23 @@ msgstr ""
 
 msgctxt "wi-op-mode"
 msgid "Managed"
-msgstr ""
+msgstr "Pārvaldīts"
 
 msgctxt "wi-op-mode"
 msgid "Master"
-msgstr ""
+msgstr "Galvenais"
 
 msgctxt "wi-op-mode"
 msgid "Repeater"
-msgstr ""
+msgstr "Atkārtotājs"
 
 msgctxt "wi-op-mode"
 msgid "Secondary"
-msgstr ""
+msgstr "Sekundārais"
 
 msgctxt "wi-op-mode"
 msgid "(Unknown)"
-msgstr ""
+msgstr "(Nezināms)"
 
 msgctxt "net-if-type"
 msgid "Ethernet"
@@ -4610,15 +4740,15 @@ msgstr ""
 
 msgctxt "net-if-type"
 msgid "Point-to-Point"
-msgstr ""
+msgstr "Punkts-punkts"
 
 msgctxt "net-if-type"
 msgid "Wireless"
-msgstr ""
+msgstr "Bezvadu"
 
 msgctxt "net-if-type"
 msgid "Virtual Point-to-Point (TUN)"
-msgstr ""
+msgstr "Virtuālais punkts-punkts (TUN)"
 
 msgctxt "net-if-type"
 msgid "Ethernet (TAP)"
@@ -4626,193 +4756,194 @@ msgstr ""
 
 msgctxt "net-if-type"
 msgid "Parallel Line Internet Protocol"
-msgstr ""
+msgstr "Paralēlās līnijas interneta protokols"
 
 msgctxt "net-if-type"
 msgid "Infrared"
-msgstr ""
+msgstr "Infrasarkanais"
 
 msgctxt "net-if-type"
 msgid "Serial Line Internet Protocol"
-msgstr ""
+msgstr "Sekvenču līnijas interneta protokols"
 
 msgctxt "net-if-type"
 msgid "Integrated Services Digital Network"
-msgstr ""
+msgstr "Integrēto pakalpojumu digitālā tīkls"
 
 msgctxt "net-if-type"
 msgid "IPv6-over-IPv4 Tunnel"
-msgstr ""
+msgstr "IPv6-over-IPv4 tunelis"
 
 msgctxt "net-if-type"
 msgid "VMWare Virtual Network Interface (NAT)"
-msgstr ""
+msgstr "VMWare virtuālā tīkla saskarne (NAT)"
 
 msgctxt "net-if-type"
 msgid "VMWare Virtual Network Interface"
-msgstr ""
+msgstr "VMWare virtuālā tīkla saskarne"
 
 msgctxt "net-if-type"
 msgid "Personal Area Network (PAN)"
-msgstr ""
+msgstr "Personālās zonas tīkls (PAN)"
 
 msgctxt "net-if-type"
 msgid "Bluetooth"
-msgstr ""
+msgstr "Bluetooth"
 
 msgctxt "net-if-type"
 msgid "Bridge Interface"
-msgstr ""
+msgstr "Tilta saskarne"
 
 msgctxt "net-if-type"
 msgid "Hamachi Virtual Personal Network"
-msgstr ""
+msgstr "Hamachi virtuālais personālais tīkls"
 
 msgctxt "net-if-type"
 msgid "Intermediate Functional Block"
-msgstr ""
+msgstr "Starpposma funkcionālais bloks"
 
 msgctxt "net-if-type"
 msgid "GRE Network Tunnel"
-msgstr ""
+msgstr "GRE tīkla tunelis"
 
 msgctxt "net-if-type"
 msgid "Mesh Network"
-msgstr ""
+msgstr "Mesh tīkls"
 
 msgctxt "net-if-type"
 msgid "Wireless Master Interface"
-msgstr ""
+msgstr "Bezvadu galvenā saskarne"
 
 msgctxt "net-if-type"
 msgid "VirtualBox Virtual Network Interface"
-msgstr ""
+msgstr "VirtualBox virtuālās tīkla saskarne"
 
 msgctxt "net-if-type"
 msgid "Wireless (WAN)"
-msgstr ""
+msgstr "Bezvadu (WAN)"
 
 msgctxt "net-if-type"
 msgid "(Unknown)"
-msgstr ""
+msgstr "(Nezināms)"
 
 msgid "Network Interfaces"
-msgstr ""
+msgstr "Tīkla saskarnes"
 
 msgid "None Found"
-msgstr ""
+msgstr "Neviens neatrasts"
 
 msgid "Network Adapter Properties"
-msgstr ""
+msgstr "Tīkla adaptera īpašības"
 
 msgid "Interface Type"
-msgstr ""
+msgstr "Saskarnes tips"
 
 msgid "Hardware Address (MAC)"
-msgstr ""
+msgstr "Aparatūras adrese (MAC)"
 
 msgid "MTU"
-msgstr ""
+msgstr "MTU"
 
 msgid "Transfer Details"
-msgstr ""
+msgstr "Pārsūtīšanas detalizācija"
 
 msgid "Bytes Received"
-msgstr ""
+msgstr "Saņemtie baiti"
 
 msgid "Bytes Sent"
-msgstr ""
+msgstr "Nosūtītie baiti"
 
 msgid "dBm"
-msgstr ""
+msgstr "dBm"
 
 msgid "mW"
-msgstr ""
+msgstr "mW"
 
 msgid "Wireless Properties"
-msgstr ""
+msgstr "Bezvadu īpašības"
 
 msgid "Network Name (SSID)"
-msgstr ""
+msgstr "Tīkla nosaukums (SSID)"
 
 msgid "Bit Rate"
-msgstr ""
+msgstr "Bitu ātrums"
 
 msgid "Transmission Power"
-msgstr ""
+msgstr "Pārraides jauda"
 
 msgid "Link Quality"
-msgstr ""
+msgstr "Saites kvalitāte"
 
 msgid "Signal / Noise"
-msgstr ""
+msgstr "Signāls / troksnis"
 
 msgid "Internet Protocol (IPv4)"
-msgstr ""
+msgstr "Interneta protokols (IPv4)"
 
 msgid "(Not set)"
-msgstr ""
+msgstr "(Nav iestatīts)"
 
 msgid "Broadcast Address"
-msgstr ""
+msgstr "Plašsaziņas adrese"
 
 msgid "Benchmark stopped"
-msgstr ""
+msgstr "Benchmark pārtraukts"
 
 msgid "Benchmark failed. Check that the required tools are installed."
-msgstr ""
+msgstr "Benchmark neizdevās. Pārbaudiet, vai ir instalēti nepieciešamie rīki."
 
 msgid "Running benchmark…"
-msgstr ""
+msgstr "Palaižams benchmark…"
 
 msgid "_Stop"
-msgstr ""
+msgstr "_Apturēt"
 
 msgid "System information and benchmarks for UFlinux, based on HardInfo2."
 msgstr ""
+"Sistēmas informācija un benchmarki par UFlinux, pamatojoties uz HardInfo2."
 
 msgid "_Generate Report"
-msgstr ""
+msgstr "_Ģenerēt ziņojumu"
 
 msgid "_Download Data…"
-msgstr ""
+msgstr "_Lejupielādēt datus…"
 
 msgid "_Copy to Clipboard"
-msgstr ""
+msgstr "_Kopēt uz klipbordu"
 
 msgid "Search _Pages"
-msgstr ""
+msgstr "Meklēt _lapas"
 
 msgid "_Refresh"
-msgstr ""
+msgstr "_Atjaunināt"
 
 msgid "Show _Side Pane"
-msgstr ""
+msgstr "Parādīt _sānu paneli"
 
 # Matched against installed GNOME translation catalogs.
 msgid "_Search"
 msgstr "_Meklēt"
 
 msgid "Download Data on _Startup"
-msgstr ""
+msgstr "Lejupielādē dati par _Startup"
 
 msgid "Project _Website"
-msgstr ""
+msgstr "Projekts _Website"
 
 msgid "HardInfo2 User _Guide"
-msgstr ""
+msgstr "HardInfo2 lietotāja _rokasgrāmata"
 
 msgid "Open in _Store"
-msgstr ""
+msgstr "Atvērt _veikalā"
 
 msgid "_Report bug"
-msgstr ""
+msgstr "_Paziņot par kļūdu"
 
 msgid "_About System Information"
-msgstr ""
+msgstr "_Par sistēmas informāciju"
 
 msgid "_Quit"
-msgstr ""
+msgstr "_Aiziet"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Overview"
@@ -4827,152 +4958,157 @@ msgid "Main Menu"
 msgstr "Galvenā izvēlne"
 
 msgid "Find in Table"
-msgstr ""
+msgstr "Meklēt tabulā"
 
 msgid "Find in table"
-msgstr ""
+msgstr "Meklēt tabulā"
 
 msgid "Search pages"
-msgstr ""
+msgstr "Meklēt lapās"
 
 msgid "No matching pages"
-msgstr ""
+msgstr "Nav atbilstošu lapu"
 
 msgid "Could not generate the report"
-msgstr ""
+msgstr "Neizdevās ģenerēt ziņojumu"
 
 msgid "Could not save report"
-msgstr ""
+msgstr "Neizdevās saglabāt ziņojumu"
 
 # Matched against installed GNOME translation catalogs.
 msgid "_Close"
 msgstr "_Aizvērt"
 
 msgid "Report saved"
-msgstr ""
+msgstr "Ziņojums saglabāts"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Open"
 msgstr "Atvērt"
 
 msgid "Generating report…"
-msgstr ""
+msgstr "Ziņojuma ģenerēšana…"
 
 msgid "Save Report"
-msgstr ""
+msgstr "Saglabāt ziņojumu"
 
 msgid "Generate Report"
-msgstr ""
+msgstr "Ģenerēt ziņojumu"
 
 msgid "_Save…"
-msgstr ""
+msgstr "_Saglabāt…"
 
 msgid "Plain Text"
-msgstr ""
+msgstr "Vienkāršais teksts"
 
 msgid "Shell Dump"
-msgstr ""
+msgstr "Shell dumpis"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Format"
 msgstr "Formatēt"
 
 msgid "Sections"
-msgstr ""
+msgstr "Sadaļas"
 
 msgid ""
 "Reports may contain personal data. Only existing benchmark results are "
 "included."
 msgstr ""
+"Ziņojumi var saturēt personiskos datus. Iekļauti tikai esošie benchmark "
+"rezultāti."
 
 msgid "All"
-msgstr ""
+msgstr "Visi"
 
 msgid "No matches"
-msgstr ""
+msgstr "Nav atbilstību"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Copied to clipboard"
 msgstr "Kopēts starpliktuvē"
 
 msgid "Copy All Text"
-msgstr ""
+msgstr "Kopēt visu tekstu"
 
 msgid "Copy Selected Row"
-msgstr ""
+msgstr "Kopēt izvēlēto rindu"
 
 msgid "Copy All Rows"
-msgstr ""
+msgstr "Kopēt visas rindas"
 
 msgid "URL"
-msgstr ""
+msgstr "URL"
 
 msgid "Support URL"
-msgstr ""
+msgstr "Atbalsta URL"
 
 msgid "Wikipedia"
-msgstr ""
+msgstr "Wikipedia"
 
 msgid "Progress"
-msgstr ""
+msgstr "Gaita"
 
 msgid "Extra1"
-msgstr ""
+msgstr "Papildu1"
 
 msgid "Extra2"
-msgstr ""
+msgstr "Papildu2"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Unavailable"
 msgstr "Nav pieejams"
 
 msgid "No information available"
-msgstr ""
+msgstr "Nav pieejamas informācijas"
 
 msgid "System Overview"
-msgstr ""
+msgstr "Sistēmas pārskats"
 
 msgid "Hardware"
-msgstr ""
+msgstr "Aparatūra"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Software"
 msgstr "Programmatūra"
 
 msgid "Information unavailable"
-msgstr ""
+msgstr "Informācija nav pieejama"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Dismiss"
 msgstr "Atmest"
 
 msgid "Run Benchmark"
-msgstr ""
+msgstr "Palaidiet benchmarku"
 
 msgid "No data available"
-msgstr ""
+msgstr "Nav pieejamu datu"
 
 msgid "No entries were found for this section. Refresh to check again."
 msgstr ""
+"Šim sadaļai netika atrasti ieraksti. Atsvaidziniet, lai pārbaudītu atkal."
 
 #, c-format
 msgid "Invalid download for %s"
-msgstr ""
+msgstr "Nevalīds lejupielāde %s"
 
 msgid "Data downloaded"
-msgstr ""
+msgstr "Dati lejupielādēti"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Cancel"
 msgstr "Atcelt"
 
 msgid "Download Data"
-msgstr ""
+msgstr "Lejupielādēt datus"
 
 msgid "Download"
-msgstr ""
+msgstr "Lejupielādēt"
 
 msgid ""
 "Download databases from HardInfo2. Hardware details and benchmark results "
 "stay on this computer."
 msgstr ""
+"Lejupielādēt datubāzes no HardInfo2. Iekārtas detaļas un benchmark rezultāti"
+" paliek šajā datorā."

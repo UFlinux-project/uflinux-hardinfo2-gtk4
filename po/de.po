@@ -526,13 +526,13 @@ msgstr ""
 "Foundation, Inc., 51 Franklin St, Fifth Floor, Boston, MA 02110-1301 USA"
 
 msgid "_Generate Report"
-msgstr ""
+msgstr "_Bericht erstellen"
 
 msgid "_Synchronize"
 msgstr "_Synchronisieren"
 
 msgid "_Copy to Clipboard"
-msgstr ""
+msgstr "_In Zwischenablage kopieren"
 
 msgid "_Quit"
 msgstr "_Beenden"
@@ -541,10 +541,10 @@ msgid "_Refresh"
 msgstr "_Aktualisieren"
 
 msgid "Show _Side Pane"
-msgstr ""
+msgstr "_Seitenleiste anzeigen"
 
 msgid "_Search"
-msgstr ""
+msgstr "_Suchen"
 
 msgid "Synchronize On _Startup"
 msgstr ""
@@ -580,7 +580,7 @@ msgid "Search"
 msgstr "Suchen"
 
 msgid "Main Menu"
-msgstr ""
+msgstr "Hauptmenü"
 
 msgid "Save File"
 msgstr "Datei speichern"
@@ -635,7 +635,7 @@ msgid "Benchmark"
 msgstr "Referenzwert"
 
 msgid "Dismiss"
-msgstr ""
+msgstr "Schließen"
 
 #, c-format
 msgid "%s - System Information and Benchmark"
@@ -691,22 +691,22 @@ msgid "Updating..."
 msgstr "Aktualisiere…."
 
 msgid "Progress"
-msgstr ""
+msgstr "Fortschritt"
 
 msgid "Name"
 msgstr "Name"
 
 msgid "Extra1"
-msgstr ""
+msgstr "Zusatz 1"
 
 msgid "Extra2"
-msgstr ""
+msgstr "Zusatz 2"
 
 msgid "Value"
 msgstr "Wert"
 
 msgid "_Close"
-msgstr ""
+msgstr "_Schließen"
 
 msgid ""
 "<big><b>Synchronize with Central Database</b></big>\n"
@@ -781,7 +781,7 @@ msgid ""
 msgstr "Bitte bewegen Sie Ihre Maus nicht und drücken Sie keine Tasten."
 
 msgid "_Stop"
-msgstr ""
+msgstr "_Stopp"
 
 msgid "Benchmarks"
 msgstr "Benchmarks"
@@ -1018,7 +1018,7 @@ msgid "Results in FPS. Higher is better."
 msgstr "Ergebnisse in Bildern pro Sekunde (FPS). Höhere Werte sind besser."
 
 msgid "GPU Benchmarking..."
-msgstr ""
+msgstr "GPU-Benchmark läuft..."
 
 msgid "Summary"
 msgstr "Zusammenfassung"
@@ -5608,3 +5608,181 @@ msgstr "RAM"
 
 #~ msgid "Stop"
 #~ msgstr "Stopp"
+
+msgid "Cancel"
+msgstr "Abbrechen"
+
+msgid "Hardware"
+msgstr "Hardware"
+
+msgid "No matches"
+msgstr "Keine Treffer"
+
+msgid "Overview"
+msgstr "Übersicht"
+
+msgid "Software"
+msgstr "Software"
+
+msgid "Deprecated. Benchmark uploads have been removed."
+msgstr "Veraltet. Benchmark-Uploads wurden entfernt."
+
+msgid ""
+"The --user-note option is ignored. Benchmark uploads have been removed."
+msgstr ""
+"Die Option --user-note wird ignoriert. Benchmark-Uploads wurden entfernt."
+
+msgid "UFlinux System Information"
+msgstr "UFlinux Systeminformationen"
+
+msgid "Benchmark comparisons"
+msgstr "Benchmark-Vergleiche"
+
+msgid "Benchmark stopped"
+msgstr "Benchmark gestoppt"
+
+msgid "Benchmark failed. Check that the required tools are installed."
+msgstr ""
+"Benchmark fehlgeschlagen. Prüfen Sie, ob die erforderlichen Tools "
+"installiert sind."
+
+msgid "Running benchmark…"
+msgstr "Benchmark wird ausgeführt…"
+
+msgid "System information and benchmarks for UFlinux, based on HardInfo2."
+msgstr ""
+"Systeminformationen und Benchmarks für UFlinux, basierend auf HardInfo2."
+
+msgid "_Download Data…"
+msgstr "_Daten herunterladen…"
+
+msgid "Search _Pages"
+msgstr "_Seiten durchsuchen"
+
+msgid "Download Data on _Startup"
+msgstr "Daten beim _Start herunterladen"
+
+msgid "Project _Website"
+msgstr "Projekt-_Website"
+
+msgid "HardInfo2 User _Guide"
+msgstr "HardInfo2-Benutzer-_Handbuch"
+
+msgid "Open in _Store"
+msgstr "Im _Store öffnen"
+
+msgid "_About System Information"
+msgstr "_Über Systeminformationen"
+
+msgid "Toggle Sidebar"
+msgstr "Seitenleiste umschalten"
+
+msgid "Find in Table"
+msgstr "In Tabelle suchen"
+
+msgid "Find in table"
+msgstr "In Tabelle suchen"
+
+msgid "Search pages"
+msgstr "Seiten durchsuchen"
+
+msgid "No matching pages"
+msgstr "Keine passenden Seiten"
+
+msgid "Could not generate the report"
+msgstr "Der Bericht konnte nicht erstellt werden"
+
+msgid "Could not save report"
+msgstr "Bericht konnte nicht gespeichert werden"
+
+msgid "Report saved"
+msgstr "Bericht gespeichert"
+
+msgid "Open"
+msgstr "Öffnen"
+
+msgid "Generating report…"
+msgstr "Bericht wird erstellt…"
+
+msgid "Save Report"
+msgstr "Bericht speichern"
+
+msgid "_Save…"
+msgstr "_Speichern…"
+
+msgid "Plain Text"
+msgstr "Einfacher Text"
+
+msgid "Shell Dump"
+msgstr "Shell-Dump"
+
+msgid "Format"
+msgstr "Format"
+
+msgid "Sections"
+msgstr "Abschnitte"
+
+msgid ""
+"Reports may contain personal data. Only existing benchmark results are "
+"included."
+msgstr ""
+"Berichte können personenbezogene Daten enthalten. Es werden nur vorhandene "
+"Benchmark-Ergebnisse aufgenommen."
+
+msgid "All"
+msgstr "Alle"
+
+msgid "Copied to clipboard"
+msgstr "In die Zwischenablage kopiert"
+
+msgid "Copy All Text"
+msgstr "Gesamten Text kopieren"
+
+msgid "Copy Selected Row"
+msgstr "Ausgewählte Zeile kopieren"
+
+msgid "Copy All Rows"
+msgstr "Alle Zeilen kopieren"
+
+msgid "Unavailable"
+msgstr "Nicht verfügbar"
+
+msgid "No information available"
+msgstr "Keine Informationen verfügbar"
+
+msgid "System Overview"
+msgstr "Systemübersicht"
+
+msgid "Information unavailable"
+msgstr "Informationen nicht verfügbar"
+
+msgid "Run Benchmark"
+msgstr "Benchmark ausführen"
+
+msgid "No data available"
+msgstr "Keine Daten verfügbar"
+
+msgid "No entries were found for this section. Refresh to check again."
+msgstr ""
+"Für diesen Abschnitt wurden keine Einträge gefunden. Aktualisieren Sie die "
+"Ansicht, um erneut zu prüfen."
+
+#, c-format
+msgid "Invalid download for %s"
+msgstr "Ungültiger Download für %s"
+
+msgid "Data downloaded"
+msgstr "Daten heruntergeladen"
+
+msgid "Download Data"
+msgstr "Daten herunterladen"
+
+msgid "Download"
+msgstr "Herunterladen"
+
+msgid ""
+"Download databases from HardInfo2. Hardware details and benchmark results "
+"stay on this computer."
+msgstr ""
+"Datenbanken von HardInfo2 herunterladen. Hardwaredetails und Benchmark-"
+"Ergebnisse bleiben auf diesem Computer."

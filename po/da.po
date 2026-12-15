@@ -518,13 +518,13 @@ msgstr ""
 "Franklin St, Fifth Floor, Boston, MA 02110-1301 USA"
 
 msgid "_Generate Report"
-msgstr ""
+msgstr "_Generér rapport"
 
 msgid "_Synchronize"
 msgstr "_Synkroniser"
 
 msgid "_Copy to Clipboard"
-msgstr ""
+msgstr "_Kopiér til udklipsholder"
 
 msgid "_Quit"
 msgstr "_Afslut"
@@ -533,10 +533,10 @@ msgid "_Refresh"
 msgstr "_Opdater"
 
 msgid "Show _Side Pane"
-msgstr ""
+msgstr "Vis _sidepanel"
 
 msgid "_Search"
-msgstr ""
+msgstr "_Søg"
 
 msgid "Synchronize On _Startup"
 msgstr ""
@@ -572,7 +572,7 @@ msgid "Search"
 msgstr "Søg"
 
 msgid "Main Menu"
-msgstr ""
+msgstr "Hovedmenu"
 
 msgid "Save File"
 msgstr "Gem fil"
@@ -627,7 +627,7 @@ msgid "Benchmark"
 msgstr "Benchmark"
 
 msgid "Dismiss"
-msgstr ""
+msgstr "Afvise"
 
 #, c-format
 msgid "%s - System Information and Benchmark"
@@ -683,22 +683,22 @@ msgid "Updating..."
 msgstr "Opdaterer..."
 
 msgid "Progress"
-msgstr ""
+msgstr "Fremdrift"
 
 msgid "Name"
 msgstr "Navn"
 
 msgid "Extra1"
-msgstr ""
+msgstr "Ekstra1"
 
 msgid "Extra2"
-msgstr ""
+msgstr "Ekstra2"
 
 msgid "Value"
 msgstr "Værdi"
 
 msgid "_Close"
-msgstr ""
+msgstr "_Luk"
 
 msgid ""
 "<big><b>Synchronize with Central Database</b></big>\n"
@@ -775,7 +775,7 @@ msgstr ""
 "eller trykke på taster."
 
 msgid "_Stop"
-msgstr ""
+msgstr "_Stop"
 
 msgid "Benchmarks"
 msgstr "Benchmarks"
@@ -1009,7 +1009,7 @@ msgid "Results in FPS. Higher is better."
 msgstr "Resultater i FPS. Højere er bedre."
 
 msgid "GPU Benchmarking..."
-msgstr ""
+msgstr "GPU-benchmarking..."
 
 msgid "Summary"
 msgstr "Sammendrag"
@@ -5507,3 +5507,177 @@ msgstr "RAM"
 
 #~ msgid "Stop"
 #~ msgstr "Stop"
+
+msgid "Cancel"
+msgstr "Annuller"
+
+msgid "Overview"
+msgstr "Oversigt"
+
+msgid "Software"
+msgstr "Programmel"
+
+msgid "Deprecated. Benchmark uploads have been removed."
+msgstr "Forældet. Benchmark-upload er blevet fjernet."
+
+msgid ""
+"The --user-note option is ignored. Benchmark uploads have been removed."
+msgstr "Muligheden --user-note ignoreres. Benchmark-upload er blevet fjernet."
+
+msgid "UFlinux System Information"
+msgstr "UFlinux Systeminformation"
+
+msgid "Benchmark comparisons"
+msgstr "Benchmark-sammenligninger"
+
+msgid "Benchmark stopped"
+msgstr "Benchmark stoppet"
+
+msgid "Benchmark failed. Check that the required tools are installed."
+msgstr "Benchmark fejlede. Tjek, at de nødvendige værktøjer er installeret."
+
+msgid "Running benchmark…"
+msgstr "Kører benchmark…"
+
+msgid "System information and benchmarks for UFlinux, based on HardInfo2."
+msgstr "Systeminformation og benchmarks til UFlinux, baseret på HardInfo2."
+
+msgid "_Download Data…"
+msgstr "_Hent data…"
+
+msgid "Search _Pages"
+msgstr "Søg _sider"
+
+msgid "Download Data on _Startup"
+msgstr "Hent data ved _start"
+
+msgid "Project _Website"
+msgstr "Projektets _webside"
+
+msgid "HardInfo2 User _Guide"
+msgstr "HardInfo2-brugervejledning"
+
+msgid "Open in _Store"
+msgstr "Åbn i _butik"
+
+msgid "_About System Information"
+msgstr "Om _systeminformation"
+
+msgid "Toggle Sidebar"
+msgstr "Skift sidepanel"
+
+msgid "Find in Table"
+msgstr "Find i tabel"
+
+msgid "Find in table"
+msgstr "Find i tabel"
+
+msgid "Search pages"
+msgstr "Søg sider"
+
+msgid "No matching pages"
+msgstr "Ingen matchende sider"
+
+msgid "Could not generate the report"
+msgstr "Kunne ikke generere rapporten"
+
+msgid "Could not save report"
+msgstr "Kunne ikke gemme rapporten"
+
+msgid "Report saved"
+msgstr "Rapport gemt"
+
+msgid "Open"
+msgstr "Åbn"
+
+msgid "Generating report…"
+msgstr "Genererer rapport…"
+
+msgid "Save Report"
+msgstr "Gem rapport"
+
+msgid "_Save…"
+msgstr "_Gem…"
+
+msgid "Plain Text"
+msgstr "Rentekst"
+
+msgid "Shell Dump"
+msgstr "Skaldump"
+
+msgid "Format"
+msgstr "Format"
+
+msgid "Sections"
+msgstr "Sektioner"
+
+msgid ""
+"Reports may contain personal data. Only existing benchmark results are "
+"included."
+msgstr ""
+"Rapporter kan indeholde personlige data. Kun eksisterende "
+"benchmarkresultater er inkluderet."
+
+msgid "All"
+msgstr "Alle"
+
+msgid "No matches"
+msgstr "Ingen overensstemmelser"
+
+msgid "Copied to clipboard"
+msgstr "Kopieret til udklipsholder"
+
+msgid "Copy All Text"
+msgstr "Kopiér al tekst"
+
+msgid "Copy Selected Row"
+msgstr "Kopiér valgt række"
+
+msgid "Copy All Rows"
+msgstr "Kopiér alle rækker"
+
+msgid "Unavailable"
+msgstr "Ikke tilgængelig"
+
+msgid "No information available"
+msgstr "Ingen information tilgængelig"
+
+msgid "System Overview"
+msgstr "Systemoversigt"
+
+msgid "Hardware"
+msgstr "Hardware"
+
+msgid "Information unavailable"
+msgstr "Information ikke tilgængelig"
+
+msgid "Run Benchmark"
+msgstr "Kør benchmark"
+
+msgid "No data available"
+msgstr "Ingen data tilgængelige"
+
+msgid "No entries were found for this section. Refresh to check again."
+msgstr ""
+"Der blev ikke fundet nogen poster i denne sektion. Opdater for at tjekke "
+"igen."
+
+#, c-format
+msgid "Invalid download for %s"
+msgstr "Ugyldig download af %s"
+
+msgid "Data downloaded"
+msgstr "Data downloadet"
+
+msgid "Download Data"
+msgstr "Download data"
+
+msgid "Download"
+msgstr "Hent"
+
+msgid ""
+"Download databases from HardInfo2. Hardware details and benchmark results "
+"stay on this computer."
+msgstr ""
+"Download databaser fra HardInfo2. Hardwaredetaljer og benchmark-resultater "
+"forbliver på denne computer."

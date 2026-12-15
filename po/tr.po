@@ -526,13 +526,13 @@ msgstr ""
 "Fifth Floor, Boston, MA 02110-1301 USA adresine yazın"
 
 msgid "_Generate Report"
-msgstr ""
+msgstr "_Rapor Oluştur"
 
 msgid "_Synchronize"
 msgstr "_Eşzamanla"
 
 msgid "_Copy to Clipboard"
-msgstr ""
+msgstr "_Panoya Kopyala"
 
 msgid "_Quit"
 msgstr "_Çık"
@@ -541,10 +541,10 @@ msgid "_Refresh"
 msgstr "_Yenile"
 
 msgid "Show _Side Pane"
-msgstr ""
+msgstr "Yan _Paneli'ni Göster"
 
 msgid "_Search"
-msgstr ""
+msgstr "_Ara"
 
 msgid "Synchronize On _Startup"
 msgstr ""
@@ -580,7 +580,7 @@ msgid "Search"
 msgstr "Ara"
 
 msgid "Main Menu"
-msgstr ""
+msgstr "Ana Menü"
 
 msgid "Save File"
 msgstr "Dosya Kaydet"
@@ -635,7 +635,7 @@ msgid "Benchmark"
 msgstr "Karşılaştırma"
 
 msgid "Dismiss"
-msgstr ""
+msgstr "Kapat"
 
 #, c-format
 msgid "%s - System Information and Benchmark"
@@ -691,22 +691,22 @@ msgid "Updating..."
 msgstr "Güncelleniyor..."
 
 msgid "Progress"
-msgstr ""
+msgstr "İlerleme"
 
 msgid "Name"
 msgstr "İsim"
 
 msgid "Extra1"
-msgstr ""
+msgstr "Ek1"
 
 msgid "Extra2"
-msgstr ""
+msgstr "Ek2"
 
 msgid "Value"
 msgstr "Değer"
 
 msgid "_Close"
-msgstr ""
+msgstr "_Kapat"
 
 msgid ""
 "<big><b>Synchronize with Central Database</b></big>\n"
@@ -782,7 +782,7 @@ msgstr ""
 "veya herhangi bir tuşa basmayın."
 
 msgid "_Stop"
-msgstr ""
+msgstr "_Durdur"
 
 msgid "Benchmarks"
 msgstr "Kıyaslamalar"
@@ -1018,7 +1018,7 @@ msgid "Results in FPS. Higher is better."
 msgstr "FPS olarak sonuçlar. Daha yüksek daha iyidir."
 
 msgid "GPU Benchmarking..."
-msgstr ""
+msgstr "GPU Testi Çalıştırılıyor..."
 
 msgid "Summary"
 msgstr "Özet"
@@ -5532,3 +5532,175 @@ msgstr "RAM"
 
 #~ msgid "Stop"
 #~ msgstr "Durdur"
+
+msgid "Cancel"
+msgstr "İptal"
+
+msgid "Overview"
+msgstr "Genel Görünüm"
+
+msgid "Software"
+msgstr "Yazılım"
+
+msgid "Deprecated. Benchmark uploads have been removed."
+msgstr "Kullanımdan kaldırıldı. Test yüklemeleri kaldırıldı."
+
+msgid ""
+"The --user-note option is ignored. Benchmark uploads have been removed."
+msgstr "--user-note seçeneği yok sayılır. Test yüklemeleri kaldırıldı."
+
+msgid "UFlinux System Information"
+msgstr "UFlinux Sistem Bilgisi"
+
+msgid "Benchmark comparisons"
+msgstr "Karşılaştırmalı testler"
+
+msgid "Benchmark stopped"
+msgstr "Test durduruldu"
+
+msgid "Benchmark failed. Check that the required tools are installed."
+msgstr "Test başarısız oldu. Gerekli araçların yüklü olduğundan emin olun."
+
+msgid "Running benchmark…"
+msgstr "Test çalıştırılıyor…"
+
+msgid "System information and benchmarks for UFlinux, based on HardInfo2."
+msgstr "UFlinux için HardInfo2 tabanlı sistem bilgisi ve testler."
+
+msgid "_Download Data…"
+msgstr "Verileri İndir…"
+
+msgid "Search _Pages"
+msgstr "Sayfaları Ara"
+
+msgid "Download Data on _Startup"
+msgstr "Başlangıçta Verileri İndir"
+
+msgid "Project _Website"
+msgstr "Proje Web Sitesi"
+
+msgid "HardInfo2 User _Guide"
+msgstr "HardInfo2 Kullanıcı Kılavuzu"
+
+msgid "Open in _Store"
+msgstr "Mağazada Aç"
+
+msgid "_About System Information"
+msgstr "Sistem Bilgisi Hakkında"
+
+msgid "Toggle Sidebar"
+msgstr "Kenar Çubuğunu Değiştir"
+
+msgid "Find in Table"
+msgstr "Tabloda Bul"
+
+msgid "Find in table"
+msgstr "Tabloda bul"
+
+msgid "Search pages"
+msgstr "Sayfaları ara"
+
+msgid "No matching pages"
+msgstr "Eşleşen sayfa yok"
+
+msgid "Could not generate the report"
+msgstr "Rapor oluşturulamadı"
+
+msgid "Could not save report"
+msgstr "Rapor kaydedilemedi"
+
+msgid "Report saved"
+msgstr "Rapor kaydedildi"
+
+msgid "Open"
+msgstr "Aç"
+
+msgid "Generating report…"
+msgstr "Rapor oluşturuluyor…"
+
+msgid "Save Report"
+msgstr "Raporu Kaydet"
+
+msgid "_Save…"
+msgstr "Kaydet…"
+
+msgid "Plain Text"
+msgstr "Düz Metin"
+
+msgid "Shell Dump"
+msgstr "Kabuk Dökümü"
+
+msgid "Format"
+msgstr "Biçim"
+
+msgid "Sections"
+msgstr "Bölümler"
+
+msgid ""
+"Reports may contain personal data. Only existing benchmark results are "
+"included."
+msgstr ""
+"Raporlar kişisel veriler içerebilir. Yalnızca mevcut benchmark sonuçları "
+"dahil edilir."
+
+msgid "All"
+msgstr "Tümü"
+
+msgid "No matches"
+msgstr "Eşleşme yok"
+
+msgid "Copied to clipboard"
+msgstr "Panoya kopyalandı"
+
+msgid "Copy All Text"
+msgstr "Tüm Metni Kopyala"
+
+msgid "Copy Selected Row"
+msgstr "Seçili Satırı Kopyala"
+
+msgid "Copy All Rows"
+msgstr "Tüm Satırları Kopyala"
+
+msgid "Unavailable"
+msgstr "Mevcut değil"
+
+msgid "No information available"
+msgstr "Bilgi mevcut değil"
+
+msgid "System Overview"
+msgstr "Sistem Genel Bakış"
+
+msgid "Hardware"
+msgstr "Donanım"
+
+msgid "Information unavailable"
+msgstr "Bilgi mevcut değil"
+
+msgid "Run Benchmark"
+msgstr "Benchmark Çalıştır"
+
+msgid "No data available"
+msgstr "Veri mevcut değil"
+
+msgid "No entries were found for this section. Refresh to check again."
+msgstr "Bu bölüm için kayıt bulunamadı. Tekrar kontrol etmek için yenileyin."
+
+#, c-format
+msgid "Invalid download for %s"
+msgstr "%s için geçersiz indirme"
+
+msgid "Data downloaded"
+msgstr "Veriler indirildi"
+
+msgid "Download Data"
+msgstr "Verileri İndir"
+
+msgid "Download"
+msgstr "İndir"
+
+msgid ""
+"Download databases from HardInfo2. Hardware details and benchmark results "
+"stay on this computer."
+msgstr ""
+"Veritabanlarını HardInfo2'den indirin. Donanım ayrıntıları ve referans test "
+"sonuçları bu bilgisayarda kalır."

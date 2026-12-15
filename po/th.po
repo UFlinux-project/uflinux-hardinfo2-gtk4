@@ -12,303 +12,305 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 
 msgid "Little Endian"
-msgstr ""
+msgstr "ลิตเทิลอีนเดียน"
 
 msgid "Big Endian"
-msgstr ""
+msgstr "บิ๊กอีนเดียน"
 
 msgid "Frequency Scaling"
-msgstr ""
+msgstr "การปรับสเกลความถี่"
 
 msgid "Minimum"
-msgstr ""
+msgstr "ค่าต่ำสุด"
 
 msgid "kHz"
-msgstr ""
+msgstr "kHz"
 
 msgid "Maximum"
-msgstr ""
+msgstr "ค่าสูงสุด"
 
 msgid "Current"
-msgstr ""
+msgstr "ค่าปัจจุบัน"
 
 msgid "Transition Latency"
-msgstr ""
+msgstr "ความหน่วงในการเปลี่ยนผ่าน"
 
 msgid "ns"
-msgstr ""
+msgstr "ns"
 
 msgid "Governor"
-msgstr ""
+msgstr "กัวร์เนอร์"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Driver"
 msgstr "ไดรเวอร์"
 
 msgid "(Not Available)"
-msgstr ""
+msgstr "(ไม่พร้อมใช้งาน)"
 
 msgid "Socket"
-msgstr ""
+msgstr "ซ็อกเก็ต"
 
 msgid "Core"
-msgstr ""
+msgstr "คอร์"
 
 msgid "Book"
-msgstr ""
+msgstr "หนังสือ"
 
 msgid "Drawer"
-msgstr ""
+msgstr "ลิ้นชัก"
 
 msgid "Topology"
-msgstr ""
+msgstr "โทโพโลยี"
 
 msgid "ID"
-msgstr ""
+msgstr "ID"
 
 msgid "BIOS Information"
-msgstr ""
+msgstr "BIOS ข้อมูล"
 
 # Matched against installed GNOME translation catalogs.
 msgid "System"
 msgstr "ระบบ"
 
 msgid "Base Board"
-msgstr ""
+msgstr "เบสบอร์ด"
 
 msgid "Chassis"
-msgstr ""
+msgstr "แชสซี"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Processor"
 msgstr "หน่วยประมวลผล"
 
 msgid "Memory Controller"
-msgstr ""
+msgstr "คอนโทรลเลอร์หน่วยความจำ"
 
 msgid "Memory Module"
-msgstr ""
+msgstr "โมดูลหน่วยความจำ"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Cache"
 msgstr "แคช"
 
 msgid "Port Connector"
-msgstr ""
+msgstr "ตัวเชื่อมต่อพอร์ต"
 
 msgid "System Slots"
-msgstr ""
+msgstr "สล็อตระบบ"
 
 msgid "On Board Devices"
-msgstr ""
+msgstr "อุปกรณ์บนบอร์ด"
 
 msgid "OEM Strings"
-msgstr ""
+msgstr "สตริง OEM"
 
 msgid "System Configuration Options"
-msgstr ""
+msgstr "ตัวเลือกการกำหนดค่าระบบ"
 
 msgid "BIOS Language"
-msgstr ""
+msgstr "BIOS ภาษา"
 
 msgid "Group Associations"
-msgstr ""
+msgstr "การเชื่อมโยงกลุ่ม"
 
 msgid "System Event Log"
-msgstr ""
+msgstr "บันทึกเหตุการณ์ระบบ"
 
 msgid "Physical Memory Array"
-msgstr ""
+msgstr "อาร์เรย์หน่วยความจำทางกายภาพ"
 
 msgid "Memory Device"
-msgstr ""
+msgstr "อุปกรณ์หน่วยความจำ"
 
 msgid "32-bit Memory Error"
-msgstr ""
+msgstr "ข้อผิดพลาดหน่วยความจำ 32 บิต"
 
 msgid "Memory Array Mapped Address"
-msgstr ""
+msgstr "ที่อยู่แมปของอาร์เรย์หน่วยความจำ"
 
 msgid "Memory Device Mapped Address"
-msgstr ""
+msgstr "ที่อยู่แมปของอุปกรณ์หน่วยความจำ"
 
 msgid "Built-in Pointing Device"
-msgstr ""
+msgstr "อุปกรณ์ชี้แบบในตัว"
 
 msgid "Portable Battery"
-msgstr ""
+msgstr "แบตเตอรี่พกพา"
 
 msgid "System Reset"
-msgstr ""
+msgstr "การรีเซ็ตระบบ"
 
 msgid "Hardware Security"
-msgstr ""
+msgstr "ความปลอดภัยฮาร์ดแวร์"
 
 msgid "System Power Controls"
-msgstr ""
+msgstr "การควบคุมพลังงานของระบบ"
 
 msgid "Voltage Probe"
-msgstr ""
+msgstr "โพรบแรงดันไฟฟ้า"
 
 msgid "Cooling Device"
-msgstr ""
+msgstr "อุปกรณ์ทำความเย็น"
 
 msgid "Temperature Probe"
-msgstr ""
+msgstr "โพรบอุณหภูมิ"
 
 msgid "Electrical Current Probe"
-msgstr ""
+msgstr "โพรบกระแสไฟฟ้า"
 
 msgid "Out-of-band Remote Access"
-msgstr ""
+msgstr "การเข้าถึงระยะไกลนอกแบนด์"
 
 msgid "Boot Integrity Services"
-msgstr ""
+msgstr "บริการความสมบูรณ์ของการบูต"
 
 msgid "System Boot"
-msgstr ""
+msgstr "การบูตระบบ"
 
 msgid "64-bit Memory Error"
-msgstr ""
+msgstr "ข้อผิดพลาดหน่วยความจำ 64 บิต"
 
 msgid "Management Device"
-msgstr ""
+msgstr "อุปกรณ์จัดการ"
 
 msgid "Management Device Component"
-msgstr ""
+msgstr "องค์ประกอบของอุปกรณ์จัดการ"
 
 msgid "Management Device Threshold Data"
-msgstr ""
+msgstr "ข้อมูลเกณฑ์ของอุปกรณ์จัดการ"
 
 msgid "Memory Channel"
-msgstr ""
+msgstr "ช่องหน่วยความจำ"
 
 msgid "IPMI Device"
-msgstr ""
+msgstr "อุปกรณ์ IPMI"
 
 msgid "Power Supply"
-msgstr ""
+msgstr "แหล่งจ่ายไฟ"
 
 msgid "Additional Information"
-msgstr ""
+msgstr "ข้อมูลเพิ่มเติม"
 
 msgid "Onboard Device"
-msgstr ""
+msgstr "อุปกรณ์บนเดสก์ท็อป"
 
 msgid "Invalid chassis type (0)"
-msgstr ""
+msgstr "ประเภทเชสซีไม่ถูกต้อง (0)"
 
 msgid "Unknown chassis type"
-msgstr ""
+msgstr "ประเภทเชสซีไม่ทราบ"
 
 msgid "Desktop"
-msgstr ""
+msgstr "เดสก์ท็อป"
 
 msgid "Low-profile Desktop"
-msgstr ""
+msgstr "เดสก์ท็อปแบบโปรไฟล์ต่ำ"
 
 msgid "Pizza Box"
-msgstr ""
+msgstr "พิซซ่าบ็อกซ์"
 
 msgid "Mini Tower"
-msgstr ""
+msgstr "มินิเทอร์เรียร์"
 
 msgid "Tower"
-msgstr ""
+msgstr "เทอร์เรียร์"
 
 msgid "Portable"
-msgstr ""
+msgstr "แบบพกพา"
 
 msgid "Laptop"
-msgstr ""
+msgstr "แล็ปท็อป"
 
 msgid "Notebook"
-msgstr ""
+msgstr "โน้ตบุ๊ก"
 
 msgid "Handheld"
-msgstr ""
+msgstr "อุปกรณ์พกพา"
 
 msgid "Docking Station"
-msgstr ""
+msgstr "สถานีด็อกกิ้ง"
 
 msgid "All-in-one"
-msgstr ""
+msgstr "ออลอินวัน"
 
 msgid "Subnotebook"
-msgstr ""
+msgstr "ซับโน้ตบุ๊ก"
 
 msgid "Space-saving"
-msgstr ""
+msgstr "ประหยัดพื้นที่"
 
 msgid "Lunch Box"
-msgstr ""
+msgstr "กล่องใส่อาหารกลางวัน"
 
 msgid "Main Server Chassis"
-msgstr ""
+msgstr "เคสเซิร์ฟเวอร์หลัก"
 
 msgid "Expansion Chassis"
-msgstr ""
+msgstr "เคสขยาย"
 
 msgid "Sub Chassis"
-msgstr ""
+msgstr "เคสย่อย"
 
 msgid "Bus Expansion Chassis"
-msgstr ""
+msgstr "เคสขยายบัส"
 
 msgid "Peripheral Chassis"
-msgstr ""
+msgstr "เชสสิสแบบเพอริเฟอรัล"
 
 msgid "RAID Chassis"
-msgstr ""
+msgstr "เชสสิส RAID"
 
 msgid "Rack Mount Chassis"
-msgstr ""
+msgstr "เชสสิสแบบติดตั้งในแร็ก"
 
 msgid "Sealed-case PC"
-msgstr ""
+msgstr "พีซีแบบเคสปิดผนึก"
 
 msgid "Multi-system"
-msgstr ""
+msgstr "ระบบหลายระบบ"
 
 msgid "CompactPCI"
-msgstr ""
+msgstr "CompactPCI"
 
 msgid "AdvancedTCA"
-msgstr ""
+msgstr "AdvancedTCA"
 
 msgid "Blade"
-msgstr ""
+msgstr "เบลด"
 
 msgid "Blade Enclosing"
-msgstr ""
+msgstr "ฝาครอบเบลด"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Tablet"
 msgstr "แท็บเล็ต"
 
 msgid "Convertible"
-msgstr ""
+msgstr "แบบแปลงรูปแบบได้"
 
 msgid "Detachable"
-msgstr ""
+msgstr "แบบถอดออกได้"
 
 msgid "IoT Gateway"
-msgstr ""
+msgstr "เกตเวย์ IoT"
 
 msgid "Embedded PC"
-msgstr ""
+msgstr "พีซีแบบฝังตัว"
 
 msgid "Mini PC"
-msgstr ""
+msgstr "มินิพีซี"
 
 msgid "Stick PC"
-msgstr ""
+msgstr "สติ๊กพีซี"
 
 #, c-format
 msgid ""
 "Copyright (C) 2003-2023 L. A. F. Pereira. 2024-%d Hardinfo2 Project.\n"
 "\n"
 msgstr ""
+"ลิขสิทธิ์ (C) 2003-2023 L. A. F. Pereira. 2024-%d โครงการ Hardinfo2.\n"
+"\n"
 
 #, c-format
 msgid ""
@@ -326,10 +328,10 @@ msgstr ""
 
 #, c-format
 msgid "Unknown benchmark ``%s''\n"
-msgstr ""
+msgstr "เบนช์มาร์กที่ไม่รู้จัก ``%s''\n"
 
 msgid "Don't know what to do. Exiting."
-msgstr ""
+msgstr "ไม่รู้ว่าจะทำอย่างไร กำลังออก"
 
 # Matched against installed GNOME translation catalogs.
 msgid "(None)"
@@ -357,131 +359,137 @@ msgstr[0] ""
 
 #, c-format
 msgid "%.1f B"
-msgstr ""
+msgstr "%.1f B"
 
 #, c-format
 msgid "%.1f KiB"
-msgstr ""
+msgstr "%.1f KiB"
 
 #, c-format
 msgid "%.1f MiB"
-msgstr ""
+msgstr "%.1f MiB"
 
 #, c-format
 msgid "%.1f GiB"
-msgstr ""
+msgstr "%.1f GiB"
 
 #, c-format
 msgid "%.1f TiB"
-msgstr ""
+msgstr "%.1f TiB"
 
 #, c-format
 msgid "%.1f PiB"
-msgstr ""
+msgstr "%.1f PiB"
 
 msgid "do not print status messages to standard output"
-msgstr ""
+msgstr "อย่าพิมพ์ข้อความสถานะไปยังเอาต์พุตมาตรฐาน"
 
 msgid "creates a report and prints to standard output"
-msgstr ""
+msgstr "สร้างรายงานและพิมพ์ไปยังเอาต์พุตมาตรฐาน"
 
 msgid "chooses a report format ([text], html)"
-msgstr ""
+msgstr "เลือกรูปแบบรายงาน ([text], html)"
 
 msgid "search for a topic in CLI report (-t getlist shows available)"
-msgstr ""
+msgstr "ค้นหาหัวข้อในรายงาน CLI (-t getlist แสดงรายการที่มีอยู่)"
 
 msgid "search for a topic in Cached CLI report (-t getlist shows available)"
-msgstr ""
+msgstr "ค้นหาหัวข้อในรายงาน CLI แบบเก็บค้าง (-t getlist แสดงรายการที่มีอยู่)"
 
 msgid "run single benchmark eg. -b 'FPU FFT' (Default all Benchmarks runs)"
 msgstr ""
+"เรียกใช้เบนช์มาร์กเดี่ยว เช่น -b 'FPU FFT' "
+"(ค่าเริ่มต้นคือเรียกใช้เบนช์มาร์กทั้งหมด)"
 
 msgid "Deprecated. Benchmark uploads have been removed."
-msgstr ""
+msgstr "ล้าสมัยแล้ว การอัปโหลดเบนช์มาร์กถูกลบออกแล้ว"
 
 msgid "benchmark result format ([short], conf, shell)"
-msgstr ""
+msgstr "รูปแบบผลลัพธ์เบนช์มาร์ก ([short], conf, shell)"
 
 msgid ""
 "maximum number of benchmark results to include (-1 for no limit, default is "
 "250)"
 msgstr ""
+"จำนวนสูงสุดของผลลัพธ์เบนช์มาร์กที่จะรวม (-1 หมายถึงไม่จำกัด ค่าเริ่มต้นคือ "
+"250)"
 
 msgid "shows program version and quit"
-msgstr ""
+msgstr "แสดงเวอร์ชันโปรแกรมแล้วออก"
 
 msgid "do not run benchmarks"
-msgstr ""
+msgstr "อย่าเรียกใช้เบนช์มาร์ก"
 
 msgid "show all details"
-msgstr ""
+msgstr "แสดงรายละเอียดทั้งหมด"
 
 msgid "- System Information and Benchmark"
-msgstr ""
+msgstr "- ข้อมูลระบบและการทดสอบประสิทธิภาพ"
 
 #, c-format
 msgid ""
 "Unrecognized arguments.\n"
 "Try ``%s --help'' for more information.\n"
 msgstr ""
+"อาร์กิวเมนต์ที่ไม่รู้จัก\n"
+"ลองใช้ ``%s --help'' เพื่อดูข้อมูลเพิ่มเติม\n"
 
 msgid "The --user-note option is ignored. Benchmark uploads have been removed."
-msgstr ""
+msgstr "ตัวเลือก --user-note ถูกละเว้น การอัปโหลดเบนช์มาร์กถูกลบออกแล้ว"
 
 #, c-format
 msgid "Scanning: %s..."
-msgstr ""
+msgstr "กำลังสแกน: %s..."
 
 msgid "Done."
-msgstr ""
+msgstr "เสร็จสิ้น"
 
 msgid "Update vendor list"
-msgstr ""
+msgstr "อัปเดตรายการผู้ขาย"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Unknown"
 msgstr "ไม่ทราบ"
 
 msgid "(Unknown)"
-msgstr ""
+msgstr "(ไม่ทราบ)"
 
 msgid "UFlinux System Information"
-msgstr ""
+msgstr "UFlinux ข้อมูลระบบ"
 
 msgid "RAM"
-msgstr ""
+msgstr "RAM"
 
 msgid "This Machine"
-msgstr ""
+msgstr "เครื่องนี้"
 
 msgid "Results"
-msgstr ""
+msgstr "ผลลัพธ์"
 
 msgid "GPU"
-msgstr ""
+msgstr "GPU"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Storage"
 msgstr "ที่เก็บข้อมูล"
 
 msgid "CPU Config"
-msgstr ""
+msgstr "การกำหนดค่า CPU"
 
 msgid "CPU"
-msgstr ""
+msgstr "CPU"
 
 msgid "Benchmarks"
-msgstr ""
+msgstr "เบนช์มาร์ก"
 
 msgid "Perform tasks and compare with other systems"
-msgstr ""
+msgstr "ดำเนินงานและเปรียบเทียบกับระบบอื่น"
 
 msgid "Benchmark comparisons"
-msgstr ""
+msgstr "การเปรียบเทียบเบนช์มาร์ก"
 
 msgid "MHz"
-msgstr ""
+msgstr "MHz"
 
 #, c-format
 msgid "%d physical processor"
@@ -505,110 +513,113 @@ msgstr[0] ""
 
 #, c-format
 msgid "%s; %s across %s; %s"
-msgstr ""
+msgstr "%s; %s ข้าม %s; %s"
 
 #, c-format
 msgid "%s; %s; %s"
-msgstr ""
+msgstr "%s; %s; %s"
 
 msgid "MiB"
-msgstr ""
+msgstr "MiB"
 
 msgid "kiB"
-msgstr ""
+msgstr "kiB"
 
 #, c-format
 msgid "%d-bit"
-msgstr ""
+msgstr "%d-บิต"
 
 msgid "Benchmark Result"
-msgstr ""
+msgstr "ผลการทดสอบเบนช์มาร์ก"
 
 msgid "Threads"
-msgstr ""
+msgstr "เธรด"
 
 msgid "Elapsed Time"
-msgstr ""
+msgstr "เวลาที่ใช้ไป"
 
 # Matched against installed GNOME translation catalogs.
 msgid "seconds"
 msgstr "วินาที"
 
 msgid "Revision"
-msgstr ""
+msgstr "รุ่นปรับปรุง"
 
 msgid "Extra Information"
-msgstr ""
+msgstr "ข้อมูลเพิ่มเติม"
 
 msgid "Note"
-msgstr ""
+msgstr "หมายเหตุ"
 
 msgid ""
 "This result is from an old version of HardInfo. Results might not be "
 "comparable to current version. Some details are missing."
 msgstr ""
+"ผลลัพธ์นี้มาจากเวอร์ชันเก่าของ HardInfo "
+"ผลลัพธ์อาจไม่สามารถเปรียบเทียบกับเวอร์ชันปัจจุบันได้ "
+"รายละเอียดบางส่วนขาดหายไป"
 
 msgid "Machine"
-msgstr ""
+msgstr "เครื่อง"
 
 msgid "Board"
-msgstr ""
+msgstr "กระดาน"
 
 msgid "Machine Type"
-msgstr ""
+msgstr "ประเภทเครื่อง"
 
 msgid "CPU Name"
-msgstr ""
+msgstr "ชื่อ CPU"
 
 msgid "CPU Description"
-msgstr ""
+msgstr "คำอธิบาย CPU"
 
 msgid "Threads Available"
-msgstr ""
+msgstr "เธรดที่ใช้งานได้"
 
 msgid "OpenGL Renderer"
-msgstr ""
+msgstr "เรนเดอร์ OpenGL"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Memory"
 msgstr "หน่วยความจำ"
 
 msgid "Pointer Size"
-msgstr ""
+msgstr "ขนาดพอยน์เตอร์"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Benchmark"
 msgstr "วัดสมรรถนะ"
 
 msgid "Result"
-msgstr ""
+msgstr "ผลลัพธ์"
 
 msgid "Linux Kernel"
-msgstr ""
+msgstr "เคอร์เนล Linux"
 
 msgid "Linux OS"
-msgstr ""
+msgstr "ระบบปฏิบัติการ Linux"
 
 msgid "Physical Memory"
-msgstr ""
+msgstr "หน่วยความจำทางกายภาพ"
 
 msgid "Handles"
-msgstr ""
+msgstr "แฮนเดิล"
 
 msgid "mid"
 msgstr ""
 
 msgid "cfg_val"
-msgstr ""
+msgstr "cfg_val"
 
 msgid "CPU Blowfish (Single-thread)"
-msgstr ""
+msgstr "CPU Blowfish (เธรดเดี่ยว)"
 
 msgid "CPU Blowfish (Multi-thread)"
-msgstr ""
+msgstr "CPU Blowfish (หลายเธรด)"
 
 msgid "CPU Blowfish (Multi-core)"
-msgstr ""
+msgstr "CPU Blowfish (หลายคอร์)"
 
 msgid "CPU Zlib"
 msgstr ""
@@ -623,28 +634,28 @@ msgid "CPU N-Queens"
 msgstr ""
 
 msgid "FPU FFT"
-msgstr ""
+msgstr "FPU FFT"
 
 msgid "FPU Raytracing (Single-thread)"
-msgstr ""
+msgstr "FPU Raytracing (เธรดเดียว)"
 
 msgid "Internal Network Speed"
-msgstr ""
+msgstr "ความเร็วเครือข่ายภายใน"
 
 msgid "SysBench CPU (Single-thread)"
-msgstr ""
+msgstr "SysBench CPU (เธรดเดียว)"
 
 msgid "SysBench CPU (Multi-thread)"
-msgstr ""
+msgstr "SysBench CPU (หลายเธรด)"
 
 msgid "SysBench CPU (Four threads)"
-msgstr ""
+msgstr "SysBench CPU (สี่เธรด)"
 
 msgid "SysBench Memory (Single-thread)"
-msgstr ""
+msgstr "SysBench Memory (เธรดเดียว)"
 
 msgid "SysBench Memory (Two threads)"
-msgstr ""
+msgstr "SysBench Memory (สองเธรด)"
 
 msgid "SysBench Memory (Quad threads)"
 msgstr ""
@@ -665,36 +676,38 @@ msgid "GPU Vulkan Drawing"
 msgstr ""
 
 msgid "Storage R/W Speed"
-msgstr ""
+msgstr "ความเร็วอ่าน/เขียนสตอเรจ"
 
 msgid "Cache/Memory"
 msgstr ""
 
 msgid "Results in events/second. Higher is better."
-msgstr ""
+msgstr "ผลลัพธ์เป็นเหตุการณ์/วินาที ยิ่งสูงยิ่งดี"
 
 msgid "Results in MiB/second. Higher is better."
-msgstr ""
+msgstr "ผลลัพธ์เป็น MiB/วินาที ยิ่งสูงยิ่งดี"
 
 msgid "Results in Gbits/s. Higher is better."
-msgstr ""
+msgstr "ผลลัพธ์เป็น Gbits/s ยิ่งสูงยิ่งดี"
 
 msgid "Results in HIMarks. Higher is better."
-msgstr ""
+msgstr "ผลลัพธ์เป็น HIMarks ยิ่งสูงยิ่งดี"
 
 msgid ""
 "Results in HIMarks. Higher is better.\n"
 "Many Desktop Environments only uses software."
 msgstr ""
+"ผลลัพธ์ใน HIMarks ยิ่งสูงยิ่งดี\n"
+"สภาพแวดล้อมเดสก์ท็อปหลายระบบใช้เพียงซอฟต์แวร์"
 
 msgid "Results in MB/s. Higher is better."
-msgstr ""
+msgstr "ผลลัพธ์เป็น MB/s ยิ่งสูงยิ่งดี"
 
 msgid "Results in FPS. Higher is better."
-msgstr ""
+msgstr "ผลลัพธ์เป็น FPS ยิ่งสูงยิ่งดี"
 
 msgid "GPU Benchmarking..."
-msgstr ""
+msgstr "การทดสอบประสิทธิภาพ GPU..."
 
 # Matched against installed GNOME translation catalogs.
 msgid "Summary"
@@ -709,161 +722,161 @@ msgid "Security"
 msgstr "การรักษาความปลอดภัย"
 
 msgid "Kernel Modules"
-msgstr ""
+msgstr "โมดูลเคอร์เนล"
 
 msgid "Boots"
-msgstr ""
+msgstr "การบูต"
 
 msgid "Languages"
-msgstr ""
+msgstr "ภาษา"
 
 msgid "Memory Usage"
-msgstr ""
+msgstr "การใช้หน่วยความจำ"
 
 msgid "Filesystems"
-msgstr ""
+msgstr "ระบบไฟล์"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Display"
 msgstr "ดิสเพลย์"
 
 msgid "Environment Variables"
-msgstr ""
+msgstr "ตัวแปรสภาพแวดล้อม"
 
 msgid "Development"
-msgstr ""
+msgstr "การพัฒนา"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Users"
 msgstr "ผู้ใช้"
 
 msgid "Groups"
-msgstr ""
+msgstr "กลุ่ม"
 
 #, c-format
 msgid "%dMB (%dMB used, %dMB compressed)"
-msgstr ""
+msgstr "%dMB (ใช้ %dMB, บีบอัด %dMB)"
 
 #, c-format
 msgid "%dMB (%dMB used)"
-msgstr ""
+msgstr "%dMB (ใช้ %dMB)"
 
 msgid "Uptime"
-msgstr ""
+msgstr "เวลาทำงาน"
 
 msgid "Date/Time"
-msgstr ""
+msgstr "วันที่/เวลา"
 
 msgid "Load Average"
-msgstr ""
+msgstr "ค่าเฉลี่ยการโหลด"
 
 msgid "Scripting Languages"
-msgstr ""
+msgstr "ภาษาสคริปต์"
 
 msgid "Gambas3 (gbr3)"
-msgstr ""
+msgstr "Gambas3 (gbr3)"
 
 msgid "Python (default)"
-msgstr ""
+msgstr "Python (ค่าเริ่มต้น)"
 
 msgid "Python2"
-msgstr ""
+msgstr "Python2"
 
 msgid "Python3"
-msgstr ""
+msgstr "Python3"
 
 msgid "Perl"
-msgstr ""
+msgstr "Perl"
 
 msgid "Rakudo (Perl6)"
-msgstr ""
+msgstr "Rakudo (Perl6)"
 
 msgid "PHP"
-msgstr ""
+msgstr "PHP"
 
 msgid "Ruby"
-msgstr ""
+msgstr "Ruby"
 
 msgid "Bash"
-msgstr ""
+msgstr "Bash"
 
 msgid "JavaScript (Node.js)"
-msgstr ""
+msgstr "JavaScript (Node.js)"
 
 msgid "awk"
-msgstr ""
+msgstr "awk"
 
 msgid "Compilers"
-msgstr ""
+msgstr "คอมไพเลอร์"
 
 msgid "C (GCC)"
-msgstr ""
+msgstr "C (GCC)"
 
 msgid "C (Clang)"
-msgstr ""
+msgstr "C (Clang)"
 
 msgid "D (dmd)"
-msgstr ""
+msgstr "D (dmd)"
 
 msgid "Gambas3 (gbc3)"
-msgstr ""
+msgstr "Gambas3 (gbc3)"
 
 msgid "Java"
-msgstr ""
+msgstr "Java"
 
 msgid ".NET"
-msgstr ""
+msgstr ".NET"
 
 msgid "Vala"
-msgstr ""
+msgstr "Vala"
 
 msgid "Haskell (GHC)"
-msgstr ""
+msgstr "Haskell (GHC)"
 
 msgid "FreePascal"
-msgstr ""
+msgstr "FreePascal"
 
 msgid "Go"
-msgstr ""
+msgstr "Go"
 
 msgid "Rust"
-msgstr ""
+msgstr "Rust"
 
 msgid "Tools"
-msgstr ""
+msgstr "เครื่องมือ"
 
 msgid "make"
-msgstr ""
+msgstr "make"
 
 msgid "ninja"
-msgstr ""
+msgstr "ninja"
 
 msgid "GDB"
-msgstr ""
+msgstr "GDB"
 
 msgid "LLDB"
-msgstr ""
+msgstr "LLDB"
 
 msgid "strace"
-msgstr ""
+msgstr "strace"
 
 msgid "valgrind"
-msgstr ""
+msgstr "valgrind"
 
 msgid "QMake"
-msgstr ""
+msgstr "QMake"
 
 msgid "CMake"
-msgstr ""
+msgstr "CMake"
 
 msgid "Gambas3 IDE"
-msgstr ""
+msgstr "Gambas3 IDE"
 
 msgid "Radare2"
-msgstr ""
+msgstr "Radare2"
 
 msgid "ltrace"
-msgstr ""
+msgstr "ltrace"
 
 msgid "Powershell"
 msgstr ""
@@ -881,123 +894,123 @@ msgid "Version"
 msgstr "รุ่น"
 
 msgid "Field"
-msgstr ""
+msgstr "ฟิลด์"
 
 msgid "Description"
-msgstr ""
+msgstr "คำบรรยาย"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Value"
 msgstr "ค่า"
 
 msgid "Virtual (Xen)"
-msgstr ""
+msgstr "เสมือน (Xen)"
 
 msgid "Virtual (VirtualBox)"
-msgstr ""
+msgstr "เสมือน (VirtualBox)"
 
 msgid "Virtual (VMware)"
-msgstr ""
+msgstr "เสมือน (VMware)"
 
 msgid "Virtual (QEMU)"
-msgstr ""
+msgstr "เสมือน (QEMU)"
 
 msgid "Virtual (WSL2)"
-msgstr ""
+msgstr "เสมือน (WSL2)"
 
 msgid "Single-board computer"
-msgstr ""
+msgstr "คอมพิวเตอร์บอร์ดเดียว"
 
 msgid "Unknown physical machine type"
-msgstr ""
+msgstr "ประเภทเครื่องจริงไม่ทราบ"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Computer"
 msgstr "คอมพิวเตอร์"
 
 msgid "User Name"
-msgstr ""
+msgstr "ชื่อผู้ใช้"
 
 msgid "Resolution"
-msgstr ""
+msgstr "ความละเอียด"
 
 #, c-format
 msgid "%dx%d pixels"
-msgstr ""
+msgstr "%dx%d พิกเซล"
 
 msgid "Display Adapter"
-msgstr ""
+msgstr "อะแดปเตอร์จอแสดงผล"
 
 msgid "Session Display Server"
-msgstr ""
+msgstr "เซิร์ฟเวอร์จอแสดงผลเซสชัน"
 
 msgid "Audio Devices"
-msgstr ""
+msgstr "อุปกรณ์เสียง"
 
 msgid "Input Devices"
-msgstr ""
+msgstr "อุปกรณ์นำเข้าข้อมูล"
 
 msgid "Kernel"
-msgstr ""
+msgstr "เคอร์เนล"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Command Line"
 msgstr "บรรทัดคำสั่ง"
 
 msgid "C Library"
-msgstr ""
+msgstr "ไลบรารี C"
 
 msgid "Distribution"
-msgstr ""
+msgstr "การแจกจ่าย"
 
 msgid "Current Session"
-msgstr ""
+msgstr "เซสชันปัจจุบัน"
 
 msgid "Computer Name"
-msgstr ""
+msgstr "ชื่อคอมพิวเตอร์"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Language"
 msgstr "ภาษา"
 
 msgid "Home Directory"
-msgstr ""
+msgstr "ไดเรกทอรีหลัก"
 
 msgid "Desktop Environment"
-msgstr ""
+msgstr "สภาพแวดล้อมเดสก์ท็อป"
 
 msgid "Misc"
-msgstr ""
+msgstr "อื่นๆ"
 
 msgid "Memory Compression (ZRam)"
-msgstr ""
+msgstr "การบีบอัดหน่วยความจำ (ZRam)"
 
 msgid "Compression"
-msgstr ""
+msgstr "การบีบอัด"
 
 msgid "N/A"
-msgstr ""
+msgstr "N/A"
 
 msgid "Compression Ratio"
-msgstr ""
+msgstr "อัตราส่วนการบีบอัด"
 
 msgid "Disk Size"
-msgstr ""
+msgstr "ขนาดดิสก์"
 
 msgid "Data Size"
-msgstr ""
+msgstr "ขนาดข้อมูล"
 
 msgid "Compressed Size"
-msgstr ""
+msgstr "ขนาดหลังการบีบอัด"
 
 msgid "Total Size"
-msgstr ""
+msgstr "ขนาดรวม"
 
 msgid "Memory Compression (ZSwap)"
-msgstr ""
+msgstr "การบีบอัดหน่วยความจำ (ZSwap)"
 
 msgid "Shrinker Enabled"
-msgstr ""
+msgstr "เปิดใช้งาน Shrinker"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Yes"
@@ -1008,92 +1021,92 @@ msgid "No"
 msgstr "ไม่"
 
 msgid "Maximum Pool Percent"
-msgstr ""
+msgstr "เปอร์เซ็นต์พูลสูงสุด"
 
 msgid "Accept Threshold Percent"
-msgstr ""
+msgstr "เปอร์เซ็นต์เกณฑ์การยอมรับ"
 
 msgid "Memory Compression (ZSwap/ZRam)"
-msgstr ""
+msgstr "การบีบอัดหน่วยความจำ (ZSwap/ZRam)"
 
 msgid "Disabled"
-msgstr ""
+msgstr "ไม่ใช้"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Logo"
 msgstr "โลโก้"
 
 msgid "belongs to distro and may be reg. trademark"
-msgstr ""
+msgstr "เป็นของดิสโทรและอาจเป็นเครื่องหมายการค้าจดทะเบียน"
 
 msgid "Root Only System"
-msgstr ""
+msgstr "ระบบสำหรับ Root เท่านั้น"
 
 msgid "Single User System"
-msgstr ""
+msgstr "ระบบผู้ใช้เดี่ยว"
 
 msgid "Multi User System"
-msgstr ""
+msgstr "ระบบผู้ใช้หลายคน"
 
 msgid "HardInfo2"
-msgstr ""
+msgstr "HardInfo2"
 
 msgid "HardInfo2 running as"
-msgstr ""
+msgstr "HardInfo2 ทำงานในฐานะ"
 
 msgid "Superuser"
 msgstr ""
 
 msgid "User"
-msgstr ""
+msgstr "ผู้ใช้"
 
 msgid "User System Type"
-msgstr ""
+msgstr "ประเภทระบบของผู้ใช้"
 
 msgid "Hardinfo2 Service not enabled/started"
-msgstr ""
+msgstr "บริการ Hardinfo2 ยังไม่เปิดใช้งาน/ยังไม่เริ่มทำงาน"
 
 msgid "Linux Boot"
-msgstr ""
+msgstr "การบูต Linux"
 
 msgid "Secure Boot State"
-msgstr ""
+msgstr "สถานะ Secure Boot"
 
 msgid "Boot Certificates"
-msgstr ""
+msgstr "ใบรับรองการบูต"
 
 msgid "Health"
-msgstr ""
+msgstr "สุขภาพ"
 
 msgid "Available entropy in /dev/random"
-msgstr ""
+msgstr "เอนโทรปีที่มีอยู่ใน /dev/random"
 
 msgid "Hardening Features"
-msgstr ""
+msgstr "คุณสมบัติการเสริมความแข็งแกร่ง"
 
 msgid "ASLR"
-msgstr ""
+msgstr "ASLR"
 
 msgid "dmesg"
-msgstr ""
+msgstr "dmesg"
 
 msgid "Linux Security Modules"
-msgstr ""
+msgstr "โมดูลความปลอดภัย Linux"
 
 msgid "Modules available"
-msgstr ""
+msgstr "โมดูลที่มีอยู่"
 
 msgid "SELinux status"
-msgstr ""
+msgstr "สถานะ SELinux"
 
 msgid "Landlock ABI version"
-msgstr ""
+msgstr "เวอร์ชัน Landlock ABI"
 
 msgid "CPU Vulnerabilities"
-msgstr ""
+msgstr "ช่องโหว่ของ CPU"
 
 msgid "Loaded Modules"
-msgstr ""
+msgstr "โมดูลที่โหลดแล้ว"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Name"
@@ -1108,148 +1121,148 @@ msgid "Kernel Version"
 msgstr "รุ่นเคอร์เนล"
 
 msgid "Available Languages"
-msgstr ""
+msgstr "ภาษาที่ใช้ได้"
 
 msgid "Language Code"
-msgstr ""
+msgstr "รหัสภาษา"
 
 msgid "Mounted File Systems"
-msgstr ""
+msgstr "ระบบไฟล์ที่เมานต์แล้ว"
 
 msgid "Mount Point"
-msgstr ""
+msgstr "จุดเมานต์"
 
 msgid "Usage"
-msgstr ""
+msgstr "การใช้งาน"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Device"
 msgstr "อุปกรณ์"
 
 msgid "Session"
-msgstr ""
+msgstr "เซสชัน"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Type"
 msgstr "ชนิด"
 
 msgid "Wayland"
-msgstr ""
+msgstr "Wayland"
 
 msgid "Current Display Name"
-msgstr ""
+msgstr "ชื่อแสดงปัจจุบัน"
 
 msgid "X Server"
-msgstr ""
+msgstr "เซิร์ฟเวอร์ X"
 
 msgid "Vendor"
-msgstr ""
+msgstr "ผู้จำหน่าย"
 
 msgid "Release Number"
-msgstr ""
+msgstr "เลขรุ่น"
 
 msgid "Screens"
-msgstr ""
+msgstr "หน้าจอ"
 
 msgid "Disconnected"
-msgstr ""
+msgstr "ถูกตัดการเชื่อมต่อ"
 
 msgid "Connected"
-msgstr ""
+msgstr "เชื่อมต่อแล้ว"
 
 msgid "Unused"
-msgstr ""
+msgstr "ไม่ได้ใช้งาน"
 
 #, c-format
 msgid "%dx%d pixels, offset (%d, %d)"
-msgstr ""
+msgstr "%dx%d พิกเซล ออฟเซ็ต (%d, %d)"
 
 msgid "Outputs (XRandR)"
-msgstr ""
+msgstr "เอาต์พุต (XRandR)"
 
 msgid "OpenGL (GLX)"
-msgstr ""
+msgstr "OpenGL (GLX)"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Renderer"
 msgstr "ตัวเรนเดอร์"
 
 msgid "Direct Rendering"
-msgstr ""
+msgstr "การเรนเดอร์โดยตรง"
 
 msgid "Version (Compatibility)"
-msgstr ""
+msgstr "เวอร์ชัน (ความเข้ากันได้)"
 
 msgid "Shading Language Version (Compatibility)"
-msgstr ""
+msgstr "เวอร์ชันภาษาเชดดิ้ง (ความเข้ากันได้)"
 
 msgid "Version (Core)"
-msgstr ""
+msgstr "เวอร์ชัน (แกนหลัก)"
 
 msgid "Shading Language Version (Core)"
-msgstr ""
+msgstr "เวอร์ชันภาษาเชดดิ้ง (แกนหลัก)"
 
 msgid "Version (ES)"
-msgstr ""
+msgstr "เวอร์ชัน (ES)"
 
 msgid "Shading Language Version (ES)"
-msgstr ""
+msgstr "เวอร์ชันภาษา Shading (ES)"
 
 msgid "GLX Version"
-msgstr ""
+msgstr "เวอร์ชัน GLX"
 
 msgid "Vulkan"
-msgstr ""
+msgstr "Vulkan"
 
 msgid "Instance Version"
-msgstr ""
+msgstr "เวอร์ชันอินสแตนซ์"
 
 msgid "Api Version"
-msgstr ""
+msgstr "เวอร์ชัน API"
 
 msgid "Driver Version"
-msgstr ""
+msgstr "เวอร์ชันไดรเวอร์"
 
 msgid "Device Type"
-msgstr ""
+msgstr "ประเภทอุปกรณ์"
 
 msgid "Device Name"
-msgstr ""
+msgstr "ชื่ออุปกรณ์"
 
 msgid "Driver Name"
-msgstr ""
+msgstr "ชื่อไดรเวอร์"
 
 msgid "Driver Info"
-msgstr ""
+msgstr "ข้อมูลไดรเวอร์"
 
 msgid "Conformance Version"
-msgstr ""
+msgstr "เวอร์ชันการสอดคล้อง"
 
 msgid "Login"
-msgstr ""
+msgstr "เข้าสู่ระบบ"
 
 msgid "User ID"
-msgstr ""
+msgstr "รหัสผู้ใช้"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Group"
 msgstr "กลุ่ม"
 
 msgid "Group ID"
-msgstr ""
+msgstr "รหัสกลุ่ม"
 
 #, c-format
 msgid "%0.1f %s available to Linux"
-msgstr ""
+msgstr "%0.1f %s ใช้ได้กับ Linux"
 
 msgid "GiB"
-msgstr ""
+msgstr "GiB"
 
 msgid "KiB"
-msgstr ""
+msgstr "KiB"
 
 msgid "Motherboard"
-msgstr ""
+msgstr "เมนบอร์ด"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Graphics"
@@ -1264,38 +1277,40 @@ msgid "Audio"
 msgstr "เสียง"
 
 msgid "Gathers high-level computer information"
-msgstr ""
+msgstr "เก็บข้อมูลคอมพิวเตอร์ระดับสูง"
 
 msgid "<i><b>lsmod</b></i> is required."
-msgstr ""
+msgstr "<i><b>lsmod</b></i> จำเป็น"
 
 msgid ""
 "X.org's <i><b>xrandr</b></i> utility provides additional details when "
 "available."
 msgstr ""
+"ยูทิลิตี้ <i><b>xrandr</b></i> ของ X.org ให้รายละเอียดเพิ่มเติมเมื่อมีให้ใช้"
 
 msgid ""
 "Mesa's <i><b>glxinfo</b></i> utility is required for OpenGL information."
-msgstr ""
+msgstr "ยูทิลิตี้ <i><b>glxinfo</b></i> ของ Mesa จำเป็นสำหรับข้อมูล OpenGL"
 
 msgid ""
 "Vulkan's <i><b>vulkaninfo</b></i> utility is required for Vulkan information."
 msgstr ""
+"ยูทิลิตี้ <i><b>vulkaninfo</b></i> ของ Vulkan จำเป็นสำหรับข้อมูล Vulkan"
 
 msgid "Audio Adapter"
-msgstr ""
+msgstr "อะแดปเตอร์เสียง"
 
 msgid "Variable"
-msgstr ""
+msgstr "แปรผัน"
 
 msgid "Filesystem"
-msgstr ""
+msgstr "ระบบไฟล์"
 
 msgid "Mounted As"
-msgstr ""
+msgstr "ติดตั้งเป็น"
 
 msgid "Read-Write"
-msgstr ""
+msgstr "อ่าน-เขียน"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Read-Only"
@@ -1310,381 +1325,388 @@ msgid "Used"
 msgstr "ใช้เมื่อ"
 
 msgid "Available"
-msgstr ""
+msgstr "พร้อมใช้งาน"
 
 msgid "None"
-msgstr ""
+msgstr "ไม่มี"
 
 msgid "Group Information"
-msgstr ""
+msgstr "ข้อมูลกลุ่ม"
 
 msgid "Group Name"
-msgstr ""
+msgstr "ชื่อกลุ่ม"
 
 msgid "Members"
-msgstr ""
+msgstr "สมาชิก"
 
 msgid "Locale Information"
-msgstr ""
+msgstr "ข้อมูลภูมิภาค"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Source"
 msgstr "ต้นทาง"
 
 msgid "Address"
-msgstr ""
+msgstr "ที่อยู่"
 
 msgid "E-mail"
-msgstr ""
+msgstr "อีเมล"
 
 msgid "Territory"
-msgstr ""
+msgstr "เขตพื้นที่"
 
 msgid "Date"
-msgstr ""
+msgstr "วันที่"
 
 msgid "Codeset"
-msgstr ""
+msgstr "เซ็ตรหัส"
 
 msgid "Couldn't obtain load average"
-msgstr ""
+msgstr "ไม่สามารถรับค่าเฉลี่ยการโหลดได้"
 
 msgid "Total physical memory usable by the system"
-msgstr ""
+msgstr "หน่วยความจำกายภาพทั้งหมดที่ระบบใช้งานได้"
 
 msgid "Free memory which is not used for anything"
-msgstr ""
+msgstr "หน่วยความจำว่างที่ไม่ถูกใช้งานสำหรับสิ่งใดเลย"
 
 msgid "Virtual memory, total swap space available"
-msgstr ""
+msgstr "หน่วยความจำเสมือน พื้นที่สวอปทั้งหมดที่ใช้งานได้"
 
 msgid "Virtual memory, remaining swap space available"
-msgstr ""
+msgstr "หน่วยความจำเสมือน พื้นที่สวอปที่ยังเหลือใช้งานได้"
 
 msgid "Memory present within main memory and in the swapfile"
-msgstr ""
+msgstr "หน่วยความจำที่อยู่ภายในหน่วยความจำหลักและในไฟล์สวอป"
 
 msgid "HighTotal value can vary based on the type of kernel used"
-msgstr ""
+msgstr "ค่า HighTotal อาจแตกต่างกันไปขึ้นอยู่กับชนิดของเคอร์เนลที่ใช้"
 
 msgid "Amount of memory that is not directly mapped into kernel space"
-msgstr ""
+msgstr "ปริมาณหน่วยความจำที่ไม่ได้ถูกแมปโดยตรงเข้าสู่พื้นที่เคอร์เนล"
 
 msgid "LowTotal value can vary based on the type of kernel used"
-msgstr ""
+msgstr "ค่า LowTotal อาจแตกต่างกันไปขึ้นอยู่กับชนิดของเคอร์เนลที่ใช้"
 
 msgid "Total and free memory directly mapped into kernel space"
-msgstr ""
+msgstr "หน่วยความจำรวมและหน่วยความจำว่างที่ถูกแมปโดยตรงเข้าสู่พื้นที่เคอร์เนล"
 
 msgid "Available memory for allocation to any process, without swapping"
 msgstr ""
+"หน่วยความจำที่พร้อมใช้สำหรับการจัดสรรให้กับโปรเซสใดก็ได้ โดยไม่ต้องสวอป"
 
 msgid "Memory in buffer cache, temporary storage for raw disk blocks"
-msgstr ""
+msgstr "หน่วยความจำในบัฟเฟอร์แคช พื้นที่จัดเก็บชั่วคราวสำหรับบล็อกดิสก์ดิบ"
 
 msgid "Memory in the page cache (diskcache, shared memory, tmpfs and shmem)"
-msgstr ""
+msgstr "หน่วยความจำในแพจแคช (diskcache, shared memory, tmpfs และ shmem)"
 
 msgid "Memory used more recently and not swapped out or reclaimed"
-msgstr ""
+msgstr "หน่วยความจำที่ถูกใช้เมื่อไม่นานมานี้ และยังไม่ถูกสวอปออกหรือถูกรีไคล์"
 
 msgid "Memory not been used recently and can be swapped out or reclaimed"
 msgstr ""
+"หน่วยความจำที่ยังไม่ได้ถูกใช้เมื่อไม่นานมานี้ "
+"และสามารถถูกสวอปออกหรือถูกรีไคล์ได้"
 
 msgid "Anonymous memory used more recently and not swapped out"
-msgstr ""
+msgstr "หน่วยความจำแบบอนานิมัสที่ถูกใช้เมื่อไม่นานมานี้ และยังไม่ถูกสวอปออก"
 
 msgid "Anonymous memory not been used and can be swapped out"
-msgstr ""
+msgstr "หน่วยความจำแอนโนนีมัสยังไม่ได้ถูกใช้งานและสามารถสวอปออกได้"
 
 msgid "Pagecache memory been used more recently and not reclaimed"
-msgstr ""
+msgstr "หน่วยความจำเพจแคชถูกใช้งานเมื่อไม่นานมานี้และยังไม่ถูกรีควีร์"
 
 msgid "Pagecache memory reclaimable without huge performance impact"
 msgstr ""
+"หน่วยความจำเพจแคชสามารถรีควีร์ได้โดยไม่ส่งผลกระทบต่อประสิทธิภาพอย่างมาก"
 
 msgid "Unevictable pages can't be swapped out for a variety of reasons"
-msgstr ""
+msgstr "เพจที่ไม่สามารถถูกยูนีวิกต์ได้ไม่สามารถสวอปออกได้ด้วยเหตุผลหลากหลาย"
 
 msgid "Pages locked to memory using the mlock() system call"
-msgstr ""
+msgstr "เพจที่ล็อกไว้ในหน่วยความจำโดยใช้ซิสเทมคอล mlock()"
 
 msgid "Memory consumed by the zswap backend (compressed size)"
-msgstr ""
+msgstr "หน่วยความจำที่ถูกใช้โดยแบ็กเอนด์ zswap (ขนาดหลังการบีบอัด)"
 
 msgid "Amount of anonymous memory stored in zswap (original size)"
-msgstr ""
+msgstr "ปริมาณหน่วยความจำแอนโนนีมัสที่จัดเก็บไว้ใน zswap (ขนาดต้นฉบับ)"
 
 msgid "Memory waiting to be written back to disk"
-msgstr ""
+msgstr "หน่วยความจำที่รอการเขียนกลับไปยังดิสก์"
 
 msgid "Memory which is actively being written back to disk"
-msgstr ""
+msgstr "หน่วยความจำที่กำลังถูกเขียนกลับไปยังดิสก์อย่างต่อเนื่อง"
 
 msgid "Non-file backed pages mapped into userspace page tables"
-msgstr ""
+msgstr "เพจที่ไม่ได้สนับสนุนด้วยไฟล์ซึ่งถูกแมปเข้าสู่เทเบิลหน้าในยูสเซอร์สเปซ"
 
 msgid "Files which have been mmapped, such as libraries"
-msgstr ""
+msgstr "ไฟล์ที่ถูกมัปแล้ว เช่น ไลบรารี"
 
 msgid "Total memory used by shared memory (shmem) and tmpfs"
-msgstr ""
+msgstr "หน่วยความจำรวมที่ใช้โดยเชียร์ดมีมอรี (shmem) และ tmpfs"
 
 msgid "Kernel allocations reclaimable under memory pressure"
-msgstr ""
+msgstr "การจัดสรรเคอร์เนลที่สามารถเรียกคืนได้ภายใต้แรงกดดันด้านหน่วยความจำ"
 
 msgid "In-kernel data structures cache"
-msgstr ""
+msgstr "แคชโครงสร้างข้อมูลภายในเคอร์เนล"
 
 msgid "Part of Slab, that might be reclaimed, such as caches"
-msgstr ""
+msgstr "ส่วนหนึ่งของ Slab ที่อาจถูกเรียกคืน เช่น แคช"
 
 msgid "Part of Slab, that cannot be reclaimed on memory pressure"
 msgstr ""
+"ส่วนหนึ่งของ Slab ที่ไม่สามารถเรียกคืนได้เมื่อมีแรงกดดันด้านหน่วยความจำ"
 
 msgid "Memory consumed by the kernel stacks of all tasks"
-msgstr ""
+msgstr "หน่วยความจำที่ใช้โดยสแต็กของเคอร์เนลของทุกเทสก์"
 
 msgid "Memory consumed by userspace page tables"
-msgstr ""
+msgstr "หน่วยความจำที่ใช้โดยตารางหน้าของยูสเซสป์"
 
 msgid "Memory consumed by secondary page tables"
-msgstr ""
+msgstr "หน่วยความจำที่ใช้โดยตารางหน้ารอง"
 
 msgid "Previous counted pages which had been written to the server"
-msgstr ""
+msgstr "หน้าที่นับไว้ก่อนหน้าซึ่งถูกเขียนลงในเซิร์ฟเวอร์แล้ว"
 
 msgid "Memory used for block device bounce buffers"
-msgstr ""
+msgstr "หน่วยความจำที่ใช้สำหรับบัฟเฟอร์บาวน์ของอุปกรณ์บล็อก"
 
 msgid "Memory used by FUSE for temporary writeback buffers"
-msgstr ""
+msgstr "หน่วยความจำที่ FUSE ใช้สำหรับบัฟเฟอร์ไรต์แบ็กชั่วคราว"
 
 msgid "Total memory currently available to be allocated on the system"
-msgstr ""
+msgstr "หน่วยความจำรวมที่พร้อมใช้งานในปัจจุบันสำหรับการจัดสรรบนระบบ"
 
 msgid "The amount of memory presently allocated on the system"
-msgstr ""
+msgstr "ปริมาณหน่วยความจำที่ถูกจัดสรรอยู่บนระบบในปัจจุบัน"
 
 msgid "Total size of vmalloc virtual address space"
-msgstr ""
+msgstr "ขนาดรวมของพื้นที่ที่อยู่เสมือน vmalloc"
 
 msgid "Amount of vmalloc area which is used"
-msgstr ""
+msgstr "ปริมาณพื้นที่ vmalloc ที่ถูกใช้งาน"
 
 msgid "Largest contiguous block of vmalloc area which is free"
-msgstr ""
+msgstr "บล็อกต่อเนื่องที่ใหญ่ที่สุดของพื้นที่ vmalloc ที่ว่างอยู่"
 
 msgid "Memory allocated to the percpu allocator"
-msgstr ""
+msgstr "หน่วยความจำที่จัดสรรให้กับตัวจัดสรร percpu"
 
 msgid "Amount of memory the kernel identifies as corrupted"
-msgstr ""
+msgstr "ปริมาณหน่วยความจำที่เคอร์เนลระบุว่าเสียหาย"
 
 msgid "Non-file backed huge pages mapped into userspace page tables"
 msgstr ""
+"เพจขนาดใหญ่ที่ไม่ได้สนับสนุนด้วยไฟล์ ซึ่งถูกแมปเข้าสู่ตารางเพจใน userspace"
 
 msgid "Memory used by shmem and tmpfs allocated with huge pages"
-msgstr ""
+msgstr "หน่วยความจำที่ shmem และ tmpfs ใช้ ซึ่งจัดสรรด้วยเพจขนาดใหญ่"
 
 msgid "Shared memory mapped into userspace with huge pages"
-msgstr ""
+msgstr "หน่วยความจำแบบแชร์ที่ถูกแมปเข้าสู่ userspace ด้วยเพจขนาดใหญ่"
 
 msgid "Memory used for fs data (page cache) allocated with huge pages"
 msgstr ""
+"หน่วยความจำที่ใช้สำหรับข้อมูล fs (page cache) ซึ่งจัดสรรด้วยเพจขนาดใหญ่"
 
 msgid "Page cache mapped into userspace with huge pages"
-msgstr ""
+msgstr "page cache ที่ถูกแมปเข้าสู่ userspace ด้วยเพจขนาดใหญ่"
 
 msgid "Memory reserved for the Contiguous Memory Allocator (CMA)"
-msgstr ""
+msgstr "หน่วยความจำที่สงวนไว้สำหรับ Contiguous Memory Allocator (CMA)"
 
 msgid "Free remaining memory in the CMA reserves"
-msgstr ""
+msgstr "หน่วยความจำว่างที่เหลืออยู่ในส่วนสงวนของ CMA"
 
 msgid "Amount of unaccepted memory usable by the kernel"
-msgstr ""
+msgstr "ปริมาณหน่วยความจำที่ไม่ได้รับการยอมรับซึ่งเคอร์เนลสามารถใช้งานได้"
 
 msgid "Size of the pool of huge pages"
-msgstr ""
+msgstr "ขนาดพูลของหน้าขนาดใหญ่"
 
 msgid "Number of huge pages available"
-msgstr ""
+msgstr "จำนวนหน้าขนาดใหญ่ที่มีอยู่"
 
 msgid "Number of huge pages reserved"
-msgstr ""
+msgstr "จำนวนหน้าขนาดใหญ่ที่สงวนไว้"
 
 msgid "Number of huge pages surplus"
-msgstr ""
+msgstr "จำนวนหน้าขนาดใหญ่ที่เหลือ"
 
 msgid "Huge page size, used in conjunction with hugepages parameter"
-msgstr ""
+msgstr "ขนาดหน้าขนาดใหญ่ ใช้ร่วมกับพารามิเตอร์ hugepages"
 
 msgid "Total amount of memory consumed by huge pages of all sizes"
-msgstr ""
+msgstr "ปริมาณหน่วยความจำทั้งหมดที่ถูกใช้โดยหน้าขนาดใหญ่ทุกขนาด"
 
 msgid "Breakdown of page table sizes of 4k size"
-msgstr ""
+msgstr "การแยกย่อยขนาดตารางหน้าขนาด 4k"
 
 msgid "Breakdown of page table sizes of 2M size"
-msgstr ""
+msgstr "การแยกย่อยขนาดตารางหน้าขนาด 2M"
 
 msgid "Breakdown of page table sizes of 1G size"
-msgstr ""
+msgstr "การแยกย่อยขนาดตารางหน้าขนาด 1G"
 
 msgid "Update kernel module icon table"
-msgstr ""
+msgstr "อัปเดตตารางไอคอนโมดูลเคอร์เนล"
 
 msgid "[Parameters]\n"
 msgstr ""
 
 msgid "(Not available)"
-msgstr ""
+msgstr "(ไม่พร้อมใช้งาน)"
 
 msgid "Module Information"
-msgstr ""
+msgstr "ข้อมูลโมดูล"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Path"
 msgstr "พาธ"
 
 msgid "Used Memory"
-msgstr ""
+msgstr "หน่วยความจำที่ใช้"
 
 msgid "Version Magic"
 msgstr ""
 
 msgid "In Linus' Tree"
-msgstr ""
+msgstr "อยู่ในต้นไม้ Linus"
 
 msgid "Retpoline Enabled"
-msgstr ""
+msgstr "เปิดใช้งาน Retpoline"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Copyright"
 msgstr "ลิขสิทธิ์"
 
 msgid "Author"
-msgstr ""
+msgstr "ผู้เขียน"
 
 # Matched against installed GNOME translation catalogs.
 msgid "License"
 msgstr "สัญญาอนุญาต"
 
 msgid "Dependencies"
-msgstr ""
+msgstr "ไลบรารีที่ต้องพึ่งพา"
 
 msgid "GNU C Library"
-msgstr ""
+msgstr "ไลบรารี C GNU"
 
 msgid "musl C Library"
-msgstr ""
+msgstr "ไลบรารี C musl"
 
 msgid "uClibc or uClibc-ng"
-msgstr ""
+msgstr "uClibc หรือ uClibc-ng"
 
 msgid "diet libc"
-msgstr ""
+msgstr "diet libc"
 
 msgid "GNOME Shell "
 msgstr ""
 
 msgid "Version: "
-msgstr ""
+msgstr "เวอร์ชัน: "
 
 msgid "MATE Desktop Environment "
-msgstr ""
+msgstr "สภาพแวดล้อมเดสก์ท็อป MATE "
 
 #, c-format
 msgid "Unknown (Window Manager: %s)"
-msgstr ""
+msgstr "ไม่ทราบ (ตัวจัดการหน้าต่าง: %s)"
 
 #, c-format
 msgid "%s on %s"
-msgstr ""
+msgstr "%s บน %s"
 
 msgid "Terminal"
-msgstr ""
+msgstr "เทอร์มินัล"
 
 msgid "User access allowed"
-msgstr ""
+msgstr "อนุญาตให้ผู้ใช้เข้าถึง"
 
 msgid "User access forbidden"
-msgstr ""
+msgstr "ห้ามผู้ใช้เข้าถึง"
 
 msgid "Access allowed (running as superuser)"
-msgstr ""
+msgstr "อนุญาตให้เข้าถึง (ทำงานในฐานะ superuser)"
 
 msgid "Access forbidden? (running as superuser)"
-msgstr ""
+msgstr "ห้ามเข้าถึงหรือไม่? (ทำงานในฐานะ superuser)"
 
 msgid "Partially enabled (mmap base+stack+VDSO base)"
-msgstr ""
+msgstr "เปิดใช้งานบางส่วน (mmap base+stack+VDSO base)"
 
 msgid "Fully enabled (mmap base+stack+VDSO base+heap)"
-msgstr ""
+msgstr "เปิดใช้งานเต็มรูปแบบ (mmap base+stack+VDSO base+heap)"
 
 msgid "(None or not available)"
-msgstr ""
+msgstr "(ไม่มีหรือไม่พร้อมใช้งาน)"
 
 #, c-format
 msgid "%d bits (low)"
-msgstr ""
+msgstr "%d บิต (ต่ำ)"
 
 #, c-format
 msgid "%d bits (medium)"
-msgstr ""
+msgstr "%d บิต (ปานกลาง)"
 
 #, c-format
 msgid "%d bits (healthy)"
-msgstr ""
+msgstr "%d บิต (สุขภาพดี)"
 
 msgid "Not installed"
-msgstr ""
+msgstr "ยังไม่ได้ติดตั้ง"
 
 msgid "Enabled"
-msgstr ""
+msgstr "เปิดใช้งานแล้ว"
 
 msgid "Not built with Landlock support"
-msgstr ""
+msgstr "ยังไม่ได้สร้างพร้อมการรองรับ Landlock"
 
 #, c-format
 msgid "Version %d"
-msgstr ""
+msgstr "เวอร์ชัน %d"
 
 msgid "User Information"
-msgstr ""
+msgstr "ข้อมูลผู้ใช้"
 
 msgid "Default Shell"
-msgstr ""
+msgstr "เชลล์เริ่มต้น"
 
 msgid "Graphics Processors"
-msgstr ""
+msgstr "โปรเซสเซอร์กราฟิก"
 
 msgid "Monitors"
-msgstr ""
+msgstr "จอภาพ"
 
 msgid "PCI Devices"
-msgstr ""
+msgstr "อุปกรณ์ PCI"
 
 msgid "USB Devices"
-msgstr ""
+msgstr "อุปกรณ์ USB"
 
 msgid "Firmware"
-msgstr ""
+msgstr "เฟิร์มแวร์"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Battery"
 msgstr "แบตเตอรี่"
 
 msgid "Sensors"
-msgstr ""
+msgstr "เซ็นเซอร์"
 
 msgid "System DMI"
-msgstr ""
+msgstr "DMI ของระบบ"
 
 msgid "Memory Devices"
-msgstr ""
+msgstr "อุปกรณ์หน่วยความจำ"
 
 msgid "Device Tree"
 msgstr ""
@@ -1694,53 +1716,53 @@ msgid "Resources"
 msgstr "ทรัพยากร"
 
 msgid "Released"
-msgstr ""
+msgstr "เผยแพร่แล้ว"
 
 msgid "Release Date"
-msgstr ""
+msgstr "วันที่เผยแพร่"
 
 msgid "Distro and CPU Supported Profiles"
-msgstr ""
+msgstr "โปรไฟล์ที่รองรับสำหรับดิสโตรและ CPU"
 
 msgid "WSL2"
-msgstr ""
+msgstr "WSL2"
 
 msgid "Sensor"
-msgstr ""
+msgstr "เซ็นเซอร์"
 
 msgid "Serial Number"
-msgstr ""
+msgstr "หมายเลขลำดับ"
 
 msgid "Model"
-msgstr ""
+msgstr "รุ่น"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Devices"
 msgstr "อุปกรณ์"
 
 msgid "Update CPU database"
-msgstr ""
+msgstr "อัปเดตฐานข้อมูล CPU"
 
 msgid "Update PCI ID listing"
-msgstr ""
+msgstr "อัปเดตรายการ PCI ID"
 
 msgid "Update USB ID listing"
-msgstr ""
+msgstr "อัปเดตรายการ USB ID"
 
 msgid "Update EDID vendor codes"
-msgstr ""
+msgstr "อัปเดตโค้ดผู้ผลิต EDID"
 
 msgid "Update IEEE OUI vendor codes"
-msgstr ""
+msgstr "อัปเดตรหัสผู้ขาย IEEE OUI"
 
 msgid "Update SD card manufacturer information"
-msgstr ""
+msgstr "อัปเดตข้อมูลผู้ผลิตการ์ด SD"
 
 msgid "Update CPU flags database"
-msgstr ""
+msgstr "อัปเดตฐานข้อมูลแฟล็ก CPU"
 
 msgid "Gathers information about hardware devices"
-msgstr ""
+msgstr "เก็บรวบรวมข้อมูลเกี่ยวกับอุปกรณ์ฮาร์ดแวร์"
 
 msgid "A copy of <i><b>pci.ids</b></i> is not available on the system."
 msgstr ""
@@ -1752,65 +1774,74 @@ msgid ""
 "Ensure hardinfo2 service is enabled+started: sudo systemctl enable hardinfo2 "
 "--now (systemd distro)"
 msgstr ""
+"ตรวจสอบให้แน่ใจว่าบริการ hardinfo2 เปิดใช้งานและเริ่มทำงานแล้ว: sudo "
+"systemctl enable hardinfo2 --now (distro systemd)"
 
 msgid ""
 "Add yourself to hardinfo2 group:\n"
 "sudo usermod -a -G hardinfo2 $USER\n"
 "Logout/Reboot for groups to be updated..."
 msgstr ""
+"เพิ่มตัวคุณเองเข้ากลุ่ม hardinfo2:\n"
+"sudo usermod -a -G hardinfo2 $USER\n"
+"ออกจากระบบ/รีบูต เพื่อให้กลุ่มอัปเดต..."
 
 msgid ""
 "Any NVMe storage devices present are not listed.\n"
 "<b><i>udisks2</i></b> is required for NVMe devices."
 msgstr ""
+"อุปกรณ์จัดเก็บข้อมูล NVMe ที่มีอยู่จะไม่ถูกระบุไว้\n"
+"<b><i>udisks2</i></b> จำเป็นสำหรับอุปกรณ์ NVMe"
 
 msgid "Platform String"
-msgstr ""
+msgstr "สตริงแพลตฟอร์ม"
 
 msgid "Frequency"
-msgstr ""
+msgstr "ความถี่"
 
 msgid "BogoMips"
-msgstr ""
+msgstr "BogoMips"
 
 msgid "Byte Order"
-msgstr ""
+msgstr "ลำดับไบต์"
 
 msgctxt "arm-flag"
 msgid "SWP instruction (atomic read-modify-write)"
-msgstr ""
+msgstr "คำสั่ง SWP (การอ่าน-แก้ไข-เขียนแบบอะตอมิก)"
 
 msgctxt "arm-flag"
 msgid "Half-word loads and stores"
-msgstr ""
+msgstr "การโหลดและจัดเก็บฮาล์ฟวอร์ด"
 
 msgctxt "arm-flag"
 msgid "Thumb (16-bit instruction set)"
-msgstr ""
+msgstr "Thumb (ชุดคำสั่ง 16 บิต)"
 
 msgctxt "arm-flag"
 msgid "26-Bit Model (Processor status register folded into program counter)"
-msgstr ""
+msgstr "โมเดล 26 บิต (รีจิสเตอร์สถานะโปรเซสเซอร์ถูกรวมเข้ากับตัวนับโปรแกรม)"
 
 msgctxt "arm-flag"
 msgid "32x32->64-bit multiplication"
-msgstr ""
+msgstr "การคูณ 32x32->64 บิต"
 
 msgctxt "arm-flag"
 msgid "Floating point accelerator"
-msgstr ""
+msgstr "ตัวเร่งความเร็วจุดลอยตัว"
 
 msgctxt "arm-flag"
 msgid "VFP (early SIMD vector floating point instructions)"
-msgstr ""
+msgstr "VFP (คำสั่งจุดลอยตัวแบบเวกเตอร์ SIMD รุ่นแรก)"
 
 msgctxt "arm-flag"
 msgid "DSP extensions (the 'e' variant of the ARM9 CPUs, and all others above)"
 msgstr ""
+"ส่วนขยาย DSP (รุ่น 'e' ของโปรเซสเซอร์ ARM9 และรุ่นอื่น ๆ "
+"ทั้งหมดที่กล่าวถึงข้างต้น)"
 
 msgctxt "arm-flag"
 msgid "Jazelle (Java bytecode accelerator)"
-msgstr ""
+msgstr "Jazelle (ตัวเร่งความเร็วไบต์โค้ด Java)"
 
 msgctxt "arm-flag"
 msgid "SIMD instructions similar to Intel MMX"
@@ -1822,7 +1853,7 @@ msgstr ""
 
 msgctxt "arm-flag"
 msgid "ThumbEE"
-msgstr ""
+msgstr "ThumbEE"
 
 msgctxt "arm-flag"
 msgid "Advanced SIMD/NEON on AArch32"
@@ -1866,155 +1897,155 @@ msgstr ""
 
 msgctxt "arm-flag"
 msgid "64x64->128-bit F2m multiplication (arch>=8)"
-msgstr ""
+msgstr "การคูณ F2m 64x64->128 บิต (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Crypto:AES (arch>=8)"
-msgstr ""
+msgstr "คริปโต:AES (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Crypto:SHA1 (arch>=8)"
-msgstr ""
+msgstr "คริปโต:SHA1 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Crypto:SHA2 (arch>=8)"
-msgstr ""
+msgstr "คริปโต:SHA2 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "CRC32 checksum instructions (arch>=8)"
-msgstr ""
+msgstr "คำสั่งตรวจสอบยอดรวม CRC32 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Floating-point on AArch64 (arch>=8)"
-msgstr ""
+msgstr "จุดลอยตัวบน AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Advanced SIMD/NEON on AArch64 (arch>=8)"
-msgstr ""
+msgstr "SIMD/NEON ขั้นสูงบน AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Atomic instructions on AArch64 (arch>=8)"
-msgstr ""
+msgstr "คำสั่งแบบอะตอมิกบน AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Half precision floating point on AArch64 (arch>=8)"
-msgstr ""
+msgstr "จุดลอยตัวความแม่นยำครึ่งหนึ่งบน AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Advanced SIMD with BFloat16 on AArch64 (arch>=8)"
-msgstr ""
+msgstr "SIMD ขั้นสูงพร้อม BFloat16 บน AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "CPU features can be read on AArch64 (arch>=8)"
-msgstr ""
+msgstr "สามารถอ่านคุณสมบัติ CPU บน AArch64 ได้ (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Advanced SIMD rounding Double MulAcc on AArch64 (arch>=8)"
-msgstr ""
+msgstr "Double MulAcc การปัดเศษ SIMD ขั้นสูงบน AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "JacaScript conversion on AArch64 (arch>=8)"
-msgstr ""
+msgstr "การแปลง JacaScript บน AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Complex number SIMD on AArch64 (arch>=8)"
-msgstr ""
+msgstr "SIMD จำนวนเชิงซ้อนบน AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Weak release consistency on AArch64 (arch>=8)"
-msgstr ""
+msgstr "ความสอดคล้องของเวอร์ชันแบบ weak release บน AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Data cache clean to Point of Persistence on AArch64 (arch>=8)"
-msgstr ""
+msgstr "การล้างแคชข้อมูลจนถึง Point of Persistence บน AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "SHA-3 instructions on AArch64 (arch>=8)"
-msgstr ""
+msgstr "คำสั่ง SHA-3 บน AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "SM3 instructions on AArch64 (arch>=8)"
-msgstr ""
+msgstr "คำสั่ง SM3 บน AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "SM4 instructions on AArch64 (arch>=8)"
-msgstr ""
+msgstr "คำสั่ง SM4 บน AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "SIMD Dot Product on AArch64 (arch>=8)"
-msgstr ""
+msgstr "SIMD Dot Product บน AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "SHA512 instructions on AArch64 (arch>=8)"
-msgstr ""
+msgstr "คำสั่ง SHA512 บน AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Scalable Vector Extension on AArch64 (arch>=8)"
-msgstr ""
+msgstr "Scalable Vector Extension บน AArch64 (arch>=8)"
 
 msgid "Cache information not available=\n"
-msgstr ""
+msgstr "ข้อมูลแคชไม่พร้อมใช้งาน=\n"
 
 #, c-format
 msgid "Level %d (%s)=%d-way set-associative, %d sets, %dKB size\n"
 msgstr ""
 
 msgid "Caches"
-msgstr ""
+msgstr "แคช"
 
 #, c-format
 msgid "Level %d (%s)#%d=%dx %dKB (%dKB), %d-way set-associative, %d sets\n"
-msgstr ""
+msgstr "เลเวล %d (%s)#%d=%dx %dKB (%dKB), %d-way set-associative, %d sets\n"
 
 msgid "ARM Processor"
-msgstr ""
+msgstr "โปรเซสเซอร์ ARM"
 
 msgid "Empty List"
-msgstr ""
+msgstr "รายการว่าง"
 
 msgid "Clocks"
-msgstr ""
+msgstr "นาฬิกา"
 
 #, c-format
 msgid "%.2f-%.2f %s=%dx\n"
-msgstr ""
+msgstr "%.2f-%.2f %s=%dx\n"
 
 msgid "Linux Name"
-msgstr ""
+msgstr "ชื่อ Linux"
 
 msgid "Decoded Name"
-msgstr ""
+msgstr "ชื่อที่ถอดรหัสแล้ว"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Mode"
 msgstr "โหมด"
 
 msgid "ARM"
-msgstr ""
+msgstr "ARM"
 
 msgid "Implementer"
-msgstr ""
+msgstr "ผู้พัฒนา"
 
 msgid "Part"
-msgstr ""
+msgstr "ชิ้นส่วน"
 
 msgid "Architecture"
-msgstr ""
+msgstr "สถาปัตยกรรม"
 
 msgid "Variant"
-msgstr ""
+msgstr "รูปแบบ"
 
 msgid "Capabilities"
-msgstr ""
+msgstr "ความสามารถ"
 
 msgid "SOC/Package"
-msgstr ""
+msgstr "SOC/แพ็กเกจ"
 
 msgid "Logical CPU Config"
-msgstr ""
+msgstr "การกำหนดค่า CPU เชิงตรรกะ"
 
 msgid "Socket:Core"
-msgstr ""
+msgstr "ซ็อกเก็ต: คอร์"
 
 #, c-format
 msgid ""
@@ -2045,6 +2076,10 @@ msgid ""
 "Online=%s\n"
 "AC Power Type=%s\n"
 msgstr ""
+"\n"
+"[แหล่งจ่ายไฟ AC: %s]\n"
+"ออนไลน์=%s\n"
+"ประเภทไฟ AC=%s\n"
 
 #, c-format
 msgid ""
@@ -2091,6 +2126,8 @@ msgid ""
 "[No batteries]\n"
 "No batteries found on this system=\n"
 msgstr ""
+"[ไม่มีแบตเตอรี่]\n"
+"ไม่พบแบตเตอรี่ในระบบนี้=\n"
 
 msgid "Compatible"
 msgstr ""
@@ -2114,10 +2151,10 @@ msgid "Family"
 msgstr ""
 
 msgid "SKU"
-msgstr ""
+msgstr "SKU"
 
 msgid "BIOS"
-msgstr ""
+msgstr "BIOS"
 
 msgid "Asset Tag"
 msgstr ""
@@ -2215,7 +2252,7 @@ msgid ""
 msgstr ""
 
 msgid "Memory Information requires more Setup:"
-msgstr ""
+msgstr "ข้อมูลหน่วยความจำต้องการการตั้งค่าเพิ่มเติม:"
 
 msgid ""
 "\"More often than not, information contained in the DMI tables is inaccurate,\n"
@@ -2351,7 +2388,7 @@ msgid "SDevice"
 msgstr ""
 
 msgid "PCI Express"
-msgstr ""
+msgstr "PCI Express"
 
 msgid "Maximum Link Width"
 msgstr ""
@@ -2360,25 +2397,25 @@ msgid "Maximum Link Speed"
 msgstr ""
 
 msgid "GT/s"
-msgstr ""
+msgstr "GT/s"
 
 msgid "NVIDIA"
-msgstr ""
+msgstr "NVIDIA"
 
 msgid "BIOS Version"
 msgstr ""
 
 msgid "UUID"
-msgstr ""
+msgstr "UUID"
 
 msgid "VRAM"
-msgstr ""
+msgstr "VRAM"
 
 msgid "Device Information"
 msgstr ""
 
 msgid "Location"
-msgstr ""
+msgstr "ตำแหน่ง"
 
 msgid "DRM Device"
 msgstr ""
@@ -2424,7 +2461,7 @@ msgid "CPU regs"
 msgstr ""
 
 msgid "Features"
-msgstr ""
+msgstr "ฟีเจอร์"
 
 msgid "Bus"
 msgstr ""
@@ -2439,13 +2476,13 @@ msgid "System Type"
 msgstr ""
 
 msgid "BogoMIPS"
-msgstr ""
+msgstr "BogoMIPS"
 
 msgid "MMU"
-msgstr ""
+msgstr "MMU"
 
 msgid "FPU"
-msgstr ""
+msgstr "FPU"
 
 msgid "Calibration"
 msgstr ""
@@ -2550,7 +2587,7 @@ msgid "Connection"
 msgstr ""
 
 msgid "DRM"
-msgstr ""
+msgstr "DRM"
 
 msgid "PA-RISC Processor"
 msgstr ""
@@ -2605,13 +2642,13 @@ msgid "⚬ Printer was automatically discovered and added=\n"
 msgstr ""
 
 msgid "Idle"
-msgstr ""
+msgstr "ว่าง"
 
 msgid "Printing a Job"
 msgstr ""
 
 msgid "Stopped"
-msgstr ""
+msgstr "หยุดแล้ว"
 
 msgid ""
 "[Printers]\n"
@@ -2778,7 +2815,7 @@ msgid "Configuration type"
 msgstr ""
 
 msgid "Refresh"
-msgstr ""
+msgstr "รีเฟรช"
 
 msgid "Timings"
 msgstr ""
@@ -2824,7 +2861,7 @@ msgid "XMP Timings"
 msgstr ""
 
 msgid "XMP"
-msgstr ""
+msgstr "XMP"
 
 msgid "Serial Presence Detect (SPD)"
 msgstr ""
@@ -3061,6 +3098,8 @@ msgid ""
 "\n"
 "[UDisks2]\n"
 msgstr ""
+"\n"
+"[UDisks2]\n"
 
 msgid "Removable"
 msgstr ""
@@ -3117,20 +3156,20 @@ msgid "Connection bus=%s\n"
 msgstr ""
 
 msgid "WWN"
-msgstr ""
+msgstr "WWN"
 
 msgid "EUI "
-msgstr ""
+msgstr "EUI "
 
 msgid "WWN / EUI"
-msgstr ""
+msgstr "WWN / EUI"
 
 #, c-format
 msgid "$^$%s=[%s] %s\n"
-msgstr ""
+msgstr "$^$%s=[%s] %s\n"
 
 msgid "IEEE OUI"
-msgstr ""
+msgstr "IEEE OUI"
 
 msgid "Lifetime exceeded"
 msgstr ""
@@ -3188,11 +3227,11 @@ msgstr[0] ""
 
 #, c-format
 msgid "%s=<tt>%s</tt>\n"
-msgstr ""
+msgstr "%s=<tt>%s</tt>\n"
 
 #, c-format
 msgid "(%d) %s=<tt>%s</tt>\n"
-msgstr ""
+msgstr "(%d) %s=<tt>%s</tt>\n"
 
 #, c-format
 msgid ""
@@ -3265,7 +3304,7 @@ msgid "Sub-class"
 msgstr ""
 
 msgid "Mb/s"
-msgstr ""
+msgstr "Mb/s"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Manufacturer"
@@ -3275,7 +3314,7 @@ msgid "Max Current"
 msgstr ""
 
 msgid "mA"
-msgstr ""
+msgstr "mA"
 
 msgid "USB Version"
 msgstr ""
@@ -3302,7 +3341,7 @@ msgid "Cache Size"
 msgstr ""
 
 msgid "kb"
-msgstr ""
+msgstr "kb"
 
 msgid "Bug Workarounds"
 msgstr ""
@@ -3364,7 +3403,7 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "SYSENTER/SYSEXIT"
-msgstr ""
+msgstr "SYSENTER/SYSEXIT"
 
 msgctxt "x86-flag"
 msgid "Memory Type Range Registers"
@@ -3414,7 +3453,7 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "FXSAVE/FXRSTOR, CR4.OSFXSR"
-msgstr ""
+msgstr "FXSAVE/FXRSTOR, CR4.OSFXSR"
 
 msgctxt "x86-flag"
 msgid "Intel SSE vector instructions"
@@ -3422,7 +3461,7 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "SSE2"
-msgstr ""
+msgstr "SSE2"
 
 msgctxt "x86-flag"
 msgid "CPU self snoop"
@@ -3576,7 +3615,7 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "APERFMPERF"
-msgstr ""
+msgstr "APERFMPERF"
 
 msgctxt "x86-flag"
 msgid "Non lazy FPU restore"
@@ -3650,7 +3689,7 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "CMPXCHG16B"
-msgstr ""
+msgstr "CMPXCHG16B"
 
 msgctxt "x86-flag"
 msgid "Send Task Priority Messages"
@@ -3670,15 +3709,15 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "SSE-4.1"
-msgstr ""
+msgstr "SSE-4.1"
 
 msgctxt "x86-flag"
 msgid "SSE-4.2"
-msgstr ""
+msgstr "SSE-4.2"
 
 msgctxt "x86-flag"
 msgid "x2APIC"
-msgstr ""
+msgstr "x2APIC"
 
 msgctxt "x86-flag"
 msgid "Move Data After Swapping Bytes instruction"
@@ -3788,7 +3827,7 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "SSE-4A"
-msgstr ""
+msgstr "SSE-4A"
 
 msgctxt "x86-flag"
 msgid ""
@@ -4084,7 +4123,7 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "XSAVEC"
-msgstr ""
+msgstr "XSAVEC"
 
 msgctxt "x86-flag"
 msgid "XGETBV with ECX = 1"
@@ -4092,7 +4131,7 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "XSAVES/XRSTORS"
-msgstr ""
+msgstr "XSAVES/XRSTORS"
 
 msgctxt "x86-flag"
 msgid "LLC QoS"
@@ -4292,7 +4331,7 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "FPU FDIV"
-msgstr ""
+msgstr "FPU FDIV"
 
 msgctxt "x86-flag"
 msgid "Cyrix 6x86 coma"
@@ -4505,16 +4544,16 @@ msgid "MAC Address"
 msgstr ""
 
 msgid "SAMBA"
-msgstr ""
+msgstr "SAMBA"
 
 msgid "NFS"
-msgstr ""
+msgstr "NFS"
 
 msgid "Name Servers"
 msgstr ""
 
 msgid "Connections"
-msgstr ""
+msgstr "การเชื่อมต่อ"
 
 msgid "Local Address"
 msgstr ""
@@ -4550,7 +4589,7 @@ msgstr ""
 
 msgctxt "wi-op-mode"
 msgid "Auto"
-msgstr ""
+msgstr "อัตโนมัติ"
 
 msgctxt "wi-op-mode"
 msgid "Ad-Hoc"
@@ -4574,7 +4613,7 @@ msgstr ""
 
 msgctxt "wi-op-mode"
 msgid "(Unknown)"
-msgstr ""
+msgstr "(ไม่ทราบ)"
 
 msgctxt "net-if-type"
 msgid "Ethernet"
@@ -4634,7 +4673,7 @@ msgstr ""
 
 msgctxt "net-if-type"
 msgid "Bluetooth"
-msgstr ""
+msgstr "Bluetooth"
 
 msgctxt "net-if-type"
 msgid "Bridge Interface"
@@ -4670,7 +4709,7 @@ msgstr ""
 
 msgctxt "net-if-type"
 msgid "(Unknown)"
-msgstr ""
+msgstr "(ไม่ทราบ)"
 
 msgid "Network Interfaces"
 msgstr ""
@@ -4688,7 +4727,7 @@ msgid "Hardware Address (MAC)"
 msgstr ""
 
 msgid "MTU"
-msgstr ""
+msgstr "MTU"
 
 msgid "Transfer Details"
 msgstr ""
@@ -4700,10 +4739,10 @@ msgid "Bytes Sent"
 msgstr ""
 
 msgid "dBm"
-msgstr ""
+msgstr "dBm"
 
 msgid "mW"
-msgstr ""
+msgstr "mW"
 
 msgid "Wireless Properties"
 msgstr ""
@@ -4864,10 +4903,10 @@ msgid ""
 msgstr ""
 
 msgid "All"
-msgstr ""
+msgstr "ทั้งหมด"
 
 msgid "No matches"
-msgstr ""
+msgstr "ไม่พบผลลัพธ์ที่ตรงกัน"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Copied to clipboard"
@@ -4883,13 +4922,13 @@ msgid "Copy All Rows"
 msgstr ""
 
 msgid "URL"
-msgstr ""
+msgstr "URL"
 
 msgid "Support URL"
 msgstr ""
 
 msgid "Wikipedia"
-msgstr ""
+msgstr "Wikipedia"
 
 msgid "Progress"
 msgstr ""
@@ -4911,7 +4950,7 @@ msgid "System Overview"
 msgstr ""
 
 msgid "Hardware"
-msgstr ""
+msgstr "ฮาร์ดแวร์"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Software"
@@ -4921,7 +4960,7 @@ msgid "Information unavailable"
 msgstr ""
 
 msgid "Dismiss"
-msgstr ""
+msgstr "ปิด"
 
 msgid "Run Benchmark"
 msgstr ""
@@ -4947,7 +4986,7 @@ msgid "Download Data"
 msgstr ""
 
 msgid "Download"
-msgstr ""
+msgstr "ดาวน์โหลด"
 
 msgid ""
 "Download databases from HardInfo2. Hardware details and benchmark results "

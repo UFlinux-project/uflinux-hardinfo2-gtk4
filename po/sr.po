@@ -12,304 +12,306 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=n % 10 == 1 && n % 100 != 11 ? 0 : n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14) ? 1 : 2;\n"
 
 msgid "Little Endian"
-msgstr ""
+msgstr "Мали Ендијан"
 
 msgid "Big Endian"
-msgstr ""
+msgstr "Велики Ендијан"
 
 msgid "Frequency Scaling"
-msgstr ""
+msgstr "Скалирање фреквенције"
 
 msgid "Minimum"
-msgstr ""
+msgstr "Минимум"
 
 msgid "kHz"
-msgstr ""
+msgstr "kHz"
 
 msgid "Maximum"
-msgstr ""
+msgstr "Максимум"
 
 msgid "Current"
-msgstr ""
+msgstr "Текуће"
 
 msgid "Transition Latency"
-msgstr ""
+msgstr "Латенција преласка"
 
 msgid "ns"
-msgstr ""
+msgstr "ns"
 
 msgid "Governor"
-msgstr ""
+msgstr "Говернер"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Driver"
 msgstr "Гонич"
 
 msgid "(Not Available)"
-msgstr ""
+msgstr "(Није доступно)"
 
 msgid "Socket"
-msgstr ""
+msgstr "Сокет"
 
 msgid "Core"
-msgstr ""
+msgstr "Језгро"
 
 msgid "Book"
-msgstr ""
+msgstr "Књига"
 
 msgid "Drawer"
-msgstr ""
+msgstr "Фиока"
 
 msgid "Topology"
-msgstr ""
+msgstr "Топологија"
 
 msgid "ID"
-msgstr ""
+msgstr "ID"
 
 msgid "BIOS Information"
-msgstr ""
+msgstr "BIOS Информације"
 
 # Matched against installed GNOME translation catalogs.
 msgid "System"
 msgstr "Систем"
 
 msgid "Base Board"
-msgstr ""
+msgstr "Базна плоча"
 
 msgid "Chassis"
-msgstr ""
+msgstr "Шасија"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Processor"
 msgstr "Процесор"
 
 msgid "Memory Controller"
-msgstr ""
+msgstr "Контролер меморије"
 
 msgid "Memory Module"
-msgstr ""
+msgstr "Модул меморије"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Cache"
 msgstr "Кеш"
 
 msgid "Port Connector"
-msgstr ""
+msgstr "Конектор порта"
 
 msgid "System Slots"
-msgstr ""
+msgstr "Слотови система"
 
 msgid "On Board Devices"
-msgstr ""
+msgstr "Уграђени уређаји"
 
 msgid "OEM Strings"
-msgstr ""
+msgstr "OEM низови"
 
 msgid "System Configuration Options"
-msgstr ""
+msgstr "Опције конфигурације система"
 
 msgid "BIOS Language"
-msgstr ""
+msgstr "BIOS Језик"
 
 msgid "Group Associations"
-msgstr ""
+msgstr "Групне асоцијације"
 
 msgid "System Event Log"
-msgstr ""
+msgstr "Дневник догађаја система"
 
 msgid "Physical Memory Array"
-msgstr ""
+msgstr "Физички низ меморије"
 
 msgid "Memory Device"
-msgstr ""
+msgstr "Уређај за меморију"
 
 msgid "32-bit Memory Error"
-msgstr ""
+msgstr "Грешка меморије од 32 бита"
 
 msgid "Memory Array Mapped Address"
-msgstr ""
+msgstr "Мапирани адрес меморијског низа"
 
 msgid "Memory Device Mapped Address"
-msgstr ""
+msgstr "Мапирани адрес уређаја за меморију"
 
 msgid "Built-in Pointing Device"
-msgstr ""
+msgstr "Уграђени уређај за показивање"
 
 msgid "Portable Battery"
-msgstr ""
+msgstr "Преносива батерија"
 
 msgid "System Reset"
-msgstr ""
+msgstr "Ресетовање система"
 
 msgid "Hardware Security"
-msgstr ""
+msgstr "Безбедност хардвера"
 
 msgid "System Power Controls"
-msgstr ""
+msgstr "Контроле напајања система"
 
 msgid "Voltage Probe"
-msgstr ""
+msgstr "Сонда за напон"
 
 msgid "Cooling Device"
-msgstr ""
+msgstr "Уређај за хлађење"
 
 msgid "Temperature Probe"
-msgstr ""
+msgstr "Сонда за температуру"
 
 msgid "Electrical Current Probe"
-msgstr ""
+msgstr "Сонда за електричну струју"
 
 msgid "Out-of-band Remote Access"
-msgstr ""
+msgstr "Удаљени приступ ван опсега"
 
 msgid "Boot Integrity Services"
-msgstr ""
+msgstr "Сервиси интегритета покретања"
 
 msgid "System Boot"
-msgstr ""
+msgstr "Покретање система"
 
 msgid "64-bit Memory Error"
-msgstr ""
+msgstr "Грешка меморије од 64 бита"
 
 msgid "Management Device"
-msgstr ""
+msgstr "Управљачки уређај"
 
 msgid "Management Device Component"
-msgstr ""
+msgstr "Компонента управљачког уређаја"
 
 msgid "Management Device Threshold Data"
-msgstr ""
+msgstr "Подаци о прагу управљачког уређаја"
 
 msgid "Memory Channel"
-msgstr ""
+msgstr "Канал меморије"
 
 msgid "IPMI Device"
-msgstr ""
+msgstr "IPMI уређај"
 
 msgid "Power Supply"
-msgstr ""
+msgstr "Извор напајања"
 
 msgid "Additional Information"
-msgstr ""
+msgstr "Додатне информације"
 
 msgid "Onboard Device"
-msgstr ""
+msgstr "Уграђени уређај"
 
 msgid "Invalid chassis type (0)"
-msgstr ""
+msgstr "Неважећи тип шасије (0)"
 
 msgid "Unknown chassis type"
-msgstr ""
+msgstr "Непознат тип шасије"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Desktop"
 msgstr "Радна површ"
 
 msgid "Low-profile Desktop"
-msgstr ""
+msgstr "Десктоп ниског профила"
 
 msgid "Pizza Box"
-msgstr ""
+msgstr "Пица кутија"
 
 msgid "Mini Tower"
-msgstr ""
+msgstr "Мини торајн"
 
 msgid "Tower"
-msgstr ""
+msgstr "Торајн"
 
 msgid "Portable"
-msgstr ""
+msgstr "Преносив"
 
 msgid "Laptop"
-msgstr ""
+msgstr "Лаптоп"
 
 msgid "Notebook"
-msgstr ""
+msgstr "Нотбук"
 
 msgid "Handheld"
-msgstr ""
+msgstr "Ручни уређај"
 
 msgid "Docking Station"
-msgstr ""
+msgstr "Докинг станица"
 
 msgid "All-in-one"
-msgstr ""
+msgstr "Све-у-једном"
 
 msgid "Subnotebook"
-msgstr ""
+msgstr "Субнотбук"
 
 msgid "Space-saving"
-msgstr ""
+msgstr "Штеди простор"
 
 msgid "Lunch Box"
-msgstr ""
+msgstr "Кутија за ручак"
 
 msgid "Main Server Chassis"
-msgstr ""
+msgstr "Главно шаси сервера"
 
 msgid "Expansion Chassis"
-msgstr ""
+msgstr "Шаси за проширење"
 
 msgid "Sub Chassis"
-msgstr ""
+msgstr "Подшаси"
 
 msgid "Bus Expansion Chassis"
-msgstr ""
+msgstr "Шаси за проширење магистрале"
 
 msgid "Peripheral Chassis"
-msgstr ""
+msgstr "Периферни шасиј"
 
 msgid "RAID Chassis"
-msgstr ""
+msgstr "RAID шасиј"
 
 msgid "Rack Mount Chassis"
-msgstr ""
+msgstr "Шасиј за монтирање у рак"
 
 msgid "Sealed-case PC"
-msgstr ""
+msgstr "Рачунар са затвореним кућиштем"
 
 msgid "Multi-system"
-msgstr ""
+msgstr "Вишесистемски"
 
 msgid "CompactPCI"
-msgstr ""
+msgstr "CompactPCI"
 
 msgid "AdvancedTCA"
-msgstr ""
+msgstr "AdvancedTCA"
 
 msgid "Blade"
-msgstr ""
+msgstr "Блејд"
 
 msgid "Blade Enclosing"
-msgstr ""
+msgstr "Омотач за блејд"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Tablet"
 msgstr "Таблица"
 
 msgid "Convertible"
-msgstr ""
+msgstr "Конвертибилан"
 
 msgid "Detachable"
-msgstr ""
+msgstr "Одвојив"
 
 msgid "IoT Gateway"
-msgstr ""
+msgstr "IoT гејтвеј"
 
 msgid "Embedded PC"
-msgstr ""
+msgstr "Уграђени рачунар"
 
 msgid "Mini PC"
-msgstr ""
+msgstr "Мини рачунар"
 
 msgid "Stick PC"
-msgstr ""
+msgstr "Стик ПЦ"
 
 #, c-format
 msgid ""
 "Copyright (C) 2003-2023 L. A. F. Pereira. 2024-%d Hardinfo2 Project.\n"
 "\n"
 msgstr ""
+"Ауторска права (Ц) 2003-2023 Л. А. Ф. Переира. 2024-%d Пројекат Хардинфо2.\n"
+"\n"
 
 #, c-format
 msgid ""
@@ -327,13 +329,13 @@ msgstr ""
 
 #, c-format
 msgid "Unknown benchmark ``%s''\n"
-msgstr ""
+msgstr "Непознат бенчмарк ``%s''\n"
 
 msgid "Don't know what to do. Exiting."
-msgstr ""
+msgstr "Не знам шта да радим. Излазак."
 
 msgid "(None)"
-msgstr ""
+msgstr "(Ништа)"
 
 #, c-format
 msgid "%d day"
@@ -365,132 +367,139 @@ msgstr[2] ""
 
 #, c-format
 msgid "%.1f B"
-msgstr ""
+msgstr "%.1f B"
 
 #, c-format
 msgid "%.1f KiB"
-msgstr ""
+msgstr "%.1f KiB"
 
 #, c-format
 msgid "%.1f MiB"
-msgstr ""
+msgstr "%.1f MiB"
 
 #, c-format
 msgid "%.1f GiB"
-msgstr ""
+msgstr "%.1f GiB"
 
 #, c-format
 msgid "%.1f TiB"
-msgstr ""
+msgstr "%.1f TiB"
 
 #, c-format
 msgid "%.1f PiB"
-msgstr ""
+msgstr "%.1f PiB"
 
 msgid "do not print status messages to standard output"
-msgstr ""
+msgstr "не исписује поруке статуса на стандардни излаз"
 
 msgid "creates a report and prints to standard output"
-msgstr ""
+msgstr "креира извештај и исписује на стандардни излаз"
 
 msgid "chooses a report format ([text], html)"
-msgstr ""
+msgstr "бира формат извештаја ([text], html)"
 
 msgid "search for a topic in CLI report (-t getlist shows available)"
-msgstr ""
+msgstr "претражи тему у CLI извештају (-t getlist приказује доступне)"
 
 msgid "search for a topic in Cached CLI report (-t getlist shows available)"
 msgstr ""
+"претражи тему у кешираном CLI извештају (-t getlist приказује доступне)"
 
 msgid "run single benchmark eg. -b 'FPU FFT' (Default all Benchmarks runs)"
 msgstr ""
+"покрени појединачни бенчмарк, нпр. -b 'FPU FFT' (подразумевано сви "
+"бенчмаркови се покрећу)"
 
 msgid "Deprecated. Benchmark uploads have been removed."
-msgstr ""
+msgstr "Застарело. Ажурирања бенчмаркова су уклоњена."
 
 msgid "benchmark result format ([short], conf, shell)"
-msgstr ""
+msgstr "формат резултата бенчмарка ([short], conf, shell)"
 
 msgid ""
 "maximum number of benchmark results to include (-1 for no limit, default is "
 "250)"
 msgstr ""
+"максималан број резултата бенчмарка који ће се укључити (-1 за без "
+"ограничења, подразумевано је 250)"
 
 msgid "shows program version and quit"
-msgstr ""
+msgstr "приказује верзију програма и излазак"
 
 msgid "do not run benchmarks"
-msgstr ""
+msgstr "не покрећи бенчмаркове"
 
 msgid "show all details"
-msgstr ""
+msgstr "прикажи све детаље"
 
 msgid "- System Information and Benchmark"
-msgstr ""
+msgstr "- Информације о систему и бенчмарк"
 
 #, c-format
 msgid ""
 "Unrecognized arguments.\n"
 "Try ``%s --help'' for more information.\n"
 msgstr ""
+"Непрепознати аргументи.\n"
+"Пробајте ``%s --help'' за више информација.\n"
 
 msgid ""
 "The --user-note option is ignored. Benchmark uploads have been removed."
-msgstr ""
+msgstr "--user-note опција се занемарује. Ажурирања бенчмарка су уклоњена."
 
 #, c-format
 msgid "Scanning: %s..."
-msgstr ""
+msgstr "Скенирање: %s..."
 
 msgid "Done."
-msgstr ""
+msgstr "Готово."
 
 msgid "Update vendor list"
-msgstr ""
+msgstr "Ажурирај листу добављача"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Unknown"
 msgstr "Непознато"
 
 msgid "(Unknown)"
-msgstr ""
+msgstr "(Непознато)"
 
 msgid "UFlinux System Information"
-msgstr ""
+msgstr "UFlinux Информације о систему"
 
 msgid "RAM"
-msgstr ""
+msgstr "RAM"
 
 msgid "This Machine"
-msgstr ""
+msgstr "Овај рачунар"
 
 msgid "Results"
-msgstr ""
+msgstr "Резултати"
 
 msgid "GPU"
-msgstr ""
+msgstr "GPU"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Storage"
 msgstr "Складиште"
 
 msgid "CPU Config"
-msgstr ""
+msgstr "Конфигурација ЦПУ-а"
 
 msgid "CPU"
-msgstr ""
+msgstr "CPU"
 
 msgid "Benchmarks"
-msgstr ""
+msgstr "Бенчмаркови"
 
 msgid "Perform tasks and compare with other systems"
-msgstr ""
+msgstr "Изврши задатке и упореди са другим системима"
 
 msgid "Benchmark comparisons"
-msgstr ""
+msgstr "Упоређивања бенчмарка"
 
 msgid "MHz"
-msgstr ""
+msgstr "MHz"
 
 #, c-format
 msgid "%d physical processor"
@@ -522,195 +531,199 @@ msgstr[2] ""
 
 #, c-format
 msgid "%s; %s across %s; %s"
-msgstr ""
+msgstr "%s; %s преко %s; %s"
 
 #, c-format
 msgid "%s; %s; %s"
-msgstr ""
+msgstr "%s; %s; %s"
 
 msgid "MiB"
-msgstr ""
+msgstr "MiB"
 
 msgid "kiB"
-msgstr ""
+msgstr "kiB"
 
 #, c-format
 msgid "%d-bit"
-msgstr ""
+msgstr "%d-бит"
 
 msgid "Benchmark Result"
-msgstr ""
+msgstr "Резултат бенчмарка"
 
 msgid "Threads"
-msgstr ""
+msgstr "Нити"
 
 msgid "Elapsed Time"
-msgstr ""
+msgstr "Протекло време"
 
 msgid "seconds"
-msgstr ""
+msgstr "секунди"
 
 msgid "Revision"
-msgstr ""
+msgstr "Ревизија"
 
 msgid "Extra Information"
-msgstr ""
+msgstr "Додатне информације"
 
 msgid "Note"
-msgstr ""
+msgstr "Белешка"
 
 msgid ""
 "This result is from an old version of HardInfo. Results might not be "
 "comparable to current version. Some details are missing."
 msgstr ""
+"Овај резултат је из старе верзије HardInfo-а. Резултати се можда не могу "
+"упоредити са тренутном верзијом. Недостају неки детаљи."
 
 msgid "Machine"
-msgstr ""
+msgstr "Машина"
 
 msgid "Board"
-msgstr ""
+msgstr "Табла"
 
 msgid "Machine Type"
-msgstr ""
+msgstr "Тип машине"
 
 msgid "CPU Name"
-msgstr ""
+msgstr "Име ЦПУ-а"
 
 msgid "CPU Description"
-msgstr ""
+msgstr "Опис ЦПУ-а"
 
 msgid "Threads Available"
-msgstr ""
+msgstr "Доступни нити"
 
 msgid "OpenGL Renderer"
-msgstr ""
+msgstr "OpenGL рендерер"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Memory"
 msgstr "Меморија"
 
 msgid "Pointer Size"
-msgstr ""
+msgstr "Величина показивача"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Benchmark"
 msgstr "Оцењивање"
 
 msgid "Result"
-msgstr ""
+msgstr "Резултат"
 
 msgid "Linux Kernel"
-msgstr ""
+msgstr "Линукс језгро"
 
 msgid "Linux OS"
-msgstr ""
+msgstr "Линукс оперативни систем"
 
 msgid "Physical Memory"
-msgstr ""
+msgstr "Физичка меморија"
 
 msgid "Handles"
-msgstr ""
+msgstr "Хендлови"
 
 msgid "mid"
 msgstr ""
 
 msgid "cfg_val"
-msgstr ""
+msgstr "cfg_val"
 
 msgid "CPU Blowfish (Single-thread)"
-msgstr ""
+msgstr "CPU Blowfish (Једна нит)"
 
 msgid "CPU Blowfish (Multi-thread)"
-msgstr ""
+msgstr "ЦПУ Блоуфиш (више нити)"
 
 msgid "CPU Blowfish (Multi-core)"
-msgstr ""
+msgstr "ЦПУ Блоуфиш (више језгара)"
 
 msgid "CPU Zlib"
-msgstr ""
+msgstr "ЦПУ Злиб"
 
 msgid "CPU CryptoHash"
-msgstr ""
+msgstr "ЦПУ КриптоХеш"
 
 msgid "CPU Fibonacci"
-msgstr ""
+msgstr "ЦПУ Фибоначи"
 
 msgid "CPU N-Queens"
-msgstr ""
+msgstr "ЦПУ Н-краљице"
 
 msgid "FPU FFT"
-msgstr ""
+msgstr "FPU FFT"
 
 msgid "FPU Raytracing (Single-thread)"
-msgstr ""
+msgstr "ФПУ зрачни трасирање (једна нит)"
 
 msgid "Internal Network Speed"
-msgstr ""
+msgstr "Брзина интерне мреже"
 
 msgid "SysBench CPU (Single-thread)"
-msgstr ""
+msgstr "СисБенч ЦПУ (једна нит)"
 
 msgid "SysBench CPU (Multi-thread)"
-msgstr ""
+msgstr "СисБенч ЦПУ (више нити)"
 
 msgid "SysBench CPU (Four threads)"
-msgstr ""
+msgstr "СисБенч ЦПУ (четири нити)"
 
 msgid "SysBench Memory (Single-thread)"
-msgstr ""
+msgstr "СисБенч меморија (једна нит)"
 
 msgid "SysBench Memory (Two threads)"
-msgstr ""
+msgstr "SysBench Меморија (Два нита)"
 
 msgid "SysBench Memory (Quad threads)"
-msgstr ""
+msgstr "SysBench Меморија (Четири нита)"
 
 msgid "SysBench Memory (Multi-thread)"
-msgstr ""
+msgstr "SysBench Меморија (Вишенитно)"
 
 msgid "GPU Drawing"
-msgstr ""
+msgstr "Графичко рендеровање на GPU-у"
 
 msgid "GPU OpenGL Drawing"
-msgstr ""
+msgstr "Графичко рендеровање OpenGL на GPU-у"
 
 msgid "GPU OpenGL Drawing2"
-msgstr ""
+msgstr "Графичко рендеровање OpenGL2 на GPU-у"
 
 msgid "GPU Vulkan Drawing"
-msgstr ""
+msgstr "Графичко рендеровање Vulkan на GPU-у"
 
 msgid "Storage R/W Speed"
-msgstr ""
+msgstr "Брзина читања/писања складишта"
 
 msgid "Cache/Memory"
-msgstr ""
+msgstr "Кеш/Меморија"
 
 msgid "Results in events/second. Higher is better."
-msgstr ""
+msgstr "Резултати у догађајима/секунду. Што је више, то је боље."
 
 msgid "Results in MiB/second. Higher is better."
-msgstr ""
+msgstr "Резултати у MiB/секунду. Што је више, то је боље."
 
 msgid "Results in Gbits/s. Higher is better."
-msgstr ""
+msgstr "Резултати у Gbits/s. Што је више, то је боље."
 
 msgid "Results in HIMarks. Higher is better."
-msgstr ""
+msgstr "Резултати у HIMarks. Што је више, то је боље."
 
 msgid ""
 "Results in HIMarks. Higher is better.\n"
 "Many Desktop Environments only uses software."
 msgstr ""
+"Резултати у HIMarks. Што је више, то је боље.\n"
+"Многа радна окружења користе само софтвер."
 
 msgid "Results in MB/s. Higher is better."
-msgstr ""
+msgstr "Резултати у МБ/с. Што је више, то је боље."
 
 msgid "Results in FPS. Higher is better."
-msgstr ""
+msgstr "Резултати у FPS-у. Што је више, то је боље."
 
 msgid "GPU Benchmarking..."
-msgstr ""
+msgstr "Бенчмаркирање ГПУ-а..."
 
 # Matched against installed GNOME translation catalogs.
 msgid "Summary"
@@ -725,161 +738,161 @@ msgid "Security"
 msgstr "Безбедност"
 
 msgid "Kernel Modules"
-msgstr ""
+msgstr "Кернелски модули"
 
 msgid "Boots"
-msgstr ""
+msgstr "Покретања"
 
 msgid "Languages"
-msgstr ""
+msgstr "Језици"
 
 msgid "Memory Usage"
-msgstr ""
+msgstr "Коришћење меморије"
 
 msgid "Filesystems"
-msgstr ""
+msgstr "Фајл системи"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Display"
 msgstr "Приказ"
 
 msgid "Environment Variables"
-msgstr ""
+msgstr "Променљиве окружења"
 
 msgid "Development"
-msgstr ""
+msgstr "Развој"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Users"
 msgstr "Корисници"
 
 msgid "Groups"
-msgstr ""
+msgstr "Групе"
 
 #, c-format
 msgid "%dMB (%dMB used, %dMB compressed)"
-msgstr ""
+msgstr "%dМБ (%dМБ искоришћено, %dМБ компримовано)"
 
 #, c-format
 msgid "%dMB (%dMB used)"
-msgstr ""
+msgstr "%dМБ (%dМБ искоришћено)"
 
 msgid "Uptime"
-msgstr ""
+msgstr "Време рада"
 
 msgid "Date/Time"
-msgstr ""
+msgstr "Датум/Време"
 
 msgid "Load Average"
-msgstr ""
+msgstr "Просечно оптерећење"
 
 msgid "Scripting Languages"
-msgstr ""
+msgstr "Језици за скриптовање"
 
 msgid "Gambas3 (gbr3)"
-msgstr ""
+msgstr "Gambas3 (gbr3)"
 
 msgid "Python (default)"
-msgstr ""
+msgstr "Python (подразумевано)"
 
 msgid "Python2"
-msgstr ""
+msgstr "Python2"
 
 msgid "Python3"
-msgstr ""
+msgstr "Python3"
 
 msgid "Perl"
-msgstr ""
+msgstr "Perl"
 
 msgid "Rakudo (Perl6)"
-msgstr ""
+msgstr "Rakudo (Perl6)"
 
 msgid "PHP"
-msgstr ""
+msgstr "PHP"
 
 msgid "Ruby"
-msgstr ""
+msgstr "Ruby"
 
 msgid "Bash"
-msgstr ""
+msgstr "Bash"
 
 msgid "JavaScript (Node.js)"
-msgstr ""
+msgstr "JavaScript (Node.js)"
 
 msgid "awk"
-msgstr ""
+msgstr "awk"
 
 msgid "Compilers"
-msgstr ""
+msgstr "Компајлери"
 
 msgid "C (GCC)"
-msgstr ""
+msgstr "C (GCC)"
 
 msgid "C (Clang)"
-msgstr ""
+msgstr "C (Clang)"
 
 msgid "D (dmd)"
-msgstr ""
+msgstr "D (dmd)"
 
 msgid "Gambas3 (gbc3)"
-msgstr ""
+msgstr "Gambas3 (gbc3)"
 
 msgid "Java"
-msgstr ""
+msgstr "Java"
 
 msgid ".NET"
-msgstr ""
+msgstr ".NET"
 
 msgid "Vala"
-msgstr ""
+msgstr "Vala"
 
 msgid "Haskell (GHC)"
-msgstr ""
+msgstr "Haskell (GHC)"
 
 msgid "FreePascal"
-msgstr ""
+msgstr "FreePascal"
 
 msgid "Go"
-msgstr ""
+msgstr "Go"
 
 msgid "Rust"
-msgstr ""
+msgstr "Rust"
 
 msgid "Tools"
-msgstr ""
+msgstr "Алати"
 
 msgid "make"
-msgstr ""
+msgstr "make"
 
 msgid "ninja"
-msgstr ""
+msgstr "ninja"
 
 msgid "GDB"
-msgstr ""
+msgstr "GDB"
 
 msgid "LLDB"
-msgstr ""
+msgstr "LLDB"
 
 msgid "strace"
-msgstr ""
+msgstr "strace"
 
 msgid "valgrind"
-msgstr ""
+msgstr "valgrind"
 
 msgid "QMake"
-msgstr ""
+msgstr "QMake"
 
 msgid "CMake"
-msgstr ""
+msgstr "CMake"
 
 msgid "Gambas3 IDE"
-msgstr ""
+msgstr "Gambas3 IDE"
 
 msgid "Radare2"
-msgstr ""
+msgstr "Radare2"
 
 msgid "ltrace"
-msgstr ""
+msgstr "ltrace"
 
 msgid "Powershell"
 msgstr ""
@@ -897,7 +910,7 @@ msgid "Version"
 msgstr "Издање"
 
 msgid "Field"
-msgstr ""
+msgstr "Поле"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Description"
@@ -908,114 +921,114 @@ msgid "Value"
 msgstr "Вредност"
 
 msgid "Virtual (Xen)"
-msgstr ""
+msgstr "Виртуелно (Xen)"
 
 msgid "Virtual (VirtualBox)"
-msgstr ""
+msgstr "Виртуелно (VirtualBox)"
 
 msgid "Virtual (VMware)"
-msgstr ""
+msgstr "Виртуелно (VMware)"
 
 msgid "Virtual (QEMU)"
-msgstr ""
+msgstr "Виртуелно (QEMU)"
 
 msgid "Virtual (WSL2)"
-msgstr ""
+msgstr "Виртуелно (WSL2)"
 
 msgid "Single-board computer"
-msgstr ""
+msgstr "Компјутер на једној плочи"
 
 msgid "Unknown physical machine type"
-msgstr ""
+msgstr "Непознат тип физичке машине"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Computer"
 msgstr "Рачунар"
 
 msgid "User Name"
-msgstr ""
+msgstr "Име корисника"
 
 msgid "Resolution"
-msgstr ""
+msgstr "Резолуција"
 
 #, c-format
 msgid "%dx%d pixels"
-msgstr ""
+msgstr "%dx%d пиксела"
 
 msgid "Display Adapter"
-msgstr ""
+msgstr "Адаптер за приказ"
 
 msgid "Session Display Server"
-msgstr ""
+msgstr "Сервер за приказ сесије"
 
 msgid "Audio Devices"
-msgstr ""
+msgstr "Аудио уређаји"
 
 msgid "Input Devices"
-msgstr ""
+msgstr "Улазни уређаји"
 
 msgid "Kernel"
-msgstr ""
+msgstr "Језгро"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Command Line"
 msgstr "Линија наредби"
 
 msgid "C Library"
-msgstr ""
+msgstr "Библиотека C"
 
 msgid "Distribution"
-msgstr ""
+msgstr "Дистрибуција"
 
 msgid "Current Session"
-msgstr ""
+msgstr "Тренутна сесија"
 
 msgid "Computer Name"
-msgstr ""
+msgstr "Име рачунара"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Language"
 msgstr "Језик"
 
 msgid "Home Directory"
-msgstr ""
+msgstr "Домаћи директоријум"
 
 msgid "Desktop Environment"
-msgstr ""
+msgstr "Површина радног стола"
 
 msgid "Misc"
-msgstr ""
+msgstr "Остало"
 
 msgid "Memory Compression (ZRam)"
-msgstr ""
+msgstr "Компресија меморије (ZRam)"
 
 msgid "Compression"
-msgstr ""
+msgstr "Компресија"
 
 # Matched against installed GNOME translation catalogs.
 msgid "N/A"
 msgstr "Недоступно"
 
 msgid "Compression Ratio"
-msgstr ""
+msgstr "Однос компресије"
 
 msgid "Disk Size"
-msgstr ""
+msgstr "Величина диска"
 
 msgid "Data Size"
-msgstr ""
+msgstr "Величина података"
 
 msgid "Compressed Size"
-msgstr ""
+msgstr "Компресована величина"
 
 msgid "Total Size"
-msgstr ""
+msgstr "Укупна величина"
 
 msgid "Memory Compression (ZSwap)"
-msgstr ""
+msgstr "Компресија меморије (ZSwap)"
 
 msgid "Shrinker Enabled"
-msgstr ""
+msgstr "Шринкер омогућен"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Yes"
@@ -1026,92 +1039,92 @@ msgid "No"
 msgstr "Не"
 
 msgid "Maximum Pool Percent"
-msgstr ""
+msgstr "Максимални проценат пула"
 
 msgid "Accept Threshold Percent"
-msgstr ""
+msgstr "Прихватити праг у процентима"
 
 msgid "Memory Compression (ZSwap/ZRam)"
-msgstr ""
+msgstr "Компресија меморије (ZSwap/ZRam)"
 
 msgid "Disabled"
-msgstr ""
+msgstr "Онемогућено"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Logo"
 msgstr "Логотип"
 
 msgid "belongs to distro and may be reg. trademark"
-msgstr ""
+msgstr "припада дистрибуцији и може бити регистровани заштитни знак"
 
 msgid "Root Only System"
-msgstr ""
+msgstr "Систем само за root"
 
 msgid "Single User System"
-msgstr ""
+msgstr "Систем за једног корисника"
 
 msgid "Multi User System"
-msgstr ""
+msgstr "Систем за више корисника"
 
 msgid "HardInfo2"
-msgstr ""
+msgstr "HardInfo2"
 
 msgid "HardInfo2 running as"
-msgstr ""
+msgstr "HardInfo2 покренут као"
 
 msgid "Superuser"
-msgstr ""
+msgstr "Суперкорисник"
 
 msgid "User"
-msgstr ""
+msgstr "Корисник"
 
 msgid "User System Type"
-msgstr ""
+msgstr "Тип система за корисника"
 
 msgid "Hardinfo2 Service not enabled/started"
-msgstr ""
+msgstr "Сервис Hardinfo2 није омогућен/покренут"
 
 msgid "Linux Boot"
-msgstr ""
+msgstr "Покретање Линукса"
 
 msgid "Secure Boot State"
-msgstr ""
+msgstr "Статус сигурног покретања"
 
 msgid "Boot Certificates"
-msgstr ""
+msgstr "Сертификати за покретање"
 
 msgid "Health"
-msgstr ""
+msgstr "Стање"
 
 msgid "Available entropy in /dev/random"
-msgstr ""
+msgstr "Доступна ентропија у /dev/random"
 
 msgid "Hardening Features"
-msgstr ""
+msgstr "Карактеристике ојачавања безбедности"
 
 msgid "ASLR"
-msgstr ""
+msgstr "ASLR"
 
 msgid "dmesg"
-msgstr ""
+msgstr "dmesg"
 
 msgid "Linux Security Modules"
-msgstr ""
+msgstr "Модули безбедности Линукса"
 
 msgid "Modules available"
-msgstr ""
+msgstr "Доступни модули"
 
 msgid "SELinux status"
-msgstr ""
+msgstr "Статус SELinux-а"
 
 msgid "Landlock ABI version"
-msgstr ""
+msgstr "Верзија ABI-ја Landlock-а"
 
 msgid "CPU Vulnerabilities"
-msgstr ""
+msgstr "Ранживости процесора"
 
 msgid "Loaded Modules"
-msgstr ""
+msgstr "Учитани модули"
 
 msgid "Name"
 msgstr "Име"
@@ -1125,148 +1138,148 @@ msgid "Kernel Version"
 msgstr "Издање језгра"
 
 msgid "Available Languages"
-msgstr ""
+msgstr "Доступни језици"
 
 msgid "Language Code"
-msgstr ""
+msgstr "Код језика"
 
 msgid "Mounted File Systems"
-msgstr ""
+msgstr "Монтирани фајл системи"
 
 msgid "Mount Point"
-msgstr ""
+msgstr "Тачка монтирања"
 
 msgid "Usage"
-msgstr ""
+msgstr "Употреба"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Device"
 msgstr "Уређај"
 
 msgid "Session"
-msgstr ""
+msgstr "Сесија"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Type"
 msgstr "Врста"
 
 msgid "Wayland"
-msgstr ""
+msgstr "Wayland"
 
 msgid "Current Display Name"
-msgstr ""
+msgstr "Тренутно приказано име"
 
 msgid "X Server"
-msgstr ""
+msgstr "X сервер"
 
 msgid "Vendor"
-msgstr ""
+msgstr "Продавац"
 
 msgid "Release Number"
-msgstr ""
+msgstr "Број издања"
 
 msgid "Screens"
-msgstr ""
+msgstr "Екрани"
 
 msgid "Disconnected"
-msgstr ""
+msgstr "Искључено"
 
 msgid "Connected"
-msgstr ""
+msgstr "Повезано"
 
 msgid "Unused"
-msgstr ""
+msgstr "Неискоришћено"
 
 #, c-format
 msgid "%dx%d pixels, offset (%d, %d)"
-msgstr ""
+msgstr "%dx%d пиксела, офсет (%d, %d)"
 
 msgid "Outputs (XRandR)"
-msgstr ""
+msgstr "Излази (XRandR)"
 
 msgid "OpenGL (GLX)"
-msgstr ""
+msgstr "OpenGL (GLX)"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Renderer"
 msgstr "Исцртавач"
 
 msgid "Direct Rendering"
-msgstr ""
+msgstr "Директно рендеровање"
 
 msgid "Version (Compatibility)"
-msgstr ""
+msgstr "Верзија (Компатибилност)"
 
 msgid "Shading Language Version (Compatibility)"
-msgstr ""
+msgstr "Верзија језика за сенчење (Компатибилност)"
 
 msgid "Version (Core)"
-msgstr ""
+msgstr "Верзија (Језгро)"
 
 msgid "Shading Language Version (Core)"
-msgstr ""
+msgstr "Верзија језика за сенчење (Језгро)"
 
 msgid "Version (ES)"
-msgstr ""
+msgstr "Верзија (ES)"
 
 msgid "Shading Language Version (ES)"
-msgstr ""
+msgstr "Верзија језика за сенчење (ES)"
 
 msgid "GLX Version"
-msgstr ""
+msgstr "Верзија GLX"
 
 msgid "Vulkan"
-msgstr ""
+msgstr "Vulkan"
 
 msgid "Instance Version"
-msgstr ""
+msgstr "Верзија инстанце"
 
 msgid "Api Version"
-msgstr ""
+msgstr "Верзија API-ја"
 
 msgid "Driver Version"
-msgstr ""
+msgstr "Верзија драјвера"
 
 msgid "Device Type"
-msgstr ""
+msgstr "Тип уређаја"
 
 msgid "Device Name"
-msgstr ""
+msgstr "Име уређаја"
 
 msgid "Driver Name"
-msgstr ""
+msgstr "Име драјвера"
 
 msgid "Driver Info"
-msgstr ""
+msgstr "Информације о драјверу"
 
 msgid "Conformance Version"
-msgstr ""
+msgstr "Верзија усклађености"
 
 msgid "Login"
-msgstr ""
+msgstr "Пријава"
 
 msgid "User ID"
-msgstr ""
+msgstr "ИД корисника"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Group"
 msgstr "Група"
 
 msgid "Group ID"
-msgstr ""
+msgstr "ИД групе"
 
 #, c-format
 msgid "%0.1f %s available to Linux"
-msgstr ""
+msgstr "%0.1f %s доступно за Линукс"
 
 msgid "GiB"
-msgstr ""
+msgstr "GiB"
 
 msgid "KiB"
-msgstr ""
+msgstr "KiB"
 
 msgid "Motherboard"
-msgstr ""
+msgstr "Мајчина плоча"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Graphics"
@@ -1281,7 +1294,7 @@ msgid "Audio"
 msgstr "Звук"
 
 msgid "Gathers high-level computer information"
-msgstr ""
+msgstr "Прикупља информације о рачунару на високом нивоу"
 
 msgid "<i><b>lsmod</b></i> is required."
 msgstr ""
@@ -1301,19 +1314,19 @@ msgid ""
 msgstr ""
 
 msgid "Audio Adapter"
-msgstr ""
+msgstr "Аудио адаптер"
 
 msgid "Variable"
-msgstr ""
+msgstr "Променљив"
 
 msgid "Filesystem"
-msgstr ""
+msgstr "Фајл систем"
 
 msgid "Mounted As"
-msgstr ""
+msgstr "Монтирано као"
 
 msgid "Read-Write"
-msgstr ""
+msgstr "Читање и писање"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Read-Only"
@@ -1328,23 +1341,23 @@ msgid "Used"
 msgstr "Коришћено"
 
 msgid "Available"
-msgstr ""
+msgstr "Доступно"
 
 # Matched against installed GNOME translation catalogs.
 msgid "None"
 msgstr "Ништа"
 
 msgid "Group Information"
-msgstr ""
+msgstr "Информације о групи"
 
 msgid "Group Name"
-msgstr ""
+msgstr "Име групе"
 
 msgid "Members"
-msgstr ""
+msgstr "Чланови"
 
 msgid "Locale Information"
-msgstr ""
+msgstr "Информације о локалу"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Source"
@@ -1355,377 +1368,395 @@ msgid "Address"
 msgstr "Адреса"
 
 msgid "E-mail"
-msgstr ""
+msgstr "Е-пошта"
 
 msgid "Territory"
-msgstr ""
+msgstr "Територија"
 
 msgid "Date"
-msgstr ""
+msgstr "Датум"
 
 msgid "Codeset"
-msgstr ""
+msgstr "Скуп кодова"
 
 msgid "Couldn't obtain load average"
-msgstr ""
+msgstr "Није било могуће добити просек оптерећења"
 
 msgid "Total physical memory usable by the system"
-msgstr ""
+msgstr "Укупна физичка меморија доступна систему"
 
 msgid "Free memory which is not used for anything"
-msgstr ""
+msgstr "Слободна меморија која се не користи ни за шта"
 
 msgid "Virtual memory, total swap space available"
-msgstr ""
+msgstr "Виртуелна меморија, укупан доступан простор за своп"
 
 msgid "Virtual memory, remaining swap space available"
-msgstr ""
+msgstr "Виртуелна меморија, преостали доступан простор за своп"
 
 msgid "Memory present within main memory and in the swapfile"
-msgstr ""
+msgstr "Меморија присутна у главној меморији и у фајлу за своп"
 
 msgid "HighTotal value can vary based on the type of kernel used"
 msgstr ""
+"Вредност HighTotal се може разликовати у зависности од типа коришћеног "
+"језгра"
 
 msgid "Amount of memory that is not directly mapped into kernel space"
-msgstr ""
+msgstr "Количина меморије која није директно мапирана у простор језгра"
 
 msgid "LowTotal value can vary based on the type of kernel used"
 msgstr ""
+"Вредност LowTotal може се разликовати у зависности од типа коришћеног језгра"
 
 msgid "Total and free memory directly mapped into kernel space"
-msgstr ""
+msgstr "Укупна и слободна меморија директно мапирана у простор језгра"
 
 msgid "Available memory for allocation to any process, without swapping"
-msgstr ""
+msgstr "Доступна меморија за алокацију било ком процесу, без сваповања"
 
 msgid "Memory in buffer cache, temporary storage for raw disk blocks"
 msgstr ""
+"Меморија у баферском кешу, привремено складиште за сирове блокове диска"
 
 msgid "Memory in the page cache (diskcache, shared memory, tmpfs and shmem)"
-msgstr ""
+msgstr "Меморија у кешу страница (diskcache, shared memory, tmpfs и shmem)"
 
 msgid "Memory used more recently and not swapped out or reclaimed"
 msgstr ""
+"Меморија која је недавно коришћена и није извршено њено сваповање нити "
+"повраћање"
 
 msgid "Memory not been used recently and can be swapped out or reclaimed"
 msgstr ""
+"Меморија која се недавно није користила и може бити извршено њено сваповање "
+"или повраћање"
 
 msgid "Anonymous memory used more recently and not swapped out"
 msgstr ""
+"Анонимна меморија која је недавно коришћена и није извршено њено сваповање"
 
 msgid "Anonymous memory not been used and can be swapped out"
 msgstr ""
+"Анонимна меморија која се није користила и може бити извршено њено сваповање"
 
 msgid "Pagecache memory been used more recently and not reclaimed"
-msgstr ""
+msgstr "Меморија кеша страница која је недавно коришћена и није повраћена"
 
 msgid "Pagecache memory reclaimable without huge performance impact"
 msgstr ""
+"Меморија кеша страница коју је могуће повратити без значајног утицаја на "
+"перформансе"
 
 msgid "Unevictable pages can't be swapped out for a variety of reasons"
-msgstr ""
+msgstr "Неизбрисиве странице се не могу заменити из разних разлога"
 
 msgid "Pages locked to memory using the mlock() system call"
-msgstr ""
+msgstr "Странице закључане у меморији помоћу системског позива mlock()"
 
 msgid "Memory consumed by the zswap backend (compressed size)"
-msgstr ""
+msgstr "Меморија коју користи бекенд zswap (компримована величина)"
 
 msgid "Amount of anonymous memory stored in zswap (original size)"
-msgstr ""
+msgstr "Количина анонимне меморије сачуване у zswap-у (оригинална величина)"
 
 msgid "Memory waiting to be written back to disk"
-msgstr ""
+msgstr "Меморија која чека да се врати на диск"
 
 msgid "Memory which is actively being written back to disk"
-msgstr ""
+msgstr "Меморија која се активно враћа на диск"
 
 msgid "Non-file backed pages mapped into userspace page tables"
 msgstr ""
+"Странице које нису подржане фајловима и мапиране у табеле страница "
+"корисничког простора"
 
 msgid "Files which have been mmapped, such as libraries"
-msgstr ""
+msgstr "Фајлови који су мапирани, као што су библиотеке"
 
 msgid "Total memory used by shared memory (shmem) and tmpfs"
-msgstr ""
+msgstr "Укупна меморија коју користе дељена меморија (shmem) и tmpfs"
 
 msgid "Kernel allocations reclaimable under memory pressure"
-msgstr ""
+msgstr "Алокације језгра које се могу повратити под притиском на меморију"
 
 msgid "In-kernel data structures cache"
-msgstr ""
+msgstr "Кеш структура података унутар језгра"
 
 msgid "Part of Slab, that might be reclaimed, such as caches"
-msgstr ""
+msgstr "Део Slab-а који се може повратити, као што су кешеви"
 
 msgid "Part of Slab, that cannot be reclaimed on memory pressure"
-msgstr ""
+msgstr "Део плоче који се не може повратити под притиском меморије"
 
 msgid "Memory consumed by the kernel stacks of all tasks"
-msgstr ""
+msgstr "Меморија коју користе стекови језгра свих задатака"
 
 msgid "Memory consumed by userspace page tables"
-msgstr ""
+msgstr "Меморија коју користе табеле страница корисничког простора"
 
 msgid "Memory consumed by secondary page tables"
-msgstr ""
+msgstr "Меморија коју користе секундарне табеле страница"
 
 msgid "Previous counted pages which had been written to the server"
-msgstr ""
+msgstr "Претходно избројане странице које су уписане на сервер"
 
 msgid "Memory used for block device bounce buffers"
-msgstr ""
+msgstr "Меморија која се користи за бафере одбијања блоковних уређаја"
 
 msgid "Memory used by FUSE for temporary writeback buffers"
-msgstr ""
+msgstr "Меморија коју ФЈУС користи за привремене бафере за повратак записа"
 
 msgid "Total memory currently available to be allocated on the system"
-msgstr ""
+msgstr "Укупна меморија тренутно доступна за алоцирање на систему"
 
 msgid "The amount of memory presently allocated on the system"
-msgstr ""
+msgstr "Количина меморије тренутно алоцирана на систему"
 
 msgid "Total size of vmalloc virtual address space"
-msgstr ""
+msgstr "Укупна величина виртуелног простора адреса вмалок"
 
 msgid "Amount of vmalloc area which is used"
-msgstr ""
+msgstr "Количина области вмалок која се користи"
 
 msgid "Largest contiguous block of vmalloc area which is free"
-msgstr ""
+msgstr "Највећи континуирани блок области вмалок који је слободан"
 
 msgid "Memory allocated to the percpu allocator"
-msgstr ""
+msgstr "Меморија додељена алокатору по перкупу"
 
 msgid "Amount of memory the kernel identifies as corrupted"
-msgstr ""
+msgstr "Количина меморије коју језгро идентификује као оштећену"
 
 msgid "Non-file backed huge pages mapped into userspace page tables"
 msgstr ""
+"Огромне странице без подршке у датотеци, мапиране у табеле страница "
+"корисничког простора"
 
 msgid "Memory used by shmem and tmpfs allocated with huge pages"
-msgstr ""
+msgstr "Меморија коју користе shmem и tmpfs, додељена огромним страницама"
 
 msgid "Shared memory mapped into userspace with huge pages"
-msgstr ""
+msgstr "Дељена меморија мапирана у кориснички простор огромним страницама"
 
 msgid "Memory used for fs data (page cache) allocated with huge pages"
 msgstr ""
+"Меморија која се користи за податке фс (каша страница), додељена огромним "
+"страницама"
 
 msgid "Page cache mapped into userspace with huge pages"
-msgstr ""
+msgstr "Каша страница мапирана у кориснички простор огромним страницама"
 
 msgid "Memory reserved for the Contiguous Memory Allocator (CMA)"
-msgstr ""
+msgstr "Меморија резервисана за алокатор континуиране меморије (CMA)"
 
 msgid "Free remaining memory in the CMA reserves"
-msgstr ""
+msgstr "Слободна преостала меморија у резервама CMA"
 
 msgid "Amount of unaccepted memory usable by the kernel"
-msgstr ""
+msgstr "Количина неприхваћене меморије коју може да користи језгро"
 
 msgid "Size of the pool of huge pages"
-msgstr ""
+msgstr "Величина пула огромних страница"
 
 msgid "Number of huge pages available"
-msgstr ""
+msgstr "Број доступних огромних страница"
 
 msgid "Number of huge pages reserved"
-msgstr ""
+msgstr "Број резервисаних огромних страница"
 
 msgid "Number of huge pages surplus"
-msgstr ""
+msgstr "Број вишка огромних страница"
 
 msgid "Huge page size, used in conjunction with hugepages parameter"
-msgstr ""
+msgstr "Величина огромне странице, користи се заједно са параметром hugepages"
 
 msgid "Total amount of memory consumed by huge pages of all sizes"
-msgstr ""
+msgstr "Укупна количина меморије коју троше огромне странице свих величина"
 
 msgid "Breakdown of page table sizes of 4k size"
-msgstr ""
+msgstr "Расподела величина табеле страница од 4К"
 
 msgid "Breakdown of page table sizes of 2M size"
-msgstr ""
+msgstr "Расподела величина табеле страница од 2М"
 
 msgid "Breakdown of page table sizes of 1G size"
-msgstr ""
+msgstr "Расподела величина табеле страница од 1Г"
 
 msgid "Update kernel module icon table"
-msgstr ""
+msgstr "Ажурирање табеле иконика модула језгра"
 
 msgid "[Parameters]\n"
 msgstr ""
 
 msgid "(Not available)"
-msgstr ""
+msgstr "(Није доступно)"
 
 msgid "Module Information"
-msgstr ""
+msgstr "Информације о модулу"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Path"
 msgstr "Путања"
 
 msgid "Used Memory"
-msgstr ""
+msgstr "Коришћена меморија"
 
 msgid "Version Magic"
-msgstr ""
+msgstr "Верзионска магија"
 
 msgid "In Linus' Tree"
-msgstr ""
+msgstr "У Линусовом стаблу"
 
 msgid "Retpoline Enabled"
-msgstr ""
+msgstr "Ретполајн омогућен"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Copyright"
 msgstr "Ауторска права"
 
 msgid "Author"
-msgstr ""
+msgstr "Аутор"
 
 # Matched against installed GNOME translation catalogs.
 msgid "License"
 msgstr "Дозвола"
 
 msgid "Dependencies"
-msgstr ""
+msgstr "Зависности"
 
 msgid "GNU C Library"
-msgstr ""
+msgstr "GNU C библиотека"
 
 msgid "musl C Library"
-msgstr ""
+msgstr "musl C библиотека"
 
 msgid "uClibc or uClibc-ng"
-msgstr ""
+msgstr "uClibc или uClibc-ng"
 
 msgid "diet libc"
-msgstr ""
+msgstr "diet libc"
 
 msgid "GNOME Shell "
 msgstr ""
 
 msgid "Version: "
-msgstr ""
+msgstr "Верзија: "
 
 msgid "MATE Desktop Environment "
-msgstr ""
+msgstr "MATE десктоп окружење "
 
 #, c-format
 msgid "Unknown (Window Manager: %s)"
-msgstr ""
+msgstr "Непознато (менаџер прозора: %s)"
 
 #, c-format
 msgid "%s on %s"
-msgstr ""
+msgstr "%s на %s"
 
 msgid "Terminal"
-msgstr ""
+msgstr "Терминал"
 
 msgid "User access allowed"
-msgstr ""
+msgstr "Дозвољен приступ кориснику"
 
 msgid "User access forbidden"
-msgstr ""
+msgstr "Забрањен приступ кориснику"
 
 msgid "Access allowed (running as superuser)"
-msgstr ""
+msgstr "Дозвољен приступ (покретање као суперкорисник)"
 
 msgid "Access forbidden? (running as superuser)"
-msgstr ""
+msgstr "Забрањен приступ? (покретање као суперкорисник)"
 
 msgid "Partially enabled (mmap base+stack+VDSO base)"
-msgstr ""
+msgstr "Делимично омогућено (mmap base+stack+VDSO base)"
 
 msgid "Fully enabled (mmap base+stack+VDSO base+heap)"
-msgstr ""
+msgstr "Потпуно омогућено (mmap base+stack+VDSO base+heap)"
 
 msgid "(None or not available)"
-msgstr ""
+msgstr "(Ништа или недоступно)"
 
 #, c-format
 msgid "%d bits (low)"
-msgstr ""
+msgstr "%d битова (низак)"
 
 #, c-format
 msgid "%d bits (medium)"
-msgstr ""
+msgstr "%d битова (средње)"
 
 #, c-format
 msgid "%d bits (healthy)"
-msgstr ""
+msgstr "%d битова (здраво)"
 
 msgid "Not installed"
-msgstr ""
+msgstr "Није инсталирано"
 
 msgid "Enabled"
-msgstr ""
+msgstr "Омогућено"
 
 msgid "Not built with Landlock support"
-msgstr ""
+msgstr "Није изграђено са подршком за Landlock"
 
 #, c-format
 msgid "Version %d"
-msgstr ""
+msgstr "Верзија %d"
 
 msgid "User Information"
-msgstr ""
+msgstr "Информације о кориснику"
 
 msgid "Default Shell"
-msgstr ""
+msgstr "Подразумевани шел"
 
 msgid "Graphics Processors"
-msgstr ""
+msgstr "Графички процесори"
 
 msgid "Monitors"
-msgstr ""
+msgstr "Монитори"
 
 msgid "PCI Devices"
-msgstr ""
+msgstr "PCI уређаји"
 
 msgid "USB Devices"
-msgstr ""
+msgstr "USB уређаји"
 
 msgid "Firmware"
-msgstr ""
+msgstr "Фирмвер"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Battery"
 msgstr "Батерија"
 
 msgid "Sensors"
-msgstr ""
+msgstr "Сензори"
 
 msgid "System DMI"
-msgstr ""
+msgstr "Систем ДМИ"
 
 msgid "Memory Devices"
-msgstr ""
+msgstr "Уређаји за меморију"
 
 msgid "Device Tree"
-msgstr ""
+msgstr "Дрво уређаја"
 
 msgid "Resources"
-msgstr ""
+msgstr "Ресурси"
 
 msgid "Released"
-msgstr ""
+msgstr "Објављено"
 
 msgid "Release Date"
-msgstr ""
+msgstr "Датум објављивања"
 
 msgid "Distro and CPU Supported Profiles"
-msgstr ""
+msgstr "Профили подржани од стране дистрибуције и ЦПУ-а"
 
 msgid "WSL2"
-msgstr ""
+msgstr "WSL2"
 
 msgid "Sensor"
-msgstr ""
+msgstr "Сензор"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Serial Number"
@@ -1740,28 +1771,28 @@ msgid "Devices"
 msgstr "Уређаји"
 
 msgid "Update CPU database"
-msgstr ""
+msgstr "Ажурирај базу података о ЦПУ-у"
 
 msgid "Update PCI ID listing"
-msgstr ""
+msgstr "Ажурирај листу ПЦИ ИД-ова"
 
 msgid "Update USB ID listing"
-msgstr ""
+msgstr "Ажурирај листу УСБ ИД-ова"
 
 msgid "Update EDID vendor codes"
-msgstr ""
+msgstr "Ажурирај кодове произвођача ЕДИД-а"
 
 msgid "Update IEEE OUI vendor codes"
-msgstr ""
+msgstr "Ажурирај кодове произвођача ИЕЕЕ ОУИ"
 
 msgid "Update SD card manufacturer information"
-msgstr ""
+msgstr "Ажурирај информације о произвођачу СД картице"
 
 msgid "Update CPU flags database"
-msgstr ""
+msgstr "Ажурирај базу података о знаковима ЦПУ-а"
 
 msgid "Gathers information about hardware devices"
-msgstr ""
+msgstr "Прикупља информације о хардверским уређајима"
 
 msgid "A copy of <i><b>pci.ids</b></i> is not available on the system."
 msgstr ""
@@ -1773,270 +1804,281 @@ msgid ""
 "Ensure hardinfo2 service is enabled+started: sudo systemctl enable hardinfo2"
 " --now (systemd distro)"
 msgstr ""
+"Осигурај да је сервис hardinfo2 омогућен+покренут: sudo systemctl enable "
+"hardinfo2 --now (systemd дистрибуција)"
 
 msgid ""
 "Add yourself to hardinfo2 group:\n"
 "sudo usermod -a -G hardinfo2 $USER\n"
 "Logout/Reboot for groups to be updated..."
 msgstr ""
+"Додај себе у групу hardinfo2:\n"
+"sudo usermod -a -G hardinfo2 $USER\n"
+"Излазак/рестарт да би се групе ажурирале..."
 
 msgid ""
 "Any NVMe storage devices present are not listed.\n"
 "<b><i>udisks2</i></b> is required for NVMe devices."
 msgstr ""
+"Присутни НВМе уређаји за складиштење нису наведени.\n"
+"<b><i>удискс2</i></b> је неопходан за НВМе уређаје."
 
 msgid "Platform String"
-msgstr ""
+msgstr "Стринг платформе"
 
 msgid "Frequency"
-msgstr ""
+msgstr "Фреквенција"
 
 msgid "BogoMips"
-msgstr ""
+msgstr "BogoMips"
 
 msgid "Byte Order"
-msgstr ""
+msgstr "Редослед бајтова"
 
 msgctxt "arm-flag"
 msgid "SWP instruction (atomic read-modify-write)"
-msgstr ""
+msgstr "Инструкција SWP (атомско читање-модификовање-писање)"
 
 msgctxt "arm-flag"
 msgid "Half-word loads and stores"
-msgstr ""
+msgstr "Учитавања и сачувавања полуричи"
 
 msgctxt "arm-flag"
 msgid "Thumb (16-bit instruction set)"
-msgstr ""
+msgstr "Thumb (скуп инструкција од 16 бита)"
 
 msgctxt "arm-flag"
 msgid "26-Bit Model (Processor status register folded into program counter)"
 msgstr ""
+"Модел од 26 бита (регистар статуса процесора угнежђен у програмски бројач)"
 
 msgctxt "arm-flag"
 msgid "32x32->64-bit multiplication"
-msgstr ""
+msgstr "Множење 32x32->64 бита"
 
 msgctxt "arm-flag"
 msgid "Floating point accelerator"
-msgstr ""
+msgstr "Акцелератор покретних бројева"
 
 msgctxt "arm-flag"
 msgid "VFP (early SIMD vector floating point instructions)"
-msgstr ""
+msgstr "VFP (ране SIMD векторске инструкције за покретне бројеве)"
 
 msgctxt "arm-flag"
 msgid ""
 "DSP extensions (the 'e' variant of the ARM9 CPUs, and all others above)"
 msgstr ""
+"ДСП проширења (варијанта 'e' процесора ARM9, и сви остали горе наведени)"
 
 msgctxt "arm-flag"
 msgid "Jazelle (Java bytecode accelerator)"
-msgstr ""
+msgstr "Jazelle (акцелератор бајткода Јаве)"
 
 msgctxt "arm-flag"
 msgid "SIMD instructions similar to Intel MMX"
-msgstr ""
+msgstr "SIMD инструкције сличне Интел ММХ-у"
 
 msgctxt "arm-flag"
 msgid "MaverickCrunch coprocessor (if kernel support enabled)"
-msgstr ""
+msgstr "Копроцесор MaverickCrunch (ако је подршка за језгро омогућена)"
 
 msgctxt "arm-flag"
 msgid "ThumbEE"
-msgstr ""
+msgstr "ThumbEE"
 
 msgctxt "arm-flag"
 msgid "Advanced SIMD/NEON on AArch32"
-msgstr ""
+msgstr "Напредни SIMD/NEON на AArch32"
 
 msgctxt "arm-flag"
 msgid "Kernel event stream using generic architected timer"
-msgstr ""
+msgstr "Ток догађаја језгра који користи генерички архитектурисани тајмер"
 
 msgctxt "arm-flag"
 msgid "VFP version 3"
-msgstr ""
+msgstr "ВФП верзија 3"
 
 msgctxt "arm-flag"
 msgid "VFP version 3 with 16 D-registers"
-msgstr ""
+msgstr "ВФП верзија 3 са 16 Д-регистара"
 
 msgctxt "arm-flag"
 msgid "VFP version 4 with fast context switching"
-msgstr ""
+msgstr "ВФП верзија 4 са брзим пребацивањем контекста"
 
 msgctxt "arm-flag"
 msgid "VFP with 32 D-registers"
-msgstr ""
+msgstr "ВФП са 32 Д-регистра"
 
 msgctxt "arm-flag"
 msgid "TLS register"
-msgstr ""
+msgstr "Регистар ТЛС"
 
 msgctxt "arm-flag"
 msgid "SDIV and UDIV hardware division in ARM mode"
-msgstr ""
+msgstr "Хардверско дељење СДИВ и УДИВ у АРМ режиму"
 
 msgctxt "arm-flag"
 msgid "SDIV and UDIV hardware division in Thumb mode"
-msgstr ""
+msgstr "Хардверско дељење СДИВ и УДИВ у Тамб режиму"
 
 msgctxt "arm-flag"
 msgid "40-bit Large Physical Address Extension"
-msgstr ""
+msgstr "40-битно проширење велике физичке адресе"
 
 msgctxt "arm-flag"
 msgid "64x64->128-bit F2m multiplication (arch>=8)"
-msgstr ""
+msgstr "64x64->128-битно множење F2m (арх>=8)"
 
 msgctxt "arm-flag"
 msgid "Crypto:AES (arch>=8)"
-msgstr ""
+msgstr "Крипто:AES (арх>=8)"
 
 msgctxt "arm-flag"
 msgid "Crypto:SHA1 (arch>=8)"
-msgstr ""
+msgstr "Крипто:SHA1 (арх>=8)"
 
 msgctxt "arm-flag"
 msgid "Crypto:SHA2 (arch>=8)"
-msgstr ""
+msgstr "Крипто:SHA2 (арх>=8)"
 
 msgctxt "arm-flag"
 msgid "CRC32 checksum instructions (arch>=8)"
-msgstr ""
+msgstr "Инструкције за контролну суму CRC32 (арх>=8)"
 
 msgctxt "arm-flag"
 msgid "Floating-point on AArch64 (arch>=8)"
-msgstr ""
+msgstr "Покретне бројке на AArch64 (арх>=8)"
 
 msgctxt "arm-flag"
 msgid "Advanced SIMD/NEON on AArch64 (arch>=8)"
-msgstr ""
+msgstr "Напредни SIMD/NEON на AArch64 (арх>=8)"
 
 msgctxt "arm-flag"
 msgid "Atomic instructions on AArch64 (arch>=8)"
-msgstr ""
+msgstr "Атомске инструкције на AArch64 (арх>=8)"
 
 msgctxt "arm-flag"
 msgid "Half precision floating point on AArch64 (arch>=8)"
-msgstr ""
+msgstr "Покретне бројке полупрецизности на AArch64 (арх>=8)"
 
 msgctxt "arm-flag"
 msgid "Advanced SIMD with BFloat16 on AArch64 (arch>=8)"
-msgstr ""
+msgstr "Напредни SIMD са BFloat16 на AArch64 (арх>=8)"
 
 msgctxt "arm-flag"
 msgid "CPU features can be read on AArch64 (arch>=8)"
-msgstr ""
+msgstr "Карактеристике ЦПУ-а могу се читати на AArch64 (арх>=8)"
 
 msgctxt "arm-flag"
 msgid "Advanced SIMD rounding Double MulAcc on AArch64 (arch>=8)"
-msgstr ""
+msgstr "Напредно заокруживање SIMD Double MulAcc на AArch64 (арх>=8)"
 
 msgctxt "arm-flag"
 msgid "JacaScript conversion on AArch64 (arch>=8)"
-msgstr ""
+msgstr "ЈакаСкрипт конверзија на ААРЦ64 (арц>=8)"
 
 msgctxt "arm-flag"
 msgid "Complex number SIMD on AArch64 (arch>=8)"
-msgstr ""
+msgstr "СИМД комплексних бројева на ААРЦ64 (арц>=8)"
 
 msgctxt "arm-flag"
 msgid "Weak release consistency on AArch64 (arch>=8)"
-msgstr ""
+msgstr "Слаба доследност издања на ААРЦ64 (арц>=8)"
 
 msgctxt "arm-flag"
 msgid "Data cache clean to Point of Persistence on AArch64 (arch>=8)"
-msgstr ""
+msgstr "Очишћење кеша података до тачке трајности на ААРЦ64 (арц>=8)"
 
 msgctxt "arm-flag"
 msgid "SHA-3 instructions on AArch64 (arch>=8)"
-msgstr ""
+msgstr "Инструкције ША-3 на ААРЦ64 (арц>=8)"
 
 msgctxt "arm-flag"
 msgid "SM3 instructions on AArch64 (arch>=8)"
-msgstr ""
+msgstr "Инструкције СМ3 на ААРЦ64 (арц>=8)"
 
 msgctxt "arm-flag"
 msgid "SM4 instructions on AArch64 (arch>=8)"
-msgstr ""
+msgstr "Инструкције СМ4 на ААРЦ64 (арц>=8)"
 
 msgctxt "arm-flag"
 msgid "SIMD Dot Product on AArch64 (arch>=8)"
-msgstr ""
+msgstr "СИМД скаларни производ на ААРЦ64 (арц>=8)"
 
 msgctxt "arm-flag"
 msgid "SHA512 instructions on AArch64 (arch>=8)"
-msgstr ""
+msgstr "Инструкције ША512 на ААРЦ64 (арц>=8)"
 
 msgctxt "arm-flag"
 msgid "Scalable Vector Extension on AArch64 (arch>=8)"
-msgstr ""
+msgstr "Скалабилно векторско проширење на ААРЦ64 (арц>=8)"
 
 msgid "Cache information not available=\n"
-msgstr ""
+msgstr "Информације из кеша нису доступне=\n"
 
 #, c-format
 msgid "Level %d (%s)=%d-way set-associative, %d sets, %dKB size\n"
-msgstr ""
+msgstr "Ниво %d (%s)=%d-насочен скуп-асоцијативан, %d скупови, %d величина КБ\n"
 
 msgid "Caches"
-msgstr ""
+msgstr "Кешеви"
 
 #, c-format
 msgid "Level %d (%s)#%d=%dx %dKB (%dKB), %d-way set-associative, %d sets\n"
 msgstr ""
+"Ниво %d (%s)#%d=%dx %dKB (%dKB), %d-насочно скупно-асоцијативно, %d "
+"скупови\n"
 
 msgid "ARM Processor"
-msgstr ""
+msgstr "АРМ процесор"
 
 msgid "Empty List"
-msgstr ""
+msgstr "Празан списак"
 
 msgid "Clocks"
-msgstr ""
+msgstr "Часовници"
 
 #, c-format
 msgid "%.2f-%.2f %s=%dx\n"
-msgstr ""
+msgstr "%.2f-%.2f %s=%dx\n"
 
 msgid "Linux Name"
-msgstr ""
+msgstr "Име Линукса"
 
 msgid "Decoded Name"
-msgstr ""
+msgstr "Декодирано име"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Mode"
 msgstr "Режим"
 
 msgid "ARM"
-msgstr ""
+msgstr "ARM"
 
 msgid "Implementer"
-msgstr ""
+msgstr "Имплементатор"
 
 msgid "Part"
-msgstr ""
+msgstr "Део"
 
 msgid "Architecture"
-msgstr ""
+msgstr "Архитектура"
 
 msgid "Variant"
-msgstr ""
+msgstr "Варијанта"
 
 msgid "Capabilities"
-msgstr ""
+msgstr "Могућности"
 
 msgid "SOC/Package"
-msgstr ""
+msgstr "СОЦ/Пакет"
 
 msgid "Logical CPU Config"
-msgstr ""
+msgstr "Логичка конфигурација ЦПУ-а"
 
 msgid "Socket:Core"
-msgstr ""
+msgstr "Сокет:Језгро"
 
 #, c-format
 msgid ""
@@ -2067,6 +2109,10 @@ msgid ""
 "Online=%s\n"
 "AC Power Type=%s\n"
 msgstr ""
+"\n"
+"[Напајање из мреже: %s]\n"
+"Онлајн=%s\n"
+"Тип напајања из мреже=%s\n"
 
 #, c-format
 msgid ""
@@ -2113,120 +2159,122 @@ msgid ""
 "[No batteries]\n"
 "No batteries found on this system=\n"
 msgstr ""
+"[Без батерија]\n"
+"Нису пронађене батерије на овом систему=\n"
 
 msgid "Compatible"
-msgstr ""
+msgstr "Компатибилно"
 
 msgid "Memory Map"
-msgstr ""
+msgstr "Мапа меморије"
 
 msgid "IRQ Map"
-msgstr ""
+msgstr "Мапа IRQ-ева"
 
 msgid "Alias Map"
-msgstr ""
+msgstr "Мапа алијаса"
 
 msgid "Symbol Map"
-msgstr ""
+msgstr "Мапа симбола"
 
 msgid "Product"
-msgstr ""
+msgstr "Производ"
 
 msgid "Family"
-msgstr ""
+msgstr "Породица"
 
 msgid "SKU"
-msgstr ""
+msgstr "SKU"
 
 msgid "BIOS"
-msgstr ""
+msgstr "BIOS"
 
 msgid "Asset Tag"
-msgstr ""
+msgstr "Ознака ресурса"
 
 msgid "DMI Unavailable"
-msgstr ""
+msgstr "DMI недоступно"
 
 msgid "DMI is not available. Perhaps this platform does not provide DMI."
-msgstr ""
+msgstr "DMI није доступан. Можда ова платформа не пружа DMI."
 
 msgid "Memory Device List"
-msgstr ""
+msgstr "Листа меморијских уређаја"
 
 msgid "Memory Array"
-msgstr ""
+msgstr "Меморијски низ"
 
 msgid "DMI Handle"
-msgstr ""
+msgstr "ДМИ хендл"
 
 msgid "Locator"
-msgstr ""
+msgstr "Локатор"
 
 msgid "Use"
-msgstr ""
+msgstr "Употреба"
 
 msgid "Error Correction Type"
-msgstr ""
+msgstr "Тип корекције грешака"
 
 msgid "Size (Present / Max)"
-msgstr ""
+msgstr "Величина (тренутна / максимална)"
 
 msgid "Devices (Populated / Sockets)"
-msgstr ""
+msgstr "Уређаји (испуњени / сокети)"
 
 msgid "Types Present"
-msgstr ""
+msgstr "Присутни типови"
 
 msgid "ROM Size"
-msgstr ""
+msgstr "Величина РОМ-а"
 
 msgid "Memory Socket"
-msgstr ""
+msgstr "Меморијски сокет"
 
 msgid "DMI Handles (Array, Socket)"
-msgstr ""
+msgstr "ДМИ хендлови (низ, сокет)"
 
 msgid "Bank Locator"
-msgstr ""
+msgstr "Локатор банке"
 
 msgid "Form Factor"
-msgstr ""
+msgstr "Форм фактор"
 
 msgid "Part Number"
-msgstr ""
+msgstr "Број дела"
 
 msgid "Rated Speed"
-msgstr ""
+msgstr "Номинална брзина"
 
 msgid "Configured Speed"
-msgstr ""
+msgstr "Конфигурисана брзина"
 
 msgid "Data Width/Total Width"
-msgstr ""
+msgstr "Ширина података/Укупна ширина"
 
 msgid "Rank"
-msgstr ""
+msgstr "Ранг"
 
 msgid "Minimum Voltage"
-msgstr ""
+msgstr "Минимални напон"
 
 msgid "Maximum Voltage"
-msgstr ""
+msgstr "Максимални напон"
 
 msgid "Configured Voltage"
-msgstr ""
+msgstr "Конфигурисани напон"
 
 msgid "(Empty)"
-msgstr ""
+msgstr "(Празно)"
 
 msgid "Serial Presence Detect (SPD) Summary"
-msgstr ""
+msgstr "Резиме серијског детекција присуства (SPD)"
 
 msgid "(Not available - See hint box below)"
-msgstr ""
+msgstr "(Није доступно – Погледајте поље са саветом испод)"
 
 msgid "No DMI available"
-msgstr ""
+msgstr "Нема доступног DMI-а"
 
 msgid "<b><i>dmidecode</i></b> package installed"
 msgstr ""
@@ -2235,94 +2283,102 @@ msgid ""
 "Add yourself to hardinfo2 group: sudo usermod -a -G hardinfo2 $USER\n"
 "Logout/Reboot for groups to be updated..."
 msgstr ""
+"Додај себе у групу hardinfo2: sudo usermod -a -G hardinfo2 $USER\n"
+"Излазак/Поновни покретањ ради ажурирања група..."
 
 msgid "Memory Information requires more Setup:"
-msgstr ""
+msgstr "Информације о меморији захтевају више подешавања:"
 
 msgid ""
 "\"More often than not, information contained in the DMI tables is inaccurate,\n"
 "incomplete or simply wrong.\" -<i><b>dmidecode</b></i> manual page"
 msgstr ""
+"„Чешће него не, информације садржане у табелама ДМИ су нетачне,\n"
+"непотпуне или једноставно погрешне.“ -<i><b>dmidecode</b></i> страница приручника"
 
 msgctxt "cache-type"
 msgid "Data"
-msgstr ""
+msgstr "Подаци"
 
 msgctxt "cache-type"
 msgid "Instruction"
-msgstr ""
+msgstr "Упутство"
 
 msgctxt "cache-type"
 msgid "Unified"
-msgstr ""
+msgstr "Уједињен"
 
 msgid "Device cannot be removed easily"
-msgstr ""
+msgstr "Уређај се не може лако уклонити"
 
 msgid "Device is updatable in this or any other mode"
-msgstr ""
+msgstr "Уређај се може ажурирати у овом или било ком другом режиму"
 
 msgid "Update can only be done from offline mode"
-msgstr ""
+msgstr "Ажурирање се може извршити само из офлајн режима"
 
 msgid "Requires AC power"
-msgstr ""
+msgstr "Захтева струју из мреже"
 
 msgid "Is locked and can be unlocked"
-msgstr ""
+msgstr "Закључан је и може се откључати"
 
 msgid "Is found in current metadata"
-msgstr ""
+msgstr "Налази се у тренутним метаподацима"
 
 msgid "Requires a bootloader mode to be manually enabled by the user"
-msgstr ""
+msgstr "Захтева да корисник ручно активира режим бутлоадера"
 
 msgid "Has been registered with other plugins"
-msgstr ""
+msgstr "Регистрован је са другим плугиновима"
 
 msgid "Requires a reboot to apply firmware or to reload hardware"
 msgstr ""
+"Захтева ресетовање ради примене фирмвера или поновног учитавања хардвера"
 
 msgid "Requires system shutdown to apply firmware"
-msgstr ""
+msgstr "Потребно је искључење система да би се применио фирмвер"
 
 msgid "Has been reported to a metadata server"
-msgstr ""
+msgstr "Пријављено је серверу метаподатака"
 
 msgid "User has been notified"
-msgstr ""
+msgstr "Корисник је обавештен"
 
 msgid "Always use the runtime version rather than the bootloader"
-msgstr ""
+msgstr "Увек користите верзију за време извршавања уместо бутлоадера"
 
 msgid "Install composite firmware on the parent before the child"
-msgstr ""
+msgstr "Инсталирајте композитни фирмвер на родитељ пре детета"
 
 msgid "Is currently in bootloader mode"
-msgstr ""
+msgstr "Тренутно је у режиму бутлоадера"
 
 msgid "The hardware is waiting to be replugged"
-msgstr ""
+msgstr "Хардвер чека да се поново прикључи"
 
 msgid "Ignore validation safety checks when flashing this device"
 msgstr ""
+"Занемарите провере безбедности валидације приликом флешовања овог уређаја"
 
 msgid "Requires the update to be retried with a new plugin"
-msgstr ""
+msgstr "Потребно је поново покушати ажурирање са новим плугином"
 
 msgid "Do not add instance IDs from the device baseclass"
-msgstr ""
+msgstr "Не додајте идентификаторе инстанци из базне класе уређаја"
 
 msgid "Device update needs to be separately activated"
-msgstr ""
+msgstr "Ажурирање уређаја треба засебно активирати"
 
 msgid ""
 "Ensure the version is a valid semantic version, e.g. numbers separated with "
 "dots"
 msgstr ""
+"Уверите се да је верзија важећа семантичка верзија, нпр. бројеви одвојени "
+"тачкама"
 
 msgid "Extra metadata can be exposed about this device"
-msgstr ""
+msgstr "Додатни метаподаци о овом уређају могу бити изложени"
 
 msgid "DeviceId"
 msgstr ""
@@ -2334,7 +2390,7 @@ msgid "Plugin"
 msgstr ""
 
 msgid "Flags"
-msgstr ""
+msgstr "Заставице"
 
 msgid "VendorId"
 msgstr ""
@@ -2354,7 +2410,7 @@ msgid "Created"
 msgstr "Направљено"
 
 msgid "Checksum"
-msgstr ""
+msgstr "Чек-сума"
 
 msgid "Protocol"
 msgstr ""
@@ -2372,272 +2428,274 @@ msgid "SDevice"
 msgstr ""
 
 msgid "PCI Express"
-msgstr ""
+msgstr "PCI Express"
 
 msgid "Maximum Link Width"
-msgstr ""
+msgstr "Максимална ширина везе"
 
 msgid "Maximum Link Speed"
-msgstr ""
+msgstr "Максимална брзина везе"
 
 msgid "GT/s"
-msgstr ""
+msgstr "GT/s"
 
 msgid "NVIDIA"
-msgstr ""
+msgstr "NVIDIA"
 
 msgid "BIOS Version"
-msgstr ""
+msgstr "BIOS Верзија"
 
 # Matched against installed GNOME translation catalogs.
 msgid "UUID"
 msgstr "УУИД"
 
 msgid "VRAM"
-msgstr ""
+msgstr "VRAM"
 
 msgid "Device Information"
-msgstr ""
+msgstr "Информације о уређају"
 
 msgid "Location"
-msgstr ""
+msgstr "Путања"
 
 msgid "DRM Device"
-msgstr ""
+msgstr "DRM уређај"
 
 msgid "Class"
-msgstr ""
+msgstr "Класа"
 
 msgid "In Use"
-msgstr ""
+msgstr "У употреби"
 
 msgid "Unknown integrated GPU"
-msgstr ""
+msgstr "Непозната интегрисана ГПУ"
 
 msgid "clock-frequency property"
-msgstr ""
+msgstr "својство фреквенције такта"
 
 msgid "Operating Points (OPPv1)"
-msgstr ""
+msgstr "Радне тачке (OPPv1)"
 
 msgid "Operating Points (OPPv2)"
-msgstr ""
+msgstr "Радне тачке (OPPv2)"
 
 msgid "Device Tree Node"
-msgstr ""
+msgstr "Чвор стабла уређаја"
 
 msgid "Status"
-msgstr ""
+msgstr "Статус"
 
 msgid "GPUs"
-msgstr ""
+msgstr "ГПУ"
 
 msgid "No GPU devices found"
-msgstr ""
+msgstr "Нису пронађени GPU уређаји"
 
 msgid "IA64 Processor"
-msgstr ""
+msgstr "IA64 процесор"
 
 msgid "Architecture Revision"
-msgstr ""
+msgstr "Ревизија архитектуре"
 
 msgid "CPU regs"
-msgstr ""
+msgstr "Регистри CPU"
 
 msgid "Features"
-msgstr ""
+msgstr "Функције"
 
 msgid "Bus"
-msgstr ""
+msgstr "Магистрала"
 
 msgid "Connected to"
-msgstr ""
+msgstr "Повезано са"
 
 msgid "InfraRed port"
-msgstr ""
+msgstr "Инфрацрвени порт"
 
 msgid "System Type"
-msgstr ""
+msgstr "Тип система"
 
 msgid "BogoMIPS"
-msgstr ""
+msgstr "BogoMIPS"
 
 msgid "MMU"
-msgstr ""
+msgstr "MMU"
 
 msgid "FPU"
-msgstr ""
+msgstr "FPU"
 
 msgid "Calibration"
-msgstr ""
+msgstr "Калибрација"
 
 msgid "(Unspecified)"
-msgstr ""
+msgstr "(Није наведено)"
 
 #, c-format
 msgid "Week %d of %d"
-msgstr ""
+msgstr "Недеља %d од %d"
 
 msgid "Ok"
-msgstr ""
+msgstr "ОК"
 
 msgid "Fail"
-msgstr ""
+msgstr "Пофал"
 
 msgid "(Empty List)"
-msgstr ""
+msgstr "(Празан списак)"
 
 msgid "Signal Type"
-msgstr ""
+msgstr "Тип сигнала"
 
 msgid "Digital"
-msgstr ""
+msgstr "Дигитални"
 
 msgid "Analog"
-msgstr ""
+msgstr "Аналогни"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Interface"
 msgstr "Прочеље"
 
 msgid "Bits per Color Channel"
-msgstr ""
+msgstr "Битова по каналу боје"
 
 msgid "Speaker Allocation"
-msgstr ""
+msgstr "Додела звучника"
 
 msgid "Output (Max)"
-msgstr ""
+msgstr "Излаз (макс.)"
 
 msgid "EDID Device"
-msgstr ""
+msgstr "Уређај EDID"
 
 msgid "Serial"
-msgstr ""
+msgstr "Серијски"
 
 msgid "Manufacture Date"
-msgstr ""
+msgstr "Датум производње"
 
 msgid "EDID Meta"
-msgstr ""
+msgstr "EDID мета"
 
 msgid "bytes"
-msgstr ""
+msgstr "бајта"
 
 msgid "Extension Blocks"
-msgstr ""
+msgstr "Блокови проширења"
 
 msgid "Extended to"
-msgstr ""
+msgstr "Проширено до"
 
 msgid "EDID Descriptors"
-msgstr ""
+msgstr "Дескриптори ЕДИД"
 
 msgid "Detailed Timing Descriptors (DTD)"
-msgstr ""
+msgstr "Детаљни дескриптори временских параметара (ДТД)"
 
 msgid "Established Timings Bitmap (ETB)"
-msgstr ""
+msgstr "Битмап успостављених временских параметара (ЕТБ)"
 
 msgid "Standard Timings (STD)"
-msgstr ""
+msgstr "Стандардни временски параметри (СТД)"
 
 msgid "E-EDID Extension Blocks"
-msgstr ""
+msgstr "Е-ЕДИД блокови проширења"
 
 msgid "EIA/CEA-861 Data Blocks"
-msgstr ""
+msgstr "Податковни блокови ЕИА/ЦЕА-861"
 
 msgid "EIA/CEA-861 Short Audio Descriptors"
-msgstr ""
+msgstr "Кратки аудио дескриптори ЕИА/ЦЕА-861"
 
 msgid "EIA/CEA-861 Short Video Descriptors"
-msgstr ""
+msgstr "Кратки видео дескриптори ЕИА/ЦЕА-861"
 
 msgid "DisplayID Timings"
-msgstr ""
+msgstr "Временски параметри ДисплајИД"
 
 msgid "DisplayID Strings"
-msgstr ""
+msgstr "Низови ДисплајИД"
 
 msgid "Hex Dump"
-msgstr ""
+msgstr "Хекс дамп"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Data"
 msgstr "Подаци"
 
 msgid "Connection"
-msgstr ""
+msgstr "Веза"
 
 msgid "DRM"
-msgstr ""
+msgstr "DRM"
 
 msgid "PA-RISC Processor"
-msgstr ""
+msgstr "ПА-РИСЦ процесор"
 
 msgid "HVersion"
-msgstr ""
+msgstr "ХВерзија"
 
 msgid "SVersion"
-msgstr ""
+msgstr "СВерзија"
 
 msgid "Link Width"
-msgstr ""
+msgstr "Ширина линка"
 
 msgid "Link Speed"
-msgstr ""
+msgstr "Брзина линка"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Domain"
 msgstr "Домен"
 
 msgid "Function"
-msgstr ""
+msgstr "Функција"
 
 msgid "No PCI devices found"
-msgstr ""
+msgstr "Нису пронађени ПЦИ уређаји"
 
 msgid "POWER Processor"
-msgstr ""
+msgstr "ПАВЕР процесор"
 
 msgid "⚬ Can do black and white printing=\n"
-msgstr ""
+msgstr "⚬ Може да изводи штампу у црно-белој боји=\n"
 
 msgid "⚬ Can do color printing=\n"
-msgstr ""
+msgstr "⚬ Може да ради бојну штампу=\n"
 
 msgid "⚬ Can do duplexing=\n"
-msgstr ""
+msgstr "⚬ Може да изврши дуплексирање=\n"
 
 msgid "⚬ Can do staple output=\n"
-msgstr ""
+msgstr "⚬ Може да изврши степл-излаз=\n"
 
 msgid "⚬ Can do copies=\n"
-msgstr ""
+msgstr "⚬ Може да прави копије=\n"
 
 msgid "⚬ Can collate copies=\n"
-msgstr ""
+msgstr "⚬ Може да пореди копије=\n"
 
 msgid "⚬ Printer is rejecting jobs=\n"
-msgstr ""
+msgstr "⚬ Штампач одбија задатке=\n"
 
 msgid "⚬ Printer was automatically discovered and added=\n"
-msgstr ""
+msgstr "⚬ Штампач је аутоматски откривен и додат=\n"
 
 msgid "Idle"
-msgstr ""
+msgstr "Неактивно"
 
 msgid "Printing a Job"
-msgstr ""
+msgstr "Штампање задатка"
 
 msgid "Stopped"
-msgstr ""
+msgstr "Заустављено"
 
 msgid ""
 "[Printers]\n"
 "No suitable CUPS library found="
 msgstr ""
+"[Штампачи]\n"
+"Није пронађена одговарајућа библиотека CUPS="
 
 msgid "[Printers (CUPS)]\n"
 msgstr ""
@@ -2646,225 +2704,227 @@ msgid ""
 "[Printers]\n"
 "No printers found=\n"
 msgstr ""
+"[Штампачи]\n"
+"Нису пронађени штампачи=\n"
 
 msgid "uarch"
 msgstr ""
 
 msgctxt "rv-ext"
 msgid "RISC-V 32-bit"
-msgstr ""
+msgstr "RISC-V 32-бит"
 
 msgctxt "rv-ext"
 msgid "RISC-V 64-bit"
-msgstr ""
+msgstr "RISC-V 64-бит"
 
 msgctxt "rv-ext"
 msgid "RISC-V 128-bit"
-msgstr ""
+msgstr "RISC-V 128-бит"
 
 msgctxt "rv-ext"
 msgid "Base embedded integer instructions (15 registers)"
-msgstr ""
+msgstr "Основне уграђене инструкције за цели бројеви (15 регистара)"
 
 msgctxt "rv-ext"
 msgid "Base integer instructions (31 registers)"
-msgstr ""
+msgstr "Основне инструкције за цели бројеви (31 регистар)"
 
 msgctxt "rv-ext"
 msgid "Hardware integer multiply and divide"
-msgstr ""
+msgstr "Хардверско множење и дељење целих бројева"
 
 msgctxt "rv-ext"
 msgid "Atomic memory operations"
-msgstr ""
+msgstr "Атомске операције над меморијом"
 
 msgctxt "rv-ext"
 msgid "Compressed 16-bit instructions"
-msgstr ""
+msgstr "Компресоване 16-битне инструкције"
 
 msgctxt "rv-ext"
 msgid "Floating-point instructions, single-precision"
-msgstr ""
+msgstr "Инструкције за покретне бројеве, једноструке прецизности"
 
 msgctxt "rv-ext"
 msgid "Floating-point instructions, double-precision"
-msgstr ""
+msgstr "Инструкције за покретне бројеве, двоструке прецизности"
 
 msgctxt "rv-ext"
 msgid "Floating-point instructions, quad-precision"
-msgstr ""
+msgstr "Инструкције за покретне бројеве, квадрупле прецизности"
 
 msgctxt "rv-ext"
 msgid "Bit manipulation instructions"
-msgstr ""
+msgstr "Инструкције за манипулацију битовима"
 
 msgctxt "rv-ext"
 msgid "Vector operations"
-msgstr ""
+msgstr "Векторске операције"
 
 msgctxt "rv-ext"
 msgid "Scalar Cryptography"
-msgstr ""
+msgstr "Скаларна криптографија"
 
 msgctxt "rv-ext"
 msgid "Base Counters and Timers"
-msgstr ""
+msgstr "Бројачи базе и тајмери"
 
 msgctxt "rv-ext"
 msgid "Control and Status Register"
-msgstr ""
+msgstr "Регистар за контролу и статус"
 
 msgctxt "rv-ext"
 msgid "Instruction-Fetch Fence"
-msgstr ""
+msgstr "Ограда за узимање инструкција"
 
 msgctxt "rv-ext"
 msgid "Hardware performance counters"
-msgstr ""
+msgstr "Хардверски бројачи перформанси"
 
 msgctxt "rv-ext"
 msgid "Accell Index addresses"
-msgstr ""
+msgstr "Адресе индекса Ацел"
 
 msgctxt "rv-ext"
 msgid "Basic bit-manipulation"
-msgstr ""
+msgstr "Основна манипулација битовима"
 
 msgctxt "rv-ext"
 msgid "Supervisor-level Instructions"
-msgstr ""
+msgstr "Инструкције на нивоу супервизора"
 
 msgctxt "rv-ext"
 msgid "User Mode"
-msgstr ""
+msgstr "Кориснички режим"
 
 msgctxt "rv-ext"
 msgid "Transactional memory"
-msgstr ""
+msgstr "Трансакциона меморија"
 
 msgctxt "rv-ext"
 msgid "Packed SIMD instructions"
-msgstr ""
+msgstr "Паковане SIMD инструкције"
 
 msgctxt "rv-ext"
 msgid "Decimal floating-point instructions"
-msgstr ""
+msgstr "Децималне инструкције са плутајућом тачком"
 
 msgctxt "rv-ext"
 msgid "Dynamically translated languages"
-msgstr ""
+msgstr "Динамички преведени језици"
 
 msgctxt "rv-ext"
 msgid "User-level interrupts"
-msgstr ""
+msgstr "Прекиди на нивоу корисника"
 
 msgid "S390 Processor"
-msgstr ""
+msgstr "Процесор С390"
 
 msgid "ID String"
-msgstr ""
+msgstr "ИД стринг"
 
 msgid "SuperH Processor"
-msgstr ""
+msgstr "Процесор СуперХ"
 
 msgid "Bus Frequency"
-msgstr ""
+msgstr "Фреквенција магистрале"
 
 msgid "Module Frequency"
-msgstr ""
+msgstr "Фреквенција модула"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Unspecified"
 msgstr "Неодређено"
 
 msgid "Invalid"
-msgstr ""
+msgstr "Неисправно"
 
 msgid "Row address bits"
-msgstr ""
+msgstr "Битови адресе реда"
 
 msgid "Column address bits"
-msgstr ""
+msgstr "Битови адресе колоне"
 
 msgid "Number of rows"
-msgstr ""
+msgstr "Број редова"
 
 msgid "Data width"
-msgstr ""
+msgstr "Ширина података"
 
 msgid "Interface signal levels"
-msgstr ""
+msgstr "Нивои сигнала интерфејса"
 
 msgid "Configuration type"
-msgstr ""
+msgstr "Тип конфигурације"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Refresh"
 msgstr "Освежи"
 
 msgid "Timings"
-msgstr ""
+msgstr "Тајминги"
 
 msgid "Voltage"
-msgstr ""
+msgstr "Напон"
 
 msgid "JEDEC Timings"
-msgstr ""
+msgstr "JEDEC тајминги"
 
 msgid "Ranks"
-msgstr ""
+msgstr "Рангови"
 
 msgid "IO Pins per Chip"
-msgstr ""
+msgstr "ИО пинови по чипу"
 
 msgid "Die count"
-msgstr ""
+msgstr "Број дија"
 
 msgid "Thermal Sensor"
-msgstr ""
+msgstr "Термални сензор"
 
 msgid "Present"
-msgstr ""
+msgstr "Присутно"
 
 msgid "Not present"
-msgstr ""
+msgstr "Није присутно"
 
 msgid "Supported Voltages"
-msgstr ""
+msgstr "Подржани напони"
 
 msgid "Supported CAS Latencies"
-msgstr ""
+msgstr "Подржане каснине CAS"
 
 msgid "XMP Profile"
-msgstr ""
+msgstr "Профил XMP"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Speed"
 msgstr "Брзина"
 
 msgid "XMP Timings"
-msgstr ""
+msgstr "Тајминги XMP"
 
 msgid "XMP"
-msgstr ""
+msgstr "XMP"
 
 msgid "Serial Presence Detect (SPD)"
 msgstr ""
 
 msgid "SPD Revision"
-msgstr ""
+msgstr "Ревизија SPD"
 
 msgid "Module Vendor"
-msgstr ""
+msgstr "Произвођач модула"
 
 msgid "DRAM Vendor"
-msgstr ""
+msgstr "Произвођач DRAM-а"
 
 msgid "Manufacturing Date (Year / Week)"
-msgstr ""
+msgstr "Датум производње (година / недеља)"
 
 msgid "NVMe Controller"
-msgstr ""
+msgstr "Контролер NVMe"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Read Error Rate"
@@ -2875,7 +2935,7 @@ msgid "Throughput Performance"
 msgstr "Пропусна моћ"
 
 msgid "Spin-Up Time"
-msgstr ""
+msgstr "Време покретања ротације"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Start/Stop Count"
@@ -2902,7 +2962,7 @@ msgid "Power-On Hours"
 msgstr "Часова рада"
 
 msgid "Spin Retry Count"
-msgstr ""
+msgstr "Број поновних покушаја ротације"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Calibration Retry Count"
@@ -2917,17 +2977,17 @@ msgid "Soft Read Error Rate"
 msgstr "Стопа благих грешака у читању"
 
 msgid "Runtime Bad Block"
-msgstr ""
+msgstr "Бад блок током рада"
 
 msgid "End-to-End error"
-msgstr ""
+msgstr "Грешка од краја до краја"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Reported Uncorrectable Errors"
 msgstr "Непоправљиве грешке"
 
 msgid "Command Timeout"
-msgstr ""
+msgstr "Тајмаут команде"
 
 # Matched against installed GNOME translation catalogs.
 msgid "High Fly Writes"
@@ -2946,7 +3006,7 @@ msgid "Power-off Retract Count"
 msgstr "Број искључивања и повлачења"
 
 msgid "Load Cycle Count"
-msgstr ""
+msgstr "Број циклуса учитавања"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Temperature"
@@ -2957,7 +3017,7 @@ msgid "Hardware ECC Recovered"
 msgstr "Враћени ЕЦЦ уређаја"
 
 msgid "Reallocation Event Count"
-msgstr ""
+msgstr "Број догађаја поновне алокације"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Current Pending Sector Count"
@@ -2968,10 +3028,10 @@ msgid "Uncorrectable Sector Count"
 msgstr "Број непоправљивих сектора"
 
 msgid "UltraDMA CRC Error Count"
-msgstr ""
+msgstr "Број грешака CRC-а UltraDMA"
 
 msgid "Multi-Zone Error Rate"
-msgstr ""
+msgstr "Стопа грешака у више зона"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Run Out Cancel"
@@ -2998,7 +3058,7 @@ msgid "Disk Shift"
 msgstr "Истумбан диск"
 
 msgid "G-Sense Error Rate"
-msgstr ""
+msgstr "Стопа грешака G-Sense"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Loaded Hours"
@@ -3017,14 +3077,14 @@ msgid "Load/Unload Cycle Count"
 msgstr "Број целих циклуса"
 
 msgid "Load-in time"
-msgstr ""
+msgstr "Време учитавања"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Torque Amplification Count"
 msgstr "Број појачаних увртања"
 
 msgid "Power-Off Retract Count"
-msgstr ""
+msgstr "Број повлачења при искључењу напајања"
 
 # Matched against installed GNOME translation catalogs.
 msgid "GMR Head Amplitude"
@@ -3055,63 +3115,67 @@ msgid "Total LBAs Read"
 msgstr "Укупно прочитаних ЛБА"
 
 msgid "Wear leveling Count"
-msgstr ""
+msgstr "Број изједначавања хабања"
 
 msgid "Total Used Reserved Block Count"
-msgstr ""
+msgstr "Укупан број коришћених резервисаних блокова"
 
 msgid "Total Program Fail Count"
-msgstr ""
+msgstr "Укупан број неуспеха програма"
 
 msgid "Total Erase Fail Count"
-msgstr ""
+msgstr "Укупан број неуспеха брисања"
 
 msgid "Available Reserved Space"
-msgstr ""
+msgstr "Доступан резервисани простор"
 
 msgid "Program Fail Count"
-msgstr ""
+msgstr "Број неуспеха програма"
 
 msgid "Erase Fail Count"
-msgstr ""
+msgstr "Број неуспеха брисања"
 
 msgid "TA Counter Increased"
-msgstr ""
+msgstr "Повећан бројач ТА"
 
 msgid "Total Unused Reserved Block Count"
-msgstr ""
+msgstr "Укупан број неискоришћених резервисаних блокова"
 
 msgid ""
 "\n"
 "[UDisks2]\n"
 msgstr ""
+"\n"
+"[UDisks2]\n"
 
 msgid "Removable"
-msgstr ""
+msgstr "Извлачив"
 
 msgid "Fixed"
-msgstr ""
+msgstr "Фиксни"
 
 msgid "Ejectable"
-msgstr ""
+msgstr "Избацив"
 
 msgid "Self-monitoring (S.M.A.R.T.)"
-msgstr ""
+msgstr "Самонадзор (С.М.А.Р.Т.)"
 
 msgid "Power Management"
-msgstr ""
+msgstr "Управљање напајањем"
 
 msgid "Advanced Power Management"
-msgstr ""
+msgstr "Напредно управљање енергијом"
 
 msgid "Automatic Acoustic Management"
-msgstr ""
+msgstr "Аутоматско акустично управљање"
 
 #, c-format
 msgid ""
 "[Drive Information]\n"
 "Model=%s\n"
 msgstr ""
+"[Информације о погону]\n"
+"Модел=%s\n"
 
 #, c-format
 msgid ""
@@ -3124,43 +3188,45 @@ msgstr ""
 
 #, c-format
 msgid "Rotation Rate=%d RPM\n"
-msgstr ""
+msgstr "Брзина ротације=%d о/мин\n"
 
 #, c-format
 msgid ""
 "Media=%s\n"
 "Media compatibility=%s\n"
 msgstr ""
+"Медија=%s\n"
+"Компатибилност медија=%s\n"
 
 #, c-format
 msgid "I/F Speed=%s, %s (%llu MHz)\n"
-msgstr ""
+msgstr "И/Ф Брзина=%s, %s (%llu МХз)\n"
 
 #, c-format
 msgid "Connection bus=%s\n"
-msgstr ""
+msgstr "Конекциони автобус=%s\n"
 
 msgid "WWN"
-msgstr ""
+msgstr "WWN"
 
 msgid "EUI "
-msgstr ""
+msgstr "EUI "
 
 msgid "WWN / EUI"
-msgstr ""
+msgstr "WWN / EUI"
 
 #, c-format
 msgid "$^$%s=[%s] %s\n"
-msgstr ""
+msgstr "$^$%s=[%s] %s\n"
 
 msgid "IEEE OUI"
-msgstr ""
+msgstr "IEEE OUI"
 
 msgid "Lifetime exceeded"
-msgstr ""
+msgstr "Век трајања премашен"
 
 msgid "Normal"
-msgstr ""
+msgstr "Нормално"
 
 #, c-format
 msgid "Warning >80%% used"
@@ -3189,7 +3255,7 @@ msgid ""
 msgstr ""
 
 msgid "Failing"
-msgstr ""
+msgstr "Неуспех"
 
 # Matched against installed GNOME translation catalogs.
 msgid "OK"
@@ -3199,11 +3265,15 @@ msgid ""
 "[S.M.A.R.T. Attributes]\n"
 "Attribute=<tt>Value</tt>\n"
 msgstr ""
+"[С.М.А.Р.Т. атрибути]\n"
+"Атрибут=<tt>Вредност</tt>\n"
 
 msgid ""
 "[S.M.A.R.T. Attributes]\n"
 "Attribute=<tt>Value      / Normalized / Worst / Threshold</tt>\n"
 msgstr ""
+"[С.М.А.Р.Т. атрибути]\n"
+"Атрибут=<tt>Вредност      / Нормализовано / Најгоре / Праг</tt>\n"
 
 #, c-format
 msgid "%lld sector"
@@ -3214,21 +3284,23 @@ msgstr[2] ""
 
 #, c-format
 msgid "%s=<tt>%s</tt>\n"
-msgstr ""
+msgstr "%s=<tt>%s</tt>\n"
 
 #, c-format
 msgid "(%d) %s=<tt>%s</tt>\n"
-msgstr ""
+msgstr "(%d) %s=<tt>%s</tt>\n"
 
 #, c-format
 msgid ""
 "[Partition table]\n"
 "Type=%s\n"
 msgstr ""
+"[Табела партиција]\n"
+"Тип=%s\n"
 
 #, c-format
 msgid "Partition %s=%s\n"
-msgstr ""
+msgstr "Партиција %s=%s\n"
 
 msgid ""
 "\n"
@@ -3240,6 +3312,8 @@ msgid ""
 "[Device Information]\n"
 "Model=%s\n"
 msgstr ""
+"[Информације о уређају]\n"
+"Модел=%s\n"
 
 #, c-format
 msgid ""
@@ -3259,7 +3333,7 @@ msgstr ""
 
 #, c-format
 msgid "Driver=%s\n"
-msgstr ""
+msgstr "Драјвер=%s\n"
 
 #, c-format
 msgid ""
@@ -3267,6 +3341,9 @@ msgid ""
 "Media=%s\n"
 "Cache=%dkb\n"
 msgstr ""
+"Име уређаја=хд%c\n"
+"Медија=%s\n"
+"Кеш=%dкб\n"
 
 #, c-format
 msgid ""
@@ -3274,351 +3351,367 @@ msgid ""
 "Physical=%s\n"
 "Logical=%s\n"
 msgstr ""
+"[Геометрија]\n"
+"Физичко=%s\n"
+"Логичко=%s\n"
 
 #, c-format
 msgid ""
 "[Capabilities]\n"
 "%s"
 msgstr ""
+"[Могућности]\n"
+"%s"
 
 #, c-format
 msgid ""
 "[Speeds]\n"
 "%s"
 msgstr ""
+"[Брзине]\n"
+"%s"
 
 msgid "Sub-class"
-msgstr ""
+msgstr "Подкласа"
 
 msgid "Mb/s"
-msgstr ""
+msgstr "Mb/s"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Manufacturer"
 msgstr "Произвођач"
 
 msgid "Max Current"
-msgstr ""
+msgstr "Максимална струја"
 
 msgid "mA"
-msgstr ""
+msgstr "mA"
 
 msgid "USB Version"
-msgstr ""
+msgstr "Верзија USB"
 
 msgid "Device Version"
-msgstr ""
+msgstr "Верзија уређаја"
 
 msgid "No USB devices found."
-msgstr ""
+msgstr "Нису пронађени USB уређаји."
 
 msgid "Model Name"
-msgstr ""
+msgstr "Назив модела"
 
 msgid "Family, model, stepping"
-msgstr ""
+msgstr "Породица, модел, степинг"
 
 msgid "Microcode Version"
-msgstr ""
+msgstr "Верзија микрокода"
 
 msgid "Configuration"
-msgstr ""
+msgstr "Конфигурација"
 
 msgid "Cache Size"
-msgstr ""
+msgstr "Величина кеша"
 
 msgid "kb"
-msgstr ""
+msgstr "kb"
 
 msgid "Bug Workarounds"
-msgstr ""
+msgstr "Решења за грешке"
 
 msgid "Socket Information"
-msgstr ""
+msgstr "Информације о сокету"
 
 msgid "CPU Socket"
-msgstr ""
+msgstr "Сокет за ЦПУ"
 
 msgid "External Clock"
-msgstr ""
+msgstr "Спољашњи такт"
 
 msgid "Max Frequency"
-msgstr ""
+msgstr "Максимална фреквенција"
 
 msgid "Package Information"
-msgstr ""
+msgstr "Информације о паковању"
 
 msgctxt "x86-flag"
 msgid "Onboard FPU (floating point support)"
-msgstr ""
+msgstr "Уграђена ФПУ (подршка за покретне бројеве)"
 
 msgctxt "x86-flag"
 msgid "Virtual 8086 mode enhancements"
-msgstr ""
+msgstr "Побољшања виртуелног режима 8086"
 
 msgctxt "x86-flag"
 msgid "Debugging Extensions (CR4.DE)"
-msgstr ""
+msgstr "Екстензије за отклањање грешака (CR4.DE)"
 
 msgctxt "x86-flag"
 msgid "Page Size Extensions (4MB memory pages)"
-msgstr ""
+msgstr "Екстензије величине странице (меморијске странице од 4 МБ)"
 
 msgctxt "x86-flag"
 msgid "Time Stamp Counter (RDTSC)"
-msgstr ""
+msgstr "Бројач временских отисака (RDTSC)"
 
 msgctxt "x86-flag"
 msgid "Model-Specific Registers (RDMSR, WRMSR)"
-msgstr ""
+msgstr "Регистри специфични за модел (RDMSR, WRMSR)"
 
 msgctxt "x86-flag"
 msgid "Physical Address Extensions (support for more than 4GB of RAM)"
-msgstr ""
+msgstr "Екстензије физичких адреса (подршка за више од 4 ГБ РАМ-а)"
 
 msgctxt "x86-flag"
 msgid "Machine Check Exception"
-msgstr ""
+msgstr "Искључење због провере машине"
 
 msgctxt "x86-flag"
 msgid "CMPXCHG8 instruction (64-bit compare-and-swap)"
-msgstr ""
+msgstr "Инструкција CMPXCHG8 (64-битно поређење и замена)"
 
 msgctxt "x86-flag"
 msgid "Onboard APIC"
-msgstr ""
+msgstr "Уграђени APIC"
 
 msgctxt "x86-flag"
 msgid "SYSENTER/SYSEXIT"
-msgstr ""
+msgstr "SYSENTER/SYSEXIT"
 
 msgctxt "x86-flag"
 msgid "Memory Type Range Registers"
-msgstr ""
+msgstr "Регистри опсега типова меморије"
 
 msgctxt "x86-flag"
 msgid "Page Global Enable (global bit in PDEs and PTEs)"
-msgstr ""
+msgstr "Глобално омогућавање странице (глобални бит у PDE-овима и PTE-овима)"
 
 msgctxt "x86-flag"
 msgid "Machine Check Architecture"
-msgstr ""
+msgstr "Архитектура провере машине"
 
 msgctxt "x86-flag"
 msgid "CMOV instructions (conditional move) (also FCMOV)"
-msgstr ""
+msgstr "Инструкције CMOV (условно премештање) (такође FCMOV)"
 
 msgctxt "x86-flag"
 msgid "Page Attribute Table"
-msgstr ""
+msgstr "Табела атрибута странице"
 
 msgctxt "x86-flag"
 msgid "36-bit PSEs (huge pages)"
-msgstr ""
+msgstr "36-битни PSE-ови (огромне странице)"
 
 msgctxt "x86-flag"
 msgid "Processor serial number"
-msgstr ""
+msgstr "Серијски број процесора"
 
 msgctxt "x86-flag"
 msgid "Cache Line Flush instruction"
-msgstr ""
+msgstr "Инструкција за испирање линије кеша"
 
 msgctxt "x86-flag"
 msgid ""
 "Debug Store (buffer for debugging and profiling instructions), or "
 "alternately: digital thermal sensor"
 msgstr ""
+"Debug Store (бафер за инструкције за отклањање грешака и профилисање), или "
+"алтернативно: дигитални термални сензор"
 
 msgctxt "x86-flag"
 msgid "ACPI via MSR (temperature monitoring and clock speed modulation)"
-msgstr ""
+msgstr "ACPI преко MSR (праћење температуре и модулација брзине такта)"
 
 msgctxt "x86-flag"
 msgid "Multimedia Extensions"
-msgstr ""
+msgstr "Мултимедијалне екстензије"
 
 msgctxt "x86-flag"
 msgid "FXSAVE/FXRSTOR, CR4.OSFXSR"
-msgstr ""
+msgstr "FXSAVE/FXRSTOR, CR4.OSFXSR"
 
 msgctxt "x86-flag"
 msgid "Intel SSE vector instructions"
-msgstr ""
+msgstr "Векторске инструкције Интел SSE"
 
 msgctxt "x86-flag"
 msgid "SSE2"
-msgstr ""
+msgstr "SSE2"
 
 msgctxt "x86-flag"
 msgid "CPU self snoop"
-msgstr ""
+msgstr "Самоснуповање ЦПУ-а"
 
 msgctxt "x86-flag"
 msgid "Hyper-Threading"
-msgstr ""
+msgstr "Хипер-трединг"
 
 msgctxt "x86-flag"
 msgid "Automatic clock control (Thermal Monitor)"
-msgstr ""
+msgstr "Аутоматска контрола такта (Термални монитор)"
 
 msgctxt "x86-flag"
 msgid ""
 "Intel Itanium Architecture 64-bit (not to be confused with Intel's 64-bit "
 "x86 architecture with flag x86-64 or \"AMD64\" bit indicated by flag lm)"
 msgstr ""
+"Архитектура Интел Итаниум 64-битна (не треба је мешати са 64-битном x86 "
+"архитектуром Интела са флагом x86-64 или „AMD64“ битом који се означава "
+"флагом lm)"
 
 msgctxt "x86-flag"
 msgid "Pending Break Enable (PBE# pin) wakeup support"
-msgstr ""
+msgstr "Подршка за будење при Pending Break Enable (пин PBE#)"
 
 msgctxt "x86-flag"
 msgid "SYSCALL (Fast System Call) and SYSRET (Return From Fast System Call)"
 msgstr ""
+"SYSCALL (брзи системски позив) и SYSRET (повратак из брзог системског "
+"позива)"
 
 msgctxt "x86-flag"
 msgid "Multiprocessing Capable."
-msgstr ""
+msgstr "Способност за мултипроцесорство."
 
 msgctxt "x86-flag"
 msgid "Execute Disable"
-msgstr ""
+msgstr "Испунење онемогућено"
 
 msgctxt "x86-flag"
 msgid "AMD MMX extensions"
-msgstr ""
+msgstr "Екстензије AMD MMX"
 
 msgctxt "x86-flag"
 msgid "FXSAVE/FXRSTOR optimizations"
-msgstr ""
+msgstr "Оптимизације FXSAVE/FXRSTOR"
 
 msgctxt "x86-flag"
 msgid "One GB pages (allows hugepagesz=1G)"
-msgstr ""
+msgstr "Један ГБ страница (дозвољава hugepagesz=1G)"
 
 msgctxt "x86-flag"
 msgid "Read Time-Stamp Counter and Processor ID"
-msgstr ""
+msgstr "Читање бројача временског трага и ИД процесора"
 
 msgctxt "x86-flag"
 msgid "Long Mode (x86-64: amd64, also known as Intel 64, i.e. 64-bit capable)"
 msgstr ""
+"Дуги режим (x86-64: amd64, познат и као Intel 64, односно способан за 64 "
+"бита)"
 
 msgctxt "x86-flag"
 msgid "3DNow! (AMD vector instructions, competing with Intel's SSE1)"
-msgstr ""
+msgstr "3DNow! (векторске инструкције AMD-а, које конкуришу SSE1 од Intel-а)"
 
 msgctxt "x86-flag"
 msgid "AMD 3DNow! extensions"
-msgstr ""
+msgstr "Екстензије AMD 3DNow!"
 
 msgctxt "x86-flag"
 msgid "CPU in recovery mode"
-msgstr ""
+msgstr "ЦПУ у режиму опоравка"
 
 msgctxt "x86-flag"
 msgid "Longrun power control"
-msgstr ""
+msgstr "Контрола напајања Longrun"
 
 msgctxt "x86-flag"
 msgid "LongRun table interface"
-msgstr ""
+msgstr "Интерфејс табеле LongRun"
 
 msgctxt "x86-flag"
 msgid "Cyrix MMX extensions"
-msgstr ""
+msgstr "Екстензије Cyrix MMX"
 
 msgctxt "x86-flag"
 msgid "AMD K6 nonstandard MTRRs"
-msgstr ""
+msgstr "Нестандардни MTRR-ови AMD K6"
 
 msgctxt "x86-flag"
 msgid "Cyrix ARRs (= MTRRs)"
-msgstr ""
+msgstr "Cyrix ARR-ови (= MTRR-ови)"
 
 msgctxt "x86-flag"
 msgid "Centaur MCRs (= MTRRs)"
-msgstr ""
+msgstr "Centaur MCR-ови (= MTRR-ови)"
 
 msgctxt "x86-flag"
 msgid "TSC ticks at a constant rate"
-msgstr ""
+msgstr "ТСЦ тик-тука константном брзином"
 
 msgctxt "x86-flag"
 msgid "SMP kernel running on UP"
-msgstr ""
+msgstr "Језгро СМП које се покреће на УП-у"
 
 msgctxt "x86-flag"
 msgid "Always-Running Timer"
-msgstr ""
+msgstr "Тајмер који увек ради"
 
 msgctxt "x86-flag"
 msgid "Intel Architectural PerfMon"
-msgstr ""
+msgstr "Интел Архитектурал ПерфМон"
 
 msgctxt "x86-flag"
 msgid "Precise-Event Based Sampling"
-msgstr ""
+msgstr "Узорковање засновано на прецизним догађајима"
 
 msgctxt "x86-flag"
 msgid "Branch Trace Store"
-msgstr ""
+msgstr "Меморија за траговање гранања"
 
 msgctxt "x86-flag"
 msgid "rep microcode works well"
-msgstr ""
+msgstr "реп микрокод добро функционише"
 
 msgctxt "x86-flag"
 msgid "AMD accumulated power mechanism"
-msgstr ""
+msgstr "Механизам акумулиране снаге АМД-а"
 
 msgctxt "x86-flag"
 msgid "The NOPL (0F 1F) instructions"
-msgstr ""
+msgstr "Инструкције НОПЛ (0Ф 1Ф)"
 
 msgctxt "x86-flag"
 msgid "cpu topology enum extensions"
-msgstr ""
+msgstr "Екстензије енумерације топологије ЦПУ-а"
 
 msgctxt "x86-flag"
 msgid "TSC is known to be reliable"
-msgstr ""
+msgstr "Познато је да је ТСЦ поуздан"
 
 msgctxt "x86-flag"
 msgid "TSC does not stop in C states"
-msgstr ""
+msgstr "ТСЦ се не зауставља у стањима Ц"
 
 msgctxt "x86-flag"
 msgid "CPU has CPUID instruction itself"
-msgstr ""
+msgstr "ЦПУ има саму инструкцију CPUID"
 
 msgctxt "x86-flag"
 msgid "has extended APICID (8 bits)"
-msgstr ""
+msgstr "има проширени APICID (8 бита)"
 
 msgctxt "x86-flag"
 msgid "multi-node processor"
-msgstr ""
+msgstr "мулти-ноуд процесор"
 
 msgctxt "x86-flag"
 msgid "APERFMPERF"
-msgstr ""
+msgstr "APERFMPERF"
 
 msgctxt "x86-flag"
 msgid "Non lazy FPU restore"
-msgstr ""
+msgstr "Не-лејзи обнављање FPU"
 
 msgctxt "x86-flag"
 msgid "TSC doesn't stop in S3 state"
-msgstr ""
+msgstr "TSC се не зауставља у стању S3"
 
 msgctxt "x86-flag"
 msgid "TSC has known frequency"
-msgstr ""
+msgstr "TSC има познату фреквенцију"
 
 msgctxt "x86-flag"
 msgid "CPU has recoverable machine checks"
-msgstr ""
+msgstr "ЦПУ има опорављиве машинске провере"
 
 msgctxt "x86-flag"
 msgid "SSE-3 (\"Prescott New Instructions\")"
@@ -3629,14 +3722,15 @@ msgid ""
 "Perform a Carry-Less Multiplication of Quadword instruction - accelerator "
 "for GCM)"
 msgstr ""
+"Извршити множење без преноса инструкцијом Quadword – акцелератор за GCM)"
 
 msgctxt "x86-flag"
 msgid "64-bit Debug Store"
-msgstr ""
+msgstr "64-битни Debug Store"
 
 msgctxt "x86-flag"
 msgid "Monitor/Mwait support (Intel SSE3 supplements)"
-msgstr ""
+msgstr "Подршка Monitor/Mwait (Intel SSE3 допуне)"
 
 msgctxt "x86-flag"
 msgid "CPL Qual. Debug Store"
@@ -3644,221 +3738,231 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "Hardware virtualization, Intel VMX"
-msgstr ""
+msgstr "Хардверска виртуализација, Интел ВМХ"
 
 msgctxt "x86-flag"
 msgid "Safer mode TXT (TPM support)"
-msgstr ""
+msgstr "Сигурнији режим ТТКС (подршка за ТПМ)"
 
 msgctxt "x86-flag"
 msgid "Enhanced SpeedStep"
-msgstr ""
+msgstr "Побољшани СпидСтеп"
 
 msgctxt "x86-flag"
 msgid "Thermal Monitor 2"
-msgstr ""
+msgstr "Термални монитор 2"
 
 msgctxt "x86-flag"
 msgid "Supplemental SSE-3"
-msgstr ""
+msgstr "Допунски СЕС-3"
 
 msgctxt "x86-flag"
 msgid "Context ID"
-msgstr ""
+msgstr "ИД контекста"
 
 msgctxt "x86-flag"
 msgid "silicon debug"
-msgstr ""
+msgstr "Дебаговање на силицијуму"
 
 msgctxt "x86-flag"
 msgid "Fused multiply-add"
-msgstr ""
+msgstr "Фузиони множење-сабирање"
 
 msgctxt "x86-flag"
 msgid "CMPXCHG16B"
-msgstr ""
+msgstr "CMPXCHG16B"
 
 msgctxt "x86-flag"
 msgid "Send Task Priority Messages"
-msgstr ""
+msgstr "Слање порука приоритета задатака"
 
 msgctxt "x86-flag"
 msgid "Performance Capabilities"
-msgstr ""
+msgstr "Могућности перформанси"
 
 msgctxt "x86-flag"
 msgid "Process Context Identifiers"
-msgstr ""
+msgstr "Идентификатори контекста процеса"
 
 msgctxt "x86-flag"
 msgid "Direct Cache Access"
-msgstr ""
+msgstr "Директан приступ кешу"
 
 msgctxt "x86-flag"
 msgid "SSE-4.1"
-msgstr ""
+msgstr "SSE-4.1"
 
 msgctxt "x86-flag"
 msgid "SSE-4.2"
-msgstr ""
+msgstr "SSE-4.2"
 
 msgctxt "x86-flag"
 msgid "x2APIC"
-msgstr ""
+msgstr "x2APIC"
 
 msgctxt "x86-flag"
 msgid "Move Data After Swapping Bytes instruction"
-msgstr ""
+msgstr "Инструкција „Помери податке након замене бајтова“"
 
 msgctxt "x86-flag"
 msgid ""
 "Return the Count of Number of Bits Set to 1 instruction (Hamming weight, "
 "i.e. bit count)"
 msgstr ""
+"Инструкција „Врати број битова постављених на 1“ (Хамињева тежина, односно "
+"број битова)"
 
 msgctxt "x86-flag"
 msgid "Tsc deadline timer"
-msgstr ""
+msgstr "Тајмер рока Tsc"
 
 msgctxt "x86-flag"
 msgid "Advanced Encryption Standard"
-msgstr ""
+msgstr "Напредни стандард шифровања"
 
 msgctxt "x86-flag"
 msgid "Advanced Encryption Standard (New Instructions)"
-msgstr ""
+msgstr "Напредни стандард шифровања (нове инструкције)"
 
 msgctxt "x86-flag"
 msgid "Save Processor Extended States: also provides XGETBY,XRSTOR,XSETBY"
 msgstr ""
+"Чува проширене стања процесора: такође обезбеђује XGETBY, XRSTOR, XSETBY"
 
 msgctxt "x86-flag"
 msgid "Advanced Vector Extensions"
-msgstr ""
+msgstr "Напредна векторска проширења"
 
 msgctxt "x86-flag"
 msgid "16-bit fp conversions (CVT16)"
-msgstr ""
+msgstr "Конверзије 16-битног реалног броја (CVT16)"
 
 msgctxt "x86-flag"
 msgid "Read Random Number from hardware random number generator instruction"
 msgstr ""
+"Инструкција „Прочита насумичан број из хардверског генератора насумичних "
+"бројева“"
 
 msgctxt "x86-flag"
 msgid "Running on a hypervisor"
-msgstr ""
+msgstr "Рад на хипервизору"
 
 msgctxt "x86-flag"
 msgid "Random Number Generator present (xstore)"
-msgstr ""
+msgstr "Генератор насумичних бројева присутан (xstore)"
 
 msgctxt "x86-flag"
 msgid "Random Number Generator enabled"
-msgstr ""
+msgstr "Генератор насумичних бројева омогућен"
 
 msgctxt "x86-flag"
 msgid "on-CPU crypto (xcrypt)"
-msgstr ""
+msgstr "криптографија на ЦПУ-у (xcrypt)"
 
 msgctxt "x86-flag"
 msgid "on-CPU crypto enabled"
-msgstr ""
+msgstr "криптографија на ЦПУ-у омогућена"
 
 msgctxt "x86-flag"
 msgid "Advanced Cryptography Engine v2"
-msgstr ""
+msgstr "Напредни механизам за криптографију v2"
 
 msgctxt "x86-flag"
 msgid "ACE v2 enabled"
-msgstr ""
+msgstr "ACE v2 омогућен"
 
 msgctxt "x86-flag"
 msgid "PadLock Hash Engine"
-msgstr ""
+msgstr "Механизам хешовања PadLock"
 
 msgctxt "x86-flag"
 msgid "PHE enabled"
-msgstr ""
+msgstr "PHE омогућен"
 
 msgctxt "x86-flag"
 msgid "PadLock Montgomery Multiplier"
-msgstr ""
+msgstr "Множитељ Montgomery из PadLock-а"
 
 msgctxt "x86-flag"
 msgid "PMM enabled"
-msgstr ""
+msgstr "PMM омогућен"
 
 msgctxt "x86-flag"
 msgid "Load AH from Flags (LAHF) and Store AH into Flags (SAHF) in long mode"
 msgstr ""
+"Учитавање AH из флагова (LAHF) и чување AH у флагове (SAHF) у дугом режиму"
 
 msgctxt "x86-flag"
 msgid "If yes HyperThreading not valid"
-msgstr ""
+msgstr "Ако јесте, HyperThreading није важећи"
 
 msgctxt "x86-flag"
 msgid "\"Secure virtual machine\": AMD-V"
-msgstr ""
+msgstr "„Безбедна виртуелна машина“: AMD-V"
 
 msgctxt "x86-flag"
 msgid "Extended APIC space"
-msgstr ""
+msgstr "Проширен простор APIC"
 
 msgctxt "x86-flag"
 msgid "CR8 in 32-bit mode"
-msgstr ""
+msgstr "CR8 у 32-битном режиму"
 
 msgctxt "x86-flag"
 msgid "Advanced Bit Manipulation"
-msgstr ""
+msgstr "Напредна манипулација битовима"
 
 msgctxt "x86-flag"
 msgid "SSE-4A"
-msgstr ""
+msgstr "SSE-4A"
 
 msgctxt "x86-flag"
 msgid ""
 "indicates if a GP exception is generated when some legacy SSE instructions "
 "operate on unaligned data"
 msgstr ""
+"означава да ли се генерише ГП изузетак када неке застареле SSE инструкције "
+"раде на неусклађеним подацима"
 
 msgctxt "x86-flag"
 msgid "3DNow prefetch instructions"
-msgstr ""
+msgstr "инструкције за преузимање унапред 3DNow"
 
 msgctxt "x86-flag"
 msgid ""
 "indicates OS Visible Workaround, which allows the OS to work around "
 "processor errata."
 msgstr ""
+"означава решење видљиво оперативном систему, које оперативном систему "
+"омогућава да заобиђе грешке процесора."
 
 msgctxt "x86-flag"
 msgid "Instruction Based Sampling"
-msgstr ""
+msgstr "Узорковање засновано на инструкцијама"
 
 msgctxt "x86-flag"
 msgid "extended AVX instructions"
-msgstr ""
+msgstr "проширене AVX инструкције"
 
 msgctxt "x86-flag"
 msgid "SKINIT/STGI instructions"
-msgstr ""
+msgstr "инструкције SKINIT/STGI"
 
 msgctxt "x86-flag"
 msgid "Watchdog timer"
-msgstr ""
+msgstr "тајмер чувара"
 
 msgctxt "x86-flag"
 msgid "Light Weight Profiling"
-msgstr ""
+msgstr "профилисање мале тежине"
 
 msgctxt "x86-flag"
 msgid "4 operands MAC instructions"
-msgstr ""
+msgstr "инструкције MAC са 4 операнда"
 
 msgctxt "x86-flag"
 msgid "translation cache extension"
-msgstr ""
+msgstr "проширење кеша за превођење"
 
 msgctxt "x86-flag"
 msgid "NodeId MSR"
@@ -3866,39 +3970,39 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "Trailing Bit Manipulation"
-msgstr ""
+msgstr "Манипулација завршним битом"
 
 msgctxt "x86-flag"
 msgid "Topology Extensions CPUID leafs"
-msgstr ""
+msgstr "Тополошка проширења CPUID листова"
 
 msgctxt "x86-flag"
 msgid "Core Performance Counter Extensions"
-msgstr ""
+msgstr "Проширења бројача перформанси језгра"
 
 msgctxt "x86-flag"
 msgid "NB Performance Counter Extensions"
-msgstr ""
+msgstr "Проширења бројача перформанси NB"
 
 msgctxt "x86-flag"
 msgid "data breakpoint extension"
-msgstr ""
+msgstr "проширење прекида на подацима"
 
 msgctxt "x86-flag"
 msgid "performance time-stamp counter"
-msgstr ""
+msgstr "бројач временских печата перформанси"
 
 msgctxt "x86-flag"
 msgid "L2 Performance Counter Extensions"
-msgstr ""
+msgstr "Проширења бројача перформанси L2"
 
 msgctxt "x86-flag"
 msgid "MWAIT extension (MONITORX/MWAITX)"
-msgstr ""
+msgstr "проширење MWAIT (MONITORX/MWAITX)"
 
 msgctxt "x86-flag"
 msgid "Intel CPUID Faulting"
-msgstr ""
+msgstr "Грешке Intel CPUID"
 
 msgctxt "x86-flag"
 msgid "AMD Core Performance Boost"
@@ -3906,7 +4010,7 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "IA32_ENERGY_PERF_BIAS support"
-msgstr ""
+msgstr "подршка IA32_ENERGY_PERF_BIAS"
 
 msgctxt "x86-flag"
 msgid "AMD HW-PState"
@@ -3922,31 +4026,32 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "Kernel PAge Table Isolation Enabled"
-msgstr ""
+msgstr "Изолација табеле PAge језгра омогућена"
 
 msgctxt "x86-flag"
 msgid "Set/clear IBRS on kernel entry/exit"
-msgstr ""
+msgstr "Подешавање/обрисивање IBRS при уласку/изласку из језгра"
 
 msgctxt "x86-flag"
 msgid "Speculative Store Bypass Disable"
-msgstr ""
+msgstr "Деактивирано спекулативно заобилажење складиштења"
 
 msgctxt "x86-flag"
 msgid "Indirect Branch Restricted Speculation"
-msgstr ""
+msgstr "Ограничена спекулација код индиректних гранања"
 
 msgctxt "x86-flag"
 msgid "Indirect Branch Prediction Barrier without guaranteed RSB flush"
 msgstr ""
+"Баријера предвиђања индиректних гранања без гарантованог исписивања RSB"
 
 msgctxt "x86-flag"
 msgid "Single Thread Indirect Branch Predictors"
-msgstr ""
+msgstr "Предвиђачи индиректних гранања за један нит"
 
 msgctxt "x86-flag"
 msgid "Enhanced IBRS"
-msgstr ""
+msgstr "Побољшани IBRS"
 
 msgctxt "x86-flag"
 msgid "Intel TPR Shadow"
@@ -4110,7 +4215,7 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "XSAVEC"
-msgstr ""
+msgstr "XSAVEC"
 
 msgctxt "x86-flag"
 msgid "XGETBV with ECX = 1"
@@ -4118,7 +4223,7 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "XSAVES/XRSTORS"
-msgstr ""
+msgstr "XSAVES/XRSTORS"
 
 msgctxt "x86-flag"
 msgid "LLC QoS"
@@ -4318,7 +4423,7 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "FPU FDIV"
-msgstr ""
+msgstr "FPU FDIV"
 
 msgctxt "x86-flag"
 msgid "Cyrix 6x86 coma"
@@ -4531,16 +4636,16 @@ msgid "MAC Address"
 msgstr ""
 
 msgid "SAMBA"
-msgstr ""
+msgstr "SAMBA"
 
 msgid "NFS"
-msgstr ""
+msgstr "NFS"
 
 msgid "Name Servers"
 msgstr ""
 
 msgid "Connections"
-msgstr ""
+msgstr "Повезивања"
 
 msgid "Local Address"
 msgstr ""
@@ -4575,7 +4680,7 @@ msgstr ""
 
 msgctxt "wi-op-mode"
 msgid "Auto"
-msgstr ""
+msgstr "Аутоматски"
 
 msgctxt "wi-op-mode"
 msgid "Ad-Hoc"
@@ -4599,7 +4704,7 @@ msgstr ""
 
 msgctxt "wi-op-mode"
 msgid "(Unknown)"
-msgstr ""
+msgstr "(Непознато)"
 
 msgctxt "net-if-type"
 msgid "Ethernet"
@@ -4659,7 +4764,7 @@ msgstr ""
 
 msgctxt "net-if-type"
 msgid "Bluetooth"
-msgstr ""
+msgstr "Bluetooth"
 
 msgctxt "net-if-type"
 msgid "Bridge Interface"
@@ -4695,7 +4800,7 @@ msgstr ""
 
 msgctxt "net-if-type"
 msgid "(Unknown)"
-msgstr ""
+msgstr "(Непознато)"
 
 msgid "Network Interfaces"
 msgstr ""
@@ -4713,7 +4818,7 @@ msgid "Hardware Address (MAC)"
 msgstr ""
 
 msgid "MTU"
-msgstr ""
+msgstr "MTU"
 
 msgid "Transfer Details"
 msgstr ""
@@ -4725,10 +4830,10 @@ msgid "Bytes Sent"
 msgstr ""
 
 msgid "dBm"
-msgstr ""
+msgstr "dBm"
 
 msgid "mW"
-msgstr ""
+msgstr "mW"
 
 msgid "Wireless Properties"
 msgstr ""
@@ -4814,7 +4919,7 @@ msgid "_About System Information"
 msgstr ""
 
 msgid "_Quit"
-msgstr ""
+msgstr "_Изађи"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Overview"
@@ -4887,10 +4992,10 @@ msgid ""
 msgstr ""
 
 msgid "All"
-msgstr ""
+msgstr "Све"
 
 msgid "No matches"
-msgstr ""
+msgstr "Нема резултата"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Copied to clipboard"
@@ -4913,7 +5018,7 @@ msgid "Support URL"
 msgstr ""
 
 msgid "Wikipedia"
-msgstr ""
+msgstr "Wikipedia"
 
 msgid "Progress"
 msgstr ""
@@ -4935,7 +5040,7 @@ msgid "System Overview"
 msgstr ""
 
 msgid "Hardware"
-msgstr ""
+msgstr "Хардвер"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Software"

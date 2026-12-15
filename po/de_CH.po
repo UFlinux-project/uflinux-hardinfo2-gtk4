@@ -401,13 +401,13 @@ msgstr "Wählt ein Reportformat ([text], html)"
 
 msgid "search for a topic in CLI report (-t getlist shows available)"
 msgstr ""
-"Suchen Sie in der Befehlszeilenschnittstelle nach einem Thema im Bericht (-t "
-"getlist zeigt die verfügbaren Themen an)"
+"Suchen Sie in der Befehlszeilenschnittstelle nach einem Thema im Bericht (-t"
+" getlist zeigt die verfügbaren Themen an)"
 
 msgid "search for a topic in Cached CLI report (-t getlist shows available)"
 msgstr ""
-"Suchen Sie nach einem Thema im zwischengespeicherten CLI-Bericht (-t getlist "
-"zeigt die verfügbaren Themen an)"
+"Suchen Sie nach einem Thema im zwischengespeicherten CLI-Bericht (-t getlist"
+" zeigt die verfügbaren Themen an)"
 
 msgid "run single benchmark eg. -b 'FPU FFT' (Default all Benchmarks runs)"
 msgstr ""
@@ -424,8 +424,8 @@ msgid ""
 "maximum number of benchmark results to include (-1 for no limit, default is "
 "250)"
 msgstr ""
-"Maximale Anzahl an Benchmark-Ergebnissen zum einbeziehen (-1 für kein Limit, "
-"Standard ist 250)"
+"Maximale Anzahl an Benchmark-Ergebnissen zum einbeziehen (-1 für kein Limit,"
+" Standard ist 250)"
 
 msgid "shows program version and quit"
 msgstr "Zeigt Programmversion und beendet"
@@ -447,7 +447,8 @@ msgstr ""
 "Argumente nicht erkannt.\n"
 "Versuche ``%s --help'' für mehr Informationen.\n"
 
-msgid "The --user-note option is ignored. Benchmark uploads have been removed."
+msgid ""
+"The --user-note option is ignored. Benchmark uploads have been removed."
 msgstr ""
 
 #, c-format
@@ -470,7 +471,7 @@ msgid "UFlinux System Information"
 msgstr ""
 
 msgid "RAM"
-msgstr ""
+msgstr "RAM"
 
 msgid "This Machine"
 msgstr "Diese Maschine"
@@ -479,7 +480,7 @@ msgid "Results"
 msgstr "Ergebnisse"
 
 msgid "GPU"
-msgstr ""
+msgstr "GPU"
 
 msgid "Storage"
 msgstr "Speicher"
@@ -488,7 +489,7 @@ msgid "CPU Config"
 msgstr "CPU Konfiguration"
 
 msgid "CPU"
-msgstr ""
+msgstr "CPU"
 
 msgid "Benchmarks"
 msgstr ""
@@ -569,9 +570,9 @@ msgid ""
 "This result is from an old version of HardInfo. Results might not be "
 "comparable to current version. Some details are missing."
 msgstr ""
-"Dieses Ergebnis stammt aus einer älteren Version von HardInfo. Die Ergebnisse"
-" sind möglicherweise nicht mit der aktuellen Version vergleichbar. Einige "
-"Details fehlen."
+"Dieses Ergebnis stammt aus einer älteren Version von HardInfo. Die "
+"Ergebnisse sind möglicherweise nicht mit der aktuellen Version vergleichbar."
+" Einige Details fehlen."
 
 msgid "Machine"
 msgstr "Maschine"
@@ -646,7 +647,7 @@ msgid "CPU N-Queens"
 msgstr "CPU Damenproblem"
 
 msgid "FPU FFT"
-msgstr ""
+msgstr "FPU FFT"
 
 msgid "FPU Raytracing (Single-thread)"
 msgstr "FPU-Raytracing (Single-Thread)"
@@ -801,7 +802,7 @@ msgid "Rakudo (Perl6)"
 msgstr "Rakudo (Perl 6)"
 
 msgid "PHP"
-msgstr ""
+msgstr "PHP"
 
 msgid "Ruby"
 msgstr ""
@@ -834,7 +835,7 @@ msgid "Java"
 msgstr ""
 
 msgid ".NET"
-msgstr ""
+msgstr ".NET"
 
 msgid "Vala"
 msgstr ""
@@ -861,10 +862,10 @@ msgid "ninja"
 msgstr "Ninja"
 
 msgid "GDB"
-msgstr ""
+msgstr "GDB"
 
 msgid "LLDB"
-msgstr ""
+msgstr "LLDB"
 
 msgid "strace"
 msgstr ""
@@ -1086,7 +1087,7 @@ msgid "Hardening Features"
 msgstr "Härtungsmerkmale"
 
 msgid "ASLR"
-msgstr ""
+msgstr "ASLR"
 
 msgid "dmesg"
 msgstr ""
@@ -1288,7 +1289,8 @@ msgstr ""
 "Mesa erforderlich."
 
 msgid ""
-"Vulkan's <i><b>vulkaninfo</b></i> utility is required for Vulkan information."
+"Vulkan's <i><b>vulkaninfo</b></i> utility is required for Vulkan "
+"information."
 msgstr ""
 "Für die Anzeige von Vulkan-Informationen ist das Dienstprogramm "
 "<i><b>vulkaninfo</b></i> von Vulkan erforderlich."
@@ -1405,13 +1407,13 @@ msgstr ""
 
 msgid "Memory used more recently and not swapped out or reclaimed"
 msgstr ""
-"Speicher, der kürzlich verwendet wurde und nicht ausgelagert oder freigegeben"
-" wurde"
+"Speicher, der kürzlich verwendet wurde und nicht ausgelagert oder "
+"freigegeben wurde"
 
 msgid "Memory not been used recently and can be swapped out or reclaimed"
 msgstr ""
-"Der Speicher wurde in letzter Zeit nicht verwendet und kann ausgetauscht oder"
-" freigegeben werden"
+"Der Speicher wurde in letzter Zeit nicht verwendet und kann ausgetauscht "
+"oder freigegeben werden"
 
 msgid "Anonymous memory used more recently and not swapped out"
 msgstr ""
@@ -1422,13 +1424,13 @@ msgstr "Anonymer Speicher wird nicht verwendet und kann ausgetauscht werden"
 
 msgid "Pagecache memory been used more recently and not reclaimed"
 msgstr ""
-"Der Speicher für den Seiten-Cache wurde kürzlich verwendet und ist noch nicht"
-" freigegeben"
+"Der Speicher für den Seiten-Cache wurde kürzlich verwendet und ist noch "
+"nicht freigegeben"
 
 msgid "Pagecache memory reclaimable without huge performance impact"
 msgstr ""
-"Der im Pagecache belegte Speicher kann freigegeben werden, ohne die Leistung "
-"wesentlich zu beeinträchtigen"
+"Der im Pagecache belegte Speicher kann freigegeben werden, ohne die Leistung"
+" wesentlich zu beeinträchtigen"
 
 msgid "Unevictable pages can't be swapped out for a variety of reasons"
 msgstr ""
@@ -1436,7 +1438,8 @@ msgstr ""
 "verschiedenen Gründen nicht ausgetauscht werden"
 
 msgid "Pages locked to memory using the mlock() system call"
-msgstr "Seiten werden mithilfe des Systemaufrufs `mlock()` im Speicher fixiert"
+msgstr ""
+"Seiten werden mithilfe des Systemaufrufs `mlock()` im Speicher fixiert"
 
 msgid "Memory consumed by the zswap backend (compressed size)"
 msgstr "Speicher, der vom zswap-Backend belegt wird (komprimierte Größe)"
@@ -1543,8 +1546,8 @@ msgstr ""
 
 msgid "Memory used for fs data (page cache) allocated with huge pages"
 msgstr ""
-"Speicher, der für Dateisystemdaten (Page Cache) verwendet wird und mit großen"
-" Speicherseiten zugewiesen wurde"
+"Speicher, der für Dateisystemdaten (Page Cache) verwendet wird und mit "
+"großen Speicherseiten zugewiesen wurde"
 
 msgid "Page cache mapped into userspace with huge pages"
 msgstr ""
@@ -1582,10 +1585,12 @@ msgstr ""
 
 msgid "Total amount of memory consumed by huge pages of all sizes"
 msgstr ""
-"Gesamte Speichermenge, die von großen Speicherseiten aller Größen belegt wird"
+"Gesamte Speichermenge, die von großen Speicherseiten aller Größen belegt "
+"wird"
 
 msgid "Breakdown of page table sizes of 4k size"
-msgstr "Aufschlüsselung der Größen von Seitentabellen mit einer Größe von 4 KB"
+msgstr ""
+"Aufschlüsselung der Größen von Seitentabellen mit einer Größe von 4 KB"
 
 msgid "Breakdown of page table sizes of 2M size"
 msgstr "Aufschlüsselung der Seitentabellengrößen bei einer Größe von 2 MB"
@@ -1759,7 +1764,7 @@ msgid "Distro and CPU Supported Profiles"
 msgstr "Unterstützte Profile für Distribution und CPU"
 
 msgid "WSL2"
-msgstr ""
+msgstr "WSL2"
 
 msgid "Sensor"
 msgstr ""
@@ -1807,11 +1812,11 @@ msgstr ""
 "verfügbar."
 
 msgid ""
-"Ensure hardinfo2 service is enabled+started: sudo systemctl enable hardinfo2 "
-"--now (systemd distro)"
+"Ensure hardinfo2 service is enabled+started: sudo systemctl enable hardinfo2"
+" --now (systemd distro)"
 msgstr ""
-"Stellen Sie sicher, dass der Dienst „hardinfo2“ aktiviert und gestartet ist: "
-"`sudo systemctl enable hardinfo2 --now` (für Systemd-Distributionen)"
+"Stellen Sie sicher, dass der Dienst „hardinfo2“ aktiviert und gestartet ist:"
+" `sudo systemctl enable hardinfo2 --now` (für Systemd-Distributionen)"
 
 msgid ""
 "Add yourself to hardinfo2 group:\n"
@@ -1871,7 +1876,8 @@ msgid "VFP (early SIMD vector floating point instructions)"
 msgstr ""
 
 msgctxt "arm-flag"
-msgid "DSP extensions (the 'e' variant of the ARM9 CPUs, and all others above)"
+msgid ""
+"DSP extensions (the 'e' variant of the ARM9 CPUs, and all others above)"
 msgstr ""
 
 msgctxt "arm-flag"
@@ -2055,7 +2061,7 @@ msgid "Mode"
 msgstr "Modus"
 
 msgid "ARM"
-msgstr ""
+msgstr "ARM"
 
 msgid "Implementer"
 msgstr "Implementierer"
@@ -2231,7 +2237,7 @@ msgid "SKU"
 msgstr "Artikelnummer"
 
 msgid "BIOS"
-msgstr ""
+msgstr "BIOS"
 
 msgid "Asset Tag"
 msgstr "Vermögensetikett"
@@ -2393,8 +2399,8 @@ msgstr "Benutze immer die Laufzeitversion anstelle des Bootloaders"
 
 msgid "Install composite firmware on the parent before the child"
 msgstr ""
-"Installieren Sie die kombinierte Firmware zuerst auf dem Hauptgerät und dann "
-"auf dem Nebengerät"
+"Installieren Sie die kombinierte Firmware zuerst auf dem Hauptgerät und dann"
+" auf dem Nebengerät"
 
 msgid "Is currently in bootloader mode"
 msgstr "Ist zurzeit im Bootloader-Modus"
@@ -2485,16 +2491,16 @@ msgid "GT/s"
 msgstr "Gigatransfers pro Sekunde"
 
 msgid "NVIDIA"
-msgstr ""
+msgstr "NVIDIA"
 
 msgid "BIOS Version"
 msgstr "BIOS-Version"
 
 msgid "UUID"
-msgstr ""
+msgstr "UUID"
 
 msgid "VRAM"
-msgstr ""
+msgstr "VRAM"
 
 msgid "Device Information"
 msgstr "Geräteinformation"
@@ -2563,10 +2569,10 @@ msgid "BogoMIPS"
 msgstr ""
 
 msgid "MMU"
-msgstr ""
+msgstr "MMU"
 
 msgid "FPU"
-msgstr ""
+msgstr "FPU"
 
 msgid "Calibration"
 msgstr "Kalibration"
@@ -2669,7 +2675,7 @@ msgid "Connection"
 msgstr "Verbindung"
 
 msgid "DRM"
-msgstr ""
+msgstr "DRM"
 
 msgid "PA-RISC Processor"
 msgstr "PA-RISC-Prozessor"
@@ -2944,7 +2950,7 @@ msgid "XMP Timings"
 msgstr "XMP-Timings"
 
 msgid "XMP"
-msgstr ""
+msgstr "XMP"
 
 msgid "Serial Presence Detect (SPD)"
 msgstr "Serielle Präsenzerkennung (SPD)"
@@ -3210,20 +3216,20 @@ msgid "Connection bus=%s\n"
 msgstr "Verbindungsbus=%s\n"
 
 msgid "WWN"
-msgstr ""
+msgstr "WWN"
 
 msgid "EUI "
-msgstr ""
+msgstr "EUI "
 
 msgid "WWN / EUI"
-msgstr ""
+msgstr "WWN / EUI"
 
 #, c-format
 msgid "$^$%s=[%s] %s\n"
 msgstr ""
 
 msgid "IEEE OUI"
-msgstr ""
+msgstr "IEEE OUI"
 
 msgid "Lifetime exceeded"
 msgstr "Die maximale Nutzungsdauer ist überschritten"
@@ -3467,7 +3473,7 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "Page Size Extensions (4MB memory pages)"
-msgstr ""
+msgstr "Seitengrössen-Erweiterungen (4-MB-Speicherseiten)"
 
 msgctxt "x86-flag"
 msgid "Time Stamp Counter (RDTSC)"
@@ -3495,7 +3501,7 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "SYSENTER/SYSEXIT"
-msgstr ""
+msgstr "SYSENTER/SYSEXIT"
 
 msgctxt "x86-flag"
 msgid "Memory Type Range Registers"
@@ -3553,7 +3559,7 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "SSE2"
-msgstr ""
+msgstr "SSE2"
 
 msgctxt "x86-flag"
 msgid "CPU self snoop"
@@ -3569,8 +3575,8 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid ""
-"Intel Itanium Architecture 64-bit (not to be confused with Intel's 64-bit x86"
-" architecture with flag x86-64 or \"AMD64\" bit indicated by flag lm)"
+"Intel Itanium Architecture 64-bit (not to be confused with Intel's 64-bit "
+"x86 architecture with flag x86-64 or \"AMD64\" bit indicated by flag lm)"
 msgstr ""
 
 msgctxt "x86-flag"
@@ -3635,7 +3641,7 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "AMD K6 nonstandard MTRRs"
-msgstr ""
+msgstr "AMD K6: Nicht standardmässige MTRRs"
 
 msgctxt "x86-flag"
 msgid "Cyrix ARRs (= MTRRs)"
@@ -3707,7 +3713,7 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "APERFMPERF"
-msgstr ""
+msgstr "APERFMPERF"
 
 msgctxt "x86-flag"
 msgid "Non lazy FPU restore"
@@ -3731,8 +3737,8 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid ""
-"Perform a Carry-Less Multiplication of Quadword instruction - accelerator for"
-" GCM)"
+"Perform a Carry-Less Multiplication of Quadword instruction - accelerator "
+"for GCM)"
 msgstr ""
 
 msgctxt "x86-flag"
@@ -3781,7 +3787,7 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "CMPXCHG16B"
-msgstr ""
+msgstr "CMPXCHG16B"
 
 msgctxt "x86-flag"
 msgid "Send Task Priority Messages"
@@ -3801,11 +3807,11 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "SSE-4.1"
-msgstr ""
+msgstr "SSE-4.1"
 
 msgctxt "x86-flag"
 msgid "SSE-4.2"
-msgstr ""
+msgstr "SSE-4.2"
 
 msgctxt "x86-flag"
 msgid "x2APIC"
@@ -3817,8 +3823,8 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid ""
-"Return the Count of Number of Bits Set to 1 instruction (Hamming weight, i.e."
-" bit count)"
+"Return the Count of Number of Bits Set to 1 instruction (Hamming weight, "
+"i.e. bit count)"
 msgstr ""
 
 msgctxt "x86-flag"
@@ -3836,6 +3842,8 @@ msgstr ""
 msgctxt "x86-flag"
 msgid "Save Processor Extended States: also provides XGETBY,XRSTOR,XSETBY"
 msgstr ""
+"Speichern von erweiterten Prozessorzuständen: bietet ausserdem XGETBY, "
+"XRSTOR und XSETBY"
 
 msgctxt "x86-flag"
 msgid "Advanced Vector Extensions"
@@ -3919,7 +3927,7 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "SSE-4A"
-msgstr ""
+msgstr "SSE-4A"
 
 msgctxt "x86-flag"
 msgid ""
@@ -3933,8 +3941,8 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid ""
-"indicates OS Visible Workaround, which allows the OS to work around processor"
-" errata."
+"indicates OS Visible Workaround, which allows the OS to work around "
+"processor errata."
 msgstr ""
 
 msgctxt "x86-flag"
@@ -4215,7 +4223,7 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "XSAVEC"
-msgstr ""
+msgstr "XSAVEC"
 
 msgctxt "x86-flag"
 msgid "XGETBV with ECX = 1"
@@ -4223,7 +4231,7 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "XSAVES/XRSTORS"
-msgstr ""
+msgstr "XSAVES/XRSTORS"
 
 msgctxt "x86-flag"
 msgid "LLC QoS"
@@ -4423,7 +4431,7 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "FPU FDIV"
-msgstr ""
+msgstr "FPU FDIV"
 
 msgctxt "x86-flag"
 msgid "Cyrix 6x86 coma"
@@ -4505,6 +4513,8 @@ msgstr ""
 msgctxt "x86-flag"
 msgid "CPU may leak RNG bits if not mitigated"
 msgstr ""
+"Die CPU könnte Zufallszahlengenerator-Bits preisgeben, wenn keine "
+"Gegenmassnahmen ergriffen werden"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by Proccesor MMIO Stale Data vulnerbilities"
@@ -4634,10 +4644,10 @@ msgid "MAC Address"
 msgstr "MAC-Adresse"
 
 msgid "SAMBA"
-msgstr ""
+msgstr "SAMBA"
 
 msgid "NFS"
-msgstr ""
+msgstr "NFS"
 
 msgid "Name Servers"
 msgstr "DNS-Server"
@@ -4815,7 +4825,7 @@ msgid "Hardware Address (MAC)"
 msgstr "Hardware-Adresse (MAC)"
 
 msgid "MTU"
-msgstr ""
+msgstr "MTU"
 
 msgid "Transfer Details"
 msgstr "Überweisungsdetails"
@@ -4948,7 +4958,7 @@ msgid "Could not save report"
 msgstr ""
 
 msgid "_Close"
-msgstr ""
+msgstr "_Schliessen"
 
 msgid "Report saved"
 msgstr ""
@@ -5043,7 +5053,7 @@ msgid "Information unavailable"
 msgstr ""
 
 msgid "Dismiss"
-msgstr ""
+msgstr "Schliessen"
 
 msgid "Run Benchmark"
 msgstr ""

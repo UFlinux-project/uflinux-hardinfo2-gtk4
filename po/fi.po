@@ -12,305 +12,307 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 msgid "Little Endian"
-msgstr ""
+msgstr "Pieni endiaani"
 
 msgid "Big Endian"
-msgstr ""
+msgstr "Suuri endiaani"
 
 msgid "Frequency Scaling"
-msgstr ""
+msgstr "Frekvensitasoitus"
 
 msgid "Minimum"
-msgstr ""
+msgstr "Minimimäärä"
 
 msgid "kHz"
-msgstr ""
+msgstr "kHz"
 
 msgid "Maximum"
-msgstr ""
+msgstr "Maksimimäärä"
 
 msgid "Current"
-msgstr ""
+msgstr "Nykyinen"
 
 msgid "Transition Latency"
-msgstr ""
+msgstr "Siirtymän viive"
 
 msgid "ns"
-msgstr ""
+msgstr "ns"
 
 msgid "Governor"
-msgstr ""
+msgstr "Hallinnoija"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Driver"
 msgstr "Ajuri"
 
 msgid "(Not Available)"
-msgstr ""
+msgstr "(Ei saatavilla)"
 
 msgid "Socket"
-msgstr ""
+msgstr "Sokkeli"
 
 msgid "Core"
-msgstr ""
+msgstr "Koodaava osa"
 
 msgid "Book"
-msgstr ""
+msgstr "Kirja"
 
 msgid "Drawer"
-msgstr ""
+msgstr "Lukituslaatikko"
 
 msgid "Topology"
-msgstr ""
+msgstr "Topologia"
 
 # Matched against installed GNOME translation catalogs.
 msgid "ID"
 msgstr "TUNNISTE"
 
 msgid "BIOS Information"
-msgstr ""
+msgstr "BIOS Tiedot"
 
 # Matched against installed GNOME translation catalogs.
 msgid "System"
 msgstr "Järjestelmä"
 
 msgid "Base Board"
-msgstr ""
+msgstr "Pohjalevy"
 
 msgid "Chassis"
-msgstr ""
+msgstr "Kojelauta"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Processor"
 msgstr "Suoritin"
 
 msgid "Memory Controller"
-msgstr ""
+msgstr "Muistisäädin"
 
 msgid "Memory Module"
-msgstr ""
+msgstr "Muistimoduuli"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Cache"
 msgstr "Välimuisti"
 
 msgid "Port Connector"
-msgstr ""
+msgstr "Portikytkin"
 
 msgid "System Slots"
-msgstr ""
+msgstr "Järjestelmäpaikat"
 
 msgid "On Board Devices"
-msgstr ""
+msgstr "Kortissa olevat laitteet"
 
 msgid "OEM Strings"
-msgstr ""
+msgstr "OEM-kuvaukset"
 
 msgid "System Configuration Options"
-msgstr ""
+msgstr "Järjestelmänasetusten valinnat"
 
 msgid "BIOS Language"
-msgstr ""
+msgstr "BIOS Kieli"
 
 msgid "Group Associations"
-msgstr ""
+msgstr "Ryhmäyhteydet"
 
 msgid "System Event Log"
-msgstr ""
+msgstr "Järjestelmän tapahtumalogiikka"
 
 msgid "Physical Memory Array"
-msgstr ""
+msgstr "Fyysinen muistialue"
 
 msgid "Memory Device"
-msgstr ""
+msgstr "Muistilaitteisto"
 
 msgid "32-bit Memory Error"
-msgstr ""
+msgstr "32-bittinen muistivirhe"
 
 msgid "Memory Array Mapped Address"
-msgstr ""
+msgstr "Muistialueen määritetty osoite"
 
 msgid "Memory Device Mapped Address"
-msgstr ""
+msgstr "Muistilaitteen määritetty osoite"
 
 msgid "Built-in Pointing Device"
-msgstr ""
+msgstr "Sisäänrakennettu viittoelimisto"
 
 msgid "Portable Battery"
-msgstr ""
+msgstr "Kantava akku"
 
 msgid "System Reset"
-msgstr ""
+msgstr "Järjestelmän palautus"
 
 msgid "Hardware Security"
-msgstr ""
+msgstr "Rakenne turvallisuus"
 
 msgid "System Power Controls"
-msgstr ""
+msgstr "Järjestelmän virransäädöt"
 
 msgid "Voltage Probe"
-msgstr ""
+msgstr "Virtasondi"
 
 msgid "Cooling Device"
-msgstr ""
+msgstr "Jäähdytyslaitteisto"
 
 msgid "Temperature Probe"
-msgstr ""
+msgstr "Temperatuurisondi"
 
 msgid "Electrical Current Probe"
-msgstr ""
+msgstr "Sähkövirta-sondi"
 
 msgid "Out-of-band Remote Access"
-msgstr ""
+msgstr "Banditulvasta kaukoliittymä"
 
 msgid "Boot Integrity Services"
-msgstr ""
+msgstr "Käynnistyksen eheyspalvelut"
 
 msgid "System Boot"
-msgstr ""
+msgstr "Järjestelmän käynnistys"
 
 msgid "64-bit Memory Error"
-msgstr ""
+msgstr "64-bittinen muistivirhe"
 
 msgid "Management Device"
-msgstr ""
+msgstr "Hallintalaitteisto"
 
 msgid "Management Device Component"
-msgstr ""
+msgstr "Hallintalaitteiston komponentti"
 
 msgid "Management Device Threshold Data"
-msgstr ""
+msgstr "Hallintalaitteiston raja-arvotiedot"
 
 msgid "Memory Channel"
-msgstr ""
+msgstr "Muistikanava"
 
 msgid "IPMI Device"
-msgstr ""
+msgstr "IPMI-laitteisto"
 
 msgid "Power Supply"
-msgstr ""
+msgstr "Virtalähde"
 
 msgid "Additional Information"
-msgstr ""
+msgstr "Lisätiedot"
 
 msgid "Onboard Device"
-msgstr ""
+msgstr "Käyttöjärjestelmän sisäänrakennettu laite"
 
 msgid "Invalid chassis type (0)"
-msgstr ""
+msgstr "Virheellinen kojelaudan tyyppi (0)"
 
 msgid "Unknown chassis type"
-msgstr ""
+msgstr "Tuntematon kojelaudan tyyppi"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Desktop"
 msgstr "Työpöytä"
 
 msgid "Low-profile Desktop"
-msgstr ""
+msgstr "Matala Desktop"
 
 msgid "Pizza Box"
-msgstr ""
+msgstr "Pizza-kotelo"
 
 msgid "Mini Tower"
-msgstr ""
+msgstr "Mini-torni"
 
 msgid "Tower"
-msgstr ""
+msgstr "Torni"
 
 msgid "Portable"
-msgstr ""
+msgstr "Kantava"
 
 msgid "Laptop"
-msgstr ""
+msgstr "Tietokone"
 
 msgid "Notebook"
-msgstr ""
+msgstr "Notaatikko"
 
 msgid "Handheld"
-msgstr ""
+msgstr "Kädessä pidettävä"
 
 msgid "Docking Station"
-msgstr ""
+msgstr "Dock-laitteisto"
 
 msgid "All-in-one"
-msgstr ""
+msgstr "Yksi kokonaisuus"
 
 msgid "Subnotebook"
-msgstr ""
+msgstr "Subnotaatikko"
 
 msgid "Space-saving"
-msgstr ""
+msgstr "Säästää tilaa"
 
 msgid "Lunch Box"
-msgstr ""
+msgstr "Lounasputki"
 
 msgid "Main Server Chassis"
-msgstr ""
+msgstr "Pääpalvelinrakenne"
 
 msgid "Expansion Chassis"
-msgstr ""
+msgstr "Laajennusrakentee"
 
 msgid "Sub Chassis"
-msgstr ""
+msgstr "Alirakenne"
 
 msgid "Bus Expansion Chassis"
-msgstr ""
+msgstr "Bus-laajennusrakentee"
 
 msgid "Peripheral Chassis"
-msgstr ""
+msgstr "Periferiakokoonpano"
 
 msgid "RAID Chassis"
-msgstr ""
+msgstr "RAID-kokoonpano"
 
 msgid "Rack Mount Chassis"
-msgstr ""
+msgstr "Rack-muotoinen kokoonpano"
 
 msgid "Sealed-case PC"
-msgstr ""
+msgstr "Suojaputkessa oleva PC"
 
 msgid "Multi-system"
-msgstr ""
+msgstr "Monisystemi"
 
 msgid "CompactPCI"
-msgstr ""
+msgstr "CompactPCI"
 
 msgid "AdvancedTCA"
-msgstr ""
+msgstr "AdvancedTCA"
 
 msgid "Blade"
-msgstr ""
+msgstr "Kiekko"
 
 msgid "Blade Enclosing"
-msgstr ""
+msgstr "Kiekon sulkeminen"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Tablet"
 msgstr "Piirtopöytä"
 
 msgid "Convertible"
-msgstr ""
+msgstr "Muunnoskelpoinen"
 
 msgid "Detachable"
-msgstr ""
+msgstr "Irrotettava"
 
 msgid "IoT Gateway"
-msgstr ""
+msgstr "IoT-portti"
 
 msgid "Embedded PC"
-msgstr ""
+msgstr "Integroitu PC"
 
 msgid "Mini PC"
-msgstr ""
+msgstr "Mini-PC"
 
 msgid "Stick PC"
-msgstr ""
+msgstr "PC kiinnitä"
 
 #, c-format
 msgid ""
 "Copyright (C) 2003-2023 L. A. F. Pereira. 2024-%d Hardinfo2 Project.\n"
 "\n"
 msgstr ""
+"Copyright (C) 2003-2023 L. A. F. Pereira. 2024-%d Hardinfo2 -projekti.\n"
+"\n"
 
 #, c-format
 msgid ""
@@ -325,299 +327,318 @@ msgid ""
 "  Locale         :  %s\n"
 "  Compiled for   :  %s\n"
 msgstr ""
+"Kompiloitustilan valinnat:\n"
+" Julkaisusversio:  %s (%s)\n"
+" LibSoup-versio:  %s\n"
+" OpenGL-versio :  %s\n"
+" Vulkan-versio :  %s\n"
+" GTK-versio    :  %s\n"
+" Tiedot           :  %s\n"
+" Kirjasto        :  %s\n"
+" Lokalisointi         :  %s\n"
+" Kompiloitu   :  %s\n"
 
 #, c-format
 msgid "Unknown benchmark ``%s''\n"
-msgstr ""
+msgstr "Tuntematon vertailuarvo ``%s''\n"
 
 msgid "Don't know what to do. Exiting."
-msgstr ""
+msgstr "En tiedä, mitä tehdä. Poistuminen."
 
 msgid "(None)"
-msgstr ""
+msgstr "(Ei mitään)"
 
 #, c-format
 msgid "%d day"
 msgid_plural "%d days"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "(kertaa 1) %d päivä"
+msgstr[1] "(kertaa 0, 2, 3, 4, 5, 6, 7, 8) %d päivää"
 
 #, c-format
 msgid "%d hour"
 msgid_plural "%d hours"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "(kertaa 1) %d tunti"
+msgstr[1] "(kertaa 0, 2, 3, 4, 5, 6, 7, 8) %d tuntia"
 
 #, c-format
 msgid "%d minute"
 msgid_plural "%d minutes"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "(kertaa 1) %d minuutti"
+msgstr[1] "(kertaa 0, 2, 3, 4, 5, 6, 7, 8) %d minuutti"
 
 #, c-format
 msgid "%d second"
 msgid_plural "%d seconds"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "(kertaa 1) %d sekunti"
+msgstr[1] "(kertaa 0, 2, 3, 4, 5, 6, 7, 8) %d sekuntia"
 
 #, c-format
 msgid "%.1f B"
-msgstr ""
+msgstr "%.1f B"
 
 #, c-format
 msgid "%.1f KiB"
-msgstr ""
+msgstr "%.1f KiB"
 
 #, c-format
 msgid "%.1f MiB"
-msgstr ""
+msgstr "%.1f MiB"
 
 #, c-format
 msgid "%.1f GiB"
-msgstr ""
+msgstr "%.1f GiB"
 
 #, c-format
 msgid "%.1f TiB"
-msgstr ""
+msgstr "%.1f TiB"
 
 #, c-format
 msgid "%.1f PiB"
-msgstr ""
+msgstr "%.1f PiB"
 
 msgid "do not print status messages to standard output"
-msgstr ""
+msgstr "Älä tulosta tiloimessuja standardista ulostulkaa"
 
 msgid "creates a report and prints to standard output"
-msgstr ""
+msgstr "Luo raportin ja tulosta standardista ulostulkaa"
 
 msgid "chooses a report format ([text], html)"
-msgstr ""
+msgstr "Valitsee raporttimuodon ([teksti], html)"
 
 msgid "search for a topic in CLI report (-t getlist shows available)"
-msgstr ""
+msgstr "Etsi aihe CLI-raportissa (-t getlist näyttää saatavilla olevat)"
 
 msgid "search for a topic in Cached CLI report (-t getlist shows available)"
 msgstr ""
+"Etsi aihe Cached CLI-raportissa (-t getlist näyttää saatavilla olevat)"
 
 msgid "run single benchmark eg. -b 'FPU FFT' (Default all Benchmarks runs)"
 msgstr ""
+"Käynnistä yksittäinen vertailu, esim. -b 'FPU FFT' (Vaikka kaikki vertailut "
+"käynnistetään)"
 
 msgid "Deprecated. Benchmark uploads have been removed."
-msgstr ""
+msgstr "Vanhentunut. Vertailuaineistojen lähettäminen on poistettu."
 
 msgid "benchmark result format ([short], conf, shell)"
-msgstr ""
+msgstr "Vertailun tulostemuoto ([lyhyt], conf, shell)"
 
 msgid ""
 "maximum number of benchmark results to include (-1 for no limit, default is "
 "250)"
 msgstr ""
+"Maksimimäärä sisällytettäviä vertailutuloksia (-1 ilman rajoitusta; "
+"tavanomainen arvo on 250)"
 
 msgid "shows program version and quit"
-msgstr ""
+msgstr "Näyttää ohjelman versio ja poistuu"
 
 msgid "do not run benchmarks"
-msgstr ""
+msgstr "Älä käynnistä vertailuja"
 
 msgid "show all details"
-msgstr ""
+msgstr "Näytä kaikki yksityiskohdat"
 
 msgid "- System Information and Benchmark"
-msgstr ""
+msgstr "- Järjestelmätiedot ja benchmarkit"
 
 #, c-format
 msgid ""
 "Unrecognized arguments.\n"
 "Try ``%s --help'' for more information.\n"
 msgstr ""
+"Tunnistamattomat argumentit.\n"
+"Kokeile ``%s --help'' lisätietoja varten.\n"
 
 msgid "The --user-note option is ignored. Benchmark uploads have been removed."
 msgstr ""
 
 #, c-format
 msgid "Scanning: %s..."
-msgstr ""
+msgstr "Skannaus: %s..."
 
 msgid "Done."
-msgstr ""
+msgstr "Valmis."
 
 msgid "Update vendor list"
-msgstr ""
+msgstr "Päivitä toimittajalistaus"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Unknown"
 msgstr "Tuntematon"
 
 msgid "(Unknown)"
-msgstr ""
+msgstr "(Tuntematon)"
 
 msgid "UFlinux System Information"
-msgstr ""
+msgstr "UFlinux Järjestelmätiedot"
 
 msgid "RAM"
-msgstr ""
+msgstr "RAM"
 
 msgid "This Machine"
-msgstr ""
+msgstr "Tämä laite"
 
 msgid "Results"
-msgstr ""
+msgstr "Tulokset"
 
 msgid "GPU"
-msgstr ""
+msgstr "GPU"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Storage"
 msgstr "Tallennustila"
 
 msgid "CPU Config"
-msgstr ""
+msgstr "CPU-konfiguraatio"
 
 msgid "CPU"
-msgstr ""
+msgstr "CPU"
 
 msgid "Benchmarks"
-msgstr ""
+msgstr "Benchmarkit"
 
 msgid "Perform tasks and compare with other systems"
-msgstr ""
+msgstr "Suorita tehtäviä ja vertaa niitä muihin järjestelmiin"
 
 msgid "Benchmark comparisons"
-msgstr ""
+msgstr "Benchmark-vertailut"
 
 msgid "MHz"
-msgstr ""
+msgstr "MHz"
 
 #, c-format
 msgid "%d physical processor"
 msgid_plural "%d physical processors"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "(kertaa 1) %d fyysinen prosessori"
+msgstr[1] "(kertaa 0, 2, 3, 4, 5, 6, 7, 8) %d fyysisiä prosessoreita"
 
 #, c-format
 msgid "%d core"
 msgid_plural "%d cores"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "(kertaa 1) %d ydin"
+msgstr[1] "(kertaa 0, 2, 3, 4, 5, 6, 7, 8) %d ytimiä"
 
 #, c-format
 msgid "%d thread"
 msgid_plural "%d threads"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "(kertaa 1) %d ketju"
+msgstr[1] "(kertaa 0, 2, 3, 4, 5, 6, 7, 8) %d ketjuja"
 
 #, c-format
 msgid "%d NUMA node"
 msgid_plural "%d NUMA nodes"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "(kertaa 1) %d NUMA -solmu"
+msgstr[1] "(kertaa 0, 2, 3, 4, 5, 6, 7, 8) %d NUMA-solmut"
 
 #, c-format
 msgid "%s; %s across %s; %s"
-msgstr ""
+msgstr "%s; %s kohti %s; %s"
 
 #, c-format
 msgid "%s; %s; %s"
-msgstr ""
+msgstr "%s; %s; %s"
 
 msgid "MiB"
-msgstr ""
+msgstr "MiB"
 
 msgid "kiB"
-msgstr ""
+msgstr "kiB"
 
 #, c-format
 msgid "%d-bit"
-msgstr ""
+msgstr "%d-bittiä"
 
 msgid "Benchmark Result"
-msgstr ""
+msgstr "Benchmarkin tulos"
 
 msgid "Threads"
-msgstr ""
+msgstr "Kerrokset"
 
 msgid "Elapsed Time"
-msgstr ""
+msgstr "Käyttöaika"
 
 # Matched against installed GNOME translation catalogs.
 msgid "seconds"
 msgstr "sekuntia"
 
 msgid "Revision"
-msgstr ""
+msgstr "Päivitys"
 
 msgid "Extra Information"
-msgstr ""
+msgstr "Lisätietoja"
 
 msgid "Note"
-msgstr ""
+msgstr "Huomautus"
 
 msgid ""
 "This result is from an old version of HardInfo. Results might not be "
 "comparable to current version. Some details are missing."
 msgstr ""
+"Tämä tulos on vanhasta HardInfo-versiosta. Tulokset eivät ehkä ole "
+"vertailtavissa nykyiseen versioon. Joitakin yksityiskohtia puuttuu."
 
 msgid "Machine"
-msgstr ""
+msgstr "Kone"
 
 msgid "Board"
-msgstr ""
+msgstr "Pöytä"
 
 msgid "Machine Type"
-msgstr ""
+msgstr "Koneen tyyppi"
 
 msgid "CPU Name"
-msgstr ""
+msgstr "CPU-nimi"
 
 msgid "CPU Description"
-msgstr ""
+msgstr "CPU-kuvaus"
 
 msgid "Threads Available"
-msgstr ""
+msgstr "Saatavat niinot"
 
 msgid "OpenGL Renderer"
-msgstr ""
+msgstr "OpenGL-renderöijä"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Memory"
 msgstr "Muisti"
 
 msgid "Pointer Size"
-msgstr ""
+msgstr "viittojen koko"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Benchmark"
 msgstr "Suorituskykytesti"
 
 msgid "Result"
-msgstr ""
+msgstr "tulos"
 
 msgid "Linux Kernel"
-msgstr ""
+msgstr "Linux-keho"
 
 msgid "Linux OS"
-msgstr ""
+msgstr "Linux-järjestelmä"
 
 msgid "Physical Memory"
-msgstr ""
+msgstr "fyysinen muisti"
 
 msgid "Handles"
-msgstr ""
+msgstr "käsittelyt"
 
 msgid "mid"
 msgstr ""
 
 msgid "cfg_val"
-msgstr ""
+msgstr "cfg_val"
 
 msgid "CPU Blowfish (Single-thread)"
-msgstr ""
+msgstr "CPU Blowfish (yksinnioton)"
 
 msgid "CPU Blowfish (Multi-thread)"
-msgstr ""
+msgstr "CPU Blowfish (moninnioton)"
 
 msgid "CPU Blowfish (Multi-core)"
-msgstr ""
+msgstr "CPU Blowfish (monikärki)"
 
 msgid "CPU Zlib"
 msgstr ""
@@ -632,78 +653,80 @@ msgid "CPU N-Queens"
 msgstr ""
 
 msgid "FPU FFT"
-msgstr ""
+msgstr "FPU FFT"
 
 msgid "FPU Raytracing (Single-thread)"
-msgstr ""
+msgstr "FPU Raytracing (yksittäislinja)"
 
 msgid "Internal Network Speed"
-msgstr ""
+msgstr "Sisäinen verkonopeus"
 
 msgid "SysBench CPU (Single-thread)"
-msgstr ""
+msgstr "SysBench CPU (yksittäislinja)"
 
 msgid "SysBench CPU (Multi-thread)"
-msgstr ""
+msgstr "SysBench CPU (monilinja)"
 
 msgid "SysBench CPU (Four threads)"
-msgstr ""
+msgstr "SysBench CPU (neljä linjaa)"
 
 msgid "SysBench Memory (Single-thread)"
-msgstr ""
+msgstr "SysBench muisti (yksittäislinja)"
 
 msgid "SysBench Memory (Two threads)"
-msgstr ""
+msgstr "SysBench muisti (kaksi linjaa)"
 
 msgid "SysBench Memory (Quad threads)"
-msgstr ""
+msgstr "SysBench-muisti (neljä ketjua)"
 
 msgid "SysBench Memory (Multi-thread)"
-msgstr ""
+msgstr "SysBench-muisti (moniketju)"
 
 msgid "GPU Drawing"
-msgstr ""
+msgstr "GPU-kuvittaminen"
 
 msgid "GPU OpenGL Drawing"
-msgstr ""
+msgstr "GPU OpenGL-kuvittaminen"
 
 msgid "GPU OpenGL Drawing2"
-msgstr ""
+msgstr "GPU OpenGL-kuvittaminen2"
 
 msgid "GPU Vulkan Drawing"
-msgstr ""
+msgstr "GPU Vulkan-kuvittaminen"
 
 msgid "Storage R/W Speed"
-msgstr ""
+msgstr "Varaston kirjoitus/lukemissuhde nopeus"
 
 msgid "Cache/Memory"
-msgstr ""
+msgstr "Käyttömuisti/kirjainmuisti"
 
 msgid "Results in events/second. Higher is better."
-msgstr ""
+msgstr "Tulokset tapahtumaan sekunnissa. Mitä korkeampi, sitä parempi."
 
 msgid "Results in MiB/second. Higher is better."
-msgstr ""
+msgstr "Tulokset MiB:aan sekunnissa. Mitä korkeampi, sitä parempi."
 
 msgid "Results in Gbits/s. Higher is better."
-msgstr ""
+msgstr "Tulokset Gbit/s:ään. Mitä korkeampi, sitä parempi."
 
 msgid "Results in HIMarks. Higher is better."
-msgstr ""
+msgstr "Tulokset HIMarkkseihin. Mitä korkeampi, sitä parempi."
 
 msgid ""
 "Results in HIMarks. Higher is better.\n"
 "Many Desktop Environments only uses software."
 msgstr ""
+"Vastaukset HIMarksiin. Mitä korkeampi, sitä parempi.\n"
+"Monet työpöytäympäristöt käyttävät vain ohjelmistoa."
 
 msgid "Results in MB/s. Higher is better."
-msgstr ""
+msgstr "Tulokset MB/s:ssä. Mitä korkeampi, sitä parempi."
 
 msgid "Results in FPS. Higher is better."
-msgstr ""
+msgstr "Tulokset FPS:ssä. Mitä korkeampi, sitä parempi."
 
 msgid "GPU Benchmarking..."
-msgstr ""
+msgstr "GPU-vertailu..."
 
 # Matched against installed GNOME translation catalogs.
 msgid "Summary"
@@ -718,161 +741,161 @@ msgid "Security"
 msgstr "Tietoturva"
 
 msgid "Kernel Modules"
-msgstr ""
+msgstr "Kernelimoduulit"
 
 msgid "Boots"
-msgstr ""
+msgstr "Bootit"
 
 msgid "Languages"
-msgstr ""
+msgstr "Kielet"
 
 msgid "Memory Usage"
-msgstr ""
+msgstr "Muistin käyttö"
 
 msgid "Filesystems"
-msgstr ""
+msgstr "Tietojärjestelmät"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Display"
 msgstr "Näyttö"
 
 msgid "Environment Variables"
-msgstr ""
+msgstr "Ympäristömuuttujat"
 
 msgid "Development"
-msgstr ""
+msgstr "Kehitys"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Users"
 msgstr "Käyttäjät"
 
 msgid "Groups"
-msgstr ""
+msgstr "Ryhmät"
 
 #, c-format
 msgid "%dMB (%dMB used, %dMB compressed)"
-msgstr ""
+msgstr "%dMB (%dMB käytetty, %dMB pakattu)"
 
 #, c-format
 msgid "%dMB (%dMB used)"
-msgstr ""
+msgstr "%dMB (%dMB käytetty)"
 
 msgid "Uptime"
-msgstr ""
+msgstr "Toiminta-aika"
 
 msgid "Date/Time"
-msgstr ""
+msgstr "Päivämäärä/aika"
 
 msgid "Load Average"
-msgstr ""
+msgstr "Kuormituskeskiarvo"
 
 msgid "Scripting Languages"
-msgstr ""
+msgstr "Skriptikielit"
 
 msgid "Gambas3 (gbr3)"
-msgstr ""
+msgstr "Gambas3 (gbr3)"
 
 msgid "Python (default)"
-msgstr ""
+msgstr "Python (asetus)"
 
 msgid "Python2"
-msgstr ""
+msgstr "Python2"
 
 msgid "Python3"
-msgstr ""
+msgstr "Python3"
 
 msgid "Perl"
-msgstr ""
+msgstr "Perl"
 
 msgid "Rakudo (Perl6)"
-msgstr ""
+msgstr "Rakudo (Perl6)"
 
 msgid "PHP"
-msgstr ""
+msgstr "PHP"
 
 msgid "Ruby"
-msgstr ""
+msgstr "Ruby"
 
 msgid "Bash"
-msgstr ""
+msgstr "Bash"
 
 msgid "JavaScript (Node.js)"
-msgstr ""
+msgstr "JavaScript (Node.js)"
 
 msgid "awk"
-msgstr ""
+msgstr "awk"
 
 msgid "Compilers"
-msgstr ""
+msgstr "Kompilaattorit"
 
 msgid "C (GCC)"
-msgstr ""
+msgstr "C (GCC)"
 
 msgid "C (Clang)"
-msgstr ""
+msgstr "C (Clang)"
 
 msgid "D (dmd)"
-msgstr ""
+msgstr "D (dmd)"
 
 msgid "Gambas3 (gbc3)"
-msgstr ""
+msgstr "Gambas3 (gbc3)"
 
 msgid "Java"
-msgstr ""
+msgstr "Java"
 
 msgid ".NET"
-msgstr ""
+msgstr ".NET"
 
 msgid "Vala"
-msgstr ""
+msgstr "Vala"
 
 msgid "Haskell (GHC)"
-msgstr ""
+msgstr "Haskell (GHC)"
 
 msgid "FreePascal"
-msgstr ""
+msgstr "FreePascal"
 
 msgid "Go"
-msgstr ""
+msgstr "Go"
 
 msgid "Rust"
-msgstr ""
+msgstr "Rust"
 
 msgid "Tools"
-msgstr ""
+msgstr "Työkalut"
 
 msgid "make"
-msgstr ""
+msgstr "make"
 
 msgid "ninja"
-msgstr ""
+msgstr "ninja"
 
 msgid "GDB"
-msgstr ""
+msgstr "GDB"
 
 msgid "LLDB"
-msgstr ""
+msgstr "LLDB"
 
 msgid "strace"
-msgstr ""
+msgstr "strace"
 
 msgid "valgrind"
-msgstr ""
+msgstr "valgrind"
 
 msgid "QMake"
-msgstr ""
+msgstr "QMake"
 
 msgid "CMake"
-msgstr ""
+msgstr "CMake"
 
 msgid "Gambas3 IDE"
-msgstr ""
+msgstr "Gambas3 IDE"
 
 msgid "Radare2"
-msgstr ""
+msgstr "Radare2"
 
 msgid "ltrace"
-msgstr ""
+msgstr "ltrace"
 
 msgid "Powershell"
 msgstr ""
@@ -890,7 +913,7 @@ msgid "Version"
 msgstr "Versio"
 
 msgid "Field"
-msgstr ""
+msgstr "Alue"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Description"
@@ -901,113 +924,113 @@ msgid "Value"
 msgstr "Arvo"
 
 msgid "Virtual (Xen)"
-msgstr ""
+msgstr "Virtuaali (Xen)"
 
 msgid "Virtual (VirtualBox)"
-msgstr ""
+msgstr "Virtuaali (VirtualBox)"
 
 msgid "Virtual (VMware)"
-msgstr ""
+msgstr "Virtuaali (VMware)"
 
 msgid "Virtual (QEMU)"
-msgstr ""
+msgstr "Virtuaali (QEMU)"
 
 msgid "Virtual (WSL2)"
-msgstr ""
+msgstr "Virtuaali (WSL2)"
 
 msgid "Single-board computer"
-msgstr ""
+msgstr "Yksiraita-kehittimellinen tietokone"
 
 msgid "Unknown physical machine type"
-msgstr ""
+msgstr "Tuntematon fyysinen laitteetyyppi"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Computer"
 msgstr "Tietokone"
 
 msgid "User Name"
-msgstr ""
+msgstr "Käyttäjän nimi"
 
 msgid "Resolution"
-msgstr ""
+msgstr "Resoluutio"
 
 #, c-format
 msgid "%dx%d pixels"
-msgstr ""
+msgstr "%dx%d pikseliä"
 
 msgid "Display Adapter"
-msgstr ""
+msgstr "Näyttöliitäntä"
 
 msgid "Session Display Server"
-msgstr ""
+msgstr "Sesoinäyttöpalvelin"
 
 msgid "Audio Devices"
-msgstr ""
+msgstr "Ääniajoneuvot"
 
 msgid "Input Devices"
-msgstr ""
+msgstr "Sisääntulolaitteet"
 
 msgid "Kernel"
-msgstr ""
+msgstr "Kerneli"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Command Line"
 msgstr "Komentorivi"
 
 msgid "C Library"
-msgstr ""
+msgstr "C-kirjasto"
 
 msgid "Distribution"
-msgstr ""
+msgstr "Jakelu"
 
 msgid "Current Session"
-msgstr ""
+msgstr "Käytössä oleva sesio"
 
 msgid "Computer Name"
-msgstr ""
+msgstr "Tietokoneen nimi"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Language"
 msgstr "Kieli"
 
 msgid "Home Directory"
-msgstr ""
+msgstr "Kotiasema"
 
 msgid "Desktop Environment"
-msgstr ""
+msgstr "Työpöytäympäristö"
 
 msgid "Misc"
-msgstr ""
+msgstr "Muut"
 
 msgid "Memory Compression (ZRam)"
-msgstr ""
+msgstr "Muistikompresio (ZRam)"
 
 msgid "Compression"
-msgstr ""
+msgstr "Kompresio"
 
 msgid "N/A"
-msgstr ""
+msgstr "N/A"
 
 msgid "Compression Ratio"
-msgstr ""
+msgstr "Kompresiotaso"
 
 msgid "Disk Size"
-msgstr ""
+msgstr "Kovelluuminen"
 
 msgid "Data Size"
-msgstr ""
+msgstr "Tietomäärä"
 
 msgid "Compressed Size"
-msgstr ""
+msgstr "Kompressoidun määrän koko"
 
 msgid "Total Size"
-msgstr ""
+msgstr "Yhteismäärä"
 
 msgid "Memory Compression (ZSwap)"
-msgstr ""
+msgstr "Muistikompresio (ZSwap)"
 
 msgid "Shrinker Enabled"
-msgstr ""
+msgstr "Kutistin käytössä"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Yes"
@@ -1018,91 +1041,91 @@ msgid "No"
 msgstr "Ei"
 
 msgid "Maximum Pool Percent"
-msgstr ""
+msgstr "Maksimipoolprosentti"
 
 msgid "Accept Threshold Percent"
-msgstr ""
+msgstr "Hyväksymisraja-prosentti"
 
 msgid "Memory Compression (ZSwap/ZRam)"
-msgstr ""
+msgstr "Muistikompresio (ZSwap/ZRam)"
 
 msgid "Disabled"
-msgstr ""
+msgstr "Ei käytössä"
 
 msgid "Logo"
-msgstr ""
+msgstr "Logokuva"
 
 msgid "belongs to distro and may be reg. trademark"
-msgstr ""
+msgstr "kuuluu distributiolle ja voi olla rekisteröity merkintä"
 
 msgid "Root Only System"
-msgstr ""
+msgstr "Systeemi vain juurilla"
 
 msgid "Single User System"
-msgstr ""
+msgstr "Yksittäissyöjän systeemi"
 
 msgid "Multi User System"
-msgstr ""
+msgstr "Monisyöjän systeemi"
 
 msgid "HardInfo2"
-msgstr ""
+msgstr "HardInfo2"
 
 msgid "HardInfo2 running as"
-msgstr ""
+msgstr "HardInfo2 käyttäytyy kuin"
 
 msgid "Superuser"
-msgstr ""
+msgstr "Superkäyttäjä"
 
 msgid "User"
-msgstr ""
+msgstr "Käyttäjä"
 
 msgid "User System Type"
-msgstr ""
+msgstr "Käyttäjän järjestelmätyyppi"
 
 msgid "Hardinfo2 Service not enabled/started"
-msgstr ""
+msgstr "Hardinfo2-palvelu ei ole käytössä/aloitettu"
 
 msgid "Linux Boot"
-msgstr ""
+msgstr "Linux-käynnistys"
 
 msgid "Secure Boot State"
-msgstr ""
+msgstr "Turvallinen käynnistystila"
 
 msgid "Boot Certificates"
-msgstr ""
+msgstr "Käynnistyskortit"
 
 msgid "Health"
-msgstr ""
+msgstr "Terveys"
 
 msgid "Available entropy in /dev/random"
-msgstr ""
+msgstr "Saatavilla oleva entropia /dev/random"
 
 msgid "Hardening Features"
-msgstr ""
+msgstr "Kovennusominaisuudet"
 
 msgid "ASLR"
-msgstr ""
+msgstr "ASLR"
 
 msgid "dmesg"
-msgstr ""
+msgstr "dmesg"
 
 msgid "Linux Security Modules"
-msgstr ""
+msgstr "Linux-turvamoduulit"
 
 msgid "Modules available"
-msgstr ""
+msgstr "Saatavilla olevat moduulit"
 
 msgid "SELinux status"
-msgstr ""
+msgstr "SELinux-tila"
 
 msgid "Landlock ABI version"
-msgstr ""
+msgstr "Landlock ABI-versio"
 
 msgid "CPU Vulnerabilities"
-msgstr ""
+msgstr "CPU-haavoittuvuudet"
 
 msgid "Loaded Modules"
-msgstr ""
+msgstr "Lataetut moduulit"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Name"
@@ -1117,148 +1140,148 @@ msgid "Kernel Version"
 msgstr "Ytimen versio"
 
 msgid "Available Languages"
-msgstr ""
+msgstr "Saatavat kielet"
 
 msgid "Language Code"
-msgstr ""
+msgstr "Kielikoodi"
 
 msgid "Mounted File Systems"
-msgstr ""
+msgstr "Asennetut tiedostojärjestelmät"
 
 msgid "Mount Point"
-msgstr ""
+msgstr "Asennuspiste"
 
 msgid "Usage"
-msgstr ""
+msgstr "Käyttö"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Device"
 msgstr "Laite"
 
 msgid "Session"
-msgstr ""
+msgstr "Sesointi"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Type"
 msgstr "Tyyppi"
 
 msgid "Wayland"
-msgstr ""
+msgstr "Wayland"
 
 msgid "Current Display Name"
-msgstr ""
+msgstr "Nykyinen näytön nimi"
 
 msgid "X Server"
-msgstr ""
+msgstr "X-palvelin"
 
 msgid "Vendor"
-msgstr ""
+msgstr "Toimittaja"
 
 msgid "Release Number"
-msgstr ""
+msgstr "Julkaisunumero"
 
 msgid "Screens"
-msgstr ""
+msgstr "Näytöt"
 
 msgid "Disconnected"
-msgstr ""
+msgstr "Yhteys katkaistu"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Connected"
 msgstr "Yhdistetty"
 
 msgid "Unused"
-msgstr ""
+msgstr "Ei käytetty"
 
 #, c-format
 msgid "%dx%d pixels, offset (%d, %d)"
-msgstr ""
+msgstr "%dx%d pikseliä, offset (%d, %d)"
 
 msgid "Outputs (XRandR)"
-msgstr ""
+msgstr "Tulokset (XRandR)"
 
 msgid "OpenGL (GLX)"
-msgstr ""
+msgstr "OpenGL (GLX)"
 
 msgid "Renderer"
-msgstr ""
+msgstr "Renderöijä"
 
 msgid "Direct Rendering"
-msgstr ""
+msgstr "Oma renderointi"
 
 msgid "Version (Compatibility)"
-msgstr ""
+msgstr "Versio (yhteensopivuus)"
 
 msgid "Shading Language Version (Compatibility)"
-msgstr ""
+msgstr "Sävyttämiskehyksen versio (yhteensopivuus)"
 
 msgid "Version (Core)"
-msgstr ""
+msgstr "Versio (perusosa)"
 
 msgid "Shading Language Version (Core)"
-msgstr ""
+msgstr "Sävyttämiskehyksen versio (perusosa)"
 
 msgid "Version (ES)"
-msgstr ""
+msgstr "Versio (ES)"
 
 msgid "Shading Language Version (ES)"
-msgstr ""
+msgstr "Sävyttämiskehyksen versio (ES)"
 
 msgid "GLX Version"
-msgstr ""
+msgstr "GLX-versio"
 
 msgid "Vulkan"
-msgstr ""
+msgstr "Vulkan"
 
 msgid "Instance Version"
-msgstr ""
+msgstr "Käyttöversio"
 
 msgid "Api Version"
-msgstr ""
+msgstr "API-versio"
 
 msgid "Driver Version"
-msgstr ""
+msgstr "Liitäntäversio"
 
 msgid "Device Type"
-msgstr ""
+msgstr "Laitetyyppi"
 
 msgid "Device Name"
-msgstr ""
+msgstr "Laitenimi"
 
 msgid "Driver Name"
-msgstr ""
+msgstr "Liitäntänimi"
 
 msgid "Driver Info"
-msgstr ""
+msgstr "Liitäntätiedot"
 
 msgid "Conformance Version"
-msgstr ""
+msgstr "Vastavuoroisuusversio"
 
 msgid "Login"
-msgstr ""
+msgstr "Salaaminen"
 
 msgid "User ID"
-msgstr ""
+msgstr "Käyttäjän ID"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Group"
 msgstr "Ryhmä"
 
 msgid "Group ID"
-msgstr ""
+msgstr "Ryhmän ID"
 
 #, c-format
 msgid "%0.1f %s available to Linux"
-msgstr ""
+msgstr "%0.1f %s saatavilla Linuxille"
 
 msgid "GiB"
-msgstr ""
+msgstr "GiB"
 
 msgid "KiB"
-msgstr ""
+msgstr "KiB"
 
 msgid "Motherboard"
-msgstr ""
+msgstr "Kiintolevy"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Graphics"
@@ -1273,38 +1296,41 @@ msgid "Audio"
 msgstr "Ääni"
 
 msgid "Gathers high-level computer information"
-msgstr ""
+msgstr "Kerää tietoja tietokoneen yleisimmistä ominaisuuksista"
 
 msgid "<i><b>lsmod</b></i> is required."
-msgstr ""
+msgstr "<i><b>lsmod</b></i> on vaadittava."
 
 msgid ""
 "X.org's <i><b>xrandr</b></i> utility provides additional details when "
 "available."
 msgstr ""
+"X.orgin <i><b>xrandr</b></i>-työkalu tarjoaa lisätietoja, kun ne ovat "
+"saatavilla."
 
 msgid ""
 "Mesa's <i><b>glxinfo</b></i> utility is required for OpenGL information."
-msgstr ""
+msgstr "Mesa'n <i><b>glxinfo</b></i>-työkalu on vaadittava OpenGL-tiedoille."
 
 msgid ""
 "Vulkan's <i><b>vulkaninfo</b></i> utility is required for Vulkan information."
 msgstr ""
+"Vulkanin <i><b>vulkaninfo</b></i>-työkalu on vaadittava Vulkan-tiedoille."
 
 msgid "Audio Adapter"
-msgstr ""
+msgstr "Ääniasennin"
 
 msgid "Variable"
-msgstr ""
+msgstr "Muuttuva"
 
 msgid "Filesystem"
-msgstr ""
+msgstr "Tietosysteemi"
 
 msgid "Mounted As"
-msgstr ""
+msgstr "Asennettu nimellä"
 
 msgid "Read-Write"
-msgstr ""
+msgstr "Lue–kirjoita"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Read-Only"
@@ -1319,22 +1345,22 @@ msgid "Used"
 msgstr "Käytetty"
 
 msgid "Available"
-msgstr ""
+msgstr "Käytettävissä"
 
 msgid "None"
-msgstr ""
+msgstr "Ei viallisia"
 
 msgid "Group Information"
-msgstr ""
+msgstr "Ryhmätiedot"
 
 msgid "Group Name"
-msgstr ""
+msgstr "Ryhmän nimi"
 
 msgid "Members"
-msgstr ""
+msgstr "Jäsenet"
 
 msgid "Locale Information"
-msgstr ""
+msgstr "Alueellinen tieto"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Source"
@@ -1345,379 +1371,404 @@ msgid "Address"
 msgstr "Osoite"
 
 msgid "E-mail"
-msgstr ""
+msgstr "E-posti"
 
 msgid "Territory"
-msgstr ""
+msgstr "Alue"
 
 msgid "Date"
-msgstr ""
+msgstr "Päivämäärä"
 
 msgid "Codeset"
-msgstr ""
+msgstr "Koodisääntö"
 
 msgid "Couldn't obtain load average"
-msgstr ""
+msgstr "Ei saatu load averagea"
 
 msgid "Total physical memory usable by the system"
-msgstr ""
+msgstr "Järjestelmän käytettävä kokonaisfysikaalinen muisti"
 
 msgid "Free memory which is not used for anything"
-msgstr ""
+msgstr "Vapaa muisti, jota ei käytetä mitään"
 
 msgid "Virtual memory, total swap space available"
-msgstr ""
+msgstr "Virtuaalimuisti, saatavilla oleva kokonaisswap-ala"
 
 msgid "Virtual memory, remaining swap space available"
-msgstr ""
+msgstr "Virtuaalimuisti, saatavilla oleva jäljellä oleva swap-ala"
 
 msgid "Memory present within main memory and in the swapfile"
-msgstr ""
+msgstr "Muisti, joka on olemassa päämuistissa ja swap-tiedostossa"
 
 msgid "HighTotal value can vary based on the type of kernel used"
-msgstr ""
+msgstr "HighTotal-arvo voi vaihdella käytetyn kernelin tyypin mukaan"
 
 msgid "Amount of memory that is not directly mapped into kernel space"
-msgstr ""
+msgstr "Muisti, joka ei ole suoraan määritetty kerneliympäristöön"
 
 msgid "LowTotal value can vary based on the type of kernel used"
-msgstr ""
+msgstr "LowTotal-arvo voi vaihdella käytetyn kernelin tyypin mukaan"
 
 msgid "Total and free memory directly mapped into kernel space"
 msgstr ""
+"Yhteensä ja vapaa muisti, joka on suoraan määritetty kerneliympäristöön"
 
 msgid "Available memory for allocation to any process, without swapping"
 msgstr ""
+"Saavutettava muisti kaikille prosessille alokitukseen ilman swap-asettelua"
 
 msgid "Memory in buffer cache, temporary storage for raw disk blocks"
 msgstr ""
+"Muisti buffer-kahvissa, väliaikaisessa tallennuspaikassa raakasataman "
+"palkeille"
 
 msgid "Memory in the page cache (diskcache, shared memory, tmpfs and shmem)"
-msgstr ""
+msgstr "Muisti sivukahvissa (diskcache, jakamaton muisti, tmpfs ja shmem)"
 
 msgid "Memory used more recently and not swapped out or reclaimed"
 msgstr ""
+"Muisti, jota on käytetty viimeään aikaan eikä ole swapattu pois tai takaisin"
+" saatu"
 
 msgid "Memory not been used recently and can be swapped out or reclaimed"
 msgstr ""
+"Muisti, jota ei ole käytetty viimeään aikaan ja joka voidaan swapata pois "
+"tai takaisin saada"
 
 msgid "Anonymous memory used more recently and not swapped out"
 msgstr ""
+"Anonyymi muisti, jota on käytetty viimeään aikaan eikä ole swapattu pois"
 
 msgid "Anonymous memory not been used and can be swapped out"
-msgstr ""
+msgstr "Anonyymi muisti, jota ei ole käytetty ja joka voidaan swapata pois"
 
 msgid "Pagecache memory been used more recently and not reclaimed"
 msgstr ""
+"Sivukahvin muisti, jota on käytetty viimeään aikaan eikä ole takaisin saatu"
 
 msgid "Pagecache memory reclaimable without huge performance impact"
 msgstr ""
+"Sivukahvien muistiaikaistaminen – voittaa ilman suurta "
+"suorituskykyvaikutusta"
 
 msgid "Unevictable pages can't be swapped out for a variety of reasons"
-msgstr ""
+msgstr "Ei-voitettavat sivut eivät voi vaihtaa erilaisten syiden vuoksi"
 
 msgid "Pages locked to memory using the mlock() system call"
-msgstr ""
+msgstr "Sivut lukittuina muistiin mlock()-järjestelmäkutsun avulla"
 
 msgid "Memory consumed by the zswap backend (compressed size)"
-msgstr ""
+msgstr "Muistia kuluttava zswap taustapalvelu (pakattu koko)"
 
 msgid "Amount of anonymous memory stored in zswap (original size)"
-msgstr ""
+msgstr "Zswap:ssa tallennettu anonyminen muisti (alkuperäinen koko)"
 
 msgid "Memory waiting to be written back to disk"
-msgstr ""
+msgstr "Muisti odottaa kirjoitettavan takaisin kiintolevyyn"
 
 msgid "Memory which is actively being written back to disk"
-msgstr ""
+msgstr "Muisti, jota kirjoitetaan aktiivisesti takaisin kiintolevyyn"
 
 msgid "Non-file backed pages mapped into userspace page tables"
 msgstr ""
+"Sivut, jotka eivät perustu tiedostoihin ja jotka on mappattu "
+"käyttäjäympäristön sivutabelleihin"
 
 msgid "Files which have been mmapped, such as libraries"
-msgstr ""
+msgstr "Tiedostot, joille on tehty mmap-kirjoitus, kuten kirjastot"
 
 msgid "Total memory used by shared memory (shmem) and tmpfs"
-msgstr ""
+msgstr "Yhteismuistista (shmem) ja tmpfs:sta käytetty yhteensä muisti"
 
 msgid "Kernel allocations reclaimable under memory pressure"
-msgstr ""
+msgstr "Kernelin allokoinnit – voitettavissa muistipaineessa"
 
 msgid "In-kernel data structures cache"
-msgstr ""
+msgstr "Kerneliin kuuluvat datalähteet kahvissa"
 
 msgid "Part of Slab, that might be reclaimed, such as caches"
-msgstr ""
+msgstr "Slabin osa, joka voitaisiin palauttaa, kuten cachet"
 
 msgid "Part of Slab, that cannot be reclaimed on memory pressure"
-msgstr ""
+msgstr "Slabin osa, jota ei voida palauttaa muistipaineessa"
 
 msgid "Memory consumed by the kernel stacks of all tasks"
-msgstr ""
+msgstr "Muisti, jota käytetään kaikkien tehtävien kernelin stackeissa"
 
 msgid "Memory consumed by userspace page tables"
-msgstr ""
+msgstr "Muisti, jota käytetään käyttäjäympäristön sivutabelleissa"
 
 msgid "Memory consumed by secondary page tables"
-msgstr ""
+msgstr "Muisti, jota käytetään toissijaisten sivutabelleissa"
 
 msgid "Previous counted pages which had been written to the server"
-msgstr ""
+msgstr "Aiemmin laskettuja sivuja, jotka oli kirjoitettu palvelimelle"
 
 msgid "Memory used for block device bounce buffers"
-msgstr ""
+msgstr "Muisti, jota käytetään blokkilaitteiden bounce-buffereissa"
 
 msgid "Memory used by FUSE for temporary writeback buffers"
-msgstr ""
+msgstr "Muisti, jota FUSE käyttää väliaikaisiin writeback-buffereihin"
 
 msgid "Total memory currently available to be allocated on the system"
 msgstr ""
+"Yhteensä muistia, joka on nykyisin saatavilla ja voidaan allokoida "
+"järjestelmässä"
 
 msgid "The amount of memory presently allocated on the system"
-msgstr ""
+msgstr "Määrä muistia, joka on nykyisin allokoitu järjestelmässä"
 
 msgid "Total size of vmalloc virtual address space"
-msgstr ""
+msgstr "vmallocin virtuaalialueen kokonaismuoto"
 
 msgid "Amount of vmalloc area which is used"
-msgstr ""
+msgstr "määrä vmalloc-alasta, jota käytetään"
 
 msgid "Largest contiguous block of vmalloc area which is free"
-msgstr ""
+msgstr "Suurin yhtenäinen vmalloc-aluealue, joka on vapaa"
 
 msgid "Memory allocated to the percpu allocator"
-msgstr ""
+msgstr "Muisti, joka on allokoitu percpu-allokointijärjestelmälle"
 
 msgid "Amount of memory the kernel identifies as corrupted"
-msgstr ""
+msgstr "Määrä muistia, jota kernel tunnistaa vioittuneeksi"
 
 msgid "Non-file backed huge pages mapped into userspace page tables"
 msgstr ""
+"Suuret sivut, jotka eivät perustu tiedostoihin ja jotka on mappaitu "
+"käyttäjäympäristön sivutabelleihin"
 
 msgid "Memory used by shmem and tmpfs allocated with huge pages"
 msgstr ""
+"Muisti, jota shmem ja tmpfs käyttävät ja jotka on allokoitu suurten sivujen "
+"avulla"
 
 msgid "Shared memory mapped into userspace with huge pages"
 msgstr ""
+"Yhteismuisti, joka on mappaitu käyttäjäympäristöön suurten sivujen avulla"
 
 msgid "Memory used for fs data (page cache) allocated with huge pages"
 msgstr ""
+"Muisti, jota käytetään fs-tiedoille (sivukahvi) ja joka on allokoitu suurten"
+" sivujen avulla"
 
 msgid "Page cache mapped into userspace with huge pages"
 msgstr ""
+"Sivukahvi, joka on mappaitu käyttäjäympäristöön suurten sivujen avulla"
 
 msgid "Memory reserved for the Contiguous Memory Allocator (CMA)"
 msgstr ""
+"Muisti, joka on varattu yhtenäisen muistin allokointijärjestelmälle (CMA)"
 
 msgid "Free remaining memory in the CMA reserves"
-msgstr ""
+msgstr "Vapaa jäänyt muisti CMA:n varastoissa"
 
 msgid "Amount of unaccepted memory usable by the kernel"
-msgstr ""
+msgstr "Määrä vastaanotamaton muistia, jota kernel voi käyttää"
 
 msgid "Size of the pool of huge pages"
-msgstr ""
+msgstr "Suurten sivujen puskurin koko"
 
 msgid "Number of huge pages available"
-msgstr ""
+msgstr "Saatavien valtavien sivujen määrä"
 
 msgid "Number of huge pages reserved"
-msgstr ""
+msgstr "Varattujen valtavien sivujen määrä"
 
 msgid "Number of huge pages surplus"
-msgstr ""
+msgstr "Ylimääräisten valtavien sivujen määrä"
 
 msgid "Huge page size, used in conjunction with hugepages parameter"
-msgstr ""
+msgstr "Valtava sivun koko, käytetty yhdessä hugepages-parametrin kanssa"
 
 msgid "Total amount of memory consumed by huge pages of all sizes"
-msgstr ""
+msgstr "Kaikkien kokojen valtavien sivujen muodostama muistin kokonaismäärä"
 
 msgid "Breakdown of page table sizes of 4k size"
-msgstr ""
+msgstr "4k-kokoisien sivitablomuotojen jakautuminen"
 
 msgid "Breakdown of page table sizes of 2M size"
-msgstr ""
+msgstr "2M-kokoisien sivitablomuotojen jakautuminen"
 
 msgid "Breakdown of page table sizes of 1G size"
-msgstr ""
+msgstr "1G-kokoisien sivitablomuotojen jakautuminen"
 
 msgid "Update kernel module icon table"
-msgstr ""
+msgstr "Kernel-moodulin ikonitablon päivitys"
 
 msgid "[Parameters]\n"
 msgstr ""
 
 msgid "(Not available)"
-msgstr ""
+msgstr "(Ei saatavilla)"
 
 msgid "Module Information"
-msgstr ""
+msgstr "Moduulin tietoja"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Path"
 msgstr "Polku"
 
 msgid "Used Memory"
-msgstr ""
+msgstr "Käytetty muisti"
 
 msgid "Version Magic"
-msgstr ""
+msgstr "Versiomagia"
 
 msgid "In Linus' Tree"
-msgstr ""
+msgstr "Linusin puussa"
 
 msgid "Retpoline Enabled"
-msgstr ""
+msgstr "Retpoline aktivoitu"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Copyright"
 msgstr "Tekijänoikeudet"
 
 msgid "Author"
-msgstr ""
+msgstr "Tekijä"
 
 # Matched against installed GNOME translation catalogs.
 msgid "License"
 msgstr "Lisenssi"
 
 msgid "Dependencies"
-msgstr ""
+msgstr "Riippuvuudet"
 
 msgid "GNU C Library"
-msgstr ""
+msgstr "GNU C-kirjasto"
 
 msgid "musl C Library"
-msgstr ""
+msgstr "musl C-kirjasto"
 
 msgid "uClibc or uClibc-ng"
-msgstr ""
+msgstr "uClibc tai uClibc-ng"
 
 msgid "diet libc"
-msgstr ""
+msgstr "diet libc"
 
 msgid "GNOME Shell "
 msgstr ""
 
 msgid "Version: "
-msgstr ""
+msgstr "Versio: "
 
 msgid "MATE Desktop Environment "
-msgstr ""
+msgstr "MATE työpöytympäristö "
 
 #, c-format
 msgid "Unknown (Window Manager: %s)"
-msgstr ""
+msgstr "Tuntematon (ikkunankäyttäjäohjain: %s)"
 
 #, c-format
 msgid "%s on %s"
 msgstr ""
 
 msgid "Terminal"
-msgstr ""
+msgstr "Pääte"
 
 msgid "User access allowed"
-msgstr ""
+msgstr "Käyttäjän pääsy sallittu"
 
 msgid "User access forbidden"
-msgstr ""
+msgstr "Käyttäjän pääsy kielletty"
 
 msgid "Access allowed (running as superuser)"
-msgstr ""
+msgstr "Pääsy sallittu (käytössä superkäyttäjänä)"
 
 msgid "Access forbidden? (running as superuser)"
-msgstr ""
+msgstr "Pääsy kielletty? (käytössä superkäyttäjänä)"
 
 msgid "Partially enabled (mmap base+stack+VDSO base)"
-msgstr ""
+msgstr "Osittain käytettävissä (mmap-pohja+stack+VDSO-pohja)"
 
 msgid "Fully enabled (mmap base+stack+VDSO base+heap)"
-msgstr ""
+msgstr "Täysin käytettävissä (mmap-pohja+stack+VDSO-pohja+heap)"
 
 msgid "(None or not available)"
-msgstr ""
+msgstr "(Ei mitään tai ei saatavilla)"
 
 #, c-format
 msgid "%d bits (low)"
-msgstr ""
+msgstr "%d bittiä (alhaiset)"
 
 #, c-format
 msgid "%d bits (medium)"
-msgstr ""
+msgstr "%d bittiä (keskikokoinen)"
 
 #, c-format
 msgid "%d bits (healthy)"
-msgstr ""
+msgstr "%d bittiä (terve)"
 
 msgid "Not installed"
-msgstr ""
+msgstr "Ei asennettu"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Enabled"
 msgstr "Käytössä"
 
 msgid "Not built with Landlock support"
-msgstr ""
+msgstr "Ei rakennettu Landlock-tukiin perustuen"
 
 #, c-format
 msgid "Version %d"
-msgstr ""
+msgstr "Versio %d"
 
 msgid "User Information"
-msgstr ""
+msgstr "Käyttäjätiedot"
 
 msgid "Default Shell"
-msgstr ""
+msgstr "Tavallinen shell"
 
 msgid "Graphics Processors"
-msgstr ""
+msgstr "Graafiset prosessorit"
 
 msgid "Monitors"
-msgstr ""
+msgstr "Näytöt"
 
 msgid "PCI Devices"
-msgstr ""
+msgstr "PCI-laitteet"
 
 msgid "USB Devices"
-msgstr ""
+msgstr "USB-laitteet"
 
 msgid "Firmware"
-msgstr ""
+msgstr "Laiteohjelmisto"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Battery"
 msgstr "Akku"
 
 msgid "Sensors"
-msgstr ""
+msgstr "Anturit"
 
 msgid "System DMI"
-msgstr ""
+msgstr "Järjestelmän DMI"
 
 msgid "Memory Devices"
-msgstr ""
+msgstr "Muistilaitteet"
 
 msgid "Device Tree"
-msgstr ""
+msgstr "Laitepuu"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Resources"
 msgstr "Resurssit"
 
 msgid "Released"
-msgstr ""
+msgstr "Julkaistu"
 
 msgid "Release Date"
-msgstr ""
+msgstr "Julkaisupäivä"
 
 msgid "Distro and CPU Supported Profiles"
-msgstr ""
+msgstr "Distro- ja CPU-tukiin tarkoitetut profiilit"
 
 msgid "WSL2"
-msgstr ""
+msgstr "WSL2"
 
 msgid "Sensor"
-msgstr ""
+msgstr "Anturi"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Serial Number"
@@ -1732,301 +1783,317 @@ msgid "Devices"
 msgstr "Laitteet"
 
 msgid "Update CPU database"
-msgstr ""
+msgstr "Päivitä CPU-tietokanta"
 
 msgid "Update PCI ID listing"
-msgstr ""
+msgstr "Päivitä PCI ID-luettelo"
 
 msgid "Update USB ID listing"
-msgstr ""
+msgstr "Päivitä USB ID-luettelo"
 
 msgid "Update EDID vendor codes"
-msgstr ""
+msgstr "Päivitä EDID-myyntipäättämäkoodit"
 
 msgid "Update IEEE OUI vendor codes"
-msgstr ""
+msgstr "Päivitä IEEE OUI-valmistajakoodit"
 
 msgid "Update SD card manufacturer information"
-msgstr ""
+msgstr "Päivitä SD-kortin valmistajan tiedot"
 
 msgid "Update CPU flags database"
-msgstr ""
+msgstr "Päivitä CPU-merkkien tietokanta"
 
 msgid "Gathers information about hardware devices"
-msgstr ""
+msgstr "Kerää tietoja laitejärjestelmistä"
 
 msgid "A copy of <i><b>pci.ids</b></i> is not available on the system."
-msgstr ""
+msgstr "Järjestelmässä ei ole <i><b>pci.ids</b></i>-kopiota saatavilla."
 
 msgid "A full <i><b>pci.ids</b></i> is not available on the system."
 msgstr ""
+"Järjestelmässä ei ole täydellistä <i><b>pci.ids</b></i>-aineistoa "
+"saatavilla."
 
 msgid ""
 "Ensure hardinfo2 service is enabled+started: sudo systemctl enable hardinfo2 "
 "--now (systemd distro)"
 msgstr ""
+"Varmista, että hardinfo2-palvelu on käytössä ja käynnissä: sudo systemctl "
+"enable hardinfo2 --now (systemd-distro)"
 
 msgid ""
 "Add yourself to hardinfo2 group:\n"
 "sudo usermod -a -G hardinfo2 $USER\n"
 "Logout/Reboot for groups to be updated..."
 msgstr ""
+"Liity ryhmään hardinfo2: \n"
+"sudo usermod -a -G hardinfo2 $USER\n"
+"Poistu/Käynnistä uudelleen, jotta ryhmät päivittyvät..."
 
 msgid ""
 "Any NVMe storage devices present are not listed.\n"
 "<b><i>udisks2</i></b> is required for NVMe devices."
 msgstr ""
+"Olemassa olevat NVMe-tallennuslaitteet eivät ole lueteltu.\n"
+"<b><i>udisks2</i></b> on vaadittava NVMe-laitteille."
 
 msgid "Platform String"
-msgstr ""
+msgstr "Platfom-teksti"
 
 msgid "Frequency"
-msgstr ""
+msgstr "Frekvensi"
 
 msgid "BogoMips"
-msgstr ""
+msgstr "BogoMips"
 
 msgid "Byte Order"
-msgstr ""
+msgstr "Byte-järjestys"
 
 msgctxt "arm-flag"
 msgid "SWP instruction (atomic read-modify-write)"
-msgstr ""
+msgstr "SWP-käsky (atomaarinen lue-muokkaa-kirjoitus)"
 
 msgctxt "arm-flag"
 msgid "Half-word loads and stores"
-msgstr ""
+msgstr "Puolavalkokohteet ja -varastot"
 
 msgctxt "arm-flag"
 msgid "Thumb (16-bit instruction set)"
-msgstr ""
+msgstr "Thumb (16-bittinen käskyasetus)"
 
 msgctxt "arm-flag"
 msgid "26-Bit Model (Processor status register folded into program counter)"
 msgstr ""
+"26-bittimalli (prosessorin tilaregisteri, sulautettu ohjelmakontrolliin)"
 
 msgctxt "arm-flag"
 msgid "32x32->64-bit multiplication"
-msgstr ""
+msgstr "32x32->64-bittinen kertominen"
 
 msgctxt "arm-flag"
 msgid "Floating point accelerator"
-msgstr ""
+msgstr "Laskennallinen nopeusvahvistin"
 
 msgctxt "arm-flag"
 msgid "VFP (early SIMD vector floating point instructions)"
-msgstr ""
+msgstr "VFP (varhaiset SIMD-vektorilaskennalliset laskentakäskyt)"
 
 msgctxt "arm-flag"
 msgid "DSP extensions (the 'e' variant of the ARM9 CPUs, and all others above)"
 msgstr ""
+"DSP-laajennukset (ARM9-prosessoreiden 'e'-variantti sekä kaikki muut edellä "
+"mainituista)"
 
 msgctxt "arm-flag"
 msgid "Jazelle (Java bytecode accelerator)"
-msgstr ""
+msgstr "Jazelle (Java bytecode-nopeusvahvistin)"
 
 msgctxt "arm-flag"
 msgid "SIMD instructions similar to Intel MMX"
-msgstr ""
+msgstr "SIMD-ohjeet, jotka ovat samankaltaisia kuin Intel MMX"
 
 msgctxt "arm-flag"
 msgid "MaverickCrunch coprocessor (if kernel support enabled)"
-msgstr ""
+msgstr "MaverickCrunch-koprosessor (jos kernel-tuki on käytössä)"
 
 msgctxt "arm-flag"
 msgid "ThumbEE"
-msgstr ""
+msgstr "ThumbEE"
 
 msgctxt "arm-flag"
 msgid "Advanced SIMD/NEON on AArch32"
-msgstr ""
+msgstr "Edistynyt SIMD/NEON AArch32:lle"
 
 msgctxt "arm-flag"
 msgid "Kernel event stream using generic architected timer"
 msgstr ""
+"Kernelin tapahtumavirta, joka käyttää yleistä arkkitehtuurin mukaista "
+"aikajärjestelmää"
 
 msgctxt "arm-flag"
 msgid "VFP version 3"
-msgstr ""
+msgstr "VFP-versio 3"
 
 msgctxt "arm-flag"
 msgid "VFP version 3 with 16 D-registers"
-msgstr ""
+msgstr "VFP-versio 3 16 D-registerilla"
 
 msgctxt "arm-flag"
 msgid "VFP version 4 with fast context switching"
-msgstr ""
+msgstr "VFP-versio 4 nopean kontekstin vaihtamisen kanssa"
 
 msgctxt "arm-flag"
 msgid "VFP with 32 D-registers"
-msgstr ""
+msgstr "VFP 32 D-registerilla"
 
 msgctxt "arm-flag"
 msgid "TLS register"
-msgstr ""
+msgstr "TLS-registeri"
 
 msgctxt "arm-flag"
 msgid "SDIV and UDIV hardware division in ARM mode"
-msgstr ""
+msgstr "SDIV- ja UDIV-rakenneyksinkertaistus ARM-mallissa"
 
 msgctxt "arm-flag"
 msgid "SDIV and UDIV hardware division in Thumb mode"
-msgstr ""
+msgstr "SDIV- ja UDIV-rakenneyksinkertaistus Thumb-mallissa"
 
 msgctxt "arm-flag"
 msgid "40-bit Large Physical Address Extension"
-msgstr ""
+msgstr "40-bittinen suuri fyysinen osoitteen laajennus"
 
 msgctxt "arm-flag"
 msgid "64x64->128-bit F2m multiplication (arch>=8)"
-msgstr ""
+msgstr "64x64->128-bittinen F2m -kertomiskäyttö (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Crypto:AES (arch>=8)"
-msgstr ""
+msgstr "Salaus:AES (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Crypto:SHA1 (arch>=8)"
-msgstr ""
+msgstr "Salaus:SHA1 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Crypto:SHA2 (arch>=8)"
-msgstr ""
+msgstr "Salaus:SHA2 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "CRC32 checksum instructions (arch>=8)"
-msgstr ""
+msgstr "CRC32-kontrollsumman ohjeet (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Floating-point on AArch64 (arch>=8)"
-msgstr ""
+msgstr "Hetiavainto AArch64:ssa (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Advanced SIMD/NEON on AArch64 (arch>=8)"
-msgstr ""
+msgstr "Edistynyt SIMD/NEON AArch64:ssa (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Atomic instructions on AArch64 (arch>=8)"
-msgstr ""
+msgstr "Atomiset käyttöohjeet AArch64:ssa (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Half precision floating point on AArch64 (arch>=8)"
-msgstr ""
+msgstr "Puolitasoinen hetiavainto AArch64:ssa (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Advanced SIMD with BFloat16 on AArch64 (arch>=8)"
-msgstr ""
+msgstr "Edistynyt SIMD BFloat16:n kanssa AArch64:ssa (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "CPU features can be read on AArch64 (arch>=8)"
-msgstr ""
+msgstr "CPU-oheislaitteita voi lukea AArch64:ssa (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Advanced SIMD rounding Double MulAcc on AArch64 (arch>=8)"
 msgstr ""
+"Edistynyt SIMD -laskenta Double MulAcc -kohdassa AArch64:ssa (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "JacaScript conversion on AArch64 (arch>=8)"
-msgstr ""
+msgstr "JacaScript-konversio AArch64:ssa (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Complex number SIMD on AArch64 (arch>=8)"
-msgstr ""
+msgstr "Monimutkainen luku SIMD AArch64:ssa (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Weak release consistency on AArch64 (arch>=8)"
-msgstr ""
+msgstr "Heikko julkaisukonsistenssi AArch64:ssa (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Data cache clean to Point of Persistence on AArch64 (arch>=8)"
 msgstr ""
+"Tietoarkkien puhdistus kohtaan Point of Persistence AArch64:ssa (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "SHA-3 instructions on AArch64 (arch>=8)"
-msgstr ""
+msgstr "SHA-3-käskyt AArch64:ssa (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "SM3 instructions on AArch64 (arch>=8)"
-msgstr ""
+msgstr "SM3-käskyt AArch64:ssa (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "SM4 instructions on AArch64 (arch>=8)"
-msgstr ""
+msgstr "SM4-käskyt AArch64:ssa (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "SIMD Dot Product on AArch64 (arch>=8)"
-msgstr ""
+msgstr "SIMD-pisteenlisäys AArch64:ssa (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "SHA512 instructions on AArch64 (arch>=8)"
-msgstr ""
+msgstr "SHA512-käskyt AArch64:ssa (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Scalable Vector Extension on AArch64 (arch>=8)"
-msgstr ""
+msgstr "Scalable Vector Extension AArch64:ssa (arch>=8)"
 
 msgid "Cache information not available=\n"
-msgstr ""
+msgstr "Tietokantatiedot eivät ole saatavilla =\n"
 
 #, c-format
 msgid "Level %d (%s)=%d-way set-associative, %d sets, %dKB size\n"
-msgstr ""
+msgstr "Taso %d (%s)=%d-tapaset-assosiatiivinen, %dasetukset, %dKB-koko\n"
 
 msgid "Caches"
-msgstr ""
+msgstr "Tietokantatiedot"
 
 #, c-format
 msgid "Level %d (%s)#%d=%dx %dKB (%dKB), %d-way set-associative, %d sets\n"
-msgstr ""
+msgstr "Taso %d (%s)#%d=%dx %dKB (%dKB), %d-tapa set-associative, %d set\n"
 
 msgid "ARM Processor"
-msgstr ""
+msgstr "ARM-prosessori"
 
 msgid "Empty List"
-msgstr ""
+msgstr "Tyhjä luettelo"
 
 msgid "Clocks"
-msgstr ""
+msgstr "Aikajärjestelmät"
 
 #, c-format
 msgid "%.2f-%.2f %s=%dx\n"
-msgstr ""
+msgstr "%.2f-%.2f %s=%dx\n"
 
 msgid "Linux Name"
-msgstr ""
+msgstr "Linux-nimi"
 
 msgid "Decoded Name"
-msgstr ""
+msgstr "Dekoodattu nimi"
 
 msgid "Mode"
-msgstr ""
+msgstr "Režiimi"
 
 msgid "ARM"
-msgstr ""
+msgstr "ARM"
 
 msgid "Implementer"
-msgstr ""
+msgstr "Implementoija"
 
 msgid "Part"
-msgstr ""
+msgstr "Osa"
 
 msgid "Architecture"
-msgstr ""
+msgstr "Arkkitehtuuri"
 
 msgid "Variant"
-msgstr ""
+msgstr "Muunnelma"
 
 msgid "Capabilities"
-msgstr ""
+msgstr "Mahdollisuudet"
 
 msgid "SOC/Package"
-msgstr ""
+msgstr "SOC/Pakkaus"
 
 msgid "Logical CPU Config"
-msgstr ""
+msgstr "Logistinen CPU-konfiguraatio"
 
 msgid "Socket:Core"
-msgstr ""
+msgstr "Soketti:Core"
 
 #, c-format
 msgid ""
@@ -2057,6 +2124,10 @@ msgid ""
 "Online=%s\n"
 "AC Power Type=%s\n"
 msgstr ""
+"\n"
+"[AC-virtalähde: %s]\n"
+"Verkossa=%s\n"
+"AC-virtajohdon tyyppi=%s\n"
 
 #, c-format
 msgid ""
@@ -2103,216 +2174,229 @@ msgid ""
 "[No batteries]\n"
 "No batteries found on this system=\n"
 msgstr ""
+"[Ei akkuja]\n"
+"Tämän järjestelmässä ei löytynyt akkuja=\n"
 
 msgid "Compatible"
-msgstr ""
+msgstr "Yhteensopiva"
 
 msgid "Memory Map"
-msgstr ""
+msgstr "Muistamappi"
 
 msgid "IRQ Map"
-msgstr ""
+msgstr "IRQ-mappa"
 
 msgid "Alias Map"
-msgstr ""
+msgstr "Aliasmappa"
 
 msgid "Symbol Map"
-msgstr ""
+msgstr "Symbolimappa"
 
 msgid "Product"
-msgstr ""
+msgstr "Tuote"
 
 msgid "Family"
-msgstr ""
+msgstr "Perhe"
 
 msgid "SKU"
-msgstr ""
+msgstr "SKU"
 
 msgid "BIOS"
-msgstr ""
+msgstr "BIOS"
 
 msgid "Asset Tag"
-msgstr ""
+msgstr "Omaisuusmerkki"
 
 msgid "DMI Unavailable"
-msgstr ""
+msgstr "DMI ei saatavilla"
 
 msgid "DMI is not available. Perhaps this platform does not provide DMI."
-msgstr ""
+msgstr "DMI ei ole saatavilla. Ehkä tämä alusta ei tarjoa DMI:ta."
 
 msgid "Memory Device List"
-msgstr ""
+msgstr "Muistilaitteiden luettelo"
 
 msgid "Memory Array"
-msgstr ""
+msgstr "Muistialue"
 
 msgid "DMI Handle"
-msgstr ""
+msgstr "DMI-käsikirja"
 
 msgid "Locator"
-msgstr ""
+msgstr "Lokatori"
 
 msgid "Use"
-msgstr ""
+msgstr "Käyttö"
 
 msgid "Error Correction Type"
-msgstr ""
+msgstr "Virheen korjaustyyppi"
 
 msgid "Size (Present / Max)"
-msgstr ""
+msgstr "Koko (nykyinen / maksimi)"
 
 msgid "Devices (Populated / Sockets)"
-msgstr ""
+msgstr "Laitteet (täytetty / sokeet)"
 
 msgid "Types Present"
-msgstr ""
+msgstr "Tyypit – nykyiset"
 
 msgid "ROM Size"
-msgstr ""
+msgstr "ROM-koko"
 
 msgid "Memory Socket"
-msgstr ""
+msgstr "Muistisokeetti"
 
 msgid "DMI Handles (Array, Socket)"
-msgstr ""
+msgstr "DMI-käsikirjat (array, sokeet)"
 
 msgid "Bank Locator"
-msgstr ""
+msgstr "Bank-lokatori"
 
 msgid "Form Factor"
-msgstr ""
+msgstr "Muotoilu"
 
 msgid "Part Number"
-msgstr ""
+msgstr "Osan numero"
 
 msgid "Rated Speed"
-msgstr ""
+msgstr "Luokiteltu nopeus"
 
 msgid "Configured Speed"
-msgstr ""
+msgstr "Käytettävä nopeus"
 
 msgid "Data Width/Total Width"
-msgstr ""
+msgstr "Tietomitta/kaikkiin tietomitat"
 
 msgid "Rank"
-msgstr ""
+msgstr "Ranga"
 
 msgid "Minimum Voltage"
-msgstr ""
+msgstr "Minimivirtauspaine"
 
 msgid "Maximum Voltage"
-msgstr ""
+msgstr "Maksimivirtauspaine"
 
 msgid "Configured Voltage"
-msgstr ""
+msgstr "Käytettävä virta"
 
 msgid "(Empty)"
-msgstr ""
+msgstr "(Tyhjä)"
 
 msgid "Serial Presence Detect (SPD) Summary"
-msgstr ""
+msgstr "Serial Presence Detect (SPD) -summaus"
 
 msgid "(Not available - See hint box below)"
-msgstr ""
+msgstr "(Ei saatavilla – katso alla oleva hintipalkki)"
 
 msgid "No DMI available"
-msgstr ""
+msgstr "DMI ei ole saatavilla"
 
 msgid "<b><i>dmidecode</i></b> package installed"
-msgstr ""
+msgstr "<b><i>dmidecode</i></b> paketti asennettu"
 
 msgid ""
 "Add yourself to hardinfo2 group: sudo usermod -a -G hardinfo2 $USER\n"
 "Logout/Reboot for groups to be updated..."
 msgstr ""
+"Liity ryhmään hardinfo2: sudo usermod -a -G hardinfo2 $USER\n"
+"Poistuminen/päivittäminen uudelleen ryhmille..."
 
 msgid "Memory Information requires more Setup:"
-msgstr ""
+msgstr "Muistitiedot vaativat lisää asetuksia:"
 
 msgid ""
 "\"More often than not, information contained in the DMI tables is inaccurate,\n"
 "incomplete or simply wrong.\" -<i><b>dmidecode</b></i> manual page"
 msgstr ""
+"Useimmiten DMI-tablille sisältyvä tieto on epätarkka, \n"
+"epäkattava tai yksinkertaisesti väärin. -<i><b>dmidecode</b></i> käyttöohjeen sivu"
 
 msgctxt "cache-type"
 msgid "Data"
-msgstr ""
+msgstr "Tiedot"
 
 msgctxt "cache-type"
 msgid "Instruction"
-msgstr ""
+msgstr "Ohje"
 
 msgctxt "cache-type"
 msgid "Unified"
-msgstr ""
+msgstr "Yhdistetty"
 
 msgid "Device cannot be removed easily"
-msgstr ""
+msgstr "Laite ei voi poistaa helposti"
 
 msgid "Device is updatable in this or any other mode"
-msgstr ""
+msgstr "Laite päivitettävissä tässä tai missä tahansa muussa asetuksessa"
 
 msgid "Update can only be done from offline mode"
-msgstr ""
+msgstr "Päivitys voidaan tehdä vain offline-asennossa"
 
 msgid "Requires AC power"
-msgstr ""
+msgstr "Vaatii AC-virtalähteen"
 
 msgid "Is locked and can be unlocked"
-msgstr ""
+msgstr "On lukittu ja voi avautua"
 
 msgid "Is found in current metadata"
-msgstr ""
+msgstr "Löytyy nykyisistä metatiedoista"
 
 msgid "Requires a bootloader mode to be manually enabled by the user"
 msgstr ""
+"Vaatii, että käyttäjä käyttää manuaalisesti bootloader-asetuksen "
+"aktivoitavaksi"
 
 msgid "Has been registered with other plugins"
-msgstr ""
+msgstr "On rekisteröityynnyin muiden pluginten kanssa"
 
 msgid "Requires a reboot to apply firmware or to reload hardware"
 msgstr ""
+"Vaatii uudelleenkäynnistyksen firmwaren asentamiseksi tai laitteiston "
+"uudelleenladattamiseksi"
 
 msgid "Requires system shutdown to apply firmware"
-msgstr ""
+msgstr "Firmwaren soveltamiseksi tarvitaan järjestelmän sammutus"
 
 msgid "Has been reported to a metadata server"
-msgstr ""
+msgstr "Se on raportoitu metatietoja välittävään palvelimeen"
 
 msgid "User has been notified"
-msgstr ""
+msgstr "Käyttäjälle on ilmoitettu"
 
 msgid "Always use the runtime version rather than the bootloader"
-msgstr ""
+msgstr "Käytä aina käyttöajan versiota bootloaderin sijaan"
 
 msgid "Install composite firmware on the parent before the child"
-msgstr ""
+msgstr "Asenna komposiittifirmware vanhemmalle ennen lapsen"
 
 msgid "Is currently in bootloader mode"
-msgstr ""
+msgstr "Se on nykyisin bootloader-tilassa"
 
 msgid "The hardware is waiting to be replugged"
-msgstr ""
+msgstr "Käyttöliittimet odottavat palautettavan liittämistä"
 
 msgid "Ignore validation safety checks when flashing this device"
 msgstr ""
+"Vältä validoinnin turvakontrollien huomioimisen, kun flashata tätä laitetta"
 
 msgid "Requires the update to be retried with a new plugin"
-msgstr ""
+msgstr "Uudistuksen on toistettava uudella pluginilla"
 
 msgid "Do not add instance IDs from the device baseclass"
-msgstr ""
+msgstr "Älä lisää esineiden ID:it laitteen perusluokasta"
 
 msgid "Device update needs to be separately activated"
-msgstr ""
+msgstr "Laitteen uudistus on aktivoitava erikseen"
 
 msgid ""
 "Ensure the version is a valid semantic version, e.g. numbers separated with "
 "dots"
 msgstr ""
+"Varmista, että versio on voimassa oleva semanttinen versio, esim. numeroita,"
+" joista erotetaan pistetarroilla"
 
 msgid "Extra metadata can be exposed about this device"
-msgstr ""
+msgstr "Tämän laitteen kohdalla voidaan paljastaa lisämetatietoja"
 
 msgid "DeviceId"
 msgstr ""
@@ -2345,7 +2429,7 @@ msgid "Created"
 msgstr "Luotu"
 
 msgid "Checksum"
-msgstr ""
+msgstr "Tarkistussumma"
 
 msgid "Protocol"
 msgstr ""
@@ -2354,7 +2438,7 @@ msgid "Firmware List"
 msgstr ""
 
 msgid "Requires the <i><b>fwupd</b></i> daemon."
-msgstr ""
+msgstr "Vaatii <i><b>fwupd</b></i> daemonin."
 
 msgid "SVendor"
 msgstr ""
@@ -2363,210 +2447,210 @@ msgid "SDevice"
 msgstr ""
 
 msgid "PCI Express"
-msgstr ""
+msgstr "PCI Express"
 
 msgid "Maximum Link Width"
-msgstr ""
+msgstr "Maksimi linkin leveys"
 
 msgid "Maximum Link Speed"
-msgstr ""
+msgstr "Maksimisidonti- nopeus"
 
 msgid "GT/s"
-msgstr ""
+msgstr "GT/s"
 
 msgid "NVIDIA"
-msgstr ""
+msgstr "NVIDIA"
 
 msgid "BIOS Version"
-msgstr ""
+msgstr "BIOS versio"
 
 msgid "UUID"
-msgstr ""
+msgstr "UUID"
 
 msgid "VRAM"
-msgstr ""
+msgstr "VRAM"
 
 msgid "Device Information"
-msgstr ""
+msgstr "Laiteinformaatio"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Location"
 msgstr "Sijainti"
 
 msgid "DRM Device"
-msgstr ""
+msgstr "DRM-laitteisto"
 
 msgid "Class"
-msgstr ""
+msgstr "Luokka"
 
 msgid "In Use"
-msgstr ""
+msgstr "Käytössä"
 
 msgid "Unknown integrated GPU"
-msgstr ""
+msgstr "Tuntematon integroitu GPU"
 
 msgid "clock-frequency property"
-msgstr ""
+msgstr "kellotaajuuden ominaisuus"
 
 msgid "Operating Points (OPPv1)"
-msgstr ""
+msgstr "Toimintapisteet (OPPv1)"
 
 msgid "Operating Points (OPPv2)"
-msgstr ""
+msgstr "Toimintapisteet (OPPv2)"
 
 msgid "Device Tree Node"
-msgstr ""
+msgstr "Laitepuun solmu"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Status"
 msgstr "Tila"
 
 msgid "GPUs"
-msgstr ""
+msgstr "GPU:t"
 
 msgid "No GPU devices found"
-msgstr ""
+msgstr "Ei GPU-laitteita löytynyt"
 
 msgid "IA64 Processor"
-msgstr ""
+msgstr "IA64 prosessori"
 
 msgid "Architecture Revision"
-msgstr ""
+msgstr "Arkkitehtuurin uusintapäivitys"
 
 msgid "CPU regs"
-msgstr ""
+msgstr "CPU-regit"
 
 msgid "Features"
-msgstr ""
+msgstr "Ominaisuudet"
 
 msgid "Bus"
-msgstr ""
+msgstr "Liitäntäbus"
 
 msgid "Connected to"
-msgstr ""
+msgstr "Yhteydessä"
 
 msgid "InfraRed port"
-msgstr ""
+msgstr "Infrapunoportti"
 
 msgid "System Type"
-msgstr ""
+msgstr "Järjestelmän tyyppi"
 
 msgid "BogoMIPS"
-msgstr ""
+msgstr "BogoMIPS"
 
 msgid "MMU"
-msgstr ""
+msgstr "MMU"
 
 msgid "FPU"
-msgstr ""
+msgstr "FPU"
 
 msgid "Calibration"
-msgstr ""
+msgstr "Kalibrointi"
 
 msgid "(Unspecified)"
-msgstr ""
+msgstr "(Ei määritetty)"
 
 #, c-format
 msgid "Week %d of %d"
-msgstr ""
+msgstr "Viikko %d viikosta %d"
 
 msgid "Ok"
 msgstr ""
 
 msgid "Fail"
-msgstr ""
+msgstr "Virhe"
 
 msgid "(Empty List)"
-msgstr ""
+msgstr "(Tyhjä luettelo)"
 
 msgid "Signal Type"
-msgstr ""
+msgstr "Signaalin tyyppi"
 
 msgid "Digital"
-msgstr ""
+msgstr "Digitaalinen"
 
 msgid "Analog"
-msgstr ""
+msgstr "Analoginen"
 
 msgid "Interface"
-msgstr ""
+msgstr "Liitäntä"
 
 msgid "Bits per Color Channel"
-msgstr ""
+msgstr "Bittiä värikanavan kohdalla"
 
 msgid "Speaker Allocation"
-msgstr ""
+msgstr "Lähettimen jakautuminen"
 
 msgid "Output (Max)"
-msgstr ""
+msgstr "Tulostus (maksimi)"
 
 msgid "EDID Device"
-msgstr ""
+msgstr "EDID-laitteisto"
 
 msgid "Serial"
 msgstr ""
 
 msgid "Manufacture Date"
-msgstr ""
+msgstr "Valmistuspäivämäärä"
 
 msgid "EDID Meta"
-msgstr ""
+msgstr "EDID-metatiedot"
 
 # Matched against installed GNOME translation catalogs.
 msgid "bytes"
 msgstr "tavua"
 
 msgid "Extension Blocks"
-msgstr ""
+msgstr "Laajennusblokit"
 
 msgid "Extended to"
-msgstr ""
+msgstr "Laajennettu kohtaan"
 
 msgid "EDID Descriptors"
-msgstr ""
+msgstr "EDID-deskriptorit"
 
 msgid "Detailed Timing Descriptors (DTD)"
-msgstr ""
+msgstr "Yksityiskohtaiset ajastusdeskriptorit (DTD)"
 
 msgid "Established Timings Bitmap (ETB)"
-msgstr ""
+msgstr "Vakioidut ajastukset-bitmap (ETB)"
 
 msgid "Standard Timings (STD)"
-msgstr ""
+msgstr "Standardiset ajastukset (STD)"
 
 msgid "E-EDID Extension Blocks"
-msgstr ""
+msgstr "E-EDID-laajennusblokit"
 
 msgid "EIA/CEA-861 Data Blocks"
-msgstr ""
+msgstr "EIA/CEA-861-tietolohkoja"
 
 msgid "EIA/CEA-861 Short Audio Descriptors"
-msgstr ""
+msgstr "EIA/CEA-861 lyhyet äänideskriptorit"
 
 msgid "EIA/CEA-861 Short Video Descriptors"
-msgstr ""
+msgstr "EIA/CEA-861 lyhyet videodeskriptorit"
 
 msgid "DisplayID Timings"
-msgstr ""
+msgstr "NäyttöID-ajastukset"
 
 msgid "DisplayID Strings"
-msgstr ""
+msgstr "NäyttöID-kentät"
 
 msgid "Hex Dump"
-msgstr ""
+msgstr "Heksadump"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Data"
 msgstr "Tiedot"
 
 msgid "Connection"
-msgstr ""
+msgstr "Liitäntä"
 
 msgid "DRM"
-msgstr ""
+msgstr "DRM"
 
 msgid "PA-RISC Processor"
-msgstr ""
+msgstr "PA-RISC-prosessori"
 
 msgid "HVersion"
 msgstr ""
@@ -2575,61 +2659,63 @@ msgid "SVersion"
 msgstr ""
 
 msgid "Link Width"
-msgstr ""
+msgstr "Linkin leveys"
 
 msgid "Link Speed"
-msgstr ""
+msgstr "Linkin nopeus"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Domain"
 msgstr "Toimialue"
 
 msgid "Function"
-msgstr ""
+msgstr "Toiminto"
 
 msgid "No PCI devices found"
-msgstr ""
+msgstr "Ei löytynyt PCI-laitteita"
 
 msgid "POWER Processor"
-msgstr ""
+msgstr "POWER-prosessori"
 
 msgid "⚬ Can do black and white printing=\n"
-msgstr ""
+msgstr "⚬ Voit tehdä mustavalkoisia tulostuksia =\n"
 
 msgid "⚬ Can do color printing=\n"
-msgstr ""
+msgstr "⚬ Voi tehdä värinäytteen =\n"
 
 msgid "⚬ Can do duplexing=\n"
-msgstr ""
+msgstr "⚬ Voit tehdä duplexointia=\n"
 
 msgid "⚬ Can do staple output=\n"
-msgstr ""
+msgstr "⚬ Voit saada peruslähteen tulosteen =\n"
 
 msgid "⚬ Can do copies=\n"
-msgstr ""
+msgstr "⚬ Voit tehdä kopioita=\n"
 
 msgid "⚬ Can collate copies=\n"
-msgstr ""
+msgstr "⚬ Voit kohdistaa kopiot=\n"
 
 msgid "⚬ Printer is rejecting jobs=\n"
-msgstr ""
+msgstr "⚬ Painin hylkii tehtäviä=\n"
 
 msgid "⚬ Printer was automatically discovered and added=\n"
-msgstr ""
+msgstr "⚬ Painin löydettiin automaattisesti ja lisättiin =\n"
 
 msgid "Idle"
-msgstr ""
+msgstr "Välitön"
 
 msgid "Printing a Job"
-msgstr ""
+msgstr "Työn tulostus"
 
 msgid "Stopped"
-msgstr ""
+msgstr "Pysäytetty"
 
 msgid ""
 "[Printers]\n"
 "No suitable CUPS library found="
 msgstr ""
+"[Koneet]\n"
+"Ei sopivaa CUPS-kirjastoa löytynyt="
 
 msgid "[Printers (CUPS)]\n"
 msgstr ""
@@ -2638,225 +2724,227 @@ msgid ""
 "[Printers]\n"
 "No printers found=\n"
 msgstr ""
+"[Koneet]\n"
+"Ei löytynyt koneita=\n"
 
 msgid "uarch"
 msgstr ""
 
 msgctxt "rv-ext"
 msgid "RISC-V 32-bit"
-msgstr ""
+msgstr "RISC-V 32-bitti"
 
 msgctxt "rv-ext"
 msgid "RISC-V 64-bit"
-msgstr ""
+msgstr "RISC-V 64-bitti"
 
 msgctxt "rv-ext"
 msgid "RISC-V 128-bit"
-msgstr ""
+msgstr "RISC-V 128-bitti"
 
 msgctxt "rv-ext"
 msgid "Base embedded integer instructions (15 registers)"
-msgstr ""
+msgstr "Perus integraaliohjeet (15 registeria)"
 
 msgctxt "rv-ext"
 msgid "Base integer instructions (31 registers)"
-msgstr ""
+msgstr "Perus integraaliohjeet (31 registeria)"
 
 msgctxt "rv-ext"
 msgid "Hardware integer multiply and divide"
-msgstr ""
+msgstr "Koneistetut integraalimuunnos- ja jakelutoiminnot"
 
 msgctxt "rv-ext"
 msgid "Atomic memory operations"
-msgstr ""
+msgstr "Atomaariset muistioperaatiot"
 
 msgctxt "rv-ext"
 msgid "Compressed 16-bit instructions"
-msgstr ""
+msgstr "Pakatut 16-bittiset ohjeet"
 
 msgctxt "rv-ext"
 msgid "Floating-point instructions, single-precision"
-msgstr ""
+msgstr "Hetiperusteiset ohjeet, yksinkertainen tarkkuus"
 
 msgctxt "rv-ext"
 msgid "Floating-point instructions, double-precision"
-msgstr ""
+msgstr "Hetiperusteiset ohjeet, kaksinkertainen tarkkuus"
 
 msgctxt "rv-ext"
 msgid "Floating-point instructions, quad-precision"
-msgstr ""
+msgstr "Hetiperusteiset ohjeet, nelinkertainen tarkkuus"
 
 msgctxt "rv-ext"
 msgid "Bit manipulation instructions"
-msgstr ""
+msgstr "Bitkäsittelyohjeet"
 
 msgctxt "rv-ext"
 msgid "Vector operations"
-msgstr ""
+msgstr "Vektoritoiminnot"
 
 msgctxt "rv-ext"
 msgid "Scalar Cryptography"
-msgstr ""
+msgstr "Skalarikryptologia"
 
 msgctxt "rv-ext"
 msgid "Base Counters and Timers"
-msgstr ""
+msgstr "Peruslukujen lukijat ja aikajärjestelmät"
 
 msgctxt "rv-ext"
 msgid "Control and Status Register"
-msgstr ""
+msgstr "Ohjaus- ja tilaregisteri"
 
 msgctxt "rv-ext"
 msgid "Instruction-Fetch Fence"
-msgstr ""
+msgstr "Ohjeiden keräämisen raja"
 
 msgctxt "rv-ext"
 msgid "Hardware performance counters"
-msgstr ""
+msgstr "Rakennusaineen suorituskykylukijat"
 
 msgctxt "rv-ext"
 msgid "Accell Index addresses"
-msgstr ""
+msgstr "Accell-indeksin osoitteet"
 
 msgctxt "rv-ext"
 msgid "Basic bit-manipulation"
-msgstr ""
+msgstr "Perusteellinen bitkäsittely"
 
 msgctxt "rv-ext"
 msgid "Supervisor-level Instructions"
-msgstr ""
+msgstr "Valvojan tason ohjeet"
 
 msgctxt "rv-ext"
 msgid "User Mode"
-msgstr ""
+msgstr "Käyttäjämoodi"
 
 msgctxt "rv-ext"
 msgid "Transactional memory"
-msgstr ""
+msgstr "Transaktiomuisti"
 
 msgctxt "rv-ext"
 msgid "Packed SIMD instructions"
-msgstr ""
+msgstr "Pakatut SIMD-ohjeet"
 
 msgctxt "rv-ext"
 msgid "Decimal floating-point instructions"
-msgstr ""
+msgstr "Decimäinen laskennallinen pisteohjeet"
 
 msgctxt "rv-ext"
 msgid "Dynamically translated languages"
-msgstr ""
+msgstr "Dynamisesti kääntyvät kielet"
 
 msgctxt "rv-ext"
 msgid "User-level interrupts"
-msgstr ""
+msgstr "Käyttäjän tason hälytykset"
 
 msgid "S390 Processor"
-msgstr ""
+msgstr "S390 prosessori"
 
 msgid "ID String"
-msgstr ""
+msgstr "ID-sana"
 
 msgid "SuperH Processor"
-msgstr ""
+msgstr "SuperH prosessori"
 
 msgid "Bus Frequency"
-msgstr ""
+msgstr "Liittimien taajuus"
 
 msgid "Module Frequency"
-msgstr ""
+msgstr "Moduulin taajuus"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Unspecified"
 msgstr "Määrittämätön"
 
 msgid "Invalid"
-msgstr ""
+msgstr "Virheellinen"
 
 msgid "Row address bits"
-msgstr ""
+msgstr "Rivin osoitusbitit"
 
 msgid "Column address bits"
-msgstr ""
+msgstr "Sulkokohdan osoitusbitit"
 
 msgid "Number of rows"
-msgstr ""
+msgstr "Rivien lukumäärä"
 
 msgid "Data width"
-msgstr ""
+msgstr "Tietojen leveys"
 
 msgid "Interface signal levels"
-msgstr ""
+msgstr "Liitäntäsignaalitasot"
 
 msgid "Configuration type"
-msgstr ""
+msgstr "Käyttöasetustyyppi"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Refresh"
 msgstr "Päivitä"
 
 msgid "Timings"
-msgstr ""
+msgstr "Aikataulut"
 
 msgid "Voltage"
-msgstr ""
+msgstr "Virtasuhde"
 
 msgid "JEDEC Timings"
-msgstr ""
+msgstr "JEDEC-aikataulut"
 
 msgid "Ranks"
-msgstr ""
+msgstr "Rankingit"
 
 msgid "IO Pins per Chip"
-msgstr ""
+msgstr "IO-pinnat kappalea kohti"
 
 msgid "Die count"
-msgstr ""
+msgstr "Die-määrä"
 
 msgid "Thermal Sensor"
-msgstr ""
+msgstr "Termistori"
 
 msgid "Present"
-msgstr ""
+msgstr "Olemassa"
 
 msgid "Not present"
-msgstr ""
+msgstr "Ei ole olemassa"
 
 msgid "Supported Voltages"
-msgstr ""
+msgstr "Tuki olevoilla jännitteillä"
 
 msgid "Supported CAS Latencies"
-msgstr ""
+msgstr "Tuki CAS-latausajalla"
 
 msgid "XMP Profile"
-msgstr ""
+msgstr "XMP profiili"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Speed"
 msgstr "Nopeus"
 
 msgid "XMP Timings"
-msgstr ""
+msgstr "XMP ajat"
 
 msgid "XMP"
-msgstr ""
+msgstr "XMP"
 
 msgid "Serial Presence Detect (SPD)"
 msgstr ""
 
 msgid "SPD Revision"
-msgstr ""
+msgstr "SPD versio"
 
 msgid "Module Vendor"
-msgstr ""
+msgstr "Moduulin valmistaja"
 
 msgid "DRAM Vendor"
-msgstr ""
+msgstr "DRAM-valmistaja"
 
 msgid "Manufacturing Date (Year / Week)"
-msgstr ""
+msgstr "Valmistuspäivämäärä (vuosi / viikko)"
 
 msgid "NVMe Controller"
-msgstr ""
+msgstr "NVMe ohjain"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Read Error Rate"
@@ -2867,7 +2955,7 @@ msgid "Throughput Performance"
 msgstr "Läpivientiteho"
 
 msgid "Spin-Up Time"
-msgstr ""
+msgstr "Kääntymisajan kesto"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Start/Stop Count"
@@ -2894,7 +2982,7 @@ msgid "Power-On Hours"
 msgstr "Käyttötunnit"
 
 msgid "Spin Retry Count"
-msgstr ""
+msgstr "Kääntymisen toistojen lukumäärä"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Calibration Retry Count"
@@ -2909,17 +2997,17 @@ msgid "Soft Read Error Rate"
 msgstr "Pehmeiden lukuvirheiden taso"
 
 msgid "Runtime Bad Block"
-msgstr ""
+msgstr "Käyttöajan viallinen levy"
 
 msgid "End-to-End error"
-msgstr ""
+msgstr "Loppukohtaan ulottuva virhe"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Reported Uncorrectable Errors"
 msgstr "Raportoidut korjaamattomat virheet"
 
 msgid "Command Timeout"
-msgstr ""
+msgstr "Komentojen aikaraja"
 
 # Matched against installed GNOME translation catalogs.
 msgid "High Fly Writes"
@@ -2938,7 +3026,7 @@ msgid "Power-off Retract Count"
 msgstr "Sammutusperäytymisten määrä"
 
 msgid "Load Cycle Count"
-msgstr ""
+msgstr "Kuormituskierrosluku"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Temperature"
@@ -2949,7 +3037,7 @@ msgid "Hardware ECC Recovered"
 msgstr "Laitteiston ECC-pelastukset"
 
 msgid "Reallocation Event Count"
-msgstr ""
+msgstr "Uudelleenjärjestelytapahtumien luku"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Current Pending Sector Count"
@@ -2960,10 +3048,10 @@ msgid "Uncorrectable Sector Count"
 msgstr "Ei korjattavissa olevien sektorien määrä"
 
 msgid "UltraDMA CRC Error Count"
-msgstr ""
+msgstr "UltraDMA CRC-virheiden luku"
 
 msgid "Multi-Zone Error Rate"
-msgstr ""
+msgstr "Monivyöhykkeisen virheprosentin luku"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Run Out Cancel"
@@ -2990,7 +3078,7 @@ msgid "Disk Shift"
 msgstr "Levysiirtymä"
 
 msgid "G-Sense Error Rate"
-msgstr ""
+msgstr "G-Sense-virheprosentin luku"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Loaded Hours"
@@ -3009,14 +3097,14 @@ msgid "Load/Unload Cycle Count"
 msgstr "Lataus/purku-kiertojen määrä"
 
 msgid "Load-in time"
-msgstr ""
+msgstr "Kuormituskynnistysaika"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Torque Amplification Count"
 msgstr "Vääntömomentin vahvistumislukumäärä"
 
 msgid "Power-Off Retract Count"
-msgstr ""
+msgstr "Kytkennän katkaisun taittoluku"
 
 # Matched against installed GNOME translation catalogs.
 msgid "GMR Head Amplitude"
@@ -3047,63 +3135,67 @@ msgid "Total LBAs Read"
 msgstr "Luettu LBA yhteensä"
 
 msgid "Wear leveling Count"
-msgstr ""
+msgstr "Kulumisen tasapainottamisluku"
 
 msgid "Total Used Reserved Block Count"
-msgstr ""
+msgstr "Yhteensä käytettyjä varattuja levyjä luku"
 
 msgid "Total Program Fail Count"
-msgstr ""
+msgstr "Kaikki ohjelmaepäonnistumiset lukumäärä"
 
 msgid "Total Erase Fail Count"
-msgstr ""
+msgstr "Kaikki poistoepäonnistumiset lukumäärä"
 
 msgid "Available Reserved Space"
-msgstr ""
+msgstr "Saavutettava varattu tilaa"
 
 msgid "Program Fail Count"
-msgstr ""
+msgstr "Ohjelmaepäonnistumiset lukumäärä"
 
 msgid "Erase Fail Count"
-msgstr ""
+msgstr "Poistoepäonnistumiset lukumäärä"
 
 msgid "TA Counter Increased"
-msgstr ""
+msgstr "TA-laskin on kasvanut"
 
 msgid "Total Unused Reserved Block Count"
-msgstr ""
+msgstr "Kaikki käytettyjen ei-käytettyjen varattujen palojen lukumäärä"
 
 msgid ""
 "\n"
 "[UDisks2]\n"
 msgstr ""
+"\n"
+"[UDisks2]\n"
 
 msgid "Removable"
-msgstr ""
+msgstr "Irrotettava"
 
 msgid "Fixed"
-msgstr ""
+msgstr "Kiinteä"
 
 msgid "Ejectable"
-msgstr ""
+msgstr "Poistettava"
 
 msgid "Self-monitoring (S.M.A.R.T.)"
-msgstr ""
+msgstr "Itsevalvonta (S.M.A.R.T.)"
 
 msgid "Power Management"
-msgstr ""
+msgstr "Virtalähteen hallinta"
 
 msgid "Advanced Power Management"
-msgstr ""
+msgstr "Edistynyt energianhallinta"
 
 msgid "Automatic Acoustic Management"
-msgstr ""
+msgstr "Automaattinen akustinen hallinta"
 
 #, c-format
 msgid ""
 "[Drive Information]\n"
 "Model=%s\n"
 msgstr ""
+"[Tallennus tiedot]\n"
+"Malli=%s\n"
 
 #, c-format
 msgid ""
@@ -3113,54 +3205,61 @@ msgid ""
 "Size=%s\n"
 "Features=%s\n"
 msgstr ""
+"Revision=%s\n"
+"Katkaisulaitteisto=%s\n"
+"Seriali=%s\n"
+"Koko=%s\n"
+"Ominaisuudet=%s\n"
 
 #, c-format
 msgid "Rotation Rate=%d RPM\n"
-msgstr ""
+msgstr "Kääntymisnopeus=%d RPM\n"
 
 #, c-format
 msgid ""
 "Media=%s\n"
 "Media compatibility=%s\n"
 msgstr ""
+"Media=%s\n"
+"Media-kompatibiliti=%s\n"
 
 #, c-format
 msgid "I/F Speed=%s, %s (%llu MHz)\n"
-msgstr ""
+msgstr "I/F nopeus = %s, %s (%llu MHz)\n"
 
 #, c-format
 msgid "Connection bus=%s\n"
-msgstr ""
+msgstr "Liitäntäbus=%s\n"
 
 msgid "WWN"
-msgstr ""
+msgstr "WWN"
 
 msgid "EUI "
-msgstr ""
+msgstr "EUI "
 
 msgid "WWN / EUI"
-msgstr ""
+msgstr "WWN / EUI"
 
 #, c-format
 msgid "$^$%s=[%s] %s\n"
-msgstr ""
+msgstr "$^$%s=[%s] %s\n"
 
 msgid "IEEE OUI"
-msgstr ""
+msgstr "IEEE OUI"
 
 msgid "Lifetime exceeded"
-msgstr ""
+msgstr "Elinikä ylitetty"
 
 msgid "Normal"
-msgstr ""
+msgstr "Normaali"
 
 #, c-format
 msgid "Warning >80%% used"
-msgstr ""
+msgstr "Huomautus: >80%% käytetty"
 
 #, c-format
 msgid "Failing >90%% used"
-msgstr ""
+msgstr "Epäonnistuminen: >90%% käytetty"
 
 #, c-format
 msgid ""
@@ -3170,6 +3269,11 @@ msgid ""
 "MLC Flash Status=%s\n"
 "Pre EOL Status=%s\n"
 msgstr ""
+"[Itsevalvonta ExtCSD]\n"
+"Valmistuspäivä=%s\n"
+"SLC-virtakuvun tila=%s\n"
+"MLC-virtakuvun tila=%s\n"
+"Ennen lopettamista olevan tilanne=%s\n"
 
 #, c-format
 msgid ""
@@ -3179,46 +3283,57 @@ msgid ""
 "Power on time=%lld days %lld hours\n"
 "Temperature=%d°C\n"
 msgstr ""
+"[Itsevalvonta (S.M.A.R.T.)]\n"
+"Tila=%s\n"
+"Vialliset osat=%lld\n"
+"Kytkentäaika=%lld päivää %lld tuntia\n"
+"Lämpötila=%d°C\n"
 
 msgid "Failing"
-msgstr ""
+msgstr "Epäonnistuminen"
 
 msgid "OK"
-msgstr ""
+msgstr "Kaikki hyvin"
 
 msgid ""
 "[S.M.A.R.T. Attributes]\n"
 "Attribute=<tt>Value</tt>\n"
 msgstr ""
+"[S.M.A.R.T.-ominaisuudet]\n"
+"Ominaisuus=<tt>Arvo</tt>\n"
 
 msgid ""
 "[S.M.A.R.T. Attributes]\n"
 "Attribute=<tt>Value      / Normalized / Worst / Threshold</tt>\n"
 msgstr ""
+"[S.M.A.R.T.-ominaisuudet]\n"
+"Ominaisuus=<tt>Arvo      / normalisoitu / huonoimmat / kynnys</tt>\n"
 
 #, c-format
 msgid "%lld sector"
 msgid_plural "%lld sectors"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "(kertaa 1) %lld sektori"
+msgstr[1] "(kertaa 0, 2, 3, 4, 5, 6, 7, 8) %lld sektorit"
 
 #, c-format
 msgid "%s=<tt>%s</tt>\n"
-msgstr ""
+msgstr "%s=<tt>%s</tt>\n"
 
 #, c-format
 msgid "(%d) %s=<tt>%s</tt>\n"
-msgstr ""
+msgstr "(%d) %s=<tt>%s</tt>\n"
 
 #, c-format
 msgid ""
 "[Partition table]\n"
 "Type=%s\n"
 msgstr ""
+"[Partitionsivu]\n"
+"Tyyppi=%s\n"
 
 #, c-format
 msgid "Partition %s=%s\n"
-msgstr ""
+msgstr "Partaali %s=%s\n"
 
 msgid ""
 "\n"
@@ -3230,6 +3345,8 @@ msgid ""
 "[Device Information]\n"
 "Model=%s\n"
 msgstr ""
+"[Laiteinformaatio]\n"
+"Malli=%s\n"
 
 #, c-format
 msgid ""
@@ -3249,7 +3366,7 @@ msgstr ""
 
 #, c-format
 msgid "Driver=%s\n"
-msgstr ""
+msgstr "Ohjain=%s\n"
 
 #, c-format
 msgid ""
@@ -3257,6 +3374,9 @@ msgid ""
 "Media=%s\n"
 "Cache=%dkb\n"
 msgstr ""
+"Laitteen nimi=hd%c\n"
+"Media=%s\n"
+"Käyttöpääte=%dkb\n"
 
 #, c-format
 msgid ""
@@ -3264,115 +3384,122 @@ msgid ""
 "Physical=%s\n"
 "Logical=%s\n"
 msgstr ""
+"[Geometria]\n"
+"Fyysinen=%s\n"
+"Logistinen=%s\n"
 
 #, c-format
 msgid ""
 "[Capabilities]\n"
 "%s"
 msgstr ""
+"[Välineet]\n"
+"%s"
 
 #, c-format
 msgid ""
 "[Speeds]\n"
 "%s"
 msgstr ""
+"[Suunnat]\n"
+"%s"
 
 msgid "Sub-class"
-msgstr ""
+msgstr "Aliklassi"
 
 msgid "Mb/s"
-msgstr ""
+msgstr "Mb/s"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Manufacturer"
 msgstr "Valmistaja"
 
 msgid "Max Current"
-msgstr ""
+msgstr "Maksimivirtaus"
 
 msgid "mA"
-msgstr ""
+msgstr "mA"
 
 msgid "USB Version"
-msgstr ""
+msgstr "USB-versio"
 
 msgid "Device Version"
-msgstr ""
+msgstr "Laiteversio"
 
 msgid "No USB devices found."
-msgstr ""
+msgstr "Ei USB-laitteita löytynyt."
 
 msgid "Model Name"
-msgstr ""
+msgstr "Mallinimi"
 
 msgid "Family, model, stepping"
-msgstr ""
+msgstr "Perhe, malli, astetta"
 
 msgid "Microcode Version"
-msgstr ""
+msgstr "Mikrokoodin versio"
 
 msgid "Configuration"
-msgstr ""
+msgstr "Käyttöasetukset"
 
 msgid "Cache Size"
-msgstr ""
+msgstr "Tietokantataso"
 
 msgid "kb"
-msgstr ""
+msgstr "kb"
 
 msgid "Bug Workarounds"
-msgstr ""
+msgstr "Vianetsintätapoja"
 
 msgid "Socket Information"
-msgstr ""
+msgstr "Sokkelitiedot"
 
 msgid "CPU Socket"
-msgstr ""
+msgstr "CPU-sauna"
 
 msgid "External Clock"
-msgstr ""
+msgstr "Ulkoinen kello"
 
 msgid "Max Frequency"
-msgstr ""
+msgstr "Maksimi taajuus"
 
 msgid "Package Information"
-msgstr ""
+msgstr "Pakettiedot"
 
 msgctxt "x86-flag"
 msgid "Onboard FPU (floating point support)"
-msgstr ""
+msgstr "Käyttöjärjestelmän sisäänrakennettu FPU (liikkuvan pisteen tukeo)"
 
 msgctxt "x86-flag"
 msgid "Virtual 8086 mode enhancements"
-msgstr ""
+msgstr "Virtuaalisen 8086-tilan parannukset"
 
 msgctxt "x86-flag"
 msgid "Debugging Extensions (CR4.DE)"
-msgstr ""
+msgstr "Debugointlisäykset (CR4.DE)"
 
 msgctxt "x86-flag"
 msgid "Page Size Extensions (4MB memory pages)"
-msgstr ""
+msgstr "Sivun kokojen lisäykset (4 MB muistisivut)"
 
 msgctxt "x86-flag"
 msgid "Time Stamp Counter (RDTSC)"
-msgstr ""
+msgstr "Aikapisteen laskija (RDTSC)"
 
 msgctxt "x86-flag"
 msgid "Model-Specific Registers (RDMSR, WRMSR)"
-msgstr ""
+msgstr "Mallikohtaiset registerit (RDMSR, WRMSR)"
 
 msgctxt "x86-flag"
 msgid "Physical Address Extensions (support for more than 4GB of RAM)"
-msgstr ""
+msgstr "Fyysisten osoitteiden lisäykset (tukea yli 4 GB RAMiä)"
 
 msgctxt "x86-flag"
 msgid "Machine Check Exception"
-msgstr ""
+msgstr "Konekontrolliehto"
 
 msgctxt "x86-flag"
 msgid "CMPXCHG8 instruction (64-bit compare-and-swap)"
-msgstr ""
+msgstr "CMPXCHG8 -ohje (64-bittinen vertailu- ja vaihto)"
 
 msgctxt "x86-flag"
 msgid "Onboard APIC"
@@ -3380,69 +3507,72 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "SYSENTER/SYSEXIT"
-msgstr ""
+msgstr "SYSENTER/SYSEXIT"
 
 msgctxt "x86-flag"
 msgid "Memory Type Range Registers"
-msgstr ""
+msgstr "Muistityyppien rajamerkit"
 
 msgctxt "x86-flag"
 msgid "Page Global Enable (global bit in PDEs and PTEs)"
-msgstr ""
+msgstr "Sivun globaali käynnistys (globaali bitti PDEs:ssä ja PTE:ssä)"
 
 msgctxt "x86-flag"
 msgid "Machine Check Architecture"
-msgstr ""
+msgstr "Koneen tarkistusarkkitehtuuri"
 
 msgctxt "x86-flag"
 msgid "CMOV instructions (conditional move) (also FCMOV)"
-msgstr ""
+msgstr "CMOV -ohjeet (tilaisvaikutusvaihto) (myös FCMOV)"
 
 msgctxt "x86-flag"
 msgid "Page Attribute Table"
-msgstr ""
+msgstr "Sivun atribuuttitaso"
 
 msgctxt "x86-flag"
 msgid "36-bit PSEs (huge pages)"
-msgstr ""
+msgstr "36-bittiset PSE:t (suuret sivut)"
 
 msgctxt "x86-flag"
 msgid "Processor serial number"
-msgstr ""
+msgstr "Prosessorin sarjanumero"
 
 msgctxt "x86-flag"
 msgid "Cache Line Flush instruction"
-msgstr ""
+msgstr "Cache-rivanpoistohje"
 
 msgctxt "x86-flag"
 msgid ""
 "Debug Store (buffer for debugging and profiling instructions), or "
 "alternately: digital thermal sensor"
 msgstr ""
+"Debug-varasto (bufferi ohjeiden debuggaukselle ja profilointiin) tai "
+"vaihtoehtoisesti: digitaalinen lämpöanturi"
 
 msgctxt "x86-flag"
 msgid "ACPI via MSR (temperature monitoring and clock speed modulation)"
 msgstr ""
+"ACPI MSR-välityksellä (lämpötilan seuranta ja kellotaajuuden modulointi)"
 
 msgctxt "x86-flag"
 msgid "Multimedia Extensions"
-msgstr ""
+msgstr "Multimedia-laajennukset"
 
 msgctxt "x86-flag"
 msgid "FXSAVE/FXRSTOR, CR4.OSFXSR"
-msgstr ""
+msgstr "FXSAVE/FXRSTOR, CR4.OSFXSR"
 
 msgctxt "x86-flag"
 msgid "Intel SSE vector instructions"
-msgstr ""
+msgstr "Intel SSE vektorohjeet"
 
 msgctxt "x86-flag"
 msgid "SSE2"
-msgstr ""
+msgstr "SSE2"
 
 msgctxt "x86-flag"
 msgid "CPU self snoop"
-msgstr ""
+msgstr "CPU:n itsekatselu"
 
 msgctxt "x86-flag"
 msgid "Hyper-Threading"
@@ -3450,25 +3580,31 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "Automatic clock control (Thermal Monitor)"
-msgstr ""
+msgstr "Automaattinen kellonhallinta (Thermal Monitor)"
 
 msgctxt "x86-flag"
 msgid ""
 "Intel Itanium Architecture 64-bit (not to be confused with Intel's 64-bit x86"
 " architecture with flag x86-64 or \"AMD64\" bit indicated by flag lm)"
 msgstr ""
+"Intel Itanium-arkkitehtuuri 64-bitti (ei tulkita yhteen Intelin 64-bittiseen"
+" x86-arkkitehtuuriin, jossa flag x86-64 tai \"AMD64\" bitti on merkitty flag"
+" lm:n avulla)"
 
 msgctxt "x86-flag"
 msgid "Pending Break Enable (PBE# pin) wakeup support"
 msgstr ""
+"Odottavan katkaisun käynnistysmahdollisuuden (PBE# pin) herätyskannettuki"
 
 msgctxt "x86-flag"
 msgid "SYSCALL (Fast System Call) and SYSRET (Return From Fast System Call)"
 msgstr ""
+"SYSCALL (Nopea järjestelmäkutsu) ja SYSRET (Paluu nopeasta "
+"järjestelmäkutsusta)"
 
 msgctxt "x86-flag"
 msgid "Multiprocessing Capable."
-msgstr ""
+msgstr "Moniprosessointikykyinen."
 
 msgctxt "x86-flag"
 msgid "Execute Disable"
@@ -3476,51 +3612,53 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "AMD MMX extensions"
-msgstr ""
+msgstr "AMD MMX-laajennukset"
 
 msgctxt "x86-flag"
 msgid "FXSAVE/FXRSTOR optimizations"
-msgstr ""
+msgstr "FXSAVE/FXRSTOR-optimoitukset"
 
 msgctxt "x86-flag"
 msgid "One GB pages (allows hugepagesz=1G)"
-msgstr ""
+msgstr "Yksi GB-sivu (mahdollistaa hugepagesz=1G)"
 
 msgctxt "x86-flag"
 msgid "Read Time-Stamp Counter and Processor ID"
-msgstr ""
+msgstr "Lue aikajälki-laskija ja prosessorin ID"
 
 msgctxt "x86-flag"
 msgid "Long Mode (x86-64: amd64, also known as Intel 64, i.e. 64-bit capable)"
 msgstr ""
+"Pitkätoimintamoodi (x86-64: amd64, tunnetaan myös Intel 64 -nimellä, eli "
+"kykyinen 64-bittisesti)"
 
 msgctxt "x86-flag"
 msgid "3DNow! (AMD vector instructions, competing with Intel's SSE1)"
-msgstr ""
+msgstr "3DNow! (AMD-vektorohjeet, kilpailevat Intelin SSE1:n kanssa)"
 
 msgctxt "x86-flag"
 msgid "AMD 3DNow! extensions"
-msgstr ""
+msgstr "AMD 3DNow! laajennukset"
 
 msgctxt "x86-flag"
 msgid "CPU in recovery mode"
-msgstr ""
+msgstr "Prosessori toipumismoodissa"
 
 msgctxt "x86-flag"
 msgid "Longrun power control"
-msgstr ""
+msgstr "Pitkäaikaisen virran ohjaus"
 
 msgctxt "x86-flag"
 msgid "LongRun table interface"
-msgstr ""
+msgstr "LongRun-taulukkoliitäntä"
 
 msgctxt "x86-flag"
 msgid "Cyrix MMX extensions"
-msgstr ""
+msgstr "Cyrix MMX-laajennukset"
 
 msgctxt "x86-flag"
 msgid "AMD K6 nonstandard MTRRs"
-msgstr ""
+msgstr "AMD K6 ei-standardiset MTRRs"
 
 msgctxt "x86-flag"
 msgid "Cyrix ARRs (= MTRRs)"
@@ -3532,15 +3670,15 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "TSC ticks at a constant rate"
-msgstr ""
+msgstr "TSC-laskimet liikkuvat vakionopeudella"
 
 msgctxt "x86-flag"
 msgid "SMP kernel running on UP"
-msgstr ""
+msgstr "SMP-käyttöjärjestelmä kerneli käy UP:ssa"
 
 msgctxt "x86-flag"
 msgid "Always-Running Timer"
-msgstr ""
+msgstr "Aina käynnissä oleva aikajännite"
 
 msgctxt "x86-flag"
 msgid "Intel Architectural PerfMon"
@@ -3548,67 +3686,67 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "Precise-Event Based Sampling"
-msgstr ""
+msgstr "Tarkka tapahtumapohjainen otos"
 
 msgctxt "x86-flag"
 msgid "Branch Trace Store"
-msgstr ""
+msgstr "Osaavaan reitin jäljet tallennuspaikka"
 
 msgctxt "x86-flag"
 msgid "rep microcode works well"
-msgstr ""
+msgstr "rep-mikrokoodi toimii hyvin"
 
 msgctxt "x86-flag"
 msgid "AMD accumulated power mechanism"
-msgstr ""
+msgstr "AMD:n kertyvän energian mekanismi"
 
 msgctxt "x86-flag"
 msgid "The NOPL (0F 1F) instructions"
-msgstr ""
+msgstr "NOPL (0F 1F) -ohjeet"
 
 msgctxt "x86-flag"
 msgid "cpu topology enum extensions"
-msgstr ""
+msgstr "CPU-topologian enum-laajennukset"
 
 msgctxt "x86-flag"
 msgid "TSC is known to be reliable"
-msgstr ""
+msgstr "TSC on tunnettu olevan luotettava"
 
 msgctxt "x86-flag"
 msgid "TSC does not stop in C states"
-msgstr ""
+msgstr "TSC ei pysähdy C-tiloissa"
 
 msgctxt "x86-flag"
 msgid "CPU has CPUID instruction itself"
-msgstr ""
+msgstr "CPU:llä on itse CPUID-komento"
 
 msgctxt "x86-flag"
 msgid "has extended APICID (8 bits)"
-msgstr ""
+msgstr "On laajennettu APICID (8 bittiä)"
 
 msgctxt "x86-flag"
 msgid "multi-node processor"
-msgstr ""
+msgstr "Monanodinen prosessori"
 
 msgctxt "x86-flag"
 msgid "APERFMPERF"
-msgstr ""
+msgstr "APERFMPERF"
 
 msgctxt "x86-flag"
 msgid "Non lazy FPU restore"
-msgstr ""
+msgstr "Ei laiska FPU-tausta"
 
 msgctxt "x86-flag"
 msgid "TSC doesn't stop in S3 state"
-msgstr ""
+msgstr "TSC ei pysähdy S3-tilassa"
 
 msgctxt "x86-flag"
 msgid "TSC has known frequency"
-msgstr ""
+msgstr "TSC:llä on tunnettu taajuus"
 
 msgctxt "x86-flag"
 msgid "CPU has recoverable machine checks"
-msgstr ""
+msgstr "CPU:llä on palautettavat konekontrollit"
 
 msgctxt "x86-flag"
 msgid "SSE-3 (\"Prescott New Instructions\")"
@@ -3619,14 +3757,16 @@ msgid ""
 "Perform a Carry-Less Multiplication of Quadword instruction - accelerator for"
 " GCM)"
 msgstr ""
+"Suorita Carry-Less-muistiinpano neljän kokonaislukunumeroisen käskyn osalta "
+"– nopeuttimuistiinpano GCM:lle)"
 
 msgctxt "x86-flag"
 msgid "64-bit Debug Store"
-msgstr ""
+msgstr "64-bittinen Debug Store"
 
 msgctxt "x86-flag"
 msgid "Monitor/Mwait support (Intel SSE3 supplements)"
-msgstr ""
+msgstr "Seuranta/Mwait-tuki (Intel SSE3 lisäykset)"
 
 msgctxt "x86-flag"
 msgid "CPL Qual. Debug Store"
@@ -3634,81 +3774,83 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "Hardware virtualization, Intel VMX"
-msgstr ""
+msgstr "Rakenneohjaimen virtualisointi, Intel VMX"
 
 msgctxt "x86-flag"
 msgid "Safer mode TXT (TPM support)"
-msgstr ""
+msgstr "Turvallisempi TXT-tila (TPM-tuki)"
 
 msgctxt "x86-flag"
 msgid "Enhanced SpeedStep"
-msgstr ""
+msgstr "Parannettu SpeedStep"
 
 msgctxt "x86-flag"
 msgid "Thermal Monitor 2"
-msgstr ""
+msgstr "Termistori-valvonta 2"
 
 msgctxt "x86-flag"
 msgid "Supplemental SSE-3"
-msgstr ""
+msgstr "Lisäys SSE-3"
 
 msgctxt "x86-flag"
 msgid "Context ID"
-msgstr ""
+msgstr "Kontekstin ID"
 
 msgctxt "x86-flag"
 msgid "silicon debug"
-msgstr ""
+msgstr "Silikondebug"
 
 msgctxt "x86-flag"
 msgid "Fused multiply-add"
-msgstr ""
+msgstr "Yhdistetty lisää-minuutti-liitto"
 
 msgctxt "x86-flag"
 msgid "CMPXCHG16B"
-msgstr ""
+msgstr "CMPXCHG16B"
 
 msgctxt "x86-flag"
 msgid "Send Task Priority Messages"
-msgstr ""
+msgstr "Käyttötehtävien prioriteettasanat lähetetään"
 
 msgctxt "x86-flag"
 msgid "Performance Capabilities"
-msgstr ""
+msgstr "Suorituskykyominaisuudet"
 
 msgctxt "x86-flag"
 msgid "Process Context Identifiers"
-msgstr ""
+msgstr "Prosessikontekstin tunnisteet"
 
 msgctxt "x86-flag"
 msgid "Direct Cache Access"
-msgstr ""
+msgstr "Oikea käyttö kahvessa"
 
 msgctxt "x86-flag"
 msgid "SSE-4.1"
-msgstr ""
+msgstr "SSE-4.1"
 
 msgctxt "x86-flag"
 msgid "SSE-4.2"
-msgstr ""
+msgstr "SSE-4.2"
 
 msgctxt "x86-flag"
 msgid "x2APIC"
-msgstr ""
+msgstr "x2APIC"
 
 msgctxt "x86-flag"
 msgid "Move Data After Swapping Bytes instruction"
-msgstr ""
+msgstr "Siirtä dataa bytejen vaihtamisen jälkeen -ohje"
 
 msgctxt "x86-flag"
 msgid ""
 "Return the Count of Number of Bits Set to 1 instruction (Hamming weight, i.e."
 " bit count)"
 msgstr ""
+"Palauta ohjeen laskettu 1:ksi asetettujen bittien määrä (Hammingin paino, "
+"eli bittimäärä)"
 
 msgctxt "x86-flag"
 msgid "Tsc deadline timer"
-msgstr ""
+msgstr "Tsc deadline-timeri"
 
 msgctxt "x86-flag"
 msgid "Advanced Encryption Standard"
@@ -3716,11 +3858,12 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "Advanced Encryption Standard (New Instructions)"
-msgstr ""
+msgstr "Advanced Encryption Standard (uudet ohjeet)"
 
 msgctxt "x86-flag"
 msgid "Save Processor Extended States: also provides XGETBY,XRSTOR,XSETBY"
 msgstr ""
+"Säästä prosessorin laajennetut tilat: tarjoaa myös XGETBY, XRSTOR, XSETBY"
 
 msgctxt "x86-flag"
 msgid "Advanced Vector Extensions"
@@ -3728,127 +3871,133 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "16-bit fp conversions (CVT16)"
-msgstr ""
+msgstr "16-bittiset fp-konversiot (CVT16)"
 
 msgctxt "x86-flag"
 msgid "Read Random Number from hardware random number generator instruction"
-msgstr ""
+msgstr "Lue satunnaisluku laitteellisesta satunnaislukugeneraattorista -ohje"
 
 msgctxt "x86-flag"
 msgid "Running on a hypervisor"
-msgstr ""
+msgstr "Toiminta hypervisorella"
 
 msgctxt "x86-flag"
 msgid "Random Number Generator present (xstore)"
-msgstr ""
+msgstr "Satunnaislukugeneraattori käytössä (xstore)"
 
 msgctxt "x86-flag"
 msgid "Random Number Generator enabled"
-msgstr ""
+msgstr "Satunnaislukugeneraattori käytettävissä"
 
 msgctxt "x86-flag"
 msgid "on-CPU crypto (xcrypt)"
-msgstr ""
+msgstr "on-CPU kryptologia (xcrypt)"
 
 msgctxt "x86-flag"
 msgid "on-CPU crypto enabled"
-msgstr ""
+msgstr "on-CPU kryptologia käytössä"
 
 msgctxt "x86-flag"
 msgid "Advanced Cryptography Engine v2"
-msgstr ""
+msgstr "Edistynyt kryptografiasuuttimo v2"
 
 msgctxt "x86-flag"
 msgid "ACE v2 enabled"
-msgstr ""
+msgstr "ACE v2 käytössä"
 
 msgctxt "x86-flag"
 msgid "PadLock Hash Engine"
-msgstr ""
+msgstr "PadLock hahmo-ajuri"
 
 msgctxt "x86-flag"
 msgid "PHE enabled"
-msgstr ""
+msgstr "PHE käytössä"
 
 msgctxt "x86-flag"
 msgid "PadLock Montgomery Multiplier"
-msgstr ""
+msgstr "PadLock Montgomery-kertoja"
 
 msgctxt "x86-flag"
 msgid "PMM enabled"
-msgstr ""
+msgstr "PMM käytössä"
 
 msgctxt "x86-flag"
 msgid "Load AH from Flags (LAHF) and Store AH into Flags (SAHF) in long mode"
 msgstr ""
+"Lataa AH Flagsista (LAHF) ja tallenna AH Flagsiin (SAHF) pitkässä "
+"toimintatilassa"
 
 msgctxt "x86-flag"
 msgid "If yes HyperThreading not valid"
-msgstr ""
+msgstr "Jos kyllä, HyperThreading ei ole voimassa"
 
 msgctxt "x86-flag"
 msgid "\"Secure virtual machine\": AMD-V"
-msgstr ""
+msgstr "\"Turvallinen virtuaiskone\": AMD-V"
 
 msgctxt "x86-flag"
 msgid "Extended APIC space"
-msgstr ""
+msgstr "Laajennettu APIC-tila"
 
 msgctxt "x86-flag"
 msgid "CR8 in 32-bit mode"
-msgstr ""
+msgstr "CR8 32-bittisessiossa"
 
 msgctxt "x86-flag"
 msgid "Advanced Bit Manipulation"
-msgstr ""
+msgstr "Edistynyt bitkäsittely"
 
 msgctxt "x86-flag"
 msgid "SSE-4A"
-msgstr ""
+msgstr "SSE-4A"
 
 msgctxt "x86-flag"
 msgid ""
 "indicates if a GP exception is generated when some legacy SSE instructions "
 "operate on unaligned data"
 msgstr ""
+"osoittaa, käyttääkö jokin vanha SSE-ohje alihiotun tiedon kanssa "
+"tapahtuessaan GP-eron"
 
 msgctxt "x86-flag"
 msgid "3DNow prefetch instructions"
-msgstr ""
+msgstr "3DNow etukäynnistysohjeet"
 
 msgctxt "x86-flag"
 msgid ""
 "indicates OS Visible Workaround, which allows the OS to work around processor"
 " errata."
 msgstr ""
+"osoittaa OS:n näkyvä ratkaisu, joka mahdollistaa OS:n toimimisen prosessorin"
+" virheiden varalta"
 
 msgctxt "x86-flag"
 msgid "Instruction Based Sampling"
-msgstr ""
+msgstr "Ohjeperusteinen otantaus"
 
 msgctxt "x86-flag"
 msgid "extended AVX instructions"
-msgstr ""
+msgstr "laajennetut AVX-ohjeet"
 
 msgctxt "x86-flag"
 msgid "SKINIT/STGI instructions"
-msgstr ""
+msgstr "SKINIT/STGI-ohjeet"
 
 msgctxt "x86-flag"
 msgid "Watchdog timer"
-msgstr ""
+msgstr "valvontakellotimeri"
 
 msgctxt "x86-flag"
 msgid "Light Weight Profiling"
-msgstr ""
+msgstr "kevyttä profilointia"
 
 msgctxt "x86-flag"
 msgid "4 operands MAC instructions"
-msgstr ""
+msgstr "4-operandtinen MAC-ohje"
 
 msgctxt "x86-flag"
 msgid "translation cache extension"
-msgstr ""
+msgstr "käännöskahvien laajennus"
 
 msgctxt "x86-flag"
 msgid "NodeId MSR"
@@ -3856,47 +4005,47 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "Trailing Bit Manipulation"
-msgstr ""
+msgstr "Jälkivaiheen bittien manipulointi"
 
 msgctxt "x86-flag"
 msgid "Topology Extensions CPUID leafs"
-msgstr ""
+msgstr "Topologia-laajennukset CPUID lehdet"
 
 msgctxt "x86-flag"
 msgid "Core Performance Counter Extensions"
-msgstr ""
+msgstr "Kärkirajatason suorituskyvyn laskentakertoimen laajennukset"
 
 msgctxt "x86-flag"
 msgid "NB Performance Counter Extensions"
-msgstr ""
+msgstr "NB-suorituskyvyn laskentakertoimen laajennukset"
 
 msgctxt "x86-flag"
 msgid "data breakpoint extension"
-msgstr ""
+msgstr "data-pistokeen laajennus"
 
 msgctxt "x86-flag"
 msgid "performance time-stamp counter"
-msgstr ""
+msgstr "suorituskyvyn aikapisteen laskentakertoimen"
 
 msgctxt "x86-flag"
 msgid "L2 Performance Counter Extensions"
-msgstr ""
+msgstr "L2-suorituskyvyn laskentakertoimen laajennukset"
 
 msgctxt "x86-flag"
 msgid "MWAIT extension (MONITORX/MWAITX)"
-msgstr ""
+msgstr "MWAIT-laajennus (MONITORX/MWAITX)"
 
 msgctxt "x86-flag"
 msgid "Intel CPUID Faulting"
-msgstr ""
+msgstr "Intel CPUID viatilastointi"
 
 msgctxt "x86-flag"
 msgid "AMD Core Performance Boost"
-msgstr ""
+msgstr "AMD-kärkirajatason suorituskyvyn vahvistus"
 
 msgctxt "x86-flag"
 msgid "IA32_ENERGY_PERF_BIAS support"
-msgstr ""
+msgstr "IA32_ENERGY_PERF_BIAS-tuki"
 
 msgctxt "x86-flag"
 msgid "AMD HW-PState"
@@ -3912,31 +4061,31 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "Kernel PAge Table Isolation Enabled"
-msgstr ""
+msgstr "Kernel PAge Table -eristys käytössä"
 
 msgctxt "x86-flag"
 msgid "Set/clear IBRS on kernel entry/exit"
-msgstr ""
+msgstr "Aseta/poista IBRS kernelin sisään-/uloskohdassa"
 
 msgctxt "x86-flag"
 msgid "Speculative Store Bypass Disable"
-msgstr ""
+msgstr "Spekulatiivisen tallennuksen ohittaminen pois"
 
 msgctxt "x86-flag"
 msgid "Indirect Branch Restricted Speculation"
-msgstr ""
+msgstr "Epäsuorien oikopolkujen rajoitettu spekulointi"
 
 msgctxt "x86-flag"
 msgid "Indirect Branch Prediction Barrier without guaranteed RSB flush"
-msgstr ""
+msgstr "Indirect Branch Prediction Barrier ilman varmistettua RSB flushiä"
 
 msgctxt "x86-flag"
 msgid "Single Thread Indirect Branch Predictors"
-msgstr ""
+msgstr "Yksisäikeisten epäsuorien oikopolkujen ennustimet"
 
 msgctxt "x86-flag"
 msgid "Enhanced IBRS"
-msgstr ""
+msgstr "Parannettu IBRS"
 
 msgctxt "x86-flag"
 msgid "Intel TPR Shadow"
@@ -3960,23 +4109,23 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "prefer VMMCALL to VMCALL"
-msgstr ""
+msgstr "suosii VMMCALLia VMCALLin sijaan"
 
 msgctxt "x86-flag"
 msgid "Intel Extended Page Table access-dirty bit"
-msgstr ""
+msgstr "Intel Extended Page Table -access-dirty-bitti"
 
 msgctxt "x86-flag"
 msgid "AVX512 BFLOAT16 instructions"
-msgstr ""
+msgstr "AVX512 BFLOAT16 -ohjeet"
 
 msgctxt "x86-flag"
 msgid "{RD/WR}{FS/GS}BASE instructions"
-msgstr ""
+msgstr "{RD/WR}{FS/GS}BASE -ohjeet"
 
 msgctxt "x86-flag"
 msgid "TSC adjustment MSR"
-msgstr ""
+msgstr "TSC-korjaus MSR"
 
 msgctxt "x86-flag"
 msgid "Software Guard Extensions"
@@ -3984,7 +4133,7 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "1st group bit manipulation extensions"
-msgstr ""
+msgstr "1. ryhmän bittikäsittelylaajennukset"
 
 msgctxt "x86-flag"
 msgid "Hardware Lock Elision"
@@ -3992,71 +4141,71 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "AVX2 instructions"
-msgstr ""
+msgstr "AVX2 -ohjeet"
 
 msgctxt "x86-flag"
 msgid "Supervisor Mode Execution Protection"
-msgstr ""
+msgstr "Supervisoijamoodin suoritussuojaus"
 
 msgctxt "x86-flag"
 msgid "2nd group bit manipulation extensions"
-msgstr ""
+msgstr "Toisen ryhmän bitkäsittelylaajennukset"
 
 msgctxt "x86-flag"
 msgid "Enhanced REP MOVSB/STOSB"
-msgstr ""
+msgstr "Parannettu REP MOVSB/STOSB"
 
 msgctxt "x86-flag"
 msgid "Invalidate Processor Context ID"
-msgstr ""
+msgstr "Tarkista prosessorikontekstin ID"
 
 msgctxt "x86-flag"
 msgid "Invalidate Processor Context ID (Single)"
-msgstr ""
+msgstr "Tarkista prosessorikontekstin ID (yksittäinen)"
 
 msgctxt "x86-flag"
 msgid "Restricted Transactional Memory"
-msgstr ""
+msgstr "Rajoitettu transaktiomuisti"
 
 msgctxt "x86-flag"
 msgid "Cache QoS Monitoring"
-msgstr ""
+msgstr "Käytetyn muistin QoS-seuranta"
 
 msgctxt "x86-flag"
 msgid "Memory Protection Extension"
-msgstr ""
+msgstr "Muistisuojauslaajennus"
 
 msgctxt "x86-flag"
 msgid "AVX-512 foundation"
-msgstr ""
+msgstr "AVX-512 perusta"
 
 msgctxt "x86-flag"
 msgid "AVX-512 Double/Quad instructions"
-msgstr ""
+msgstr "AVX-512 kaksinkertaiset/nelinkertaiset ohjeet"
 
 msgctxt "x86-flag"
 msgid "The RDSEED instruction"
-msgstr ""
+msgstr "RDSEED-ohje"
 
 msgctxt "x86-flag"
 msgid "The ADCX and ADOX instructions"
-msgstr ""
+msgstr "ADCX- ja ADOX-ohjeet"
 
 msgctxt "x86-flag"
 msgid "Supervisor Mode Access Prevention"
-msgstr ""
+msgstr "Valvontajakson käyttöoikeuden estäminen"
 
 msgctxt "x86-flag"
 msgid "AVX-512 Integer Fused Multiply-Add instructions"
-msgstr ""
+msgstr "AVX-512 lukujoukkojen sulautettuja multiply-add -ohjeet"
 
 msgctxt "x86-flag"
 msgid "CLFLUSHOPT instruction"
-msgstr ""
+msgstr "CLFLUSHOPT -ohje"
 
 msgctxt "x86-flag"
 msgid "CLWB instruction"
-msgstr ""
+msgstr "CLWB -ohje"
 
 msgctxt "x86-flag"
 msgid "AVX-512 Prefetch"
@@ -4064,31 +4213,31 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "AVX-512 Exponential and Reciprocal"
-msgstr ""
+msgstr "AVX-512 eksponentti ja vastakosminen"
 
 msgctxt "x86-flag"
 msgid "AVX-512 Conflict Detection"
-msgstr ""
+msgstr "AVX-512 konfliktin havaitseminen"
 
 msgctxt "x86-flag"
 msgid "SHA1/SHA256 Instruction Extensions"
-msgstr ""
+msgstr "SHA1/SHA256 -ohjeiden laajennukset"
 
 msgctxt "x86-flag"
 msgid "AVX-512 Byte/Word instructions"
-msgstr ""
+msgstr "AVX-512 bitti-/sanaohjeet"
 
 msgctxt "x86-flag"
 msgid "AVX-512 128/256 Vector Length extensions"
-msgstr ""
+msgstr "AVX-512 128/256 vektorin pituuden laajennukset"
 
 msgctxt "x86-flag"
 msgid "VERW clears CPU buffers"
-msgstr ""
+msgstr "VERW poistaa CPU-buffereita"
 
 msgctxt "x86-flag"
 msgid "Flush L1D cache"
-msgstr ""
+msgstr "Lämmittää L1D-kahvipussin"
 
 msgctxt "x86-flag"
 msgid "IA32_ARCH_CAPABILITIES MSR (Intel)"
@@ -4096,19 +4245,19 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "Optimized XSAVE"
-msgstr ""
+msgstr "Optimoitu XSAVE"
 
 msgctxt "x86-flag"
 msgid "XSAVEC"
-msgstr ""
+msgstr "XSAVEC"
 
 msgctxt "x86-flag"
 msgid "XGETBV with ECX = 1"
-msgstr ""
+msgstr "XGETBV ECX = 1:n kanssa"
 
 msgctxt "x86-flag"
 msgid "XSAVES/XRSTORS"
-msgstr ""
+msgstr "XSAVES/XRSTORS"
 
 msgctxt "x86-flag"
 msgid "LLC QoS"
@@ -4116,39 +4265,39 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "LLC occupancy monitoring"
-msgstr ""
+msgstr "LLC-tilan seuranta"
 
 msgctxt "x86-flag"
 msgid "LLC total MBM monitoring"
-msgstr ""
+msgstr "LLC:n kokonaisMBM-seuranta"
 
 msgctxt "x86-flag"
 msgid "LLC local MBM monitoring"
-msgstr ""
+msgstr "LLC:n paikallinen MBM-seuranta"
 
 msgctxt "x86-flag"
 msgid "AC for split lock"
-msgstr ""
+msgstr "AC split lockille"
 
 msgctxt "x86-flag"
 msgid "CLZERO instruction"
-msgstr ""
+msgstr "CLZERO -ohjelma"
 
 msgctxt "x86-flag"
 msgid "instructions retired performance counter"
-msgstr ""
+msgstr "Ohjelmat, jätettyjen suoritustehon laskentakertojen kohdalla"
 
 msgctxt "x86-flag"
 msgid "Always save/restore FP error pointers"
-msgstr ""
+msgstr "Aina säilytä/taaseloa FP-virheviittauspisteitä"
 
 msgctxt "x86-flag"
 msgid "WBNOINVD instruction"
-msgstr ""
+msgstr "WBNOINVD -ohjelma"
 
 msgctxt "x86-flag"
 msgid "digital thermal sensor"
-msgstr ""
+msgstr "digitaalinen lämpöanturi"
 
 msgctxt "x86-flag"
 msgid "Intel Dynamic Acceleration"
@@ -4156,7 +4305,7 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "Always Running APIC Timer"
-msgstr ""
+msgstr "Aina käynnissä oleva APIC-timeri"
 
 msgctxt "x86-flag"
 msgid "Intel Power Limit Notification"
@@ -4172,147 +4321,147 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "HWP notification"
-msgstr ""
+msgstr "HWP-ilmoitus"
 
 msgctxt "x86-flag"
 msgid "HWP Activity Window"
-msgstr ""
+msgstr "HWP-toimintakäyttöliittymä"
 
 msgctxt "x86-flag"
 msgid "HWP Energy Performance Preference"
-msgstr ""
+msgstr "HWP energiatehokkuusvalinnat"
 
 msgctxt "x86-flag"
 msgid "HWP package-level request"
-msgstr ""
+msgstr "HWP-pakettitasoinen pyyntö"
 
 msgctxt "x86-flag"
 msgid "AMD Nested Page Table support"
-msgstr ""
+msgstr "AMD Nested Page Table -tuki"
 
 msgctxt "x86-flag"
 msgid "AMD LBR Virtualization support"
-msgstr ""
+msgstr "AMD LBR-virtualisointituki"
 
 msgctxt "x86-flag"
 msgid "AMD SVM locking MSR"
-msgstr ""
+msgstr "AMD SVM-lukitus MSR"
 
 msgctxt "x86-flag"
 msgid "AMD SVM next_rip save"
-msgstr ""
+msgstr "AMD SVM next_rip säilytys"
 
 msgctxt "x86-flag"
 msgid "AMD TSC scaling support"
-msgstr ""
+msgstr "AMD TSC-skalaustuki"
 
 msgctxt "x86-flag"
 msgid "AMD VMCB clean bits support"
-msgstr ""
+msgstr "AMD VMCB puhdistusbittien tuki"
 
 msgctxt "x86-flag"
 msgid "AMD flush-by-ASID support"
-msgstr ""
+msgstr "AMD flush-by-ASID-tuki"
 
 msgctxt "x86-flag"
 msgid "AMD Decode Assists support"
-msgstr ""
+msgstr "AMD Decode Assists-tuki"
 
 msgctxt "x86-flag"
 msgid "AMD filtered pause intercept"
-msgstr ""
+msgstr "AMD filtteröity pausi -intercepointi"
 
 msgctxt "x86-flag"
 msgid "AMD pause filter threshold"
-msgstr ""
+msgstr "AMD pausifiltin raja-arvo"
 
 msgctxt "x86-flag"
 msgid "Virtual Interrupt Controller"
-msgstr ""
+msgstr "Virtuaalinen interupttiohjain"
 
 msgctxt "x86-flag"
 msgid "Virtual VMSAVE VMLOAD"
-msgstr ""
+msgstr "Virtuaalinen VMSAVE VMLOAD"
 
 msgctxt "x86-flag"
 msgid "AVX512 Vector Bit Manipulation instructions"
-msgstr ""
+msgstr "AVX512 vektoribittien manipulointiohjeet"
 
 msgctxt "x86-flag"
 msgid "User Mode Instruction Protection"
-msgstr ""
+msgstr "Käyttäjämoodin ohjelmoitusturvallisuus"
 
 msgctxt "x86-flag"
 msgid "Protection Keys for Userspace"
-msgstr ""
+msgstr "Käyttäjäympäristön suojausavat"
 
 msgctxt "x86-flag"
 msgid "OS Protection Keys Enable"
-msgstr ""
+msgstr "OSiin suojausavat käytettävissä"
 
 msgctxt "x86-flag"
 msgid "Additional AVX512 Vector Bit Manipulation instructions"
-msgstr ""
+msgstr "Lisä AVX512 vektorin bittä käsitteleviä ohjeita"
 
 msgctxt "x86-flag"
 msgid "Galois Field New instructions"
-msgstr ""
+msgstr "Galois-aitan uudet ohjeet"
 
 msgctxt "x86-flag"
 msgid "Vector AES"
-msgstr ""
+msgstr "Vektorinen AES"
 
 msgctxt "x86-flag"
 msgid "Carry-Less Multiplication Double QuadWord"
-msgstr ""
+msgstr "Kaksinkertainen neljännessana -kertomus ilman carryia"
 
 msgctxt "x86-flag"
 msgid "Vector Neural Network Instructions"
-msgstr ""
+msgstr "Vektoriset neuralaisten verkkojen ohjeet"
 
 msgctxt "x86-flag"
 msgid "Support for VPOPCNT[B,W] and VPSHUF-BITQMB instructions"
-msgstr ""
+msgstr "Tukee VPOPCNT[B,W]- ja VPSHUF-BITQMB-ohjeita"
 
 msgctxt "x86-flag"
 msgid "POPCNT for vectors of DW/DQ"
-msgstr ""
+msgstr "POPCNT DW/DQ-vektoreille"
 
 msgctxt "x86-flag"
 msgid "RDPID instruction"
-msgstr ""
+msgstr "RDPID-ohje"
 
 msgctxt "x86-flag"
 msgid "Software Guard Extensions Launch Control"
-msgstr ""
+msgstr "Ohjelmistosuojauksen laajennusten käynnistyskontrolli"
 
 msgctxt "x86-flag"
 msgid "MCA overflow recovery support"
-msgstr ""
+msgstr "MCA-ylityksen palauttamisen tuki"
 
 msgctxt "x86-flag"
 msgid "uncorrectable error containment and recovery"
-msgstr ""
+msgstr "Korjamaton virheen käsittely ja palauttaminen"
 
 msgctxt "x86-flag"
 msgid "Scalable MCA"
-msgstr ""
+msgstr "Skalatiivinen MCA"
 
 msgctxt "x86-flag"
 msgid "Fast Short Rep Mov"
-msgstr ""
+msgstr "Nopea lyhyt Rep-muutos"
 
 msgctxt "x86-flag"
 msgid "Intel F00F bug"
-msgstr ""
+msgstr "Intel F00F-vika"
 
 msgctxt "x86-flag"
 msgid "FPU FDIV"
-msgstr ""
+msgstr "FPU FDIV"
 
 msgctxt "x86-flag"
 msgid "Cyrix 6x86 coma"
-msgstr ""
+msgstr "Cyrix 6x86-koma"
 
 msgctxt "x86-flag"
 msgid "AMD Erratum 383"
@@ -4324,249 +4473,255 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "Bad local APIC aka 11AP"
-msgstr ""
+msgstr "Viallinen paikallinen APIC, eli 11AP"
 
 msgctxt "x86-flag"
 msgid "FXSAVE leaks FOP/FIP/FOP"
-msgstr ""
+msgstr "FXSAVE-leetit: FOP/FIP/FOP"
 
 msgctxt "x86-flag"
 msgid "AAI65, CLFLUSH required before MONITOR"
-msgstr ""
+msgstr "AAI65: MONITOR-ohjelmaan ennen vaaditaan CLFLUSH"
 
 msgctxt "x86-flag"
 msgid "SYSRET doesn't fix up SS attrs"
-msgstr ""
+msgstr "SYSRET ei korjaa SS-oikeuksia"
 
 msgctxt "x86-flag"
 msgid "IRET to 16-bit SS corrupts ESP/RSP high bits"
-msgstr ""
+msgstr "IRET 16-bittiseen SS:ään vioittaa ESP/RSP:n yläbittit"
 
 msgctxt "x86-flag"
 msgid "Nulling a selector preserves the base"
-msgstr ""
+msgstr "Valitsimen nullointi säilyttää perustan"
 
 msgctxt "x86-flag"
 msgid "SWAPGS without input dep on GS"
-msgstr ""
+msgstr "SWAPGS ilman sisäänantoa riippuu GS:stä"
 
 msgctxt "x86-flag"
 msgid "IPI required to wake up remote CPU"
-msgstr ""
+msgstr "IPI on välttämätön kaukolaiturin CPU:n herättämiseksi"
 
 msgctxt "x86-flag"
 msgid ""
 "CPU is affected by meltdown attack and needs kernel page table isolation"
 msgstr ""
+"CPU vaikuttaa meltdown-hyökkäyksestä ja tarvitsee kernelin sivutasojen "
+"eristyksen"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by Spectre variant 1 attack with conditional branches"
 msgstr ""
+"CPU vaikuttaa Spectre variant 1 -hyökkäyksestä, jossa on ehtoiset risteykset"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by Spectre variant 2 attack with indirect branches"
 msgstr ""
+"CPU vaikuttaa Spectre variant 2 -hyökkäyksestä, jossa on epäsuorat "
+"risteykset"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by speculative store bypass attack"
-msgstr ""
+msgstr "CPU vaikuttaa spekulatiivisen varaston ohittohyökkäyksestä"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by L1 Terminal Fault"
-msgstr ""
+msgstr "CPU vaikuttaa L1 Terminal Faultista"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by Microarchitectual data sampling"
-msgstr ""
+msgstr "CPU vaikuttaa mikroarkitektuurillisesta datan näytteenottosta"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by speculation through SWAPGS"
-msgstr ""
+msgstr "CPU vaikuttaa spekuloinnista SWAPGS:n kautta"
 
 msgctxt "x86-flag"
 msgid "CPU may incur MCE during certain page attribute changes"
-msgstr ""
+msgstr "CPU voi aiheuttaa MCE:tä tietyissä sivuominaisuuden muutoksissa"
 
 msgctxt "x86-flag"
 msgid "CPU may leak RNG bits if not mitigated"
-msgstr ""
+msgstr "CPU voi vuotaa RNG-bittejä, jos sitä ei lievennetä"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by Proccesor MMIO Stale Data vulnerbilities"
-msgstr ""
+msgstr "CPU vaikuttaa Proccesor MMIO Stale Data-haavoittuvuuksilta"
 
 msgctxt "x86-flag"
 msgid "MMIO State Data status is unknown"
-msgstr ""
+msgstr "MMIO State Data-tilan tila on tuntematon"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by RETBleed"
-msgstr ""
+msgstr "CPU vaikuttaa RETBleediltä"
 
 msgctxt "x86-flag"
 msgid "EIBRS is vulnerable to Post Barrier Address Predictions"
-msgstr ""
+msgstr "EIBRS on haavoittuvainen Post Barrier Address Predictioiden kohdalla"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by Gather Data Sampling"
-msgstr ""
+msgstr "CPU vaikuttaa Gather Data Samplingilta"
 
 msgctxt "x86-flag"
 msgid "AMD BTB untrain RETs"
-msgstr ""
+msgstr "AMD BTB ei harjoita RET-jaostoja"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by Branch History Injection"
-msgstr ""
+msgstr "CPU vaikuttaa Branch History Injectionilta"
 
 msgctxt "x86-flag"
 msgid "IBPB omits return target predictions"
-msgstr ""
+msgstr "IBPB jättää pois return target-päätelmät"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by Spectre variant 2 attack between user processes"
 msgstr ""
+"CPU vaikuttaa Spectre variant 2 -hyökkäykseltä käyttäjäprosesseiden välillä"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by Indirect Target Selection"
-msgstr ""
+msgstr "CPU vaikuttaa Indirect Target Selectionilta"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by ITS, VMX is not affected"
-msgstr ""
+msgstr "CPU vaikuttaa ITS:llä; VMX ei vaikuta"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by Transient Scheduler Attacks"
-msgstr ""
+msgstr "CPU vaikuttaa Transient Scheduler -hyökkäyksiltä"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by VMSCAPE attacks from guests"
-msgstr ""
+msgstr "CPU vaikuttaa VMSCAPE-hyökkäyksiltä vierailijoilta"
 
 msgctxt "x86-flag"
 msgid "temperature sensor"
-msgstr ""
+msgstr "lämpötilansensori"
 
 msgctxt "x86-flag"
 msgid "frequency id control"
-msgstr ""
+msgstr "taajuus ID-kontrolli"
 
 msgctxt "x86-flag"
 msgid "voltage id control"
-msgstr ""
+msgstr "jännite ID-kontrolli"
 
 msgctxt "x86-flag"
 msgid "thermal trip"
-msgstr ""
+msgstr "lämpöisko"
 
 msgctxt "x86-flag"
 msgid "hardware thermal control"
-msgstr ""
+msgstr "laitteiston lämpökontrolli"
 
 msgctxt "x86-flag"
 msgid "software thermal control"
-msgstr ""
+msgstr "ohjelmistolämpökontrolli"
 
 msgctxt "x86-flag"
 msgid "100 MHz multiplier control"
-msgstr ""
+msgstr "100 MHz kertojakontrolli"
 
 msgctxt "x86-flag"
 msgid "hardware P-state control"
-msgstr ""
+msgstr "laitteiston P-tilakontrolli"
 
 msgctxt "x86-flag"
 msgid "core performance boost"
-msgstr ""
+msgstr "ytimen suorituskyvyn lisäys"
 
 msgctxt "x86-flag"
 msgid "Readonly aperf/mperf"
-msgstr ""
+msgstr "lukitsematon aperf/mperf"
 
 msgctxt "x86-flag"
 msgid "processor feedback interface"
-msgstr ""
+msgstr "prosessorin palautteenväline"
 
 msgctxt "x86-flag"
 msgid "accumulated power mechanism"
-msgstr ""
+msgstr "kertyneen energian mekanismi"
 
 msgid "Interfaces"
-msgstr ""
+msgstr "Liitännät"
 
 msgid "IP Connections"
-msgstr ""
+msgstr "IP-yhteydet"
 
 msgid "Routing Table"
-msgstr ""
+msgstr "Reititystaulu"
 
 msgid "ARP Table"
-msgstr ""
+msgstr "ARP-taulu"
 
 msgid "DNS Servers"
-msgstr ""
+msgstr "DNS-palvelimet"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Statistics"
 msgstr "Tilastot"
 
 msgid "Shared Directories"
-msgstr ""
+msgstr "Yhteiset katalogit"
 
 # Matched against installed GNOME translation catalogs.
 msgid "IP Address"
 msgstr "IP-osoite"
 
 msgid "MAC Address"
-msgstr ""
+msgstr "MAC-osoite"
 
 msgid "SAMBA"
-msgstr ""
+msgstr "SAMBA"
 
 msgid "NFS"
-msgstr ""
+msgstr "NFS"
 
 msgid "Name Servers"
-msgstr ""
+msgstr "Nimenpalvelimet"
 
 msgid "Connections"
-msgstr ""
+msgstr "Yhteydet"
 
 msgid "Local Address"
-msgstr ""
+msgstr "Paikallinen osoite"
 
 msgid "Foreign Address"
-msgstr ""
+msgstr "Vierasosoite"
 
 # Matched against installed GNOME translation catalogs.
 msgid "State"
 msgstr "Tila"
 
 msgid "Sent"
-msgstr ""
+msgstr "Saatet"
 
 msgid "Received"
-msgstr ""
+msgstr "Saatu"
 
 msgid "IP routing table"
-msgstr ""
+msgstr "IP-kiertopöytä"
 
 msgid "Destination/Gateway"
-msgstr ""
+msgstr "Sijainti/Gateway"
 
 msgid "Mask"
-msgstr ""
+msgstr "Maski"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Network"
 msgstr "Verkko"
 
 msgid "Gathers information about this computer's network connection"
-msgstr ""
+msgstr "Kerää tietoja tämän tietokoneen verkkoyhteydestä"
 
 msgctxt "wi-op-mode"
 msgid "Auto"
-msgstr ""
+msgstr "Automaattinen"
 
 msgctxt "wi-op-mode"
 msgid "Ad-Hoc"
@@ -4574,23 +4729,23 @@ msgstr ""
 
 msgctxt "wi-op-mode"
 msgid "Managed"
-msgstr ""
+msgstr "Hallittu"
 
 msgctxt "wi-op-mode"
 msgid "Master"
-msgstr ""
+msgstr "Käyttöjärjestelmä"
 
 msgctxt "wi-op-mode"
 msgid "Repeater"
-msgstr ""
+msgstr "Toisto"
 
 msgctxt "wi-op-mode"
 msgid "Secondary"
-msgstr ""
+msgstr "Toissijainen"
 
 msgctxt "wi-op-mode"
 msgid "(Unknown)"
-msgstr ""
+msgstr "(Tuntematon)"
 
 msgctxt "net-if-type"
 msgid "Ethernet"
@@ -4602,15 +4757,15 @@ msgstr ""
 
 msgctxt "net-if-type"
 msgid "Point-to-Point"
-msgstr ""
+msgstr "Piste-piste"
 
 msgctxt "net-if-type"
 msgid "Wireless"
-msgstr ""
+msgstr "Langaton"
 
 msgctxt "net-if-type"
 msgid "Virtual Point-to-Point (TUN)"
-msgstr ""
+msgstr "Virtuaalinen point-to-point (TUN)"
 
 msgctxt "net-if-type"
 msgid "Ethernet (TAP)"
@@ -4618,144 +4773,144 @@ msgstr ""
 
 msgctxt "net-if-type"
 msgid "Parallel Line Internet Protocol"
-msgstr ""
+msgstr "Paralleelinen linjainen Internet-protokolla"
 
 msgctxt "net-if-type"
 msgid "Infrared"
-msgstr ""
+msgstr "Infrapuna"
 
 msgctxt "net-if-type"
 msgid "Serial Line Internet Protocol"
-msgstr ""
+msgstr "Serial Line Internet-protokolla"
 
 msgctxt "net-if-type"
 msgid "Integrated Services Digital Network"
-msgstr ""
+msgstr "Integroitujen palvelujen digitaalinen verkko"
 
 msgctxt "net-if-type"
 msgid "IPv6-over-IPv4 Tunnel"
-msgstr ""
+msgstr "IPv6-over-IPv4 tunnele"
 
 msgctxt "net-if-type"
 msgid "VMWare Virtual Network Interface (NAT)"
-msgstr ""
+msgstr "VMWare:n virtuaalinen verkkoliitäntä (NAT)"
 
 msgctxt "net-if-type"
 msgid "VMWare Virtual Network Interface"
-msgstr ""
+msgstr "VMWare:n virtuaalinen verkkoliitäntä"
 
 msgctxt "net-if-type"
 msgid "Personal Area Network (PAN)"
-msgstr ""
+msgstr "Yksityisalueverkko (PAN)"
 
 msgctxt "net-if-type"
 msgid "Bluetooth"
-msgstr ""
+msgstr "Bluetooth"
 
 msgctxt "net-if-type"
 msgid "Bridge Interface"
-msgstr ""
+msgstr "Silta-ohjainliitäntä"
 
 msgctxt "net-if-type"
 msgid "Hamachi Virtual Personal Network"
-msgstr ""
+msgstr "Hamachi virtuaalinen yksityisverkko"
 
 msgctxt "net-if-type"
 msgid "Intermediate Functional Block"
-msgstr ""
+msgstr "Välivaikeavirtauslöyhä"
 
 msgctxt "net-if-type"
 msgid "GRE Network Tunnel"
-msgstr ""
+msgstr "GRE-verkkotunneli"
 
 msgctxt "net-if-type"
 msgid "Mesh Network"
-msgstr ""
+msgstr "Mesh-verkko"
 
 msgctxt "net-if-type"
 msgid "Wireless Master Interface"
-msgstr ""
+msgstr "Langaton pääohjainliitäntä"
 
 msgctxt "net-if-type"
 msgid "VirtualBox Virtual Network Interface"
-msgstr ""
+msgstr "VirtualBox -virtuaaliverkkoliitäntä"
 
 msgctxt "net-if-type"
 msgid "Wireless (WAN)"
-msgstr ""
+msgstr "Langaton (WAN)"
 
 msgctxt "net-if-type"
 msgid "(Unknown)"
-msgstr ""
+msgstr "(Tuntematon)"
 
 msgid "Network Interfaces"
-msgstr ""
+msgstr "Verkkoliitännät"
 
 msgid "None Found"
-msgstr ""
+msgstr "Ei löytynyt"
 
 msgid "Network Adapter Properties"
-msgstr ""
+msgstr "Verkkosovitinominaisuudet"
 
 msgid "Interface Type"
-msgstr ""
+msgstr "Navigointityyppi"
 
 msgid "Hardware Address (MAC)"
-msgstr ""
+msgstr "Käyttöelektroninen osoite (MAC)"
 
 msgid "MTU"
-msgstr ""
+msgstr "MTU"
 
 msgid "Transfer Details"
-msgstr ""
+msgstr "Siirtoyksityiskohdat"
 
 msgid "Bytes Received"
-msgstr ""
+msgstr "Saadut bytit"
 
 msgid "Bytes Sent"
-msgstr ""
+msgstr "Siirretyt bytit"
 
 msgid "dBm"
-msgstr ""
+msgstr "dBm"
 
 msgid "mW"
-msgstr ""
+msgstr "mW"
 
 msgid "Wireless Properties"
-msgstr ""
+msgstr "Langaton ominaisuudet"
 
 msgid "Network Name (SSID)"
-msgstr ""
+msgstr "Verkon nimi (SSID)"
 
 msgid "Bit Rate"
-msgstr ""
+msgstr "Bitnopeus"
 
 msgid "Transmission Power"
-msgstr ""
+msgstr "Siirtovahvuus"
 
 msgid "Link Quality"
-msgstr ""
+msgstr "Liitännän laatu"
 
 msgid "Signal / Noise"
-msgstr ""
+msgstr "Signaali / häiriö"
 
 msgid "Internet Protocol (IPv4)"
-msgstr ""
+msgstr "Internet-protokolla (IPv4)"
 
 msgid "(Not set)"
-msgstr ""
+msgstr "(Ei asetettu)"
 
 msgid "Broadcast Address"
-msgstr ""
+msgstr "Välitysosoite"
 
 msgid "Benchmark stopped"
-msgstr ""
+msgstr "Benchmarkin suoritus lopetettiin"
 
 msgid "Benchmark failed. Check that the required tools are installed."
-msgstr ""
+msgstr "Benchmark epäonnistui. Tarkista, että vaaditut työkalut on asennettu."
 
 msgid "Running benchmark…"
-msgstr ""
+msgstr "Suoritetaan benchmark…"
 
 # Matched against installed GNOME translation catalogs.
 msgid "_Stop"
@@ -4763,151 +4918,154 @@ msgstr "_Pysäytä"
 
 msgid "System information and benchmarks for UFlinux, based on HardInfo2."
 msgstr ""
+"Järjestelmätiedot ja benchmarkit UFlinux:lle, perustuen HardInfo2:hen."
 
 msgid "_Generate Report"
-msgstr ""
+msgstr "_Generoi raportti"
 
 msgid "_Download Data…"
-msgstr ""
+msgstr "_Lataa tiedot…"
 
 msgid "_Copy to Clipboard"
-msgstr ""
+msgstr "_Kopioi klippeeseen"
 
 msgid "Search _Pages"
-msgstr ""
+msgstr "Etsi _sivuja"
 
 msgid "_Refresh"
-msgstr ""
+msgstr "_Päivitä"
 
 msgid "Show _Side Pane"
-msgstr ""
+msgstr "Näytä _sivupaneeli"
 
 # Matched against installed GNOME translation catalogs.
 msgid "_Search"
 msgstr "_Haku"
 
 msgid "Download Data on _Startup"
-msgstr ""
+msgstr "Lataa tiedot _Startupista"
 
 msgid "Project _Website"
-msgstr ""
+msgstr "Projekti _verkkosivusto"
 
 msgid "HardInfo2 User _Guide"
-msgstr ""
+msgstr "HardInfo2-käyttäjän _opas"
 
 msgid "Open in _Store"
-msgstr ""
+msgstr "Avaa _kaupassa"
 
 msgid "_Report bug"
-msgstr ""
+msgstr "_raportoi virhe"
 
 msgid "_About System Information"
-msgstr ""
+msgstr "_systeemitietojen kohdasta"
 
 msgid "_Quit"
-msgstr ""
+msgstr "_Lopeta"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Overview"
 msgstr "Yleisnäkymä"
 
 msgid "Toggle Sidebar"
-msgstr ""
+msgstr "Sivupalkki päälle/pois"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Main Menu"
 msgstr "Päävalikko"
 
 msgid "Find in Table"
-msgstr ""
+msgstr "Löytää tietueesta"
 
 msgid "Find in table"
-msgstr ""
+msgstr "Löytää tietueesta"
 
 msgid "Search pages"
-msgstr ""
+msgstr "Etsi sivuja"
 
 msgid "No matching pages"
-msgstr ""
+msgstr "Ei sovelluviä sivuja"
 
 msgid "Could not generate the report"
-msgstr ""
+msgstr "Ei voitu luoda raportti"
 
 msgid "Could not save report"
-msgstr ""
+msgstr "Ei voitu tallentaa raportti"
 
 # Matched against installed GNOME translation catalogs.
 msgid "_Close"
 msgstr "_Sulje"
 
 msgid "Report saved"
-msgstr ""
+msgstr "Raportti säilytetty"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Open"
 msgstr "Avaa"
 
 msgid "Generating report…"
-msgstr ""
+msgstr "Raportin luominen…"
 
 msgid "Save Report"
-msgstr ""
+msgstr "Säilytä raportti"
 
 msgid "Generate Report"
-msgstr ""
+msgstr "Luota raportti"
 
 msgid "_Save…"
-msgstr ""
+msgstr "_Säilytä…"
 
 msgid "Plain Text"
-msgstr ""
+msgstr "Yksinkertainen teksti"
 
 msgid "Shell Dump"
-msgstr ""
+msgstr "Shell-dump"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Format"
 msgstr "Muoto"
 
 msgid "Sections"
-msgstr ""
+msgstr "Osat"
 
 msgid ""
 "Reports may contain personal data. Only existing benchmark results are "
 "included."
 msgstr ""
+"Raportit voivat sisältää henkilötietoja. Mukaan otetaan vain olemassa olevat"
+" vertailutulokset."
 
 msgid "All"
-msgstr ""
+msgstr "Kaikki"
 
 msgid "No matches"
-msgstr ""
+msgstr "Ei osumia"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Copied to clipboard"
 msgstr "Kopioitu leikepöydälle"
 
 msgid "Copy All Text"
-msgstr ""
+msgstr "Kopioi koko teksti"
 
 msgid "Copy Selected Row"
-msgstr ""
+msgstr "Kopioi valittu rivi"
 
 msgid "Copy All Rows"
-msgstr ""
+msgstr "Kopioi kaikki rivit"
 
 # Matched against installed GNOME translation catalogs.
 msgid "URL"
 msgstr "URL-osoite"
 
 msgid "Support URL"
-msgstr ""
+msgstr "Tuki URL"
 
 msgid "Wikipedia"
-msgstr ""
+msgstr "Wikipedia"
 
 msgid "Progress"
-msgstr ""
+msgstr "Edistyminen"
 
 msgid "Extra1"
 msgstr ""
@@ -4920,52 +5078,55 @@ msgid "Unavailable"
 msgstr "Ei saatavilla"
 
 msgid "No information available"
-msgstr ""
+msgstr "Ei tietoja saatavilla"
 
 msgid "System Overview"
-msgstr ""
+msgstr "Järjestelmän katsaus"
 
 msgid "Hardware"
-msgstr ""
+msgstr "Laitteisto"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Software"
 msgstr "Ohjelmisto"
 
 msgid "Information unavailable"
-msgstr ""
+msgstr "Tiedot eivät ole saatavilla"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Dismiss"
 msgstr "Hylkää"
 
 msgid "Run Benchmark"
-msgstr ""
+msgstr "Käytä benchmarkia"
 
 msgid "No data available"
-msgstr ""
+msgstr "Ei dataa saatavilla"
 
 msgid "No entries were found for this section. Refresh to check again."
 msgstr ""
+"Tämän osion osalta ei löytynyt merkintöjä. Päivitä ja tarkista uudelleen."
 
 #, c-format
 msgid "Invalid download for %s"
-msgstr ""
+msgstr "Virheellinen lataus %s:lle"
 
 msgid "Data downloaded"
-msgstr ""
+msgstr "Data on ladattu"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Cancel"
 msgstr "Peru"
 
 msgid "Download Data"
-msgstr ""
+msgstr "Lataa tiedot"
 
 msgid "Download"
-msgstr ""
+msgstr "Lataa"
 
 msgid ""
 "Download databases from HardInfo2. Hardware details and benchmark results "
 "stay on this computer."
 msgstr ""
+"Lataa tietokannat HardInfo2:stä. Koneen kuvaus- ja laitteistodet sekä "
+"vertailutulokset säilyvät tässä tietokoneessa."

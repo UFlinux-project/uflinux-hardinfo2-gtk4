@@ -12,40 +12,40 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 msgid "Little Endian"
-msgstr ""
+msgstr "Lyts-Endian"
 
 msgid "Big Endian"
-msgstr ""
+msgstr "Grut-Endian"
 
 msgid "Frequency Scaling"
-msgstr ""
+msgstr "Frekwinsjeskalering"
 
 msgid "Minimum"
 msgstr ""
 
 msgid "kHz"
-msgstr ""
+msgstr "kHz"
 
 msgid "Maximum"
 msgstr ""
 
 msgid "Current"
-msgstr ""
+msgstr "Strom"
 
 msgid "Transition Latency"
-msgstr ""
+msgstr "Oerdrachtlatinsje"
 
 msgid "ns"
-msgstr ""
+msgstr "ns"
 
 msgid "Governor"
-msgstr ""
+msgstr "Regulator"
 
 msgid "Driver"
 msgstr ""
 
 msgid "(Not Available)"
-msgstr ""
+msgstr "(Net beskikber)"
 
 msgid "Socket"
 msgstr ""
@@ -54,26 +54,26 @@ msgid "Core"
 msgstr ""
 
 msgid "Book"
-msgstr ""
+msgstr "Boek"
 
 msgid "Drawer"
-msgstr ""
+msgstr "Lade"
 
 msgid "Topology"
 msgstr ""
 
 msgid "ID"
-msgstr ""
+msgstr "ID"
 
 msgid "BIOS Information"
-msgstr ""
+msgstr "BIOS Ynformaasje"
 
 # Matched against installed GNOME translation catalogs.
 msgid "System"
 msgstr "Systeem"
 
 msgid "Base Board"
-msgstr ""
+msgstr "Basisbord"
 
 msgid "Chassis"
 msgstr ""
@@ -82,121 +82,121 @@ msgid "Processor"
 msgstr ""
 
 msgid "Memory Controller"
-msgstr ""
+msgstr "Geheugencontroller"
 
 msgid "Memory Module"
-msgstr ""
+msgstr "Geheugemodule"
 
 msgid "Cache"
 msgstr ""
 
 msgid "Port Connector"
-msgstr ""
+msgstr "Poartekonnektor"
 
 msgid "System Slots"
-msgstr ""
+msgstr "Systeemslots"
 
 msgid "On Board Devices"
-msgstr ""
+msgstr "Apparaten op it board"
 
 msgid "OEM Strings"
-msgstr ""
+msgstr "OEM-strings"
 
 msgid "System Configuration Options"
-msgstr ""
+msgstr "Opsjes foar systeemkonfiguraasje"
 
 msgid "BIOS Language"
-msgstr ""
+msgstr "BIOS Taal"
 
 msgid "Group Associations"
-msgstr ""
+msgstr "Groepassosiaasjes"
 
 msgid "System Event Log"
-msgstr ""
+msgstr "Systeemevenemintlog"
 
 msgid "Physical Memory Array"
-msgstr ""
+msgstr "Fysike geheugenarray"
 
 msgid "Memory Device"
-msgstr ""
+msgstr "Geheugenapparaat"
 
 msgid "32-bit Memory Error"
-msgstr ""
+msgstr "32-bit-geheugenfout"
 
 msgid "Memory Array Mapped Address"
-msgstr ""
+msgstr "Adres fan de mapte geheugenarray"
 
 msgid "Memory Device Mapped Address"
-msgstr ""
+msgstr "Adres fan it mapte geheugenapparaat"
 
 msgid "Built-in Pointing Device"
-msgstr ""
+msgstr "Ynboude wizigingsapparaat"
 
 msgid "Portable Battery"
-msgstr ""
+msgstr "Draachbere batterij"
 
 msgid "System Reset"
-msgstr ""
+msgstr "Systeemreset"
 
 msgid "Hardware Security"
-msgstr ""
+msgstr "Hardwarefeiligens"
 
 msgid "System Power Controls"
-msgstr ""
+msgstr "Systeemkrêftkontrôles"
 
 msgid "Voltage Probe"
-msgstr ""
+msgstr "Spanningssonde"
 
 msgid "Cooling Device"
-msgstr ""
+msgstr "Koelapparaat"
 
 msgid "Temperature Probe"
-msgstr ""
+msgstr "Temperatuersonde"
 
 msgid "Electrical Current Probe"
-msgstr ""
+msgstr "Elektryske stroomsonde"
 
 msgid "Out-of-band Remote Access"
-msgstr ""
+msgstr "Remote tagong bûten it band"
 
 msgid "Boot Integrity Services"
-msgstr ""
+msgstr "Boot-yntegriteitsdiensten"
 
 msgid "System Boot"
-msgstr ""
+msgstr "Systeemboot"
 
 msgid "64-bit Memory Error"
-msgstr ""
+msgstr "64-bit geheugenfout"
 
 msgid "Management Device"
-msgstr ""
+msgstr "Behearapparaat"
 
 msgid "Management Device Component"
-msgstr ""
+msgstr "Komponint fan it behearapparaat"
 
 msgid "Management Device Threshold Data"
-msgstr ""
+msgstr "Datalimyt fan it behearapparaat"
 
 msgid "Memory Channel"
-msgstr ""
+msgstr "Geheugenkanal"
 
 msgid "IPMI Device"
-msgstr ""
+msgstr "IPMI-apparaat"
 
 msgid "Power Supply"
-msgstr ""
+msgstr "Stroomfoarsjenning"
 
 msgid "Additional Information"
-msgstr ""
+msgstr "Ekstra ynformaasje"
 
 msgid "Onboard Device"
-msgstr ""
+msgstr "Oanbordapparaat"
 
 msgid "Invalid chassis type (0)"
-msgstr ""
+msgstr "Ongjildich chassistype (0)"
 
 msgid "Unknown chassis type"
-msgstr ""
+msgstr "Onbekend chassistype"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Desktop"
@@ -209,103 +209,105 @@ msgid "Pizza Box"
 msgstr ""
 
 msgid "Mini Tower"
-msgstr ""
+msgstr "Mini-touwer"
 
 msgid "Tower"
-msgstr ""
+msgstr "Touwer"
 
 msgid "Portable"
-msgstr ""
+msgstr "Draachber"
 
 msgid "Laptop"
 msgstr ""
 
 msgid "Notebook"
-msgstr ""
+msgstr "Notebok"
 
 msgid "Handheld"
 msgstr ""
 
 msgid "Docking Station"
-msgstr ""
+msgstr "Dockingstasjon"
 
 msgid "All-in-one"
 msgstr ""
 
 msgid "Subnotebook"
-msgstr ""
+msgstr "Subnotebok"
 
 msgid "Space-saving"
-msgstr ""
+msgstr "Plakbesparjend"
 
 msgid "Lunch Box"
-msgstr ""
+msgstr "Lunchbox"
 
 msgid "Main Server Chassis"
-msgstr ""
+msgstr "Haadserverchassis"
 
 msgid "Expansion Chassis"
-msgstr ""
+msgstr "Expansjekastje"
 
 msgid "Sub Chassis"
-msgstr ""
+msgstr "Subkastje"
 
 msgid "Bus Expansion Chassis"
-msgstr ""
+msgstr "Bus-expansjekastje"
 
 msgid "Peripheral Chassis"
-msgstr ""
+msgstr "Perifeerkastje"
 
 msgid "RAID Chassis"
-msgstr ""
+msgstr "RAID-kastje"
 
 msgid "Rack Mount Chassis"
-msgstr ""
+msgstr "Rackmontagekastje"
 
 msgid "Sealed-case PC"
-msgstr ""
+msgstr "PC mei sluten behuizing"
 
 msgid "Multi-system"
-msgstr ""
+msgstr "Multi-systeem"
 
 msgid "CompactPCI"
-msgstr ""
+msgstr "CompactPCI"
 
 msgid "AdvancedTCA"
-msgstr ""
+msgstr "AdvancedTCA"
 
 msgid "Blade"
 msgstr ""
 
 msgid "Blade Enclosing"
-msgstr ""
+msgstr "Blade-omhulding"
 
 msgid "Tablet"
 msgstr ""
 
 msgid "Convertible"
-msgstr ""
+msgstr "Ombouwber"
 
 msgid "Detachable"
-msgstr ""
+msgstr "Ôfneemberlik"
 
 msgid "IoT Gateway"
-msgstr ""
+msgstr "IoT-poarte"
 
 msgid "Embedded PC"
-msgstr ""
+msgstr "Ynbêde PC"
 
 msgid "Mini PC"
-msgstr ""
+msgstr "Mini-PC"
 
 msgid "Stick PC"
-msgstr ""
+msgstr "Stick-PC"
 
 #, c-format
 msgid ""
 "Copyright (C) 2003-2023 L. A. F. Pereira. 2024-%d Hardinfo2 Project.\n"
 "\n"
 msgstr ""
+"Auteursrjocht (C) 2003-2023 L. A. F. Pereira. 2024-%d Hardinfo2 Project.\n"
+"\n"
 
 #, c-format
 msgid ""
@@ -320,277 +322,297 @@ msgid ""
 "  Locale         :  %s\n"
 "  Compiled for   :  %s\n"
 msgstr ""
+"Opties by de kompilaasje:\n"
+"  Releaseferzje:  %s (%s)\n"
+"  LibSoup-ferzje:  %s\n"
+"  OpenGL-ferzje :  %s\n"
+"  Vulkan-ferzje :  %s\n"
+"  GTK-ferzje    :  %s\n"
+"  Gegevens           :  %s\n"
+"  Biblioteek        :  %s\n"
+"  Locale         :  %s\n"
+"  Kompilearre foar   :  %s\n"
 
 #, c-format
 msgid "Unknown benchmark ``%s''\n"
-msgstr ""
+msgstr "Onbekende benchmark ``%s''\n"
 
 msgid "Don't know what to do. Exiting."
-msgstr ""
+msgstr "Ik wit net wat ik dwaan moat. Útgean."
 
 msgid "(None)"
-msgstr ""
+msgstr "(Gjin)"
 
 #, c-format
 msgid "%d day"
 msgid_plural "%d days"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d dei"
+msgstr[1] "%d dagen"
 
 #, c-format
 msgid "%d hour"
 msgid_plural "%d hours"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d oere"
+msgstr[1] "%d oeren"
 
 #, c-format
 msgid "%d minute"
 msgid_plural "%d minutes"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d minút"
+msgstr[1] "%d minúten"
 
 #, c-format
 msgid "%d second"
 msgid_plural "%d seconds"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d sekonde"
+msgstr[1] "%d sekonden"
 
 #, c-format
 msgid "%.1f B"
-msgstr ""
+msgstr "%.1f B"
 
 #, c-format
 msgid "%.1f KiB"
-msgstr ""
+msgstr "%.1f KiB"
 
 #, c-format
 msgid "%.1f MiB"
-msgstr ""
+msgstr "%.1f MiB"
 
 #, c-format
 msgid "%.1f GiB"
-msgstr ""
+msgstr "%.1f GiB"
 
 #, c-format
 msgid "%.1f TiB"
-msgstr ""
+msgstr "%.1f TiB"
 
 #, c-format
 msgid "%.1f PiB"
-msgstr ""
+msgstr "%.1f PiB"
 
 msgid "do not print status messages to standard output"
-msgstr ""
+msgstr "print statusberjochten net út nei standertútfier"
 
 msgid "creates a report and prints to standard output"
-msgstr ""
+msgstr "makket in rapport en printet út nei standertútfier"
 
 msgid "chooses a report format ([text], html)"
-msgstr ""
+msgstr "kiest in rapportformaat ([text], html)"
 
 msgid "search for a topic in CLI report (-t getlist shows available)"
-msgstr ""
+msgstr "sykje nei in ûnderwerp yn CLI-rapport (-t getlist toant beskikber)"
 
 msgid "search for a topic in Cached CLI report (-t getlist shows available)"
 msgstr ""
+"sykje nei in ûnderwerp yn Cached CLI-rapport (-t getlist toant beskikber)"
 
 msgid "run single benchmark eg. -b 'FPU FFT' (Default all Benchmarks runs)"
 msgstr ""
+"rinne ien benchmark, bygelyks -b 'FPU FFT' (Standert: alle benchmarks rinne)"
 
 msgid "Deprecated. Benchmark uploads have been removed."
-msgstr ""
+msgstr "Ferâldere. Benchmark-uploads binne fuorthelle."
 
 msgid "benchmark result format ([short], conf, shell)"
-msgstr ""
+msgstr "benchmarkresultaatformaat ([short], conf, shell)"
 
 msgid ""
 "maximum number of benchmark results to include (-1 for no limit, default is "
 "250)"
 msgstr ""
+"maksimaal oantal benchmarkresultaten dat mei moat (-1 foar gjin limyt, "
+"standert is 250)"
 
 msgid "shows program version and quit"
-msgstr ""
+msgstr "toant programma-ferzje en ôfslute"
 
 msgid "do not run benchmarks"
-msgstr ""
+msgstr "rinn gjin benchmarks"
 
 msgid "show all details"
-msgstr ""
+msgstr "werj alle details"
 
 msgid "- System Information and Benchmark"
-msgstr ""
+msgstr "- Systeemynformaasje en benchmark"
 
 #, c-format
 msgid ""
 "Unrecognized arguments.\n"
 "Try ``%s --help'' for more information.\n"
 msgstr ""
+"Net erkende arguminten.\n"
+"Besykje ``%s --help'' foar mear ynformaasje.\n"
 
 msgid "The --user-note option is ignored. Benchmark uploads have been removed."
 msgstr ""
+"De --user-note opsje wurdt net rekken holden. De benchmark-uploads binne "
+"fuorthelle."
 
 #, c-format
 msgid "Scanning: %s..."
-msgstr ""
+msgstr "Skennen: %s..."
 
 msgid "Done."
-msgstr ""
+msgstr "Klear."
 
 msgid "Update vendor list"
-msgstr ""
+msgstr "Ferwize de leveransierslist bywurkje"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Unknown"
 msgstr "Ûnbekend"
 
 msgid "(Unknown)"
-msgstr ""
+msgstr "(Onbekend)"
 
 msgid "UFlinux System Information"
-msgstr ""
+msgstr "UFlinux Systeemynformaasje"
 
 msgid "RAM"
-msgstr ""
+msgstr "RAM"
 
 msgid "This Machine"
-msgstr ""
+msgstr "Dit apparaat"
 
 msgid "Results"
-msgstr ""
+msgstr "Resultaten"
 
 msgid "GPU"
-msgstr ""
+msgstr "GPU"
 
 msgid "Storage"
-msgstr ""
+msgstr "Opslach"
 
 msgid "CPU Config"
-msgstr ""
+msgstr "CPU-ynstellingen"
 
 msgid "CPU"
-msgstr ""
+msgstr "CPU"
 
 msgid "Benchmarks"
 msgstr ""
 
 msgid "Perform tasks and compare with other systems"
-msgstr ""
+msgstr "Taak útfiere en fergelykje mei oare systemen"
 
 msgid "Benchmark comparisons"
-msgstr ""
+msgstr "Benchmarkfergelykingen"
 
 msgid "MHz"
-msgstr ""
+msgstr "MHz"
 
 #, c-format
 msgid "%d physical processor"
 msgid_plural "%d physical processors"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d fysike prosessor"
+msgstr[1] "%d fysike prosessors"
 
 #, c-format
 msgid "%d core"
 msgid_plural "%d cores"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d kearn"
+msgstr[1] "%d kearren"
 
 #, c-format
 msgid "%d thread"
 msgid_plural "%d threads"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d draad"
+msgstr[1] "%d draden"
 
 #, c-format
 msgid "%d NUMA node"
 msgid_plural "%d NUMA nodes"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d NUMA-node"
+msgstr[1] "%d NUMA-nodes"
 
 #, c-format
 msgid "%s; %s across %s; %s"
-msgstr ""
+msgstr "%s; %s oer %s; %s"
 
 #, c-format
 msgid "%s; %s; %s"
-msgstr ""
+msgstr "%s; %s; %s"
 
 msgid "MiB"
-msgstr ""
+msgstr "MiB"
 
 msgid "kiB"
-msgstr ""
+msgstr "kiB"
 
 #, c-format
 msgid "%d-bit"
 msgstr ""
 
 msgid "Benchmark Result"
-msgstr ""
+msgstr "Benchmarkresultaat"
 
 msgid "Threads"
 msgstr ""
 
 msgid "Elapsed Time"
-msgstr ""
+msgstr "Ferlopen tiid"
 
 msgid "seconds"
-msgstr ""
+msgstr "sekonden"
 
 msgid "Revision"
-msgstr ""
+msgstr "Revisje"
 
 msgid "Extra Information"
-msgstr ""
+msgstr "Ekstra ynformaasje"
 
 msgid "Note"
-msgstr ""
+msgstr "Notysje"
 
 msgid ""
 "This result is from an old version of HardInfo. Results might not be "
 "comparable to current version. Some details are missing."
 msgstr ""
+"Dit resultaat komt út in âlde ferzje fan HardInfo. De resultaten kinne net "
+"fergelykber wêze mei de hjoeddeistige ferzje. Guon details binne ôfwêzich."
 
 msgid "Machine"
-msgstr ""
+msgstr "Masine"
 
 msgid "Board"
-msgstr ""
+msgstr "Bord"
 
 msgid "Machine Type"
-msgstr ""
+msgstr "Masinetype"
 
 msgid "CPU Name"
-msgstr ""
+msgstr "CPU-naam"
 
 msgid "CPU Description"
-msgstr ""
+msgstr "CPU-beskriuwing"
 
 msgid "Threads Available"
-msgstr ""
+msgstr "Beskikbere threads"
 
 msgid "OpenGL Renderer"
-msgstr ""
+msgstr "OpenGL-renderer"
 
 msgid "Memory"
-msgstr ""
+msgstr "Geheue"
 
 msgid "Pointer Size"
-msgstr ""
+msgstr "Pointergrutte"
 
 msgid "Benchmark"
 msgstr ""
 
 msgid "Result"
-msgstr ""
+msgstr "Resultaat"
 
 msgid "Linux Kernel"
-msgstr ""
+msgstr "Linux-kernel"
 
 msgid "Linux OS"
-msgstr ""
+msgstr "Linux-bestjoeringssysteem"
 
 msgid "Physical Memory"
-msgstr ""
+msgstr "Fysyk geheue"
 
 msgid "Handles"
 msgstr ""
@@ -599,16 +621,16 @@ msgid "mid"
 msgstr ""
 
 msgid "cfg_val"
-msgstr ""
+msgstr "cfg_val"
 
 msgid "CPU Blowfish (Single-thread)"
-msgstr ""
+msgstr "CPU Blowfish (Ien-thread)"
 
 msgid "CPU Blowfish (Multi-thread)"
-msgstr ""
+msgstr "CPU Blowfish (Ferskate threads)"
 
 msgid "CPU Blowfish (Multi-core)"
-msgstr ""
+msgstr "CPU Blowfish (Ferskate kearns)"
 
 msgid "CPU Zlib"
 msgstr ""
@@ -623,390 +645,392 @@ msgid "CPU N-Queens"
 msgstr ""
 
 msgid "FPU FFT"
-msgstr ""
+msgstr "FPU FFT"
 
 msgid "FPU Raytracing (Single-thread)"
-msgstr ""
+msgstr "FPU Raytracing (Ien-thread)"
 
 msgid "Internal Network Speed"
-msgstr ""
+msgstr "Ynterne netwurksnelheid"
 
 msgid "SysBench CPU (Single-thread)"
-msgstr ""
+msgstr "SysBench CPU (Ien-thread)"
 
 msgid "SysBench CPU (Multi-thread)"
-msgstr ""
+msgstr "SysBench CPU (Ferskate threads)"
 
 msgid "SysBench CPU (Four threads)"
-msgstr ""
+msgstr "SysBench CPU (Fjouwer threads)"
 
 msgid "SysBench Memory (Single-thread)"
-msgstr ""
+msgstr "SysBench Memory (Ien thread)"
 
 msgid "SysBench Memory (Two threads)"
-msgstr ""
+msgstr "SysBench Memory (Twee threads)"
 
 msgid "SysBench Memory (Quad threads)"
-msgstr ""
+msgstr "SysBench Memory (Fjouwer threads)"
 
 msgid "SysBench Memory (Multi-thread)"
-msgstr ""
+msgstr "SysBench Memory (Ferskate threads)"
 
 msgid "GPU Drawing"
-msgstr ""
+msgstr "GPU-tekenjen"
 
 msgid "GPU OpenGL Drawing"
-msgstr ""
+msgstr "GPU OpenGL-tekenjen"
 
 msgid "GPU OpenGL Drawing2"
-msgstr ""
+msgstr "GPU OpenGL-tekenjen2"
 
 msgid "GPU Vulkan Drawing"
-msgstr ""
+msgstr "GPU Vulkan-tekenjen"
 
 msgid "Storage R/W Speed"
-msgstr ""
+msgstr "Opslach R/W-snelheid"
 
 msgid "Cache/Memory"
 msgstr ""
 
 msgid "Results in events/second. Higher is better."
-msgstr ""
+msgstr "Resultaten yn eveneminten/sekonde. Hoe heger, hoe better."
 
 msgid "Results in MiB/second. Higher is better."
-msgstr ""
+msgstr "Resultaten yn MiB/sekonde. Hoe heger, hoe better."
 
 msgid "Results in Gbits/s. Higher is better."
-msgstr ""
+msgstr "Resultaten yn Gbits/s. Hoe heger, hoe better."
 
 msgid "Results in HIMarks. Higher is better."
-msgstr ""
+msgstr "Resultaten yn HIMarks. Hoe heger, hoe better."
 
 msgid ""
 "Results in HIMarks. Higher is better.\n"
 "Many Desktop Environments only uses software."
 msgstr ""
+"Resultaten yn HIMarks. Hoe heger, hoe better.\n"
+"In protte desktopomjouwings brûke allinich software."
 
 msgid "Results in MB/s. Higher is better."
-msgstr ""
+msgstr "Resultaten yn MB/s. Hoe heger, hoe better."
 
 msgid "Results in FPS. Higher is better."
-msgstr ""
+msgstr "Resultaten yn FPS. Hoe heger, hoe better."
 
 msgid "GPU Benchmarking..."
-msgstr ""
+msgstr "GPU-benchmarking..."
 
 msgid "Summary"
-msgstr ""
+msgstr "Samenvatting"
 
 msgid "Operating System"
-msgstr ""
+msgstr "Bestjoeringssysteem"
 
 msgid "Security"
-msgstr ""
+msgstr "Feiligens"
 
 msgid "Kernel Modules"
-msgstr ""
+msgstr "Kernelmodules"
 
 msgid "Boots"
-msgstr ""
+msgstr "Opstarten"
 
 msgid "Languages"
-msgstr ""
+msgstr "Talen"
 
 msgid "Memory Usage"
-msgstr ""
+msgstr "Geheugengebrûk"
 
 msgid "Filesystems"
-msgstr ""
+msgstr "Bestânsystemen"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Display"
 msgstr "Skerm"
 
 msgid "Environment Variables"
-msgstr ""
+msgstr "Omjouwingsvariabelen"
 
 msgid "Development"
-msgstr ""
+msgstr "Útwikkeling"
 
 msgid "Users"
-msgstr ""
+msgstr "Brûkers"
 
 msgid "Groups"
-msgstr ""
+msgstr "Groepen"
 
 #, c-format
 msgid "%dMB (%dMB used, %dMB compressed)"
-msgstr ""
+msgstr "%dMB (%dMB brûkt, %dMB komprimearre)"
 
 #, c-format
 msgid "%dMB (%dMB used)"
-msgstr ""
+msgstr "%dMB (%dMB brûkt)"
 
 msgid "Uptime"
-msgstr ""
+msgstr "Oanbliuwtiid"
 
 msgid "Date/Time"
-msgstr ""
+msgstr "Datum/Tiid"
 
 msgid "Load Average"
-msgstr ""
+msgstr "Gemiddelde lading"
 
 msgid "Scripting Languages"
-msgstr ""
+msgstr "Skripttalen"
 
 msgid "Gambas3 (gbr3)"
-msgstr ""
+msgstr "Gambas3 (gbr3)"
 
 msgid "Python (default)"
-msgstr ""
+msgstr "Python (standert)"
 
 msgid "Python2"
-msgstr ""
+msgstr "Python2"
 
 msgid "Python3"
-msgstr ""
+msgstr "Python3"
 
 msgid "Perl"
-msgstr ""
+msgstr "Perl"
 
 msgid "Rakudo (Perl6)"
-msgstr ""
+msgstr "Rakudo (Perl6)"
 
 msgid "PHP"
-msgstr ""
+msgstr "PHP"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Ruby"
 msgstr "Robyn"
 
 msgid "Bash"
-msgstr ""
+msgstr "Bash"
 
 msgid "JavaScript (Node.js)"
-msgstr ""
+msgstr "JavaScript (Node.js)"
 
 msgid "awk"
-msgstr ""
+msgstr "awk"
 
 msgid "Compilers"
-msgstr ""
+msgstr "Kompilators"
 
 msgid "C (GCC)"
-msgstr ""
+msgstr "C (GCC)"
 
 msgid "C (Clang)"
-msgstr ""
+msgstr "C (Clang)"
 
 msgid "D (dmd)"
-msgstr ""
+msgstr "D (dmd)"
 
 msgid "Gambas3 (gbc3)"
-msgstr ""
+msgstr "Gambas3 (gbc3)"
 
 msgid "Java"
-msgstr ""
+msgstr "Java"
 
 msgid ".NET"
-msgstr ""
+msgstr ".NET"
 
 msgid "Vala"
-msgstr ""
+msgstr "Vala"
 
 msgid "Haskell (GHC)"
-msgstr ""
+msgstr "Haskell (GHC)"
 
 msgid "FreePascal"
-msgstr ""
+msgstr "FreePascal"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Go"
 msgstr "Gean"
 
 msgid "Rust"
-msgstr ""
+msgstr "Rust"
 
 msgid "Tools"
-msgstr ""
+msgstr "Ark"
 
 msgid "make"
-msgstr ""
+msgstr "make"
 
 msgid "ninja"
-msgstr ""
+msgstr "ninja"
 
 msgid "GDB"
-msgstr ""
+msgstr "GDB"
 
 msgid "LLDB"
-msgstr ""
+msgstr "LLDB"
 
 msgid "strace"
-msgstr ""
+msgstr "strace"
 
 msgid "valgrind"
-msgstr ""
+msgstr "valgrind"
 
 msgid "QMake"
-msgstr ""
+msgstr "QMake"
 
 msgid "CMake"
-msgstr ""
+msgstr "CMake"
 
 msgid "Gambas3 IDE"
-msgstr ""
+msgstr "Gambas3 IDE"
 
 msgid "Radare2"
-msgstr ""
+msgstr "Radare2"
 
 msgid "ltrace"
-msgstr ""
+msgstr "ltrace"
 
 msgid "Powershell"
 msgstr ""
 
 msgid "Not found"
-msgstr ""
+msgstr "Net fûn"
 
 msgid "Program"
-msgstr ""
+msgstr "Programma"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Version"
 msgstr "Ferzje"
 
 msgid "Field"
-msgstr ""
+msgstr "Fjild"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Description"
 msgstr "Beskriuwing"
 
 msgid "Value"
-msgstr ""
+msgstr "Wearde"
 
 msgid "Virtual (Xen)"
-msgstr ""
+msgstr "Virtueel (Xen)"
 
 msgid "Virtual (VirtualBox)"
-msgstr ""
+msgstr "Virtueel (VirtualBox)"
 
 msgid "Virtual (VMware)"
-msgstr ""
+msgstr "Virtueel (VMware)"
 
 msgid "Virtual (QEMU)"
-msgstr ""
+msgstr "Virtueel (QEMU)"
 
 msgid "Virtual (WSL2)"
-msgstr ""
+msgstr "Virtueel (WSL2)"
 
 msgid "Single-board computer"
-msgstr ""
+msgstr "Single-boardcomputer"
 
 msgid "Unknown physical machine type"
-msgstr ""
+msgstr "Onbekende fysike masine-type"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Computer"
 msgstr "Kompûter"
 
 msgid "User Name"
-msgstr ""
+msgstr "Brûkersnamme"
 
 msgid "Resolution"
-msgstr ""
+msgstr "Resolúsje"
 
 #, c-format
 msgid "%dx%d pixels"
 msgstr ""
 
 msgid "Display Adapter"
-msgstr ""
+msgstr "Displayadapter"
 
 msgid "Session Display Server"
-msgstr ""
+msgstr "Sessiedisplayserver"
 
 msgid "Audio Devices"
-msgstr ""
+msgstr "Audioapparaten"
 
 msgid "Input Devices"
-msgstr ""
+msgstr "Ynputapparaten"
 
 msgid "Kernel"
 msgstr ""
 
 msgid "Command Line"
-msgstr ""
+msgstr "Kommandoarynline"
 
 msgid "C Library"
-msgstr ""
+msgstr "C-bibliotheek"
 
 msgid "Distribution"
-msgstr ""
+msgstr "Distribúsje"
 
 msgid "Current Session"
-msgstr ""
+msgstr "Aktyfse sesje"
 
 msgid "Computer Name"
-msgstr ""
+msgstr "Kompjûternamme"
 
 msgid "Language"
-msgstr ""
+msgstr "Taal"
 
 msgid "Home Directory"
-msgstr ""
+msgstr "Thúsdirectory"
 
 msgid "Desktop Environment"
-msgstr ""
+msgstr "Desktopomjouwing"
 
 msgid "Misc"
-msgstr ""
+msgstr "Oars"
 
 msgid "Memory Compression (ZRam)"
-msgstr ""
+msgstr "Geheugenkompresje (ZRam)"
 
 msgid "Compression"
-msgstr ""
+msgstr "Kompresje"
 
 msgid "N/A"
-msgstr ""
+msgstr "N/A"
 
 msgid "Compression Ratio"
-msgstr ""
+msgstr "Kompresjeratio"
 
 msgid "Disk Size"
-msgstr ""
+msgstr "Skivegrutte"
 
 msgid "Data Size"
-msgstr ""
+msgstr "Gegevensgrutte"
 
 msgid "Compressed Size"
-msgstr ""
+msgstr "Kompressearre grutte"
 
 msgid "Total Size"
-msgstr ""
+msgstr "Totale grutte"
 
 msgid "Memory Compression (ZSwap)"
-msgstr ""
+msgstr "Geheugenkompresje (ZSwap)"
 
 msgid "Shrinker Enabled"
-msgstr ""
+msgstr "Shrinker ynskeakele"
 
 msgid "Yes"
-msgstr ""
+msgstr "Ja"
 
 msgid "No"
-msgstr ""
+msgstr "Nee"
 
 msgid "Maximum Pool Percent"
-msgstr ""
+msgstr "Maximaal ploegpersintaazje"
 
 msgid "Accept Threshold Percent"
-msgstr ""
+msgstr "Akseptearje drempelpersintaazje"
 
 msgid "Memory Compression (ZSwap/ZRam)"
-msgstr ""
+msgstr "Memoriekompresje (ZSwap/ZRam)"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Disabled"
@@ -1016,530 +1040,553 @@ msgid "Logo"
 msgstr ""
 
 msgid "belongs to distro and may be reg. trademark"
-msgstr ""
+msgstr "heart ta de distro en kin in registrearre hannelsmerk wêze"
 
 msgid "Root Only System"
-msgstr ""
+msgstr "Allinnich-root-systeem"
 
 msgid "Single User System"
-msgstr ""
+msgstr "Ienbrûkersysteem"
 
 msgid "Multi User System"
-msgstr ""
+msgstr "Ferskate-brûkersysteem"
 
 msgid "HardInfo2"
-msgstr ""
+msgstr "HardInfo2"
 
 msgid "HardInfo2 running as"
-msgstr ""
+msgstr "HardInfo2 rinnet as"
 
 msgid "Superuser"
-msgstr ""
+msgstr "Superbrûker"
 
 msgid "User"
-msgstr ""
+msgstr "Brûker"
 
 msgid "User System Type"
-msgstr ""
+msgstr "Systeemtype brûker"
 
 msgid "Hardinfo2 Service not enabled/started"
-msgstr ""
+msgstr "Hardinfo2-tsjinst net ynskeakele/ôfstart"
 
 msgid "Linux Boot"
-msgstr ""
+msgstr "Linux-boot"
 
 msgid "Secure Boot State"
-msgstr ""
+msgstr "Steat fan Secure Boot"
 
 msgid "Boot Certificates"
-msgstr ""
+msgstr "Boot-sertifikaten"
 
 msgid "Health"
-msgstr ""
+msgstr "Gesondheid"
 
 msgid "Available entropy in /dev/random"
-msgstr ""
+msgstr "Beskikbere entropie yn /dev/random"
 
 msgid "Hardening Features"
-msgstr ""
+msgstr "Fersterkingseigenskippen"
 
 msgid "ASLR"
-msgstr ""
+msgstr "ASLR"
 
 msgid "dmesg"
-msgstr ""
+msgstr "dmesg"
 
 msgid "Linux Security Modules"
-msgstr ""
+msgstr "Linux-feiligensmodules"
 
 msgid "Modules available"
-msgstr ""
+msgstr "Beskikbere modules"
 
 msgid "SELinux status"
-msgstr ""
+msgstr "SELinux-status"
 
 msgid "Landlock ABI version"
-msgstr ""
+msgstr "Landlock-ABI-ferzje"
 
 msgid "CPU Vulnerabilities"
-msgstr ""
+msgstr "CPU-ferswakkingen"
 
 msgid "Loaded Modules"
-msgstr ""
+msgstr "Laden modules"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Name"
 msgstr "Namme"
 
 msgid "Date & Time"
-msgstr ""
+msgstr "Datum en tiid"
 
 msgid "Kernel Version"
-msgstr ""
+msgstr "Kernelferzje"
 
 msgid "Available Languages"
-msgstr ""
+msgstr "Beskikbere talen"
 
 msgid "Language Code"
-msgstr ""
+msgstr "Talaetskood"
 
 msgid "Mounted File Systems"
-msgstr ""
+msgstr "Montearre bestânssystemen"
 
 msgid "Mount Point"
-msgstr ""
+msgstr "Montepunt"
 
 msgid "Usage"
-msgstr ""
+msgstr "Gebrûk"
 
 msgid "Device"
-msgstr ""
+msgstr "Apparaat"
 
 msgid "Session"
-msgstr ""
+msgstr "Sesje"
 
 msgid "Type"
-msgstr ""
+msgstr "Typje"
 
 msgid "Wayland"
-msgstr ""
+msgstr "Wayland"
 
 msgid "Current Display Name"
-msgstr ""
+msgstr "Aktyf displaynamme"
 
 msgid "X Server"
-msgstr ""
+msgstr "X-server"
 
 msgid "Vendor"
-msgstr ""
+msgstr "Fersoarger"
 
 msgid "Release Number"
-msgstr ""
+msgstr "Release-nûmer"
 
 msgid "Screens"
-msgstr ""
+msgstr "Skermen"
 
 msgid "Disconnected"
-msgstr ""
+msgstr "Net ferbûn"
 
 msgid "Connected"
-msgstr ""
+msgstr "Ferbûn"
 
 msgid "Unused"
-msgstr ""
+msgstr "Net brûkt"
 
 #, c-format
 msgid "%dx%d pixels, offset (%d, %d)"
 msgstr ""
 
 msgid "Outputs (XRandR)"
-msgstr ""
+msgstr "Utgongen (XRandR)"
 
 msgid "OpenGL (GLX)"
-msgstr ""
+msgstr "OpenGL (GLX)"
 
 msgid "Renderer"
 msgstr ""
 
 msgid "Direct Rendering"
-msgstr ""
+msgstr "Direkte rendering"
 
 msgid "Version (Compatibility)"
-msgstr ""
+msgstr "Versje (Kompatibiliteit)"
 
 msgid "Shading Language Version (Compatibility)"
-msgstr ""
+msgstr "Versje fan de shadingtaal (Kompatibiliteit)"
 
 msgid "Version (Core)"
-msgstr ""
+msgstr "Versje (Core)"
 
 msgid "Shading Language Version (Core)"
-msgstr ""
+msgstr "Versje fan de shadingtaal (Core)"
 
 msgid "Version (ES)"
-msgstr ""
+msgstr "Versje (ES)"
 
 msgid "Shading Language Version (ES)"
-msgstr ""
+msgstr "Versje fan de shadingtaal (ES)"
 
 msgid "GLX Version"
-msgstr ""
+msgstr "GLX-ferzje"
 
 msgid "Vulkan"
-msgstr ""
+msgstr "Vulkan"
 
 msgid "Instance Version"
-msgstr ""
+msgstr "Instance-ferzje"
 
 msgid "Api Version"
-msgstr ""
+msgstr "Api-ferzje"
 
 msgid "Driver Version"
-msgstr ""
+msgstr "Driver-ferzje"
 
 msgid "Device Type"
-msgstr ""
+msgstr "Apparattype"
 
 msgid "Device Name"
-msgstr ""
+msgstr "Apparaatnamme"
 
 msgid "Driver Name"
-msgstr ""
+msgstr "Drivernamme"
 
 msgid "Driver Info"
-msgstr ""
+msgstr "Driverynformaasje"
 
 msgid "Conformance Version"
-msgstr ""
+msgstr "Conformance-ferzje"
 
 msgid "Login"
-msgstr ""
+msgstr "Oanmelde"
 
 msgid "User ID"
-msgstr ""
+msgstr "Brûker-ID"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Group"
 msgstr "Groep"
 
 msgid "Group ID"
-msgstr ""
+msgstr "Groep-ID"
 
 #, c-format
 msgid "%0.1f %s available to Linux"
-msgstr ""
+msgstr "%0.1f %s beskikber foar Linux"
 
 msgid "GiB"
-msgstr ""
+msgstr "GiB"
 
 msgid "KiB"
-msgstr ""
+msgstr "KiB"
 
 msgid "Motherboard"
-msgstr ""
+msgstr "Moederbord"
 
 msgid "Graphics"
-msgstr ""
+msgstr "Grafyk"
 
 msgid "Printers"
-msgstr ""
+msgstr "Printers"
 
 msgid "Audio"
 msgstr ""
 
 msgid "Gathers high-level computer information"
-msgstr ""
+msgstr "Sammelt heechnivo-informaasje oer de kompjûter"
 
 msgid "<i><b>lsmod</b></i> is required."
-msgstr ""
+msgstr "<i><b>lsmod</b></i> is nedich."
 
 msgid ""
 "X.org's <i><b>xrandr</b></i> utility provides additional details when "
 "available."
 msgstr ""
+"De <i><b>xrandr</b></i>-utiliteit fan X.org jout ekstra details as "
+"beskikber."
 
 msgid ""
 "Mesa's <i><b>glxinfo</b></i> utility is required for OpenGL information."
 msgstr ""
+"De <i><b>glxinfo</b></i>-utiliteit fan Mesa is nedich foar OpenGL-"
+"informaasje."
 
 msgid ""
 "Vulkan's <i><b>vulkaninfo</b></i> utility is required for Vulkan information."
 msgstr ""
+"De <i><b>vulkaninfo</b></i>-utiliteit fan Vulkan is nedich foar Vulkan-"
+"informaasje."
 
 msgid "Audio Adapter"
-msgstr ""
+msgstr "Audioadapter"
 
 msgid "Variable"
-msgstr ""
+msgstr "Fariabel"
 
 msgid "Filesystem"
-msgstr ""
+msgstr "Bestânsysteem"
 
 msgid "Mounted As"
-msgstr ""
+msgstr "Montearre as"
 
 msgid "Read-Write"
-msgstr ""
+msgstr "Lêzen-Skriuwen"
 
 msgid "Read-Only"
-msgstr ""
+msgstr "Allinnich Lêzen"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Size"
 msgstr "Grutte"
 
 msgid "Used"
-msgstr ""
+msgstr "Brûkt"
 
 msgid "Available"
-msgstr ""
+msgstr "Beskikber"
 
 # Matched against installed GNOME translation catalogs.
 msgid "None"
 msgstr "Gjin"
 
 msgid "Group Information"
-msgstr ""
+msgstr "Groepynformaasje"
 
 msgid "Group Name"
-msgstr ""
+msgstr "Groepnamme"
 
 msgid "Members"
-msgstr ""
+msgstr "Ledematen"
 
 msgid "Locale Information"
-msgstr ""
+msgstr "Lokalynformaasje"
 
 msgid "Source"
-msgstr ""
+msgstr "Boarne"
 
 msgid "Address"
-msgstr ""
+msgstr "Adres"
 
 msgid "E-mail"
 msgstr ""
 
 msgid "Territory"
-msgstr ""
+msgstr "Territoarium"
 
 msgid "Date"
-msgstr ""
+msgstr "Datum"
 
 msgid "Codeset"
 msgstr ""
 
 msgid "Couldn't obtain load average"
-msgstr ""
+msgstr "Koe de load average net krije"
 
 msgid "Total physical memory usable by the system"
-msgstr ""
+msgstr "Totale fysike memory dy't troch it systeem brûkt kin wurde"
 
 msgid "Free memory which is not used for anything"
-msgstr ""
+msgstr "Frije memory dy't net foar neat brûkt wurdt"
 
 msgid "Virtual memory, total swap space available"
-msgstr ""
+msgstr "Virtuele memory, totale beskikbere swapromte"
 
 msgid "Virtual memory, remaining swap space available"
-msgstr ""
+msgstr "Virtuele memory, oerbleaune beskikbere swapromte"
 
 msgid "Memory present within main memory and in the swapfile"
-msgstr ""
+msgstr "Memory dy't yn 'e haadmemory en yn 'e swapfile leit"
 
 msgid "HighTotal value can vary based on the type of kernel used"
 msgstr ""
+"De wearde HighTotal kin ferskille ôfhinklik fan it type kernel dat brûkt "
+"wurdt"
 
 msgid "Amount of memory that is not directly mapped into kernel space"
-msgstr ""
+msgstr "Hoemannichte memory dy't net direkt yn 'e kernelromte mappe is"
 
 msgid "LowTotal value can vary based on the type of kernel used"
 msgstr ""
+"De wearde LowTotal kin ferskille ôfhinklik fan it type kernel dat brûkt "
+"wurdt"
 
 msgid "Total and free memory directly mapped into kernel space"
-msgstr ""
+msgstr "Totale en frije memory dy't direkt yn 'e kernelromte mappe is"
 
 msgid "Available memory for allocation to any process, without swapping"
-msgstr ""
+msgstr "Beskikbere memory foar tawizing oan elke proses, sûnder swapping"
 
 msgid "Memory in buffer cache, temporary storage for raw disk blocks"
-msgstr ""
+msgstr "Memory yn 'e buffercache, tydlike opslach foar rauwe skiveblokken"
 
 msgid "Memory in the page cache (diskcache, shared memory, tmpfs and shmem)"
-msgstr ""
+msgstr "Memory yn 'e pagin-cache (diskcache, shared memory, tmpfs en shmem)"
 
 msgid "Memory used more recently and not swapped out or reclaimed"
-msgstr ""
+msgstr "Geheugen dat letterlik brûkt is en net útswapped of weromheljen is"
 
 msgid "Memory not been used recently and can be swapped out or reclaimed"
 msgstr ""
+"Geheugen dat net letterlik brûkt is en útswapped of weromheljen kin wurde"
 
 msgid "Anonymous memory used more recently and not swapped out"
-msgstr ""
+msgstr "Anonym geheugen dat letterlik brûkt is en net útswapped is"
 
 msgid "Anonymous memory not been used and can be swapped out"
-msgstr ""
+msgstr "Anonym geheugen dat net brûkt is en útswapped kin wurde"
 
 msgid "Pagecache memory been used more recently and not reclaimed"
-msgstr ""
+msgstr "Pagecache-geheugen dat letterlik brûkt is en net weromheljen is"
 
 msgid "Pagecache memory reclaimable without huge performance impact"
 msgstr ""
+"Pagecache-geheugen dat weromheljen kin wurde sûnder grutte ynfloed op de "
+"prestaasjes"
 
 msgid "Unevictable pages can't be swapped out for a variety of reasons"
-msgstr ""
+msgstr "Unevictable siden kinne om ferskate redenen net útswapped wurde"
 
 msgid "Pages locked to memory using the mlock() system call"
 msgstr ""
+"Siden dy't mei de mlock() systeemoprop oan it geheugen fêstlutsen binne"
 
 msgid "Memory consumed by the zswap backend (compressed size)"
-msgstr ""
+msgstr "Geheugen dat troch de zswap-backend brûkt wurdt (komprimearre grutte)"
 
 msgid "Amount of anonymous memory stored in zswap (original size)"
 msgstr ""
+"Hoemannichte anonym geheugen dy't yn zswap bewarre is (oarspronklike grutte)"
 
 msgid "Memory waiting to be written back to disk"
-msgstr ""
+msgstr "Geheugen dat wachtet om werom te skriuwen nei de skiif"
 
 msgid "Memory which is actively being written back to disk"
-msgstr ""
+msgstr "Geheugen dat aktyf weromskreaun wurdt nei de skiif"
 
 msgid "Non-file backed pages mapped into userspace page tables"
 msgstr ""
+"Net-fail-backed siden dy't yn 'e pagetabellen fan brûkersromte mappe binne"
 
 msgid "Files which have been mmapped, such as libraries"
-msgstr ""
+msgstr "Fails dy't mmapped binne, lykas biblioteken"
 
 msgid "Total memory used by shared memory (shmem) and tmpfs"
-msgstr ""
+msgstr "Totale memory brûkt troch dielde memory (shmem) en tmpfs"
 
 msgid "Kernel allocations reclaimable under memory pressure"
-msgstr ""
+msgstr "Kernelallokaasjes dy't ûnder memorydruk weromhelje kinne wurde"
 
 msgid "In-kernel data structures cache"
-msgstr ""
+msgstr "Cache fan gegevensstruktueren yn 'e kernel"
 
 msgid "Part of Slab, that might be reclaimed, such as caches"
-msgstr ""
+msgstr "In diel fan Slab dat weromhelje kin, lykas caches"
 
 msgid "Part of Slab, that cannot be reclaimed on memory pressure"
-msgstr ""
+msgstr "In diel fan Slab dat ûnder memorydruk net weromhelje kin"
 
 msgid "Memory consumed by the kernel stacks of all tasks"
-msgstr ""
+msgstr "Memory brûkt troch de kernelstacks fan alle taken"
 
 msgid "Memory consumed by userspace page tables"
-msgstr ""
+msgstr "Memory brûkt troch pagetabellen yn brûkersromte"
 
 msgid "Memory consumed by secondary page tables"
-msgstr ""
+msgstr "Memory brûkt troch sekundêre pagetabellen"
 
 msgid "Previous counted pages which had been written to the server"
-msgstr ""
+msgstr "Earder tellen side dy't op 'e server skreaun binne"
 
 msgid "Memory used for block device bounce buffers"
-msgstr ""
+msgstr "Memory brûkt foar bouncebuffers fan blokapparaten"
 
 msgid "Memory used by FUSE for temporary writeback buffers"
-msgstr ""
+msgstr "Geheugen dat troch FUSE brûkt wurdt foar tydlike writebackbuffers"
 
 msgid "Total memory currently available to be allocated on the system"
 msgstr ""
+"Totale hoemannichte geheugen dy't op it stuit beskikber is om op it systeem "
+"te allocearjen"
 
 msgid "The amount of memory presently allocated on the system"
-msgstr ""
+msgstr "De hoemannichte geheugen dy't op it stuit op it systeem is alloceare"
 
 msgid "Total size of vmalloc virtual address space"
-msgstr ""
+msgstr "Totale grutte fan 'e vmalloc-firtuele adresromte"
 
 msgid "Amount of vmalloc area which is used"
-msgstr ""
+msgstr "Hoemannichte vmalloc-gebiet dat brûkt wurdt"
 
 msgid "Largest contiguous block of vmalloc area which is free"
-msgstr ""
+msgstr "Grutste oansluttende blok vmalloc-gebiet dat frij is"
 
 msgid "Memory allocated to the percpu allocator"
-msgstr ""
+msgstr "Geheugen dat oan de percpu-allocator is alloceare"
 
 msgid "Amount of memory the kernel identifies as corrupted"
-msgstr ""
+msgstr "Hoemannichte geheugen dat de kernel as korrumpearre identifisearret"
 
 msgid "Non-file backed huge pages mapped into userspace page tables"
 msgstr ""
+"Net-op-fail-backe huge pages dy't yn 'e userspace-page-tabellen binne gemape"
 
 msgid "Memory used by shmem and tmpfs allocated with huge pages"
 msgstr ""
+"Geheugen dat troch shmem en tmpfs brûkt wurdt, alloceare mei huge pages"
 
 msgid "Shared memory mapped into userspace with huge pages"
-msgstr ""
+msgstr "Dielde geheugen dat mei huge pages yn 'e userspace is gemape"
 
 msgid "Memory used for fs data (page cache) allocated with huge pages"
 msgstr ""
+"Geheugen dat brûkt wurdt foar fs-data (pagecache), alloceare mei huge pages"
 
 msgid "Page cache mapped into userspace with huge pages"
-msgstr ""
+msgstr "Page-cache mappe yn 'e brûkersromte mei grutte siden"
 
 msgid "Memory reserved for the Contiguous Memory Allocator (CMA)"
-msgstr ""
+msgstr "Memory reservere foar de Contiguous Memory Allocator (CMA)"
 
 msgid "Free remaining memory in the CMA reserves"
-msgstr ""
+msgstr "Frijje oerbleaune memory yn 'e CMA-reserves"
 
 msgid "Amount of unaccepted memory usable by the kernel"
-msgstr ""
+msgstr "Bedrach oan net-aksepteare memory dat troch de kernel brûkt kin wurde"
 
 msgid "Size of the pool of huge pages"
-msgstr ""
+msgstr "Grutte fan 'e pool fan grutte siden"
 
 msgid "Number of huge pages available"
-msgstr ""
+msgstr "Oantal grutte siden beskikber"
 
 msgid "Number of huge pages reserved"
-msgstr ""
+msgstr "Oantal grutte siden reservere"
 
 msgid "Number of huge pages surplus"
-msgstr ""
+msgstr "Oantal grutte siden oerskot"
 
 msgid "Huge page size, used in conjunction with hugepages parameter"
-msgstr ""
+msgstr "Grutte fan in grutte side, brûkt tegearre mei de parameter hugepages"
 
 msgid "Total amount of memory consumed by huge pages of all sizes"
 msgstr ""
+"Totale hoemannichte memory dy't troch grutte siden fan alle gruttes "
+"konsumeare wurdt"
 
 msgid "Breakdown of page table sizes of 4k size"
-msgstr ""
+msgstr "Uitsplitsing fan side-tabelgruttes fan 4k-grutte"
 
 msgid "Breakdown of page table sizes of 2M size"
-msgstr ""
+msgstr "Uitsplitsing fan side-tabelgruttes fan 2M-grutte"
 
 msgid "Breakdown of page table sizes of 1G size"
-msgstr ""
+msgstr "Útsplitsing fan de grutte fan side-tabels fan 1G grutte"
 
 msgid "Update kernel module icon table"
-msgstr ""
+msgstr "Bywurkje fan de ikoontabel fan it kernelmodule"
 
 msgid "[Parameters]\n"
 msgstr ""
 
 msgid "(Not available)"
-msgstr ""
+msgstr "(Net beskikber)"
 
 msgid "Module Information"
-msgstr ""
+msgstr "Moduleynformaasje"
 
 msgid "Path"
-msgstr ""
+msgstr "Paad"
 
 msgid "Used Memory"
-msgstr ""
+msgstr "Brûkte memory"
 
 msgid "Version Magic"
-msgstr ""
+msgstr "Versjemagy"
 
 msgid "In Linus' Tree"
-msgstr ""
+msgstr "Yn Linus' beam"
 
 msgid "Retpoline Enabled"
-msgstr ""
+msgstr "Retpoline ynskeakele"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Copyright"
@@ -1550,122 +1597,122 @@ msgid "Author"
 msgstr "Auteur"
 
 msgid "License"
-msgstr ""
+msgstr "Lisinsje"
 
 msgid "Dependencies"
-msgstr ""
+msgstr "ôfhinklikheden"
 
 msgid "GNU C Library"
-msgstr ""
+msgstr "GNU C-bibliotheek"
 
 msgid "musl C Library"
-msgstr ""
+msgstr "musl C-bibliotheek"
 
 msgid "uClibc or uClibc-ng"
-msgstr ""
+msgstr "uClibc of uClibc-ng"
 
 msgid "diet libc"
-msgstr ""
+msgstr "diet libc"
 
 msgid "GNOME Shell "
 msgstr ""
 
 msgid "Version: "
-msgstr ""
+msgstr "Versje: "
 
 msgid "MATE Desktop Environment "
-msgstr ""
+msgstr "MATE Desktopomjouwing "
 
 #, c-format
 msgid "Unknown (Window Manager: %s)"
-msgstr ""
+msgstr "Onbekend (Fensterbehearder: %s)"
 
 #, c-format
 msgid "%s on %s"
-msgstr ""
+msgstr "%s op %s"
 
 msgid "Terminal"
-msgstr ""
+msgstr "Terminal"
 
 msgid "User access allowed"
-msgstr ""
+msgstr "Brûkertagong tastien"
 
 msgid "User access forbidden"
-msgstr ""
+msgstr "Brûkertagong ferbean"
 
 msgid "Access allowed (running as superuser)"
-msgstr ""
+msgstr "Tagong tastien (runne as superbrûker)"
 
 msgid "Access forbidden? (running as superuser)"
-msgstr ""
+msgstr "Is tagong ferbean? (runne as superbrûker)"
 
 msgid "Partially enabled (mmap base+stack+VDSO base)"
-msgstr ""
+msgstr "Deels ynskeakele (mmap base+stack+VDSO base)"
 
 msgid "Fully enabled (mmap base+stack+VDSO base+heap)"
-msgstr ""
+msgstr "Folslein ynskeakele (mmap base+stack+VDSO base+heap)"
 
 msgid "(None or not available)"
-msgstr ""
+msgstr "(Gjin of net beskikber)"
 
 #, c-format
 msgid "%d bits (low)"
-msgstr ""
+msgstr "%d bits (leech)"
 
 #, c-format
 msgid "%d bits (medium)"
-msgstr ""
+msgstr "%d bits (gemiddeld)"
 
 #, c-format
 msgid "%d bits (healthy)"
-msgstr ""
+msgstr "%d bits (gesond)"
 
 msgid "Not installed"
-msgstr ""
+msgstr "Net ynstalleare"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Enabled"
 msgstr "Ynskeakele"
 
 msgid "Not built with Landlock support"
-msgstr ""
+msgstr "Net boud mei Landlock-stipe"
 
 #, c-format
 msgid "Version %d"
-msgstr ""
+msgstr "Versje %d"
 
 msgid "User Information"
-msgstr ""
+msgstr "Brûkerynformaasje"
 
 msgid "Default Shell"
-msgstr ""
+msgstr "Standertshell"
 
 msgid "Graphics Processors"
-msgstr ""
+msgstr "Grafyske prosessors"
 
 msgid "Monitors"
 msgstr ""
 
 msgid "PCI Devices"
-msgstr ""
+msgstr "PCI-apparaten"
 
 msgid "USB Devices"
-msgstr ""
+msgstr "USB-apparaten"
 
 msgid "Firmware"
 msgstr ""
 
 msgid "Battery"
-msgstr ""
+msgstr "Batterij"
 
 msgid "Sensors"
-msgstr ""
+msgstr "Sensoren"
 
 msgid "System DMI"
 msgstr ""
 
 msgid "Memory Devices"
-msgstr ""
+msgstr "Geheugenapparaten"
 
 msgid "Device Tree"
 msgstr ""
@@ -1674,170 +1721,179 @@ msgid "Resources"
 msgstr ""
 
 msgid "Released"
-msgstr ""
+msgstr "Útbrocht"
 
 msgid "Release Date"
-msgstr ""
+msgstr "Release-datum"
 
 msgid "Distro and CPU Supported Profiles"
-msgstr ""
+msgstr "Stipe en CPU-stipe profilen"
 
 msgid "WSL2"
-msgstr ""
+msgstr "WSL2"
 
 msgid "Sensor"
 msgstr ""
 
 msgid "Serial Number"
-msgstr ""
+msgstr "Seriennummer"
 
 msgid "Model"
 msgstr ""
 
 msgid "Devices"
-msgstr ""
+msgstr "Apparaten"
 
 msgid "Update CPU database"
-msgstr ""
+msgstr "CPU-databank bywurkje"
 
 msgid "Update PCI ID listing"
-msgstr ""
+msgstr "PCI-ID-listing bywurkje"
 
 msgid "Update USB ID listing"
-msgstr ""
+msgstr "USB-ID-listing bywurkje"
 
 msgid "Update EDID vendor codes"
-msgstr ""
+msgstr "EDID-fabrikantkoade bywurkje"
 
 msgid "Update IEEE OUI vendor codes"
-msgstr ""
+msgstr "IEEE OUI-fabrikantkoade bywurkje"
 
 msgid "Update SD card manufacturer information"
-msgstr ""
+msgstr "SD-kaartfabrikantynformaasje bywurkje"
 
 msgid "Update CPU flags database"
-msgstr ""
+msgstr "CPU-flaggen-databank bywurkje"
 
 msgid "Gathers information about hardware devices"
-msgstr ""
+msgstr "Sammelt ynformaasje oer hardwareapparaten"
 
 msgid "A copy of <i><b>pci.ids</b></i> is not available on the system."
-msgstr ""
+msgstr "In kopy fan <i><b>pci.ids</b></i> is net beskikber op it systeem."
 
 msgid "A full <i><b>pci.ids</b></i> is not available on the system."
-msgstr ""
+msgstr "In folsleine <i><b>pci.ids</b></i> is net beskikber op it systeem."
 
 msgid ""
 "Ensure hardinfo2 service is enabled+started: sudo systemctl enable hardinfo2 "
 "--now (systemd distro)"
 msgstr ""
+"Soargje derfoar dat de hardinfo2-tsjinst ynskeakele+starte is: sudo "
+"systemctl enable hardinfo2 --now (systemd-distro)"
 
 msgid ""
 "Add yourself to hardinfo2 group:\n"
 "sudo usermod -a -G hardinfo2 $USER\n"
 "Logout/Reboot for groups to be updated..."
 msgstr ""
+"Foegje dy sels ta oan de hardinfo2-groep:\n"
+"sudo usermod -a -G hardinfo2 $USER\n"
+"Útsjinjen/Opsjesjen sadat de groepen bywurke wurde..."
 
 msgid ""
 "Any NVMe storage devices present are not listed.\n"
 "<b><i>udisks2</i></b> is required for NVMe devices."
 msgstr ""
+"Alle oanwêzige NVMe-opslachapparaten binne net opnommen.\n"
+"<b><i>udisks2</i></b> is nedich foar NVMe-apparaten."
 
 msgid "Platform String"
-msgstr ""
+msgstr "Platformstring"
 
 msgid "Frequency"
-msgstr ""
+msgstr "Frekwinsje"
 
 msgid "BogoMips"
-msgstr ""
+msgstr "BogoMips"
 
 msgid "Byte Order"
-msgstr ""
+msgstr "Byte-ôrde"
 
 msgctxt "arm-flag"
 msgid "SWP instruction (atomic read-modify-write)"
-msgstr ""
+msgstr "SWP-ynstruksje (atomyske lêzen-wizigjen-skriuwen)"
 
 msgctxt "arm-flag"
 msgid "Half-word loads and stores"
-msgstr ""
+msgstr "Halfwurd-laden en -opslaan"
 
 msgctxt "arm-flag"
 msgid "Thumb (16-bit instruction set)"
-msgstr ""
+msgstr "Thumb (16-bits ynstruksjeset)"
 
 msgctxt "arm-flag"
 msgid "26-Bit Model (Processor status register folded into program counter)"
-msgstr ""
+msgstr "26-bits model (prosessorstatusregister opfold yn programma-teller)"
 
 msgctxt "arm-flag"
 msgid "32x32->64-bit multiplication"
-msgstr ""
+msgstr "32x32->64-bits multiplikaasje"
 
 msgctxt "arm-flag"
 msgid "Floating point accelerator"
-msgstr ""
+msgstr "Floating-point-akselerator"
 
 msgctxt "arm-flag"
 msgid "VFP (early SIMD vector floating point instructions)"
-msgstr ""
+msgstr "VFP (earste SIMD-vector-floating-point-ynstruksjes)"
 
 msgctxt "arm-flag"
 msgid "DSP extensions (the 'e' variant of the ARM9 CPUs, and all others above)"
 msgstr ""
+"DSP-útwreidingen ('e'-variant fan de ARM9-prosessors, en alle oaren "
+"hjirboppe)"
 
 msgctxt "arm-flag"
 msgid "Jazelle (Java bytecode accelerator)"
-msgstr ""
+msgstr "Jazelle (Java-bytecode-akselerator)"
 
 msgctxt "arm-flag"
 msgid "SIMD instructions similar to Intel MMX"
-msgstr ""
+msgstr "SIMD-ynterpretaasjes lyk oan Intel MMX"
 
 msgctxt "arm-flag"
 msgid "MaverickCrunch coprocessor (if kernel support enabled)"
-msgstr ""
+msgstr "MaverickCrunch-koprosessor (as kernelstipe ynskeakele is)"
 
 msgctxt "arm-flag"
 msgid "ThumbEE"
-msgstr ""
+msgstr "ThumbEE"
 
 msgctxt "arm-flag"
 msgid "Advanced SIMD/NEON on AArch32"
-msgstr ""
+msgstr "Avansearre SIMD/NEON op AArch32"
 
 msgctxt "arm-flag"
 msgid "Kernel event stream using generic architected timer"
-msgstr ""
+msgstr "Kernel-evenemintstream mei in generike arsitektuer-timer"
 
 msgctxt "arm-flag"
 msgid "VFP version 3"
-msgstr ""
+msgstr "VFP ferzje 3"
 
 msgctxt "arm-flag"
 msgid "VFP version 3 with 16 D-registers"
-msgstr ""
+msgstr "VFP ferzje 3 mei 16 D-registers"
 
 msgctxt "arm-flag"
 msgid "VFP version 4 with fast context switching"
-msgstr ""
+msgstr "VFP ferzje 4 mei rappe kontekstwikseling"
 
 msgctxt "arm-flag"
 msgid "VFP with 32 D-registers"
-msgstr ""
+msgstr "VFP mei 32 D-registers"
 
 msgctxt "arm-flag"
 msgid "TLS register"
-msgstr ""
+msgstr "TLS-register"
 
 msgctxt "arm-flag"
 msgid "SDIV and UDIV hardware division in ARM mode"
-msgstr ""
+msgstr "SDIV en UDIV hardwareferdieling yn ARM-modus"
 
 msgctxt "arm-flag"
 msgid "SDIV and UDIV hardware division in Thumb mode"
-msgstr ""
+msgstr "SDIV en UDIV hardwareferdieling yn Thumb-modus"
 
 msgctxt "arm-flag"
 msgid "40-bit Large Physical Address Extension"
@@ -1845,7 +1901,7 @@ msgstr ""
 
 msgctxt "arm-flag"
 msgid "64x64->128-bit F2m multiplication (arch>=8)"
-msgstr ""
+msgstr "64x64->128-bit F2m-multiplicaasje (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Crypto:AES (arch>=8)"
@@ -1861,138 +1917,139 @@ msgstr ""
 
 msgctxt "arm-flag"
 msgid "CRC32 checksum instructions (arch>=8)"
-msgstr ""
+msgstr "CRC32-checksum-ynstruksjes (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Floating-point on AArch64 (arch>=8)"
-msgstr ""
+msgstr "Floating-point op AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Advanced SIMD/NEON on AArch64 (arch>=8)"
-msgstr ""
+msgstr "Avansearre SIMD/NEON op AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Atomic instructions on AArch64 (arch>=8)"
-msgstr ""
+msgstr "Atomyske ynstruksjes op AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Half precision floating point on AArch64 (arch>=8)"
-msgstr ""
+msgstr "Half-precision floating point op AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Advanced SIMD with BFloat16 on AArch64 (arch>=8)"
-msgstr ""
+msgstr "Avansearre SIMD mei BFloat16 op AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "CPU features can be read on AArch64 (arch>=8)"
-msgstr ""
+msgstr "CPU-eigenskippen kinne wurde lêzen op AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Advanced SIMD rounding Double MulAcc on AArch64 (arch>=8)"
-msgstr ""
+msgstr "Avansearre SIMD-ronding Double MulAcc op AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "JacaScript conversion on AArch64 (arch>=8)"
-msgstr ""
+msgstr "JacaScript-omsetting op AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Complex number SIMD on AArch64 (arch>=8)"
-msgstr ""
+msgstr "Komplekse getallen-SIMD op AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Weak release consistency on AArch64 (arch>=8)"
-msgstr ""
+msgstr "Swakke release-konsistinsje op AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Data cache clean to Point of Persistence on AArch64 (arch>=8)"
 msgstr ""
+"Data-cache skjinmeitsje oant Point of Persistence op AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "SHA-3 instructions on AArch64 (arch>=8)"
-msgstr ""
+msgstr "SHA-3-ynstruksjes op AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "SM3 instructions on AArch64 (arch>=8)"
-msgstr ""
+msgstr "SM3-ynstruksjes op AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "SM4 instructions on AArch64 (arch>=8)"
-msgstr ""
+msgstr "SM4-ynstruksjes op AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "SIMD Dot Product on AArch64 (arch>=8)"
-msgstr ""
+msgstr "SIMD Dot Product op AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "SHA512 instructions on AArch64 (arch>=8)"
-msgstr ""
+msgstr "SHA512-ynstruksjes op AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Scalable Vector Extension on AArch64 (arch>=8)"
-msgstr ""
+msgstr "Scalable Vector Extension op AArch64 (arch>=8)"
 
 msgid "Cache information not available=\n"
-msgstr ""
+msgstr "Cache-ynterface net beskikber=\n"
 
 #, c-format
 msgid "Level %d (%s)=%d-way set-associative, %d sets, %dKB size\n"
-msgstr ""
+msgstr "Nivo %d (%s)=%d-wize set-assosjatyf, %d sets, %dKB-grutte\n"
 
 msgid "Caches"
-msgstr ""
+msgstr "Kachjes"
 
 #, c-format
 msgid "Level %d (%s)#%d=%dx %dKB (%dKB), %d-way set-associative, %d sets\n"
-msgstr ""
+msgstr "Nivo %d (%s)#%d=%dx %dKB (%dKB), %d-wize set-assosjatyf, %d sets\n"
 
 msgid "ARM Processor"
-msgstr ""
+msgstr "ARM-processor"
 
 msgid "Empty List"
-msgstr ""
+msgstr "Lege list"
 
 msgid "Clocks"
-msgstr ""
+msgstr "Klokken"
 
 #, c-format
 msgid "%.2f-%.2f %s=%dx\n"
-msgstr ""
+msgstr "%.2f-%.2f %s=%dx\n"
 
 msgid "Linux Name"
-msgstr ""
+msgstr "Linux-naam"
 
 msgid "Decoded Name"
-msgstr ""
+msgstr "Dekodearre namme"
 
 msgid "Mode"
-msgstr ""
+msgstr "Modus"
 
 msgid "ARM"
-msgstr ""
+msgstr "ARM"
 
 msgid "Implementer"
-msgstr ""
+msgstr "Ympleminter"
 
 msgid "Part"
-msgstr ""
+msgstr "Ûnderdiel"
 
 msgid "Architecture"
-msgstr ""
+msgstr "Arsjitektuer"
 
 msgid "Variant"
-msgstr ""
+msgstr "Fariant"
 
 msgid "Capabilities"
-msgstr ""
+msgstr "Mooglikheden"
 
 msgid "SOC/Package"
-msgstr ""
+msgstr "SOC/Pakket"
 
 msgid "Logical CPU Config"
-msgstr ""
+msgstr "Logyske CPU-ynstelling"
 
 msgid "Socket:Core"
-msgstr ""
+msgstr "Soket:Kern"
 
 #, c-format
 msgid ""
@@ -2015,6 +2072,12 @@ msgid ""
 "Voltage now=%.3f V\n"
 "Voltage max design=%.3f V\n"
 msgstr ""
+"\n"
+"[AC-stroomfoarsjenning: %s]\n"
+"Online=%s\n"
+"AC-stromtype=%s\n"
+"Spanning no=%.3f V\n"
+"Maximale ûntwerpspanning=%.3f V\n"
 
 #, c-format
 msgid ""
@@ -2023,6 +2086,10 @@ msgid ""
 "Online=%s\n"
 "AC Power Type=%s\n"
 msgstr ""
+"\n"
+"[AC-stroomfoarsjenning: %s]\n"
+"Online=%s\n"
+"AC-stromtype=%s\n"
 
 #, c-format
 msgid ""
@@ -2069,217 +2136,230 @@ msgid ""
 "[No batteries]\n"
 "No batteries found on this system=\n"
 msgstr ""
+"[Gjin batterijen]\n"
+"Gjin batterijen fûn op dit systeem=\n"
 
 msgid "Compatible"
-msgstr ""
+msgstr "Kompatibel"
 
 msgid "Memory Map"
-msgstr ""
+msgstr "Memoriekaart"
 
 msgid "IRQ Map"
-msgstr ""
+msgstr "IRQ-kaart"
 
 msgid "Alias Map"
-msgstr ""
+msgstr "Aliaskaart"
 
 msgid "Symbol Map"
-msgstr ""
+msgstr "Symboalkaart"
 
 msgid "Product"
-msgstr ""
+msgstr "Produkt"
 
 msgid "Family"
-msgstr ""
+msgstr "Famylje"
 
 msgid "SKU"
-msgstr ""
+msgstr "SKU"
 
 msgid "BIOS"
-msgstr ""
+msgstr "BIOS"
 
 msgid "Asset Tag"
-msgstr ""
+msgstr "Assettag"
 
 msgid "DMI Unavailable"
-msgstr ""
+msgstr "DMI net beskikber"
 
 msgid "DMI is not available. Perhaps this platform does not provide DMI."
-msgstr ""
+msgstr "DMI is net beskikber. Miskien biedt dizze platfoarm gjin DMI."
 
 msgid "Memory Device List"
-msgstr ""
+msgstr "List mei memoriemodules"
 
 msgid "Memory Array"
-msgstr ""
+msgstr "Memoriearray"
 
 msgid "DMI Handle"
-msgstr ""
+msgstr "DMI-Handle"
 
 msgid "Locator"
 msgstr ""
 
 msgid "Use"
-msgstr ""
+msgstr "Gebrûk"
 
 msgid "Error Correction Type"
-msgstr ""
+msgstr "Fersoarte fan flaterkorreksje"
 
 msgid "Size (Present / Max)"
-msgstr ""
+msgstr "Grutte (Oanwêzich / Max)"
 
 msgid "Devices (Populated / Sockets)"
-msgstr ""
+msgstr "Apparaten (Bezet / Sockets)"
 
 msgid "Types Present"
-msgstr ""
+msgstr "Oanwêzige typen"
 
 msgid "ROM Size"
-msgstr ""
+msgstr "ROM-grutte"
 
 msgid "Memory Socket"
-msgstr ""
+msgstr "Memorysocket"
 
 msgid "DMI Handles (Array, Socket)"
-msgstr ""
+msgstr "DMI-handles (Array, Socket)"
 
 msgid "Bank Locator"
-msgstr ""
+msgstr "Banklocator"
 
 msgid "Form Factor"
-msgstr ""
+msgstr "Formfaktor"
 
 msgid "Part Number"
-msgstr ""
+msgstr "Dielnr."
 
 msgid "Rated Speed"
-msgstr ""
+msgstr "Nommiale snelheid"
 
 msgid "Configured Speed"
-msgstr ""
+msgstr "Konfigurearre snelheid"
 
 msgid "Data Width/Total Width"
-msgstr ""
+msgstr "Gegevensbreedte/Totale breedte"
 
 msgid "Rank"
-msgstr ""
+msgstr "Rang"
 
 msgid "Minimum Voltage"
-msgstr ""
+msgstr "Minimale spanning"
 
 msgid "Maximum Voltage"
-msgstr ""
+msgstr "Maximale spanning"
 
 msgid "Configured Voltage"
-msgstr ""
+msgstr "Konfigurearre spanning"
 
 # Matched against installed GNOME translation catalogs.
 msgid "(Empty)"
 msgstr "(Leeg)"
 
 msgid "Serial Presence Detect (SPD) Summary"
-msgstr ""
+msgstr "Oerzicht Serial Presence Detect (SPD)"
 
 msgid "(Not available - See hint box below)"
-msgstr ""
+msgstr "(Net beskikber - Sjoch de hintbox hjirûnder)"
 
 msgid "No DMI available"
-msgstr ""
+msgstr "Geen DMI beskikber"
 
 msgid "<b><i>dmidecode</i></b> package installed"
-msgstr ""
+msgstr "<b><i>dmidecode</i></b> pakket ynstalleare"
 
 msgid ""
 "Add yourself to hardinfo2 group: sudo usermod -a -G hardinfo2 $USER\n"
 "Logout/Reboot for groups to be updated..."
 msgstr ""
+"Foegje dy sels ta oan de hardinfo2-groep: sudo usermod -a -G hardinfo2 $USER\n"
+"Útsjen/Opnij starte sadat de groepen bywurke wurde..."
 
 msgid "Memory Information requires more Setup:"
-msgstr ""
+msgstr "Memory Information fereasket mear ynstelling:"
 
 msgid ""
 "\"More often than not, information contained in the DMI tables is inaccurate,\n"
 "incomplete or simply wrong.\" -<i><b>dmidecode</b></i> manual page"
 msgstr ""
+"\"Mear as net, is de ynformaasje dy't yn 'e DMI-tabellen steit, net krekt,\n"
+"onfolslein of gewoan ferkeard.\" -<i><b>dmidecode</b></i> hantliedingsside"
 
 msgctxt "cache-type"
 msgid "Data"
-msgstr ""
+msgstr "Gegevens"
 
 msgctxt "cache-type"
 msgid "Instruction"
-msgstr ""
+msgstr "Ynstruksje"
 
 msgctxt "cache-type"
 msgid "Unified"
-msgstr ""
+msgstr "Unifoarme"
 
 msgid "Device cannot be removed easily"
-msgstr ""
+msgstr "It apparaat kin net maklik fuorthelle wurde"
 
 msgid "Device is updatable in this or any other mode"
-msgstr ""
+msgstr "It apparaat is bywurkber yn dizze of yn elke oare modus"
 
 msgid "Update can only be done from offline mode"
-msgstr ""
+msgstr "In bywurking kin allinich dien wurde út offline-modus"
 
 msgid "Requires AC power"
-msgstr ""
+msgstr "Fereasket AC-stroom"
 
 msgid "Is locked and can be unlocked"
-msgstr ""
+msgstr "Is fersegele en kin ûntsegele wurde"
 
 msgid "Is found in current metadata"
-msgstr ""
+msgstr "Is te finen yn de hjoeddeistige metadata"
 
 msgid "Requires a bootloader mode to be manually enabled by the user"
 msgstr ""
+"Fereasket dat in bootloader-modus manuell troch de brûker ynskeakele wurdt"
 
 msgid "Has been registered with other plugins"
-msgstr ""
+msgstr "Is registrearre mei oare plugins"
 
 msgid "Requires a reboot to apply firmware or to reload hardware"
 msgstr ""
+"Fereasket in opstart om firmware tapass te meitsjen of om hardware opnij te "
+"laden"
 
 msgid "Requires system shutdown to apply firmware"
 msgstr ""
+"Fereasket dat it systeem útskeakele wurdt om de firmware oan te bringen"
 
 msgid "Has been reported to a metadata server"
-msgstr ""
+msgstr "Is rapportearre oan in metadata-server"
 
 msgid "User has been notified"
-msgstr ""
+msgstr "De brûker is ynformearre"
 
 msgid "Always use the runtime version rather than the bootloader"
-msgstr ""
+msgstr "Brûk altyd de runtime-ferzje ynstee fan de bootloader"
 
 msgid "Install composite firmware on the parent before the child"
-msgstr ""
+msgstr "Ynstallearje de composite-firmware op it parent foar it child"
 
 msgid "Is currently in bootloader mode"
-msgstr ""
+msgstr "Is op dit stuit yn bootloader-modus"
 
 msgid "The hardware is waiting to be replugged"
-msgstr ""
+msgstr "De hardware wachtet om opnij yn te pluggen"
 
 msgid "Ignore validation safety checks when flashing this device"
 msgstr ""
+"Negearje de validaasjesfeiligheidskontrolen by it flashen fan dit apparaat"
 
 msgid "Requires the update to be retried with a new plugin"
-msgstr ""
+msgstr "Fereasket dat de update mei in nije plugin opnij besocht wurdt"
 
 msgid "Do not add instance IDs from the device baseclass"
-msgstr ""
+msgstr "Foegje gjin instance-ID's ta út de device-baseclass"
 
 msgid "Device update needs to be separately activated"
-msgstr ""
+msgstr "De apparaatupdate moat apart aktivearre wurde"
 
 msgid ""
 "Ensure the version is a valid semantic version, e.g. numbers separated with "
 "dots"
 msgstr ""
+"Soargje derfoar dat de ferzje in jildige semantyske ferzje is, bygelyks "
+"sifers skieden mei punten"
 
 msgid "Extra metadata can be exposed about this device"
-msgstr ""
+msgstr "Der kinne ekstra metadata oer dit apparaat iepenbierd wurde"
 
 msgid "DeviceId"
 msgstr ""
@@ -2328,59 +2408,59 @@ msgid "SDevice"
 msgstr ""
 
 msgid "PCI Express"
-msgstr ""
+msgstr "PCI Express"
 
 msgid "Maximum Link Width"
-msgstr ""
+msgstr "Maximale Linkbreedte"
 
 msgid "Maximum Link Speed"
-msgstr ""
+msgstr "Maximale Linksnelheid"
 
 msgid "GT/s"
-msgstr ""
+msgstr "GT/s"
 
 msgid "NVIDIA"
-msgstr ""
+msgstr "NVIDIA"
 
 msgid "BIOS Version"
-msgstr ""
+msgstr "BIOS Versje"
 
 msgid "UUID"
-msgstr ""
+msgstr "UUID"
 
 msgid "VRAM"
-msgstr ""
+msgstr "VRAM"
 
 msgid "Device Information"
-msgstr ""
+msgstr "Apparatynformaasje"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Location"
 msgstr "Lokaasje"
 
 msgid "DRM Device"
-msgstr ""
+msgstr "DRM-apparaat"
 
 msgid "Class"
-msgstr ""
+msgstr "Klas"
 
 msgid "In Use"
-msgstr ""
+msgstr "Yn gebrûk"
 
 msgid "Unknown integrated GPU"
-msgstr ""
+msgstr "Onbekende yntegreare GPU"
 
 msgid "clock-frequency property"
-msgstr ""
+msgstr "eigenskip clock-frequency"
 
 msgid "Operating Points (OPPv1)"
-msgstr ""
+msgstr "Betribspunten (OPPv1)"
 
 msgid "Operating Points (OPPv2)"
-msgstr ""
+msgstr "Betribspunten (OPPv2)"
 
 msgid "Device Tree Node"
-msgstr ""
+msgstr "Device Tree-knooppunt"
 
 msgid "Status"
 msgstr ""
@@ -2389,146 +2469,146 @@ msgid "GPUs"
 msgstr ""
 
 msgid "No GPU devices found"
-msgstr ""
+msgstr "Geen GPU-apparaten fûn"
 
 msgid "IA64 Processor"
-msgstr ""
+msgstr "IA64-processor"
 
 msgid "Architecture Revision"
-msgstr ""
+msgstr "Arsjitektuerrevyzje"
 
 msgid "CPU regs"
-msgstr ""
+msgstr "CPU-registers"
 
 msgid "Features"
-msgstr ""
+msgstr "Funksjes"
 
 msgid "Bus"
 msgstr ""
 
 msgid "Connected to"
-msgstr ""
+msgstr "Ferbûn mei"
 
 msgid "InfraRed port"
-msgstr ""
+msgstr "InfraRed-poarte"
 
 msgid "System Type"
-msgstr ""
+msgstr "Systeemtype"
 
 msgid "BogoMIPS"
-msgstr ""
+msgstr "BogoMIPS"
 
 msgid "MMU"
-msgstr ""
+msgstr "MMU"
 
 msgid "FPU"
-msgstr ""
+msgstr "FPU"
 
 msgid "Calibration"
-msgstr ""
+msgstr "Kalibraasje"
 
 msgid "(Unspecified)"
-msgstr ""
+msgstr "(Net spesifisearre)"
 
 #, c-format
 msgid "Week %d of %d"
-msgstr ""
+msgstr "Wike %d fan %d"
 
 msgid "Ok"
 msgstr ""
 
 msgid "Fail"
-msgstr ""
+msgstr "Mislearje"
 
 msgid "(Empty List)"
-msgstr ""
+msgstr "(Lege list)"
 
 msgid "Signal Type"
-msgstr ""
+msgstr "Signaaltype"
 
 msgid "Digital"
-msgstr ""
+msgstr "Digitaal"
 
 msgid "Analog"
 msgstr ""
 
 msgid "Interface"
-msgstr ""
+msgstr "Ynterface"
 
 msgid "Bits per Color Channel"
-msgstr ""
+msgstr "Bits per kleurkanal"
 
 msgid "Speaker Allocation"
-msgstr ""
+msgstr "Tawijfering fan sprekker"
 
 msgid "Output (Max)"
 msgstr ""
 
 msgid "EDID Device"
-msgstr ""
+msgstr "EDID-apparaat"
 
 msgid "Serial"
 msgstr ""
 
 msgid "Manufacture Date"
-msgstr ""
+msgstr "Fabrikaazjedatum"
 
 msgid "EDID Meta"
-msgstr ""
+msgstr "EDID-meta"
 
 msgid "bytes"
 msgstr ""
 
 msgid "Extension Blocks"
-msgstr ""
+msgstr "Utwreidingsblokken"
 
 msgid "Extended to"
-msgstr ""
+msgstr "Utwreide oant"
 
 msgid "EDID Descriptors"
-msgstr ""
+msgstr "EDID-deskriptors"
 
 msgid "Detailed Timing Descriptors (DTD)"
-msgstr ""
+msgstr "Detaillearre timingdeskriptors (DTD)"
 
 msgid "Established Timings Bitmap (ETB)"
-msgstr ""
+msgstr "Establisearre timingbitmap (ETB)"
 
 msgid "Standard Timings (STD)"
-msgstr ""
+msgstr "Standerttiden (STD)"
 
 msgid "E-EDID Extension Blocks"
-msgstr ""
+msgstr "E-EDID-útwreidingsblokken"
 
 msgid "EIA/CEA-861 Data Blocks"
-msgstr ""
+msgstr "EIA/CEA-861-datablokken"
 
 msgid "EIA/CEA-861 Short Audio Descriptors"
-msgstr ""
+msgstr "EIA/CEA-861-koarte audio-deskriptors"
 
 msgid "EIA/CEA-861 Short Video Descriptors"
-msgstr ""
+msgstr "EIA/CEA-861-koarte fideo-deskriptors"
 
 msgid "DisplayID Timings"
-msgstr ""
+msgstr "DisplayID-tiden"
 
 msgid "DisplayID Strings"
-msgstr ""
+msgstr "DisplayID-strings"
 
 msgid "Hex Dump"
 msgstr ""
 
 msgid "Data"
-msgstr ""
+msgstr "Gegevens"
 
 msgid "Connection"
-msgstr ""
+msgstr "Ferbining"
 
 msgid "DRM"
-msgstr ""
+msgstr "DRM"
 
 msgid "PA-RISC Processor"
-msgstr ""
+msgstr "PA-RISC-prosessor"
 
 msgid "HVersion"
 msgstr ""
@@ -2537,60 +2617,62 @@ msgid "SVersion"
 msgstr ""
 
 msgid "Link Width"
-msgstr ""
+msgstr "Linkbreedte"
 
 msgid "Link Speed"
-msgstr ""
+msgstr "Linksnelheid"
 
 msgid "Domain"
-msgstr ""
+msgstr "Domein"
 
 msgid "Function"
-msgstr ""
+msgstr "Funksje"
 
 msgid "No PCI devices found"
-msgstr ""
+msgstr "Geen PCI-apparaten fûn"
 
 msgid "POWER Processor"
-msgstr ""
+msgstr "POWER-processor"
 
 msgid "⚬ Can do black and white printing=\n"
-msgstr ""
+msgstr "⚬ Kinne swart-wyt printsjen=\n"
 
 msgid "⚬ Can do color printing=\n"
-msgstr ""
+msgstr "⚬ Kinne kleurprintsjen dwaan=\n"
 
 msgid "⚬ Can do duplexing=\n"
-msgstr ""
+msgstr "⚬ Kin duplexing dwaan=\n"
 
 msgid "⚬ Can do staple output=\n"
-msgstr ""
+msgstr "⚬ Kinne stapelútfier dwaan=\n"
 
 msgid "⚬ Can do copies=\n"
-msgstr ""
+msgstr "⚬ Kinne kopieën meitsje=\n"
 
 msgid "⚬ Can collate copies=\n"
-msgstr ""
+msgstr "⚬ Kinne koppen kollasearje=\n"
 
 msgid "⚬ Printer is rejecting jobs=\n"
-msgstr ""
+msgstr "⚬ De printer wegeret taken=\n"
 
 msgid "⚬ Printer was automatically discovered and added=\n"
-msgstr ""
+msgstr "⚬ De printer is automatysk ûntdutsen en tafoege=\n"
 
 msgid "Idle"
-msgstr ""
+msgstr "Net aktyf"
 
 msgid "Printing a Job"
-msgstr ""
+msgstr "In drukken fan in job"
 
 msgid "Stopped"
-msgstr ""
+msgstr "Stoppe"
 
 msgid ""
 "[Printers]\n"
 "No suitable CUPS library found="
 msgstr ""
+"[Drukkers]\n"
+"Gien geskikte CUPS-bibliotheek fûn="
 
 msgid "[Printers (CUPS)]\n"
 msgstr ""
@@ -2599,6 +2681,8 @@ msgid ""
 "[Printers]\n"
 "No printers found=\n"
 msgstr ""
+"[Drukkers]\n"
+"Gjin drukkers fûn=\n"
 
 msgid "uarch"
 msgstr ""
@@ -2617,413 +2701,417 @@ msgstr ""
 
 msgctxt "rv-ext"
 msgid "Base embedded integer instructions (15 registers)"
-msgstr ""
+msgstr "Basis ynbêde healegetalynstruksjes (15 registers)"
 
 msgctxt "rv-ext"
 msgid "Base integer instructions (31 registers)"
-msgstr ""
+msgstr "Basis healegetalynstruksjes (31 registers)"
 
 msgctxt "rv-ext"
 msgid "Hardware integer multiply and divide"
-msgstr ""
+msgstr "Hardware-healegetalmultiplikaasje en dieling"
 
 msgctxt "rv-ext"
 msgid "Atomic memory operations"
-msgstr ""
+msgstr "Atomyske memorybewerkingen"
 
 msgctxt "rv-ext"
 msgid "Compressed 16-bit instructions"
-msgstr ""
+msgstr "Kompressearre 16-bitynstruksjes"
 
 msgctxt "rv-ext"
 msgid "Floating-point instructions, single-precision"
-msgstr ""
+msgstr "Flottepuntynstruksjes, ienfâldige presyzje"
 
 msgctxt "rv-ext"
 msgid "Floating-point instructions, double-precision"
-msgstr ""
+msgstr "Flottepuntynstruksjes, dûbele presyzje"
 
 msgctxt "rv-ext"
 msgid "Floating-point instructions, quad-precision"
-msgstr ""
+msgstr "Flottepuntynstruksjes, kwadrapresyzje"
 
 msgctxt "rv-ext"
 msgid "Bit manipulation instructions"
-msgstr ""
+msgstr "Ynstruksjes foar bitmanipulaasje"
 
 msgctxt "rv-ext"
 msgid "Vector operations"
-msgstr ""
+msgstr "Vectoroperaasjes"
 
 msgctxt "rv-ext"
 msgid "Scalar Cryptography"
-msgstr ""
+msgstr "Skalar-kriptografy"
 
 msgctxt "rv-ext"
 msgid "Base Counters and Timers"
-msgstr ""
+msgstr "Basis-tellers en timers"
 
 msgctxt "rv-ext"
 msgid "Control and Status Register"
-msgstr ""
+msgstr "Kontrôle- en statusregister"
 
 msgctxt "rv-ext"
 msgid "Instruction-Fetch Fence"
-msgstr ""
+msgstr "Ynstruksje-ophaalhek"
 
 msgctxt "rv-ext"
 msgid "Hardware performance counters"
-msgstr ""
+msgstr "Hardware-prestaasjetellers"
 
 msgctxt "rv-ext"
 msgid "Accell Index addresses"
-msgstr ""
+msgstr "Accell-indexadressen"
 
 msgctxt "rv-ext"
 msgid "Basic bit-manipulation"
-msgstr ""
+msgstr "Basisbitmanipulaasje"
 
 msgctxt "rv-ext"
 msgid "Supervisor-level Instructions"
-msgstr ""
+msgstr "Ynstruksjes op supervisornivo"
 
 msgctxt "rv-ext"
 msgid "User Mode"
-msgstr ""
+msgstr "Brûkermodus"
 
 msgctxt "rv-ext"
 msgid "Transactional memory"
-msgstr ""
+msgstr "Transaksjonele memory"
 
 msgctxt "rv-ext"
 msgid "Packed SIMD instructions"
-msgstr ""
+msgstr "Pakke SIMD-ynterprestaasjes"
 
 msgctxt "rv-ext"
 msgid "Decimal floating-point instructions"
-msgstr ""
+msgstr "Dekimale fleantepunt-ynterprestaasjes"
 
 msgctxt "rv-ext"
 msgid "Dynamically translated languages"
-msgstr ""
+msgstr "Dynamysk oersette talen"
 
 msgctxt "rv-ext"
 msgid "User-level interrupts"
-msgstr ""
+msgstr "Ynteruppes op brûkersnivo"
 
 msgid "S390 Processor"
-msgstr ""
+msgstr "S390-processor"
 
 msgid "ID String"
-msgstr ""
+msgstr "ID-string"
 
 msgid "SuperH Processor"
-msgstr ""
+msgstr "SuperH-processor"
 
 msgid "Bus Frequency"
-msgstr ""
+msgstr "Busfrekwinsje"
 
 msgid "Module Frequency"
-msgstr ""
+msgstr "Modulefrekwinsje"
 
 msgid "Unspecified"
-msgstr ""
+msgstr "Net spesifisearre"
 
 msgid "Invalid"
-msgstr ""
+msgstr "Ongeldig"
 
 msgid "Row address bits"
-msgstr ""
+msgstr "Bits fan rige-adres"
 
 msgid "Column address bits"
-msgstr ""
+msgstr "Bits fan kolomadressen"
 
 msgid "Number of rows"
-msgstr ""
+msgstr "Oantal rigen"
 
 msgid "Data width"
-msgstr ""
+msgstr "Breedte fan de gegevens"
 
 msgid "Interface signal levels"
-msgstr ""
+msgstr "Signaalnivo's fan de ynterface"
 
 msgid "Configuration type"
-msgstr ""
+msgstr "Konfiguraasjetype"
 
 msgid "Refresh"
-msgstr ""
+msgstr "Fernije"
 
 msgid "Timings"
-msgstr ""
+msgstr "Timingen"
 
 msgid "Voltage"
-msgstr ""
+msgstr "Spanning"
 
 msgid "JEDEC Timings"
-msgstr ""
+msgstr "JEDEC-timingen"
 
 msgid "Ranks"
 msgstr ""
 
 msgid "IO Pins per Chip"
-msgstr ""
+msgstr "IO-pinnen per chip"
 
 msgid "Die count"
-msgstr ""
+msgstr "Oantal dies"
 
 msgid "Thermal Sensor"
-msgstr ""
+msgstr "Termyske sensor"
 
 msgid "Present"
-msgstr ""
+msgstr "Oanwêzich"
 
 msgid "Not present"
-msgstr ""
+msgstr "Net oanwêzich"
 
 msgid "Supported Voltages"
-msgstr ""
+msgstr "Stipe spanningen"
 
 msgid "Supported CAS Latencies"
-msgstr ""
+msgstr "Stipe CAS-latinsjes"
 
 msgid "XMP Profile"
-msgstr ""
+msgstr "XMP-profil"
 
 msgid "Speed"
-msgstr ""
+msgstr "Snelheid"
 
 msgid "XMP Timings"
-msgstr ""
+msgstr "XMP-timings"
 
 msgid "XMP"
-msgstr ""
+msgstr "XMP"
 
 msgid "Serial Presence Detect (SPD)"
 msgstr ""
 
 msgid "SPD Revision"
-msgstr ""
+msgstr "SPD-revisie"
 
 msgid "Module Vendor"
-msgstr ""
+msgstr "Modulefabrikant"
 
 msgid "DRAM Vendor"
-msgstr ""
+msgstr "DRAM-fabrikant"
 
 msgid "Manufacturing Date (Year / Week)"
-msgstr ""
+msgstr "Fabrikaazjedatum (Jier / Wike)"
 
 msgid "NVMe Controller"
-msgstr ""
+msgstr "NVMe-controller"
 
 msgid "Read Error Rate"
-msgstr ""
+msgstr "Lêsflaterrate"
 
 msgid "Throughput Performance"
-msgstr ""
+msgstr "Throughput-prestaasjes"
 
 msgid "Spin-Up Time"
-msgstr ""
+msgstr "Opstarttiid"
 
 msgid "Start/Stop Count"
-msgstr ""
+msgstr "Start/Stop-telling"
 
 msgid "Reallocated Sector Count"
-msgstr ""
+msgstr "Oanwize sektor-telling"
 
 msgid "Read Channel Margin"
-msgstr ""
+msgstr "Lêskanalmarge"
 
 msgid "Seek Error Rate"
-msgstr ""
+msgstr "Seek-flaterrate"
 
 msgid "Seek Timer Performance"
-msgstr ""
+msgstr "Seek-timerprestaasjes"
 
 msgid "Power-On Hours"
-msgstr ""
+msgstr "Oanstutsuren"
 
 msgid "Spin Retry Count"
-msgstr ""
+msgstr "Spin-hersteltelling"
 
 msgid "Calibration Retry Count"
-msgstr ""
+msgstr "Kalibraasje-hersteltelling"
 
 msgid "Power Cycle Count"
-msgstr ""
+msgstr "Oantal machtscykels"
 
 msgid "Soft Read Error Rate"
-msgstr ""
+msgstr "Ferskilrate by sêfte lêzen"
 
 msgid "Runtime Bad Block"
-msgstr ""
+msgstr "Slechte blok tidens runtime"
 
 msgid "End-to-End error"
-msgstr ""
+msgstr "End-to-End-ferskil"
 
 msgid "Reported Uncorrectable Errors"
-msgstr ""
+msgstr "Meldde net-korrigeerbere ferskillen"
 
 msgid "Command Timeout"
-msgstr ""
+msgstr "Kommando-tiidslimyt"
 
 msgid "High Fly Writes"
-msgstr ""
+msgstr "Fly-skriften yn grutte hoemannichte"
 
 msgid "Airflow Temperature"
-msgstr ""
+msgstr "Loftstreamtemperatuer"
 
 msgid "G-sense Error Rate"
-msgstr ""
+msgstr "Ferskilrate fan G-sensor"
 
 msgid "Power-off Retract Count"
-msgstr ""
+msgstr "Oantal ynkearingen by útskeakeljen"
 
 msgid "Load Cycle Count"
-msgstr ""
+msgstr "Oantal ladingscykels"
 
 msgid "Temperature"
-msgstr ""
+msgstr "Temperatuer"
 
 msgid "Hardware ECC Recovered"
-msgstr ""
+msgstr "Hardware ECC hersteld"
 
 msgid "Reallocation Event Count"
-msgstr ""
+msgstr "Oantal reallokatie-eveneminten"
 
 msgid "Current Pending Sector Count"
-msgstr ""
+msgstr "Oantal hjoeddeistige wachtjende sektoaren"
 
 msgid "Uncorrectable Sector Count"
-msgstr ""
+msgstr "Oantal net te korrigearjen sektoaren"
 
 msgid "UltraDMA CRC Error Count"
-msgstr ""
+msgstr "Oantal UltraDMA-CRC-fouten"
 
 msgid "Multi-Zone Error Rate"
-msgstr ""
+msgstr "Foutrate mei ferskate zones"
 
 msgid "Run Out Cancel"
-msgstr ""
+msgstr "Útputting annulearje"
 
 msgid "Flying Height"
-msgstr ""
+msgstr "Fly-height"
 
 msgid "Spin High Current"
-msgstr ""
+msgstr "Hege spoelstroom"
 
 msgid "Spin Buzz"
-msgstr ""
+msgstr "Spoelgezoem"
 
 msgid "Offline Seek Performance"
-msgstr ""
+msgstr "Offline-seekprestaasjes"
 
 msgid "Disk Shift"
-msgstr ""
+msgstr "Skive Shift"
 
 msgid "G-Sense Error Rate"
-msgstr ""
+msgstr "G-Sense-foutrate"
 
 msgid "Loaded Hours"
-msgstr ""
+msgstr "Ladeoeren"
 
 msgid "Load/Unload Retry Count"
-msgstr ""
+msgstr "Oantal besykjen om te laden/út te laden"
 
 msgid "Load Friction"
-msgstr ""
+msgstr "Ladefriksje"
 
 msgid "Load/Unload Cycle Count"
-msgstr ""
+msgstr "Oantal laden/útladen-syklusen"
 
 msgid "Load-in time"
-msgstr ""
+msgstr "Tiid foar laden"
 
 msgid "Torque Amplification Count"
-msgstr ""
+msgstr "Oantal keren dat koppel fergrutte is"
 
 msgid "Power-Off Retract Count"
-msgstr ""
+msgstr "Oantal keren dat it weromtrekt nei útskeakeljen"
 
 msgid "GMR Head Amplitude"
-msgstr ""
+msgstr "Amplitude fan GMR-kop"
 
 msgid "Endurance Remaining"
-msgstr ""
+msgstr "Oerbleaune duorsumens"
 
 msgid "Good Block Rate"
-msgstr ""
+msgstr "Goede blokrate"
 
 msgid "Head Flying Hours"
-msgstr ""
+msgstr "Fleanoeren fan kop"
 
 msgid "Read Error Retry Rate"
-msgstr ""
+msgstr "Fersykstrate by error by lêzen"
 
 msgid "Total LBAs Written"
-msgstr ""
+msgstr "Totale skreaune LBAs"
 
 msgid "Total LBAs Read"
-msgstr ""
+msgstr "Totale lêze LBAs"
 
 msgid "Wear leveling Count"
-msgstr ""
+msgstr "Oantal wear leveling"
 
 msgid "Total Used Reserved Block Count"
-msgstr ""
+msgstr "Totale oantal brûkte reserveblokken"
 
 msgid "Total Program Fail Count"
-msgstr ""
+msgstr "Totale oantal programmefalen"
 
 msgid "Total Erase Fail Count"
-msgstr ""
+msgstr "Totale oantal wiskfalen"
 
 msgid "Available Reserved Space"
-msgstr ""
+msgstr "Beskikbere reserveromte"
 
 msgid "Program Fail Count"
-msgstr ""
+msgstr "Oantal programmefalen"
 
 msgid "Erase Fail Count"
-msgstr ""
+msgstr "Oantal wiskfalen"
 
 msgid "TA Counter Increased"
-msgstr ""
+msgstr "TA-teller ferhege"
 
 msgid "Total Unused Reserved Block Count"
-msgstr ""
+msgstr "Totale oantal net-brûkte reserveblokken"
 
 msgid ""
 "\n"
 "[UDisks2]\n"
 msgstr ""
+"\n"
+"[UDisks2]\n"
 
 msgid "Removable"
-msgstr ""
+msgstr "Fuorthelber"
 
 msgid "Fixed"
-msgstr ""
+msgstr "Fêst"
 
 msgid "Ejectable"
-msgstr ""
+msgstr "Utskowber"
 
 msgid "Self-monitoring (S.M.A.R.T.)"
-msgstr ""
+msgstr "Selsmonitoring (S.M.A.R.T.)"
 
 msgid "Power Management"
-msgstr ""
+msgstr "Krêftbehear"
 
 msgid "Advanced Power Management"
-msgstr ""
+msgstr "Avansearre krêftbehear"
 
 msgid "Automatic Acoustic Management"
-msgstr ""
+msgstr "Automatysk akustysk behear"
 
 #, c-format
 msgid ""
 "[Drive Information]\n"
 "Model=%s\n"
 msgstr ""
+"[Ynformaasje oer de drive]\n"
+"Model=%s\n"
 
 #, c-format
 msgid ""
@@ -3033,46 +3121,53 @@ msgid ""
 "Size=%s\n"
 "Features=%s\n"
 msgstr ""
+"Revision=%s\n"
+"Blockapparaat=%s\n"
+"Serial=%s\n"
+"Grutte=%s\n"
+"Eigenskippen=%s\n"
 
 #, c-format
 msgid "Rotation Rate=%d RPM\n"
-msgstr ""
+msgstr "Rotasjesnelheid=%d RPM\n"
 
 #, c-format
 msgid ""
 "Media=%s\n"
 "Media compatibility=%s\n"
 msgstr ""
+"Media=%s\n"
+"Media-kompatibiliteit=%s\n"
 
 #, c-format
 msgid "I/F Speed=%s, %s (%llu MHz)\n"
-msgstr ""
+msgstr "I/F Snelheid=%s, %s (%llu MHz)\n"
 
 #, c-format
 msgid "Connection bus=%s\n"
-msgstr ""
+msgstr "Konneksjebus=%s\n"
 
 msgid "WWN"
-msgstr ""
+msgstr "WWN"
 
 msgid "EUI "
-msgstr ""
+msgstr "EUI "
 
 msgid "WWN / EUI"
-msgstr ""
+msgstr "WWN / EUI"
 
 #, c-format
 msgid "$^$%s=[%s] %s\n"
-msgstr ""
+msgstr "$^$%s=[%s] %s\n"
 
 msgid "IEEE OUI"
-msgstr ""
+msgstr "IEEE OUI"
 
 msgid "Lifetime exceeded"
-msgstr ""
+msgstr "Libbenstiid oerskreden"
 
 msgid "Normal"
-msgstr ""
+msgstr "Normaal"
 
 #, c-format
 msgid "Warning >80%% used"
@@ -3090,6 +3185,11 @@ msgid ""
 "MLC Flash Status=%s\n"
 "Pre EOL Status=%s\n"
 msgstr ""
+"[Selsmonitoring ExtCSD]\n"
+"Produksjedatum=%s\n"
+"SLC-Flashstatus=%s\n"
+"MLC-Flashstatus=%s\n"
+"Pre-EOL-status=%s\n"
 
 #, c-format
 msgid ""
@@ -3099,42 +3199,53 @@ msgid ""
 "Power on time=%lld days %lld hours\n"
 "Temperature=%d°C\n"
 msgstr ""
+"[Selsmonitoring (S.M.A.R.T.)]\n"
+"Status=%s\n"
+"Slechte sektoaren=%lld\n"
+"Oan-tiid=%lld dagen %lld oeren\n"
+"Temperatuer=%d°C\n"
 
 msgid "Failing"
-msgstr ""
+msgstr "Mislearjen"
 
 msgid "OK"
-msgstr ""
+msgstr "OK"
 
 msgid ""
 "[S.M.A.R.T. Attributes]\n"
 "Attribute=<tt>Value</tt>\n"
 msgstr ""
+"[S.M.A.R.T.-attributen]\n"
+"Attribút=<tt>Wearde</tt>\n"
 
 msgid ""
 "[S.M.A.R.T. Attributes]\n"
 "Attribute=<tt>Value      / Normalized / Worst / Threshold</tt>\n"
 msgstr ""
+"[S.M.A.R.T.-attributen]\n"
+"Attribút=<tt>Wearde      / Normalisearre / Slechtst / Threshhold</tt>\n"
 
 #, c-format
 msgid "%lld sector"
 msgid_plural "%lld sectors"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%lld sektor"
+msgstr[1] "%lld sektoaren"
 
 #, c-format
 msgid "%s=<tt>%s</tt>\n"
-msgstr ""
+msgstr "%s=<tt>%s</tt>\n"
 
 #, c-format
 msgid "(%d) %s=<tt>%s</tt>\n"
-msgstr ""
+msgstr "(%d) %s=<tt>%s</tt>\n"
 
 #, c-format
 msgid ""
 "[Partition table]\n"
 "Type=%s\n"
 msgstr ""
+"[Tabel fan partysjes]\n"
+"Type=%s\n"
 
 #, c-format
 msgid "Partition %s=%s\n"
@@ -3150,6 +3261,8 @@ msgid ""
 "[Device Information]\n"
 "Model=%s\n"
 msgstr ""
+"[Ynformaasje oer apparaat]\n"
+"Model=%s\n"
 
 #, c-format
 msgid ""
@@ -3177,6 +3290,9 @@ msgid ""
 "Media=%s\n"
 "Cache=%dkb\n"
 msgstr ""
+"Apparaatnamme=hd%c\n"
+"Media=%s\n"
+"Cache=%dkb\n"
 
 #, c-format
 msgid ""
@@ -3184,106 +3300,113 @@ msgid ""
 "Physical=%s\n"
 "Logical=%s\n"
 msgstr ""
+"[Geometrie]\n"
+"Fysyk=%s\n"
+"Logysk=%s\n"
 
 #, c-format
 msgid ""
 "[Capabilities]\n"
 "%s"
 msgstr ""
+"[Fermetens]\n"
+"%s"
 
 #, c-format
 msgid ""
 "[Speeds]\n"
 "%s"
 msgstr ""
+"[Snelheden]\n"
+"%s"
 
 msgid "Sub-class"
-msgstr ""
+msgstr "Ûnderklasse"
 
 msgid "Mb/s"
-msgstr ""
+msgstr "Mb/s"
 
 msgid "Manufacturer"
-msgstr ""
+msgstr "Fabrikant"
 
 msgid "Max Current"
-msgstr ""
+msgstr "Maximaal stroom"
 
 msgid "mA"
-msgstr ""
+msgstr "mA"
 
 msgid "USB Version"
-msgstr ""
+msgstr "USB-ferzje"
 
 msgid "Device Version"
-msgstr ""
+msgstr "Apparaatferzje"
 
 msgid "No USB devices found."
-msgstr ""
+msgstr "Geen USB-apparaten fûn."
 
 msgid "Model Name"
-msgstr ""
+msgstr "Modelnamme"
 
 msgid "Family, model, stepping"
-msgstr ""
+msgstr "Famylje, model, stepping"
 
 msgid "Microcode Version"
-msgstr ""
+msgstr "Mikrokoadeferzje"
 
 msgid "Configuration"
-msgstr ""
+msgstr "Konfiguraasje"
 
 msgid "Cache Size"
-msgstr ""
+msgstr "Cachegrutte"
 
 msgid "kb"
-msgstr ""
+msgstr "kb"
 
 msgid "Bug Workarounds"
-msgstr ""
+msgstr "Workarounds foar bugs"
 
 msgid "Socket Information"
-msgstr ""
+msgstr "Socketynformaasje"
 
 msgid "CPU Socket"
-msgstr ""
+msgstr "CPU-socket"
 
 msgid "External Clock"
-msgstr ""
+msgstr "Eksterne klok"
 
 msgid "Max Frequency"
-msgstr ""
+msgstr "Maximaal frekwinsje"
 
 msgid "Package Information"
-msgstr ""
+msgstr "Pakketynformaasje"
 
 msgctxt "x86-flag"
 msgid "Onboard FPU (floating point support)"
-msgstr ""
+msgstr "Onboard FPU (stipe foar fleanpunten)"
 
 msgctxt "x86-flag"
 msgid "Virtual 8086 mode enhancements"
-msgstr ""
+msgstr "Ferbetteringen foar virtuele 8086-modus"
 
 msgctxt "x86-flag"
 msgid "Debugging Extensions (CR4.DE)"
-msgstr ""
+msgstr "Debugging-útwreidingen (CR4.DE)"
 
 msgctxt "x86-flag"
 msgid "Page Size Extensions (4MB memory pages)"
-msgstr ""
+msgstr "Page-size-útwreidingen (4 MB geheugepages)"
 
 msgctxt "x86-flag"
 msgid "Time Stamp Counter (RDTSC)"
-msgstr ""
+msgstr "Time-stamp-teller (RDTSC)"
 
 msgctxt "x86-flag"
 msgid "Model-Specific Registers (RDMSR, WRMSR)"
-msgstr ""
+msgstr "Modelspesifike registers (RDMSR, WRMSR)"
 
 msgctxt "x86-flag"
 msgid "Physical Address Extensions (support for more than 4GB of RAM)"
-msgstr ""
+msgstr "Fysike adres-útwreidingen (stipe foar mear as 4 GB RAM)"
 
 msgctxt "x86-flag"
 msgid "Machine Check Exception"
@@ -3291,7 +3414,7 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "CMPXCHG8 instruction (64-bit compare-and-swap)"
-msgstr ""
+msgstr "CMPXCHG8-ynstruksje (64-bit fergelykje- en útwikselje)"
 
 msgctxt "x86-flag"
 msgid "Onboard APIC"
@@ -3299,7 +3422,7 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "SYSENTER/SYSEXIT"
-msgstr ""
+msgstr "SYSENTER/SYSEXIT"
 
 msgctxt "x86-flag"
 msgid "Memory Type Range Registers"
@@ -3307,7 +3430,7 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "Page Global Enable (global bit in PDEs and PTEs)"
-msgstr ""
+msgstr "Page Global Enable (globale bit yn PDEs en PTEs)"
 
 msgctxt "x86-flag"
 msgid "Machine Check Architecture"
@@ -3315,7 +3438,7 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "CMOV instructions (conditional move) (also FCMOV)"
-msgstr ""
+msgstr "CMOV-ynstruksjes (betingste beweging) (ek FCMOV)"
 
 msgctxt "x86-flag"
 msgid "Page Attribute Table"
@@ -3323,45 +3446,47 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "36-bit PSEs (huge pages)"
-msgstr ""
+msgstr "36-bit PSEs (gigantyske siden)"
 
 msgctxt "x86-flag"
 msgid "Processor serial number"
-msgstr ""
+msgstr "Serienûmer fan de prosessor"
 
 msgctxt "x86-flag"
 msgid "Cache Line Flush instruction"
-msgstr ""
+msgstr "Cache Line Flush-ynstruksje"
 
 msgctxt "x86-flag"
 msgid ""
 "Debug Store (buffer for debugging and profiling instructions), or "
 "alternately: digital thermal sensor"
 msgstr ""
+"Debug Store (buffer foar debuggen- en profilingynstruksjes), of alternatyf: "
+"digitale termyske sensor"
 
 msgctxt "x86-flag"
 msgid "ACPI via MSR (temperature monitoring and clock speed modulation)"
-msgstr ""
+msgstr "ACPI fia MSR (temperatuermonitoring en klokkefrequinsjemodulaasje)"
 
 msgctxt "x86-flag"
 msgid "Multimedia Extensions"
-msgstr ""
+msgstr "Multimedia-útwreidingen"
 
 msgctxt "x86-flag"
 msgid "FXSAVE/FXRSTOR, CR4.OSFXSR"
-msgstr ""
+msgstr "FXSAVE/FXRSTOR, CR4.OSFXSR"
 
 msgctxt "x86-flag"
 msgid "Intel SSE vector instructions"
-msgstr ""
+msgstr "Intel SSE-vectorynstruksjes"
 
 msgctxt "x86-flag"
 msgid "SSE2"
-msgstr ""
+msgstr "SSE2"
 
 msgctxt "x86-flag"
 msgid "CPU self snoop"
-msgstr ""
+msgstr "CPU-selsnoop"
 
 msgctxt "x86-flag"
 msgid "Hyper-Threading"
@@ -3369,25 +3494,27 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "Automatic clock control (Thermal Monitor)"
-msgstr ""
+msgstr "Automatyske klokkekontrôle (Thermal Monitor)"
 
 msgctxt "x86-flag"
 msgid ""
 "Intel Itanium Architecture 64-bit (not to be confused with Intel's 64-bit x86"
 " architecture with flag x86-64 or \"AMD64\" bit indicated by flag lm)"
 msgstr ""
+"Intel Itanium-arkitektuer 64-bit (net te ferwierskjen mei Intel's 64-bit "
+"x86-arkitektuer mei flag x86-64 of \"AMD64\"-bit oanjûn troch flag lm)"
 
 msgctxt "x86-flag"
 msgid "Pending Break Enable (PBE# pin) wakeup support"
-msgstr ""
+msgstr "Stipe foar wekkerjen fan Pending Break Enable (PBE#-pin)"
 
 msgctxt "x86-flag"
 msgid "SYSCALL (Fast System Call) and SYSRET (Return From Fast System Call)"
-msgstr ""
+msgstr "SYSCALL (Fast System Call) en SYSRET (Return From Fast System Call)"
 
 msgctxt "x86-flag"
 msgid "Multiprocessing Capable."
-msgstr ""
+msgstr "Multiprosessering-fêst."
 
 msgctxt "x86-flag"
 msgid "Execute Disable"
@@ -3395,51 +3522,52 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "AMD MMX extensions"
-msgstr ""
+msgstr "AMD MMX-útwreidingen"
 
 msgctxt "x86-flag"
 msgid "FXSAVE/FXRSTOR optimizations"
-msgstr ""
+msgstr "FXSAVE/FXRSTOR-optimalisaasjes"
 
 msgctxt "x86-flag"
 msgid "One GB pages (allows hugepagesz=1G)"
-msgstr ""
+msgstr "Ien GB-pagina's (lit hugepagesz=1G)"
 
 msgctxt "x86-flag"
 msgid "Read Time-Stamp Counter and Processor ID"
-msgstr ""
+msgstr "Lêzen fan Time-Stamp Counter en Processor ID"
 
 msgctxt "x86-flag"
 msgid "Long Mode (x86-64: amd64, also known as Intel 64, i.e. 64-bit capable)"
 msgstr ""
+"Long Mode (x86-64: amd64, ek bekend as Intel 64, d.w.z. 64-bit-fêstigber)"
 
 msgctxt "x86-flag"
 msgid "3DNow! (AMD vector instructions, competing with Intel's SSE1)"
-msgstr ""
+msgstr "3DNow! (AMD-vectorynstruksjes, konkurrearjend mei Intel's SSE1)"
 
 msgctxt "x86-flag"
 msgid "AMD 3DNow! extensions"
-msgstr ""
+msgstr "AMD 3DNow!-útwreidingen"
 
 msgctxt "x86-flag"
 msgid "CPU in recovery mode"
-msgstr ""
+msgstr "CPU yn herstelmodus"
 
 msgctxt "x86-flag"
 msgid "Longrun power control"
-msgstr ""
+msgstr "Longrun-stroomkontrôle"
 
 msgctxt "x86-flag"
 msgid "LongRun table interface"
-msgstr ""
+msgstr "LongRun-tabel-ynterface"
 
 msgctxt "x86-flag"
 msgid "Cyrix MMX extensions"
-msgstr ""
+msgstr "Cyrix MMX-útwreidingen"
 
 msgctxt "x86-flag"
 msgid "AMD K6 nonstandard MTRRs"
-msgstr ""
+msgstr "AMD K6-netstandert MTRRs"
 
 msgctxt "x86-flag"
 msgid "Cyrix ARRs (= MTRRs)"
@@ -3451,15 +3579,15 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "TSC ticks at a constant rate"
-msgstr ""
+msgstr "TSC-ticks mei in konstante snelheid"
 
 msgctxt "x86-flag"
 msgid "SMP kernel running on UP"
-msgstr ""
+msgstr "SMP-kernele dy't op UP rinnet"
 
 msgctxt "x86-flag"
 msgid "Always-Running Timer"
-msgstr ""
+msgstr "Altyd-Rinnende Timer"
 
 msgctxt "x86-flag"
 msgid "Intel Architectural PerfMon"
@@ -3467,7 +3595,7 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "Precise-Event Based Sampling"
-msgstr ""
+msgstr "Presys-Evenemint-basearre Sampling"
 
 msgctxt "x86-flag"
 msgid "Branch Trace Store"
@@ -3475,59 +3603,59 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "rep microcode works well"
-msgstr ""
+msgstr "rep-mikrokode wurket goed"
 
 msgctxt "x86-flag"
 msgid "AMD accumulated power mechanism"
-msgstr ""
+msgstr "AMD-akkumulearre krêfthemechanisme"
 
 msgctxt "x86-flag"
 msgid "The NOPL (0F 1F) instructions"
-msgstr ""
+msgstr "De NOPL (0F 1F)-ynstruksjes"
 
 msgctxt "x86-flag"
 msgid "cpu topology enum extensions"
-msgstr ""
+msgstr "cpu-topology-enum-útwreidingen"
 
 msgctxt "x86-flag"
 msgid "TSC is known to be reliable"
-msgstr ""
+msgstr "TSC is bekend as betrouber"
 
 msgctxt "x86-flag"
 msgid "TSC does not stop in C states"
-msgstr ""
+msgstr "TSC stopt net yn C-staten"
 
 msgctxt "x86-flag"
 msgid "CPU has CPUID instruction itself"
-msgstr ""
+msgstr "De CPU hat de CPUID-ynstruksje sels"
 
 msgctxt "x86-flag"
 msgid "has extended APICID (8 bits)"
-msgstr ""
+msgstr "hat útwreide APICID (8 bits)"
 
 msgctxt "x86-flag"
 msgid "multi-node processor"
-msgstr ""
+msgstr "multi-node-prosessor"
 
 msgctxt "x86-flag"
 msgid "APERFMPERF"
-msgstr ""
+msgstr "APERFMPERF"
 
 msgctxt "x86-flag"
 msgid "Non lazy FPU restore"
-msgstr ""
+msgstr "Net-lazy FPU-herstel"
 
 msgctxt "x86-flag"
 msgid "TSC doesn't stop in S3 state"
-msgstr ""
+msgstr "TSC stopt net yn S3-staat"
 
 msgctxt "x86-flag"
 msgid "TSC has known frequency"
-msgstr ""
+msgstr "TSC hat in bekende frekwinsje"
 
 msgctxt "x86-flag"
 msgid "CPU has recoverable machine checks"
-msgstr ""
+msgstr "De CPU hat herstelbere masinekontrolen"
 
 msgctxt "x86-flag"
 msgid "SSE-3 (\"Prescott New Instructions\")"
@@ -3538,6 +3666,8 @@ msgid ""
 "Perform a Carry-Less Multiplication of Quadword instruction - accelerator for"
 " GCM)"
 msgstr ""
+"Fier in Carry-Less Multiplication fan Quadword-ynstruksje út - accelerator "
+"foar GCM)"
 
 msgctxt "x86-flag"
 msgid "64-bit Debug Store"
@@ -3545,7 +3675,7 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "Monitor/Mwait support (Intel SSE3 supplements)"
-msgstr ""
+msgstr "Monitor/Mwait-stipe (Intel SSE3-supplementen)"
 
 msgctxt "x86-flag"
 msgid "CPL Qual. Debug Store"
@@ -3553,15 +3683,15 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "Hardware virtualization, Intel VMX"
-msgstr ""
+msgstr "Hardwarevirtualisaasje, Intel VMX"
 
 msgctxt "x86-flag"
 msgid "Safer mode TXT (TPM support)"
-msgstr ""
+msgstr "Feiliger modus TXT (TPM-stipe)"
 
 msgctxt "x86-flag"
 msgid "Enhanced SpeedStep"
-msgstr ""
+msgstr "Ferbettere SpeedStep"
 
 msgctxt "x86-flag"
 msgid "Thermal Monitor 2"
@@ -3569,15 +3699,15 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "Supplemental SSE-3"
-msgstr ""
+msgstr "Supplementêre SSE-3"
 
 msgctxt "x86-flag"
 msgid "Context ID"
-msgstr ""
+msgstr "Kontekst-ID"
 
 msgctxt "x86-flag"
 msgid "silicon debug"
-msgstr ""
+msgstr "Silisiumdebug"
 
 msgctxt "x86-flag"
 msgid "Fused multiply-add"
@@ -3585,7 +3715,7 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "CMPXCHG16B"
-msgstr ""
+msgstr "CMPXCHG16B"
 
 msgctxt "x86-flag"
 msgid "Send Task Priority Messages"
@@ -3593,41 +3723,43 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "Performance Capabilities"
-msgstr ""
+msgstr "Prestaasjemooglikheden"
 
 msgctxt "x86-flag"
 msgid "Process Context Identifiers"
-msgstr ""
+msgstr "Proseskontekstidentifikaasjes"
 
 msgctxt "x86-flag"
 msgid "Direct Cache Access"
-msgstr ""
+msgstr "Direkte Cache-tagong"
 
 msgctxt "x86-flag"
 msgid "SSE-4.1"
-msgstr ""
+msgstr "SSE-4.1"
 
 msgctxt "x86-flag"
 msgid "SSE-4.2"
-msgstr ""
+msgstr "SSE-4.2"
 
 msgctxt "x86-flag"
 msgid "x2APIC"
-msgstr ""
+msgstr "x2APIC"
 
 msgctxt "x86-flag"
 msgid "Move Data After Swapping Bytes instruction"
-msgstr ""
+msgstr "Ynstruksje \"Move Data After Swapping Bytes\""
 
 msgctxt "x86-flag"
 msgid ""
 "Return the Count of Number of Bits Set to 1 instruction (Hamming weight, i.e."
 " bit count)"
 msgstr ""
+"Ynstruksje \"Return the Count of Number of Bits Set to 1\" (Hamminggewicht, "
+"d.w.s. bitteltsjil)"
 
 msgctxt "x86-flag"
 msgid "Tsc deadline timer"
-msgstr ""
+msgstr "Tsc-deadline-timer"
 
 msgctxt "x86-flag"
 msgid "Advanced Encryption Standard"
@@ -3635,51 +3767,52 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "Advanced Encryption Standard (New Instructions)"
-msgstr ""
+msgstr "Advanced Encryption Standard (Nije ynstruksjes)"
 
 msgctxt "x86-flag"
 msgid "Save Processor Extended States: also provides XGETBY,XRSTOR,XSETBY"
 msgstr ""
+"Bewarje útwreide steaten fan de prosessor: leveret ek XGETBY, XRSTOR, XSETBY"
 
 msgctxt "x86-flag"
 msgid "Advanced Vector Extensions"
-msgstr ""
+msgstr "Avansearre vectorútwreidingen"
 
 msgctxt "x86-flag"
 msgid "16-bit fp conversions (CVT16)"
-msgstr ""
+msgstr "16-bit-fp-omsettingen (CVT16)"
 
 msgctxt "x86-flag"
 msgid "Read Random Number from hardware random number generator instruction"
-msgstr ""
+msgstr "Ynstruksje \"Read Random Number from hardware random number generator\""
 
 msgctxt "x86-flag"
 msgid "Running on a hypervisor"
-msgstr ""
+msgstr "Runne op in hypervisor"
 
 msgctxt "x86-flag"
 msgid "Random Number Generator present (xstore)"
-msgstr ""
+msgstr "Random Number Generator oanwêzich (xstore)"
 
 msgctxt "x86-flag"
 msgid "Random Number Generator enabled"
-msgstr ""
+msgstr "Random Number Generator ynskeakele"
 
 msgctxt "x86-flag"
 msgid "on-CPU crypto (xcrypt)"
-msgstr ""
+msgstr "op-CPU-krêpto (xcrypt)"
 
 msgctxt "x86-flag"
 msgid "on-CPU crypto enabled"
-msgstr ""
+msgstr "op-CPU-krêpto ynskeakele"
 
 msgctxt "x86-flag"
 msgid "Advanced Cryptography Engine v2"
-msgstr ""
+msgstr "Avansearre Krêptografy-Motor v2"
 
 msgctxt "x86-flag"
 msgid "ACE v2 enabled"
-msgstr ""
+msgstr "ACE v2 ynskeakele"
 
 msgctxt "x86-flag"
 msgid "PadLock Hash Engine"
@@ -3687,7 +3820,7 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "PHE enabled"
-msgstr ""
+msgstr "PHE ynskeakele"
 
 msgctxt "x86-flag"
 msgid "PadLock Montgomery Multiplier"
@@ -3695,79 +3828,83 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "PMM enabled"
-msgstr ""
+msgstr "PMM ynskeakele"
 
 msgctxt "x86-flag"
 msgid "Load AH from Flags (LAHF) and Store AH into Flags (SAHF) in long mode"
-msgstr ""
+msgstr "AH út Flags laden (LAHF) en AH yn Flags opslaan (SAHF) yn lange modus"
 
 msgctxt "x86-flag"
 msgid "If yes HyperThreading not valid"
-msgstr ""
+msgstr "As ja, HyperThreading net jildich"
 
 msgctxt "x86-flag"
 msgid "\"Secure virtual machine\": AMD-V"
-msgstr ""
+msgstr "\"Feilige firtuele masine\": AMD-V"
 
 msgctxt "x86-flag"
 msgid "Extended APIC space"
-msgstr ""
+msgstr "Ferbrede APIC-romte"
 
 msgctxt "x86-flag"
 msgid "CR8 in 32-bit mode"
-msgstr ""
+msgstr "CR8 yn 32-bit-modus"
 
 msgctxt "x86-flag"
 msgid "Advanced Bit Manipulation"
-msgstr ""
+msgstr "Avansearre bitmanipulaasje"
 
 msgctxt "x86-flag"
 msgid "SSE-4A"
-msgstr ""
+msgstr "SSE-4A"
 
 msgctxt "x86-flag"
 msgid ""
 "indicates if a GP exception is generated when some legacy SSE instructions "
 "operate on unaligned data"
 msgstr ""
+"jout oan oft in GP-útsûndering generearre wurdt as guon âlde SSE-ynstruksjes"
+" op net útrjochte gegevens operaasjes útfiere"
 
 msgctxt "x86-flag"
 msgid "3DNow prefetch instructions"
-msgstr ""
+msgstr "3DNow-prefetch-ynstruksjes"
 
 msgctxt "x86-flag"
 msgid ""
 "indicates OS Visible Workaround, which allows the OS to work around processor"
 " errata."
 msgstr ""
+"jout OS Visible Workaround oan, wat it bestjoeringssysteem tastiet om om "
+"processor-errata hinne te wurkjen."
 
 msgctxt "x86-flag"
 msgid "Instruction Based Sampling"
-msgstr ""
+msgstr "Ynstruksje-basearre sampling"
 
 msgctxt "x86-flag"
 msgid "extended AVX instructions"
-msgstr ""
+msgstr "ferbrede AVX-ynstruksjes"
 
 msgctxt "x86-flag"
 msgid "SKINIT/STGI instructions"
-msgstr ""
+msgstr "SKINIT/STGI-ynstruksjes"
 
 msgctxt "x86-flag"
 msgid "Watchdog timer"
-msgstr ""
+msgstr "Watchdog-timer"
 
 msgctxt "x86-flag"
 msgid "Light Weight Profiling"
-msgstr ""
+msgstr "Lichtgewicht profilen"
 
 msgctxt "x86-flag"
 msgid "4 operands MAC instructions"
-msgstr ""
+msgstr "4-operanden MAC-ynstruksjes"
 
 msgctxt "x86-flag"
 msgid "translation cache extension"
-msgstr ""
+msgstr "útwreiding fan 'e oersettingscache"
 
 msgctxt "x86-flag"
 msgid "NodeId MSR"
@@ -3775,35 +3912,35 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "Trailing Bit Manipulation"
-msgstr ""
+msgstr "Manipulaasje fan it efterste bit"
 
 msgctxt "x86-flag"
 msgid "Topology Extensions CPUID leafs"
-msgstr ""
+msgstr "Topology-útwreidingen CPUID leafs"
 
 msgctxt "x86-flag"
 msgid "Core Performance Counter Extensions"
-msgstr ""
+msgstr "Útwreidingen fan 'e Core Performance Counter"
 
 msgctxt "x86-flag"
 msgid "NB Performance Counter Extensions"
-msgstr ""
+msgstr "Útwreidingen fan 'e NB Performance Counter"
 
 msgctxt "x86-flag"
 msgid "data breakpoint extension"
-msgstr ""
+msgstr "útwreiding fan 'e gegevensbreakpoint"
 
 msgctxt "x86-flag"
 msgid "performance time-stamp counter"
-msgstr ""
+msgstr "prestaasjetiidstempelcounter"
 
 msgctxt "x86-flag"
 msgid "L2 Performance Counter Extensions"
-msgstr ""
+msgstr "Útwreidingen fan 'e L2 Performance Counter"
 
 msgctxt "x86-flag"
 msgid "MWAIT extension (MONITORX/MWAITX)"
-msgstr ""
+msgstr "MWAIT-útwreiding (MONITORX/MWAITX)"
 
 msgctxt "x86-flag"
 msgid "Intel CPUID Faulting"
@@ -3815,7 +3952,7 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "IA32_ENERGY_PERF_BIAS support"
-msgstr ""
+msgstr "IA32_ENERGY_PERF_BIAS stipe"
 
 msgctxt "x86-flag"
 msgid "AMD HW-PState"
@@ -3831,15 +3968,15 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "Kernel PAge Table Isolation Enabled"
-msgstr ""
+msgstr "Kernel PAge Table Isolaasje ynskeakele"
 
 msgctxt "x86-flag"
 msgid "Set/clear IBRS on kernel entry/exit"
-msgstr ""
+msgstr "IBRS set/ferwiderje by kernel-yngong/útgong"
 
 msgctxt "x86-flag"
 msgid "Speculative Store Bypass Disable"
-msgstr ""
+msgstr "Speculative Store Bypass útskeakele"
 
 msgctxt "x86-flag"
 msgid "Indirect Branch Restricted Speculation"
@@ -3847,7 +3984,7 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "Indirect Branch Prediction Barrier without guaranteed RSB flush"
-msgstr ""
+msgstr "Indirect Branch Prediction Barrier sûnder garandearre RSB flush"
 
 msgctxt "x86-flag"
 msgid "Single Thread Indirect Branch Predictors"
@@ -3855,7 +3992,7 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "Enhanced IBRS"
-msgstr ""
+msgstr "Ferbettere IBRS"
 
 msgctxt "x86-flag"
 msgid "Intel TPR Shadow"
@@ -3879,23 +4016,23 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "prefer VMMCALL to VMCALL"
-msgstr ""
+msgstr "prefer VMMCALL oer VMCALL"
 
 msgctxt "x86-flag"
 msgid "Intel Extended Page Table access-dirty bit"
-msgstr ""
+msgstr "Intel Extended Page Table access-dirty-bit"
 
 msgctxt "x86-flag"
 msgid "AVX512 BFLOAT16 instructions"
-msgstr ""
+msgstr "AVX512 BFLOAT16-ynstruksjes"
 
 msgctxt "x86-flag"
 msgid "{RD/WR}{FS/GS}BASE instructions"
-msgstr ""
+msgstr "{RD/WR}{FS/GS}BASE-ynstruksjes"
 
 msgctxt "x86-flag"
 msgid "TSC adjustment MSR"
-msgstr ""
+msgstr "TSC-ôfstimming MSR"
 
 msgctxt "x86-flag"
 msgid "Software Guard Extensions"
@@ -3903,7 +4040,7 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "1st group bit manipulation extensions"
-msgstr ""
+msgstr "1e groep bitmanipulaasje-ekstensjes"
 
 msgctxt "x86-flag"
 msgid "Hardware Lock Elision"
@@ -3911,7 +4048,7 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "AVX2 instructions"
-msgstr ""
+msgstr "AVX2-ynstruksjes"
 
 msgctxt "x86-flag"
 msgid "Supervisor Mode Execution Protection"
@@ -3919,27 +4056,27 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "2nd group bit manipulation extensions"
-msgstr ""
+msgstr "Twadde groep bitmanipulaasje-útwreidingen"
 
 msgctxt "x86-flag"
 msgid "Enhanced REP MOVSB/STOSB"
-msgstr ""
+msgstr "Ferbettere REP MOVSB/STOSB"
 
 msgctxt "x86-flag"
 msgid "Invalidate Processor Context ID"
-msgstr ""
+msgstr "Processor Context ID ûnjildich meitsje"
 
 msgctxt "x86-flag"
 msgid "Invalidate Processor Context ID (Single)"
-msgstr ""
+msgstr "Processor Context ID ûnjildich meitsje (Single)"
 
 msgctxt "x86-flag"
 msgid "Restricted Transactional Memory"
-msgstr ""
+msgstr "Beheinde Transactional Memory"
 
 msgctxt "x86-flag"
 msgid "Cache QoS Monitoring"
-msgstr ""
+msgstr "Cache QoS-monitoring"
 
 msgctxt "x86-flag"
 msgid "Memory Protection Extension"
@@ -3947,19 +4084,19 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "AVX-512 foundation"
-msgstr ""
+msgstr "AVX-512-grûnslach"
 
 msgctxt "x86-flag"
 msgid "AVX-512 Double/Quad instructions"
-msgstr ""
+msgstr "AVX-512 Double/Quad-ynstruksjes"
 
 msgctxt "x86-flag"
 msgid "The RDSEED instruction"
-msgstr ""
+msgstr "De RDSEED-ynstruksje"
 
 msgctxt "x86-flag"
 msgid "The ADCX and ADOX instructions"
-msgstr ""
+msgstr "De ADCX- en ADOX-ynterpretaasjes"
 
 msgctxt "x86-flag"
 msgid "Supervisor Mode Access Prevention"
@@ -3967,47 +4104,47 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "AVX-512 Integer Fused Multiply-Add instructions"
-msgstr ""
+msgstr "AVX-512-healegetal-fused-multiply-add-ynterpretaasjes"
 
 msgctxt "x86-flag"
 msgid "CLFLUSHOPT instruction"
-msgstr ""
+msgstr "CLFLUSHOPT-ynterpretaasje"
 
 msgctxt "x86-flag"
 msgid "CLWB instruction"
-msgstr ""
+msgstr "CLWB-ynterpretaasje"
 
 msgctxt "x86-flag"
 msgid "AVX-512 Prefetch"
-msgstr ""
+msgstr "AVX-512-prefetch"
 
 msgctxt "x86-flag"
 msgid "AVX-512 Exponential and Reciprocal"
-msgstr ""
+msgstr "AVX-512-eksponensjeel en omkeard"
 
 msgctxt "x86-flag"
 msgid "AVX-512 Conflict Detection"
-msgstr ""
+msgstr "AVX-512-konfliktdeteksje"
 
 msgctxt "x86-flag"
 msgid "SHA1/SHA256 Instruction Extensions"
-msgstr ""
+msgstr "SHA1/SHA256-ynterpretaasjewidings"
 
 msgctxt "x86-flag"
 msgid "AVX-512 Byte/Word instructions"
-msgstr ""
+msgstr "AVX-512-byte-/word-ynterpretaasjes"
 
 msgctxt "x86-flag"
 msgid "AVX-512 128/256 Vector Length extensions"
-msgstr ""
+msgstr "AVX-512-128/256-vectorlingte-widings"
 
 msgctxt "x86-flag"
 msgid "VERW clears CPU buffers"
-msgstr ""
+msgstr "VERW skjinmakket CPU-bufferen"
 
 msgctxt "x86-flag"
 msgid "Flush L1D cache"
-msgstr ""
+msgstr "L1D-cache flusse"
 
 msgctxt "x86-flag"
 msgid "IA32_ARCH_CAPABILITIES MSR (Intel)"
@@ -4015,19 +4152,19 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "Optimized XSAVE"
-msgstr ""
+msgstr "Optimalisearre XSAVE"
 
 msgctxt "x86-flag"
 msgid "XSAVEC"
-msgstr ""
+msgstr "XSAVEC"
 
 msgctxt "x86-flag"
 msgid "XGETBV with ECX = 1"
-msgstr ""
+msgstr "XGETBV mei ECX = 1"
 
 msgctxt "x86-flag"
 msgid "XSAVES/XRSTORS"
-msgstr ""
+msgstr "XSAVES/XRSTORS"
 
 msgctxt "x86-flag"
 msgid "LLC QoS"
@@ -4035,39 +4172,39 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "LLC occupancy monitoring"
-msgstr ""
+msgstr "Monitoring fan LLC-occupancy"
 
 msgctxt "x86-flag"
 msgid "LLC total MBM monitoring"
-msgstr ""
+msgstr "Monitoring fan totale LLC-MBM"
 
 msgctxt "x86-flag"
 msgid "LLC local MBM monitoring"
-msgstr ""
+msgstr "Monitoring fan lokale LLC-MBM"
 
 msgctxt "x86-flag"
 msgid "AC for split lock"
-msgstr ""
+msgstr "AC foar split lock"
 
 msgctxt "x86-flag"
 msgid "CLZERO instruction"
-msgstr ""
+msgstr "CLZERO-ynstruksje"
 
 msgctxt "x86-flag"
 msgid "instructions retired performance counter"
-msgstr ""
+msgstr "prestaasjeteller foar retirearre ynstruksjes"
 
 msgctxt "x86-flag"
 msgid "Always save/restore FP error pointers"
-msgstr ""
+msgstr "Altyd FP-foutwizers bewarje/herstellen"
 
 msgctxt "x86-flag"
 msgid "WBNOINVD instruction"
-msgstr ""
+msgstr "WBNOINVD-ynstruksje"
 
 msgctxt "x86-flag"
 msgid "digital thermal sensor"
-msgstr ""
+msgstr "digitale termyske sensor"
 
 msgctxt "x86-flag"
 msgid "Intel Dynamic Acceleration"
@@ -4091,59 +4228,59 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "HWP notification"
-msgstr ""
+msgstr "HWP-notifikaasje"
 
 msgctxt "x86-flag"
 msgid "HWP Activity Window"
-msgstr ""
+msgstr "HWP-aktiviteitsfinster"
 
 msgctxt "x86-flag"
 msgid "HWP Energy Performance Preference"
-msgstr ""
+msgstr "HWP-enerzjyprestaasjeprefearinsje"
 
 msgctxt "x86-flag"
 msgid "HWP package-level request"
-msgstr ""
+msgstr "HWP-fersyk op pakketnivo"
 
 msgctxt "x86-flag"
 msgid "AMD Nested Page Table support"
-msgstr ""
+msgstr "AMD Nested Page Table-stipe"
 
 msgctxt "x86-flag"
 msgid "AMD LBR Virtualization support"
-msgstr ""
+msgstr "Stipe foar virtualisaasje fan AMD LBR"
 
 msgctxt "x86-flag"
 msgid "AMD SVM locking MSR"
-msgstr ""
+msgstr "AMD SVM: MSR-locking"
 
 msgctxt "x86-flag"
 msgid "AMD SVM next_rip save"
-msgstr ""
+msgstr "AMD SVM: next_rip-save"
 
 msgctxt "x86-flag"
 msgid "AMD TSC scaling support"
-msgstr ""
+msgstr "Stipe foar skaling fan AMD TSC"
 
 msgctxt "x86-flag"
 msgid "AMD VMCB clean bits support"
-msgstr ""
+msgstr "Stipe foar AMD VMCB-clean-bits"
 
 msgctxt "x86-flag"
 msgid "AMD flush-by-ASID support"
-msgstr ""
+msgstr "Stipe foar AMD flush-by-ASID"
 
 msgctxt "x86-flag"
 msgid "AMD Decode Assists support"
-msgstr ""
+msgstr "Stipe foar AMD Decode Assists"
 
 msgctxt "x86-flag"
 msgid "AMD filtered pause intercept"
-msgstr ""
+msgstr "AMD-filterde pause-intercept"
 
 msgctxt "x86-flag"
 msgid "AMD pause filter threshold"
-msgstr ""
+msgstr "AMD-pausefilter-threshold"
 
 msgctxt "x86-flag"
 msgid "Virtual Interrupt Controller"
@@ -4155,51 +4292,51 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "AVX512 Vector Bit Manipulation instructions"
-msgstr ""
+msgstr "AVX512-vectorbitmanipulaasje-ynstruksjes"
 
 msgctxt "x86-flag"
 msgid "User Mode Instruction Protection"
-msgstr ""
+msgstr "Beskerming fan ynstruksjes yn brûkermodus"
 
 msgctxt "x86-flag"
 msgid "Protection Keys for Userspace"
-msgstr ""
+msgstr "Beskermingskaaien foar brûkersromte"
 
 msgctxt "x86-flag"
 msgid "OS Protection Keys Enable"
-msgstr ""
+msgstr "OS-beskermingskaaien ynskeakelje"
 
 msgctxt "x86-flag"
 msgid "Additional AVX512 Vector Bit Manipulation instructions"
-msgstr ""
+msgstr "Ekstra AVX512-vectorbitmanipulaasjeynstruksjes"
 
 msgctxt "x86-flag"
 msgid "Galois Field New instructions"
-msgstr ""
+msgstr "Nije ynstruksjes foar Galoisfjild"
 
 msgctxt "x86-flag"
 msgid "Vector AES"
-msgstr ""
+msgstr "Vector-AES"
 
 msgctxt "x86-flag"
 msgid "Carry-Less Multiplication Double QuadWord"
-msgstr ""
+msgstr "Multiplikaasje sûnder carry, dûbele QuadWord"
 
 msgctxt "x86-flag"
 msgid "Vector Neural Network Instructions"
-msgstr ""
+msgstr "Vector-neuraalnetwurkynstruksjes"
 
 msgctxt "x86-flag"
 msgid "Support for VPOPCNT[B,W] and VPSHUF-BITQMB instructions"
-msgstr ""
+msgstr "Stipe foar de ynstruksjes VPOPCNT[B,W] en VPSHUF-BITQMB"
 
 msgctxt "x86-flag"
 msgid "POPCNT for vectors of DW/DQ"
-msgstr ""
+msgstr "POPCNT foar vectors fan DW/DQ"
 
 msgctxt "x86-flag"
 msgid "RDPID instruction"
-msgstr ""
+msgstr "RDPID-ynstruksje"
 
 msgctxt "x86-flag"
 msgid "Software Guard Extensions Launch Control"
@@ -4207,15 +4344,15 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "MCA overflow recovery support"
-msgstr ""
+msgstr "Stipe foar herstel by MCA-overflow"
 
 msgctxt "x86-flag"
 msgid "uncorrectable error containment and recovery"
-msgstr ""
+msgstr "Ôfhâlding en herstel fan net-korrigeerbere flaters"
 
 msgctxt "x86-flag"
 msgid "Scalable MCA"
-msgstr ""
+msgstr "Skalberbere MCA"
 
 msgctxt "x86-flag"
 msgid "Fast Short Rep Mov"
@@ -4223,15 +4360,15 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "Intel F00F bug"
-msgstr ""
+msgstr "Intel F00F-fout"
 
 msgctxt "x86-flag"
 msgid "FPU FDIV"
-msgstr ""
+msgstr "FPU FDIV"
 
 msgctxt "x86-flag"
 msgid "Cyrix 6x86 coma"
-msgstr ""
+msgstr "Cyrix 6x86-coma"
 
 msgctxt "x86-flag"
 msgid "AMD Erratum 383"
@@ -4243,92 +4380,98 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "Bad local APIC aka 11AP"
-msgstr ""
+msgstr "Slechte lokale APIC, ek wol 11AP"
 
 msgctxt "x86-flag"
 msgid "FXSAVE leaks FOP/FIP/FOP"
-msgstr ""
+msgstr "FXSAVE lekt FOP/FIP/FOP"
 
 msgctxt "x86-flag"
 msgid "AAI65, CLFLUSH required before MONITOR"
-msgstr ""
+msgstr "AAI65, CLFLUSH nedich foar MONITOR"
 
 msgctxt "x86-flag"
 msgid "SYSRET doesn't fix up SS attrs"
-msgstr ""
+msgstr "SYSRET repareart de SS-attributen net"
 
 msgctxt "x86-flag"
 msgid "IRET to 16-bit SS corrupts ESP/RSP high bits"
-msgstr ""
+msgstr "IRET nei 16-bit SS korrumpearret de hege bits fan ESP/RSP"
 
 msgctxt "x86-flag"
 msgid "Nulling a selector preserves the base"
-msgstr ""
+msgstr "Nulljen fan in selector behâldt de basis"
 
 msgctxt "x86-flag"
 msgid "SWAPGS without input dep on GS"
-msgstr ""
+msgstr "SWAPGS sûnder ynfier hinget ôf fan GS"
 
 msgctxt "x86-flag"
 msgid "IPI required to wake up remote CPU"
-msgstr ""
+msgstr "IPI is nedich om in ôfstân-CPU te wekken"
 
 msgctxt "x86-flag"
 msgid ""
 "CPU is affected by meltdown attack and needs kernel page table isolation"
 msgstr ""
+"De CPU wurdt beynfloede troch in meltdown-oanfal en hat isolaasje fan de "
+"kernel-page-tabel nedich"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by Spectre variant 1 attack with conditional branches"
 msgstr ""
+"De CPU wurdt beynfloede troch in Spectre-variant 1-oanfal mei betingste "
+"takken"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by Spectre variant 2 attack with indirect branches"
 msgstr ""
+"De CPU wurdt beynfloede troch in Spectre-variant 2-oanfal mei yndirekte "
+"takken"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by speculative store bypass attack"
-msgstr ""
+msgstr "De CPU wurdt beynfloede troch in speculative store bypass-oanfal"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by L1 Terminal Fault"
-msgstr ""
+msgstr "De CPU wurdt beynfloede troch L1 Terminal Fault"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by Microarchitectual data sampling"
-msgstr ""
+msgstr "De CPU wurdt beynfloede troch mikroarchitektoanysk gegevensmonsterjen"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by speculation through SWAPGS"
-msgstr ""
+msgstr "De CPU wurdt beynfloede troch spekulânsje fia SWAPGS"
 
 msgctxt "x86-flag"
 msgid "CPU may incur MCE during certain page attribute changes"
-msgstr ""
+msgstr "De CPU kin MCE ûnderfine by bepaalde wizigingen yn page-attributen"
 
 msgctxt "x86-flag"
 msgid "CPU may leak RNG bits if not mitigated"
-msgstr ""
+msgstr "De CPU kin RNG-biten lekken as it net ôfgefoege wurdt"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by Proccesor MMIO Stale Data vulnerbilities"
-msgstr ""
+msgstr "De CPU is beynfloede troch kwetsberens yn Proccesor MMIO Stale Data"
 
 msgctxt "x86-flag"
 msgid "MMIO State Data status is unknown"
-msgstr ""
+msgstr "De status fan MMIO State Data is ûnbekend"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by RETBleed"
-msgstr ""
+msgstr "De CPU is beynfloede troch RETBleed"
 
 msgctxt "x86-flag"
 msgid "EIBRS is vulnerable to Post Barrier Address Predictions"
-msgstr ""
+msgstr "EIBRS is kwetsber foar Post Barrier Address Predictions"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by Gather Data Sampling"
-msgstr ""
+msgstr "De CPU is beynfloede troch Gather Data Sampling"
 
 msgctxt "x86-flag"
 msgid "AMD BTB untrain RETs"
@@ -4336,67 +4479,69 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "CPU is affected by Branch History Injection"
-msgstr ""
+msgstr "De CPU is beynfloede troch Branch History Injection"
 
 msgctxt "x86-flag"
 msgid "IBPB omits return target predictions"
-msgstr ""
+msgstr "IBPB lit return-target-prediksjonen oer"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by Spectre variant 2 attack between user processes"
 msgstr ""
+"De CPU is beynfloede troch de Spectre-variant 2-oanfal tusken "
+"brûkerprosessen"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by Indirect Target Selection"
-msgstr ""
+msgstr "De CPU is beynfloede troch Indirect Target Selection"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by ITS, VMX is not affected"
-msgstr ""
+msgstr "De CPU is beynfloede troch ITS, VMX is net beynfloede"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by Transient Scheduler Attacks"
-msgstr ""
+msgstr "De CPU wurdt beynfloede troch transient scheduler-oanfallen"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by VMSCAPE attacks from guests"
-msgstr ""
+msgstr "De CPU wurdt beynfloede troch VMSCAPE-oanfallen fan gasten"
 
 msgctxt "x86-flag"
 msgid "temperature sensor"
-msgstr ""
+msgstr "temperatuer-sensor"
 
 msgctxt "x86-flag"
 msgid "frequency id control"
-msgstr ""
+msgstr "frekwinsje-id-kontrol"
 
 msgctxt "x86-flag"
 msgid "voltage id control"
-msgstr ""
+msgstr "spanning-id-kontrol"
 
 msgctxt "x86-flag"
 msgid "thermal trip"
-msgstr ""
+msgstr "termyske útskakeling"
 
 msgctxt "x86-flag"
 msgid "hardware thermal control"
-msgstr ""
+msgstr "hardware-termyske kontrol"
 
 msgctxt "x86-flag"
 msgid "software thermal control"
-msgstr ""
+msgstr "software-termyske kontrol"
 
 msgctxt "x86-flag"
 msgid "100 MHz multiplier control"
-msgstr ""
+msgstr "100 MHz-multiplicator-kontrol"
 
 msgctxt "x86-flag"
 msgid "hardware P-state control"
-msgstr ""
+msgstr "hardware-P-state-kontrol"
 
 msgctxt "x86-flag"
 msgid "core performance boost"
-msgstr ""
+msgstr "prestaasjebefoardering fan de kearnen"
 
 msgctxt "x86-flag"
 msgid "Readonly aperf/mperf"
@@ -4404,86 +4549,86 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "processor feedback interface"
-msgstr ""
+msgstr "processorfeedbackynterface"
 
 msgctxt "x86-flag"
 msgid "accumulated power mechanism"
-msgstr ""
+msgstr "akkumulearre krêftmeganisme"
 
 msgid "Interfaces"
-msgstr ""
+msgstr "Ynterfaces"
 
 msgid "IP Connections"
-msgstr ""
+msgstr "IP-ferbiningen"
 
 msgid "Routing Table"
-msgstr ""
+msgstr "Routingtabel"
 
 msgid "ARP Table"
-msgstr ""
+msgstr "ARP-tabel"
 
 msgid "DNS Servers"
-msgstr ""
+msgstr "DNS-servers"
 
 msgid "Statistics"
-msgstr ""
+msgstr "Statistiken"
 
 msgid "Shared Directories"
-msgstr ""
+msgstr "Dielde direktoriummen"
 
 msgid "IP Address"
-msgstr ""
+msgstr "IP-adres"
 
 msgid "MAC Address"
-msgstr ""
+msgstr "MAC-adres"
 
 msgid "SAMBA"
-msgstr ""
+msgstr "SAMBA"
 
 msgid "NFS"
-msgstr ""
+msgstr "NFS"
 
 msgid "Name Servers"
-msgstr ""
+msgstr "Namme-servers"
 
 msgid "Connections"
-msgstr ""
+msgstr "Ferbinings"
 
 msgid "Local Address"
-msgstr ""
+msgstr "Lokaal adres"
 
 msgid "Foreign Address"
-msgstr ""
+msgstr "Bûtenlânsk adres"
 
 # Matched against installed GNOME translation catalogs.
 msgid "State"
 msgstr "Steat"
 
 msgid "Sent"
-msgstr ""
+msgstr "Stjoerd"
 
 msgid "Received"
-msgstr ""
+msgstr "Ûntfongen"
 
 msgid "IP routing table"
-msgstr ""
+msgstr "IP-routetabel"
 
 msgid "Destination/Gateway"
-msgstr ""
+msgstr "Bestimming/Gateway"
 
 msgid "Mask"
-msgstr ""
+msgstr "Masker"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Network"
 msgstr "Netwurk"
 
 msgid "Gathers information about this computer's network connection"
-msgstr ""
+msgstr "Sammelt ynformaasje oer de netwurkferbining fan dizze kompjûter"
 
 msgctxt "wi-op-mode"
 msgid "Auto"
-msgstr ""
+msgstr "Automatysk"
 
 msgctxt "wi-op-mode"
 msgid "Ad-Hoc"
@@ -4491,7 +4636,7 @@ msgstr ""
 
 msgctxt "wi-op-mode"
 msgid "Managed"
-msgstr ""
+msgstr "Beheard"
 
 msgctxt "wi-op-mode"
 msgid "Master"
@@ -4503,11 +4648,11 @@ msgstr ""
 
 msgctxt "wi-op-mode"
 msgid "Secondary"
-msgstr ""
+msgstr "Sekundêr"
 
 msgctxt "wi-op-mode"
 msgid "(Unknown)"
-msgstr ""
+msgstr "(Onbekend)"
 
 msgctxt "net-if-type"
 msgid "Ethernet"
@@ -4519,15 +4664,15 @@ msgstr ""
 
 msgctxt "net-if-type"
 msgid "Point-to-Point"
-msgstr ""
+msgstr "Punt-ta-Punt"
 
 msgctxt "net-if-type"
 msgid "Wireless"
-msgstr ""
+msgstr "Draadloos"
 
 msgctxt "net-if-type"
 msgid "Virtual Point-to-Point (TUN)"
-msgstr ""
+msgstr "Firtuele Punt-ta-Punt (TUN)"
 
 msgctxt "net-if-type"
 msgid "Ethernet (TAP)"
@@ -4539,7 +4684,7 @@ msgstr ""
 
 msgctxt "net-if-type"
 msgid "Infrared"
-msgstr ""
+msgstr "Infraread"
 
 msgctxt "net-if-type"
 msgid "Serial Line Internet Protocol"
@@ -4547,7 +4692,7 @@ msgstr ""
 
 msgctxt "net-if-type"
 msgid "Integrated Services Digital Network"
-msgstr ""
+msgstr "Yntegreerde Tsjinsten Digitale Netwurk"
 
 msgctxt "net-if-type"
 msgid "IPv6-over-IPv4 Tunnel"
@@ -4567,7 +4712,7 @@ msgstr ""
 
 msgctxt "net-if-type"
 msgid "Bluetooth"
-msgstr ""
+msgstr "Bluetooth"
 
 msgctxt "net-if-type"
 msgid "Bridge Interface"
@@ -4603,223 +4748,226 @@ msgstr ""
 
 msgctxt "net-if-type"
 msgid "(Unknown)"
-msgstr ""
+msgstr "(Onbekend)"
 
 msgid "Network Interfaces"
-msgstr ""
+msgstr "Netwurkinterfaces"
 
 msgid "None Found"
-msgstr ""
+msgstr "Gieniets fûn"
 
 msgid "Network Adapter Properties"
-msgstr ""
+msgstr "Eigenskippen fan netwurkadapter"
 
 msgid "Interface Type"
-msgstr ""
+msgstr "Type fan interface"
 
 msgid "Hardware Address (MAC)"
-msgstr ""
+msgstr "Hardware-adres (MAC)"
 
 msgid "MTU"
-msgstr ""
+msgstr "MTU"
 
 msgid "Transfer Details"
-msgstr ""
+msgstr "Details fan oerdracht"
 
 msgid "Bytes Received"
-msgstr ""
+msgstr "Oantallen bytes ûntfongen"
 
 msgid "Bytes Sent"
-msgstr ""
+msgstr "Oantallen bytes stjoerd"
 
 msgid "dBm"
-msgstr ""
+msgstr "dBm"
 
 msgid "mW"
-msgstr ""
+msgstr "mW"
 
 msgid "Wireless Properties"
-msgstr ""
+msgstr "Eigenskippen fan draadloos netwurk"
 
 msgid "Network Name (SSID)"
-msgstr ""
+msgstr "Netwurknamme (SSID)"
 
 msgid "Bit Rate"
-msgstr ""
+msgstr "Bitsnelheid"
 
 msgid "Transmission Power"
-msgstr ""
+msgstr "Oerdrachtkrêft"
 
 msgid "Link Quality"
-msgstr ""
+msgstr "Linkkwaliteit"
 
 msgid "Signal / Noise"
-msgstr ""
+msgstr "Sinjaal / Lûd"
 
 msgid "Internet Protocol (IPv4)"
-msgstr ""
+msgstr "Internetprotokol (IPv4)"
 
 msgid "(Not set)"
-msgstr ""
+msgstr "(Net ynsteld)"
 
 msgid "Broadcast Address"
-msgstr ""
+msgstr "Uitzendadres"
 
 msgid "Benchmark stopped"
-msgstr ""
+msgstr "Benchmark stoppe"
 
 msgid "Benchmark failed. Check that the required tools are installed."
 msgstr ""
+"Benchmark mislearre. Kontrolearje dat de nedige ark ynstalleare binne."
 
 msgid "Running benchmark…"
-msgstr ""
+msgstr "Benchmark rinne…"
 
 # Matched against installed GNOME translation catalogs.
 msgid "_Stop"
 msgstr "Hâld op"
 
 msgid "System information and benchmarks for UFlinux, based on HardInfo2."
-msgstr ""
+msgstr "Systeemynformaasje en benchmarks foar UFlinux, basearre op HardInfo2."
 
 msgid "_Generate Report"
-msgstr ""
+msgstr "_Rapport generearje"
 
 msgid "_Download Data…"
-msgstr ""
+msgstr "_Gegevens downloade…"
 
 msgid "_Copy to Clipboard"
-msgstr ""
+msgstr "_Kopiearje nei klipboerd"
 
 msgid "Search _Pages"
-msgstr ""
+msgstr "Sykje _Papieren"
 
 msgid "_Refresh"
-msgstr ""
+msgstr "_Bywurkje"
 
 msgid "Show _Side Pane"
-msgstr ""
+msgstr "_Sidepaniel sjen litte"
 
 # Matched against installed GNOME translation catalogs.
 msgid "_Search"
 msgstr "_Sykje"
 
 msgid "Download Data on _Startup"
-msgstr ""
+msgstr "Gegevens downloade by _opstart"
 
 msgid "Project _Website"
-msgstr ""
+msgstr "Projekt _Webstee"
 
 msgid "HardInfo2 User _Guide"
-msgstr ""
+msgstr "HardInfo2-brûker _Hânlieding"
 
 msgid "Open in _Store"
-msgstr ""
+msgstr "Iepenje yn _Winkel"
 
 msgid "_Report bug"
-msgstr ""
+msgstr "_Fout melden"
 
 msgid "_About System Information"
-msgstr ""
+msgstr "_Oer systeemynformaasje"
 
 msgid "_Quit"
-msgstr ""
+msgstr "_Útstappen_"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Overview"
 msgstr "Oersjoch"
 
 msgid "Toggle Sidebar"
-msgstr ""
+msgstr "Sydpaneel wikselje"
 
 msgid "Main Menu"
-msgstr ""
+msgstr "Haadmenu"
 
 msgid "Find in Table"
-msgstr ""
+msgstr "Sykje yn tabel"
 
 msgid "Find in table"
-msgstr ""
+msgstr "Sykje yn tabel"
 
 msgid "Search pages"
-msgstr ""
+msgstr "Sykje papieren"
 
 msgid "No matching pages"
-msgstr ""
+msgstr "Geen oerienkommende siden"
 
 msgid "Could not generate the report"
-msgstr ""
+msgstr "Kin de rapport net generearje"
 
 msgid "Could not save report"
-msgstr ""
+msgstr "Kin de rapport net bewarje"
 
 # Matched against installed GNOME translation catalogs.
 msgid "_Close"
 msgstr "Slute"
 
 msgid "Report saved"
-msgstr ""
+msgstr "Rapport bewarre"
 
 msgid "Open"
-msgstr ""
+msgstr "Iepenje"
 
 msgid "Generating report…"
-msgstr ""
+msgstr "Rapport wurdt generearre…"
 
 msgid "Save Report"
-msgstr ""
+msgstr "Rapport bewarje"
 
 msgid "Generate Report"
-msgstr ""
+msgstr "Rapport generearje"
 
 msgid "_Save…"
-msgstr ""
+msgstr "_Bewarje…"
 
 msgid "Plain Text"
-msgstr ""
+msgstr "Gewoane tekst"
 
 msgid "Shell Dump"
 msgstr ""
 
 msgid "Format"
-msgstr ""
+msgstr "Formaat"
 
 msgid "Sections"
-msgstr ""
+msgstr "Seksjonen"
 
 msgid ""
 "Reports may contain personal data. Only existing benchmark results are "
 "included."
 msgstr ""
+"Rapporten kinne persoanlike gegevens befetsje. Allinnich besteande "
+"benchmarkresultaten wurde opnommen."
 
 msgid "All"
-msgstr ""
+msgstr "Alles"
 
 msgid "No matches"
-msgstr ""
+msgstr "Gjin oerienkomsten"
 
 msgid "Copied to clipboard"
-msgstr ""
+msgstr "Kopieare nei klipboerd"
 
 msgid "Copy All Text"
-msgstr ""
+msgstr "Alle tekst kopiearje"
 
 msgid "Copy Selected Row"
-msgstr ""
+msgstr "Selektearre rige kopiearje"
 
 msgid "Copy All Rows"
-msgstr ""
+msgstr "Alle riggen kopiearje"
 
 msgid "URL"
-msgstr ""
+msgstr "URL"
 
 msgid "Support URL"
-msgstr ""
+msgstr "URL-stipe"
 
 msgid "Wikipedia"
-msgstr ""
+msgstr "Wikipedia"
 
 msgid "Progress"
-msgstr ""
+msgstr "Foarútgong"
 
 msgid "Extra1"
 msgstr ""
@@ -4828,54 +4976,58 @@ msgid "Extra2"
 msgstr ""
 
 msgid "Unavailable"
-msgstr ""
+msgstr "Net beskikber"
 
 msgid "No information available"
-msgstr ""
+msgstr "Geen ynformaasje beskikber"
 
 msgid "System Overview"
-msgstr ""
+msgstr "Oersjoch systeem"
 
 msgid "Hardware"
-msgstr ""
+msgstr "Hardware"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Software"
 msgstr "Programmatuer"
 
 msgid "Information unavailable"
-msgstr ""
+msgstr "Ynformaasje net beskikber"
 
 msgid "Dismiss"
-msgstr ""
+msgstr "Ferwiderje"
 
 msgid "Run Benchmark"
-msgstr ""
+msgstr "Benchmark rinne"
 
 msgid "No data available"
-msgstr ""
+msgstr "Geen gegevens beskikber"
 
 msgid "No entries were found for this section. Refresh to check again."
 msgstr ""
+"Der binne gjin ynstellingen fûn foar dizze seksje. Bywurkje om opnij te "
+"kontrolearjen."
 
 #, c-format
 msgid "Invalid download for %s"
-msgstr ""
+msgstr "Ongjildige download foar %s"
 
 msgid "Data downloaded"
-msgstr ""
+msgstr "Gegevens downloade"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Cancel"
 msgstr "Ôfbrekke"
 
 msgid "Download Data"
-msgstr ""
+msgstr "Gegevens downloade"
 
 msgid "Download"
-msgstr ""
+msgstr "Oflade"
 
 msgid ""
 "Download databases from HardInfo2. Hardware details and benchmark results "
 "stay on this computer."
 msgstr ""
+"Databanken downloade fan HardInfo2. Hardwaredetails en benchmarkresultaten "
+"bliuwe op dizze kompjûter."

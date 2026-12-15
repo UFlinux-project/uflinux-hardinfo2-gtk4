@@ -24,7 +24,7 @@ msgid "Minimum"
 msgstr ""
 
 msgid "kHz"
-msgstr ""
+msgstr "kHz"
 
 msgid "Maximum"
 msgstr ""
@@ -37,7 +37,7 @@ msgid "Transition Latency"
 msgstr ""
 
 msgid "ns"
-msgstr ""
+msgstr "ns"
 
 msgid "Governor"
 msgstr ""
@@ -65,7 +65,7 @@ msgid "Topology"
 msgstr ""
 
 msgid "ID"
-msgstr ""
+msgstr "ID"
 
 msgid "BIOS Information"
 msgstr ""
@@ -202,7 +202,7 @@ msgid "Unknown chassis type"
 msgstr ""
 
 msgid "Desktop"
-msgstr ""
+msgstr "மேல்மேசை"
 
 msgid "Low-profile Desktop"
 msgstr ""
@@ -271,10 +271,10 @@ msgid "Multi-system"
 msgstr ""
 
 msgid "CompactPCI"
-msgstr ""
+msgstr "CompactPCI"
 
 msgid "AdvancedTCA"
-msgstr ""
+msgstr "AdvancedTCA"
 
 msgid "Blade"
 msgstr ""
@@ -332,7 +332,7 @@ msgid "Don't know what to do. Exiting."
 msgstr ""
 
 msgid "(None)"
-msgstr ""
+msgstr "(எதுவுமில்லை)"
 
 #, c-format
 msgid "%d day"
@@ -360,27 +360,27 @@ msgstr[1] ""
 
 #, c-format
 msgid "%.1f B"
-msgstr ""
+msgstr "%.1f B"
 
 #, c-format
 msgid "%.1f KiB"
-msgstr ""
+msgstr "%.1f KiB"
 
 #, c-format
 msgid "%.1f MiB"
-msgstr ""
+msgstr "%.1f MiB"
 
 #, c-format
 msgid "%.1f GiB"
-msgstr ""
+msgstr "%.1f GiB"
 
 #, c-format
 msgid "%.1f TiB"
-msgstr ""
+msgstr "%.1f TiB"
 
 #, c-format
 msgid "%.1f PiB"
-msgstr ""
+msgstr "%.1f PiB"
 
 msgid "do not print status messages to standard output"
 msgstr ""
@@ -443,7 +443,7 @@ msgid "Update vendor list"
 msgstr ""
 
 msgid "Unknown"
-msgstr ""
+msgstr "தெரியாத"
 
 msgid "(Unknown)"
 msgstr ""
@@ -452,7 +452,7 @@ msgid "UFlinux System Information"
 msgstr ""
 
 msgid "RAM"
-msgstr ""
+msgstr "RAM"
 
 msgid "This Machine"
 msgstr ""
@@ -461,7 +461,7 @@ msgid "Results"
 msgstr ""
 
 msgid "GPU"
-msgstr ""
+msgstr "GPU"
 
 msgid "Storage"
 msgstr ""
@@ -470,7 +470,7 @@ msgid "CPU Config"
 msgstr ""
 
 msgid "CPU"
-msgstr ""
+msgstr "CPU"
 
 msgid "Benchmarks"
 msgstr ""
@@ -482,7 +482,7 @@ msgid "Benchmark comparisons"
 msgstr ""
 
 msgid "MHz"
-msgstr ""
+msgstr "MHz"
 
 #, c-format
 msgid "%d physical processor"
@@ -514,17 +514,17 @@ msgstr ""
 
 #, c-format
 msgid "%s; %s; %s"
-msgstr ""
+msgstr "%s; %s; %s"
 
 msgid "MiB"
-msgstr ""
+msgstr "MiB"
 
 msgid "kiB"
-msgstr ""
+msgstr "kiB"
 
 #, c-format
 msgid "%d-bit"
-msgstr ""
+msgstr "%d-பிட்"
 
 msgid "Benchmark Result"
 msgstr ""
@@ -603,7 +603,7 @@ msgid "mid"
 msgstr ""
 
 msgid "cfg_val"
-msgstr ""
+msgstr "cfg_val"
 
 msgid "CPU Blowfish (Single-thread)"
 msgstr ""
@@ -627,7 +627,7 @@ msgid "CPU N-Queens"
 msgstr ""
 
 msgid "FPU FFT"
-msgstr ""
+msgstr "FPU FFT"
 
 msgid "FPU Raytracing (Single-thread)"
 msgstr ""
@@ -764,109 +764,109 @@ msgid "Scripting Languages"
 msgstr ""
 
 msgid "Gambas3 (gbr3)"
-msgstr ""
+msgstr "Gambas3 (gbr3)"
 
 msgid "Python (default)"
 msgstr ""
 
 msgid "Python2"
-msgstr ""
+msgstr "Python2"
 
 msgid "Python3"
-msgstr ""
+msgstr "Python3"
 
 msgid "Perl"
-msgstr ""
+msgstr "Perl"
 
 msgid "Rakudo (Perl6)"
-msgstr ""
+msgstr "Rakudo (Perl6)"
 
 msgid "PHP"
-msgstr ""
+msgstr "PHP"
 
 msgid "Ruby"
-msgstr ""
+msgstr "Ruby"
 
 msgid "Bash"
-msgstr ""
+msgstr "Bash"
 
 msgid "JavaScript (Node.js)"
-msgstr ""
+msgstr "JavaScript (Node.js)"
 
 msgid "awk"
-msgstr ""
+msgstr "awk"
 
 msgid "Compilers"
 msgstr ""
 
 msgid "C (GCC)"
-msgstr ""
+msgstr "C (GCC)"
 
 msgid "C (Clang)"
-msgstr ""
+msgstr "C (Clang)"
 
 msgid "D (dmd)"
-msgstr ""
+msgstr "D (dmd)"
 
 msgid "Gambas3 (gbc3)"
-msgstr ""
+msgstr "Gambas3 (gbc3)"
 
 msgid "Java"
-msgstr ""
+msgstr "Java"
 
 msgid ".NET"
-msgstr ""
+msgstr ".NET"
 
 msgid "Vala"
-msgstr ""
+msgstr "Vala"
 
 msgid "Haskell (GHC)"
-msgstr ""
+msgstr "Haskell (GHC)"
 
 msgid "FreePascal"
-msgstr ""
+msgstr "FreePascal"
 
 msgid "Go"
-msgstr ""
+msgstr "Go"
 
 msgid "Rust"
-msgstr ""
+msgstr "Rust"
 
 msgid "Tools"
 msgstr ""
 
 msgid "make"
-msgstr ""
+msgstr "make"
 
 msgid "ninja"
-msgstr ""
+msgstr "ninja"
 
 msgid "GDB"
-msgstr ""
+msgstr "GDB"
 
 msgid "LLDB"
-msgstr ""
+msgstr "LLDB"
 
 msgid "strace"
-msgstr ""
+msgstr "strace"
 
 msgid "valgrind"
-msgstr ""
+msgstr "valgrind"
 
 msgid "QMake"
-msgstr ""
+msgstr "QMake"
 
 msgid "CMake"
-msgstr ""
+msgstr "CMake"
 
 msgid "Gambas3 IDE"
-msgstr ""
+msgstr "Gambas3 IDE"
 
 msgid "Radare2"
-msgstr ""
+msgstr "Radare2"
 
 msgid "ltrace"
-msgstr ""
+msgstr "ltrace"
 
 msgid "Powershell"
 msgstr ""
@@ -921,7 +921,7 @@ msgid "User Name"
 msgstr ""
 
 msgid "Resolution"
-msgstr ""
+msgstr "தெளிதிறன் "
 
 #, c-format
 msgid "%dx%d pixels"
@@ -937,7 +937,7 @@ msgid "Audio Devices"
 msgstr ""
 
 msgid "Input Devices"
-msgstr ""
+msgstr "உள்ளீடு சாதனங்கள்"
 
 msgid "Kernel"
 msgstr ""
@@ -979,7 +979,7 @@ msgid "Compression"
 msgstr ""
 
 msgid "N/A"
-msgstr ""
+msgstr "N/A"
 
 msgid "Compression Ratio"
 msgstr ""
@@ -1020,7 +1020,7 @@ msgid "Memory Compression (ZSwap/ZRam)"
 msgstr ""
 
 msgid "Disabled"
-msgstr ""
+msgstr "முடக்கப்பட்டது"
 
 msgid "Logo"
 msgstr ""
@@ -1038,7 +1038,7 @@ msgid "Multi User System"
 msgstr ""
 
 msgid "HardInfo2"
-msgstr ""
+msgstr "HardInfo2"
 
 msgid "HardInfo2 running as"
 msgstr ""
@@ -1074,10 +1074,10 @@ msgid "Hardening Features"
 msgstr ""
 
 msgid "ASLR"
-msgstr ""
+msgstr "ASLR"
 
 msgid "dmesg"
-msgstr ""
+msgstr "dmesg"
 
 msgid "Linux Security Modules"
 msgstr ""
@@ -1171,7 +1171,7 @@ msgid "Outputs (XRandR)"
 msgstr ""
 
 msgid "OpenGL (GLX)"
-msgstr ""
+msgstr "OpenGL (GLX)"
 
 msgid "Renderer"
 msgstr ""
@@ -1201,7 +1201,7 @@ msgid "GLX Version"
 msgstr ""
 
 msgid "Vulkan"
-msgstr ""
+msgstr "Vulkan"
 
 msgid "Instance Version"
 msgstr ""
@@ -1245,7 +1245,7 @@ msgid "%0.1f %s available to Linux"
 msgstr ""
 
 msgid "GiB"
-msgstr ""
+msgstr "GiB"
 
 # Matched against installed GNOME translation catalogs.
 msgid "KiB"
@@ -1314,7 +1314,7 @@ msgid "Available"
 msgstr ""
 
 msgid "None"
-msgstr ""
+msgstr "எதுவுமில்லை"
 
 msgid "Group Information"
 msgstr ""
@@ -1588,7 +1588,7 @@ msgid "uClibc or uClibc-ng"
 msgstr ""
 
 msgid "diet libc"
-msgstr ""
+msgstr "diet libc"
 
 msgid "GNOME Shell "
 msgstr ""
@@ -1647,7 +1647,7 @@ msgid "Not installed"
 msgstr ""
 
 msgid "Enabled"
-msgstr ""
+msgstr "செயலாக்கப்பட்டது"
 
 msgid "Not built with Landlock support"
 msgstr ""
@@ -1707,7 +1707,7 @@ msgid "Distro and CPU Supported Profiles"
 msgstr ""
 
 msgid "WSL2"
-msgstr ""
+msgstr "WSL2"
 
 msgid "Sensor"
 msgstr ""
@@ -1777,7 +1777,7 @@ msgid "Frequency"
 msgstr ""
 
 msgid "BogoMips"
-msgstr ""
+msgstr "BogoMips"
 
 msgid "Byte Order"
 msgstr ""
@@ -1828,7 +1828,7 @@ msgstr ""
 
 msgctxt "arm-flag"
 msgid "ThumbEE"
-msgstr ""
+msgstr "ThumbEE"
 
 msgctxt "arm-flag"
 msgid "Advanced SIMD/NEON on AArch32"
@@ -1983,7 +1983,7 @@ msgstr ""
 
 #, c-format
 msgid "%.2f-%.2f %s=%dx\n"
-msgstr ""
+msgstr "%.2f-%.2f %s=%dx\n"
 
 msgid "Linux Name"
 msgstr ""
@@ -1996,7 +1996,7 @@ msgid "Mode"
 msgstr "முறை"
 
 msgid "ARM"
-msgstr ""
+msgstr "ARM"
 
 msgid "Implementer"
 msgstr ""
@@ -2120,10 +2120,10 @@ msgid "Family"
 msgstr ""
 
 msgid "SKU"
-msgstr ""
+msgstr "SKU"
 
 msgid "BIOS"
-msgstr ""
+msgstr "BIOS"
 
 msgid "Asset Tag"
 msgstr ""
@@ -2357,7 +2357,7 @@ msgid "SDevice"
 msgstr ""
 
 msgid "PCI Express"
-msgstr ""
+msgstr "PCI Express"
 
 msgid "Maximum Link Width"
 msgstr ""
@@ -2366,25 +2366,25 @@ msgid "Maximum Link Speed"
 msgstr ""
 
 msgid "GT/s"
-msgstr ""
+msgstr "GT/s"
 
 msgid "NVIDIA"
-msgstr ""
+msgstr "NVIDIA"
 
 msgid "BIOS Version"
 msgstr ""
 
 msgid "UUID"
-msgstr ""
+msgstr "UUID"
 
 msgid "VRAM"
-msgstr ""
+msgstr "VRAM"
 
 msgid "Device Information"
 msgstr ""
 
 msgid "Location"
-msgstr ""
+msgstr "இடம்"
 
 msgid "DRM Device"
 msgstr ""
@@ -2446,13 +2446,13 @@ msgid "System Type"
 msgstr ""
 
 msgid "BogoMIPS"
-msgstr ""
+msgstr "BogoMIPS"
 
 msgid "MMU"
-msgstr ""
+msgstr "MMU"
 
 msgid "FPU"
-msgstr ""
+msgstr "FPU"
 
 msgid "Calibration"
 msgstr ""
@@ -2507,7 +2507,7 @@ msgid "EDID Meta"
 msgstr ""
 
 msgid "bytes"
-msgstr ""
+msgstr "பைட்கள்"
 
 msgid "Extension Blocks"
 msgstr ""
@@ -2556,7 +2556,7 @@ msgid "Connection"
 msgstr ""
 
 msgid "DRM"
-msgstr ""
+msgstr "DRM"
 
 msgid "PA-RISC Processor"
 msgstr ""
@@ -2827,7 +2827,7 @@ msgid "XMP Timings"
 msgstr ""
 
 msgid "XMP"
-msgstr ""
+msgstr "XMP"
 
 msgid "Serial Presence Detect (SPD)"
 msgstr ""
@@ -3064,6 +3064,8 @@ msgid ""
 "\n"
 "[UDisks2]\n"
 msgstr ""
+"\n"
+"[UDisks2]\n"
 
 msgid "Removable"
 msgstr ""
@@ -3120,20 +3122,20 @@ msgid "Connection bus=%s\n"
 msgstr ""
 
 msgid "WWN"
-msgstr ""
+msgstr "WWN"
 
 msgid "EUI "
-msgstr ""
+msgstr "EUI "
 
 msgid "WWN / EUI"
-msgstr ""
+msgstr "WWN / EUI"
 
 #, c-format
 msgid "$^$%s=[%s] %s\n"
-msgstr ""
+msgstr "$^$%s=[%s] %s\n"
 
 msgid "IEEE OUI"
-msgstr ""
+msgstr "IEEE OUI"
 
 msgid "Lifetime exceeded"
 msgstr ""
@@ -3192,11 +3194,11 @@ msgstr[1] ""
 
 #, c-format
 msgid "%s=<tt>%s</tt>\n"
-msgstr ""
+msgstr "%s=<tt>%s</tt>\n"
 
 #, c-format
 msgid "(%d) %s=<tt>%s</tt>\n"
-msgstr ""
+msgstr "(%d) %s=<tt>%s</tt>\n"
 
 #, c-format
 msgid ""
@@ -3269,7 +3271,7 @@ msgid "Sub-class"
 msgstr ""
 
 msgid "Mb/s"
-msgstr ""
+msgstr "Mb/s"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Manufacturer"
@@ -3279,7 +3281,7 @@ msgid "Max Current"
 msgstr ""
 
 msgid "mA"
-msgstr ""
+msgstr "mA"
 
 msgid "USB Version"
 msgstr ""
@@ -3306,7 +3308,7 @@ msgid "Cache Size"
 msgstr ""
 
 msgid "kb"
-msgstr ""
+msgstr "kb"
 
 msgid "Bug Workarounds"
 msgstr ""
@@ -3368,7 +3370,7 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "SYSENTER/SYSEXIT"
-msgstr ""
+msgstr "SYSENTER/SYSEXIT"
 
 msgctxt "x86-flag"
 msgid "Memory Type Range Registers"
@@ -3418,7 +3420,7 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "FXSAVE/FXRSTOR, CR4.OSFXSR"
-msgstr ""
+msgstr "FXSAVE/FXRSTOR, CR4.OSFXSR"
 
 msgctxt "x86-flag"
 msgid "Intel SSE vector instructions"
@@ -3426,7 +3428,7 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "SSE2"
-msgstr ""
+msgstr "SSE2"
 
 msgctxt "x86-flag"
 msgid "CPU self snoop"
@@ -3580,7 +3582,7 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "APERFMPERF"
-msgstr ""
+msgstr "APERFMPERF"
 
 msgctxt "x86-flag"
 msgid "Non lazy FPU restore"
@@ -3654,7 +3656,7 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "CMPXCHG16B"
-msgstr ""
+msgstr "CMPXCHG16B"
 
 msgctxt "x86-flag"
 msgid "Send Task Priority Messages"
@@ -3674,15 +3676,15 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "SSE-4.1"
-msgstr ""
+msgstr "SSE-4.1"
 
 msgctxt "x86-flag"
 msgid "SSE-4.2"
-msgstr ""
+msgstr "SSE-4.2"
 
 msgctxt "x86-flag"
 msgid "x2APIC"
-msgstr ""
+msgstr "x2APIC"
 
 msgctxt "x86-flag"
 msgid "Move Data After Swapping Bytes instruction"
@@ -3792,7 +3794,7 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "SSE-4A"
-msgstr ""
+msgstr "SSE-4A"
 
 msgctxt "x86-flag"
 msgid ""
@@ -4088,7 +4090,7 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "XSAVEC"
-msgstr ""
+msgstr "XSAVEC"
 
 msgctxt "x86-flag"
 msgid "XGETBV with ECX = 1"
@@ -4096,7 +4098,7 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "XSAVES/XRSTORS"
-msgstr ""
+msgstr "XSAVES/XRSTORS"
 
 msgctxt "x86-flag"
 msgid "LLC QoS"
@@ -4296,7 +4298,7 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "FPU FDIV"
-msgstr ""
+msgstr "FPU FDIV"
 
 msgctxt "x86-flag"
 msgid "Cyrix 6x86 coma"
@@ -4508,10 +4510,10 @@ msgid "MAC Address"
 msgstr ""
 
 msgid "SAMBA"
-msgstr ""
+msgstr "SAMBA"
 
 msgid "NFS"
-msgstr ""
+msgstr "NFS"
 
 msgid "Name Servers"
 msgstr ""
@@ -4637,7 +4639,7 @@ msgstr ""
 
 msgctxt "net-if-type"
 msgid "Bluetooth"
-msgstr ""
+msgstr "Bluetooth"
 
 msgctxt "net-if-type"
 msgid "Bridge Interface"
@@ -4691,7 +4693,7 @@ msgid "Hardware Address (MAC)"
 msgstr ""
 
 msgid "MTU"
-msgstr ""
+msgstr "MTU"
 
 msgid "Transfer Details"
 msgstr ""
@@ -4703,10 +4705,10 @@ msgid "Bytes Sent"
 msgstr ""
 
 msgid "dBm"
-msgstr ""
+msgstr "dBm"
 
 msgid "mW"
-msgstr ""
+msgstr "mW"
 
 msgid "Wireless Properties"
 msgstr ""
@@ -4745,7 +4747,7 @@ msgid "Running benchmark…"
 msgstr ""
 
 msgid "_Stop"
-msgstr ""
+msgstr "நிறுத்து (_S)"
 
 msgid "System information and benchmarks for UFlinux, based on HardInfo2."
 msgstr ""
@@ -4821,7 +4823,7 @@ msgid "Could not save report"
 msgstr ""
 
 msgid "_Close"
-msgstr ""
+msgstr "மூடு (_C)"
 
 msgid "Report saved"
 msgstr ""
@@ -4886,7 +4888,7 @@ msgid "Support URL"
 msgstr ""
 
 msgid "Wikipedia"
-msgstr ""
+msgstr "Wikipedia"
 
 msgid "Progress"
 msgstr ""
@@ -4898,7 +4900,7 @@ msgid "Extra2"
 msgstr ""
 
 msgid "Unavailable"
-msgstr ""
+msgstr "இருப்பில் இல்லை"
 
 msgid "No information available"
 msgstr ""
@@ -4937,7 +4939,7 @@ msgid "Data downloaded"
 msgstr ""
 
 msgid "Cancel"
-msgstr ""
+msgstr "ரத்து செய்"
 
 msgid "Download Data"
 msgstr ""

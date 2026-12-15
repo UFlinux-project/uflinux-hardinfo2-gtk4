@@ -525,13 +525,13 @@ msgstr ""
 "nek, 51 Franklin St, Fifth Floor, Boston, MA 02110-1301 USA címre"
 
 msgid "_Generate Report"
-msgstr ""
+msgstr "_Jelentés készítése"
 
 msgid "_Synchronize"
 msgstr "Fel_töltés"
 
 msgid "_Copy to Clipboard"
-msgstr ""
+msgstr "_Másolás a vágólapra"
 
 msgid "_Quit"
 msgstr "_Kilépés"
@@ -540,10 +540,10 @@ msgid "_Refresh"
 msgstr "_Frissítés"
 
 msgid "Show _Side Pane"
-msgstr ""
+msgstr "Oldalsáv megjelenítése"
 
 msgid "_Search"
-msgstr ""
+msgstr "Keresés"
 
 msgid "Synchronize On _Startup"
 msgstr ""
@@ -579,7 +579,7 @@ msgid "Search"
 msgstr "Keresés"
 
 msgid "Main Menu"
-msgstr ""
+msgstr "Főmenü"
 
 msgid "Save File"
 msgstr "Fájl mentése"
@@ -635,7 +635,7 @@ msgid "Benchmark"
 msgstr "Mérce, összehasonlítási alap"
 
 msgid "Dismiss"
-msgstr ""
+msgstr "Elvetés"
 
 #, c-format
 msgid "%s - System Information and Benchmark"
@@ -691,22 +691,22 @@ msgid "Updating..."
 msgstr "Frissítés..."
 
 msgid "Progress"
-msgstr ""
+msgstr "Folyamat"
 
 msgid "Name"
 msgstr "Név"
 
 msgid "Extra1"
-msgstr ""
+msgstr "Kiegészítő oszlop 1"
 
 msgid "Extra2"
-msgstr ""
+msgstr "Kiegészítő oszlop 2"
 
 msgid "Value"
 msgstr "Érték"
 
 msgid "_Close"
-msgstr ""
+msgstr "Bezárás"
 
 msgid ""
 "<big><b>Synchronize with Central Database</b></big>\n"
@@ -780,7 +780,7 @@ msgid ""
 msgstr "Kérjük, ne mozgassa az egeret, és ne nyomjon le semmilyen billentyűt."
 
 msgid "_Stop"
-msgstr ""
+msgstr "Leállítás"
 
 msgid "Benchmarks"
 msgstr "Mérföldkövek"
@@ -1019,7 +1019,7 @@ msgstr ""
 "annál jobb."
 
 msgid "GPU Benchmarking..."
-msgstr ""
+msgstr "GPU-benchmarkelés…"
 
 msgid "Summary"
 msgstr "Összegzés"
@@ -5605,3 +5605,182 @@ msgstr "RAM"
 
 #~ msgid "Stop"
 #~ msgstr "Megszakítás"
+
+msgid "Cancel"
+msgstr "Mégse"
+
+msgid "Overview"
+msgstr "Áttekintés"
+
+msgid "Software"
+msgstr "Szoftver"
+
+msgid "Deprecated. Benchmark uploads have been removed."
+msgstr "Elavult. A benchmark-feltöltések eltávolításra kerültek."
+
+msgid ""
+"The --user-note option is ignored. Benchmark uploads have been removed."
+msgstr ""
+"A(z) --user-note opció figyelmen kívül hagyva. A benchmark-feltöltések "
+"eltávolításra kerültek."
+
+msgid "UFlinux System Information"
+msgstr "UFlinux Rendszerinformáció"
+
+msgid "Benchmark comparisons"
+msgstr "Benchmark-összehasonlítások"
+
+msgid "Benchmark stopped"
+msgstr "A benchmark leállt"
+
+msgid "Benchmark failed. Check that the required tools are installed."
+msgstr ""
+"A benchmark sikertelen. Ellenőrizze, hogy a szükséges eszközök telepítve "
+"vannak-e."
+
+msgid "Running benchmark…"
+msgstr "Benchmark futtatása…"
+
+msgid "System information and benchmarks for UFlinux, based on HardInfo2."
+msgstr ""
+"Rendszerinformációk és benchmarkok a(z) UFlinux rendszerhez, a HardInfo2 "
+"alapú."
+
+msgid "_Download Data…"
+msgstr "Adatok letöltése…"
+
+msgid "Search _Pages"
+msgstr "_Oldalak keresése"
+
+msgid "Download Data on _Startup"
+msgstr "Adatok letöltése _indításkor"
+
+msgid "Project _Website"
+msgstr "Projekt _honlap"
+
+msgid "HardInfo2 User _Guide"
+msgstr "HardInfo2 felhasználói _kalauz"
+
+msgid "Open in _Store"
+msgstr "Megnyitás az _Áruházban"
+
+msgid "_About System Information"
+msgstr "Rendszerinformáció _névjegy"
+
+msgid "Toggle Sidebar"
+msgstr "Oldalsáv átkapcsolása"
+
+msgid "Find in Table"
+msgstr "Keresés a táblázatban"
+
+msgid "Find in table"
+msgstr "Keresés a táblázatban"
+
+msgid "Search pages"
+msgstr "Oldalak keresése"
+
+msgid "No matching pages"
+msgstr "Nincs egyező oldal"
+
+msgid "Could not generate the report"
+msgstr "Nem sikerült létrehozni a jelentést"
+
+msgid "Could not save report"
+msgstr "Nem sikerült menteni a jelentést"
+
+msgid "Report saved"
+msgstr "Jelentés mentve"
+
+msgid "Open"
+msgstr "Megnyitás"
+
+msgid "Generating report…"
+msgstr "Jelentés létrehozása…"
+
+msgid "Save Report"
+msgstr "Jelentés mentése"
+
+msgid "_Save…"
+msgstr "_Mentés…"
+
+msgid "Plain Text"
+msgstr "Szöveges"
+
+msgid "Shell Dump"
+msgstr "Parancssori mentés"
+
+msgid "Format"
+msgstr "Formátum"
+
+msgid "Sections"
+msgstr "Szakaszok"
+
+msgid ""
+"Reports may contain personal data. Only existing benchmark results are "
+"included."
+msgstr ""
+"A jelentések személyes adatokat tartalmazhatnak. Csak a meglévő benchmark-"
+"eredmények kerülnek bele."
+
+msgid "All"
+msgstr "Összes"
+
+msgid "No matches"
+msgstr "Nincs találat"
+
+msgid "Copied to clipboard"
+msgstr "Vágólapra másolva"
+
+msgid "Copy All Text"
+msgstr "Összes szöveg másolása"
+
+msgid "Copy Selected Row"
+msgstr "Kiválasztott sor másolása"
+
+msgid "Copy All Rows"
+msgstr "Összes sor másolása"
+
+msgid "Unavailable"
+msgstr "Nem érhető el"
+
+msgid "No information available"
+msgstr "Nincs elérhető információ"
+
+msgid "System Overview"
+msgstr "Rendszeráttekintés"
+
+msgid "Hardware"
+msgstr "Hardver"
+
+msgid "Information unavailable"
+msgstr "Az információ nem érhető el"
+
+msgid "Run Benchmark"
+msgstr "Benchmark futtatása"
+
+msgid "No data available"
+msgstr "Nincs elérhető adat"
+
+msgid "No entries were found for this section. Refresh to check again."
+msgstr ""
+"Nem található bejegyzés ehhez a szakaszhoz. Frissítsen az újrapróbáláshoz."
+
+#, c-format
+msgid "Invalid download for %s"
+msgstr "Érvénytelen letöltés a(z) %s elemhez"
+
+msgid "Data downloaded"
+msgstr "A letöltött adatok"
+
+msgid "Download Data"
+msgstr "Adatok letöltése"
+
+msgid "Download"
+msgstr "Letöltés"
+
+msgid ""
+"Download databases from HardInfo2. Hardware details and benchmark results "
+"stay on this computer."
+msgstr ""
+"Adatbázisok letöltése a HardInfo2 programból. A hardver részletei és a "
+"benchmark eredmények ezen a számítógépen maradnak."

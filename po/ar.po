@@ -12,304 +12,306 @@ msgstr ""
 "Plural-Forms: nplurals=6; plural=(n == 0 ? 0 : n == 1 ? 1 : n == 2 ? 2 : n % 100 >= 3 && n % 100 <= 10 ? 3 : n % 100 >= 11 && n % 100 <= 99 ? 4 : 5);\n"
 
 msgid "Little Endian"
-msgstr ""
+msgstr "ترتيب البايتات: الأقل أهمية أولًا"
 
 msgid "Big Endian"
-msgstr ""
+msgstr "ترتيب البايتات: الأكثر أهمية أولًا"
 
 msgid "Frequency Scaling"
-msgstr ""
+msgstr "تحديد التردد"
 
 msgid "Minimum"
-msgstr ""
+msgstr "الحد الأدنى"
 
 msgid "kHz"
-msgstr ""
+msgstr "kHz"
 
 msgid "Maximum"
-msgstr ""
+msgstr "الحد الأقصى"
 
 msgid "Current"
-msgstr ""
+msgstr "الحالي"
 
 msgid "Transition Latency"
-msgstr ""
+msgstr "زمن انتقال"
 
 msgid "ns"
-msgstr ""
+msgstr "ns"
 
 msgid "Governor"
-msgstr ""
+msgstr "المُديِر"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Driver"
 msgstr "المُشغّل"
 
 msgid "(Not Available)"
-msgstr ""
+msgstr "(غير متوفر)"
 
 msgid "Socket"
-msgstr ""
+msgstr "المقبس"
 
 msgid "Core"
-msgstr ""
+msgstr "النواة"
 
 msgid "Book"
-msgstr ""
+msgstr "الدفتر"
 
 msgid "Drawer"
-msgstr ""
+msgstr "الدرج"
 
 msgid "Topology"
-msgstr ""
+msgstr "البنية"
 
 msgid "ID"
-msgstr ""
+msgstr "ID"
 
 msgid "BIOS Information"
-msgstr ""
+msgstr "معلومات BIOS"
 
 # Matched against installed GNOME translation catalogs.
 msgid "System"
 msgstr "النظام"
 
 msgid "Base Board"
-msgstr ""
+msgstr "اللوحة الأساسية"
 
 msgid "Chassis"
-msgstr ""
+msgstr "الهيكل"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Processor"
 msgstr "المعالج"
 
 msgid "Memory Controller"
-msgstr ""
+msgstr "وحدة تحكم الذاكرة"
 
 msgid "Memory Module"
-msgstr ""
+msgstr "وحدة الذاكرة"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Cache"
 msgstr "الخبيئة"
 
 msgid "Port Connector"
-msgstr ""
+msgstr "موصل المنفذ"
 
 msgid "System Slots"
-msgstr ""
+msgstr "فتحات النظام"
 
 msgid "On Board Devices"
-msgstr ""
+msgstr "الأجهزة المدمجة"
 
 msgid "OEM Strings"
-msgstr ""
+msgstr "سلاسل OEM"
 
 msgid "System Configuration Options"
-msgstr ""
+msgstr "خيارات تكوين النظام"
 
 msgid "BIOS Language"
-msgstr ""
+msgstr "BIOS لغة"
 
 msgid "Group Associations"
-msgstr ""
+msgstr "روابط المجموعات"
 
 msgid "System Event Log"
-msgstr ""
+msgstr "سجل أحداث النظام"
 
 msgid "Physical Memory Array"
-msgstr ""
+msgstr "مصفوفة الذاكرة الفيزيائية"
 
 msgid "Memory Device"
-msgstr ""
+msgstr "جهاز الذاكرة"
 
 msgid "32-bit Memory Error"
-msgstr ""
+msgstr "خطأ ذاكرة 32-بت"
 
 msgid "Memory Array Mapped Address"
-msgstr ""
+msgstr "العنوان المُرمّز لمصفوفة الذاكرة"
 
 msgid "Memory Device Mapped Address"
-msgstr ""
+msgstr "العنوان المُرمّز لجهاز الذاكرة"
 
 msgid "Built-in Pointing Device"
-msgstr ""
+msgstr "جهاز التوجيه المدمج"
 
 msgid "Portable Battery"
-msgstr ""
+msgstr "بطارية محمولة"
 
 msgid "System Reset"
-msgstr ""
+msgstr "إعادة ضبط النظام"
 
 msgid "Hardware Security"
-msgstr ""
+msgstr "الأمان المادي"
 
 msgid "System Power Controls"
-msgstr ""
+msgstr "أدوات التحكم في طاقة النظام"
 
 msgid "Voltage Probe"
-msgstr ""
+msgstr "مستشعر الجهد"
 
 msgid "Cooling Device"
-msgstr ""
+msgstr "جهاز التبريد"
 
 msgid "Temperature Probe"
-msgstr ""
+msgstr "مستشعر درجة الحرارة"
 
 msgid "Electrical Current Probe"
-msgstr ""
+msgstr "مستشعر التيار الكهربائي"
 
 msgid "Out-of-band Remote Access"
-msgstr ""
+msgstr "الوصول عن بُعد خارج النطاق"
 
 msgid "Boot Integrity Services"
-msgstr ""
+msgstr "خدمات سلامة الإقلاع"
 
 msgid "System Boot"
-msgstr ""
+msgstr "إقلاع النظام"
 
 msgid "64-bit Memory Error"
-msgstr ""
+msgstr "خطأ ذاكرة 64-بت"
 
 msgid "Management Device"
-msgstr ""
+msgstr "جهاز الإدارة"
 
 msgid "Management Device Component"
-msgstr ""
+msgstr "مكوّن جهاز الإدارة"
 
 msgid "Management Device Threshold Data"
-msgstr ""
+msgstr "بيانات عتبة جهاز الإدارة"
 
 msgid "Memory Channel"
-msgstr ""
+msgstr "قناة الذاكرة"
 
 msgid "IPMI Device"
-msgstr ""
+msgstr "جهاز IPMI"
 
 msgid "Power Supply"
-msgstr ""
+msgstr "مزود الطاقة"
 
 msgid "Additional Information"
-msgstr ""
+msgstr "معلومات إضافية"
 
 msgid "Onboard Device"
-msgstr ""
+msgstr "جهاز مدمج"
 
 msgid "Invalid chassis type (0)"
-msgstr ""
+msgstr "نوع هيكل غير صالح (0)"
 
 msgid "Unknown chassis type"
-msgstr ""
+msgstr "نوع هيكل غير معروف"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Desktop"
 msgstr "سطح المكتب"
 
 msgid "Low-profile Desktop"
-msgstr ""
+msgstr "سطح مكتب منخفض الملف"
 
 msgid "Pizza Box"
-msgstr ""
+msgstr "صندوق بيتزا"
 
 msgid "Mini Tower"
-msgstr ""
+msgstr "برج صغير"
 
 msgid "Tower"
-msgstr ""
+msgstr "برج"
 
 msgid "Portable"
-msgstr ""
+msgstr "قابل للحمل"
 
 msgid "Laptop"
-msgstr ""
+msgstr "حاسوب محمول"
 
 msgid "Notebook"
-msgstr ""
+msgstr "حاسوب محمول"
 
 msgid "Handheld"
-msgstr ""
+msgstr "جهاز محمول"
 
 msgid "Docking Station"
-msgstr ""
+msgstr "محطة ربط"
 
 msgid "All-in-one"
-msgstr ""
+msgstr "كل في واحد"
 
 msgid "Subnotebook"
-msgstr ""
+msgstr "حاسوب محمول صغير"
 
 msgid "Space-saving"
-msgstr ""
+msgstr "موفّر للمساحة"
 
 msgid "Lunch Box"
-msgstr ""
+msgstr "صندوق الغداء"
 
 msgid "Main Server Chassis"
-msgstr ""
+msgstr "هيكل الخادم الرئيسي"
 
 msgid "Expansion Chassis"
-msgstr ""
+msgstr "هيكل التوسعة"
 
 msgid "Sub Chassis"
-msgstr ""
+msgstr "هيكل فرعي"
 
 msgid "Bus Expansion Chassis"
-msgstr ""
+msgstr "هيكل توسعة الحافلة"
 
 msgid "Peripheral Chassis"
-msgstr ""
+msgstr "هيكل المحيطات"
 
 msgid "RAID Chassis"
-msgstr ""
+msgstr "هيكل RAID"
 
 msgid "Rack Mount Chassis"
-msgstr ""
+msgstr "هيكل مثبت في الرف"
 
 msgid "Sealed-case PC"
-msgstr ""
+msgstr "حاسوب بحالة مغلقة"
 
 msgid "Multi-system"
-msgstr ""
+msgstr "نظام متعدد"
 
 msgid "CompactPCI"
-msgstr ""
+msgstr "CompactPCI"
 
 msgid "AdvancedTCA"
-msgstr ""
+msgstr "AdvancedTCA"
 
 msgid "Blade"
-msgstr ""
+msgstr "شفر"
 
 msgid "Blade Enclosing"
-msgstr ""
+msgstr "حاوية شفر"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Tablet"
 msgstr "لوحي"
 
 msgid "Convertible"
-msgstr ""
+msgstr "قابل للتحويل"
 
 msgid "Detachable"
-msgstr ""
+msgstr "قابل للفصل"
 
 msgid "IoT Gateway"
-msgstr ""
+msgstr "بوابة إنترنت الأشياء"
 
 msgid "Embedded PC"
-msgstr ""
+msgstr "حاسوب مدمج"
 
 msgid "Mini PC"
-msgstr ""
+msgstr "حاسوب مصغر"
 
 msgid "Stick PC"
-msgstr ""
+msgstr "حاسوب عصا"
 
 #, c-format
 msgid ""
 "Copyright (C) 2003-2023 L. A. F. Pereira. 2024-%d Hardinfo2 Project.\n"
 "\n"
 msgstr ""
+"حقوق النشر (C) 2003-2023 ل. أ. ف. بيريرا. 2024-%d مشروع Hardinfo2.\n"
+"\n"
 
 #, c-format
 msgid ""
@@ -324,13 +326,23 @@ msgid ""
 "  Locale         :  %s\n"
 "  Compiled for   :  %s\n"
 msgstr ""
+"خيارات وقت التجميع:\n"
+"  إصدار الإصدار:  %s (%s)\n"
+"  إصدار LibSoup:  %s\n"
+"  إصدار OpenGL :  %s\n"
+"  إصدار Vulkan :  %s\n"
+"  إصدار GTK    :  %s\n"
+"  البيانات           :  %s\n"
+"  المكتبة        :  %s\n"
+"  اللغة         :  %s\n"
+"  تم التجميع لـ   :  %s\n"
 
 #, c-format
 msgid "Unknown benchmark ``%s''\n"
-msgstr ""
+msgstr "قياس أداء غير معروف ``%s''\n"
 
 msgid "Don't know what to do. Exiting."
-msgstr ""
+msgstr "لا أعرف ماذا أفعل. جارٍ الخروج."
 
 # Matched against installed GNOME translation catalogs.
 msgid "(None)"
@@ -339,403 +351,414 @@ msgstr "(لا شيء)"
 #, c-format
 msgid "%d day"
 msgid_plural "%d days"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
-msgstr[4] ""
-msgstr[5] ""
+msgstr[0] "%d يوم"
+msgstr[1] "يوم واحد (%d)"
+msgstr[2] "يومان (%d)"
+msgstr[3] "%d أيام"
+msgstr[4] "%d يومًا"
+msgstr[5] "%d يوم"
 
 #, c-format
 msgid "%d hour"
 msgid_plural "%d hours"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
-msgstr[4] ""
-msgstr[5] ""
+msgstr[0] "%d ساعة"
+msgstr[1] "ساعة واحدة (%d)"
+msgstr[2] "ساعتان (%d)"
+msgstr[3] "%d ساعات"
+msgstr[4] "%d ساعةً"
+msgstr[5] "%d ساعة"
 
 #, c-format
 msgid "%d minute"
 msgid_plural "%d minutes"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
-msgstr[4] ""
-msgstr[5] ""
+msgstr[0] "%d دقيقة"
+msgstr[1] "دقيقة واحدة (%d)"
+msgstr[2] "دقيقتان (%d)"
+msgstr[3] "%d دقائق"
+msgstr[4] "%d دقيقةً"
+msgstr[5] "%d دقيقة"
 
 #, c-format
 msgid "%d second"
 msgid_plural "%d seconds"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
-msgstr[4] ""
-msgstr[5] ""
+msgstr[0] "%d ثانية"
+msgstr[1] "ثانية واحدة (%d)"
+msgstr[2] "ثانيتان (%d)"
+msgstr[3] "%d ثوانٍ"
+msgstr[4] "%d ثانيةً"
+msgstr[5] "%d ثانية"
 
 #, c-format
 msgid "%.1f B"
-msgstr ""
+msgstr "%.1f B"
 
 #, c-format
 msgid "%.1f KiB"
-msgstr ""
+msgstr "%.1f KiB"
 
 #, c-format
 msgid "%.1f MiB"
-msgstr ""
+msgstr "%.1f MiB"
 
 #, c-format
 msgid "%.1f GiB"
-msgstr ""
+msgstr "%.1f GiB"
 
 #, c-format
 msgid "%.1f TiB"
-msgstr ""
+msgstr "%.1f TiB"
 
 #, c-format
 msgid "%.1f PiB"
-msgstr ""
+msgstr "%.1f PiB"
 
 msgid "do not print status messages to standard output"
-msgstr ""
+msgstr "عدم طباعة رسائل الحالة إلى الإخراج القياسي"
 
 msgid "creates a report and prints to standard output"
-msgstr ""
+msgstr "إنشاء تقرير وطباعته إلى الإخراج القياسي"
 
 msgid "chooses a report format ([text], html)"
-msgstr ""
+msgstr "يختار تنسيق التقرير ([نص]، html)"
 
 msgid "search for a topic in CLI report (-t getlist shows available)"
-msgstr ""
+msgstr "البحث عن موضوع في تقرير سطر الأوامر (-t getlist يعرض المتاح)"
 
 msgid "search for a topic in Cached CLI report (-t getlist shows available)"
 msgstr ""
+"البحث عن موضوع في تقرير سطر الأوامر المخزّن مؤقتًا (-t getlist يعرض المتاح)"
 
 msgid "run single benchmark eg. -b 'FPU FFT' (Default all Benchmarks runs)"
 msgstr ""
+"تشغيل قياس أداء واحد، مثل: -b 'FPU FFT' (الافتراضي: تشغيل جميع قياسات "
+"الأداء)"
 
 msgid "Deprecated. Benchmark uploads have been removed."
-msgstr ""
+msgstr "مُتروك. تم إزالة رفع قياسات الأداء."
 
 msgid "benchmark result format ([short], conf, shell)"
-msgstr ""
+msgstr "تنسيق نتيجة قياس الأداء ([قصير]، conf، shell)"
 
 msgid ""
 "maximum number of benchmark results to include (-1 for no limit, default is "
 "250)"
 msgstr ""
+"الحد الأقصى لعدد نتائج قياس الأداء المُضمّنة (-1 لعدم وجود حد، والافتراضي هو"
+" 250)"
 
 msgid "shows program version and quit"
-msgstr ""
+msgstr "يعرض إصدار البرنامج ويخرج"
 
 msgid "do not run benchmarks"
-msgstr ""
+msgstr "عدم تشغيل قياسات الأداء"
 
 msgid "show all details"
-msgstr ""
+msgstr "عرض جميع التفاصيل"
 
 msgid "- System Information and Benchmark"
-msgstr ""
+msgstr "- معلومات النظام وقياس الأداء"
 
 #, c-format
 msgid ""
 "Unrecognized arguments.\n"
 "Try ``%s --help'' for more information.\n"
 msgstr ""
+"حجج غير معروفة.\n"
+"جرّب ``%s --help'' لمزيد من المعلومات.\n"
 
 msgid ""
 "The --user-note option is ignored. Benchmark uploads have been removed."
-msgstr ""
+msgstr "تُتجاهل خيار --user-note. تم إزالة رفع قياسات الأداء."
 
 #, c-format
 msgid "Scanning: %s..."
-msgstr ""
+msgstr "جارٍ المسح: %s..."
 
 msgid "Done."
-msgstr ""
+msgstr "تم."
 
 msgid "Update vendor list"
-msgstr ""
+msgstr "تحديث قائمة الموردين"
 
 msgid "Unknown"
-msgstr ""
+msgstr "غير معروف"
 
 msgid "(Unknown)"
-msgstr ""
+msgstr "(غير معروف)"
 
 msgid "UFlinux System Information"
-msgstr ""
+msgstr "معلومات نظام UFlinux"
 
 msgid "RAM"
-msgstr ""
+msgstr "RAM"
 
 msgid "This Machine"
-msgstr ""
+msgstr "هذا الجهاز"
 
 msgid "Results"
-msgstr ""
+msgstr "النتائج"
 
 msgid "GPU"
-msgstr ""
+msgstr "GPU"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Storage"
 msgstr "مساحة التخزين"
 
 msgid "CPU Config"
-msgstr ""
+msgstr "إعدادات المعالج"
 
 msgid "CPU"
-msgstr ""
+msgstr "CPU"
 
 msgid "Benchmarks"
-msgstr ""
+msgstr "قياسات الأداء"
 
 msgid "Perform tasks and compare with other systems"
-msgstr ""
+msgstr "تنفيذ المهام ومقارنتها بأنظمة أخرى"
 
 msgid "Benchmark comparisons"
-msgstr ""
+msgstr "مقارنات قياس الأداء"
 
 msgid "MHz"
-msgstr ""
+msgstr "MHz"
 
 #, c-format
 msgid "%d physical processor"
 msgid_plural "%d physical processors"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
-msgstr[4] ""
-msgstr[5] ""
+msgstr[0] "%d معالج فيزيائي واحد"
+msgstr[1] "%d معالجان فيزيائيان"
+msgstr[2] "%d معالجات فيزيائية"
+msgstr[3] "%d معالجًا فيزيائيًا"
+msgstr[4] "%d معالج فيزيائي"
+msgstr[5] "%d معالج فيزيائي"
 
 #, c-format
 msgid "%d core"
 msgid_plural "%d cores"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
-msgstr[4] ""
-msgstr[5] ""
+msgstr[0] "%d نواة واحدة"
+msgstr[1] "%d نواتان"
+msgstr[2] "%d ثلاث نوى"
+msgstr[3] "%d نوى"
+msgstr[4] "%d نواة"
+msgstr[5] "%d نواة"
 
 #, c-format
 msgid "%d thread"
 msgid_plural "%d threads"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
-msgstr[4] ""
-msgstr[5] ""
+msgstr[0] "%d خيط واحد"
+msgstr[1] "%d خيطان"
+msgstr[2] "%d ثلاثة خيوط"
+msgstr[3] "%d خيطًا"
+msgstr[4] "%d خيط"
+msgstr[5] "%d خيط"
 
 #, c-format
 msgid "%d NUMA node"
 msgid_plural "%d NUMA nodes"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
-msgstr[4] ""
-msgstr[5] ""
+msgstr[0] "%d عقدة NUMA"
+msgstr[1] "عقدة NUMA واحدة (%d)"
+msgstr[2] "عقدتان من NUMA ‏(%d)"
+msgstr[3] "%d عقد NUMA"
+msgstr[4] "%d عقدةً من NUMA"
+msgstr[5] "%d عقدة NUMA"
 
 #, c-format
 msgid "%s; %s across %s; %s"
-msgstr ""
+msgstr "%s; %s عبر %s; %s"
 
 #, c-format
 msgid "%s; %s; %s"
-msgstr ""
+msgstr "%s; %s; %s"
 
 msgid "MiB"
-msgstr ""
+msgstr "MiB"
 
 msgid "kiB"
-msgstr ""
+msgstr "kiB"
 
 #, c-format
 msgid "%d-bit"
-msgstr ""
+msgstr "%d-بت"
 
 msgid "Benchmark Result"
-msgstr ""
+msgstr "نتيجة قياس الأداء"
 
 msgid "Threads"
-msgstr ""
+msgstr "الخيوط"
 
 msgid "Elapsed Time"
-msgstr ""
+msgstr "الوقت المنقضي"
 
 # Matched against installed GNOME translation catalogs.
 msgid "seconds"
 msgstr "ثوانٍ"
 
 msgid "Revision"
-msgstr ""
+msgstr "الإصدار"
 
 msgid "Extra Information"
-msgstr ""
+msgstr "معلومات إضافية"
 
 msgid "Note"
-msgstr ""
+msgstr "ملاحظة"
 
 msgid ""
 "This result is from an old version of HardInfo. Results might not be "
 "comparable to current version. Some details are missing."
 msgstr ""
+"هذه النتيجة من إصدار قديم من HardInfo. قد لا تكون النتائج قابلة للمقارنة مع "
+"الإصدار الحالي. بعض التفاصيل مفقودة."
 
 msgid "Machine"
-msgstr ""
+msgstr "الجهاز"
 
 msgid "Board"
-msgstr ""
+msgstr "اللوحة"
 
 msgid "Machine Type"
-msgstr ""
+msgstr "نوع الجهاز"
 
 msgid "CPU Name"
-msgstr ""
+msgstr "اسم المعالج"
 
 msgid "CPU Description"
-msgstr ""
+msgstr "وصف المعالج"
 
 msgid "Threads Available"
-msgstr ""
+msgstr "الخيوط المتاحة"
 
 msgid "OpenGL Renderer"
-msgstr ""
+msgstr "عارض OpenGL"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Memory"
 msgstr "الذاكرة"
 
 msgid "Pointer Size"
-msgstr ""
+msgstr "حجم المؤشر"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Benchmark"
 msgstr "قياس الأداء"
 
 msgid "Result"
-msgstr ""
+msgstr "النتيجة"
 
 msgid "Linux Kernel"
-msgstr ""
+msgstr "نواة لينكس"
 
 msgid "Linux OS"
-msgstr ""
+msgstr "نظام لينكس"
 
 msgid "Physical Memory"
-msgstr ""
+msgstr "الذاكرة الفعلية"
 
 msgid "Handles"
-msgstr ""
+msgstr "المعالجات"
 
 msgid "mid"
-msgstr ""
+msgstr "متوسط"
 
 msgid "cfg_val"
-msgstr ""
+msgstr "cfg_val"
 
 msgid "CPU Blowfish (Single-thread)"
-msgstr ""
+msgstr "Blowfish للمعالج (خيط واحد)"
 
 msgid "CPU Blowfish (Multi-thread)"
-msgstr ""
+msgstr "Blowfish للمعالج (خيوط متعددة)"
 
 msgid "CPU Blowfish (Multi-core)"
-msgstr ""
+msgstr "Blowfish للمعالج (أنوية متعددة)"
 
 msgid "CPU Zlib"
-msgstr ""
+msgstr "Zlib للمعالج"
 
 msgid "CPU CryptoHash"
-msgstr ""
+msgstr "حساب التجزئة التشفيرية بالمعالج"
 
 msgid "CPU Fibonacci"
-msgstr ""
+msgstr "حساب متتالية فيبوناتشي بالمعالج"
 
 msgid "CPU N-Queens"
-msgstr ""
+msgstr "ملوك المعالج N"
 
 msgid "FPU FFT"
-msgstr ""
+msgstr "FPU FFT"
 
 msgid "FPU Raytracing (Single-thread)"
-msgstr ""
+msgstr "تتبّع الأشعة في وحدة معالجة الفاصلة العائمة (خيط واحد)"
 
 msgid "Internal Network Speed"
-msgstr ""
+msgstr "سرعة الشبكة الداخلية"
 
 msgid "SysBench CPU (Single-thread)"
-msgstr ""
+msgstr "SysBench المعالج (خيط واحد)"
 
 msgid "SysBench CPU (Multi-thread)"
-msgstr ""
+msgstr "SysBench المعالج (خيوط متعددة)"
 
 msgid "SysBench CPU (Four threads)"
-msgstr ""
+msgstr "SysBench المعالج (أربعة خيوط)"
 
 msgid "SysBench Memory (Single-thread)"
-msgstr ""
+msgstr "SysBench الذاكرة (خيط واحد)"
 
 msgid "SysBench Memory (Two threads)"
-msgstr ""
+msgstr "SysBench الذاكرة (خيطان)"
 
 msgid "SysBench Memory (Quad threads)"
-msgstr ""
+msgstr "SysBench الذاكرة (أربعة خيوط)"
 
 msgid "SysBench Memory (Multi-thread)"
-msgstr ""
+msgstr "SysBench الذاكرة (خيوط متعددة)"
 
 msgid "GPU Drawing"
-msgstr ""
+msgstr "الرسم في وحدة معالجة الرسوميات"
 
 msgid "GPU OpenGL Drawing"
-msgstr ""
+msgstr "الرسم بـ OpenGL في وحدة معالجة الرسوميات"
 
 msgid "GPU OpenGL Drawing2"
-msgstr ""
+msgstr "الرسم بـ OpenGL في وحدة معالجة الرسوميات 2"
 
 msgid "GPU Vulkan Drawing"
-msgstr ""
+msgstr "الرسم بـ Vulkan في وحدة معالجة الرسوميات"
 
 msgid "Storage R/W Speed"
-msgstr ""
+msgstr "سرعة القراءة/الكتابة في التخزين"
 
 msgid "Cache/Memory"
-msgstr ""
+msgstr "الخبيئة/الذاكرة"
 
 msgid "Results in events/second. Higher is better."
-msgstr ""
+msgstr "النتائج بالأحداث/الثانية. كلما زادت كانت أفضل."
 
 msgid "Results in MiB/second. Higher is better."
-msgstr ""
+msgstr "النتائج بالميجابايت/الثانية. كلما زادت كانت أفضل."
 
 msgid "Results in Gbits/s. Higher is better."
-msgstr ""
+msgstr "النتائج بالجيجابت/ثانية. كلما زادت كانت أفضل."
 
 msgid "Results in HIMarks. Higher is better."
-msgstr ""
+msgstr "نتائج بوحدات HIMarks. كلما زادت كانت أفضل."
 
 msgid ""
 "Results in HIMarks. Higher is better.\n"
 "Many Desktop Environments only uses software."
 msgstr ""
+"نتائج بوحدات HIMarks. كلما زادت كانت أفضل.\n"
+"كثير من بيئات سطح المكتب تستخدم البرمجيات فقط."
 
 msgid "Results in MB/s. Higher is better."
-msgstr ""
+msgstr "نتائج بوحدات ميغابايت/ثانية. كلما زادت كانت أفضل."
 
 msgid "Results in FPS. Higher is better."
-msgstr ""
+msgstr "نتائج بوحدات إطارات في الثانية. كلما زادت كانت أفضل."
 
 msgid "GPU Benchmarking..."
-msgstr ""
+msgstr "جارٍ قياس أداء وحدة معالجة الرسوميات..."
 
 # Matched against installed GNOME translation catalogs.
 msgid "Summary"
@@ -750,177 +773,177 @@ msgid "Security"
 msgstr "الأمن"
 
 msgid "Kernel Modules"
-msgstr ""
+msgstr "وحدات النواة"
 
 msgid "Boots"
-msgstr ""
+msgstr "إقلاع"
 
 msgid "Languages"
-msgstr ""
+msgstr "اللغات"
 
 msgid "Memory Usage"
-msgstr ""
+msgstr "استخدام الذاكرة"
 
 msgid "Filesystems"
-msgstr ""
+msgstr "أنظمة الملفات"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Display"
 msgstr "العرض"
 
 msgid "Environment Variables"
-msgstr ""
+msgstr "متغيرات البيئة"
 
 msgid "Development"
-msgstr ""
+msgstr "التطوير"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Users"
 msgstr "المستخدمين"
 
 msgid "Groups"
-msgstr ""
+msgstr "المجموعات"
 
 #, c-format
 msgid "%dMB (%dMB used, %dMB compressed)"
-msgstr ""
+msgstr "%d ميغابايت (%d ميغابايت مستخدمة، %d ميغابايت مضغوطة)"
 
 #, c-format
 msgid "%dMB (%dMB used)"
-msgstr ""
+msgstr "%d ميغابايت (%d ميغابايت مستخدمة)"
 
 msgid "Uptime"
-msgstr ""
+msgstr "مدة التشغيل"
 
 msgid "Date/Time"
-msgstr ""
+msgstr "التاريخ/الوقت"
 
 msgid "Load Average"
-msgstr ""
+msgstr "متوسط الحمل"
 
 msgid "Scripting Languages"
-msgstr ""
+msgstr "لغات البرمجة النصية"
 
 msgid "Gambas3 (gbr3)"
-msgstr ""
+msgstr "Gambas3 (gbr3)"
 
 msgid "Python (default)"
-msgstr ""
+msgstr "بايثون (افتراضي)"
 
 msgid "Python2"
-msgstr ""
+msgstr "Python2"
 
 msgid "Python3"
-msgstr ""
+msgstr "Python3"
 
 msgid "Perl"
-msgstr ""
+msgstr "Perl"
 
 msgid "Rakudo (Perl6)"
-msgstr ""
+msgstr "Rakudo (Perl6)"
 
 msgid "PHP"
-msgstr ""
+msgstr "PHP"
 
 msgid "Ruby"
-msgstr ""
+msgstr "Ruby"
 
 msgid "Bash"
-msgstr ""
+msgstr "Bash"
 
 msgid "JavaScript (Node.js)"
-msgstr ""
+msgstr "JavaScript (Node.js)"
 
 msgid "awk"
-msgstr ""
+msgstr "awk"
 
 msgid "Compilers"
-msgstr ""
+msgstr "المُترجمات"
 
 msgid "C (GCC)"
-msgstr ""
+msgstr "C (GCC)"
 
 msgid "C (Clang)"
-msgstr ""
+msgstr "C (Clang)"
 
 msgid "D (dmd)"
-msgstr ""
+msgstr "D (dmd)"
 
 msgid "Gambas3 (gbc3)"
-msgstr ""
+msgstr "Gambas3 (gbc3)"
 
 msgid "Java"
-msgstr ""
+msgstr "Java"
 
 msgid ".NET"
-msgstr ""
+msgstr ".NET"
 
 msgid "Vala"
-msgstr ""
+msgstr "Vala"
 
 msgid "Haskell (GHC)"
-msgstr ""
+msgstr "Haskell (GHC)"
 
 msgid "FreePascal"
-msgstr ""
+msgstr "FreePascal"
 
 msgid "Go"
-msgstr ""
+msgstr "Go"
 
 msgid "Rust"
-msgstr ""
+msgstr "Rust"
 
 msgid "Tools"
-msgstr ""
+msgstr "الأدوات"
 
 msgid "make"
-msgstr ""
+msgstr "make"
 
 msgid "ninja"
-msgstr ""
+msgstr "ninja"
 
 msgid "GDB"
-msgstr ""
+msgstr "GDB"
 
 msgid "LLDB"
-msgstr ""
+msgstr "LLDB"
 
 msgid "strace"
-msgstr ""
+msgstr "strace"
 
 msgid "valgrind"
-msgstr ""
+msgstr "valgrind"
 
 msgid "QMake"
-msgstr ""
+msgstr "QMake"
 
 msgid "CMake"
-msgstr ""
+msgstr "CMake"
 
 msgid "Gambas3 IDE"
-msgstr ""
+msgstr "Gambas3 IDE"
 
 msgid "Radare2"
-msgstr ""
+msgstr "Radare2"
 
 msgid "ltrace"
-msgstr ""
+msgstr "ltrace"
 
 msgid "Powershell"
-msgstr ""
+msgstr "PowerShell"
 
 msgid "Not found"
-msgstr ""
+msgstr "لم يتم العثور عليه"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Program"
 msgstr "برنامج"
 
 msgid "Version"
-msgstr ""
+msgstr "الإصدار"
 
 msgid "Field"
-msgstr ""
+msgstr "الحقل"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Description"
@@ -931,112 +954,112 @@ msgid "Value"
 msgstr "القيمة"
 
 msgid "Virtual (Xen)"
-msgstr ""
+msgstr "افتراضي (Xen)"
 
 msgid "Virtual (VirtualBox)"
-msgstr ""
+msgstr "بيئة افتراضية (VirtualBox)"
 
 msgid "Virtual (VMware)"
-msgstr ""
+msgstr "بيئة افتراضية (VMware)"
 
 msgid "Virtual (QEMU)"
-msgstr ""
+msgstr "افتراضي (QEMU)"
 
 msgid "Virtual (WSL2)"
-msgstr ""
+msgstr "افتراضي (WSL2)"
 
 msgid "Single-board computer"
-msgstr ""
+msgstr "حاسوب لوح أحادي"
 
 msgid "Unknown physical machine type"
-msgstr ""
+msgstr "نوع الجهاز المادي غير معروف"
 
 msgid "Computer"
-msgstr ""
+msgstr "الحاسوب"
 
 msgid "User Name"
-msgstr ""
+msgstr "اسم المستخدم"
 
 msgid "Resolution"
-msgstr ""
+msgstr "الدقة"
 
 #, c-format
 msgid "%dx%d pixels"
-msgstr ""
+msgstr "%dx%d بكسل"
 
 msgid "Display Adapter"
-msgstr ""
+msgstr "مُكيّف العرض"
 
 msgid "Session Display Server"
-msgstr ""
+msgstr "خادم عرض الجلسة"
 
 msgid "Audio Devices"
-msgstr ""
+msgstr "أجهزة الصوت"
 
 msgid "Input Devices"
-msgstr ""
+msgstr "أجهزة الإدخال"
 
 msgid "Kernel"
-msgstr ""
+msgstr "النواة"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Command Line"
 msgstr "سطر الأوامر"
 
 msgid "C Library"
-msgstr ""
+msgstr "مكتبة C"
 
 msgid "Distribution"
-msgstr ""
+msgstr "توزيعة"
 
 msgid "Current Session"
-msgstr ""
+msgstr "الجلسة الحالية"
 
 msgid "Computer Name"
-msgstr ""
+msgstr "اسم الحاسوب"
 
 msgid "Language"
 msgstr "اللغة"
 
 msgid "Home Directory"
-msgstr ""
+msgstr "مجلد المستخدم"
 
 msgid "Desktop Environment"
-msgstr ""
+msgstr "بيئة سطح المكتب"
 
 msgid "Misc"
-msgstr ""
+msgstr "متفرقات"
 
 msgid "Memory Compression (ZRam)"
-msgstr ""
+msgstr "ضغط الذاكرة (ZRam)"
 
 msgid "Compression"
-msgstr ""
+msgstr "الضغط"
 
 # Matched against installed GNOME translation catalogs.
 msgid "N/A"
 msgstr "غير متوفر"
 
 msgid "Compression Ratio"
-msgstr ""
+msgstr "نسبة الضغط"
 
 msgid "Disk Size"
-msgstr ""
+msgstr "حجم القرص"
 
 msgid "Data Size"
-msgstr ""
+msgstr "حجم البيانات"
 
 msgid "Compressed Size"
-msgstr ""
+msgstr "الحجم المضغوط"
 
 msgid "Total Size"
-msgstr ""
+msgstr "الحجم الإجمالي"
 
 msgid "Memory Compression (ZSwap)"
-msgstr ""
+msgstr "ضغط الذاكرة (ZSwap)"
 
 msgid "Shrinker Enabled"
-msgstr ""
+msgstr "تمكين المُصغِّر"
 
 msgid "Yes"
 msgstr "نعم"
@@ -1045,92 +1068,92 @@ msgid "No"
 msgstr "لا"
 
 msgid "Maximum Pool Percent"
-msgstr ""
+msgstr "النسبة المئوية القصوى للبركة"
 
 msgid "Accept Threshold Percent"
-msgstr ""
+msgstr "نسبة عتبة القبول"
 
 msgid "Memory Compression (ZSwap/ZRam)"
-msgstr ""
+msgstr "ضغط الذاكرة (ZSwap/ZRam)"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Disabled"
 msgstr "معطّل"
 
 msgid "Logo"
-msgstr ""
+msgstr "الشعار"
 
 msgid "belongs to distro and may be reg. trademark"
-msgstr ""
+msgstr "تتبع لتوزيع معين وقد يكون علامة تجارية مسجلة"
 
 msgid "Root Only System"
-msgstr ""
+msgstr "نظام جذر فقط"
 
 msgid "Single User System"
-msgstr ""
+msgstr "نظام مستخدم واحد"
 
 msgid "Multi User System"
-msgstr ""
+msgstr "نظام متعدد المستخدمين"
 
 msgid "HardInfo2"
-msgstr ""
+msgstr "HardInfo2"
 
 msgid "HardInfo2 running as"
-msgstr ""
+msgstr "HardInfo2 يعمل كـ"
 
 msgid "Superuser"
-msgstr ""
+msgstr "المستخدم الخارق"
 
 msgid "User"
-msgstr ""
+msgstr "مستخدم"
 
 msgid "User System Type"
-msgstr ""
+msgstr "نوع نظام المستخدم"
 
 msgid "Hardinfo2 Service not enabled/started"
-msgstr ""
+msgstr "خدمة Hardinfo2 غير مفعّلة/غير مُشغّلة"
 
 msgid "Linux Boot"
-msgstr ""
+msgstr "إقلاع لينكس"
 
 msgid "Secure Boot State"
-msgstr ""
+msgstr "حالة الإقلاع الآمن"
 
 msgid "Boot Certificates"
-msgstr ""
+msgstr "شهادات الإقلاع"
 
 msgid "Health"
-msgstr ""
+msgstr "الصحة"
 
 msgid "Available entropy in /dev/random"
-msgstr ""
+msgstr "الإنتروبيا المتاحة في /dev/random"
 
 msgid "Hardening Features"
-msgstr ""
+msgstr "ميزات التقوية"
 
 msgid "ASLR"
-msgstr ""
+msgstr "ASLR"
 
 msgid "dmesg"
-msgstr ""
+msgstr "dmesg"
 
 msgid "Linux Security Modules"
-msgstr ""
+msgstr "وحدات أمن لينكس"
 
 msgid "Modules available"
-msgstr ""
+msgstr "وحدات متاحة"
 
 msgid "SELinux status"
-msgstr ""
+msgstr "حالة SELinux"
 
 msgid "Landlock ABI version"
-msgstr ""
+msgstr "إصدار واجهة برمجة التطبيقات (ABI) لـ Landlock"
 
 msgid "CPU Vulnerabilities"
-msgstr ""
+msgstr "ثغرات المعالج"
 
 msgid "Loaded Modules"
-msgstr ""
+msgstr "الوحدات المحمّلة"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Name"
@@ -1141,19 +1164,19 @@ msgid "Date & Time"
 msgstr "التاريخ والوقت"
 
 msgid "Kernel Version"
-msgstr ""
+msgstr "إصدار النواة"
 
 msgid "Available Languages"
-msgstr ""
+msgstr "اللغات المتاحة"
 
 msgid "Language Code"
-msgstr ""
+msgstr "رمز اللغة"
 
 msgid "Mounted File Systems"
-msgstr ""
+msgstr "أنظمة الملفات المرفوعة"
 
 msgid "Mount Point"
-msgstr ""
+msgstr "نقطة الرفع"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Usage"
@@ -1164,129 +1187,129 @@ msgid "Device"
 msgstr "الجهاز"
 
 msgid "Session"
-msgstr ""
+msgstr "الجلسة"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Type"
 msgstr "النوع"
 
 msgid "Wayland"
-msgstr ""
+msgstr "Wayland"
 
 msgid "Current Display Name"
-msgstr ""
+msgstr "اسم العرض الحالي"
 
 msgid "X Server"
-msgstr ""
+msgstr "خادم X"
 
 msgid "Vendor"
-msgstr ""
+msgstr "البائع"
 
 msgid "Release Number"
-msgstr ""
+msgstr "رقم الإصدار"
 
 msgid "Screens"
-msgstr ""
+msgstr "الشاشات"
 
 msgid "Disconnected"
-msgstr ""
+msgstr "غير متصل"
 
 msgid "Connected"
-msgstr ""
+msgstr "متصل"
 
 msgid "Unused"
-msgstr ""
+msgstr "غير مستخدم"
 
 #, c-format
 msgid "%dx%d pixels, offset (%d, %d)"
-msgstr ""
+msgstr "%d×%d بكسل، إزاحة (%d، %d)"
 
 msgid "Outputs (XRandR)"
-msgstr ""
+msgstr "المخارج (XRandR)"
 
 msgid "OpenGL (GLX)"
-msgstr ""
+msgstr "OpenGL (GLX)"
 
 msgid "Renderer"
-msgstr ""
+msgstr "المُصيِّر"
 
 msgid "Direct Rendering"
-msgstr ""
+msgstr "التصيير المباشر"
 
 msgid "Version (Compatibility)"
-msgstr ""
+msgstr "الإصدار (التوافق)"
 
 msgid "Shading Language Version (Compatibility)"
-msgstr ""
+msgstr "إصدار لغة التظليل (التوافق)"
 
 msgid "Version (Core)"
-msgstr ""
+msgstr "الإصدار (النواة)"
 
 msgid "Shading Language Version (Core)"
-msgstr ""
+msgstr "إصدار لغة التظليل (النواة)"
 
 msgid "Version (ES)"
-msgstr ""
+msgstr "الإصدار (ES)"
 
 msgid "Shading Language Version (ES)"
-msgstr ""
+msgstr "إصدار لغة التظليل (ES)"
 
 msgid "GLX Version"
-msgstr ""
+msgstr "إصدار GLX"
 
 msgid "Vulkan"
-msgstr ""
+msgstr "Vulkan"
 
 msgid "Instance Version"
-msgstr ""
+msgstr "إصدار النسخة"
 
 msgid "Api Version"
-msgstr ""
+msgstr "إصدار واجهة برمجة التطبيقات"
 
 msgid "Driver Version"
-msgstr ""
+msgstr "إصدار المُشغّل"
 
 msgid "Device Type"
-msgstr ""
+msgstr "نوع الجهاز"
 
 msgid "Device Name"
-msgstr ""
+msgstr "اسم الجهاز"
 
 msgid "Driver Name"
-msgstr ""
+msgstr "اسم المُشغّل"
 
 msgid "Driver Info"
-msgstr ""
+msgstr "معلومات المُشغّل"
 
 msgid "Conformance Version"
-msgstr ""
+msgstr "إصدار المطابقة"
 
 msgid "Login"
-msgstr ""
+msgstr "تسجيل الدخول"
 
 msgid "User ID"
-msgstr ""
+msgstr "معرّف المستخدم"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Group"
 msgstr "المجموعة"
 
 msgid "Group ID"
-msgstr ""
+msgstr "معرّف المجموعة"
 
 #, c-format
 msgid "%0.1f %s available to Linux"
-msgstr ""
+msgstr "%0.1f %s متاحة لنظام لينكس"
 
 # Matched against installed GNOME translation catalogs.
 msgid "GiB"
 msgstr "ج.بايت"
 
 msgid "KiB"
-msgstr ""
+msgstr "KiB"
 
 msgid "Motherboard"
-msgstr ""
+msgstr "اللوحة الأم"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Graphics"
@@ -1301,39 +1324,41 @@ msgid "Audio"
 msgstr "اسطوانة صوتية"
 
 msgid "Gathers high-level computer information"
-msgstr ""
+msgstr "يجمع معلومات عالية المستوى عن الحاسوب"
 
 msgid "<i><b>lsmod</b></i> is required."
-msgstr ""
+msgstr "يلزم توفّر <i><b>lsmod</b></i>."
 
 msgid ""
 "X.org's <i><b>xrandr</b></i> utility provides additional details when "
 "available."
 msgstr ""
+"توفر أداة <i><b>xrandr</b></i> الخاصة بـ X.org تفاصيل إضافية عند توفرها."
 
 msgid ""
 "Mesa's <i><b>glxinfo</b></i> utility is required for OpenGL information."
-msgstr ""
+msgstr "أداة <i><b>glxinfo</b></i> الخاصة بـ Mesa مطلوبة لمعلومات OpenGL."
 
 msgid ""
 "Vulkan's <i><b>vulkaninfo</b></i> utility is required for Vulkan "
 "information."
 msgstr ""
+"أداة Vulkan<i>vulkaninfo<b></b> الخاصة بـ </i> مطلوبة لمعلومات Vulkan."
 
 msgid "Audio Adapter"
-msgstr ""
+msgstr "مكيّف الصوت"
 
 msgid "Variable"
-msgstr ""
+msgstr "متغير"
 
 msgid "Filesystem"
-msgstr ""
+msgstr "نظام الملفات"
 
 msgid "Mounted As"
-msgstr ""
+msgstr "مُركَّب كـ"
 
 msgid "Read-Write"
-msgstr ""
+msgstr "قراءة-كتابة"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Read-Only"
@@ -1348,402 +1373,411 @@ msgid "Used"
 msgstr "آخر استخدام"
 
 msgid "Available"
-msgstr ""
+msgstr "متاح"
 
 # Matched against installed GNOME translation catalogs.
 msgid "None"
 msgstr "لا شيء"
 
 msgid "Group Information"
-msgstr ""
+msgstr "معلومات المجموعة"
 
 msgid "Group Name"
-msgstr ""
+msgstr "اسم المجموعة"
 
 msgid "Members"
-msgstr ""
+msgstr "الأعضاء"
 
 msgid "Locale Information"
-msgstr ""
+msgstr "معلومات اللغة والموقع"
 
 msgid "Source"
-msgstr ""
+msgstr "المصدر"
 
 msgid "Address"
-msgstr ""
+msgstr "العنوان"
 
 msgid "E-mail"
-msgstr ""
+msgstr "البريد الإلكتروني"
 
 msgid "Territory"
-msgstr ""
+msgstr "المنطقة"
 
 msgid "Date"
-msgstr ""
+msgstr "التاريخ"
 
 msgid "Codeset"
-msgstr ""
+msgstr "مجموعة الرموز"
 
 msgid "Couldn't obtain load average"
-msgstr ""
+msgstr "تعذّر الحصول على متوسط الحمل"
 
 msgid "Total physical memory usable by the system"
-msgstr ""
+msgstr "إجمالي الذاكرة الفعلية المتاحة للنظام"
 
 msgid "Free memory which is not used for anything"
-msgstr ""
+msgstr "الذاكرة الحرة التي لا تُستخدم لأي غرض"
 
 msgid "Virtual memory, total swap space available"
-msgstr ""
+msgstr "الذاكرة الافتراضية، إجمالي مساحة التبديل المتاحة"
 
 msgid "Virtual memory, remaining swap space available"
-msgstr ""
+msgstr "الذاكرة الافتراضية، مساحة التبديل المتبقية المتاحة"
 
 msgid "Memory present within main memory and in the swapfile"
-msgstr ""
+msgstr "الذاكرة الموجودة في الذاكرة الرئيسية وفي ملف التبديل"
 
 msgid "HighTotal value can vary based on the type of kernel used"
-msgstr ""
+msgstr "قد يختلف قيمة HighTotal اعتمادًا على نوع النواة المستخدمة"
 
 msgid "Amount of memory that is not directly mapped into kernel space"
-msgstr ""
+msgstr "كمية الذاكرة غير المرسومة مباشرةً في مساحة النواة"
 
 msgid "LowTotal value can vary based on the type of kernel used"
-msgstr ""
+msgstr "قد يختلف قيمة LowTotal اعتمادًا على نوع النواة المستخدمة"
 
 msgid "Total and free memory directly mapped into kernel space"
-msgstr ""
+msgstr "إجمالي الذاكرة الحرة المرسومة مباشرةً في مساحة النواة"
 
 msgid "Available memory for allocation to any process, without swapping"
-msgstr ""
+msgstr "الذاكرة المتاحة للتخصيص لأي عملية، دون تبديل"
 
 msgid "Memory in buffer cache, temporary storage for raw disk blocks"
 msgstr ""
+"الذاكرة في خبيئة المخزن المؤقت (buffer cache)، تخزين مؤقت لكتل القرص الخام"
 
 msgid "Memory in the page cache (diskcache, shared memory, tmpfs and shmem)"
 msgstr ""
+"الذاكرة في خبيئة الصفحات (page cache) (خبيئة القرص، الذاكرة المشتركة، tmpfs "
+"و shmem)"
 
 msgid "Memory used more recently and not swapped out or reclaimed"
-msgstr ""
+msgstr "ذاكرة مستخدمة حديثًا ولم يتم تبديلها أو استعادتها"
 
 msgid "Memory not been used recently and can be swapped out or reclaimed"
-msgstr ""
+msgstr "ذاكرة لم تُستخدم مؤخرًا ويمكن تبديلها أو استعادتها"
 
 msgid "Anonymous memory used more recently and not swapped out"
-msgstr ""
+msgstr "ذاكرة مجهولة مستخدمة حديثًا ولم يتم تبديلها"
 
 msgid "Anonymous memory not been used and can be swapped out"
-msgstr ""
+msgstr "ذاكرة مجهولة لم تُستخدم ويمكن تبديلها"
 
 msgid "Pagecache memory been used more recently and not reclaimed"
-msgstr ""
+msgstr "ذاكرة ذاكرة التخزين المؤقت للصفحات مستخدمة حديثًا ولم يتم استعادتها"
 
 msgid "Pagecache memory reclaimable without huge performance impact"
 msgstr ""
+"ذاكرة ذاكرة التخزين المؤقت للصفحات قابلة للاستعادة دون تأثير كبير على الأداء"
 
 msgid "Unevictable pages can't be swapped out for a variety of reasons"
 msgstr ""
+"لا يمكن تبديل الصفحات غير القابلة للإزالة بسبب مجموعة متنوعة من الأسباب"
 
 msgid "Pages locked to memory using the mlock() system call"
-msgstr ""
+msgstr "صفحات مقفلة في الذاكرة باستخدام مكالمة النظام mlock()"
 
 msgid "Memory consumed by the zswap backend (compressed size)"
-msgstr ""
+msgstr "ذاكرة مستهلكة بواسطة الخلفية zswap (الحجم المضغوط)"
 
 msgid "Amount of anonymous memory stored in zswap (original size)"
-msgstr ""
+msgstr "كمية الذاكرة المجهولة المخزنة في zswap (الحجم الأصلي)"
 
 msgid "Memory waiting to be written back to disk"
-msgstr ""
+msgstr "ذاكرة بانتظار الكتابة مرة أخرى إلى القرص"
 
 msgid "Memory which is actively being written back to disk"
-msgstr ""
+msgstr "ذاكرة يتم كتابتها بنشاط مرة أخرى إلى القرص"
 
 msgid "Non-file backed pages mapped into userspace page tables"
-msgstr ""
+msgstr "صفحات غير مدعومة بملفات مرسلة إلى جداول صفحات مساحة المستخدم"
 
 msgid "Files which have been mmapped, such as libraries"
-msgstr ""
+msgstr "ملفات تم تنفيذ mmapped عليها، مثل المكتبات"
 
 msgid "Total memory used by shared memory (shmem) and tmpfs"
-msgstr ""
+msgstr "إجمالي الذاكرة المستخدمة بواسطة الذاكرة المشتركة (shmem) و tmpfs"
 
 msgid "Kernel allocations reclaimable under memory pressure"
-msgstr ""
+msgstr "تخصيصات النواة القابلة للاستعادة تحت ضغط الذاكرة"
 
 msgid "In-kernel data structures cache"
-msgstr ""
+msgstr "ذاكرة تخزين مؤقت لبنى البيانات داخل النواة"
 
 msgid "Part of Slab, that might be reclaimed, such as caches"
-msgstr ""
+msgstr "جزء من Slab، قد يتم استعادته، مثل ذاكرات التخزين المؤقت"
 
 msgid "Part of Slab, that cannot be reclaimed on memory pressure"
-msgstr ""
+msgstr "جزء من Slab، لا يمكن استعادته تحت ضغط الذاكرة"
 
 msgid "Memory consumed by the kernel stacks of all tasks"
-msgstr ""
+msgstr "الذاكرة المستهلكة بواسطة مكدسات النواة لجميع المهام"
 
 msgid "Memory consumed by userspace page tables"
-msgstr ""
+msgstr "الذاكرة المستهلكة بواسطة جداول الصفحات في مساحة المستخدم"
 
 msgid "Memory consumed by secondary page tables"
-msgstr ""
+msgstr "الذاكرة المستهلكة بواسطة جداول الصفحات الثانوية"
 
 msgid "Previous counted pages which had been written to the server"
-msgstr ""
+msgstr "الصفحات التي تم عدّها سابقًا والتي تم كتابتها إلى الخادم"
 
 msgid "Memory used for block device bounce buffers"
-msgstr ""
+msgstr "الذاكرة المستخدمة لوسائد الارتداد لأجهزة البلوك"
 
 msgid "Memory used by FUSE for temporary writeback buffers"
-msgstr ""
+msgstr "الذاكرة المستخدمة بواسطة FUSE لوسائد الكتابة المؤقتة"
 
 msgid "Total memory currently available to be allocated on the system"
-msgstr ""
+msgstr "إجمالي الذاكرة المتاحة حاليًا للتخصيص في النظام"
 
 msgid "The amount of memory presently allocated on the system"
-msgstr ""
+msgstr "كمية الذاكرة المخصصة حاليًا في النظام"
 
 msgid "Total size of vmalloc virtual address space"
-msgstr ""
+msgstr "الحجم الإجمالي لمساحة عناوين vmalloc الافتراضية"
 
 msgid "Amount of vmalloc area which is used"
-msgstr ""
+msgstr "كمية منطقة vmalloc المستخدمة"
 
 msgid "Largest contiguous block of vmalloc area which is free"
-msgstr ""
+msgstr "أكبر كتلة متصلة من منطقة vmalloc المتاحة"
 
 msgid "Memory allocated to the percpu allocator"
-msgstr ""
+msgstr "الذاكرة المخصصة لموزّع percpu"
 
 msgid "Amount of memory the kernel identifies as corrupted"
-msgstr ""
+msgstr "كمية الذاكرة التي تحدد النواة أنها تالفة"
 
 msgid "Non-file backed huge pages mapped into userspace page tables"
 msgstr ""
+"الصفحات الضخمة غير المدعومة بملفات والمُرمّزة في جداول الصفحات في مساحة "
+"المستخدم"
 
 msgid "Memory used by shmem and tmpfs allocated with huge pages"
-msgstr ""
+msgstr "الذاكرة المستخدمة بواسطة shmem و tmpfs المخصصة بالصفحات الضخمة"
 
 msgid "Shared memory mapped into userspace with huge pages"
-msgstr ""
+msgstr "الذاكرة المشتركة المُرمّزة في مساحة المستخدم بالصفحات الضخمة"
 
 msgid "Memory used for fs data (page cache) allocated with huge pages"
 msgstr ""
+"الذاكرة المستخدمة لبيانات نظام الملفات (خبيئة الصفحات) والمخصصة بالصفحات "
+"الضخمة"
 
 msgid "Page cache mapped into userspace with huge pages"
-msgstr ""
+msgstr "خبيئة الصفحات المُرمّزة في مساحة المستخدم بالصفحات الضخمة"
 
 msgid "Memory reserved for the Contiguous Memory Allocator (CMA)"
-msgstr ""
+msgstr "الذاكرة المحجوزة لموزّع الذاكرة المتصلة (CMA)"
 
 msgid "Free remaining memory in the CMA reserves"
-msgstr ""
+msgstr "الذاكرة المتبقية الحرة في احتياطيات CMA"
 
 msgid "Amount of unaccepted memory usable by the kernel"
-msgstr ""
+msgstr "كمية الذاكرة غير المقبولة التي يمكن للنواة استخدامها"
 
 msgid "Size of the pool of huge pages"
-msgstr ""
+msgstr "حجم مجموعة الصفحات الضخمة"
 
 msgid "Number of huge pages available"
-msgstr ""
+msgstr "عدد الصفحات الضخمة المتاحة"
 
 msgid "Number of huge pages reserved"
-msgstr ""
+msgstr "عدد الصفحات الضخمة المحجوزة"
 
 msgid "Number of huge pages surplus"
-msgstr ""
+msgstr "عدد الصفحات الضخمة الفائضة"
 
 msgid "Huge page size, used in conjunction with hugepages parameter"
-msgstr ""
+msgstr "حجم الصفحة الضخمة، يُستخدم بالتزامن مع معامل hugepages"
 
 msgid "Total amount of memory consumed by huge pages of all sizes"
-msgstr ""
+msgstr "إجمالي كمية الذاكرة المستهلكة بواسطة الصفحات الضخمة بجميع الأحجام"
 
 msgid "Breakdown of page table sizes of 4k size"
-msgstr ""
+msgstr "تفصيل أحجام جداول الصفحات بحجم 4k"
 
 msgid "Breakdown of page table sizes of 2M size"
-msgstr ""
+msgstr "تفصيل أحجام جداول الصفحات بحجم 2M"
 
 msgid "Breakdown of page table sizes of 1G size"
-msgstr ""
+msgstr "تفصيل أحجام جداول الصفحات بحجم 1G"
 
 msgid "Update kernel module icon table"
-msgstr ""
+msgstr "تحديث جدول أيقونات وحدات النواة"
 
 msgid "[Parameters]\n"
-msgstr ""
+msgstr "[المعاملات]\n"
 
 msgid "(Not available)"
-msgstr ""
+msgstr "(غير متوفر)"
 
 msgid "Module Information"
-msgstr ""
+msgstr "معلومات الوحدة"
 
 msgid "Path"
-msgstr ""
+msgstr "المسار"
 
 msgid "Used Memory"
-msgstr ""
+msgstr "الذاكرة المستخدمة"
 
 msgid "Version Magic"
-msgstr ""
+msgstr "سحر الإصدار"
 
 msgid "In Linus' Tree"
-msgstr ""
+msgstr "في شجرة لينوس"
 
 msgid "Retpoline Enabled"
-msgstr ""
+msgstr "Retpoline مفعّل"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Copyright"
 msgstr "حقوق النشر"
 
 msgid "Author"
-msgstr ""
+msgstr "المؤلف"
 
 # Matched against installed GNOME translation catalogs.
 msgid "License"
 msgstr "الترخيص"
 
 msgid "Dependencies"
-msgstr ""
+msgstr "التبعيات"
 
 msgid "GNU C Library"
-msgstr ""
+msgstr "مكتبة GNU للغة C"
 
 msgid "musl C Library"
-msgstr ""
+msgstr "مكتبة musl للغة C"
 
 msgid "uClibc or uClibc-ng"
-msgstr ""
+msgstr "uClibc أو uClibc-ng"
 
 msgid "diet libc"
-msgstr ""
+msgstr "diet libc"
 
 msgid "GNOME Shell "
-msgstr ""
+msgstr "صدفة GNOME "
 
 msgid "Version: "
-msgstr ""
+msgstr "الإصدار: "
 
 msgid "MATE Desktop Environment "
-msgstr ""
+msgstr "بيئة سطح مكتب MATE "
 
 #, c-format
 msgid "Unknown (Window Manager: %s)"
-msgstr ""
+msgstr "غير معروف (مدير النوافذ: %s)"
 
 #, c-format
 msgid "%s on %s"
-msgstr ""
+msgstr "%s على %s"
 
 msgid "Terminal"
-msgstr ""
+msgstr "طرفية"
 
 msgid "User access allowed"
-msgstr ""
+msgstr "السماح بالوصول للمستخدم"
 
 msgid "User access forbidden"
-msgstr ""
+msgstr "منع الوصول للمستخدم"
 
 msgid "Access allowed (running as superuser)"
-msgstr ""
+msgstr "السماح بالوصول (يعمل كمستخدم جذر)"
 
 msgid "Access forbidden? (running as superuser)"
-msgstr ""
+msgstr "منع الوصول؟ (يعمل كمستخدم جذر)"
 
 msgid "Partially enabled (mmap base+stack+VDSO base)"
-msgstr ""
+msgstr "مُفعّل جزئيًا (قاعدة mmap + المكدس + قاعدة VDSO)"
 
 msgid "Fully enabled (mmap base+stack+VDSO base+heap)"
-msgstr ""
+msgstr "مُفعّل بالكامل (قاعدة mmap + المكدس + قاعدة VDSO + الكومة)"
 
 msgid "(None or not available)"
-msgstr ""
+msgstr "(لا شيء أو غير متاح)"
 
 #, c-format
 msgid "%d bits (low)"
-msgstr ""
+msgstr "%d بت (منخفض)"
 
 #, c-format
 msgid "%d bits (medium)"
-msgstr ""
+msgstr "%d بت (متوسط)"
 
 #, c-format
 msgid "%d bits (healthy)"
-msgstr ""
+msgstr "%d بت (سليم)"
 
 msgid "Not installed"
-msgstr ""
+msgstr "غير مثبّت"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Enabled"
 msgstr "مفعّل"
 
 msgid "Not built with Landlock support"
-msgstr ""
+msgstr "لم يتم البناء بدعم Landlock"
 
 #, c-format
 msgid "Version %d"
-msgstr ""
+msgstr "الإصدار %d"
 
 msgid "User Information"
-msgstr ""
+msgstr "معلومات المستخدم"
 
 msgid "Default Shell"
-msgstr ""
+msgstr "الطرفية الافتراضية"
 
 msgid "Graphics Processors"
-msgstr ""
+msgstr "معالجات الرسوميات"
 
 msgid "Monitors"
-msgstr ""
+msgstr "الشاشات"
 
 msgid "PCI Devices"
-msgstr ""
+msgstr "أجهزة PCI"
 
 msgid "USB Devices"
-msgstr ""
+msgstr "أجهزة USB"
 
 msgid "Firmware"
-msgstr ""
+msgstr "البرامج الثابتة"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Battery"
 msgstr "بطارية"
 
 msgid "Sensors"
-msgstr ""
+msgstr "المستشعرات"
 
 msgid "System DMI"
-msgstr ""
+msgstr "DMI للنظام"
 
 msgid "Memory Devices"
-msgstr ""
+msgstr "أجهزة الذاكرة"
 
 msgid "Device Tree"
-msgstr ""
+msgstr "شجرة الجهاز"
 
 msgid "Resources"
-msgstr ""
+msgstr "الموارد"
 
 msgid "Released"
-msgstr ""
+msgstr "تاريخ الإصدار"
 
 msgid "Release Date"
-msgstr ""
+msgstr "تاريخ الإصدار"
 
 msgid "Distro and CPU Supported Profiles"
-msgstr ""
+msgstr "ملفات تعريفات التوزيع والمعالج المدعومة"
 
 msgid "WSL2"
-msgstr ""
+msgstr "WSL2"
 
 msgid "Sensor"
-msgstr ""
+msgstr "المستشعر"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Serial Number"
@@ -1758,302 +1792,311 @@ msgid "Devices"
 msgstr "الأجهزة"
 
 msgid "Update CPU database"
-msgstr ""
+msgstr "تحديث قاعدة بيانات المعالجات"
 
 msgid "Update PCI ID listing"
-msgstr ""
+msgstr "تحديث قائمة معرفات PCI"
 
 msgid "Update USB ID listing"
-msgstr ""
+msgstr "تحديث قائمة معرفات USB"
 
 msgid "Update EDID vendor codes"
-msgstr ""
+msgstr "تحديث رموز الموردين EDID"
 
 msgid "Update IEEE OUI vendor codes"
-msgstr ""
+msgstr "تحديث رموز الموردين IEEE OUI"
 
 msgid "Update SD card manufacturer information"
-msgstr ""
+msgstr "تحديث معلومات مصنّعي بطاقات SD"
 
 msgid "Update CPU flags database"
-msgstr ""
+msgstr "تحديث قاعدة بيانات أعلام المعالجات"
 
 msgid "Gathers information about hardware devices"
-msgstr ""
+msgstr "يجمع المعلومات حول أجهزة العتاد"
 
 msgid "A copy of <i><b>pci.ids</b></i> is not available on the system."
-msgstr ""
+msgstr "نسخة من <i><b>pci.ids</b></i> غير متاحة على النظام."
 
 msgid "A full <i><b>pci.ids</b></i> is not available on the system."
-msgstr ""
+msgstr "نسخة كاملة من <i><b>pci.ids</b></i> غير متاحة على النظام."
 
 msgid ""
 "Ensure hardinfo2 service is enabled+started: sudo systemctl enable hardinfo2"
 " --now (systemd distro)"
 msgstr ""
+"على توزيعة تستخدم systemd، تأكد من تفعيل خدمة hardinfo2 وتشغيلها: sudo "
+"systemctl enable hardinfo2 --now"
 
 msgid ""
 "Add yourself to hardinfo2 group:\n"
 "sudo usermod -a -G hardinfo2 $USER\n"
 "Logout/Reboot for groups to be updated..."
 msgstr ""
+"أضف نفسك إلى مجموعة hardinfo2:\n"
+"sudo usermod -a -G hardinfo2 $USER\n"
+"سجّل الخروج/أعد التشغيل لتحديث المجموعات..."
 
 msgid ""
 "Any NVMe storage devices present are not listed.\n"
 "<b><i>udisks2</i></b> is required for NVMe devices."
 msgstr ""
+"أجهزة التخزين NVMe الموجودة غير مدرجة.\n"
+"<b><i>udisks2</i></b> مطلوبة لأجهزة NVMe."
 
 msgid "Platform String"
-msgstr ""
+msgstr "سلسلة المنصة"
 
 msgid "Frequency"
-msgstr ""
+msgstr "التردد"
 
 msgid "BogoMips"
-msgstr ""
+msgstr "BogoMips"
 
 msgid "Byte Order"
-msgstr ""
+msgstr "ترتيب البايتات"
 
 msgctxt "arm-flag"
 msgid "SWP instruction (atomic read-modify-write)"
-msgstr ""
+msgstr "تعليمات SWP (قراءة-تعديل-كتابة ذرّية)"
 
 msgctxt "arm-flag"
 msgid "Half-word loads and stores"
-msgstr ""
+msgstr "تحميل وتخزين الكلمات النصفية"
 
 msgctxt "arm-flag"
 msgid "Thumb (16-bit instruction set)"
-msgstr ""
+msgstr "ثامب (مجموعة تعليمات 16-بت)"
 
 msgctxt "arm-flag"
 msgid "26-Bit Model (Processor status register folded into program counter)"
-msgstr ""
+msgstr "نموذج 26-بت (سجل حالة المعالج مدمج في عداد البرنامج)"
 
 msgctxt "arm-flag"
 msgid "32x32->64-bit multiplication"
-msgstr ""
+msgstr "ضرب 64-بت من 32x32"
 
 msgctxt "arm-flag"
 msgid "Floating point accelerator"
-msgstr ""
+msgstr "مسرّع نقطة عائمة"
 
 msgctxt "arm-flag"
 msgid "VFP (early SIMD vector floating point instructions)"
-msgstr ""
+msgstr "VFP (تعليمات نقطة عائمة متجهية SIMD مبكرة)"
 
 msgctxt "arm-flag"
 msgid ""
 "DSP extensions (the 'e' variant of the ARM9 CPUs, and all others above)"
-msgstr ""
+msgstr "امتدادات DSP (نسخة 'e' من معالجات ARM9، وجميع النسخ الأعلى)"
 
 msgctxt "arm-flag"
 msgid "Jazelle (Java bytecode accelerator)"
-msgstr ""
+msgstr "Jazelle (مسرّع بايت كود جافا)"
 
 msgctxt "arm-flag"
 msgid "SIMD instructions similar to Intel MMX"
-msgstr ""
+msgstr "تعليمات SIMD مشابهة لـ Intel MMX"
 
 msgctxt "arm-flag"
 msgid "MaverickCrunch coprocessor (if kernel support enabled)"
-msgstr ""
+msgstr "معالج مساعد MaverickCrunch (إذا تم تفعيل دعم النواة)"
 
 msgctxt "arm-flag"
 msgid "ThumbEE"
-msgstr ""
+msgstr "ThumbEE"
 
 msgctxt "arm-flag"
 msgid "Advanced SIMD/NEON on AArch32"
-msgstr ""
+msgstr "SIMD/NEON متقدم على AArch32"
 
 msgctxt "arm-flag"
 msgid "Kernel event stream using generic architected timer"
-msgstr ""
+msgstr "تدفق أحداث النواة باستخدام مؤقت معماري عام"
 
 msgctxt "arm-flag"
 msgid "VFP version 3"
-msgstr ""
+msgstr "VFP الإصدار 3"
 
 msgctxt "arm-flag"
 msgid "VFP version 3 with 16 D-registers"
-msgstr ""
+msgstr "VFP الإصدار 3 مع 16 سجلات D"
 
 msgctxt "arm-flag"
 msgid "VFP version 4 with fast context switching"
-msgstr ""
+msgstr "VFP الإصدار 4 مع تبديل سياق سريع"
 
 msgctxt "arm-flag"
 msgid "VFP with 32 D-registers"
-msgstr ""
+msgstr "VFP مع 32 سجلات D"
 
 msgctxt "arm-flag"
 msgid "TLS register"
-msgstr ""
+msgstr "سجل TLS"
 
 msgctxt "arm-flag"
 msgid "SDIV and UDIV hardware division in ARM mode"
-msgstr ""
+msgstr "قسمة عتادية SDIV وUDIV في وضع ARM"
 
 msgctxt "arm-flag"
 msgid "SDIV and UDIV hardware division in Thumb mode"
-msgstr ""
+msgstr "قسمة عتادية SDIV وUDIV في وضع ثامب"
 
 msgctxt "arm-flag"
 msgid "40-bit Large Physical Address Extension"
-msgstr ""
+msgstr "امتداد عنوان فيزيائي كبير 40-بت"
 
 msgctxt "arm-flag"
 msgid "64x64->128-bit F2m multiplication (arch>=8)"
-msgstr ""
+msgstr "ضرب F2m بعرض 64 × 64 بت لإنتاج 128 بت (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Crypto:AES (arch>=8)"
-msgstr ""
+msgstr "تشفير:AES (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Crypto:SHA1 (arch>=8)"
-msgstr ""
+msgstr "تشفير:SHA1 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Crypto:SHA2 (arch>=8)"
-msgstr ""
+msgstr "تشفير:SHA2 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "CRC32 checksum instructions (arch>=8)"
-msgstr ""
+msgstr "تعليمات فحص CRC32 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Floating-point on AArch64 (arch>=8)"
-msgstr ""
+msgstr "نقاط عائمة على AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Advanced SIMD/NEON on AArch64 (arch>=8)"
-msgstr ""
+msgstr "SIMD/NEON متقدمة على AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Atomic instructions on AArch64 (arch>=8)"
-msgstr ""
+msgstr "تعليمات ذرّية على AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Half precision floating point on AArch64 (arch>=8)"
-msgstr ""
+msgstr "نقاط عائمة بدقة نصفية على AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Advanced SIMD with BFloat16 on AArch64 (arch>=8)"
-msgstr ""
+msgstr "SIMD متقدمة مع BFloat16 على AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "CPU features can be read on AArch64 (arch>=8)"
-msgstr ""
+msgstr "يمكن قراءة ميزات CPU على AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Advanced SIMD rounding Double MulAcc on AArch64 (arch>=8)"
-msgstr ""
+msgstr "ضرب تراكمي مزدوج مع تقريب SIMD متقدم على AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "JacaScript conversion on AArch64 (arch>=8)"
-msgstr ""
+msgstr "تحويل الأعداد في JavaScript على AArch64 ‏(arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Complex number SIMD on AArch64 (arch>=8)"
-msgstr ""
+msgstr "SIMD للأعداد المركبة على AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Weak release consistency on AArch64 (arch>=8)"
-msgstr ""
+msgstr "اتساق إصدار ضعيف على AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Data cache clean to Point of Persistence on AArch64 (arch>=8)"
-msgstr ""
+msgstr "تنظيف خبيئة البيانات إلى نقطة الاستمرارية على AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "SHA-3 instructions on AArch64 (arch>=8)"
-msgstr ""
+msgstr "تعليمات SHA-3 على AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "SM3 instructions on AArch64 (arch>=8)"
-msgstr ""
+msgstr "تعليمات SM3 على AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "SM4 instructions on AArch64 (arch>=8)"
-msgstr ""
+msgstr "تعليمات SM4 على AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "SIMD Dot Product on AArch64 (arch>=8)"
-msgstr ""
+msgstr "SIMD منتج نقطي على AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "SHA512 instructions on AArch64 (arch>=8)"
-msgstr ""
+msgstr "أوامر SHA512 على AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Scalable Vector Extension on AArch64 (arch>=8)"
-msgstr ""
+msgstr "امتداد المتجهات القابلة للتوسيع على AArch64 (arch>=8)"
 
 msgid "Cache information not available=\n"
-msgstr ""
+msgstr "معلومات الخبيئة غير متاحة=\n"
 
 #, c-format
 msgid "Level %d (%s)=%d-way set-associative, %d sets, %dKB size\n"
-msgstr ""
+msgstr "المستوى %d (%s)=%d-طريقة ارتباط بالتركيب، %d مجموعات، حجم %d ك.ب\n"
 
 msgid "Caches"
-msgstr ""
+msgstr "الخبايا"
 
 #, c-format
 msgid "Level %d (%s)#%d=%dx %dKB (%dKB), %d-way set-associative, %d sets\n"
 msgstr ""
+"المستوى %d (%s)#%d=%dx %d ك.ب (%d ك.ب)، %d-طريقة ارتباط بالتركيب، %d "
+"مجموعات\n"
 
 msgid "ARM Processor"
-msgstr ""
+msgstr "معالج ARM"
 
 msgid "Empty List"
-msgstr ""
+msgstr "قائمة فارغة"
 
 msgid "Clocks"
-msgstr ""
+msgstr "السرعات"
 
 #, c-format
 msgid "%.2f-%.2f %s=%dx\n"
-msgstr ""
+msgstr "%.2f-%.2f %s=%dx\n"
 
 msgid "Linux Name"
-msgstr ""
+msgstr "اسم لينكس"
 
 msgid "Decoded Name"
-msgstr ""
+msgstr "الاسم المُفكَّك"
 
 msgid "Mode"
-msgstr ""
+msgstr "الوضع"
 
 msgid "ARM"
-msgstr ""
+msgstr "ARM"
 
 msgid "Implementer"
-msgstr ""
+msgstr "المُنفِّذ"
 
 msgid "Part"
-msgstr ""
+msgstr "الجزء"
 
 msgid "Architecture"
-msgstr ""
+msgstr "البنية"
 
 msgid "Variant"
-msgstr ""
+msgstr "المتغير"
 
 msgid "Capabilities"
-msgstr ""
+msgstr "القدرات"
 
 msgid "SOC/Package"
-msgstr ""
+msgstr "SoC/الحزمة"
 
 msgid "Logical CPU Config"
-msgstr ""
+msgstr "إعداد المعالج المنطقي"
 
 msgid "Socket:Core"
-msgstr ""
+msgstr "المنفذ: النواة"
 
 #, c-format
 msgid ""
@@ -2066,6 +2109,14 @@ msgid ""
 "Model Number=%s\n"
 "Serial Number=%s\n"
 msgstr ""
+"\n"
+"[البطارية: %s]\n"
+"الحالة=%s (الحِمل: %s)\n"
+"السعة=%s / %s (%.2f%%)\n"
+"تقنية البطارية=%s (%s)\n"
+"الصانع=%s\n"
+"رقم الموديل=%s\n"
+"الرقم التسلسلي=%s\n"
 
 #, c-format
 msgid ""
@@ -2076,6 +2127,12 @@ msgid ""
 "Voltage now=%.3f V\n"
 "Voltage max design=%.3f V\n"
 msgstr ""
+"\n"
+"[مصدر الطاقة المتناوبة: %s]\n"
+"متصل=%s\n"
+"نوع مصدر الطاقة المتناوبة=%s\n"
+"الجهد الحالي=%.3f فولت\n"
+"أقصى جهد تصميمي=%.3f فولت\n"
 
 #, c-format
 msgid ""
@@ -2084,6 +2141,10 @@ msgid ""
 "Online=%s\n"
 "AC Power Type=%s\n"
 msgstr ""
+"\n"
+"[مصدر الطاقة المتناوبة: %s]\n"
+"متصل=%s\n"
+"نوع مصدر الطاقة المتناوبة=%s\n"
 
 #, c-format
 msgid ""
@@ -2104,6 +2165,22 @@ msgid ""
 "Model Number=%s\n"
 "Serial Number=%s\n"
 msgstr ""
+"\n"
+"[البطارية: %s]\n"
+"الحالة=%s\n"
+"السعة=%s %% / %s\n"
+"استهلاك البطارية=%.0f واط\n"
+"الوقت المتبقي=%02dس %02dد\n"
+"صحة البطارية=%.0f %%\n"
+"الطاقة الكاملة التصميمية=%.3f واط ساعة\n"
+"الطاقة الكاملة الحالية=%.3f واط ساعة\n"
+"السعة الكاملة التصميمية=%.3f أمبير ساعة\n"
+"السعة الكاملة الحالية=%.3f أمبير ساعة\n"
+"جهد التصميم=%.3f فولت\n"
+"تقنية البطارية=%s\n"
+"الصانع=%s\n"
+"رقم الموديل=%s\n"
+"الرقم التسلسلي=%s\n"
 
 #, c-format
 msgid ""
@@ -2115,6 +2192,13 @@ msgid ""
 "APM driver version=%s\n"
 "APM BIOS version=%s\n"
 msgstr ""
+"\n"
+"[البطارية (APM)]\n"
+"الشحنة=%d%%\n"
+"الشحنة المتبقية=%s من %s\n"
+"يُستخدم=%s\n"
+"إصدار مُشغّل APM=%s\n"
+"إصدار APM BIOS=%s\n"
 
 #, c-format
 msgid ""
@@ -2125,761 +2209,777 @@ msgid ""
 "APM driver version=%s\n"
 "APM BIOS version=%s\n"
 msgstr ""
+"\n"
+"[البطارية (APM)]\n"
+"الشحنة=%d%%\n"
+"يُستخدم=%s\n"
+"إصدار مُشغّل APM=%s\n"
+"إصدار APM BIOS=%s\n"
 
 msgid ""
 "[No batteries]\n"
 "No batteries found on this system=\n"
 msgstr ""
+"[لا توجد بطاريات]\n"
+"لم يتم العثور على بطاريات في هذا النظام=\n"
 
 msgid "Compatible"
-msgstr ""
+msgstr "متوافق"
 
 msgid "Memory Map"
-msgstr ""
+msgstr "خريطة الذاكرة"
 
 msgid "IRQ Map"
-msgstr ""
+msgstr "خريطة مقاطع الطلب"
 
 msgid "Alias Map"
-msgstr ""
+msgstr "خريطة الأسماء المستعارة"
 
 msgid "Symbol Map"
-msgstr ""
+msgstr "خريطة الرموز"
 
 msgid "Product"
-msgstr ""
+msgstr "المنتج"
 
 msgid "Family"
-msgstr ""
+msgstr "العائلة"
 
 msgid "SKU"
-msgstr ""
+msgstr "SKU"
 
 msgid "BIOS"
-msgstr ""
+msgstr "BIOS"
 
 msgid "Asset Tag"
-msgstr ""
+msgstr "وسم الأصل"
 
 msgid "DMI Unavailable"
-msgstr ""
+msgstr "DMI غير متاح"
 
 msgid "DMI is not available. Perhaps this platform does not provide DMI."
-msgstr ""
+msgstr "DMI غير متاح. ربما لا يوفر هذا المنصة DMI."
 
 msgid "Memory Device List"
-msgstr ""
+msgstr "قائمة أجهزة الذاكرة"
 
 msgid "Memory Array"
-msgstr ""
+msgstr "مصفوفة الذاكرة"
 
 msgid "DMI Handle"
-msgstr ""
+msgstr "معرّف DMI"
 
 msgid "Locator"
-msgstr ""
+msgstr "المُعرِّف"
 
 msgid "Use"
-msgstr ""
+msgstr "الاستخدام"
 
 msgid "Error Correction Type"
-msgstr ""
+msgstr "نوع تصحيح الأخطاء"
 
 msgid "Size (Present / Max)"
-msgstr ""
+msgstr "الحجم (الحالي / الأقصى)"
 
 msgid "Devices (Populated / Sockets)"
-msgstr ""
+msgstr "الأجهزة (المُثبّتة / المقابس)"
 
 msgid "Types Present"
-msgstr ""
+msgstr "الأنواع الموجودة"
 
 msgid "ROM Size"
-msgstr ""
+msgstr "حجم ذاكرة القراءة فقط"
 
 msgid "Memory Socket"
-msgstr ""
+msgstr "مقبس الذاكرة"
 
 msgid "DMI Handles (Array, Socket)"
-msgstr ""
+msgstr "مقابض DMI (المصفوفة، المقبس)"
 
 msgid "Bank Locator"
-msgstr ""
+msgstr "معرِّف البنك"
 
 msgid "Form Factor"
-msgstr ""
+msgstr "العامل الشكلي"
 
 msgid "Part Number"
-msgstr ""
+msgstr "رقم الجزء"
 
 msgid "Rated Speed"
-msgstr ""
+msgstr "السرعة المُقيَّمة"
 
 msgid "Configured Speed"
-msgstr ""
+msgstr "السرعة المُهيَّأة"
 
 msgid "Data Width/Total Width"
-msgstr ""
+msgstr "عرض البيانات / العرض الكلي"
 
 msgid "Rank"
-msgstr ""
+msgstr "الرتبة"
 
 msgid "Minimum Voltage"
-msgstr ""
+msgstr "الجهد الأدنى"
 
 msgid "Maximum Voltage"
-msgstr ""
+msgstr "الجهد الأقصى"
 
 msgid "Configured Voltage"
-msgstr ""
+msgstr "الجهد المُعدّ"
 
 msgid "(Empty)"
-msgstr ""
+msgstr "(فارغ)"
 
 msgid "Serial Presence Detect (SPD) Summary"
-msgstr ""
+msgstr "ملخص كشف الحضور التسلسلي (SPD)"
 
 msgid "(Not available - See hint box below)"
-msgstr ""
+msgstr "(غير متوفر - راجع مربع التلميح أدناه)"
 
 msgid "No DMI available"
-msgstr ""
+msgstr "لا يتوفر DMI"
 
 msgid "<b><i>dmidecode</i></b> package installed"
-msgstr ""
+msgstr "حزمة <b><i>dmidecode</i></b> مثبّتة"
 
 msgid ""
 "Add yourself to hardinfo2 group: sudo usermod -a -G hardinfo2 $USER\n"
 "Logout/Reboot for groups to be updated..."
 msgstr ""
+"أضف نفسك إلى مجموعة hardinfo2: sudo usermod -a -G hardinfo2 $USER\n"
+"سجّل الخروج/أعد التشغيل لتحديث المجموعات..."
 
 msgid "Memory Information requires more Setup:"
-msgstr ""
+msgstr "تتطلب معلومات الذاكرة إعدادات إضافية:"
 
 msgid ""
 "\"More often than not, information contained in the DMI tables is inaccurate,\n"
 "incomplete or simply wrong.\" -<i><b>dmidecode</b></i> manual page"
 msgstr ""
+"«غالبًا ما تكون المعلومات الواردة في جداول DMI غير دقيقة،\n"
+"أو ناقصة، أو خاطئة ببساطة.» — صفحة دليل <i><b>dmidecode</b></i>"
 
 msgctxt "cache-type"
 msgid "Data"
-msgstr ""
+msgstr "بيانات"
 
 msgctxt "cache-type"
 msgid "Instruction"
-msgstr ""
+msgstr "تعليمات"
 
 msgctxt "cache-type"
 msgid "Unified"
-msgstr ""
+msgstr "موحّد"
 
 msgid "Device cannot be removed easily"
-msgstr ""
+msgstr "لا يمكن إزالة الجهاز بسهولة"
 
 msgid "Device is updatable in this or any other mode"
-msgstr ""
+msgstr "يمكن تحديث الجهاز في هذا الوضع أو أي وضع آخر"
 
 msgid "Update can only be done from offline mode"
-msgstr ""
+msgstr "لا يمكن إجراء التحديث إلا من وضع عدم الاتصال"
 
 msgid "Requires AC power"
-msgstr ""
+msgstr "يتطلب طاقة التيار المتردد"
 
 msgid "Is locked and can be unlocked"
-msgstr ""
+msgstr "مقفل ويمكن فك قفله"
 
 msgid "Is found in current metadata"
-msgstr ""
+msgstr "تم العثور عليه في البيانات الوصفية الحالية"
 
 msgid "Requires a bootloader mode to be manually enabled by the user"
-msgstr ""
+msgstr "يتطلب تفعيل وضع مُحمّل الإقلاع يدوياً بواسطة المستخدم"
 
 msgid "Has been registered with other plugins"
-msgstr ""
+msgstr "تم تسجيله مع إضافات أخرى"
 
 msgid "Requires a reboot to apply firmware or to reload hardware"
-msgstr ""
+msgstr "يتطلب إعادة تشغيل لتطبيق البرنامج الثابت أو إعادة تحميل العتاد"
 
 msgid "Requires system shutdown to apply firmware"
-msgstr ""
+msgstr "يتطلب إيقاف تشغيل النظام لتطبيق البرنامج الثابت"
 
 msgid "Has been reported to a metadata server"
-msgstr ""
+msgstr "تم الإبلاغ عنه إلى خادم البيانات الوصفية"
 
 msgid "User has been notified"
-msgstr ""
+msgstr "أُشعِرَ المستخدم"
 
 msgid "Always use the runtime version rather than the bootloader"
-msgstr ""
+msgstr "استخدم دائماً إصدار وقت التشغيل بدلاً من مُحمّل الإقلاع"
 
 msgid "Install composite firmware on the parent before the child"
-msgstr ""
+msgstr "ثبّت البرنامج الثابت المركّب على العنصر الأب قبل العنصر الابن"
 
 msgid "Is currently in bootloader mode"
-msgstr ""
+msgstr "في وضع مُحمّل الإقلاع حالياً"
 
 msgid "The hardware is waiting to be replugged"
-msgstr ""
+msgstr "العتاد في انتظار إعادة التوصيل"
 
 msgid "Ignore validation safety checks when flashing this device"
-msgstr ""
+msgstr "تجاهل فحوصات السلامة للتحقق عند برمجة هذا الجهاز"
 
 msgid "Requires the update to be retried with a new plugin"
-msgstr ""
+msgstr "يتطلب إعادة محاولة التحديث باستخدام إضافة جديدة"
 
 msgid "Do not add instance IDs from the device baseclass"
-msgstr ""
+msgstr "عدم إضافة معرّفات الأمثلة من الفئة الأساسية للجهاز"
 
 msgid "Device update needs to be separately activated"
-msgstr ""
+msgstr "يتطلب تفعيل تحديث الجهاز بشكل منفصل"
 
 msgid ""
 "Ensure the version is a valid semantic version, e.g. numbers separated with "
 "dots"
-msgstr ""
+msgstr "تأكد من أن الإصدار هو إصدار دلالي صالح، مثل أرقام مفصولة بنقاط"
 
 msgid "Extra metadata can be exposed about this device"
-msgstr ""
+msgstr "يمكن كشف بيانات وصفية إضافية حول هذا الجهاز"
 
 msgid "DeviceId"
-msgstr ""
+msgstr "معرّف الجهاز"
 
 msgid "Guid"
-msgstr ""
+msgstr "المعرّف الفريد العام"
 
 msgid "Plugin"
-msgstr ""
+msgstr "الإضافة"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Flags"
 msgstr "أعلام"
 
 msgid "VendorId"
-msgstr ""
+msgstr "معرّف المورّد"
 
 msgid "VersionBootloader"
-msgstr ""
+msgstr "إصدار مُحمّل الإقلاع"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Icon"
 msgstr "أيقونة"
 
 msgid "InstallDuration"
-msgstr ""
+msgstr "مدة التثبيت"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Created"
 msgstr "أُنشئ"
 
 msgid "Checksum"
-msgstr ""
+msgstr "مجموع اختباري"
 
 msgid "Protocol"
-msgstr ""
+msgstr "البروتوكول"
 
 msgid "Firmware List"
-msgstr ""
+msgstr "قائمة البرامج الثابتة"
 
 msgid "Requires the <i><b>fwupd</b></i> daemon."
-msgstr ""
+msgstr "يتطلب شبح <i><b>fwupd</b></i>."
 
 msgid "SVendor"
-msgstr ""
+msgstr "المورّد"
 
 msgid "SDevice"
-msgstr ""
+msgstr "الجهاز"
 
 msgid "PCI Express"
-msgstr ""
+msgstr "PCI Express"
 
 msgid "Maximum Link Width"
-msgstr ""
+msgstr "أقصى عرض للوصلة"
 
 msgid "Maximum Link Speed"
-msgstr ""
+msgstr "أقصى سرعة للوصلة"
 
 msgid "GT/s"
-msgstr ""
+msgstr "GT/s"
 
 msgid "NVIDIA"
-msgstr ""
+msgstr "NVIDIA"
 
 msgid "BIOS Version"
-msgstr ""
+msgstr "إصدار BIOS"
 
 msgid "UUID"
-msgstr ""
+msgstr "UUID"
 
 msgid "VRAM"
-msgstr ""
+msgstr "VRAM"
 
 msgid "Device Information"
-msgstr ""
+msgstr "معلومات الجهاز"
 
 msgid "Location"
-msgstr ""
+msgstr "الموقع"
 
 msgid "DRM Device"
-msgstr ""
+msgstr "جهاز DRM"
 
 msgid "Class"
-msgstr ""
+msgstr "الفئة"
 
 msgid "In Use"
-msgstr ""
+msgstr "قيد الاستخدام"
 
 msgid "Unknown integrated GPU"
-msgstr ""
+msgstr "وحدة معالجة رسومات مدمجة غير معروفة"
 
 msgid "clock-frequency property"
-msgstr ""
+msgstr "خاصية تردد الساعة"
 
 msgid "Operating Points (OPPv1)"
-msgstr ""
+msgstr "نقاط التشغيل (OPPv1)"
 
 msgid "Operating Points (OPPv2)"
-msgstr ""
+msgstr "نقاط التشغيل (OPPv2)"
 
 msgid "Device Tree Node"
-msgstr ""
+msgstr "عقدة شجرة الجهاز"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Status"
 msgstr "الحالة"
 
 msgid "GPUs"
-msgstr ""
+msgstr "وحدات معالجة الرسومات"
 
 msgid "No GPU devices found"
-msgstr ""
+msgstr "لم يتم العثور على أجهزة GPU"
 
 msgid "IA64 Processor"
-msgstr ""
+msgstr "معالج IA64"
 
 msgid "Architecture Revision"
-msgstr ""
+msgstr "مراجعة البنية"
 
 msgid "CPU regs"
-msgstr ""
+msgstr "سجلات المعالج"
 
 msgid "Features"
-msgstr ""
+msgstr "الميزات"
 
 msgid "Bus"
-msgstr ""
+msgstr "الناقل"
 
 msgid "Connected to"
-msgstr ""
+msgstr "متصل بـ"
 
 msgid "InfraRed port"
-msgstr ""
+msgstr "منفذ الأشعة تحت الحمراء"
 
 msgid "System Type"
-msgstr ""
+msgstr "نوع النظام"
 
 msgid "BogoMIPS"
-msgstr ""
+msgstr "BogoMIPS"
 
 msgid "MMU"
-msgstr ""
+msgstr "MMU"
 
 msgid "FPU"
-msgstr ""
+msgstr "FPU"
 
 msgid "Calibration"
-msgstr ""
+msgstr "معايرة"
 
 msgid "(Unspecified)"
-msgstr ""
+msgstr "(غير محدد)"
 
 #, c-format
 msgid "Week %d of %d"
-msgstr ""
+msgstr "الأسبوع %d من %d"
 
 msgid "Ok"
-msgstr ""
+msgstr "حسناً"
 
 msgid "Fail"
-msgstr ""
+msgstr "فشل"
 
 msgid "(Empty List)"
-msgstr ""
+msgstr "(قائمة فارغة)"
 
 msgid "Signal Type"
-msgstr ""
+msgstr "نوع الإشارة"
 
 msgid "Digital"
-msgstr ""
+msgstr "رقمي"
 
 msgid "Analog"
-msgstr ""
+msgstr "تناظري"
 
 msgid "Interface"
-msgstr ""
+msgstr "الواجهة"
 
 msgid "Bits per Color Channel"
-msgstr ""
+msgstr "عدد البتات لكل قناة لون"
 
 msgid "Speaker Allocation"
-msgstr ""
+msgstr "توزيع السماعات"
 
 msgid "Output (Max)"
-msgstr ""
+msgstr "الإخراج (الحد الأقصى)"
 
 msgid "EDID Device"
-msgstr ""
+msgstr "جهاز EDID"
 
 msgid "Serial"
-msgstr ""
+msgstr "سلسالي"
 
 msgid "Manufacture Date"
-msgstr ""
+msgstr "تاريخ التصنيع"
 
 msgid "EDID Meta"
-msgstr ""
+msgstr "بيانات EDID الوصفية"
 
 msgid "bytes"
-msgstr ""
+msgstr "بايتات"
 
 msgid "Extension Blocks"
-msgstr ""
+msgstr "كتل التوسعة"
 
 msgid "Extended to"
-msgstr ""
+msgstr "ممتد إلى"
 
 msgid "EDID Descriptors"
-msgstr ""
+msgstr "مُعرِّفات EDID"
 
 msgid "Detailed Timing Descriptors (DTD)"
-msgstr ""
+msgstr "مُعرِّفات التوقيت التفصيلية (DTD)"
 
 msgid "Established Timings Bitmap (ETB)"
-msgstr ""
+msgstr "خريطة بتات التوقيتات المعتمدة (ETB)"
 
 msgid "Standard Timings (STD)"
-msgstr ""
+msgstr "التوقيتات القياسية (STD)"
 
 msgid "E-EDID Extension Blocks"
-msgstr ""
+msgstr "كتل امتداد E-EDID"
 
 msgid "EIA/CEA-861 Data Blocks"
-msgstr ""
+msgstr "كتل بيانات EIA/CEA-861"
 
 msgid "EIA/CEA-861 Short Audio Descriptors"
-msgstr ""
+msgstr "مُعرِّفات الصوت القصيرة EIA/CEA-861"
 
 msgid "EIA/CEA-861 Short Video Descriptors"
-msgstr ""
+msgstr "مُعرِّفات الفيديو القصيرة EIA/CEA-861"
 
 msgid "DisplayID Timings"
-msgstr ""
+msgstr "توقيتات DisplayID"
 
 msgid "DisplayID Strings"
-msgstr ""
+msgstr "السلاسل النصية في DisplayID"
 
 msgid "Hex Dump"
-msgstr ""
+msgstr "تفريغ سداسي عشري"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Data"
 msgstr "البيانات"
 
 msgid "Connection"
-msgstr ""
+msgstr "الاتصال"
 
 msgid "DRM"
-msgstr ""
+msgstr "DRM"
 
 msgid "PA-RISC Processor"
-msgstr ""
+msgstr "معالج PA-RISC"
 
 msgid "HVersion"
-msgstr ""
+msgstr "إصدار أفقي"
 
 msgid "SVersion"
-msgstr ""
+msgstr "إصدار رأسي"
 
 msgid "Link Width"
-msgstr ""
+msgstr "عرض الرابط"
 
 msgid "Link Speed"
-msgstr ""
+msgstr "سرعة الرابط"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Domain"
 msgstr "النطاق"
 
 msgid "Function"
-msgstr ""
+msgstr "الوظيفة"
 
 msgid "No PCI devices found"
-msgstr ""
+msgstr "لم يتم العثور على أجهزة PCI"
 
 msgid "POWER Processor"
-msgstr ""
+msgstr "معالج الطاقة"
 
 msgid "⚬ Can do black and white printing=\n"
-msgstr ""
+msgstr "⚬ يمكنه الطباعة بالأبيض والأسود=\n"
 
 msgid "⚬ Can do color printing=\n"
-msgstr ""
+msgstr "⚬ يمكنه الطباعة بالألوان=\n"
 
 msgid "⚬ Can do duplexing=\n"
-msgstr ""
+msgstr "⚬ يمكنه الطباعة على الوجهين=\n"
 
 msgid "⚬ Can do staple output=\n"
-msgstr ""
+msgstr "⚬ يمكنه الإخراج بالدبابيس=\n"
 
 msgid "⚬ Can do copies=\n"
-msgstr ""
+msgstr "⚬ يمكنه عمل النسخ=\n"
 
 msgid "⚬ Can collate copies=\n"
-msgstr ""
+msgstr "⚬ يمكنه ترتيب النسخ=\n"
 
 msgid "⚬ Printer is rejecting jobs=\n"
-msgstr ""
+msgstr "⚬ الطابعة ترفض المهام=\n"
 
 msgid "⚬ Printer was automatically discovered and added=\n"
-msgstr ""
+msgstr "⚬ تم اكتشاف الطابعة وإضافتها تلقائيًا=\n"
 
 msgid "Idle"
-msgstr ""
+msgstr "خامل"
 
 msgid "Printing a Job"
-msgstr ""
+msgstr "جارٍ طباعة مهمة"
 
 msgid "Stopped"
-msgstr ""
+msgstr "متوقف"
 
 msgid ""
 "[Printers]\n"
 "No suitable CUPS library found="
 msgstr ""
+"[الطابعات]\n"
+"لم يتم العثور على مكتبة CUPS مناسبة="
 
 msgid "[Printers (CUPS)]\n"
-msgstr ""
+msgstr "[الطابعات (CUPS)]\n"
 
 msgid ""
 "[Printers]\n"
 "No printers found=\n"
 msgstr ""
+"[الطابعات]\n"
+"لم يتم العثور على طابعات=\n"
 
 msgid "uarch"
-msgstr ""
+msgstr "البنية المعمارية الدقيقة"
 
 msgctxt "rv-ext"
 msgid "RISC-V 32-bit"
-msgstr ""
+msgstr "RISC-V 32-بت"
 
 msgctxt "rv-ext"
 msgid "RISC-V 64-bit"
-msgstr ""
+msgstr "RISC-V 64-بت"
 
 msgctxt "rv-ext"
 msgid "RISC-V 128-bit"
-msgstr ""
+msgstr "RISC-V 128-بت"
 
 msgctxt "rv-ext"
 msgid "Base embedded integer instructions (15 registers)"
-msgstr ""
+msgstr "تعليمات الأعداد الصحيحة المدمجة الأساسية (15 سجلات)"
 
 msgctxt "rv-ext"
 msgid "Base integer instructions (31 registers)"
-msgstr ""
+msgstr "تعليمات الأعداد الصحيحة الأساسية (31 سجلات)"
 
 msgctxt "rv-ext"
 msgid "Hardware integer multiply and divide"
-msgstr ""
+msgstr "الضرب والقسمة بالأعداد الصحيحة عبر العتاد"
 
 msgctxt "rv-ext"
 msgid "Atomic memory operations"
-msgstr ""
+msgstr "عمليات ذاكرة ذرّية"
 
 msgctxt "rv-ext"
 msgid "Compressed 16-bit instructions"
-msgstr ""
+msgstr "تعليمات مضغوطة 16-بت"
 
 msgctxt "rv-ext"
 msgid "Floating-point instructions, single-precision"
-msgstr ""
+msgstr "تعليمات الفاصلة العائمة، دقة مفردة"
 
 msgctxt "rv-ext"
 msgid "Floating-point instructions, double-precision"
-msgstr ""
+msgstr "تعليمات الفاصلة العائمة، دقة مزدوجة"
 
 msgctxt "rv-ext"
 msgid "Floating-point instructions, quad-precision"
-msgstr ""
+msgstr "تعليمات الفاصلة العائمة، دقة رباعية"
 
 msgctxt "rv-ext"
 msgid "Bit manipulation instructions"
-msgstr ""
+msgstr "تعليمات التلاعب بالبتات"
 
 msgctxt "rv-ext"
 msgid "Vector operations"
-msgstr ""
+msgstr "عمليات متجهية"
 
 msgctxt "rv-ext"
 msgid "Scalar Cryptography"
-msgstr ""
+msgstr "تشفير قياسي"
 
 msgctxt "rv-ext"
 msgid "Base Counters and Timers"
-msgstr ""
+msgstr "عدادات ومقاييس زمنية أساسية"
 
 msgctxt "rv-ext"
 msgid "Control and Status Register"
-msgstr ""
+msgstr "سجل التحكم والحالة"
 
 msgctxt "rv-ext"
 msgid "Instruction-Fetch Fence"
-msgstr ""
+msgstr "حاجز جلب التعليمات"
 
 msgctxt "rv-ext"
 msgid "Hardware performance counters"
-msgstr ""
+msgstr "عدادات أداء العتاد"
 
 msgctxt "rv-ext"
 msgid "Accell Index addresses"
-msgstr ""
+msgstr "عناوين فهرس التسريع"
 
 msgctxt "rv-ext"
 msgid "Basic bit-manipulation"
-msgstr ""
+msgstr "التلاعب الأساسي بالبتات"
 
 msgctxt "rv-ext"
 msgid "Supervisor-level Instructions"
-msgstr ""
+msgstr "تعليمات مستوى المشرف"
 
 msgctxt "rv-ext"
 msgid "User Mode"
-msgstr ""
+msgstr "وضع المستخدم"
 
 msgctxt "rv-ext"
 msgid "Transactional memory"
-msgstr ""
+msgstr "الذاكرة المعاملية"
 
 msgctxt "rv-ext"
 msgid "Packed SIMD instructions"
-msgstr ""
+msgstr "تعليمات SIMD المكدّسة"
 
 msgctxt "rv-ext"
 msgid "Decimal floating-point instructions"
-msgstr ""
+msgstr "تعليمات الفاصلة العائمة العشرية"
 
 msgctxt "rv-ext"
 msgid "Dynamically translated languages"
-msgstr ""
+msgstr "لغات الترجمة الديناميكية"
 
 msgctxt "rv-ext"
 msgid "User-level interrupts"
-msgstr ""
+msgstr "مقاطعات مستوى المستخدم"
 
 msgid "S390 Processor"
-msgstr ""
+msgstr "معالج S390"
 
 msgid "ID String"
-msgstr ""
+msgstr "سلسلة المعرّف"
 
 msgid "SuperH Processor"
-msgstr ""
+msgstr "معالج SuperH"
 
 msgid "Bus Frequency"
-msgstr ""
+msgstr "تردد الحافلة"
 
 msgid "Module Frequency"
-msgstr ""
+msgstr "تردد الوحدة"
 
 msgid "Unspecified"
-msgstr ""
+msgstr "غير محدد"
 
 msgid "Invalid"
-msgstr ""
+msgstr "غير صالح"
 
 msgid "Row address bits"
-msgstr ""
+msgstr "بتات عنوان الصف"
 
 msgid "Column address bits"
-msgstr ""
+msgstr "بتات عنوان العمود"
 
 msgid "Number of rows"
-msgstr ""
+msgstr "عدد الصفوف"
 
 msgid "Data width"
-msgstr ""
+msgstr "عرض البيانات"
 
 msgid "Interface signal levels"
-msgstr ""
+msgstr "مستويات إشارات الواجهة"
 
 msgid "Configuration type"
-msgstr ""
+msgstr "نوع التهيئة"
 
 msgid "Refresh"
-msgstr ""
+msgstr "التحديث"
 
 msgid "Timings"
-msgstr ""
+msgstr "التوقيتات"
 
 msgid "Voltage"
-msgstr ""
+msgstr "الجهد"
 
 msgid "JEDEC Timings"
-msgstr ""
+msgstr "توقيتات JEDEC"
 
 msgid "Ranks"
-msgstr ""
+msgstr "الرتب"
 
 msgid "IO Pins per Chip"
-msgstr ""
+msgstr "عدد منافذ الإدخال/الإخراج لكل شريحة"
 
 msgid "Die count"
-msgstr ""
+msgstr "عدد الرقائق"
 
 msgid "Thermal Sensor"
-msgstr ""
+msgstr "مستشعر الحرارة"
 
 msgid "Present"
-msgstr ""
+msgstr "موجود"
 
 msgid "Not present"
-msgstr ""
+msgstr "غير موجود"
 
 msgid "Supported Voltages"
-msgstr ""
+msgstr "الجهدات المدعومة"
 
 msgid "Supported CAS Latencies"
-msgstr ""
+msgstr "زمن استجابة CAS المدعوم"
 
 msgid "XMP Profile"
-msgstr ""
+msgstr "ملف تعريف XMP"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Speed"
 msgstr "السرعة"
 
 msgid "XMP Timings"
-msgstr ""
+msgstr "توقيتات XMP"
 
 msgid "XMP"
-msgstr ""
+msgstr "XMP"
 
 msgid "Serial Presence Detect (SPD)"
-msgstr ""
+msgstr "كشف الوجود التسلسلي (SPD)"
 
 msgid "SPD Revision"
-msgstr ""
+msgstr "إصدار SPD"
 
 msgid "Module Vendor"
-msgstr ""
+msgstr "مورد الوحدة"
 
 msgid "DRAM Vendor"
-msgstr ""
+msgstr "مورد ذاكرة DRAM"
 
 msgid "Manufacturing Date (Year / Week)"
-msgstr ""
+msgstr "تاريخ التصنيع (السنة / الأسبوع)"
 
 msgid "NVMe Controller"
-msgstr ""
+msgstr "NVMe وحدة التحكم"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Read Error Rate"
@@ -2890,7 +2990,7 @@ msgid "Throughput Performance"
 msgstr "أداء الإنتاجية"
 
 msgid "Spin-Up Time"
-msgstr ""
+msgstr "زمن بدء الدوران"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Start/Stop Count"
@@ -2917,191 +3017,195 @@ msgid "Power-On Hours"
 msgstr "ساعات التشغيل"
 
 msgid "Spin Retry Count"
-msgstr ""
+msgstr "عدد محاولات إعادة الدوران"
 
 msgid "Calibration Retry Count"
-msgstr ""
+msgstr "عدد محاولات المعايرة"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Power Cycle Count"
 msgstr "عد دورات الطاقة"
 
 msgid "Soft Read Error Rate"
-msgstr ""
+msgstr "معدل أخطاء القراءة الناعمة"
 
 msgid "Runtime Bad Block"
-msgstr ""
+msgstr "كتل سيئة أثناء التشغيل"
 
 msgid "End-to-End error"
-msgstr ""
+msgstr "خطأ من الطرف إلى الطرف"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Reported Uncorrectable Errors"
 msgstr "عدد الأخطاء غير القابلة للتصحيح"
 
 msgid "Command Timeout"
-msgstr ""
+msgstr "انتهاء مهلة الأمر"
 
 msgid "High Fly Writes"
-msgstr ""
+msgstr "عمليات كتابة عالية الارتفاع"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Airflow Temperature"
 msgstr "درجة حرارة الهواء"
 
 msgid "G-sense Error Rate"
-msgstr ""
+msgstr "معدل أخطاء حساس G"
 
 msgid "Power-off Retract Count"
-msgstr ""
+msgstr "عدد مرات الانسحاب عند إيقاف الطاقة"
 
 msgid "Load Cycle Count"
-msgstr ""
+msgstr "عدد دورات التحميل"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Temperature"
 msgstr "درجة الحرارة"
 
 msgid "Hardware ECC Recovered"
-msgstr ""
+msgstr "استعادة تصحيح الأخطاء المدمج (ECC)"
 
 msgid "Reallocation Event Count"
-msgstr ""
+msgstr "عدد أحداث إعادة التخصيص"
 
 msgid "Current Pending Sector Count"
-msgstr ""
+msgstr "عدد القطاعات المعلقة حاليًا"
 
 msgid "Uncorrectable Sector Count"
-msgstr ""
+msgstr "عدد القطاعات غير القابلة للتصحيح"
 
 msgid "UltraDMA CRC Error Count"
-msgstr ""
+msgstr "عدد أخطاء CRC في UltraDMA"
 
 msgid "Multi-Zone Error Rate"
-msgstr ""
+msgstr "معدل أخطاء المناطق المتعددة"
 
 msgid "Run Out Cancel"
-msgstr ""
+msgstr "إلغاء نفاد التشغيل"
 
 msgid "Flying Height"
-msgstr ""
+msgstr "ارتفاع الطيران"
 
 msgid "Spin High Current"
-msgstr ""
+msgstr "تيار الدوران العالي"
 
 msgid "Spin Buzz"
-msgstr ""
+msgstr "دوّار الطنين"
 
 msgid "Offline Seek Performance"
-msgstr ""
+msgstr "أداء البحث غير المتصل"
 
 msgid "Disk Shift"
-msgstr ""
+msgstr "انزياح القرص"
 
 msgid "G-Sense Error Rate"
-msgstr ""
+msgstr "معدل خطأ حساس G"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Loaded Hours"
 msgstr "ساعات التحميل"
 
 msgid "Load/Unload Retry Count"
-msgstr ""
+msgstr "عدد محاولات إعادة التحميل/التفريغ"
 
 msgid "Load Friction"
-msgstr ""
+msgstr "احتكاك التحميل"
 
 msgid "Load/Unload Cycle Count"
-msgstr ""
+msgstr "عدد دورات التحميل/التفريغ"
 
 msgid "Load-in time"
-msgstr ""
+msgstr "وقت التحميل"
 
 msgid "Torque Amplification Count"
-msgstr ""
+msgstr "عدد تضخيم العزم"
 
 msgid "Power-Off Retract Count"
-msgstr ""
+msgstr "عدد عمليات الانسحاب عند إيقاف الطاقة"
 
 msgid "GMR Head Amplitude"
-msgstr ""
+msgstr "سعة رأس GMR"
 
 msgid "Endurance Remaining"
-msgstr ""
+msgstr "العمر المتبقي"
 
 msgid "Good Block Rate"
-msgstr ""
+msgstr "معدل الكتل الجيدة"
 
 msgid "Head Flying Hours"
-msgstr ""
+msgstr "ساعات طيران الرأس"
 
 msgid "Read Error Retry Rate"
-msgstr ""
+msgstr "معدل إعادة محاولة خطأ القراءة"
 
 msgid "Total LBAs Written"
-msgstr ""
+msgstr "إجمالي LBA المكتوبة"
 
 msgid "Total LBAs Read"
-msgstr ""
+msgstr "إجمالي LBA المقروءة"
 
 msgid "Wear leveling Count"
-msgstr ""
+msgstr "عدد موازنة التآكل"
 
 msgid "Total Used Reserved Block Count"
-msgstr ""
+msgstr "إجمالي عدد الكتل المحجوزة المستخدمة"
 
 msgid "Total Program Fail Count"
-msgstr ""
+msgstr "إجمالي عدد فشل الكتابة"
 
 msgid "Total Erase Fail Count"
-msgstr ""
+msgstr "إجمالي عدد فشل المسح"
 
 msgid "Available Reserved Space"
-msgstr ""
+msgstr "المساحة المحجوزة المتاحة"
 
 msgid "Program Fail Count"
-msgstr ""
+msgstr "عدد فشل الكتابة"
 
 msgid "Erase Fail Count"
-msgstr ""
+msgstr "عدد حالات فشل المسح"
 
 msgid "TA Counter Increased"
-msgstr ""
+msgstr "زيادة عداد TA"
 
 msgid "Total Unused Reserved Block Count"
-msgstr ""
+msgstr "إجمالي عدد كتل الاحتياطي غير المستخدمة"
 
 msgid ""
 "\n"
 "[UDisks2]\n"
 msgstr ""
+"\n"
+"[UDisks2]\n"
 
 msgid "Removable"
-msgstr ""
+msgstr "قابل للإزالة"
 
 msgid "Fixed"
-msgstr ""
+msgstr "ثابت"
 
 msgid "Ejectable"
-msgstr ""
+msgstr "قابل للإخراج"
 
 msgid "Self-monitoring (S.M.A.R.T.)"
-msgstr ""
+msgstr "المراقبة الذاتية (S.M.A.R.T.)"
 
 msgid "Power Management"
-msgstr ""
+msgstr "إدارة الطاقة"
 
 msgid "Advanced Power Management"
-msgstr ""
+msgstr "إدارة الطاقة المتقدمة"
 
 msgid "Automatic Acoustic Management"
-msgstr ""
+msgstr "إدارة الضوضاء التلقائية"
 
 #, c-format
 msgid ""
 "[Drive Information]\n"
 "Model=%s\n"
 msgstr ""
+"[معلومات القرص]\n"
+"النموذج=%s\n"
 
 #, c-format
 msgid ""
@@ -3111,54 +3215,61 @@ msgid ""
 "Size=%s\n"
 "Features=%s\n"
 msgstr ""
+"الإصدار=%s\n"
+"جهاز الكتلة=%s\n"
+"الرقم التسلسلي=%s\n"
+"الحجم=%s\n"
+"الميزات=%s\n"
 
 #, c-format
 msgid "Rotation Rate=%d RPM\n"
-msgstr ""
+msgstr "معدل الدوران=%d دورة/دقيقة\n"
 
 #, c-format
 msgid ""
 "Media=%s\n"
 "Media compatibility=%s\n"
 msgstr ""
+"الوسائط=%s\n"
+"توافق الوسائط=%s\n"
 
 #, c-format
 msgid "I/F Speed=%s, %s (%llu MHz)\n"
-msgstr ""
+msgstr "سرعة الواجهة=%s، %s (%llu ميغاهرتز)\n"
 
 #, c-format
 msgid "Connection bus=%s\n"
-msgstr ""
+msgstr "محطة الاتصال=%s\n"
 
 msgid "WWN"
-msgstr ""
+msgstr "WWN"
 
 msgid "EUI "
-msgstr ""
+msgstr "EUI "
 
 msgid "WWN / EUI"
-msgstr ""
+msgstr "WWN / EUI"
 
 #, c-format
 msgid "$^$%s=[%s] %s\n"
-msgstr ""
+msgstr "$^$%s=[%s] %s\n"
 
 msgid "IEEE OUI"
-msgstr ""
+msgstr "IEEE OUI"
 
 msgid "Lifetime exceeded"
-msgstr ""
+msgstr "تجاوز العمر الافتراضي"
 
 msgid "Normal"
-msgstr ""
+msgstr "طبيعي"
 
 #, c-format
 msgid "Warning >80%% used"
-msgstr ""
+msgstr "تحذير >80%% مستخدم"
 
 #, c-format
 msgid "Failing >90%% used"
-msgstr ""
+msgstr "فشل >90%% مستخدم"
 
 #, c-format
 msgid ""
@@ -3168,6 +3279,11 @@ msgid ""
 "MLC Flash Status=%s\n"
 "Pre EOL Status=%s\n"
 msgstr ""
+"[المراقبة الذاتية ExtCSD]\n"
+"تاريخ الإنتاج=%s\n"
+"حالة فلاش SLC=%s\n"
+"حالة فلاش MLC=%s\n"
+"حالة ما قبل نهاية العمر=%s\n"
 
 #, c-format
 msgid ""
@@ -3177,9 +3293,14 @@ msgid ""
 "Power on time=%lld days %lld hours\n"
 "Temperature=%d°C\n"
 msgstr ""
+"[المراقبة الذاتية (S.M.A.R.T.)]\n"
+"الحالة=%s\n"
+"القطاعات التالفة=%lld\n"
+"وقت التشغيل=%lld يوم %lld ساعة\n"
+"درجة الحرارة=%d°م\n"
 
 msgid "Failing"
-msgstr ""
+msgstr "فشل"
 
 # Matched against installed GNOME translation catalogs.
 msgid "OK"
@@ -3189,50 +3310,60 @@ msgid ""
 "[S.M.A.R.T. Attributes]\n"
 "Attribute=<tt>Value</tt>\n"
 msgstr ""
+"[خصائص S.M.A.R.T.]\n"
+"الخاصية=<tt>القيمة</tt>\n"
 
 msgid ""
 "[S.M.A.R.T. Attributes]\n"
 "Attribute=<tt>Value      / Normalized / Worst / Threshold</tt>\n"
 msgstr ""
+"[خصائص S.M.A.R.T.]\n"
+"الخاصية=<tt>القيمة      / المعيارية / الأسوأ / العتبة</tt>\n"
 
 #, c-format
 msgid "%lld sector"
 msgid_plural "%lld sectors"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
-msgstr[4] ""
-msgstr[5] ""
+msgstr[0] "%lld قطاع"
+msgstr[1] "%lld قطاعان"
+msgstr[2] "%lld قطاعات"
+msgstr[3] "%lld قطاعًا"
+msgstr[4] "%lld قطاعًا"
+msgstr[5] "%lld قطاع"
 
 #, c-format
 msgid "%s=<tt>%s</tt>\n"
-msgstr ""
+msgstr "%s=<tt>%s</tt>\n"
 
 #, c-format
 msgid "(%d) %s=<tt>%s</tt>\n"
-msgstr ""
+msgstr "(%d) %s=<tt>%s</tt>\n"
 
 #, c-format
 msgid ""
 "[Partition table]\n"
 "Type=%s\n"
 msgstr ""
+"[جدول التقسيمات]\n"
+"النوع=%s\n"
 
 #, c-format
 msgid "Partition %s=%s\n"
-msgstr ""
+msgstr "التقسيم %s=%s\n"
 
 msgid ""
 "\n"
 "[SCSI Disks]\n"
 msgstr ""
+"\n"
+"[أقراص SCSI]\n"
 
 #, c-format
 msgid ""
 "[Device Information]\n"
 "Model=%s\n"
 msgstr ""
+"[معلومات الجهاز]\n"
+"النموذج=%s\n"
 
 #, c-format
 msgid ""
@@ -3244,15 +3375,24 @@ msgid ""
 "ID=%d\n"
 "LUN=%d\n"
 msgstr ""
+"النوع=%s\n"
+"الإصدار=%s\n"
+"[متحكم SCSI]\n"
+"المتحكم=scsi%d\n"
+"القناة=%d\n"
+"المعرّف=%d\n"
+"LUN=%d\n"
 
 msgid ""
 "\n"
 "[IDE Disks]\n"
 msgstr ""
+"\n"
+"[أقراص IDE]\n"
 
 #, c-format
 msgid "Driver=%s\n"
-msgstr ""
+msgstr "المُشغّل=%s\n"
 
 #, c-format
 msgid ""
@@ -3260,6 +3400,9 @@ msgid ""
 "Media=%s\n"
 "Cache=%dkb\n"
 msgstr ""
+"اسم الجهاز=hd%c\n"
+"الوسائط=%s\n"
+"الخبيئة=%d ك.ب\n"
 
 #, c-format
 msgid ""
@@ -3267,1543 +3410,1559 @@ msgid ""
 "Physical=%s\n"
 "Logical=%s\n"
 msgstr ""
+"[الهندسة]\n"
+"فيزيائي=%s\n"
+"منطقي=%s\n"
 
 #, c-format
 msgid ""
 "[Capabilities]\n"
 "%s"
 msgstr ""
+"[القدرات]\n"
+"%s"
 
 #, c-format
 msgid ""
 "[Speeds]\n"
 "%s"
 msgstr ""
+"[السرعات]\n"
+"%s"
 
 msgid "Sub-class"
-msgstr ""
+msgstr "الفئة الفرعية"
 
 msgid "Mb/s"
-msgstr ""
+msgstr "Mb/s"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Manufacturer"
 msgstr "المُصنِّع"
 
 msgid "Max Current"
-msgstr ""
+msgstr "التيار الأقصى"
 
 msgid "mA"
-msgstr ""
+msgstr "mA"
 
 msgid "USB Version"
-msgstr ""
+msgstr "إصدار USB"
 
 msgid "Device Version"
-msgstr ""
+msgstr "إصدار الجهاز"
 
 msgid "No USB devices found."
-msgstr ""
+msgstr "لم يتم العثور على أجهزة USB."
 
 msgid "Model Name"
-msgstr ""
+msgstr "اسم النموذج"
 
 msgid "Family, model, stepping"
-msgstr ""
+msgstr "العائلة، النموذج، الخطوة"
 
 msgid "Microcode Version"
-msgstr ""
+msgstr "إصدار الكود المصغّر"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Configuration"
 msgstr "الإعدادات"
 
 msgid "Cache Size"
-msgstr ""
+msgstr "حجم ذاكرة التخزين المؤقت"
 
 msgid "kb"
-msgstr ""
+msgstr "kb"
 
 msgid "Bug Workarounds"
-msgstr ""
+msgstr "حلول تجاوز الأخطاء"
 
 msgid "Socket Information"
-msgstr ""
+msgstr "معلومات المقبس"
 
 msgid "CPU Socket"
-msgstr ""
+msgstr "مقبس المعالج"
 
 msgid "External Clock"
-msgstr ""
+msgstr "الساعة الخارجية"
 
 msgid "Max Frequency"
-msgstr ""
+msgstr "التردد الأقصى"
 
 msgid "Package Information"
-msgstr ""
+msgstr "معلومات الحزمة"
 
 msgctxt "x86-flag"
 msgid "Onboard FPU (floating point support)"
-msgstr ""
+msgstr "وحدة FPU مدمجة (دعم النقطة العائمة)"
 
 msgctxt "x86-flag"
 msgid "Virtual 8086 mode enhancements"
-msgstr ""
+msgstr "تحسينات وضع 8086 الافتراضي"
 
 msgctxt "x86-flag"
 msgid "Debugging Extensions (CR4.DE)"
-msgstr ""
+msgstr "امتدادات التصحيح (CR4.DE)"
 
 msgctxt "x86-flag"
 msgid "Page Size Extensions (4MB memory pages)"
-msgstr ""
+msgstr "امتدادات حجم الصفحة (صفحات ذاكرة 4MB)"
 
 msgctxt "x86-flag"
 msgid "Time Stamp Counter (RDTSC)"
-msgstr ""
+msgstr "عداد الطابع الزمني (RDTSC)"
 
 msgctxt "x86-flag"
 msgid "Model-Specific Registers (RDMSR, WRMSR)"
-msgstr ""
+msgstr "سجلات محددة النموذج (RDMSR، WRMSR)"
 
 msgctxt "x86-flag"
 msgid "Physical Address Extensions (support for more than 4GB of RAM)"
-msgstr ""
+msgstr "امتدادات عنوان فيزيائي (دعم أكثر من 4GB من RAM)"
 
 msgctxt "x86-flag"
 msgid "Machine Check Exception"
-msgstr ""
+msgstr "استثناء فحص الجهاز"
 
 msgctxt "x86-flag"
 msgid "CMPXCHG8 instruction (64-bit compare-and-swap)"
-msgstr ""
+msgstr "تعليمات CMPXCHG8 (مقارنة واستبدال 64-بت)"
 
 msgctxt "x86-flag"
 msgid "Onboard APIC"
-msgstr ""
+msgstr "وحدة APIC مدمجة"
 
 msgctxt "x86-flag"
 msgid "SYSENTER/SYSEXIT"
-msgstr ""
+msgstr "SYSENTER/SYSEXIT"
 
 msgctxt "x86-flag"
 msgid "Memory Type Range Registers"
-msgstr ""
+msgstr "سجلات نطاق نوع الذاكرة"
 
 msgctxt "x86-flag"
 msgid "Page Global Enable (global bit in PDEs and PTEs)"
-msgstr ""
+msgstr "تفعيل الصفحة العالمية (بت عالمي في PDEs و PTEs)"
 
 msgctxt "x86-flag"
 msgid "Machine Check Architecture"
-msgstr ""
+msgstr "بنية فحص الجهاز"
 
 msgctxt "x86-flag"
 msgid "CMOV instructions (conditional move) (also FCMOV)"
-msgstr ""
+msgstr "تعليمات CMOV (نقل مشروط) (أيضاً FCMOV)"
 
 msgctxt "x86-flag"
 msgid "Page Attribute Table"
-msgstr ""
+msgstr "جدول سمات الصفحة"
 
 msgctxt "x86-flag"
 msgid "36-bit PSEs (huge pages)"
-msgstr ""
+msgstr "PSEs 36-بت (صفحات ضخمة)"
 
 msgctxt "x86-flag"
 msgid "Processor serial number"
-msgstr ""
+msgstr "رقم تسلسلي للمعالج"
 
 msgctxt "x86-flag"
 msgid "Cache Line Flush instruction"
-msgstr ""
+msgstr "تعليمات مسح سطر الكاش"
 
 msgctxt "x86-flag"
 msgid ""
 "Debug Store (buffer for debugging and profiling instructions), or "
 "alternately: digital thermal sensor"
 msgstr ""
+"تخزين التصحيح (مخزن مؤقت لتعليمات التصحيح والتحليل)، أو بديلاً عن ذلك: "
+"مستشعر حراري رقمي"
 
 msgctxt "x86-flag"
 msgid "ACPI via MSR (temperature monitoring and clock speed modulation)"
-msgstr ""
+msgstr "ACPI عبر MSR (مراقبة درجة الحرارة وتعديل سرعة الساعة)"
 
 msgctxt "x86-flag"
 msgid "Multimedia Extensions"
-msgstr ""
+msgstr "امتدادات الوسائط المتعددة"
 
 msgctxt "x86-flag"
 msgid "FXSAVE/FXRSTOR, CR4.OSFXSR"
-msgstr ""
+msgstr "FXSAVE/FXRSTOR, CR4.OSFXSR"
 
 msgctxt "x86-flag"
 msgid "Intel SSE vector instructions"
-msgstr ""
+msgstr "أوامر متجهية Intel SSE"
 
 msgctxt "x86-flag"
 msgid "SSE2"
-msgstr ""
+msgstr "SSE2"
 
 msgctxt "x86-flag"
 msgid "CPU self snoop"
-msgstr ""
+msgstr "CPU استطلاع ذاتي"
 
 msgctxt "x86-flag"
 msgid "Hyper-Threading"
-msgstr ""
+msgstr "الخيوط الفائقة"
 
 msgctxt "x86-flag"
 msgid "Automatic clock control (Thermal Monitor)"
-msgstr ""
+msgstr "التحكم التلقائي في الساعة (مراقب حراري)"
 
 msgctxt "x86-flag"
 msgid ""
 "Intel Itanium Architecture 64-bit (not to be confused with Intel's 64-bit "
 "x86 architecture with flag x86-64 or \"AMD64\" bit indicated by flag lm)"
 msgstr ""
+"Intel معمارية Itanium 64-بت (لا تخلطها مع معمارية x86 ذات 64-بت الخاصة بـ "
+"Intel والتي تحمل علم x86-64 أو بت \"AMD64\" الذي يحدده علم lm)"
 
 msgctxt "x86-flag"
 msgid "Pending Break Enable (PBE# pin) wakeup support"
-msgstr ""
+msgstr "دعم الاستيقاظ عند تمكين كسر معلّق (دبوس PBE#)"
 
 msgctxt "x86-flag"
 msgid "SYSCALL (Fast System Call) and SYSRET (Return From Fast System Call)"
-msgstr ""
+msgstr "SYSCALL (نظام استدعاء سريع) و SYSRET (العودة من نظام استدعاء سريع)"
 
 msgctxt "x86-flag"
 msgid "Multiprocessing Capable."
-msgstr ""
+msgstr "قادر على المعالجة المتعددة."
 
 msgctxt "x86-flag"
 msgid "Execute Disable"
-msgstr ""
+msgstr "تعطيل التنفيذ"
 
 msgctxt "x86-flag"
 msgid "AMD MMX extensions"
-msgstr ""
+msgstr "امتدادات AMD MMX"
 
 msgctxt "x86-flag"
 msgid "FXSAVE/FXRSTOR optimizations"
-msgstr ""
+msgstr "تحسينات FXSAVE/FXRSTOR"
 
 msgctxt "x86-flag"
 msgid "One GB pages (allows hugepagesz=1G)"
-msgstr ""
+msgstr "صفحات GB واحدة (تسمح بـ hugepagesz=1G)"
 
 msgctxt "x86-flag"
 msgid "Read Time-Stamp Counter and Processor ID"
-msgstr ""
+msgstr "قراءة عداد الطابع الزمني ومعالج ID"
 
 msgctxt "x86-flag"
 msgid "Long Mode (x86-64: amd64, also known as Intel 64, i.e. 64-bit capable)"
 msgstr ""
+"الوضع الطويل (x86-64: amd64، المعروف أيضاً بـ Intel 64، أي قادر على 64-بت)"
 
 msgctxt "x86-flag"
 msgid "3DNow! (AMD vector instructions, competing with Intel's SSE1)"
-msgstr ""
+msgstr "3DNow! (أوامر متجهية AMD، تتنافس مع SSE1 الخاصة بـ Intel)"
 
 msgctxt "x86-flag"
 msgid "AMD 3DNow! extensions"
-msgstr ""
+msgstr "امتدادات 3DNow! AMD"
 
 msgctxt "x86-flag"
 msgid "CPU in recovery mode"
-msgstr ""
+msgstr "CPU في وضع الاسترداد"
 
 msgctxt "x86-flag"
 msgid "Longrun power control"
-msgstr ""
+msgstr "التحكم في الطاقة طويل المدى"
 
 msgctxt "x86-flag"
 msgid "LongRun table interface"
-msgstr ""
+msgstr "واجهة جدول LongRun"
 
 msgctxt "x86-flag"
 msgid "Cyrix MMX extensions"
-msgstr ""
+msgstr "امتدادات Cyrix MMX"
 
 msgctxt "x86-flag"
 msgid "AMD K6 nonstandard MTRRs"
-msgstr ""
+msgstr "MTRRs غير قياسية لـ AMD K6"
 
 msgctxt "x86-flag"
 msgid "Cyrix ARRs (= MTRRs)"
-msgstr ""
+msgstr "مسجّلات ARR من Cyrix (تقابل MTRR)"
 
 msgctxt "x86-flag"
 msgid "Centaur MCRs (= MTRRs)"
-msgstr ""
+msgstr "مسجّلات MCR من Centaur (تقابل MTRR)"
 
 msgctxt "x86-flag"
 msgid "TSC ticks at a constant rate"
-msgstr ""
+msgstr "TSC نبضات بمعدل ثابت"
 
 msgctxt "x86-flag"
 msgid "SMP kernel running on UP"
-msgstr ""
+msgstr "نواة SMP تعمل على UP"
 
 msgctxt "x86-flag"
 msgid "Always-Running Timer"
-msgstr ""
+msgstr "مؤقت يعمل دائمًا"
 
 msgctxt "x86-flag"
 msgid "Intel Architectural PerfMon"
-msgstr ""
+msgstr "Intel مراقبة الأداء المعمارية"
 
 msgctxt "x86-flag"
 msgid "Precise-Event Based Sampling"
-msgstr ""
+msgstr "عينة مبنية على أحداث دقيقة"
 
 msgctxt "x86-flag"
 msgid "Branch Trace Store"
-msgstr ""
+msgstr "تخزين تتبع الفروع"
 
 msgctxt "x86-flag"
 msgid "rep microcode works well"
-msgstr ""
+msgstr "يعمل microcode الخاص بـ rep بشكل جيد"
 
 msgctxt "x86-flag"
 msgid "AMD accumulated power mechanism"
-msgstr ""
+msgstr "آلية الطاقة المتراكمة لـ AMD"
 
 msgctxt "x86-flag"
 msgid "The NOPL (0F 1F) instructions"
-msgstr ""
+msgstr "أوامر NOPL (0F 1F)"
 
 msgctxt "x86-flag"
 msgid "cpu topology enum extensions"
-msgstr ""
+msgstr "امتدادات تعداد بنية المعالج"
 
 msgctxt "x86-flag"
 msgid "TSC is known to be reliable"
-msgstr ""
+msgstr "TSC معروف بأنه موثوق"
 
 msgctxt "x86-flag"
 msgid "TSC does not stop in C states"
-msgstr ""
+msgstr "TSC لا يتوقف في حالات C"
 
 msgctxt "x86-flag"
 msgid "CPU has CPUID instruction itself"
-msgstr ""
+msgstr "CPU يحتوي على أمر CPUID نفسه"
 
 msgctxt "x86-flag"
 msgid "has extended APICID (8 bits)"
-msgstr ""
+msgstr "يحتوي على امتداد APICID (8 بت)"
 
 msgctxt "x86-flag"
 msgid "multi-node processor"
-msgstr ""
+msgstr "معالج متعدد العقد"
 
 msgctxt "x86-flag"
 msgid "APERFMPERF"
-msgstr ""
+msgstr "APERFMPERF"
 
 msgctxt "x86-flag"
 msgid "Non lazy FPU restore"
-msgstr ""
+msgstr "استعادة FPU غير الكسولة"
 
 msgctxt "x86-flag"
 msgid "TSC doesn't stop in S3 state"
-msgstr ""
+msgstr "TSC لا يتوقف في حالة S3"
 
 msgctxt "x86-flag"
 msgid "TSC has known frequency"
-msgstr ""
+msgstr "TSC له تردد معروف"
 
 msgctxt "x86-flag"
 msgid "CPU has recoverable machine checks"
-msgstr ""
+msgstr "CPU لديه فحوصات جهاز قابلة للاسترداد"
 
 msgctxt "x86-flag"
 msgid "SSE-3 (\"Prescott New Instructions\")"
-msgstr ""
+msgstr "SSE-3 (\"أوامر Prescott الجديدة\")"
 
 msgctxt "x86-flag"
 msgid ""
 "Perform a Carry-Less Multiplication of Quadword instruction - accelerator "
 "for GCM)"
-msgstr ""
+msgstr "تنفيذ عملية ضرب بدون حمل لكلمة رباعية - مُسرِّع لـ GCM)"
 
 msgctxt "x86-flag"
 msgid "64-bit Debug Store"
-msgstr ""
+msgstr "تخزين تصحيح 64-بت"
 
 msgctxt "x86-flag"
 msgid "Monitor/Mwait support (Intel SSE3 supplements)"
-msgstr ""
+msgstr "دعم MONITOR/MWAIT (مكمّلات Intel SSE3)"
 
 msgctxt "x86-flag"
 msgid "CPL Qual. Debug Store"
-msgstr ""
+msgstr "تخزين تصحيح CPL محسّن"
 
 msgctxt "x86-flag"
 msgid "Hardware virtualization, Intel VMX"
-msgstr ""
+msgstr "تطبيع الأجهزة، Intel VMX"
 
 msgctxt "x86-flag"
 msgid "Safer mode TXT (TPM support)"
-msgstr ""
+msgstr "وضع TXT الأكثر أماناً (دعم TPM)"
 
 msgctxt "x86-flag"
 msgid "Enhanced SpeedStep"
-msgstr ""
+msgstr "SpeedStep المحسّن"
 
 msgctxt "x86-flag"
 msgid "Thermal Monitor 2"
-msgstr ""
+msgstr "مراقب حراري 2"
 
 msgctxt "x86-flag"
 msgid "Supplemental SSE-3"
-msgstr ""
+msgstr "SSE-3 الإضافي"
 
 msgctxt "x86-flag"
 msgid "Context ID"
-msgstr ""
+msgstr "سياق ID"
 
 msgctxt "x86-flag"
 msgid "silicon debug"
-msgstr ""
+msgstr "تصحيح السيليكون"
 
 msgctxt "x86-flag"
 msgid "Fused multiply-add"
-msgstr ""
+msgstr "ضرب-جمع مدمج"
 
 msgctxt "x86-flag"
 msgid "CMPXCHG16B"
-msgstr ""
+msgstr "CMPXCHG16B"
 
 msgctxt "x86-flag"
 msgid "Send Task Priority Messages"
-msgstr ""
+msgstr "إرسال رسائل أولوية المهام"
 
 msgctxt "x86-flag"
 msgid "Performance Capabilities"
-msgstr ""
+msgstr "إمكانات الأداء"
 
 msgctxt "x86-flag"
 msgid "Process Context Identifiers"
-msgstr ""
+msgstr "معرّفات سياق العملية"
 
 msgctxt "x86-flag"
 msgid "Direct Cache Access"
-msgstr ""
+msgstr "الوصول المباشر إلى ذاكرة التخزين المؤقت"
 
 msgctxt "x86-flag"
 msgid "SSE-4.1"
-msgstr ""
+msgstr "SSE-4.1"
 
 msgctxt "x86-flag"
 msgid "SSE-4.2"
-msgstr ""
+msgstr "SSE-4.2"
 
 msgctxt "x86-flag"
 msgid "x2APIC"
-msgstr ""
+msgstr "x2APIC"
 
 msgctxt "x86-flag"
 msgid "Move Data After Swapping Bytes instruction"
-msgstr ""
+msgstr "تعليمات نقل البيانات بعد تبديل البايتات"
 
 msgctxt "x86-flag"
 msgid ""
 "Return the Count of Number of Bits Set to 1 instruction (Hamming weight, "
 "i.e. bit count)"
-msgstr ""
+msgstr "تعليمات إرجاع عدد البتات المضبوطة على 1 (وزن هامينغ، أي عدد البتات)"
 
 msgctxt "x86-flag"
 msgid "Tsc deadline timer"
-msgstr ""
+msgstr "مؤقّت مهلة TSC"
 
 msgctxt "x86-flag"
 msgid "Advanced Encryption Standard"
-msgstr ""
+msgstr "معيار التشفير المتقدم"
 
 msgctxt "x86-flag"
 msgid "Advanced Encryption Standard (New Instructions)"
-msgstr ""
+msgstr "معيار التشفير المتقدم (تعليمات جديدة)"
 
 msgctxt "x86-flag"
 msgid "Save Processor Extended States: also provides XGETBY,XRSTOR,XSETBY"
-msgstr ""
+msgstr "حفظ حالات المعالج الممتدة: يوفر أيضًا XGETBY,XRSTOR,XSETBY"
 
 msgctxt "x86-flag"
 msgid "Advanced Vector Extensions"
-msgstr ""
+msgstr "امتدادات المتجهات المتقدمة"
 
 msgctxt "x86-flag"
 msgid "16-bit fp conversions (CVT16)"
-msgstr ""
+msgstr "تحويلات fp 16-بت (CVT16)"
 
 msgctxt "x86-flag"
 msgid "Read Random Number from hardware random number generator instruction"
-msgstr ""
+msgstr "تعليمات قراءة رقم عشوائي من مولّد الأرقام العشوائية المادي"
 
 msgctxt "x86-flag"
 msgid "Running on a hypervisor"
-msgstr ""
+msgstr "يعمل على مُضيف افتراضي"
 
 msgctxt "x86-flag"
 msgid "Random Number Generator present (xstore)"
-msgstr ""
+msgstr "مولّد الأرقام العشوائية موجود (xstore)"
 
 msgctxt "x86-flag"
 msgid "Random Number Generator enabled"
-msgstr ""
+msgstr "مولّد الأرقام العشوائية مفعّل"
 
 msgctxt "x86-flag"
 msgid "on-CPU crypto (xcrypt)"
-msgstr ""
+msgstr "التشفير داخل المعالج (xcrypt)"
 
 msgctxt "x86-flag"
 msgid "on-CPU crypto enabled"
-msgstr ""
+msgstr "تشفير على CPU مفعّل"
 
 msgctxt "x86-flag"
 msgid "Advanced Cryptography Engine v2"
-msgstr ""
+msgstr "محرك التشفير المتقدم v2"
 
 msgctxt "x86-flag"
 msgid "ACE v2 enabled"
-msgstr ""
+msgstr "ACE v2 مفعّل"
 
 msgctxt "x86-flag"
 msgid "PadLock Hash Engine"
-msgstr ""
+msgstr "محرك تجزئة PadLock"
 
 msgctxt "x86-flag"
 msgid "PHE enabled"
-msgstr ""
+msgstr "PHE مفعّل"
 
 msgctxt "x86-flag"
 msgid "PadLock Montgomery Multiplier"
-msgstr ""
+msgstr "مضاعف مونتغمري PadLock"
 
 msgctxt "x86-flag"
 msgid "PMM enabled"
-msgstr ""
+msgstr "PMM مفعّل"
 
 msgctxt "x86-flag"
 msgid "Load AH from Flags (LAHF) and Store AH into Flags (SAHF) in long mode"
 msgstr ""
+"تحميل AH من الأعلام (LAHF) وتخزين AH في الأعلام (SAHF) في الوضع الطويل"
 
 msgctxt "x86-flag"
 msgid "If yes HyperThreading not valid"
-msgstr ""
+msgstr "إذا كان كذلك، فإن الخيوط الفائقة غير صالحة"
 
 msgctxt "x86-flag"
 msgid "\"Secure virtual machine\": AMD-V"
-msgstr ""
+msgstr "\"آلة افتراضية آمنة\": AMD-V"
 
 msgctxt "x86-flag"
 msgid "Extended APIC space"
-msgstr ""
+msgstr "مساحة APIC الموسعة"
 
 msgctxt "x86-flag"
 msgid "CR8 in 32-bit mode"
-msgstr ""
+msgstr "CR8 في وضع 32-بت"
 
 msgctxt "x86-flag"
 msgid "Advanced Bit Manipulation"
-msgstr ""
+msgstr "التلاعب المتقدم بالبتات"
 
 msgctxt "x86-flag"
 msgid "SSE-4A"
-msgstr ""
+msgstr "SSE-4A"
 
 msgctxt "x86-flag"
 msgid ""
 "indicates if a GP exception is generated when some legacy SSE instructions "
 "operate on unaligned data"
 msgstr ""
+"يشير إلى ما إذا كان يتم إنشاء استثناء GP عندما تعمل بعض تعليمات SSE "
+"التقليدية على بيانات غير محاذاة"
 
 msgctxt "x86-flag"
 msgid "3DNow prefetch instructions"
-msgstr ""
+msgstr "تعليمات الاستباق 3DNow"
 
 msgctxt "x86-flag"
 msgid ""
 "indicates OS Visible Workaround, which allows the OS to work around "
 "processor errata."
 msgstr ""
+"يشير إلى OS إجراء تصحيح مرئي، مما يسمح لـ OS بالتعامل مع أخطاء المعالج."
 
 msgctxt "x86-flag"
 msgid "Instruction Based Sampling"
-msgstr ""
+msgstr "العينات القائمة على التعليمات"
 
 msgctxt "x86-flag"
 msgid "extended AVX instructions"
-msgstr ""
+msgstr "تعليمات AVX الموسعة"
 
 msgctxt "x86-flag"
 msgid "SKINIT/STGI instructions"
-msgstr ""
+msgstr "تعليمات SKINIT/STGI"
 
 msgctxt "x86-flag"
 msgid "Watchdog timer"
-msgstr ""
+msgstr "مؤقت المراقب"
 
 msgctxt "x86-flag"
 msgid "Light Weight Profiling"
-msgstr ""
+msgstr "التحليل الخفيف"
 
 msgctxt "x86-flag"
 msgid "4 operands MAC instructions"
-msgstr ""
+msgstr "4 عمليات MAC تعليمات"
 
 msgctxt "x86-flag"
 msgid "translation cache extension"
-msgstr ""
+msgstr "امتداد ذاكرة التخزين المؤقت للترجمة"
 
 msgctxt "x86-flag"
 msgid "NodeId MSR"
-msgstr ""
+msgstr "معرّف العقدة MSR"
 
 msgctxt "x86-flag"
 msgid "Trailing Bit Manipulation"
-msgstr ""
+msgstr "التلاعب بالبتات المتأخرة"
 
 msgctxt "x86-flag"
 msgid "Topology Extensions CPUID leafs"
-msgstr ""
+msgstr "امتدادات البنية CPUID أوراق"
 
 msgctxt "x86-flag"
 msgid "Core Performance Counter Extensions"
-msgstr ""
+msgstr "امتدادات عداد أداء النواة"
 
 msgctxt "x86-flag"
 msgid "NB Performance Counter Extensions"
-msgstr ""
+msgstr "امتدادات عداد أداء NB"
 
 msgctxt "x86-flag"
 msgid "data breakpoint extension"
-msgstr ""
+msgstr "امتداد نقطة التوقف للبيانات"
 
 msgctxt "x86-flag"
 msgid "performance time-stamp counter"
-msgstr ""
+msgstr "عداد الطابع الزمني للأداء"
 
 msgctxt "x86-flag"
 msgid "L2 Performance Counter Extensions"
-msgstr ""
+msgstr "امتدادات عداد أداء L2"
 
 msgctxt "x86-flag"
 msgid "MWAIT extension (MONITORX/MWAITX)"
-msgstr ""
+msgstr "امتداد MWAIT (MONITORX/MWAITX)"
 
 msgctxt "x86-flag"
 msgid "Intel CPUID Faulting"
-msgstr ""
+msgstr "Intel CPUID حدوث عطل"
 
 msgctxt "x86-flag"
 msgid "AMD Core Performance Boost"
-msgstr ""
+msgstr "AMD تعزيز أداء النواة"
 
 msgctxt "x86-flag"
 msgid "IA32_ENERGY_PERF_BIAS support"
-msgstr ""
+msgstr "دعم IA32_ENERGY_PERF_BIAS"
 
 msgctxt "x86-flag"
 msgid "AMD HW-PState"
-msgstr ""
+msgstr "حالات أداء عتادية من AMD ‏(HW-PState)"
 
 msgctxt "x86-flag"
 msgid "AMD ProcFeedbackInterface"
-msgstr ""
+msgstr "AMD واجهة ملاحظات المعالج"
 
 msgctxt "x86-flag"
 msgid "Intel Processor Tracing"
-msgstr ""
+msgstr "Intel تتبع المعالج"
 
 msgctxt "x86-flag"
 msgid "Kernel PAge Table Isolation Enabled"
-msgstr ""
+msgstr "تمكين عزل جداول صفحات النواة"
 
 msgctxt "x86-flag"
 msgid "Set/clear IBRS on kernel entry/exit"
-msgstr ""
+msgstr "تعيين/مسح IBRS عند الدخول/الخروج من النواة"
 
 msgctxt "x86-flag"
 msgid "Speculative Store Bypass Disable"
-msgstr ""
+msgstr "تعطيل تجاوز التخزين التخميني"
 
 msgctxt "x86-flag"
 msgid "Indirect Branch Restricted Speculation"
-msgstr ""
+msgstr "تقييد التخمين للفروع غير المباشرة"
 
 msgctxt "x86-flag"
 msgid "Indirect Branch Prediction Barrier without guaranteed RSB flush"
-msgstr ""
+msgstr "حاجز توقع الفروع غير المباشرة بدون ضمان RSB"
 
 msgctxt "x86-flag"
 msgid "Single Thread Indirect Branch Predictors"
-msgstr ""
+msgstr "متنبئات الفروع غير المباشرة أحادية الخيط"
 
 msgctxt "x86-flag"
 msgid "Enhanced IBRS"
-msgstr ""
+msgstr "IBRS المعزز"
 
 msgctxt "x86-flag"
 msgid "Intel TPR Shadow"
-msgstr ""
+msgstr "ظل Intel TPR"
 
 msgctxt "x86-flag"
 msgid "Intel Virtual NMI"
-msgstr ""
+msgstr "Intel افتراضي NMI"
 
 msgctxt "x86-flag"
 msgid "Intel FlexPriority"
-msgstr ""
+msgstr "Intel FlexPriority"
 
 msgctxt "x86-flag"
 msgid "Intel Extended Page Table"
-msgstr ""
+msgstr "جدول الصفحات الممتد Intel"
 
 msgctxt "x86-flag"
 msgid "Intel Virtual Processor ID"
-msgstr ""
+msgstr "معالج Intel افتراضي ID"
 
 msgctxt "x86-flag"
 msgid "prefer VMMCALL to VMCALL"
-msgstr ""
+msgstr "تفضيل VMMCALL على VMCALL"
 
 msgctxt "x86-flag"
 msgid "Intel Extended Page Table access-dirty bit"
-msgstr ""
+msgstr "بت الوصول-المتسخ للوصول إلى جدول الصفحات الممتد Intel"
 
 msgctxt "x86-flag"
 msgid "AVX512 BFLOAT16 instructions"
-msgstr ""
+msgstr "تعليمات AVX512 BFLOAT16"
 
 msgctxt "x86-flag"
 msgid "{RD/WR}{FS/GS}BASE instructions"
-msgstr ""
+msgstr "تعليمات {RD/WR}{FS/GS}BASE"
 
 msgctxt "x86-flag"
 msgid "TSC adjustment MSR"
-msgstr ""
+msgstr "تعديل TSC MSR"
 
 msgctxt "x86-flag"
 msgid "Software Guard Extensions"
-msgstr ""
+msgstr "امتدادات الحارس البرمجية"
 
 msgctxt "x86-flag"
 msgid "1st group bit manipulation extensions"
-msgstr ""
+msgstr "امتدادات معالجة البتات للمجموعة الأولى"
 
 msgctxt "x86-flag"
 msgid "Hardware Lock Elision"
-msgstr ""
+msgstr "إسقاط القفل العتادي"
 
 msgctxt "x86-flag"
 msgid "AVX2 instructions"
-msgstr ""
+msgstr "تعليمات AVX2"
 
 msgctxt "x86-flag"
 msgid "Supervisor Mode Execution Protection"
-msgstr ""
+msgstr "حماية تنفيذ وضع المشرف"
 
 msgctxt "x86-flag"
 msgid "2nd group bit manipulation extensions"
-msgstr ""
+msgstr "امتدادات معالجة بتات المجموعة الثانية"
 
 msgctxt "x86-flag"
 msgid "Enhanced REP MOVSB/STOSB"
-msgstr ""
+msgstr "REP MOVSB/STOSB المحسّنة"
 
 msgctxt "x86-flag"
 msgid "Invalidate Processor Context ID"
-msgstr ""
+msgstr "إبطال سياق المعالج ID"
 
 msgctxt "x86-flag"
 msgid "Invalidate Processor Context ID (Single)"
-msgstr ""
+msgstr "إبطال سياق المعالج ID (أحادي)"
 
 msgctxt "x86-flag"
 msgid "Restricted Transactional Memory"
-msgstr ""
+msgstr "ذاكرة معاملات مقيدة"
 
 msgctxt "x86-flag"
 msgid "Cache QoS Monitoring"
-msgstr ""
+msgstr "مراقبة جودة خدمة ذاكرة التخزين المؤقت"
 
 msgctxt "x86-flag"
 msgid "Memory Protection Extension"
-msgstr ""
+msgstr "امتداد حماية الذاكرة"
 
 msgctxt "x86-flag"
 msgid "AVX-512 foundation"
-msgstr ""
+msgstr "أساس AVX-512"
 
 msgctxt "x86-flag"
 msgid "AVX-512 Double/Quad instructions"
-msgstr ""
+msgstr "تعليمات AVX-512 المزدوجة/الرباعية"
 
 msgctxt "x86-flag"
 msgid "The RDSEED instruction"
-msgstr ""
+msgstr "تعليمات RDSEED"
 
 msgctxt "x86-flag"
 msgid "The ADCX and ADOX instructions"
-msgstr ""
+msgstr "تعليمات ADCX وADOX"
 
 msgctxt "x86-flag"
 msgid "Supervisor Mode Access Prevention"
-msgstr ""
+msgstr "منع وصول وضع المشرف"
 
 msgctxt "x86-flag"
 msgid "AVX-512 Integer Fused Multiply-Add instructions"
-msgstr ""
+msgstr "تعليمات الضرب والإضافة المدمجة للأعداد الصحيحة AVX-512"
 
 msgctxt "x86-flag"
 msgid "CLFLUSHOPT instruction"
-msgstr ""
+msgstr "تعليمات CLFLUSHOPT"
 
 msgctxt "x86-flag"
 msgid "CLWB instruction"
-msgstr ""
+msgstr "تعليمات CLWB"
 
 msgctxt "x86-flag"
 msgid "AVX-512 Prefetch"
-msgstr ""
+msgstr "جلب مسبق AVX-512"
 
 msgctxt "x86-flag"
 msgid "AVX-512 Exponential and Reciprocal"
-msgstr ""
+msgstr "AVX-512 الأسّي والمضاد"
 
 msgctxt "x86-flag"
 msgid "AVX-512 Conflict Detection"
-msgstr ""
+msgstr "كشف تعارض AVX-512"
 
 msgctxt "x86-flag"
 msgid "SHA1/SHA256 Instruction Extensions"
-msgstr ""
+msgstr "امتدادات تعليمات SHA1/SHA256"
 
 msgctxt "x86-flag"
 msgid "AVX-512 Byte/Word instructions"
-msgstr ""
+msgstr "تعليمات بايت/كلمة AVX-512"
 
 msgctxt "x86-flag"
 msgid "AVX-512 128/256 Vector Length extensions"
-msgstr ""
+msgstr "امتدادات طول متجه AVX-512 128/256"
 
 msgctxt "x86-flag"
 msgid "VERW clears CPU buffers"
-msgstr ""
+msgstr "VERW يمسح مخازن CPU الوسيطة"
 
 msgctxt "x86-flag"
 msgid "Flush L1D cache"
-msgstr ""
+msgstr "إفراغ ذاكرة L1D الوسيطة"
 
 msgctxt "x86-flag"
 msgid "IA32_ARCH_CAPABILITIES MSR (Intel)"
-msgstr ""
+msgstr "مسجّل IA32_ARCH_CAPABILITIES الخاص بالطراز (Intel)"
 
 msgctxt "x86-flag"
 msgid "Optimized XSAVE"
-msgstr ""
+msgstr "XSAVE مُحسَّن"
 
 msgctxt "x86-flag"
 msgid "XSAVEC"
-msgstr ""
+msgstr "XSAVEC"
 
 msgctxt "x86-flag"
 msgid "XGETBV with ECX = 1"
-msgstr ""
+msgstr "XGETBV مع ECX = 1"
 
 msgctxt "x86-flag"
 msgid "XSAVES/XRSTORS"
-msgstr ""
+msgstr "XSAVES/XRSTORS"
 
 msgctxt "x86-flag"
 msgid "LLC QoS"
-msgstr ""
+msgstr "جودة الخدمة LLC"
 
 msgctxt "x86-flag"
 msgid "LLC occupancy monitoring"
-msgstr ""
+msgstr "مراقبة إشغال LLC"
 
 msgctxt "x86-flag"
 msgid "LLC total MBM monitoring"
-msgstr ""
+msgstr "مراقبة إجمالي LLC MBM"
 
 msgctxt "x86-flag"
 msgid "LLC local MBM monitoring"
-msgstr ""
+msgstr "مراقبة LLC المحلية MBM"
 
 msgctxt "x86-flag"
 msgid "AC for split lock"
-msgstr ""
+msgstr "AC لقفل التقسيم"
 
 msgctxt "x86-flag"
 msgid "CLZERO instruction"
-msgstr ""
+msgstr "تعليمات CLZERO"
 
 msgctxt "x86-flag"
 msgid "instructions retired performance counter"
-msgstr ""
+msgstr "عداد أداء التعليمات المنفذة"
 
 msgctxt "x86-flag"
 msgid "Always save/restore FP error pointers"
-msgstr ""
+msgstr "احفظ/استعد مؤشرات أخطاء FP دائمًا"
 
 msgctxt "x86-flag"
 msgid "WBNOINVD instruction"
-msgstr ""
+msgstr "تعليمات WBNOINVD"
 
 msgctxt "x86-flag"
 msgid "digital thermal sensor"
-msgstr ""
+msgstr "مستشعر حراري رقمي"
 
 msgctxt "x86-flag"
 msgid "Intel Dynamic Acceleration"
-msgstr ""
+msgstr "التسريع الديناميكي Intel"
 
 msgctxt "x86-flag"
 msgid "Always Running APIC Timer"
-msgstr ""
+msgstr "مؤقّت APIC يعمل دائمًا"
 
 msgctxt "x86-flag"
 msgid "Intel Power Limit Notification"
-msgstr ""
+msgstr "إشعار حد الطاقة Intel"
 
 msgctxt "x86-flag"
 msgid "Intel Package Thermal Status"
-msgstr ""
+msgstr "حالة الحرارة الحزمة Intel"
 
 msgctxt "x86-flag"
 msgid "Intel Hardware P-states"
-msgstr ""
+msgstr "حالات P العتادية Intel"
 
 msgctxt "x86-flag"
 msgid "HWP notification"
-msgstr ""
+msgstr "إشعار HWP"
 
 msgctxt "x86-flag"
 msgid "HWP Activity Window"
-msgstr ""
+msgstr "نافذة النشاط HWP"
 
 msgctxt "x86-flag"
 msgid "HWP Energy Performance Preference"
-msgstr ""
+msgstr "تفضيل أداء الطاقة HWP"
 
 msgctxt "x86-flag"
 msgid "HWP package-level request"
-msgstr ""
+msgstr "طلب مستوى الحزمة HWP"
 
 msgctxt "x86-flag"
 msgid "AMD Nested Page Table support"
-msgstr ""
+msgstr "دعم جدول الصفحات المتداخلة AMD"
 
 msgctxt "x86-flag"
 msgid "AMD LBR Virtualization support"
-msgstr ""
+msgstr "دعم الافتراض AMD LBR"
 
 msgctxt "x86-flag"
 msgid "AMD SVM locking MSR"
-msgstr ""
+msgstr "قفل AMD SVM MSR"
 
 msgctxt "x86-flag"
 msgid "AMD SVM next_rip save"
-msgstr ""
+msgstr "حفظ next_rip في AMD SVM"
 
 msgctxt "x86-flag"
 msgid "AMD TSC scaling support"
-msgstr ""
+msgstr "دعم التحجيم AMD TSC"
 
 msgctxt "x86-flag"
 msgid "AMD VMCB clean bits support"
-msgstr ""
+msgstr "دعم بتات التنظيف AMD VMCB"
 
 msgctxt "x86-flag"
 msgid "AMD flush-by-ASID support"
-msgstr ""
+msgstr "دعم التفريغ حسب AMD ASID"
 
 msgctxt "x86-flag"
 msgid "AMD Decode Assists support"
-msgstr ""
+msgstr "دعم مساعدات فك الترميز AMD"
 
 msgctxt "x86-flag"
 msgid "AMD filtered pause intercept"
-msgstr ""
+msgstr "اعتراض الإيقاف المؤقت المفلتر AMD"
 
 msgctxt "x86-flag"
 msgid "AMD pause filter threshold"
-msgstr ""
+msgstr "عتبة فلتر الإيقاف المؤقت AMD"
 
 msgctxt "x86-flag"
 msgid "Virtual Interrupt Controller"
-msgstr ""
+msgstr "متحكم المقاطعات الافتراضي"
 
 msgctxt "x86-flag"
 msgid "Virtual VMSAVE VMLOAD"
-msgstr ""
+msgstr "افتراضية VMSAVE VMLOAD"
 
 msgctxt "x86-flag"
 msgid "AVX512 Vector Bit Manipulation instructions"
-msgstr ""
+msgstr "تعليمات معالجة بتات المتجهات AVX512"
 
 msgctxt "x86-flag"
 msgid "User Mode Instruction Protection"
-msgstr ""
+msgstr "حماية تعليمات وضع المستخدم"
 
 msgctxt "x86-flag"
 msgid "Protection Keys for Userspace"
-msgstr ""
+msgstr "مفاتيح الحماية لفضاء المستخدم"
 
 msgctxt "x86-flag"
 msgid "OS Protection Keys Enable"
-msgstr ""
+msgstr "تفعيل مفاتيح الحماية OS"
 
 msgctxt "x86-flag"
 msgid "Additional AVX512 Vector Bit Manipulation instructions"
-msgstr ""
+msgstr "تعليمات إضافية لمعالجة بتات المتجهات AVX512"
 
 msgctxt "x86-flag"
 msgid "Galois Field New instructions"
-msgstr ""
+msgstr "تعليمات جديدة لحقل غالوا"
 
 msgctxt "x86-flag"
 msgid "Vector AES"
-msgstr ""
+msgstr "متجه AES"
 
 msgctxt "x86-flag"
 msgid "Carry-Less Multiplication Double QuadWord"
-msgstr ""
+msgstr "ضرب بدون حمل مزدوج رباعي الكلمة"
 
 msgctxt "x86-flag"
 msgid "Vector Neural Network Instructions"
-msgstr ""
+msgstr "تعليمات الشبكة العصبية المتجهية"
 
 msgctxt "x86-flag"
 msgid "Support for VPOPCNT[B,W] and VPSHUF-BITQMB instructions"
-msgstr ""
+msgstr "دعم لتعليمات VPOPCNT[B,W] و VPSHUF-BITQMB"
 
 msgctxt "x86-flag"
 msgid "POPCNT for vectors of DW/DQ"
-msgstr ""
+msgstr "POPCNT لمتجهات من DW/DQ"
 
 msgctxt "x86-flag"
 msgid "RDPID instruction"
-msgstr ""
+msgstr "تعليمات RDPID"
 
 msgctxt "x86-flag"
 msgid "Software Guard Extensions Launch Control"
-msgstr ""
+msgstr "تحكم في إطلاق امتدادات الحارس البرمجية"
 
 msgctxt "x86-flag"
 msgid "MCA overflow recovery support"
-msgstr ""
+msgstr "دعم لاستعادة تجاوز MCA"
 
 msgctxt "x86-flag"
 msgid "uncorrectable error containment and recovery"
-msgstr ""
+msgstr "احتواء واستعادة الأخطاء غير القابلة للإصلاح"
 
 msgctxt "x86-flag"
 msgid "Scalable MCA"
-msgstr ""
+msgstr "MCA قابلة للتوسع"
 
 msgctxt "x86-flag"
 msgid "Fast Short Rep Mov"
-msgstr ""
+msgstr "نقل سريع قصير"
 
 msgctxt "x86-flag"
 msgid "Intel F00F bug"
-msgstr ""
+msgstr "خلل Intel F00F"
 
 msgctxt "x86-flag"
 msgid "FPU FDIV"
-msgstr ""
+msgstr "FPU FDIV"
 
 msgctxt "x86-flag"
 msgid "Cyrix 6x86 coma"
-msgstr ""
+msgstr "خلل التجمّد في Cyrix 6x86"
 
 msgctxt "x86-flag"
 msgid "AMD Erratum 383"
-msgstr ""
+msgstr "خطأ AMD 383"
 
 msgctxt "x86-flag"
 msgid "AMD Erratum 400"
-msgstr ""
+msgstr "خطأ AMD 400"
 
 msgctxt "x86-flag"
 msgid "Bad local APIC aka 11AP"
-msgstr ""
+msgstr "APIC المحلي السيئ المعروف بـ 11AP"
 
 msgctxt "x86-flag"
 msgid "FXSAVE leaks FOP/FIP/FOP"
-msgstr ""
+msgstr "FXSAVE يسرّب FOP/FIP/FOP"
 
 msgctxt "x86-flag"
 msgid "AAI65, CLFLUSH required before MONITOR"
-msgstr ""
+msgstr "AAI65، CLFLUSH مطلوب قبل MONITOR"
 
 msgctxt "x86-flag"
 msgid "SYSRET doesn't fix up SS attrs"
-msgstr ""
+msgstr "SYSRET لا يصلح سمات SS"
 
 msgctxt "x86-flag"
 msgid "IRET to 16-bit SS corrupts ESP/RSP high bits"
-msgstr ""
+msgstr "IRET إلى 16-بت SS يُفسد البتات العليا لـ ESP/RSP"
 
 msgctxt "x86-flag"
 msgid "Nulling a selector preserves the base"
-msgstr ""
+msgstr "تصفير المحدد يحافظ على الأساس"
 
 msgctxt "x86-flag"
 msgid "SWAPGS without input dep on GS"
-msgstr ""
+msgstr "SWAPGS بدون اعتماد مدخل على GS"
 
 msgctxt "x86-flag"
 msgid "IPI required to wake up remote CPU"
-msgstr ""
+msgstr "IPI مطلوب لإيقاظ CPU البعيد"
 
 msgctxt "x86-flag"
 msgid ""
 "CPU is affected by meltdown attack and needs kernel page table isolation"
-msgstr ""
+msgstr "CPU متأثر بهجوم meltdown ويحتاج إلى عزل جداول الصفحات في النواة"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by Spectre variant 1 attack with conditional branches"
-msgstr ""
+msgstr "CPU متأثر بهجوم Spectre النسخة 1 مع الفروع الشرطية"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by Spectre variant 2 attack with indirect branches"
-msgstr ""
+msgstr "CPU متأثر بهجوم Spectre النسخة 2 مع الفروع غير المباشرة"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by speculative store bypass attack"
-msgstr ""
+msgstr "CPU متأثر بهجوم تجاوز التخزين التخميني"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by L1 Terminal Fault"
-msgstr ""
+msgstr "المعالج متأثر بثغرة L1 Terminal Fault"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by Microarchitectual data sampling"
-msgstr ""
+msgstr "CPU متأثر بعينات البيانات المعمارية الدقيقة"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by speculation through SWAPGS"
-msgstr ""
+msgstr "CPU متأثر بالتخمين عبر SWAPGS"
 
 msgctxt "x86-flag"
 msgid "CPU may incur MCE during certain page attribute changes"
-msgstr ""
+msgstr "قد يتسبب CPU في MCE أثناء تغييرات معينة لسمات الصفحات"
 
 msgctxt "x86-flag"
 msgid "CPU may leak RNG bits if not mitigated"
-msgstr ""
+msgstr "قد يسرّب CPU RNG بتات إذا لم تتم المعالجة"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by Proccesor MMIO Stale Data vulnerbilities"
-msgstr ""
+msgstr "تتأثر CPU بضعف بيانات MMIO القديمة للمعالج"
 
 msgctxt "x86-flag"
 msgid "MMIO State Data status is unknown"
-msgstr ""
+msgstr "حالة بيانات MMIO غير معروفة"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by RETBleed"
-msgstr ""
+msgstr "المعالج متأثر بثغرة RETBleed"
 
 msgctxt "x86-flag"
 msgid "EIBRS is vulnerable to Post Barrier Address Predictions"
-msgstr ""
+msgstr "EIBRS عرضة لهجمات تنبؤات العنوان بعد الحاجز"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by Gather Data Sampling"
-msgstr ""
+msgstr "تتأثر CPU بعينة بيانات التجميع"
 
 msgctxt "x86-flag"
 msgid "AMD BTB untrain RETs"
-msgstr ""
+msgstr "AMD BTB لا يتدرب على إرجاعات RET"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by Branch History Injection"
-msgstr ""
+msgstr "تتأثر CPU بحقن سجل التفرع"
 
 msgctxt "x86-flag"
 msgid "IBPB omits return target predictions"
-msgstr ""
+msgstr "تتجاهل IBPB تنبؤات أهداف الإرجاع"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by Spectre variant 2 attack between user processes"
-msgstr ""
+msgstr "تتأثر CPU بهجوم متغير Spectre 2 بين عمليات المستخدم"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by Indirect Target Selection"
-msgstr ""
+msgstr "تتأثر CPU باختيار الهدف غير المباشر"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by ITS, VMX is not affected"
-msgstr ""
+msgstr "تتأثر CPU بـ ITS، ولا تتأثر VMX"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by Transient Scheduler Attacks"
-msgstr ""
+msgstr "تتأثر CPU بهجمات الجدولة العابرة"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by VMSCAPE attacks from guests"
-msgstr ""
+msgstr "تتأثر CPU بهجمات VMSCAPE من الضيوف"
 
 msgctxt "x86-flag"
 msgid "temperature sensor"
-msgstr ""
+msgstr "مستشعر درجة الحرارة"
 
 msgctxt "x86-flag"
 msgid "frequency id control"
-msgstr ""
+msgstr "التحكم في معرف التردد"
 
 msgctxt "x86-flag"
 msgid "voltage id control"
-msgstr ""
+msgstr "التحكم في معرف الجهد"
 
 msgctxt "x86-flag"
 msgid "thermal trip"
-msgstr ""
+msgstr "نقطة الانحراف الحراري"
 
 msgctxt "x86-flag"
 msgid "hardware thermal control"
-msgstr ""
+msgstr "التحكم الحراري بالعتاد"
 
 msgctxt "x86-flag"
 msgid "software thermal control"
-msgstr ""
+msgstr "التحكم الحراري البرمجي"
 
 msgctxt "x86-flag"
 msgid "100 MHz multiplier control"
-msgstr ""
+msgstr "التحكم في مضاعِف 100 ميغاهرتز"
 
 msgctxt "x86-flag"
 msgid "hardware P-state control"
-msgstr ""
+msgstr "التحكم في حالة P العتادية"
 
 msgctxt "x86-flag"
 msgid "core performance boost"
-msgstr ""
+msgstr "تعزيز أداء النواة"
 
 msgctxt "x86-flag"
 msgid "Readonly aperf/mperf"
-msgstr ""
+msgstr "aperf/mperf للقراءة فقط"
 
 msgctxt "x86-flag"
 msgid "processor feedback interface"
-msgstr ""
+msgstr "واجهة تغذية راجعة للمعالج"
 
 msgctxt "x86-flag"
 msgid "accumulated power mechanism"
-msgstr ""
+msgstr "آلية الطاقة المتراكمة"
 
 msgid "Interfaces"
-msgstr ""
+msgstr "الواجهات"
 
 msgid "IP Connections"
-msgstr ""
+msgstr "اتصالات IP"
 
 msgid "Routing Table"
-msgstr ""
+msgstr "جدول التوجيه"
 
 msgid "ARP Table"
-msgstr ""
+msgstr "جدول ARP"
 
 msgid "DNS Servers"
-msgstr ""
+msgstr "خوادم DNS"
 
 msgid "Statistics"
-msgstr ""
+msgstr "الإحصائيات"
 
 msgid "Shared Directories"
-msgstr ""
+msgstr "المجلدات المشتركة"
 
 # Matched against installed GNOME translation catalogs.
 msgid "IP Address"
 msgstr "عنوان IP"
 
 msgid "MAC Address"
-msgstr ""
+msgstr "العنوان MAC"
 
 msgid "SAMBA"
-msgstr ""
+msgstr "SAMBA"
 
 msgid "NFS"
-msgstr ""
+msgstr "NFS"
 
 msgid "Name Servers"
-msgstr ""
+msgstr "خوادم الأسماء"
 
 msgid "Connections"
-msgstr ""
+msgstr "الاتصالات"
 
 msgid "Local Address"
-msgstr ""
+msgstr "العنوان المحلي"
 
 msgid "Foreign Address"
-msgstr ""
+msgstr "العنوان الخارجي"
 
 # Matched against installed GNOME translation catalogs.
 msgid "State"
 msgstr "الحالة"
 
 msgid "Sent"
-msgstr ""
+msgstr "أُرسل"
 
 msgid "Received"
-msgstr ""
+msgstr "استُلم"
 
 msgid "IP routing table"
-msgstr ""
+msgstr "جدول توجيه IP"
 
 msgid "Destination/Gateway"
-msgstr ""
+msgstr "الوجهة/البوابة"
 
 msgid "Mask"
-msgstr ""
+msgstr "القناع"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Network"
 msgstr "الشبكة"
 
 msgid "Gathers information about this computer's network connection"
-msgstr ""
+msgstr "يجمع معلومات حول اتصال هذا الحاسوب بالشبكة"
 
 msgctxt "wi-op-mode"
 msgid "Auto"
-msgstr ""
+msgstr "تلقائي"
 
 msgctxt "wi-op-mode"
 msgid "Ad-Hoc"
-msgstr ""
+msgstr "اتصال مباشر (Ad-Hoc)"
 
 msgctxt "wi-op-mode"
 msgid "Managed"
-msgstr ""
+msgstr "مُدار"
 
 msgctxt "wi-op-mode"
 msgid "Master"
-msgstr ""
+msgstr "رئيسي"
 
 msgctxt "wi-op-mode"
 msgid "Repeater"
-msgstr ""
+msgstr "مُكرِّر"
 
 msgctxt "wi-op-mode"
 msgid "Secondary"
-msgstr ""
+msgstr "ثانوي"
 
 msgctxt "wi-op-mode"
 msgid "(Unknown)"
-msgstr ""
+msgstr "(غير معروف)"
 
 msgctxt "net-if-type"
 msgid "Ethernet"
-msgstr ""
+msgstr "Ethernet"
 
 msgctxt "net-if-type"
 msgid "Loopback"
-msgstr ""
+msgstr "حلقة ارتداد"
 
 msgctxt "net-if-type"
 msgid "Point-to-Point"
-msgstr ""
+msgstr "نقطة إلى نقطة"
 
 msgctxt "net-if-type"
 msgid "Wireless"
-msgstr ""
+msgstr "لاسلكي"
 
 msgctxt "net-if-type"
 msgid "Virtual Point-to-Point (TUN)"
-msgstr ""
+msgstr "نقطة إلى نقطة افتراضية (TUN)"
 
 msgctxt "net-if-type"
 msgid "Ethernet (TAP)"
-msgstr ""
+msgstr "إيثرنت (TAP)"
 
 msgctxt "net-if-type"
 msgid "Parallel Line Internet Protocol"
-msgstr ""
+msgstr "بروتوكول الإنترنت على خط متوازي"
 
 msgctxt "net-if-type"
 msgid "Infrared"
-msgstr ""
+msgstr "الأشعة تحت الحمراء"
 
 msgctxt "net-if-type"
 msgid "Serial Line Internet Protocol"
-msgstr ""
+msgstr "بروتوكول الإنترنت عبر خط التسلسل"
 
 msgctxt "net-if-type"
 msgid "Integrated Services Digital Network"
-msgstr ""
+msgstr "شبكة البيانات الرقمية للخدمات المتكاملة"
 
 msgctxt "net-if-type"
 msgid "IPv6-over-IPv4 Tunnel"
-msgstr ""
+msgstr "نفق IPv6 عبر IPv4"
 
 msgctxt "net-if-type"
 msgid "VMWare Virtual Network Interface (NAT)"
-msgstr ""
+msgstr "واجهة الشبكة الافتراضية لـ VMWare (NAT)"
 
 msgctxt "net-if-type"
 msgid "VMWare Virtual Network Interface"
-msgstr ""
+msgstr "واجهة الشبكة الافتراضية لـ VMWare"
 
 msgctxt "net-if-type"
 msgid "Personal Area Network (PAN)"
-msgstr ""
+msgstr "شبكة المنطقة الشخصية (PAN)"
 
 msgctxt "net-if-type"
 msgid "Bluetooth"
-msgstr ""
+msgstr "Bluetooth"
 
 msgctxt "net-if-type"
 msgid "Bridge Interface"
-msgstr ""
+msgstr "واجهة الجسر"
 
 msgctxt "net-if-type"
 msgid "Hamachi Virtual Personal Network"
-msgstr ""
+msgstr "شبكة Hamachi الشخصية الافتراضية"
 
 msgctxt "net-if-type"
 msgid "Intermediate Functional Block"
-msgstr ""
+msgstr "الكتلة الوظيفية الوسيطة"
 
 msgctxt "net-if-type"
 msgid "GRE Network Tunnel"
-msgstr ""
+msgstr "نفق الشبكة GRE"
 
 msgctxt "net-if-type"
 msgid "Mesh Network"
-msgstr ""
+msgstr "شبكة الشبكية"
 
 msgctxt "net-if-type"
 msgid "Wireless Master Interface"
-msgstr ""
+msgstr "واجهة الأسلاك الرئيسية"
 
 msgctxt "net-if-type"
 msgid "VirtualBox Virtual Network Interface"
-msgstr ""
+msgstr "واجهة الشبكة الافتراضية لـ VirtualBox"
 
 msgctxt "net-if-type"
 msgid "Wireless (WAN)"
-msgstr ""
+msgstr "لاسلكي (WAN)"
 
 msgctxt "net-if-type"
 msgid "(Unknown)"
-msgstr ""
+msgstr "(غير معروف)"
 
 msgid "Network Interfaces"
-msgstr ""
+msgstr "واجهات الشبكة"
 
 msgid "None Found"
-msgstr ""
+msgstr "لم يتم العثور على أي شيء"
 
 msgid "Network Adapter Properties"
-msgstr ""
+msgstr "خصائص بطاقة الشبكة"
 
 msgid "Interface Type"
-msgstr ""
+msgstr "نوع الواجهة"
 
 msgid "Hardware Address (MAC)"
-msgstr ""
+msgstr "العنوان المادي (MAC)"
 
 msgid "MTU"
-msgstr ""
+msgstr "MTU"
 
 msgid "Transfer Details"
-msgstr ""
+msgstr "تفاصيل النقل"
 
 msgid "Bytes Received"
-msgstr ""
+msgstr "البايتات المستلمة"
 
 msgid "Bytes Sent"
-msgstr ""
+msgstr "البايتات المرسلة"
 
 msgid "dBm"
-msgstr ""
+msgstr "dBm"
 
 msgid "mW"
-msgstr ""
+msgstr "mW"
 
 msgid "Wireless Properties"
-msgstr ""
+msgstr "خصائص اللاسلكي"
 
 msgid "Network Name (SSID)"
-msgstr ""
+msgstr "اسم الشبكة (SSID)"
 
 msgid "Bit Rate"
-msgstr ""
+msgstr "معدل البت"
 
 msgid "Transmission Power"
-msgstr ""
+msgstr "قوة الإرسال"
 
 msgid "Link Quality"
-msgstr ""
+msgstr "جودة الاتصال"
 
 msgid "Signal / Noise"
-msgstr ""
+msgstr "الإشارة / الضوضاء"
 
 msgid "Internet Protocol (IPv4)"
-msgstr ""
+msgstr "بروتوكول الإنترنت (IPv4)"
 
 msgid "(Not set)"
-msgstr ""
+msgstr "(غير مضبوط)"
 
 msgid "Broadcast Address"
-msgstr ""
+msgstr "عنوان البث"
 
 msgid "Benchmark stopped"
-msgstr ""
+msgstr "تم إيقاف الاختبار المرجعي"
 
 msgid "Benchmark failed. Check that the required tools are installed."
-msgstr ""
+msgstr "فشل الاختبار المرجعي. تحقق من تثبيت الأدوات المطلوبة."
 
 msgid "Running benchmark…"
-msgstr ""
+msgstr "جارٍ تشغيل الاختبار المرجعي…"
 
 msgid "_Stop"
-msgstr ""
+msgstr "أو_قف"
 
 msgid "System information and benchmarks for UFlinux, based on HardInfo2."
-msgstr ""
+msgstr "معلومات النظام والاختبارات المرجعية لـ UFlinux، مبنية على HardInfo2."
 
 msgid "_Generate Report"
-msgstr ""
+msgstr "_إنشاء تقرير"
 
 msgid "_Download Data…"
-msgstr ""
+msgstr "تنزيل البيانات…"
 
 msgid "_Copy to Clipboard"
-msgstr ""
+msgstr "نسخ إلى الحافظة"
 
 msgid "Search _Pages"
-msgstr ""
+msgstr "البحث في الصفحات"
 
 msgid "_Refresh"
-msgstr ""
+msgstr "تحديث"
 
 msgid "Show _Side Pane"
-msgstr ""
+msgstr "إظهار اللوحة الجانبية"
 
 msgid "_Search"
-msgstr ""
+msgstr "بحث"
 
 msgid "Download Data on _Startup"
-msgstr ""
+msgstr "تنزيل البيانات عند بدء التشغيل"
 
 msgid "Project _Website"
-msgstr ""
+msgstr "موقع المشروع"
 
 msgid "HardInfo2 User _Guide"
-msgstr ""
+msgstr "دليل المستخدم HardInfo2"
 
 msgid "Open in _Store"
-msgstr ""
+msgstr "فتح في المتجر"
 
 msgid "_Report bug"
-msgstr ""
+msgstr "الإبلاغ عن خطأ"
 
 msgid "_About System Information"
-msgstr ""
+msgstr "حول معلومات النظام"
 
 # Matched against installed GNOME translation catalogs.
 msgid "_Quit"
@@ -4814,117 +4973,119 @@ msgid "Overview"
 msgstr "نظرة عامة"
 
 msgid "Toggle Sidebar"
-msgstr ""
+msgstr "تبديل الشريط الجانبي"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Main Menu"
 msgstr "القائمة الرئيسية"
 
 msgid "Find in Table"
-msgstr ""
+msgstr "البحث في الجدول"
 
 msgid "Find in table"
-msgstr ""
+msgstr "البحث في الجدول"
 
 msgid "Search pages"
-msgstr ""
+msgstr "البحث في الصفحات"
 
 msgid "No matching pages"
-msgstr ""
+msgstr "لا توجد صفحات مطابقة"
 
 msgid "Could not generate the report"
-msgstr ""
+msgstr "تعذر إنشاء التقرير"
 
 msgid "Could not save report"
-msgstr ""
+msgstr "تعذر حفظ التقرير"
 
 # Matched against installed GNOME translation catalogs.
 msgid "_Close"
 msgstr "أ_غلق"
 
 msgid "Report saved"
-msgstr ""
+msgstr "تم حفظ التقرير"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Open"
 msgstr "افتح"
 
 msgid "Generating report…"
-msgstr ""
+msgstr "جارٍ إنشاء التقرير…"
 
 msgid "Save Report"
-msgstr ""
+msgstr "حفظ التقرير"
 
 msgid "Generate Report"
-msgstr ""
+msgstr "إنشاء التقرير"
 
 msgid "_Save…"
-msgstr ""
+msgstr "_حفظ…"
 
 msgid "Plain Text"
-msgstr ""
+msgstr "نص عادي"
 
 msgid "Shell Dump"
-msgstr ""
+msgstr "تفريغ بتنسيق الصدفة"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Format"
 msgstr "هيّء"
 
 msgid "Sections"
-msgstr ""
+msgstr "الأقسام"
 
 msgid ""
 "Reports may contain personal data. Only existing benchmark results are "
 "included."
 msgstr ""
+"قد تحتوي التقارير على بيانات شخصية. يتم تضمين نتائج الاختبارات المرجعية "
+"الموجودة فقط."
 
 # Matched against installed GNOME translation catalogs.
 msgid "All"
 msgstr "الكل"
 
 msgid "No matches"
-msgstr ""
+msgstr "لا توجد تطابقات"
 
 msgid "Copied to clipboard"
-msgstr ""
+msgstr "تم النسخ إلى الحافظة"
 
 msgid "Copy All Text"
-msgstr ""
+msgstr "نسخ كل النص"
 
 msgid "Copy Selected Row"
-msgstr ""
+msgstr "نسخ الصف المحدد"
 
 msgid "Copy All Rows"
-msgstr ""
+msgstr "نسخ جميع الصفوف"
 
 msgid "URL"
-msgstr ""
+msgstr "URL"
 
 msgid "Support URL"
-msgstr ""
+msgstr "رابط الدعم"
 
 msgid "Wikipedia"
-msgstr ""
+msgstr "Wikipedia"
 
 msgid "Progress"
-msgstr ""
+msgstr "التقدم"
 
 msgid "Extra1"
-msgstr ""
+msgstr "إضافي 1"
 
 msgid "Extra2"
-msgstr ""
+msgstr "إضافي 2"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Unavailable"
 msgstr "غير متاح"
 
 msgid "No information available"
-msgstr ""
+msgstr "لا تتوفر معلومات"
 
 msgid "System Overview"
-msgstr ""
+msgstr "نظرة عامة على النظام"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Hardware"
@@ -4935,33 +5096,33 @@ msgid "Software"
 msgstr "البرمجيات"
 
 msgid "Information unavailable"
-msgstr ""
+msgstr "المعلومات غير متوفرة"
 
 msgid "Dismiss"
-msgstr ""
+msgstr "إغلاق"
 
 msgid "Run Benchmark"
-msgstr ""
+msgstr "تشغيل الاختبار المرجعي"
 
 msgid "No data available"
-msgstr ""
+msgstr "لا توجد بيانات متاحة"
 
 msgid "No entries were found for this section. Refresh to check again."
-msgstr ""
+msgstr "لم يتم العثور على إدخالات لهذا القسم. حدّث للتحقق مرة أخرى."
 
 #, c-format
 msgid "Invalid download for %s"
-msgstr ""
+msgstr "تنزيل غير صالح لـ %s"
 
 msgid "Data downloaded"
-msgstr ""
+msgstr "تم تنزيل البيانات"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Cancel"
 msgstr "ألغِ"
 
 msgid "Download Data"
-msgstr ""
+msgstr "تنزيل البيانات"
 
 msgid "Download"
 msgstr "نزّل"
@@ -4970,3 +5131,5 @@ msgid ""
 "Download databases from HardInfo2. Hardware details and benchmark results "
 "stay on this computer."
 msgstr ""
+"تنزيل قواعد البيانات من HardInfo2. تبقى تفاصيل العتاد ونتائج الاختبارات على "
+"هذا الحاسوب."

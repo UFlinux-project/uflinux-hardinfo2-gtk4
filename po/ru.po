@@ -529,13 +529,13 @@ msgstr ""
 "02110-1301 USA"
 
 msgid "_Generate Report"
-msgstr ""
+msgstr "Создать отчёт"
 
 msgid "_Synchronize"
 msgstr "_Синхронизировать"
 
 msgid "_Copy to Clipboard"
-msgstr ""
+msgstr "Копировать в буфер обмена"
 
 msgid "_Quit"
 msgstr "Выход"
@@ -544,10 +544,10 @@ msgid "_Refresh"
 msgstr "Обновить"
 
 msgid "Show _Side Pane"
-msgstr ""
+msgstr "Показать боковую панель"
 
 msgid "_Search"
-msgstr ""
+msgstr "Поиск"
 
 msgid "Synchronize On _Startup"
 msgstr ""
@@ -583,7 +583,7 @@ msgid "Search"
 msgstr "Поиск"
 
 msgid "Main Menu"
-msgstr ""
+msgstr "Главное меню"
 
 msgid "Save File"
 msgstr "Сохранить файл"
@@ -638,7 +638,7 @@ msgid "Benchmark"
 msgstr "Тест"
 
 msgid "Dismiss"
-msgstr ""
+msgstr "Закрыть"
 
 #, c-format
 msgid "%s - System Information and Benchmark"
@@ -694,22 +694,22 @@ msgid "Updating..."
 msgstr "Обновление..."
 
 msgid "Progress"
-msgstr ""
+msgstr "Прогресс"
 
 msgid "Name"
 msgstr "Название"
 
 msgid "Extra1"
-msgstr ""
+msgstr "Дополнительно 1"
 
 msgid "Extra2"
-msgstr ""
+msgstr "Дополнительно 2"
 
 msgid "Value"
 msgstr "Значение"
 
 msgid "_Close"
-msgstr ""
+msgstr "Закрыть"
 
 msgid ""
 "<big><b>Synchronize with Central Database</b></big>\n"
@@ -784,7 +784,7 @@ msgid ""
 msgstr "Пожалуйста, не двигайте мышью и не нажимайте клавиши."
 
 msgid "_Stop"
-msgstr ""
+msgstr "Остановить"
 
 msgid "Benchmarks"
 msgstr "Тесты"
@@ -1022,7 +1022,7 @@ msgid "Results in FPS. Higher is better."
 msgstr "Результаты в FPS. Чем выше, тем лучше."
 
 msgid "GPU Benchmarking..."
-msgstr ""
+msgstr "Тестирование графического процессора…"
 
 msgid "Summary"
 msgstr "Общая информация"
@@ -5543,3 +5543,180 @@ msgstr "ОЗУ"
 
 #~ msgid "Stop"
 #~ msgstr "Стоп"
+
+msgid "Cancel"
+msgstr "Отменить"
+
+msgid "No matches"
+msgstr "Совпадений не найдено"
+
+msgid "Overview"
+msgstr "Обзор"
+
+msgid "Software"
+msgstr "Программное обеспечение"
+
+msgid "Deprecated. Benchmark uploads have been removed."
+msgstr "Устарело. Загрузка результатов тестирования была удалена."
+
+msgid ""
+"The --user-note option is ignored. Benchmark uploads have been removed."
+msgstr ""
+"Параметр --user-note игнорируется. Загрузка результатов тестирования была "
+"удалена."
+
+msgid "UFlinux System Information"
+msgstr "Системная информация UFlinux"
+
+msgid "Benchmark comparisons"
+msgstr "Сравнение результатов тестирования"
+
+msgid "Benchmark stopped"
+msgstr "Тестирование остановлено"
+
+msgid "Benchmark failed. Check that the required tools are installed."
+msgstr ""
+"Ошибка тестирования. Проверьте, установлены ли необходимые инструменты."
+
+msgid "Running benchmark…"
+msgstr "Выполняется тестирование…"
+
+msgid "System information and benchmarks for UFlinux, based on HardInfo2."
+msgstr ""
+"Системная информация и результаты тестирования для UFlinux, на основе "
+"HardInfo2."
+
+msgid "_Download Data…"
+msgstr "Загрузить данные…"
+
+msgid "Search _Pages"
+msgstr "Поиск _страниц"
+
+msgid "Download Data on _Startup"
+msgstr "Загружать данные при _запуске"
+
+msgid "Project _Website"
+msgstr "_Сайт проекта"
+
+msgid "HardInfo2 User _Guide"
+msgstr "_Руководство пользователя HardInfo2"
+
+msgid "Open in _Store"
+msgstr "Открыть в _магазине"
+
+msgid "_About System Information"
+msgstr "_О программе «Сведения о системе»"
+
+msgid "Toggle Sidebar"
+msgstr "Показать/скрыть боковую панель"
+
+msgid "Find in Table"
+msgstr "Найти в таблице"
+
+msgid "Find in table"
+msgstr "Найти в таблице"
+
+msgid "Search pages"
+msgstr "Поиск страниц"
+
+msgid "No matching pages"
+msgstr "Нет подходящих страниц"
+
+msgid "Could not generate the report"
+msgstr "Не удалось создать отчёт"
+
+msgid "Could not save report"
+msgstr "Не удалось сохранить отчёт"
+
+msgid "Report saved"
+msgstr "Отчёт сохранён"
+
+msgid "Open"
+msgstr "Открыть"
+
+msgid "Generating report…"
+msgstr "Создание отчёта…"
+
+msgid "Save Report"
+msgstr "Сохранить отчёт"
+
+msgid "_Save…"
+msgstr "_Сохранить…"
+
+msgid "Plain Text"
+msgstr "Простой текст"
+
+msgid "Shell Dump"
+msgstr "Выгрузка в оболочку"
+
+msgid "Format"
+msgstr "Формат"
+
+msgid "Sections"
+msgstr "Разделы"
+
+msgid ""
+"Reports may contain personal data. Only existing benchmark results are "
+"included."
+msgstr ""
+"Отчёты могут содержать персональные данные. Включаются только существующие "
+"результаты тестов."
+
+msgid "All"
+msgstr "Все"
+
+msgid "Copied to clipboard"
+msgstr "Скопировано в буфер обмена"
+
+msgid "Copy All Text"
+msgstr "Скопировать весь текст"
+
+msgid "Copy Selected Row"
+msgstr "Скопировать выбранную строку"
+
+msgid "Copy All Rows"
+msgstr "Скопировать все строки"
+
+msgid "Unavailable"
+msgstr "Недоступно"
+
+msgid "No information available"
+msgstr "Информация недоступна"
+
+msgid "System Overview"
+msgstr "Обзор системы"
+
+msgid "Hardware"
+msgstr "Оборудование"
+
+msgid "Information unavailable"
+msgstr "Информация недоступна"
+
+msgid "Run Benchmark"
+msgstr "Запустить тест"
+
+msgid "No data available"
+msgstr "Данные недоступны"
+
+msgid "No entries were found for this section. Refresh to check again."
+msgstr "Для этого раздела записи не найдены. Обновите, чтобы проверить снова."
+
+#, c-format
+msgid "Invalid download for %s"
+msgstr "Некорректная загрузка для %s"
+
+msgid "Data downloaded"
+msgstr "Скачанные данные"
+
+msgid "Download Data"
+msgstr "Скачать данные"
+
+msgid "Download"
+msgstr "Скачать"
+
+msgid ""
+"Download databases from HardInfo2. Hardware details and benchmark results "
+"stay on this computer."
+msgstr ""
+"Скачать базы данных из HardInfo2. Детали оборудования и результаты тестов "
+"производительности остаются на этом компьютере."
