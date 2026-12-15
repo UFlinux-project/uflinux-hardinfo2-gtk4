@@ -14,3 +14,4 @@ po/*.mo
 deps/qgears2/moc_qgears.cpp
 deps/qgears2/moc_qglgears.cpp
 /build*
+!/po/Makefile

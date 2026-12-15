@@ -1,3 +1,28 @@
+# Translating UFlinux
+
+English source text is the fallback. Maintain UTF-8 PO catalogs alongside the
+application. Use GNU gettext with Rust support for extraction.
+
+Run these commands from a catalog directory in this repository. The available
+directories are po.
+
+    make pot
+    # For a new language, replace fr with its locale code.
+    msginit --locale=fr --input="$(ls *.pot)" --output-file=fr.po
+    # After source changes, merge existing work and review fuzzy entries.
+    make update
+    make check
+    make install DESTDIR="$(mktemp -d)"
+
+Edit msgstr fields, preserving placeholders, command options, keyboard
+mnemonics and trailing semicolons in desktop keywords. Keep all plural forms
+required by the language. Czech uses three forms (1, 2–4, other). The build
+checks all catalogs and requires a complete Czech translation of the template.
+Commit the PO and POT files. Compiled MO files belong in the package.
+
+Use the existing C gettext macros and CMake installation paths. The domain
+remains hardinfo2. The original upstream notes follow for reference.
+
 Translators
 ===========
 
@@ -62,4 +87,3 @@ Backup and Commit to GitHub
 
 It is better to make a git push too much than loose all your great work.
 Update gettext translation files.
-

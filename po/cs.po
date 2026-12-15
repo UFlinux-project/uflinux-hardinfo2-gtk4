@@ -1,51 +1,728 @@
-# Czech translation of the UFlinux desktop interface.
+#
 msgid ""
 msgstr ""
-"Project-Id-Version: hardinfo2 2.3.2\n"
-"PO-Revision-Date: 2026-12-12 17:08+0100\n"
+"Project-Id-Version: hardinfo2\n"
+"PO-Revision-Date: 2026-12-14 12:00+0100\n"
 "Last-Translator: UFlinux contributors\n"
-"Language-Team: Czech\n"
+"Language-Team: cs\n"
 "Language: cs\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
 
+msgid "Little Endian"
+msgstr "Malý Endian"
+
+msgid "Big Endian"
+msgstr "Velký Endian"
+
+msgid "Frequency Scaling"
+msgstr "Frekvence škálování"
+
+msgid "Minimum"
+msgstr "Minimální"
+
+msgid "kHz"
+msgstr "kHz"
+
+msgid "Maximum"
+msgstr "Maximální"
+
+msgid "Current"
+msgstr "Aktuální"
+
+msgid "Transition Latency"
+msgstr "Přechodné zpoždění"
+
+msgid "ns"
+msgstr "ns"
+
+msgid "Governor"
+msgstr "Regulátor frekvence"
+
+msgid "Driver"
+msgstr "Ovladač"
+
+msgid "(Not Available)"
+msgstr "(není k dispozici)"
+
+msgid "Socket"
+msgstr "Patice"
+
+msgid "Core"
+msgstr "Jádro"
+
+msgid "Book"
+msgstr "Kniha"
+
+msgid "Drawer"
+msgstr "Zásuvka"
+
+msgid "Topology"
+msgstr "Topologie"
+
+msgid "ID"
+msgstr "Identifikátor"
+
+msgid "BIOS Information"
+msgstr "BIOS Informace"
+
+msgid "System"
+msgstr "Systém"
+
+msgid "Base Board"
+msgstr "Základní deska"
+
+msgid "Chassis"
+msgstr "Šasi"
+
+msgid "Processor"
+msgstr "Procesor"
+
+msgid "Memory Controller"
+msgstr "Ovládač paměti"
+
+msgid "Memory Module"
+msgstr "Paměťový modul"
+
+msgid "Cache"
+msgstr "Mezipaměť"
+
+msgid "Port Connector"
+msgstr "Port konektor"
+
+msgid "System Slots"
+msgstr "Systémové sloty"
+
+msgid "On Board Devices"
+msgstr "Palubní zařízení"
+
+msgid "OEM Strings"
+msgstr "OEM Řetězy"
+
+msgid "System Configuration Options"
+msgstr "Nastavení systému"
+
+msgid "BIOS Language"
+msgstr "BIOS Jazyk"
+
+msgid "Group Associations"
+msgstr "Sdružení skupin"
+
+msgid "System Event Log"
+msgstr "Záznamy událostí systému"
+
+msgid "Physical Memory Array"
+msgstr "Fyzická paměťová pole"
+
+msgid "Memory Device"
+msgstr "Paměťové zařízení"
+
+msgid "32-bit Memory Error"
+msgstr "32Chyba paměti -bit"
+
+msgid "Memory Array Mapped Address"
+msgstr "Adresa mapované paměti"
+
+msgid "Memory Device Mapped Address"
+msgstr "Adresa mapovaného paměťového zařízení"
+
+msgid "Built-in Pointing Device"
+msgstr "Vestavěné ukazovací zařízení"
+
+msgid "Portable Battery"
+msgstr "Přenosná baterie"
+
+msgid "System Reset"
+msgstr "Obnovit systém"
+
+msgid "Hardware Security"
+msgstr "Hardware Security"
+
+msgid "System Power Controls"
+msgstr "Ovládání napájení systému"
+
+msgid "Voltage Probe"
+msgstr "Napěťová sonda"
+
+msgid "Cooling Device"
+msgstr "Chladicí zařízení"
+
+msgid "Temperature Probe"
+msgstr "Probe teploty"
+
+msgid "Electrical Current Probe"
+msgstr "Proud elektrického proudu"
+
+msgid "Out-of-band Remote Access"
+msgstr "Out-of-band Vzdálený přístup"
+
+msgid "Boot Integrity Services"
+msgstr "Služby související s integritou obuvi"
+
+msgid "System Boot"
+msgstr "Systémová bota"
+
+msgid "64-bit Memory Error"
+msgstr "64Chyba paměti -bit"
+
+msgid "Management Device"
+msgstr "Řídící zařízení"
+
+msgid "Management Device Component"
+msgstr "Komponenta řídicího zařízení"
+
+msgid "Management Device Threshold Data"
+msgstr "Management Device Threshold Data"
+
+msgid "Memory Channel"
+msgstr "Kanál paměti"
+
+msgid "IPMI Device"
+msgstr "IPMI Zařízení"
+
+msgid "Power Supply"
+msgstr "Napájení"
+
+msgid "Additional Information"
+msgstr "Doplňující informace"
+
+msgid "Onboard Device"
+msgstr "Palubní zařízení"
+
+msgid "Invalid chassis type (0)"
+msgstr "Neplatný typ podvozku (0)"
+
+msgid "Unknown chassis type"
+msgstr "Neznámý typ podvozku"
+
+msgid "Desktop"
+msgstr "Plocha"
+
+msgid "Low-profile Desktop"
+msgstr "Nízkoprofilová plocha"
+
+msgid "Pizza Box"
+msgstr "Pizza Box"
+
+msgid "Mini Tower"
+msgstr "Mini Tower"
+
+msgid "Tower"
+msgstr "Věž"
+
+msgid "Portable"
+msgstr "Přenosné zařízení"
+
+msgid "Laptop"
+msgstr "Notebook"
+
+msgid "Notebook"
+msgstr "Notebook"
+
+msgid "Handheld"
+msgstr "Handheld"
+
+msgid "Docking Station"
+msgstr "Dokovací stanice"
+
+msgid "All-in-one"
+msgstr "Vše v jednom."
+
+msgid "Subnotebook"
+msgstr "Podblok"
+
+msgid "Space-saving"
+msgstr "Space-saving"
+
+msgid "Lunch Box"
+msgstr "Obědová krabička"
+
+msgid "Main Server Chassis"
+msgstr "Hlavní serverové podvozky"
+
+msgid "Expansion Chassis"
+msgstr "Rozšiřovací podvozek"
+
+msgid "Sub Chassis"
+msgstr "Podvozky"
+
+msgid "Bus Expansion Chassis"
+msgstr "Rozšiřovací podvozek sběrnice"
+
+msgid "Peripheral Chassis"
+msgstr "Periferní podvozek"
+
+msgid "RAID Chassis"
+msgstr "RAID Podvozek"
+
+msgid "Rack Mount Chassis"
+msgstr "Podvozek Rack Mount"
+
+msgid "Sealed-case PC"
+msgstr "Zapečetěná pouzdro PC"
+
+msgid "Multi-system"
+msgstr "Víceúčelové systémy"
+
+msgid "CompactPCI"
+msgstr "CompactPCI"
+
+msgid "AdvancedTCA"
+msgstr "AdvancedTCA"
+
+msgid "Blade"
+msgstr "Blade"
+
+msgid "Blade Enclosing"
+msgstr "Zavírání čepelí"
+
+msgid "Tablet"
+msgstr "Tablet"
+
+msgid "Convertible"
+msgstr "Konvertovatelné"
+
+msgid "Detachable"
+msgstr "Odnímatelné"
+
+msgid "IoT Gateway"
+msgstr "IoT brána"
+
+msgid "Embedded PC"
+msgstr "Vestavěné PC"
+
+msgid "Mini PC"
+msgstr "Mini PC"
+
+msgid "Stick PC"
+msgstr "Stick PC"
+
+#, c-format
+msgid ""
+"Copyright (C) 2003-2023 L. A. F. Pereira. 2024-%d Hardinfo2 Project.\n"
+"\n"
+msgstr ""
+"Copyright (C) 2003-2023 L. A. F. Pereira. 2024-%d Projekt Hardinfo2.\n"
+"\n"
+
+#, c-format
+msgid ""
+"Compile-time options:\n"
+"  Release version:  %s (%s)\n"
+"  LibSoup version:  %s\n"
+"  OpenGL version :  %s\n"
+"  Vulkan version :  %s\n"
+"  GTK version    :  %s\n"
+"  Data           :  %s\n"
+"  Library        :  %s\n"
+"  Locale         :  %s\n"
+"  Compiled for   :  %s\n"
+msgstr ""
+"Volby Compile-time:\n"
+"  Verze vydání:  %s (%s)\n"
+"  LibSoup verze:  %s\n"
+"  Verze OpenGL:  %s\n"
+"  Verze Vulkan:  %s\n"
+"  GTK verze:  %s\n"
+"  Údaje:  %s\n"
+"  Knihovna:  %s\n"
+"  Locale:  %s\n"
+"  Kompilované pro:  %s\n"
+
+#, c-format
+msgid "Unknown benchmark ``%s''\n"
+msgstr "Neznámá referenční hodnota%s''\n"
+
+msgid "Don't know what to do. Exiting."
+msgstr "Nevím, co mám dělat."
+
+msgid "(None)"
+msgstr "(žádný)"
+
+#, c-format
+msgid "%d day"
+msgid_plural "%d days"
+msgstr[0] "%d den"
+msgstr[1] "%d dny"
+msgstr[2] "%d dní"
+
+#, c-format
+msgid "%d hour"
+msgid_plural "%d hours"
+msgstr[0] "%d hodina"
+msgstr[1] "%d hodiny"
+msgstr[2] "%d hodin"
+
+#, c-format
+msgid "%d minute"
+msgid_plural "%d minutes"
+msgstr[0] "%d minuta"
+msgstr[1] "%d minuty"
+msgstr[2] "%d minut"
+
+#, c-format
+msgid "%d second"
+msgid_plural "%d seconds"
+msgstr[0] "%d sekunda"
+msgstr[1] "%d sekundy"
+msgstr[2] "%d sekund"
+
+#, c-format
+msgid "%.1f B"
+msgstr "%.1f B"
+
+#, c-format
+msgid "%.1f KiB"
+msgstr "%.1f KiB"
+
+#, c-format
+msgid "%.1f MiB"
+msgstr "%.1f MiB"
+
+#, c-format
+msgid "%.1f GiB"
+msgstr "%.1f GiB"
+
+#, c-format
+msgid "%.1f TiB"
+msgstr "%.1f TiB"
+
+#, c-format
+msgid "%.1f PiB"
+msgstr "%.1f PiB"
+
+msgid "do not print status messages to standard output"
+msgstr "netisknout stavové zprávy na standardní výstup"
+
+msgid "creates a report and prints to standard output"
+msgstr "vytvoří zprávu a potiskne standardní výstup"
+
+msgid "chooses a report format ([text], html)"
+msgstr "vybere formát zprávy ([text], html)"
+
+msgid "search for a topic in CLI report (-t getlist shows available)"
+msgstr "hledání tématu v CLI report (-t getlist ukazuje k dispozici)"
+
+msgid "search for a topic in Cached CLI report (-t getlist shows available)"
+msgstr "hledat téma v Cacheově CLI report (-t getlist ukazuje k dispozici)"
+
+msgid "run single benchmark eg. -b 'FPU FFT' (Default all Benchmarks runs)"
+msgstr ""
+"Spustit jedinou referenční hodnotu např. -b 'FPU FFT'(Výchozí všechny "
+"referenční hodnoty běží)"
+
+msgid "Deprecated. Benchmark uploads have been removed."
+msgstr "Snížená zátěž. Úlomky benchmarků byly odstraněny."
+
+msgid "benchmark result format ([short], conf, shell)"
+msgstr "Referenční formát výsledků ([krátké], conf, shell)"
+
+msgid ""
+"maximum number of benchmark results to include (-1 for no limit, default is "
+"250)"
+msgstr ""
+"maximální počet výsledků referenční hodnoty, které je třeba zahrnout (-1 pro"
+" žádný limit, výchozí hodnota je 250)"
+
+msgid "shows program version and quit"
+msgstr "zobrazuje verzi programu a končí"
+
+msgid "do not run benchmarks"
+msgstr "neprovozují referenční hodnoty"
+
+msgid "show all details"
+msgstr "zobrazit všechny podrobnosti"
+
+msgid "- System Information and Benchmark"
+msgstr "- Systémová informace a referenční hodnota"
+
+#, c-format
+msgid ""
+"Unrecognized arguments.\n"
+"Try ``%s --help'' for more information.\n"
+msgstr ""
+"Nerozeznatelné argumenty.\n"
+"Zkus to.%s --help '' pro více informací.\n"
+
+msgid ""
+"The --user-note option is ignored. Benchmark uploads have been removed."
+msgstr "Volba --user-note je ignorována. Nahrávky benchmark byly odstraněny."
+
+#, c-format
+msgid "Scanning: %s..."
+msgstr "Skenování: %s…"
+
+msgid "Done."
+msgstr "Hotovo."
+
+msgid "Update vendor list"
+msgstr "Aktualizovat seznam prodejců"
+
+msgid "Unknown"
+msgstr "Neznámé"
+
+msgid "(Unknown)"
+msgstr "(neznámý)"
+
 msgid "UFlinux System Information"
 msgstr "UFlinux Informace o systému"
 
-msgid "Overview"
-msgstr "Přehled"
+msgid "RAM"
+msgstr "RAM"
 
-msgid "System Overview"
-msgstr "Přehled systému"
+msgid "This Machine"
+msgstr "Tento počítač"
 
-msgid "Hardware"
-msgstr "Hardware"
+msgid "Results"
+msgstr "Výsledky"
 
-msgid "Software"
-msgstr "Software"
+msgid "GPU"
+msgstr "GPU"
+
+msgid "Storage"
+msgstr "Úložiště"
+
+msgid "CPU Config"
+msgstr "CPU Konfigurace"
+
+msgid "CPU"
+msgstr "CPU"
+
+msgid "Benchmarks"
+msgstr "Testy výkonu"
+
+msgid "Perform tasks and compare with other systems"
+msgstr "Provést úkoly a porovnat s ostatními systémy"
+
+msgid "Benchmark comparisons"
+msgstr "Porovnání výkonu"
+
+msgid "MHz"
+msgstr "MHz"
+
+#, c-format
+msgid "%d physical processor"
+msgid_plural "%d physical processors"
+msgstr[0] "%d fyzický procesor"
+msgstr[1] "%d fyzické procesory"
+msgstr[2] "%d fyzických procesorů"
+
+#, c-format
+msgid "%d core"
+msgid_plural "%d cores"
+msgstr[0] "%d jádro"
+msgstr[1] "%d jádra"
+msgstr[2] "%d jader"
+
+#, c-format
+msgid "%d thread"
+msgid_plural "%d threads"
+msgstr[0] "%d vlákno"
+msgstr[1] "%d vlákna"
+msgstr[2] "%d vláken"
+
+#, c-format
+msgid "%d NUMA node"
+msgid_plural "%d NUMA nodes"
+msgstr[0] "%d uzel NUMA"
+msgstr[1] "%d uzly NUMA"
+msgstr[2] "%d uzlů NUMA"
+
+#, c-format
+msgid "%s; %s across %s; %s"
+msgstr "%s; %s napříč %s; %s"
+
+#, c-format
+msgid "%s; %s; %s"
+msgstr "%s; %s; %s"
+
+msgid "MiB"
+msgstr "MiB"
+
+msgid "kiB"
+msgstr "kiB"
+
+#, c-format
+msgid "%d-bit"
+msgstr "%d-bit"
+
+msgid "Benchmark Result"
+msgstr "Srovnávací výsledek"
+
+msgid "Threads"
+msgstr "Vlákna"
+
+msgid "Elapsed Time"
+msgstr "Uplynulý čas"
+
+msgid "seconds"
+msgstr "sekund"
+
+msgid "Revision"
+msgstr "Revize"
+
+msgid "Extra Information"
+msgstr "Extra informace"
+
+msgid "Note"
+msgstr "Poznámka"
+
+msgid ""
+"This result is from an old version of HardInfo. Results might not be "
+"comparable to current version. Some details are missing."
+msgstr ""
+"Tento výsledek pochází ze staré verze HardInfo. Výsledky nemusí být "
+"srovnatelné s aktuální verzí. Některé detaily chybí."
+
+msgid "Machine"
+msgstr "Stroj"
+
+msgid "Board"
+msgstr "Deska"
+
+msgid "Machine Type"
+msgstr "Typ stroje"
+
+msgid "CPU Name"
+msgstr "Název procesoru"
+
+msgid "CPU Description"
+msgstr "CPU Popis"
+
+msgid "Threads Available"
+msgstr "Dostupné závity"
+
+msgid "OpenGL Renderer"
+msgstr "OpenGL Renderer"
 
 msgid "Memory"
 msgstr "Paměť"
 
-msgid "Graphics"
-msgstr "Grafika"
+msgid "Pointer Size"
+msgstr "Velikost ukazovátka"
 
-msgid "Kernel"
-msgstr "Jádro"
+msgid "Benchmark"
+msgstr "Srovnávací test"
 
-msgid "Computer"
-msgstr "Počítač"
+msgid "Result"
+msgstr "Výsledek"
 
-msgid "Devices"
-msgstr "Zařízení"
+msgid "Linux Kernel"
+msgstr "Linux Kernel"
 
-msgid "Network"
-msgstr "Síť"
+msgid "Linux OS"
+msgstr "Linux OS"
 
-msgid "Benchmarks"
-msgstr "Testy výkonu"
+msgid "Physical Memory"
+msgstr "Fyzická paměť"
+
+msgid "Handles"
+msgstr "Popisovače"
+
+msgid "mid"
+msgstr "střední"
+
+msgid "cfg_val"
+msgstr "cfg_val"
+
+msgid "CPU Blowfish (Single-thread)"
+msgstr "CPU Kvetoun (jednovlákno)"
+
+msgid "CPU Blowfish (Multi-thread)"
+msgstr "CPU Kvetouny (Vícevláknové)"
+
+msgid "CPU Blowfish (Multi-core)"
+msgstr "CPU Kmínovití (vícejádrový)"
+
+msgid "CPU Zlib"
+msgstr "CPU Zlib"
+
+msgid "CPU CryptoHash"
+msgstr "CPU KryptoHash"
+
+msgid "CPU Fibonacci"
+msgstr "CPU FibonacciCity in Italy"
+
+msgid "CPU N-Queens"
+msgstr "CPU N-Queens"
+
+msgid "FPU FFT"
+msgstr "FPU FFT"
+
+msgid "FPU Raytracing (Single-thread)"
+msgstr "FPU Vyvažování (jednovlákno)"
+
+msgid "Internal Network Speed"
+msgstr "Otáčky vnitřní sítě"
+
+msgid "SysBench CPU (Single-thread)"
+msgstr "SysBench CPU (Nitě)"
+
+msgid "SysBench CPU (Multi-thread)"
+msgstr "SysBench CPU (Vícevlákno)"
+
+msgid "SysBench CPU (Four threads)"
+msgstr "SysBench CPU (Čtyři nitě)"
+
+msgid "SysBench Memory (Single-thread)"
+msgstr "Paměť SysBench (jednovlákno)"
+
+msgid "SysBench Memory (Two threads)"
+msgstr "Paměť SysBench (dvě nitě)"
+
+msgid "SysBench Memory (Quad threads)"
+msgstr "Paměť SysBench (Quad threads)"
+
+msgid "SysBench Memory (Multi-thread)"
+msgstr "Paměť SysBench (Vícevlákno)"
+
+msgid "GPU Drawing"
+msgstr "GPU Kreslení"
+
+msgid "GPU OpenGL Drawing"
+msgstr "GPU OpenGL výkres"
+
+msgid "GPU OpenGL Drawing2"
+msgstr "GPU OpenGL Drawing2"
+
+msgid "GPU Vulkan Drawing"
+msgstr "GPU Vulkan Kreslení"
+
+msgid "Storage R/W Speed"
+msgstr "Sklad otáček R / W"
+
+msgid "Cache/Memory"
+msgstr "Cache / Paměť"
+
+msgid "Results in events/second. Higher is better."
+msgstr "Výsledky v událostech / sekunda. Vyšší je lepší."
+
+msgid "Results in MiB/second. Higher is better."
+msgstr "Výsledky v MiB / second. Vyšší je lepší."
+
+msgid "Results in Gbits/s. Higher is better."
+msgstr "Výsledky v Gbits / s. Vyšší je lepší."
+
+msgid "Results in HIMarks. Higher is better."
+msgstr "Výsledky HIMarks, vyšší je lepší."
+
+msgid ""
+"Results in HIMarks. Higher is better.\n"
+"Many Desktop Environments only uses software."
+msgstr ""
+"Výsledky HIMarks, vyšší je lepší.\n"
+"Mnoho Desktop Environments používá pouze software."
+
+msgid "Results in MB/s. Higher is better."
+msgstr "Výsledky MBVyšší je lepší."
+
+msgid "Results in FPS. Higher is better."
+msgstr "Výsledky FPSVyšší je lepší."
+
+msgid "GPU Benchmarking..."
+msgstr "GPU Benchmarking..."
 
 msgid "Summary"
 msgstr "Souhrn"
@@ -86,8 +763,909 @@ msgstr "Uživatelé"
 msgid "Groups"
 msgstr "Skupiny"
 
-msgid "Processor"
-msgstr "Procesor"
+#, c-format
+msgid "%dMB (%dMB used, %dMB compressed)"
+msgstr "%dMB (%dPoužitá MB, %dMB komprimovaná)"
+
+#, c-format
+msgid "%dMB (%dMB used)"
+msgstr "%dMB (%dPoužitá MB)"
+
+msgid "Uptime"
+msgstr "Doba běhu"
+
+msgid "Date/Time"
+msgstr "Datum / čas"
+
+msgid "Load Average"
+msgstr "Průměrný náboj"
+
+msgid "Scripting Languages"
+msgstr "Jazyky písařství"
+
+msgid "Gambas3 (gbr3)"
+msgstr "Gambas3 (gbr3)"
+
+msgid "Python (default)"
+msgstr "Python (výchozí)"
+
+msgid "Python2"
+msgstr "Python2"
+
+msgid "Python3"
+msgstr "Python3"
+
+msgid "Perl"
+msgstr "Perl"
+
+msgid "Rakudo (Perl6)"
+msgstr "Rakudo (Perl6)"
+
+msgid "PHP"
+msgstr "PHP"
+
+msgid "Ruby"
+msgstr "Ruby"
+
+msgid "Bash"
+msgstr "Bash"
+
+msgid "JavaScript (Node.js)"
+msgstr "JavaScript (Node.js)"
+
+msgid "awk"
+msgstr "awk"
+
+msgid "Compilers"
+msgstr "Kompilátory"
+
+msgid "C (GCC)"
+msgstr "C (GCC)"
+
+msgid "C (Clang)"
+msgstr "C (Clang)"
+
+msgid "D (dmd)"
+msgstr "D (dmd)"
+
+msgid "Gambas3 (gbc3)"
+msgstr "Gambas3 (gbc3)"
+
+msgid "Java"
+msgstr "Java"
+
+msgid ".NET"
+msgstr ".NET"
+
+msgid "Vala"
+msgstr "Vala"
+
+msgid "Haskell (GHC)"
+msgstr "Haskell (GHC)"
+
+msgid "FreePascal"
+msgstr "FreePascalCity in New York USA"
+
+msgid "Go"
+msgstr "Go"
+
+msgid "Rust"
+msgstr "Rust"
+
+msgid "Tools"
+msgstr "Nástroje"
+
+msgid "make"
+msgstr "make"
+
+msgid "ninja"
+msgstr "ninja"
+
+msgid "GDB"
+msgstr "GDB"
+
+msgid "LLDB"
+msgstr "LLDB"
+
+msgid "strace"
+msgstr "strace"
+
+msgid "valgrind"
+msgstr "valgrind"
+
+msgid "QMake"
+msgstr "QMake"
+
+msgid "CMake"
+msgstr "CMake"
+
+msgid "Gambas3 IDE"
+msgstr "Gambas3 IDE"
+
+msgid "Radare2"
+msgstr "Radare2"
+
+msgid "ltrace"
+msgstr "ltrace"
+
+msgid "Powershell"
+msgstr "Powershell @ item: inlistbox"
+
+msgid "Not found"
+msgstr "Nenalezeno"
+
+msgid "Program"
+msgstr "Program"
+
+msgid "Version"
+msgstr "Verze"
+
+msgid "Field"
+msgstr "Pole"
+
+msgid "Description"
+msgstr "Popis"
+
+msgid "Value"
+msgstr "Hodnota"
+
+msgid "Virtual (Xen)"
+msgstr "Virtuální (Xen)"
+
+msgid "Virtual (VirtualBox)"
+msgstr "Virtuální (VirtualBox)"
+
+msgid "Virtual (VMware)"
+msgstr "Virtuální (VMware)"
+
+msgid "Virtual (QEMU)"
+msgstr "Virtuální (QEMU)"
+
+msgid "Virtual (WSL2)"
+msgstr "Virtuální (WSL2)"
+
+msgid "Single-board computer"
+msgstr "Jednopalubní počítač"
+
+msgid "Unknown physical machine type"
+msgstr "Neznámý fyzický typ stroje"
+
+msgid "Computer"
+msgstr "Počítač"
+
+msgid "User Name"
+msgstr "Uživatelské jméno"
+
+msgid "Resolution"
+msgstr "Rozlišení"
+
+#, c-format
+msgid "%dx%d pixels"
+msgstr "%do%d pixely"
+
+msgid "Display Adapter"
+msgstr "Adaptér zobrazení"
+
+msgid "Session Display Server"
+msgstr "Server zobrazení sezení"
+
+msgid "Audio Devices"
+msgstr "Audio zařízení"
+
+msgid "Input Devices"
+msgstr "Vstupní zařízení"
+
+msgid "Kernel"
+msgstr "Jádro"
+
+msgid "Command Line"
+msgstr "Příkazová řádka"
+
+msgid "C Library"
+msgstr "C knihovna"
+
+msgid "Distribution"
+msgstr "Distribuce"
+
+msgid "Current Session"
+msgstr "Aktuální zasedání"
+
+msgid "Computer Name"
+msgstr "Název počítače"
+
+msgid "Language"
+msgstr "Jazyk"
+
+msgid "Home Directory"
+msgstr "Hlavní adresář"
+
+msgid "Desktop Environment"
+msgstr "Prostředí plochy"
+
+msgid "Misc"
+msgstr "Různé"
+
+msgid "Memory Compression (ZRam)"
+msgstr "Komprese paměti (ZRam)"
+
+msgid "Compression"
+msgstr "Komprimace"
+
+msgid "N/A"
+msgstr "Není k dispozici"
+
+msgid "Compression Ratio"
+msgstr "Kompresní poměr"
+
+msgid "Disk Size"
+msgstr "Velikost disku"
+
+msgid "Data Size"
+msgstr "Velikost údajů"
+
+msgid "Compressed Size"
+msgstr "Komprimovaná velikost"
+
+msgid "Total Size"
+msgstr "Celková velikost"
+
+msgid "Memory Compression (ZSwap)"
+msgstr "Komprese paměti (ZSwap)"
+
+msgid "Shrinker Enabled"
+msgstr "Shrnker enabled"
+
+msgid "Yes"
+msgstr "Ano"
+
+msgid "No"
+msgstr "Ne"
+
+msgid "Maximum Pool Percent"
+msgstr "Maximální podíl v zásobníku"
+
+msgid "Accept Threshold Percent"
+msgstr "Přijmout práh Procento"
+
+msgid "Memory Compression (ZSwap/ZRam)"
+msgstr "Komprese paměti (ZSwap / ZRam)"
+
+msgid "Disabled"
+msgstr "Vypnuto"
+
+msgid "Logo"
+msgstr "Logo"
+
+msgid "belongs to distro and may be reg. trademark"
+msgstr "patří k disco a může být reg. ochranná známka"
+
+msgid "Root Only System"
+msgstr "Systém pouze pro kořenovou"
+
+msgid "Single User System"
+msgstr "Jednotný uživatelský systém"
+
+msgid "Multi User System"
+msgstr "Multiuživatelský systém"
+
+msgid "HardInfo2"
+msgstr "HardInfo2"
+
+msgid "HardInfo2 running as"
+msgstr "HardInfo2 běží jako"
+
+msgid "Superuser"
+msgstr "Superuser"
+
+msgid "User"
+msgstr "Uživatel"
+
+msgid "User System Type"
+msgstr "Typ uživatelského systému"
+
+msgid "Hardinfo2 Service not enabled/started"
+msgstr "Hardinfo2 Service není povolena / spuštěna"
+
+msgid "Linux Boot"
+msgstr "Linux Boot"
+
+msgid "Secure Boot State"
+msgstr "Zabezpečený stát Boot"
+
+msgid "Boot Certificates"
+msgstr "Osvědčení o úlovku"
+
+msgid "Health"
+msgstr "Zdraví"
+
+msgid "Available entropy in /dev/random"
+msgstr "Dostupná entropie v / dev / náhodná"
+
+msgid "Hardening Features"
+msgstr "Hardening Functions"
+
+msgid "ASLR"
+msgstr "ASLR"
+
+msgid "dmesg"
+msgstr "dmesg"
+
+msgid "Linux Security Modules"
+msgstr "Linux Security Modules"
+
+msgid "Modules available"
+msgstr "Dostupné moduly"
+
+msgid "SELinux status"
+msgstr "Status SELINux"
+
+msgid "Landlock ABI version"
+msgstr "Landlock ABI verze"
+
+msgid "CPU Vulnerabilities"
+msgstr "CPU Zranitelnost"
+
+msgid "Loaded Modules"
+msgstr "Nabité moduly"
+
+msgid "Name"
+msgstr "Název"
+
+msgid "Date & Time"
+msgstr "Datum a čas"
+
+msgid "Kernel Version"
+msgstr "Verze jádra"
+
+msgid "Available Languages"
+msgstr "Dostupné jazyky"
+
+msgid "Language Code"
+msgstr "Kód jazyka"
+
+msgid "Mounted File Systems"
+msgstr "Montované souborové systémy"
+
+msgid "Mount Point"
+msgstr "Horní bod"
+
+msgid "Usage"
+msgstr "Využití"
+
+msgid "Device"
+msgstr "Zařízení"
+
+msgid "Session"
+msgstr "Relace"
+
+msgid "Type"
+msgstr "Typ"
+
+msgid "Wayland"
+msgstr "Wayland"
+
+msgid "Current Display Name"
+msgstr "Název aktuálního zobrazení"
+
+msgid "X Server"
+msgstr "X Server"
+
+msgid "Vendor"
+msgstr "Výrobce"
+
+msgid "Release Number"
+msgstr "Číslo vydání"
+
+msgid "Screens"
+msgstr "Obrazovky"
+
+msgid "Disconnected"
+msgstr "Odpojeno"
+
+msgid "Connected"
+msgstr "Připojeno"
+
+msgid "Unused"
+msgstr "Nepoužito"
+
+#, c-format
+msgid "%dx%d pixels, offset (%d, %d)"
+msgstr "%do%d pixely, ofsetové (%d, %d)"
+
+msgid "Outputs (XRandR)"
+msgstr "Výstupy (XRandl)"
+
+msgid "OpenGL (GLX)"
+msgstr "OpenGLGLX)"
+
+msgid "Renderer"
+msgstr "Vykreslování"
+
+msgid "Direct Rendering"
+msgstr "Přímé přehodnocení"
+
+msgid "Version (Compatibility)"
+msgstr "Verze (Slučitelnost)"
+
+msgid "Shading Language Version (Compatibility)"
+msgstr "Jazyková verze stínování (kompatibilita)"
+
+msgid "Version (Core)"
+msgstr "Verze (hlavní)"
+
+msgid "Shading Language Version (Core)"
+msgstr "Jazyková verze stínování (Core)"
+
+msgid "Version (ES)"
+msgstr "Verze (ES)"
+
+msgid "Shading Language Version (ES)"
+msgstr "Jazyková verze stínování (ES)"
+
+msgid "GLX Version"
+msgstr "GLX verze"
+
+msgid "Vulkan"
+msgstr "Vulkan"
+
+msgid "Instance Version"
+msgstr "Verze instance"
+
+msgid "Api Version"
+msgstr "Api verze"
+
+msgid "Driver Version"
+msgstr "Verze ovladače"
+
+msgid "Device Type"
+msgstr "Typ zařízení"
+
+msgid "Device Name"
+msgstr "Název zařízení"
+
+msgid "Driver Name"
+msgstr "Jméno řidiče"
+
+msgid "Driver Info"
+msgstr "Informace pro řidiče"
+
+msgid "Conformance Version"
+msgstr "Verze conformance"
+
+msgid "Login"
+msgstr "Přihlášení do systému"
+
+msgid "User ID"
+msgstr "ID uživatele"
+
+msgid "Group"
+msgstr "Skupina"
+
+msgid "Group ID"
+msgstr "ID skupiny"
+
+#, c-format
+msgid "%0.1f %s available to Linux"
+msgstr "%0.1f %s k dispozici pro Linux"
+
+msgid "GiB"
+msgstr "GiB"
+
+msgid "KiB"
+msgstr "KiB"
+
+msgid "Motherboard"
+msgstr "Základní deska"
+
+msgid "Graphics"
+msgstr "Grafika"
+
+msgid "Printers"
+msgstr "Tiskárny"
+
+msgid "Audio"
+msgstr "Zvuk"
+
+msgid "Gathers high-level computer information"
+msgstr "Shromažďuje vysoce kvalitní informace o počítačích"
+
+msgid "<i><b>lsmod</b></i> is required."
+msgstr "<i><b>lsmod</b></i> je vyžadováno."
+
+msgid ""
+"X.org's <i><b>xrandr</b></i> utility provides additional details when "
+"available."
+msgstr ""
+"X.org <i><b>xrandr</b></i> Utilita poskytuje další podrobnosti, jsou-li k "
+"dispozici."
+
+msgid ""
+"Mesa's <i><b>glxinfo</b></i> utility is required for OpenGL information."
+msgstr ""
+"Mesa 's <i><b>glxinfo</b></i> pro informace o přípravku OpenGL je vyžadována"
+" utilita."
+
+msgid ""
+"Vulkan's <i><b>vulkaninfo</b></i> utility is required for Vulkan "
+"information."
+msgstr ""
+"Vulkanův <i><b>vulkaninfo</b></i> pro Vulkánské informace je vyžadována "
+"užitečnost."
+
+msgid "Audio Adapter"
+msgstr "Adaptér zvuku"
+
+msgid "Variable"
+msgstr "Proměnná"
+
+msgid "Filesystem"
+msgstr "Souborovy system"
+
+msgid "Mounted As"
+msgstr "Montované jako"
+
+msgid "Read-Write"
+msgstr "Čtení i zápis"
+
+msgid "Read-Only"
+msgstr "Pouze pro čtení"
+
+msgid "Size"
+msgstr "Velikost"
+
+msgid "Used"
+msgstr "Použito"
+
+msgid "Available"
+msgstr "Dostupné"
+
+msgid "None"
+msgstr "Nic"
+
+msgid "Group Information"
+msgstr "Informace o skupině"
+
+msgid "Group Name"
+msgstr "Název skupiny"
+
+msgid "Members"
+msgstr "Členové"
+
+msgid "Locale Information"
+msgstr "Informace o místě"
+
+msgid "Source"
+msgstr "Zdroj"
+
+msgid "Address"
+msgstr "Adresa"
+
+msgid "E-mail"
+msgstr "E-mail"
+
+msgid "Territory"
+msgstr "Území"
+
+msgid "Date"
+msgstr "Datum"
+
+msgid "Codeset"
+msgstr "Znaková sada"
+
+msgid "Couldn't obtain load average"
+msgstr "Nelze získat průměr zatížení"
+
+msgid "Total physical memory usable by the system"
+msgstr "Celková fyzická paměť použitelná systémem"
+
+msgid "Free memory which is not used for anything"
+msgstr "Bezplatná paměť, která není použita k ničemu"
+
+msgid "Virtual memory, total swap space available"
+msgstr "Virtuální paměť, celkový prostor pro výměnu k dispozici"
+
+msgid "Virtual memory, remaining swap space available"
+msgstr "Virtuální paměť, zbývající volný prostor pro swapy"
+
+msgid "Memory present within main memory and in the swapfile"
+msgstr "Paměť je přítomna v hlavní paměti a v souboru se swapem"
+
+msgid "HighTotal value can vary based on the type of kernel used"
+msgstr "HighTotal hodnota se může lišit podle typu použitého jádra"
+
+msgid "Amount of memory that is not directly mapped into kernel space"
+msgstr "Množství paměti, které není přímo zmapováno do prostoru jádra"
+
+msgid "LowTotal value can vary based on the type of kernel used"
+msgstr "LowTotal hodnota se může lišit podle typu použitého jádra"
+
+msgid "Total and free memory directly mapped into kernel space"
+msgstr "Celková a volná paměť přímo zmapovaná do prostoru jádra"
+
+msgid "Available memory for allocation to any process, without swapping"
+msgstr "Dostupná paměť pro přidělování do libovolného procesu, bez výměny"
+
+msgid "Memory in buffer cache, temporary storage for raw disk blocks"
+msgstr "Paměť v paměti bufferu, dočasné uložení pro surové diskové bloky"
+
+msgid "Memory in the page cache (diskcache, shared memory, tmpfs and shmem)"
+msgstr "Paměť v úschově stránky (diskcache, sdílená paměť, tmpfs a shmem)"
+
+msgid "Memory used more recently and not swapped out or reclaimed"
+msgstr "Paměť užívaná v poslední době a nevyměňovaná nebo regenerovaná"
+
+msgid "Memory not been used recently and can be swapped out or reclaimed"
+msgstr "Paměť nebyla v poslední době použita a lze ji vyměnit nebo obnovit"
+
+msgid "Anonymous memory used more recently and not swapped out"
+msgstr "Anonymous paměť použita v poslední době a ne vyměněn"
+
+msgid "Anonymous memory not been used and can be swapped out"
+msgstr "Anonymní paměť nebyla použita a lze ji vyměnit"
+
+msgid "Pagecache memory been used more recently and not reclaimed"
+msgstr "Pagecache paměť byla použita v poslední době a nebyla regenerována"
+
+msgid "Pagecache memory reclaimable without huge performance impact"
+msgstr "Pagecache paměť reclaimable bez obrovského dopadu výkonu"
+
+msgid "Unevictable pages can't be swapped out for a variety of reasons"
+msgstr "Nevyhnutelné stránky nelze vyměnit z různých důvodů"
+
+msgid "Pages locked to memory using the mlock() system call"
+msgstr "Stránky zamčené do paměti pomocí volání mlock () systému"
+
+msgid "Memory consumed by the zswap backend (compressed size)"
+msgstr "Paměť spotřebovaná pomocí zswap backendu (stlačená velikost)"
+
+msgid "Amount of anonymous memory stored in zswap (original size)"
+msgstr "Množství anonymní paměti uložené v zswapu (původní velikost)"
+
+msgid "Memory waiting to be written back to disk"
+msgstr "Paměť čeká na odepsání na disk"
+
+msgid "Memory which is actively being written back to disk"
+msgstr "Paměť, která je aktivně zapisována zpět na disk"
+
+msgid "Non-file backed pages mapped into userspace page tables"
+msgstr "Non-file zálohované stránky mapované do uživatelských tabulek"
+
+msgid "Files which have been mmapped, such as libraries"
+msgstr "Soubory, které byly zmapovány, jako knihovny"
+
+msgid "Total memory used by shared memory (shmem) and tmpfs"
+msgstr "Celková paměť používaná sdílenou pamětí (shmem) a tmpfs"
+
+msgid "Kernel allocations reclaimable under memory pressure"
+msgstr "Příděly v jádře lze znovu získat pod tlakem paměti"
+
+msgid "In-kernel data structures cache"
+msgstr "Inkernelové datové struktury cache"
+
+msgid "Part of Slab, that might be reclaimed, such as caches"
+msgstr "Část Slab, která může být regenerována, jako jsou keče"
+
+msgid "Part of Slab, that cannot be reclaimed on memory pressure"
+msgstr "Část Slab, která nemůže být regenerována při tlaku paměti"
+
+msgid "Memory consumed by the kernel stacks of all tasks"
+msgstr "Paměť spotřebovaná jádry stohů všech úkolů"
+
+msgid "Memory consumed by userspace page tables"
+msgstr "Paměť spotřebovaná uživatelskými tabulkami"
+
+msgid "Memory consumed by secondary page tables"
+msgstr "Paměť spotřebovaná sekundárními tabulkami"
+
+msgid "Previous counted pages which had been written to the server"
+msgstr "Předchozí započítané stránky, které byly napsány na server"
+
+msgid "Memory used for block device bounce buffers"
+msgstr "Paměť používaná pro odrazivé nárazníky blokového zařízení"
+
+msgid "Memory used by FUSE for temporary writeback buffers"
+msgstr "Paměť použitá FUSE pro dočasné zálohovače pro zpětný záznam"
+
+msgid "Total memory currently available to be allocated on the system"
+msgstr ""
+"Celková paměť, která je v současné době k dispozici pro přidělení v systému"
+
+msgid "The amount of memory presently allocated on the system"
+msgstr "Množství paměti, které je v současné době v systému přiděleno"
+
+msgid "Total size of vmalloc virtual address space"
+msgstr "Celková velikost virtuálního adresního prostoru vmalloc"
+
+msgid "Amount of vmalloc area which is used"
+msgstr "Množství využité vmalloc plochy"
+
+msgid "Largest contiguous block of vmalloc area which is free"
+msgstr "Největší sousední blok vmalloc oblasti, která je zdarma"
+
+msgid "Memory allocated to the percpu allocator"
+msgstr "Paměť přidělená alokátoru perkpu"
+
+msgid "Amount of memory the kernel identifies as corrupted"
+msgstr "Množství paměti, kterou jádro identifikuje jako poškozenou"
+
+msgid "Non-file backed huge pages mapped into userspace page tables"
+msgstr ""
+"Non-file zálohovaný obrovské stránky mapované do uživatelských tabulek "
+"stránky"
+
+msgid "Memory used by shmem and tmpfs allocated with huge pages"
+msgstr "Paměť používaná shmem a tmpfs přidělená s obrovskými stránkami"
+
+msgid "Shared memory mapped into userspace with huge pages"
+msgstr ""
+"Sdílená paměť mapovaná do uživatelského prostoru s obrovskými stránkami"
+
+msgid "Memory used for fs data (page cache) allocated with huge pages"
+msgstr ""
+"Paměť používaná pro fs data (cache stránky) přidělená s obrovskými stránkami"
+
+msgid "Page cache mapped into userspace with huge pages"
+msgstr "Page cache mapováno do uživatelského prostoru s obrovskými stránkami"
+
+msgid "Memory reserved for the Contiguous Memory Allocator (CMA)"
+msgstr "Paměť vyhrazená pro Přílokátor paměti (CMA)"
+
+msgid "Free remaining memory in the CMA reserves"
+msgstr "Volný zbývající paměť v CMA rezervy"
+
+msgid "Amount of unaccepted memory usable by the kernel"
+msgstr "Množství neakceptované paměti použitelné jádrem"
+
+msgid "Size of the pool of huge pages"
+msgstr "Velikost bazénu obrovských stránek"
+
+msgid "Number of huge pages available"
+msgstr "Počet velkých stránek k dispozici"
+
+msgid "Number of huge pages reserved"
+msgstr "Počet vyhrazených velkých stránek"
+
+msgid "Number of huge pages surplus"
+msgstr "Počet přebytku velkých stránek"
+
+msgid "Huge page size, used in conjunction with hugepages parameter"
+msgstr "Obrovská velikost stránky ve spojení s parametrem hugepages"
+
+msgid "Total amount of memory consumed by huge pages of all sizes"
+msgstr ""
+"Celkové množství paměti spotřebované obrovskými stránkami všech velikostí"
+
+msgid "Breakdown of page table sizes of 4k size"
+msgstr "Členění velikosti stránky tabulky velikosti 4k"
+
+msgid "Breakdown of page table sizes of 2M size"
+msgstr "Rozpis velikosti stránek tabulky 2M velikost"
+
+msgid "Breakdown of page table sizes of 1G size"
+msgstr "Rozpis velikosti stránek tabulky 1G velikost"
+
+msgid "Update kernel module icon table"
+msgstr "Aktualizovat ikonu modulu jádra"
+
+msgid "[Parameters]\n"
+msgstr "[Parametry]\n"
+
+msgid "(Not available)"
+msgstr "(Není k dispozici)"
+
+msgid "Module Information"
+msgstr "Informace o modulu"
+
+msgid "Path"
+msgstr "Cesta"
+
+msgid "Used Memory"
+msgstr "Použitá paměť"
+
+msgid "Version Magic"
+msgstr "Verze magie"
+
+msgid "In Linus' Tree"
+msgstr "In Linus 'Tree"
+
+msgid "Retpoline Enabled"
+msgstr "Retpoline enabled"
+
+msgid "Copyright"
+msgstr "Autorská práva"
+
+msgid "Author"
+msgstr "Autor"
+
+msgid "License"
+msgstr "Licence"
+
+msgid "Dependencies"
+msgstr "Závislost"
+
+msgid "GNU C Library"
+msgstr "GNU C knihovna"
+
+msgid "musl C Library"
+msgstr "pizzerie"
+
+msgid "uClibc or uClibc-ng"
+msgstr "uClibc nebo uClibc- ng"
+
+msgid "diet libc"
+msgstr "dietní libc"
+
+msgid "GNOME Shell "
+msgstr "GNOME Shell "
+
+msgid "Version: "
+msgstr "Verze: "
+
+msgid "MATE Desktop Environment "
+msgstr "MATE Prostředí plochy "
+
+#, c-format
+msgid "Unknown (Window Manager: %s)"
+msgstr "Neznámý (Správce oken: %s)"
+
+#, c-format
+msgid "%s on %s"
+msgstr "%s na %s"
+
+msgid "Terminal"
+msgstr "Terminál"
+
+msgid "User access allowed"
+msgstr "Přístup k uživatelům povolen"
+
+msgid "User access forbidden"
+msgstr "Přístup k uživatelům zakázán"
+
+msgid "Access allowed (running as superuser)"
+msgstr "Přístup povolen (běží jako superuživatel)"
+
+msgid "Access forbidden? (running as superuser)"
+msgstr "Přístup zakázán? (běží jako superuživatel)"
+
+msgid "Partially enabled (mmap base+stack+VDSO base)"
+msgstr "Částečně povoleno (mmapový základ + stack +VDSO základ)"
+
+msgid "Fully enabled (mmap base+stack+VDSO base+heap)"
+msgstr "Plně povoleno (mmapový základ + stack +VDSO základna + hromada)"
+
+msgid "(None or not available)"
+msgstr "(není k dispozici)"
+
+#, c-format
+msgid "%d bits (low)"
+msgstr "%d bity (nízké)"
+
+#, c-format
+msgid "%d bits (medium)"
+msgstr "%d bity (střední)"
+
+#, c-format
+msgid "%d bits (healthy)"
+msgstr "%d bity (zdravé)"
+
+msgid "Not installed"
+msgstr "Neinstalováno"
+
+msgid "Enabled"
+msgstr "Povoleno"
+
+msgid "Not built with Landlock support"
+msgstr "Nevyrobeno s podporou Landlock"
+
+#, c-format
+msgid "Version %d"
+msgstr "verze %d"
+
+msgid "User Information"
+msgstr "Informace pro uživatele"
+
+msgid "Default Shell"
+msgstr "Výchozí ulita"
 
 msgid "Graphics Processors"
 msgstr "Grafické procesory"
@@ -104,20 +1682,11 @@ msgstr "Zařízení USB"
 msgid "Firmware"
 msgstr "Firmware"
 
-msgid "Printers"
-msgstr "Tiskárny"
-
 msgid "Battery"
 msgstr "Baterie"
 
 msgid "Sensors"
 msgstr "Senzory"
-
-msgid "Input Devices"
-msgstr "Vstupní zařízení"
-
-msgid "Storage"
-msgstr "Úložiště"
 
 msgid "System DMI"
 msgstr "DMI systému"
@@ -130,6 +1699,2876 @@ msgstr "Strom zařízení"
 
 msgid "Resources"
 msgstr "Prostředky"
+
+msgid "Released"
+msgstr "Vydáno"
+
+msgid "Release Date"
+msgstr "Datum vydání"
+
+msgid "Distro and CPU Supported Profiles"
+msgstr "Distro a CPU Podporované profily"
+
+msgid "WSL2"
+msgstr "WSL2"
+
+msgid "Sensor"
+msgstr "Sonda"
+
+msgid "Serial Number"
+msgstr "Sériové číslo"
+
+msgid "Model"
+msgstr "Model"
+
+msgid "Devices"
+msgstr "Zařízení"
+
+msgid "Update CPU database"
+msgstr "Aktualizovat CPU databáze"
+
+msgid "Update PCI ID listing"
+msgstr "Aktualizovat PCI ID Zařazení"
+
+msgid "Update USB ID listing"
+msgstr "Aktualizovat USB ID Zařazení"
+
+msgid "Update EDID vendor codes"
+msgstr "Aktualizovat EDID Kódy prodejců"
+
+msgid "Update IEEE OUI vendor codes"
+msgstr "Aktualizovat IEEE OUI Kódy prodejců"
+
+msgid "Update SD card manufacturer information"
+msgstr "Aktualizovat SD Informace o výrobci karty"
+
+msgid "Update CPU flags database"
+msgstr "Aktualizovat CPU databáze vlajek"
+
+msgid "Gathers information about hardware devices"
+msgstr "Shromažďuje informace o hardwarových zařízeních"
+
+msgid "A copy of <i><b>pci.ids</b></i> is not available on the system."
+msgstr "Kopie <i><b>pci.ids</b></i> není v systému k dispozici."
+
+msgid "A full <i><b>pci.ids</b></i> is not available on the system."
+msgstr "A full <i><b>pci.ids</b></i> není v systému k dispozici."
+
+msgid ""
+"Ensure hardinfo2 service is enabled+started: sudo systemctl enable hardinfo2"
+" --now (systemd distro)"
+msgstr ""
+"Zajistit, aby služba hardinfo2 byla povolena + spuštěna: sudo systemctl "
+"enable hardinfo2 --now (systemd dispo)"
+
+msgid ""
+"Add yourself to hardinfo2 group:\n"
+"sudo usermod -a -G hardinfo2 $USER\n"
+"Logout/Reboot for groups to be updated..."
+msgstr ""
+"Přidejte se do hardinfo2 skupiny:\n"
+"sudo usermod-a-G hardinfo2 $USER\n"
+"Odhlásit / Restartovat pro skupiny, které mají být aktualizovány..."
+
+msgid ""
+"Any NVMe storage devices present are not listed.\n"
+"<b><i>udisks2</i></b> is required for NVMe devices."
+msgstr ""
+"Přítomná NVMe paměťová zařízení nejsou uvedena.\n"
+"<b><i>udisks2</i></b> je vyžadována pro zařízení NVMe."
+
+msgid "Platform String"
+msgstr "Name"
+
+msgid "Frequency"
+msgstr "Četnost"
+
+msgid "BogoMips"
+msgstr "BogoMips"
+
+msgid "Byte Order"
+msgstr "Pořadí bajtů"
+
+msgctxt "arm-flag"
+msgid "SWP instruction (atomic read-modify-write)"
+msgstr "SWP instruktáž (atomová úprava čtení-zápis)"
+
+msgctxt "arm-flag"
+msgid "Half-word loads and stores"
+msgstr "Poloslovné zatížení a obchody"
+
+msgctxt "arm-flag"
+msgid "Thumb (16-bit instruction set)"
+msgstr "Palec (16-bitová sada instrukcí)"
+
+msgctxt "arm-flag"
+msgid "26-Bit Model (Processor status register folded into program counter)"
+msgstr "26-Bit Model (Registr stavu procesoru přeložen do pultu programu)"
+
+msgctxt "arm-flag"
+msgid "32x32->64-bit multiplication"
+msgstr "32 x32 - >64-bit násobení"
+
+msgctxt "arm-flag"
+msgid "Floating point accelerator"
+msgstr "Zrychlovač plovoucího bodu"
+
+msgctxt "arm-flag"
+msgid "VFP (early SIMD vector floating point instructions)"
+msgstr "VFP (brzy SIMD vektorové pokyny pro plovoucí bod)"
+
+msgctxt "arm-flag"
+msgid ""
+"DSP extensions (the 'e' variant of the ARM9 CPUs, and all others above)"
+msgstr "DSP rozšíření (varianta \"e\") ARM9 CPU, a všechny ostatní výše)"
+
+msgctxt "arm-flag"
+msgid "Jazelle (Java bytecode accelerator)"
+msgstr "Jazelle (Java bytecode akcelerátor)"
+
+msgctxt "arm-flag"
+msgid "SIMD instructions similar to Intel MMX"
+msgstr "SIMD Návod podobný Intel MMX"
+
+msgctxt "arm-flag"
+msgid "MaverickCrunch coprocessor (if kernel support enabled)"
+msgstr "MaverickCrunch koprocesor (pokud je povolena podpora jádra)"
+
+msgctxt "arm-flag"
+msgid "ThumbEE"
+msgstr "ThumbEE"
+
+msgctxt "arm-flag"
+msgid "Advanced SIMD/NEON on AArch32"
+msgstr "Pokročilé SIMD/NEON na AArch32"
+
+msgctxt "arm-flag"
+msgid "Kernel event stream using generic architected timer"
+msgstr "Proudění událostí v Kernelu pomocí generického architekta časovače"
+
+msgctxt "arm-flag"
+msgid "VFP version 3"
+msgstr "VFP verze 3"
+
+msgctxt "arm-flag"
+msgid "VFP version 3 with 16 D-registers"
+msgstr "VFP verze 3 s 16 D-registry"
+
+msgctxt "arm-flag"
+msgid "VFP version 4 with fast context switching"
+msgstr "VFP verze 4 s rychlým přepínáním kontextů"
+
+msgctxt "arm-flag"
+msgid "VFP with 32 D-registers"
+msgstr "VFP s 32 D-registry"
+
+msgctxt "arm-flag"
+msgid "TLS register"
+msgstr "TLS registr"
+
+msgctxt "arm-flag"
+msgid "SDIV and UDIV hardware division in ARM mode"
+msgstr "SDIV a UDIV hardwarové oddělení v ARM režim"
+
+msgctxt "arm-flag"
+msgid "SDIV and UDIV hardware division in Thumb mode"
+msgstr "SDIV a UDIV divize hardwaru v režimu Thumb"
+
+msgctxt "arm-flag"
+msgid "40-bit Large Physical Address Extension"
+msgstr "40-bit Velké fyzikální rozšíření adresy"
+
+msgctxt "arm-flag"
+msgid "64x64->128-bit F2m multiplication (arch>=8)"
+msgstr "64x64- >128-bit F2m násobení (oblouk > = 8)"
+
+msgctxt "arm-flag"
+msgid "Crypto:AES (arch>=8)"
+msgstr "Krypto:AES (oblouk > = 8)"
+
+msgctxt "arm-flag"
+msgid "Crypto:SHA1 (arch>=8)"
+msgstr "Krypto:SHA1 (oblouk > = 8)"
+
+msgctxt "arm-flag"
+msgid "Crypto:SHA2 (arch>=8)"
+msgstr "Krypto:SHA2 (oblouk > = 8)"
+
+msgctxt "arm-flag"
+msgid "CRC32 checksum instructions (arch>=8)"
+msgstr "CRC32 Pokyny k kontrolním součtům (oblouk > = 8)"
+
+msgctxt "arm-flag"
+msgid "Floating-point on AArch64 (arch>=8)"
+msgstr "Plovoucí bod na Arch64 (oblouk > = 8)"
+
+msgctxt "arm-flag"
+msgid "Advanced SIMD/NEON on AArch64 (arch>=8)"
+msgstr "Pokročilé SIMD/NEON na Arch64 (oblouk > = 8)"
+
+msgctxt "arm-flag"
+msgid "Atomic instructions on AArch64 (arch>=8)"
+msgstr "Atomové pokyny k AArch64 (oblouk > = 8)"
+
+msgctxt "arm-flag"
+msgid "Half precision floating point on AArch64 (arch>=8)"
+msgstr "Polopřesný plovoucí bod na AArch64 (oblouk > = 8)"
+
+msgctxt "arm-flag"
+msgid "Advanced SIMD with BFloat16 on AArch64 (arch>=8)"
+msgstr "Pokročilé SIMD s BFloat16 na Arch64 (oblouk > = 8)"
+
+msgctxt "arm-flag"
+msgid "CPU features can be read on AArch64 (arch>=8)"
+msgstr "CPU funkce lze číst na AArch64 (arch> = 8)"
+
+msgctxt "arm-flag"
+msgid "Advanced SIMD rounding Double MulAcc on AArch64 (arch>=8)"
+msgstr "Pokročilé SIMD zaokrouhlení Double Mulacc na AArch64 (oblouk > = 8)"
+
+msgctxt "arm-flag"
+msgid "JacaScript conversion on AArch64 (arch>=8)"
+msgstr "JacaScript konverze na AArch64 (arch > = 8)"
+
+msgctxt "arm-flag"
+msgid "Complex number SIMD on AArch64 (arch>=8)"
+msgstr "Komplexní číslo SIMD na Arch64 (oblouk > = 8)"
+
+msgctxt "arm-flag"
+msgid "Weak release consistency on AArch64 (arch>=8)"
+msgstr "Konzistence slabého uvolňování na AArch64 (oblouk > = 8)"
+
+msgctxt "arm-flag"
+msgid "Data cache clean to Point of Persistence on AArch64 (arch>=8)"
+msgstr "Datová cache čistá až do bodu perzistence na AArch64 (oblouk > = 8)"
+
+msgctxt "arm-flag"
+msgid "SHA-3 instructions on AArch64 (arch>=8)"
+msgstr "SHA-3 instrukce k AArch64 (oblouk > = 8)"
+
+msgctxt "arm-flag"
+msgid "SM3 instructions on AArch64 (arch>=8)"
+msgstr "SM3 Pokyny k AArch64 (oblouk > = 8)"
+
+msgctxt "arm-flag"
+msgid "SM4 instructions on AArch64 (arch>=8)"
+msgstr "SM4 Pokyny k AArch64 (oblouk > = 8)"
+
+msgctxt "arm-flag"
+msgid "SIMD Dot Product on AArch64 (arch>=8)"
+msgstr "SIMD Dot produkt na AArch64 (oblouk > = 8)"
+
+msgctxt "arm-flag"
+msgid "SHA512 instructions on AArch64 (arch>=8)"
+msgstr "SHA512 Pokyny k AArch64 (oblouk > = 8)"
+
+msgctxt "arm-flag"
+msgid "Scalable Vector Extension on AArch64 (arch>=8)"
+msgstr "Rozšíření škálovatelného vektoru na AArch64 (oblouk > = 8)"
+
+msgid "Cache information not available=\n"
+msgstr "Informace o cache nejsou k dispozici =\n"
+
+#, c-format
+msgid "Level %d (%s)=%d-way set-associative, %d sets, %dKB size\n"
+msgstr ""
+"Úroveň %d (%s)=%d-Cestu množitelský-asociativní, %d soupravy, %dVelikost "
+"KB\n"
+
+msgid "Caches"
+msgstr "Mezipaměti"
+
+#, c-format
+msgid "Level %d (%s)#%d=%dx %dKB (%dKB), %d-way set-associative, %d sets\n"
+msgstr ""
+"Úroveň %d (%s)#%d=%do %dKB (%dKB), %d-Cestu množitelský-asociativní, %d "
+"soupravy\n"
+
+msgid "ARM Processor"
+msgstr "ARM Procesor"
+
+msgid "Empty List"
+msgstr "Prázdný seznam"
+
+msgid "Clocks"
+msgstr "Hodiny"
+
+#, c-format
+msgid "%.2f-%.2f %s=%dx\n"
+msgstr "%.2f-%.2f %s=%do\n"
+
+msgid "Linux Name"
+msgstr "Název Linuxu"
+
+msgid "Decoded Name"
+msgstr "Dekódované jméno"
+
+msgid "Mode"
+msgstr "Režim"
+
+msgid "ARM"
+msgstr "ARM"
+
+msgid "Implementer"
+msgstr "Implementér"
+
+msgid "Part"
+msgstr "Část"
+
+msgid "Architecture"
+msgstr "Architektura"
+
+msgid "Variant"
+msgstr "Varianta"
+
+msgid "Capabilities"
+msgstr "Použitelnost"
+
+msgid "SOC/Package"
+msgstr "SOC/ Balení"
+
+msgid "Logical CPU Config"
+msgstr "Logické CPU Konfigurace"
+
+msgid "Socket:Core"
+msgstr "Socket: Jádro"
+
+#, c-format
+msgid ""
+"\n"
+"[Battery: %s]\n"
+"State=%s (load: %s)\n"
+"Capacity=%s / %s (%.2f%%)\n"
+"Battery Technology=%s (%s)\n"
+"Manufacturer=%s\n"
+"Model Number=%s\n"
+"Serial Number=%s\n"
+msgstr ""
+"\n"
+"[Baterie: %s]\n"
+"Stav =%s (zatížení: %s)\n"
+"Kapacita =%s / %s (%.2f%%)\n"
+"Technologie baterie =%s (%s)\n"
+"Výrobce =%s\n"
+"Vzor číslo =%s\n"
+"Pořadové číslo =%s\n"
+
+#, c-format
+msgid ""
+"\n"
+"[AC Power Supply: %s]\n"
+"Online=%s\n"
+"AC Power Type=%s\n"
+"Voltage now=%.3f V\n"
+"Voltage max design=%.3f V\n"
+msgstr ""
+"\n"
+"[AC Napájení: %s]\n"
+"Online =%s\n"
+"AC Typ napájení =%s\n"
+"Napětí nyní =%.3f V\n"
+"Konstrukce napětí max =%.3f V\n"
+
+#, c-format
+msgid ""
+"\n"
+"[AC Power Supply: %s]\n"
+"Online=%s\n"
+"AC Power Type=%s\n"
+msgstr ""
+"\n"
+"[AC Napájení: %s]\n"
+"Online =%s\n"
+"AC Typ napájení =%s\n"
+
+#, c-format
+msgid ""
+"\n"
+"[Battery: %s]\n"
+"State=%s\n"
+"Capacity=%s %% / %s\n"
+"Battery Usage=%.0f W\n"
+"Time remaining=%02dh %02dm\n"
+"Battery Health=%.0f %%\n"
+"Design Full Energy=%.3f Wh\n"
+"Current Full Energy=%.3f Wh\n"
+"Design Full Capacity=%.3f Ah\n"
+"Current Full Capacity=%.3f Ah\n"
+"Voltage Design=%.3f V\n"
+"Battery Technology=%s\n"
+"Manufacturer=%s\n"
+"Model Number=%s\n"
+"Serial Number=%s\n"
+msgstr ""
+"\n"
+"[Baterie: %s]\n"
+"Stav =%s\n"
+"Kapacita =%s %% / %s\n"
+"Použití baterie =%.0f Z\n"
+"Zbývající čas =%02dh %02dm\n"
+"Zdraví baterií =%.0f %%\n"
+"Design Full Energy =%.3f Co?\n"
+"Proud Full Energy =%.3f Co?\n"
+"Design Full Capacity =%.3f Ah\n"
+"Současná plná kapacita =%.3f Ah\n"
+"Voltage Design =%.3f V\n"
+"Technologie baterie =%s\n"
+"Výrobce =%s\n"
+"Vzor číslo =%s\n"
+"Pořadové číslo =%s\n"
+
+#, c-format
+msgid ""
+"\n"
+"[Battery (APM)]\n"
+"Charge=%d%%\n"
+"Remaining Charge=%s of %s\n"
+"Using=%s\n"
+"APM driver version=%s\n"
+"APM BIOS version=%s\n"
+msgstr ""
+"\n"
+"[Baterie (APM)]\n"
+"Nabít =%d%%\n"
+"Zbývající poplatek =%s z %s\n"
+"Použití =%s\n"
+"APM verze ovladače =%s\n"
+"APM BIOS verze =%s\n"
+
+#, c-format
+msgid ""
+"\n"
+"[Battery (APM)]\n"
+"Charge=%d%%\n"
+"Using=%s\n"
+"APM driver version=%s\n"
+"APM BIOS version=%s\n"
+msgstr ""
+"\n"
+"[Baterie (APM)]\n"
+"Nabít =%d%%\n"
+"Použití =%s\n"
+"APM verze ovladače =%s\n"
+"APM BIOS verze =%s\n"
+
+msgid ""
+"[No batteries]\n"
+"No batteries found on this system=\n"
+msgstr ""
+"[Žádné baterie]\n"
+"V tomto systému nejsou nalezeny žádné baterie =\n"
+
+msgid "Compatible"
+msgstr "Kompatibilní"
+
+msgid "Memory Map"
+msgstr "Mapa paměti"
+
+msgid "IRQ Map"
+msgstr "Mapa IRQ"
+
+msgid "Alias Map"
+msgstr "Mapa alias"
+
+msgid "Symbol Map"
+msgstr "Symbol mapy"
+
+msgid "Product"
+msgstr "Produkt"
+
+msgid "Family"
+msgstr "Rodina"
+
+msgid "SKU"
+msgstr "SKU"
+
+msgid "BIOS"
+msgstr "BIOS"
+
+msgid "Asset Tag"
+msgstr "Značka aktiva"
+
+msgid "DMI Unavailable"
+msgstr "DMI Nedostupné"
+
+msgid "DMI is not available. Perhaps this platform does not provide DMI."
+msgstr "DMI není k dispozici. Možná, že tato platforma neposkytuje DMI."
+
+msgid "Memory Device List"
+msgstr "Seznam paměťových zařízení"
+
+msgid "Memory Array"
+msgstr "Paměťová pole"
+
+msgid "DMI Handle"
+msgstr "DMI Manipulace"
+
+msgid "Locator"
+msgstr "Lokátor"
+
+msgid "Use"
+msgstr "Použití"
+
+msgid "Error Correction Type"
+msgstr "Typ opravy chyb"
+
+msgid "Size (Present / Max)"
+msgstr "Velikost (současnost / max)"
+
+msgid "Devices (Populated / Sockets)"
+msgstr "Zařízení (Populované / Sokety)"
+
+msgid "Types Present"
+msgstr "Přítomné typy"
+
+msgid "ROM Size"
+msgstr "Velikost ROM"
+
+msgid "Memory Socket"
+msgstr "Paměťová zásuvka"
+
+msgid "DMI Handles (Array, Socket)"
+msgstr "DMI Rukojeti (Array, Socket)"
+
+msgid "Bank Locator"
+msgstr "Bankovní lokátor"
+
+msgid "Form Factor"
+msgstr "Formulářový faktor"
+
+msgid "Part Number"
+msgstr "Číslo části"
+
+msgid "Rated Speed"
+msgstr "Jmenovité otáčky"
+
+msgid "Configured Speed"
+msgstr "Konfigurovaná rychlost"
+
+msgid "Data Width/Total Width"
+msgstr "Šířka dat / celková šířka"
+
+msgid "Rank"
+msgstr "Pořadí"
+
+msgid "Minimum Voltage"
+msgstr "Minimální napětí"
+
+msgid "Maximum Voltage"
+msgstr "Maximální napětí"
+
+msgid "Configured Voltage"
+msgstr "Nastavitelné napětí"
+
+msgid "(Empty)"
+msgstr "(Prázdný)"
+
+msgid "Serial Presence Detect (SPD) Summary"
+msgstr "Sériový detektor přítomnosti (SPD) Shrnutí"
+
+msgid "(Not available - See hint box below)"
+msgstr "(Není k dispozici - Viz nápověda níže)"
+
+msgid "No DMI available"
+msgstr "Ne DMI dostupné"
+
+msgid "<b><i>dmidecode</i></b> package installed"
+msgstr "<b><i>dmidecode</i></b> instalovaný balík"
+
+msgid ""
+"Add yourself to hardinfo2 group: sudo usermod -a -G hardinfo2 $USER\n"
+"Logout/Reboot for groups to be updated..."
+msgstr ""
+"Přidejte se do hardinfo2 skupiny: sudo usermod -a -G hardinfo2 $USER\n"
+"Odhlásit / Restartovat pro skupiny, které mají být aktualizovány..."
+
+msgid "Memory Information requires more Setup:"
+msgstr "Informace o paměti vyžadují více nastavení:"
+
+msgid ""
+"\"More often than not, information contained in the DMI tables is inaccurate,\n"
+"incomplete or simply wrong.\" -<i><b>dmidecode</b></i> manual page"
+msgstr ""
+"\"Více než ne, informace obsažené v DMI tabulky jsou nepřesné,\n"
+"neúplný nebo prostě špatný. \"-<i><b>dmidecode</b></i> manuální strana"
+
+msgctxt "cache-type"
+msgid "Data"
+msgstr "Údaje"
+
+msgctxt "cache-type"
+msgid "Instruction"
+msgstr "Návod"
+
+msgctxt "cache-type"
+msgid "Unified"
+msgstr "Jednotné"
+
+msgid "Device cannot be removed easily"
+msgstr "Zařízení nelze snadno odstranit"
+
+msgid "Device is updatable in this or any other mode"
+msgstr "Zařízení je možné aktualizovat v tomto nebo jakémkoli jiném režimu"
+
+msgid "Update can only be done from offline mode"
+msgstr "Aktualizovat lze pouze z režimu offline"
+
+msgid "Requires AC power"
+msgstr "Požadavky AC výkon"
+
+msgid "Is locked and can be unlocked"
+msgstr "Je zamčeno a může být odemčeno"
+
+msgid "Is found in current metadata"
+msgstr "@ info: tooltip"
+
+msgid "Requires a bootloader mode to be manually enabled by the user"
+msgstr "Vyžaduje, aby uživatel ručně aktivoval režim bootloader"
+
+msgid "Has been registered with other plugins"
+msgstr "Byl registrován u jiných pluginů"
+
+msgid "Requires a reboot to apply firmware or to reload hardware"
+msgstr "Vyžaduje restart pro použití firmwaru nebo pro nové načítání hardwaru"
+
+msgid "Requires system shutdown to apply firmware"
+msgstr "Vyžaduje vypnutí systému pro použití firmwaru"
+
+msgid "Has been reported to a metadata server"
+msgstr "Byl hlášen na metadatový server"
+
+msgid "User has been notified"
+msgstr "Uživatel byl upozorněn"
+
+msgid "Always use the runtime version rather than the bootloader"
+msgstr "Vždy používejte runtime verzi spíše než bootloader"
+
+msgid "Install composite firmware on the parent before the child"
+msgstr "Nainstalujte kompozitní firmware na rodiče před dítětem"
+
+msgid "Is currently in bootloader mode"
+msgstr "Je v režimu bootloader"
+
+msgid "The hardware is waiting to be replugged"
+msgstr "Hardware čeká na přepnutí."
+
+msgid "Ignore validation safety checks when flashing this device"
+msgstr "Ignorovat bezpečnostní kontroly validace při blikání tohoto zařízení"
+
+msgid "Requires the update to be retried with a new plugin"
+msgstr "Vyžaduje aktualizaci, která má být znovu vyzkoušena s novým plugin"
+
+msgid "Do not add instance IDs from the device baseclass"
+msgstr "Nepřidávejte ID instance z základního skla zařízení"
+
+msgid "Device update needs to be separately activated"
+msgstr "Aktualizace zařízení musí být aktivována odděleně"
+
+msgid ""
+"Ensure the version is a valid semantic version, e.g. numbers separated with "
+"dots"
+msgstr ""
+"Ujistěte se, že verze je platná sémantická verze, např. čísla oddělená "
+"tečkami"
+
+msgid "Extra metadata can be exposed about this device"
+msgstr "Extra metadata lze odhalit o tomto zařízení"
+
+msgid "DeviceId"
+msgstr "DeviceId"
+
+msgid "Guid"
+msgstr "GUID"
+
+msgid "Plugin"
+msgstr "Modul"
+
+msgid "Flags"
+msgstr "Značky"
+
+msgid "VendorId"
+msgstr "VendorId"
+
+msgid "VersionBootloader"
+msgstr "Version Bootloader"
+
+msgid "Icon"
+msgstr "Ikona"
+
+msgid "InstallDuration"
+msgstr "Doba trvání"
+
+msgid "Created"
+msgstr "Vytvořeno"
+
+msgid "Checksum"
+msgstr "Kontrolní součet"
+
+msgid "Protocol"
+msgstr "Protokol"
+
+msgid "Firmware List"
+msgstr "Seznam firmwaru"
+
+msgid "Requires the <i><b>fwupd</b></i> daemon."
+msgstr "Vyžaduje <i><b>fwupd</b></i> Démon."
+
+msgid "SVendor"
+msgstr "Svendor"
+
+msgid "SDevice"
+msgstr "SDevice"
+
+msgid "PCI Express"
+msgstr "PCI Expresní"
+
+msgid "Maximum Link Width"
+msgstr "Maximální šířka odkazu"
+
+msgid "Maximum Link Speed"
+msgstr "Maximální rychlost spojení"
+
+msgid "GT/s"
+msgstr "GT/s"
+
+msgid "NVIDIA"
+msgstr "NVIDIA"
+
+msgid "BIOS Version"
+msgstr "BIOS verze"
+
+msgid "UUID"
+msgstr "UUID"
+
+msgid "VRAM"
+msgstr "VRAM"
+
+msgid "Device Information"
+msgstr "Informace o zařízení"
+
+msgid "Location"
+msgstr "Umístění"
+
+msgid "DRM Device"
+msgstr "DRM Zařízení"
+
+msgid "Class"
+msgstr "Třída"
+
+msgid "In Use"
+msgstr "Používané"
+
+msgid "Unknown integrated GPU"
+msgstr "Neznámé integrované GPU"
+
+msgid "clock-frequency property"
+msgstr "Vlastnost hodinových frekvencí"
+
+msgid "Operating Points (OPPv1)"
+msgstr "Provozní body (OPPv1)"
+
+msgid "Operating Points (OPPv2)"
+msgstr "Provozní body (OPPv2)"
+
+msgid "Device Tree Node"
+msgstr "Uzel stromu zařízení"
+
+msgid "Status"
+msgstr "Stav"
+
+msgid "GPUs"
+msgstr "GPU"
+
+msgid "No GPU devices found"
+msgstr "Ne GPU nalezená zařízení"
+
+msgid "IA64 Processor"
+msgstr "IA64 Procesor"
+
+msgid "Architecture Revision"
+msgstr "Revize architektury"
+
+msgid "CPU regs"
+msgstr "CPU regs"
+
+msgid "Features"
+msgstr "Vlastnosti"
+
+msgid "Bus"
+msgstr "Sběrnice"
+
+msgid "Connected to"
+msgstr "Připojeno k"
+
+msgid "InfraRed port"
+msgstr "Infračervený port"
+
+msgid "System Type"
+msgstr "Typ systému"
+
+msgid "BogoMIPS"
+msgstr "BogoMIPS"
+
+msgid "MMU"
+msgstr "MMU"
+
+msgid "FPU"
+msgstr "FPU"
+
+msgid "Calibration"
+msgstr "Kalibrace"
+
+msgid "(Unspecified)"
+msgstr "(nespecifikováno)"
+
+#, c-format
+msgid "Week %d of %d"
+msgstr "Týden %d z %d"
+
+msgid "Ok"
+msgstr "OK"
+
+msgid "Fail"
+msgstr "Selhání"
+
+msgid "(Empty List)"
+msgstr "(Prázdný seznam)"
+
+msgid "Signal Type"
+msgstr "Typ signálu"
+
+msgid "Digital"
+msgstr "Digitální"
+
+msgid "Analog"
+msgstr "Analogový"
+
+msgid "Interface"
+msgstr "Rozhraní"
+
+msgid "Bits per Color Channel"
+msgstr "Kousky na barevný kanál"
+
+msgid "Speaker Allocation"
+msgstr "Přidělování mluvčích"
+
+msgid "Output (Max)"
+msgstr "Výstup (Max)"
+
+msgid "EDID Device"
+msgstr "EDID Zařízení"
+
+msgid "Serial"
+msgstr "Sériový"
+
+msgid "Manufacture Date"
+msgstr "Datum výroby"
+
+msgid "EDID Meta"
+msgstr "EDID Meta"
+
+msgid "bytes"
+msgstr "B"
+
+msgid "Extension Blocks"
+msgstr "Prodloužení bloků"
+
+msgid "Extended to"
+msgstr "Rozšířená na"
+
+msgid "EDID Descriptors"
+msgstr "EDID Deskriptory"
+
+msgid "Detailed Timing Descriptors (DTD)"
+msgstr "Podrobný časový popis (DTD)"
+
+msgid "Established Timings Bitmap (ETB)"
+msgstr "Stanovené načasování Bitmap (ETB)"
+
+msgid "Standard Timings (STD)"
+msgstr "Standardní načasování (STD)"
+
+msgid "E-EDID Extension Blocks"
+msgstr "E...EDID Prodloužení bloků"
+
+msgid "EIA/CEA-861 Data Blocks"
+msgstr "EIA/CEA-861 Datové bloky"
+
+msgid "EIA/CEA-861 Short Audio Descriptors"
+msgstr "EIA/CEA-861 Krátké zvukové popisy"
+
+msgid "EIA/CEA-861 Short Video Descriptors"
+msgstr "EIA/CEA-861 Krátké popisy videa"
+
+msgid "DisplayID Timings"
+msgstr "Časování pro DisplayID"
+
+msgid "DisplayID Strings"
+msgstr "DisplayID Strings"
+
+msgid "Hex Dump"
+msgstr "Šestnáctkový výpis"
+
+msgid "Data"
+msgstr "Údaje"
+
+msgid "Connection"
+msgstr "Spojení"
+
+msgid "DRM"
+msgstr "DRM"
+
+msgid "PA-RISC Processor"
+msgstr "PA-RISC Procesor"
+
+msgid "HVersion"
+msgstr "HVersion"
+
+msgid "SVersion"
+msgstr "SVersion"
+
+msgid "Link Width"
+msgstr "Šířka odkazu"
+
+msgid "Link Speed"
+msgstr "Rychlost spojení"
+
+msgid "Domain"
+msgstr "Doména"
+
+msgid "Function"
+msgstr "Funkce"
+
+msgid "No PCI devices found"
+msgstr "Ne PCI nalezená zařízení"
+
+msgid "POWER Processor"
+msgstr "POWER Procesor"
+
+msgid "⚬ Can do black and white printing=\n"
+msgstr "Can do černobílý tisk =\n"
+
+msgid "⚬ Can do color printing=\n"
+msgstr "Can do barevný tisk =\n"
+
+msgid "⚬ Can do duplexing=\n"
+msgstr "Can do duplexing =\n"
+
+msgid "⚬ Can do staple output=\n"
+msgstr "Can do sešívací výstup =\n"
+
+msgid "⚬ Can do copies=\n"
+msgstr "Can do copy =\n"
+
+msgid "⚬ Can collate copies=\n"
+msgstr "Can collate kopie =\n"
+
+msgid "⚬ Printer is rejecting jobs=\n"
+msgstr "The Printer je odmítnutí pracovních míst =\n"
+
+msgid "⚬ Printer was automatically discovered and added=\n"
+msgstr "Diplomatická tiskárna byla automaticky objevena a přidána =\n"
+
+msgid "Idle"
+msgstr "Nečinný"
+
+msgid "Printing a Job"
+msgstr "Tisk práce"
+
+msgid "Stopped"
+msgstr "Zastaveno"
+
+msgid ""
+"[Printers]\n"
+"No suitable CUPS library found="
+msgstr ""
+"[Tiskárny]\n"
+"Nehodí se CUPS nalezená knihovna ="
+
+msgid "[Printers (CUPS)]\n"
+msgstr "[Tiskárny (CUPS)]\n"
+
+msgid ""
+"[Printers]\n"
+"No printers found=\n"
+msgstr ""
+"[Tiskárny]\n"
+"Nenašli jsme žádné tiskárny =\n"
+
+msgid "uarch"
+msgstr "uarchName"
+
+msgctxt "rv-ext"
+msgid "RISC-V 32-bit"
+msgstr "RISC- V 32-bit"
+
+msgctxt "rv-ext"
+msgid "RISC-V 64-bit"
+msgstr "RISC- V 64-bit"
+
+msgctxt "rv-ext"
+msgid "RISC-V 128-bit"
+msgstr "RISC- V 128-bit"
+
+msgctxt "rv-ext"
+msgid "Base embedded integer instructions (15 registers)"
+msgstr "Pokyny k základnímu zabudovanému integer (15 Registry)"
+
+msgctxt "rv-ext"
+msgid "Base integer instructions (31 registers)"
+msgstr "Pokyny pro celé základní číslo (31 Registry)"
+
+msgctxt "rv-ext"
+msgid "Hardware integer multiply and divide"
+msgstr "Hardware integer násobit a dělit"
+
+msgctxt "rv-ext"
+msgid "Atomic memory operations"
+msgstr "Operace s atomovou pamětí"
+
+msgctxt "rv-ext"
+msgid "Compressed 16-bit instructions"
+msgstr "Kompresované 16-bitové instrukce"
+
+msgctxt "rv-ext"
+msgid "Floating-point instructions, single-precision"
+msgstr "Návod k plovoucímu bodu, jednosměrná přesnost"
+
+msgctxt "rv-ext"
+msgid "Floating-point instructions, double-precision"
+msgstr "Návod k plovoucímu bodu, dvojitá přesnost"
+
+msgctxt "rv-ext"
+msgid "Floating-point instructions, quad-precision"
+msgstr "Pokyny k plovoucímu bodu, přesnost čtyřkolky"
+
+msgctxt "rv-ext"
+msgid "Bit manipulation instructions"
+msgstr "Návod k manipulaci s bitem"
+
+msgctxt "rv-ext"
+msgid "Vector operations"
+msgstr "Vektorové operace"
+
+msgctxt "rv-ext"
+msgid "Scalar Cryptography"
+msgstr "Scarar Cryptography"
+
+msgctxt "rv-ext"
+msgid "Base Counters and Timers"
+msgstr "Base Counters and Timers"
+
+msgctxt "rv-ext"
+msgid "Control and Status Register"
+msgstr "Kontrolní a stavový registr"
+
+msgctxt "rv-ext"
+msgid "Instruction-Fetch Fence"
+msgstr "Návod na vyzvednutí plotu"
+
+msgctxt "rv-ext"
+msgid "Hardware performance counters"
+msgstr "Počítače výkonnosti hardwaru"
+
+msgctxt "rv-ext"
+msgid "Accell Index addresses"
+msgstr "Adresy Accell Index"
+
+msgctxt "rv-ext"
+msgid "Basic bit-manipulation"
+msgstr "Základní bitová manipulace"
+
+msgctxt "rv-ext"
+msgid "Supervisor-level Instructions"
+msgstr "Pokyny na úrovni inspektora"
+
+msgctxt "rv-ext"
+msgid "User Mode"
+msgstr "Uživatelský režim"
+
+msgctxt "rv-ext"
+msgid "Transactional memory"
+msgstr "Transakční paměť"
+
+msgctxt "rv-ext"
+msgid "Packed SIMD instructions"
+msgstr "Baleno SIMD pokyny"
+
+msgctxt "rv-ext"
+msgid "Decimal floating-point instructions"
+msgstr "Decimální pokyny k pohyblivému bodu"
+
+msgctxt "rv-ext"
+msgid "Dynamically translated languages"
+msgstr "Dynamicky přeložené jazyky"
+
+msgctxt "rv-ext"
+msgid "User-level interrupts"
+msgstr "Přerušení na úrovni uživatelů"
+
+msgid "S390 Processor"
+msgstr "S390 Procesor"
+
+msgid "ID String"
+msgstr "ID Brnknutí"
+
+msgid "SuperH Processor"
+msgstr "SuperH Processor"
+
+msgid "Bus Frequency"
+msgstr "Frekvence autobusů"
+
+msgid "Module Frequency"
+msgstr "Četnost modulu"
+
+msgid "Unspecified"
+msgstr "Blíže neurčeno"
+
+msgid "Invalid"
+msgstr "Neplatné"
+
+msgid "Row address bits"
+msgstr "Bity adres řádku"
+
+msgid "Column address bits"
+msgstr "Bity adres sloupců"
+
+msgid "Number of rows"
+msgstr "Počet řádků"
+
+msgid "Data width"
+msgstr "Šířka dat"
+
+msgid "Interface signal levels"
+msgstr "Hladina signálu rozhraní"
+
+msgid "Configuration type"
+msgstr "Typ konfigurace"
+
+msgid "Refresh"
+msgstr "Obnovit"
+
+msgid "Timings"
+msgstr "Lhůty"
+
+msgid "Voltage"
+msgstr "Napětí"
+
+msgid "JEDEC Timings"
+msgstr "JEDEC Lhůty"
+
+msgid "Ranks"
+msgstr "Řády"
+
+msgid "IO Pins per Chip"
+msgstr "IO Hřebíky na kus"
+
+msgid "Die count"
+msgstr "Počet úmrtí"
+
+msgid "Thermal Sensor"
+msgstr "Termální senzor"
+
+msgid "Present"
+msgstr "Přítomnost"
+
+msgid "Not present"
+msgstr "Nepřítomné"
+
+msgid "Supported Voltages"
+msgstr "Podporované napětí"
+
+msgid "Supported CAS Latencies"
+msgstr "Podporováno CAS Pozvánky"
+
+msgid "XMP Profile"
+msgstr "XMP Profil"
+
+msgid "Speed"
+msgstr "Rychlost"
+
+msgid "XMP Timings"
+msgstr "XMP Lhůty"
+
+msgid "XMP"
+msgstr "XMP"
+
+msgid "Serial Presence Detect (SPD)"
+msgstr "Sériový detektor přítomnosti (SPD)"
+
+msgid "SPD Revision"
+msgstr "SPD Revize"
+
+msgid "Module Vendor"
+msgstr "Modul Vendor"
+
+msgid "DRAM Vendor"
+msgstr "DRAM Výrobce"
+
+msgid "Manufacturing Date (Year / Week)"
+msgstr "Datum výroby (rok / týden)"
+
+msgid "NVMe Controller"
+msgstr "NVMe Controller"
+
+msgid "Read Error Rate"
+msgstr "Přečíst chybovost"
+
+msgid "Throughput Performance"
+msgstr "Výkonnost v průhledném prostoru"
+
+msgid "Spin-Up Time"
+msgstr "Čas roztočení"
+
+msgid "Start/Stop Count"
+msgstr "Začátek / Zastavit počet"
+
+msgid "Reallocated Sector Count"
+msgstr "Přerozdělený počet sektorů"
+
+msgid "Read Channel Margin"
+msgstr "Přečti si margin kanálu"
+
+msgid "Seek Error Rate"
+msgstr "Vyhledávání chybovosti"
+
+msgid "Seek Timer Performance"
+msgstr "Vyhledávání času výkonnosti"
+
+msgid "Power-On Hours"
+msgstr "Power-On Hodiny"
+
+msgid "Spin Retry Count"
+msgstr "Počet otáček"
+
+msgid "Calibration Retry Count"
+msgstr "Kalibrační počet opakování"
+
+msgid "Power Cycle Count"
+msgstr "Počet napájecích cyklů"
+
+msgid "Soft Read Error Rate"
+msgstr "Měkká míra chyb při čtení"
+
+msgid "Runtime Bad Block"
+msgstr "Běh Bad Block"
+
+msgid "End-to-End error"
+msgstr "Chyba mezi koncem a koncem"
+
+msgid "Reported Uncorrectable Errors"
+msgstr "Hlášené chyby, které nelze opravit"
+
+msgid "Command Timeout"
+msgstr "Časový rozvrh velení"
+
+msgid "High Fly Writes"
+msgstr "Spisovatelé s vysokým rozlišením"
+
+msgid "Airflow Temperature"
+msgstr "Teplota proudění vzduchu"
+
+msgid "G-sense Error Rate"
+msgstr "Chyba G-sense Rate"
+
+msgid "Power-off Retract Count"
+msgstr "Napájení Retract Count"
+
+msgid "Load Cycle Count"
+msgstr "Načíst počet cyklů"
+
+msgid "Temperature"
+msgstr "Teplota"
+
+msgid "Hardware ECC Recovered"
+msgstr "Hardware ECC Získané zpět"
+
+msgid "Reallocation Event Count"
+msgstr "Počet událostí přerozdělení"
+
+msgid "Current Pending Sector Count"
+msgstr "Současný počet nevyřízených sektorů"
+
+msgid "Uncorrectable Sector Count"
+msgstr "Neopravný počet sektorů"
+
+msgid "UltraDMA CRC Error Count"
+msgstr "UltraDMA CRC Počet chyb"
+
+msgid "Multi-Zone Error Rate"
+msgstr "Multizónová chybová rychlost"
+
+msgid "Run Out Cancel"
+msgstr "Run Out Zrušit"
+
+msgid "Flying Height"
+msgstr "Létající výška"
+
+msgid "Spin High Current"
+msgstr "Spin vysoký proud"
+
+msgid "Spin Buzz"
+msgstr "Spin Buzz"
+
+msgid "Offline Seek Performance"
+msgstr "Offline vyhledávání výkon"
+
+msgid "Disk Shift"
+msgstr "Posun disků"
+
+msgid "G-Sense Error Rate"
+msgstr "G-sense chybovost"
+
+msgid "Loaded Hours"
+msgstr "Nabité hodiny"
+
+msgid "Load/Unload Retry Count"
+msgstr "Načíst / vyložit počet opakování"
+
+msgid "Load Friction"
+msgstr "Zatížení"
+
+msgid "Load/Unload Cycle Count"
+msgstr "Počet cyklů zatížení / zatížení"
+
+msgid "Load-in time"
+msgstr "Čas naložení"
+
+msgid "Torque Amplification Count"
+msgstr "Počet zesílení torque"
+
+msgid "Power-Off Retract Count"
+msgstr "Počet retrakce vypnuto"
+
+msgid "GMR Head Amplitude"
+msgstr "GMR Amplituda hlavy"
+
+msgid "Endurance Remaining"
+msgstr "Vytrvalost zbývající"
+
+msgid "Good Block Rate"
+msgstr "Dobrá bloková rychlost"
+
+msgid "Head Flying Hours"
+msgstr "Létající hodiny hlavy"
+
+msgid "Read Error Retry Rate"
+msgstr "Read Chyba Retry Rate"
+
+msgid "Total LBAs Written"
+msgstr "Celkem LBA Písemné"
+
+msgid "Total LBAs Read"
+msgstr "Celkem LBAs Read"
+
+msgid "Wear leveling Count"
+msgstr "Nosit vyrovnaný počet"
+
+msgid "Total Used Reserved Block Count"
+msgstr "Celkový použitý blokový počet rezervovaných bloků"
+
+msgid "Total Program Fail Count"
+msgstr "Celkový počet selhání programu"
+
+msgid "Total Erase Fail Count"
+msgstr "Celkový počet selhání při vymazání"
+
+msgid "Available Reserved Space"
+msgstr "Dostupné vyhrazené místo"
+
+msgid "Program Fail Count"
+msgstr "Počet selhání programu"
+
+msgid "Erase Fail Count"
+msgstr "Smazat počet selhání"
+
+msgid "TA Counter Increased"
+msgstr "TA Counter Zvýšeno"
+
+msgid "Total Unused Reserved Block Count"
+msgstr "Celkový počet nevyužitých blokových bloků"
+
+msgid ""
+"\n"
+"[UDisks2]\n"
+msgstr ""
+"\n"
+"[UDiss2]\n"
+
+msgid "Removable"
+msgstr "Odnímatelné"
+
+msgid "Fixed"
+msgstr "Pevné"
+
+msgid "Ejectable"
+msgstr "Vyhazovatelný"
+
+msgid "Self-monitoring (S.M.A.R.T.)"
+msgstr "Samomonitorování (S.M.A.R.T.)"
+
+msgid "Power Management"
+msgstr "Řízení napájení"
+
+msgid "Advanced Power Management"
+msgstr "Pokročilé řízení napájení"
+
+msgid "Automatic Acoustic Management"
+msgstr "Automatické akustické řízení"
+
+#, c-format
+msgid ""
+"[Drive Information]\n"
+"Model=%s\n"
+msgstr ""
+"[Drive Information]\n"
+"Model =%s\n"
+
+#, c-format
+msgid ""
+"Revision=%s\n"
+"Block Device=%s\n"
+"Serial=%s\n"
+"Size=%s\n"
+"Features=%s\n"
+msgstr ""
+"Revize =%s\n"
+"Blokové zařízení =%s\n"
+"Pořadové =%s\n"
+"Velikost =%s\n"
+"Vlastnosti =%s\n"
+
+#, c-format
+msgid "Rotation Rate=%d RPM\n"
+msgstr "Rotační rychlost =%d RPM\n"
+
+#, c-format
+msgid ""
+"Media=%s\n"
+"Media compatibility=%s\n"
+msgstr ""
+"Média =%s\n"
+"Kompatibilita médií =%s\n"
+
+#, c-format
+msgid "I/F Speed=%s, %s (%llu MHz)\n"
+msgstr "I / F rychlost =%s, %s (%llu MHz)\n"
+
+#, c-format
+msgid "Connection bus=%s\n"
+msgstr "Spojovací sběrnice =%s\n"
+
+msgid "WWN"
+msgstr "WWN"
+
+msgid "EUI "
+msgstr "EUI "
+
+msgid "WWN / EUI"
+msgstr "WWN / EUI"
+
+#, c-format
+msgid "$^$%s=[%s] %s\n"
+msgstr "$^$%s=[%s] %s\n"
+
+msgid "IEEE OUI"
+msgstr "IEEE OUI"
+
+msgid "Lifetime exceeded"
+msgstr "Překročení životnosti"
+
+msgid "Normal"
+msgstr "Normálně"
+
+#, c-format
+msgid "Warning >80%% used"
+msgstr "Varování >80%% využito"
+
+#, c-format
+msgid "Failing >90%% used"
+msgstr "Selhání >90%% využito"
+
+#, c-format
+msgid ""
+"[Self-monitoring ExtCSD]\n"
+"Production Date=%s\n"
+"SLC Flash Status=%s\n"
+"MLC Flash Status=%s\n"
+"Pre EOL Status=%s\n"
+msgstr ""
+"[Self-monitoring ExtCSD]\n"
+"Datum výroby =%s\n"
+"SLC Flash Status =%s\n"
+"MLC Flash Status =%s\n"
+"Pre EOL Stav =%s\n"
+
+#, c-format
+msgid ""
+"[Self-monitoring (S.M.A.R.T.)]\n"
+"Status=%s\n"
+"Bad Sectors=%lld\n"
+"Power on time=%lld days %lld hours\n"
+"Temperature=%d°C\n"
+msgstr ""
+"[Self-monitoring (S.M.A.R.T.)]\n"
+"Stav =%s\n"
+"Špatná odvětví =%lld\n"
+"Napájení na čas =%lld dnů %lld hodin\n"
+"Teplota =%d° C\n"
+
+msgid "Failing"
+msgstr "Selhání"
+
+msgid "OK"
+msgstr "Budiž"
+
+msgid ""
+"[S.M.A.R.T. Attributes]\n"
+"Attribute=<tt>Value</tt>\n"
+msgstr ""
+"[S.M.A.R.T. Atributy]\n"
+"Atribut =<tt>Hodnota</tt>\n"
+
+msgid ""
+"[S.M.A.R.T. Attributes]\n"
+"Attribute=<tt>Value      / Normalized / Worst / Threshold</tt>\n"
+msgstr ""
+"[S.M.A.R.T. Atributy]\n"
+"Atribut =<tt>Hodnota / normalizovaná / nejhorší / prahová hodnota</tt>\n"
+
+#, c-format
+msgid "%lld sector"
+msgid_plural "%lld sectors"
+msgstr[0] "%lld sektor"
+msgstr[1] "%lld sektory"
+msgstr[2] "%lld sektorů"
+
+#, c-format
+msgid "%s=<tt>%s</tt>\n"
+msgstr "%s=<tt>%s</tt>\n"
+
+#, c-format
+msgid "(%d) %s=<tt>%s</tt>\n"
+msgstr "(%d) %s=<tt>%s</tt>\n"
+
+#, c-format
+msgid ""
+"[Partition table]\n"
+"Type=%s\n"
+msgstr ""
+"[Rozdělovací tabulka]\n"
+"Typ =%s\n"
+
+#, c-format
+msgid "Partition %s=%s\n"
+msgstr "Rozdělení %s=%s\n"
+
+msgid ""
+"\n"
+"[SCSI Disks]\n"
+msgstr ""
+"\n"
+"[SCSI Disky]\n"
+
+#, c-format
+msgid ""
+"[Device Information]\n"
+"Model=%s\n"
+msgstr ""
+"[Informace o zařízení]\n"
+"Model =%s\n"
+
+#, c-format
+msgid ""
+"Type=%s\n"
+"Revision=%s\n"
+"[SCSI Controller]\n"
+"Controller=scsi%d\n"
+"Channel=%d\n"
+"ID=%d\n"
+"LUN=%d\n"
+msgstr ""
+"Typ =%s\n"
+"Revize =%s\n"
+"[SCSI Kontrolor]\n"
+"Controller = scsi%d\n"
+"Kanál =%d\n"
+"ID=%d\n"
+"LUN=%d\n"
+
+msgid ""
+"\n"
+"[IDE Disks]\n"
+msgstr ""
+"\n"
+"[IDE Disky]\n"
+
+#, c-format
+msgid "Driver=%s\n"
+msgstr "Řidič =%s\n"
+
+#, c-format
+msgid ""
+"Device Name=hd%c\n"
+"Media=%s\n"
+"Cache=%dkb\n"
+msgstr ""
+"Název zařízení = hd%c\n"
+"Média =%s\n"
+"Cache =%dkb\n"
+
+#, c-format
+msgid ""
+"[Geometry]\n"
+"Physical=%s\n"
+"Logical=%s\n"
+msgstr ""
+"[Geometrie]\n"
+"Fyzický =%s\n"
+"Logické =%s\n"
+
+#, c-format
+msgid ""
+"[Capabilities]\n"
+"%s"
+msgstr ""
+"[Schopnosti]\n"
+"%s"
+
+#, c-format
+msgid ""
+"[Speeds]\n"
+"%s"
+msgstr ""
+"[Speeds]\n"
+"%s"
+
+msgid "Sub-class"
+msgstr "Podtřída"
+
+msgid "Mb/s"
+msgstr "Mb / s"
+
+msgid "Manufacturer"
+msgstr "Výrobce"
+
+msgid "Max Current"
+msgstr "Max. proud"
+
+msgid "mA"
+msgstr "mA"
+
+msgid "USB Version"
+msgstr "USB verze"
+
+msgid "Device Version"
+msgstr "Verze přístroje"
+
+msgid "No USB devices found."
+msgstr "Ne USB nalezená zařízení."
+
+msgid "Model Name"
+msgstr "Vzorové jméno"
+
+msgid "Family, model, stepping"
+msgstr "Rodina, model, krok"
+
+msgid "Microcode Version"
+msgstr "Verze mikrokódu"
+
+msgid "Configuration"
+msgstr "Nastavení"
+
+msgid "Cache Size"
+msgstr "Velikost cache"
+
+msgid "kb"
+msgstr "kb"
+
+msgid "Bug Workarounds"
+msgstr "Bug Workaronds"
+
+msgid "Socket Information"
+msgstr "Informace o zástrčce"
+
+msgid "CPU Socket"
+msgstr "CPU Socket"
+
+msgid "External Clock"
+msgstr "Externí hodiny"
+
+msgid "Max Frequency"
+msgstr "Maximální frekvence"
+
+msgid "Package Information"
+msgstr "Informace o balení"
+
+msgctxt "x86-flag"
+msgid "Onboard FPU (floating point support)"
+msgstr "Palubní FPU (podpora plovoucího bodu)"
+
+msgctxt "x86-flag"
+msgid "Virtual 8086 mode enhancements"
+msgstr "Virtuální 8086 Zvětšení režimu"
+
+msgctxt "x86-flag"
+msgid "Debugging Extensions (CR4.DE)"
+msgstr "Rozšíření ladění (CR4.DE)"
+
+msgctxt "x86-flag"
+msgid "Page Size Extensions (4MB memory pages)"
+msgstr "Rozšíření velikosti stránky (4MB Paměťové stránky)"
+
+msgctxt "x86-flag"
+msgid "Time Stamp Counter (RDTSC)"
+msgstr "Counter časových razítek (RDTSC)"
+
+msgctxt "x86-flag"
+msgid "Model-Specific Registers (RDMSR, WRMSR)"
+msgstr "Registry specifické pro daný vzor (RDMSR, WRMSR)"
+
+msgctxt "x86-flag"
+msgid "Physical Address Extensions (support for more than 4GB of RAM)"
+msgstr "Rozšíření fyzických adres (podpora pro více než 4GB z RAM)"
+
+msgctxt "x86-flag"
+msgid "Machine Check Exception"
+msgstr "Výjimka pro kontrolu stroje"
+
+msgctxt "x86-flag"
+msgid "CMPXCHG8 instruction (64-bit compare-and-swap)"
+msgstr "CMPXCHG8 instruktáž (64-bit compare-and-swap)"
+
+msgctxt "x86-flag"
+msgid "Onboard APIC"
+msgstr "Palubní APIC"
+
+msgctxt "x86-flag"
+msgid "SYSENTER/SYSEXIT"
+msgstr "SYSENTER/SYSEXIT"
+
+msgctxt "x86-flag"
+msgid "Memory Type Range Registers"
+msgstr "Rejstříky dosahu typu paměti"
+
+msgctxt "x86-flag"
+msgid "Page Global Enable (global bit in PDEs and PTEs)"
+msgstr "Page Global Enable (globální bit v PDE a PTE)"
+
+msgctxt "x86-flag"
+msgid "Machine Check Architecture"
+msgstr "Architektura kontroly stroje"
+
+msgctxt "x86-flag"
+msgid "CMOV instructions (conditional move) (also FCMOV)"
+msgstr "CMOV pokyny (podmíněný pohyb) (také FCMOV)"
+
+msgctxt "x86-flag"
+msgid "Page Attribute Table"
+msgstr "Tabulka atributů stránky"
+
+msgctxt "x86-flag"
+msgid "36-bit PSEs (huge pages)"
+msgstr "36-bit PSE (obrovské stránky)"
+
+msgctxt "x86-flag"
+msgid "Processor serial number"
+msgstr "Sériové číslo zpracovatele"
+
+msgctxt "x86-flag"
+msgid "Cache Line Flush instruction"
+msgstr "Příručka Flush Cache Line"
+
+msgctxt "x86-flag"
+msgid ""
+"Debug Store (buffer for debugging and profiling instructions), or "
+"alternately: digital thermal sensor"
+msgstr ""
+"Debug Store (buffer pro ladění a profilování pokynů), nebo střídavě: "
+"digitální termální senzor"
+
+msgctxt "x86-flag"
+msgid "ACPI via MSR (temperature monitoring and clock speed modulation)"
+msgstr ""
+"ACPI prostřednictvím MSR (monitorování teploty a modulace otáček hodin)"
+
+msgctxt "x86-flag"
+msgid "Multimedia Extensions"
+msgstr "Multimediální rozšíření"
+
+msgctxt "x86-flag"
+msgid "FXSAVE/FXRSTOR, CR4.OSFXSR"
+msgstr "FXSAVE/FXRSTOR, CR4.OSFXSR"
+
+msgctxt "x86-flag"
+msgid "Intel SSE vector instructions"
+msgstr "Intel SSE vektorové pokyny"
+
+msgctxt "x86-flag"
+msgid "SSE2"
+msgstr "SSE2"
+
+msgctxt "x86-flag"
+msgid "CPU self snoop"
+msgstr "CPU Slídič"
+
+msgctxt "x86-flag"
+msgid "Hyper-Threading"
+msgstr "Hyper-závity"
+
+msgctxt "x86-flag"
+msgid "Automatic clock control (Thermal Monitor)"
+msgstr "Automatické ovládání hodin (Termální monitor)"
+
+msgctxt "x86-flag"
+msgid ""
+"Intel Itanium Architecture 64-bit (not to be confused with Intel's 64-bit "
+"x86 architecture with flag x86-64 or \"AMD64\" bit indicated by flag lm)"
+msgstr ""
+"Intel Itanium Architecture 64-bit (není třeba zaměňovat s Intel 64-bit x86 "
+"architektura s vlajkou x86-64 nebo \"AMD64\"bit označený vlajkou lm)"
+
+msgctxt "x86-flag"
+msgid "Pending Break Enable (PBE# pin) wakeup support"
+msgstr "Do přestávky povoleno (PBE# pin) podpora probuzení"
+
+msgctxt "x86-flag"
+msgid "SYSCALL (Fast System Call) and SYSRET (Return From Fast System Call)"
+msgstr ""
+"SYSCALL (Rychlé volání systému) a SYSRET (Návrat z rychlého systémového "
+"volání)"
+
+msgctxt "x86-flag"
+msgid "Multiprocessing Capable."
+msgstr "Multiprocessing Capiable."
+
+msgctxt "x86-flag"
+msgid "Execute Disable"
+msgstr "Spustit Zakázat"
+
+msgctxt "x86-flag"
+msgid "AMD MMX extensions"
+msgstr "AMD MMX rozšíření"
+
+msgctxt "x86-flag"
+msgid "FXSAVE/FXRSTOR optimizations"
+msgstr "FXSAVE/FXRSTOR optimalizace"
+
+msgctxt "x86-flag"
+msgid "One GB pages (allows hugepagesz=1G)"
+msgstr "Jedna. GB stránky (umožňuje hugepagesz =1G)"
+
+msgctxt "x86-flag"
+msgid "Read Time-Stamp Counter and Processor ID"
+msgstr "Čtení časových razítek počítačem a procesorem ID"
+
+msgctxt "x86-flag"
+msgid "Long Mode (x86-64: amd64, also known as Intel 64, i.e. 64-bit capable)"
+msgstr ""
+"Long Mode (x86-64: amd64, také známý jako Intel 64, tj. 64-trochu schopný)"
+
+msgctxt "x86-flag"
+msgid "3DNow! (AMD vector instructions, competing with Intel's SSE1)"
+msgstr "3DNow!AMD vektorové instrukce, které konkurují Intel 's SSE1)"
+
+msgctxt "x86-flag"
+msgid "AMD 3DNow! extensions"
+msgstr "AMD 3DNow! rozšíření"
+
+msgctxt "x86-flag"
+msgid "CPU in recovery mode"
+msgstr "CPU v režimu obnovy"
+
+msgctxt "x86-flag"
+msgid "Longrun power control"
+msgstr "Řízení výkonu na dlouhou trať"
+
+msgctxt "x86-flag"
+msgid "LongRun table interface"
+msgstr "Rozhraní tabulky LongRun"
+
+msgctxt "x86-flag"
+msgid "Cyrix MMX extensions"
+msgstr "Cyrix MMX rozšíření"
+
+msgctxt "x86-flag"
+msgid "AMD K6 nonstandard MTRRs"
+msgstr "AMD K6 nestandardní MTRR"
+
+msgctxt "x86-flag"
+msgid "Cyrix ARRs (= MTRRs)"
+msgstr "Cyrix ARR (= MTRR)"
+
+msgctxt "x86-flag"
+msgid "Centaur MCRs (= MTRRs)"
+msgstr "Centaur MCRs (= MTRR)"
+
+msgctxt "x86-flag"
+msgid "TSC ticks at a constant rate"
+msgstr "TSC klíšťata konstantní rychlostí"
+
+msgctxt "x86-flag"
+msgid "SMP kernel running on UP"
+msgstr "SMP jádro běží UP"
+
+msgctxt "x86-flag"
+msgid "Always-Running Timer"
+msgstr "Vždy běžící časovač"
+
+msgctxt "x86-flag"
+msgid "Intel Architectural PerfMon"
+msgstr "Intel Architectural PerfMon"
+
+msgctxt "x86-flag"
+msgid "Precise-Event Based Sampling"
+msgstr "Odběr vzorků založený na přesných událostech"
+
+msgctxt "x86-flag"
+msgid "Branch Trace Store"
+msgstr "Teritorium poboček"
+
+msgctxt "x86-flag"
+msgid "rep microcode works well"
+msgstr "Rep mikrokód funguje dobře"
+
+msgctxt "x86-flag"
+msgid "AMD accumulated power mechanism"
+msgstr "AMD Nahromaděný napájecí mechanismus"
+
+msgctxt "x86-flag"
+msgid "The NOPL (0F 1F) instructions"
+msgstr "V NOPL (0F 1F) pokyny"
+
+msgctxt "x86-flag"
+msgid "cpu topology enum extensions"
+msgstr "cpu topologie enum rozšíření"
+
+msgctxt "x86-flag"
+msgid "TSC is known to be reliable"
+msgstr "TSC je známo, že je spolehlivý"
+
+msgctxt "x86-flag"
+msgid "TSC does not stop in C states"
+msgstr "TSC nepřestává ve stavu C"
+
+msgctxt "x86-flag"
+msgid "CPU has CPUID instruction itself"
+msgstr "CPU má CPUID samotné instrukce"
+
+msgctxt "x86-flag"
+msgid "has extended APICID (8 bits)"
+msgstr "rozšířila APICID (8 bitů)"
+
+msgctxt "x86-flag"
+msgid "multi-node processor"
+msgstr "procesor multi-nódu"
+
+msgctxt "x86-flag"
+msgid "APERFMPERF"
+msgstr "APERFMPERF"
+
+msgctxt "x86-flag"
+msgid "Non lazy FPU restore"
+msgstr "Nelíný FPU obnovit"
+
+msgctxt "x86-flag"
+msgid "TSC doesn't stop in S3 state"
+msgstr "TSC Nezastaví se S3 stav"
+
+msgctxt "x86-flag"
+msgid "TSC has known frequency"
+msgstr "TSC se známou četností"
+
+msgctxt "x86-flag"
+msgid "CPU has recoverable machine checks"
+msgstr "CPU má vratné strojové kontroly"
+
+msgctxt "x86-flag"
+msgid "SSE-3 (\"Prescott New Instructions\")"
+msgstr "SSE-3 (\"Prescott New Instructions\")"
+
+msgctxt "x86-flag"
+msgid ""
+"Perform a Carry-Less Multiplication of Quadword instruction - accelerator "
+"for GCM)"
+msgstr "Provést Carry-méně Násobení Quadword instrukce - urychlovač pro GCM)"
+
+msgctxt "x86-flag"
+msgid "64-bit Debug Store"
+msgstr "64-bit Debug Store"
+
+msgctxt "x86-flag"
+msgid "Monitor/Mwait support (Intel SSE3 supplements)"
+msgstr "Monitor / Podpora čekání (Intel SSE3 Doplňky)"
+
+msgctxt "x86-flag"
+msgid "CPL Qual. Debug Store"
+msgstr "CPL Qual. Debug Store"
+
+msgctxt "x86-flag"
+msgid "Hardware virtualization, Intel VMX"
+msgstr "virtualizace hardwaru, Intel VMX"
+
+msgctxt "x86-flag"
+msgid "Safer mode TXT (TPM support)"
+msgstr "Bezpečnější režim TXT (TPM podpora)"
+
+msgctxt "x86-flag"
+msgid "Enhanced SpeedStep"
+msgstr "Vylepšený rychlostní krok"
+
+msgctxt "x86-flag"
+msgid "Thermal Monitor 2"
+msgstr "Termální monitor 2"
+
+msgctxt "x86-flag"
+msgid "Supplemental SSE-3"
+msgstr "Doplňková látka SSE-3"
+
+msgctxt "x86-flag"
+msgid "Context ID"
+msgstr "Kontext ID"
+
+msgctxt "x86-flag"
+msgid "silicon debug"
+msgstr "ladění křemíku"
+
+msgctxt "x86-flag"
+msgid "Fused multiply-add"
+msgstr "Pojistné násobení-přidat"
+
+msgctxt "x86-flag"
+msgid "CMPXCHG16B"
+msgstr "CMPXCHG16B"
+
+msgctxt "x86-flag"
+msgid "Send Task Priority Messages"
+msgstr "Odeslat Prioritní zprávy o úloze"
+
+msgctxt "x86-flag"
+msgid "Performance Capabilities"
+msgstr "Výkonnostní schopnosti"
+
+msgctxt "x86-flag"
+msgid "Process Context Identifiers"
+msgstr "Identifikátory procesních kontextů"
+
+msgctxt "x86-flag"
+msgid "Direct Cache Access"
+msgstr "Přímý přístup ke cache"
+
+msgctxt "x86-flag"
+msgid "SSE-4.1"
+msgstr "SSE-4.1"
+
+msgctxt "x86-flag"
+msgid "SSE-4.2"
+msgstr "SSE-4.2"
+
+msgctxt "x86-flag"
+msgid "x2APIC"
+msgstr "x2APIC"
+
+msgctxt "x86-flag"
+msgid "Move Data After Swapping Bytes instruction"
+msgstr "Přesunout data po výměně pokynů Bytes"
+
+msgctxt "x86-flag"
+msgid ""
+"Return the Count of Number of Bits Set to 1 instruction (Hamming weight, "
+"i.e. bit count)"
+msgstr "Vrátit počet bitů na 1 instrukce (Hamming hmotnost, tj. bit count)"
+
+msgctxt "x86-flag"
+msgid "Tsc deadline timer"
+msgstr "Tsc časovač termínů"
+
+msgctxt "x86-flag"
+msgid "Advanced Encryption Standard"
+msgstr "Pokročilý standard šifrování"
+
+msgctxt "x86-flag"
+msgid "Advanced Encryption Standard (New Instructions)"
+msgstr "Pokročilý standard šifrování (nové pokyny)"
+
+msgctxt "x86-flag"
+msgid "Save Processor Extended States: also provides XGETBY,XRSTOR,XSETBY"
+msgstr "Uložit rozšířený procesor státy: také poskytuje XGETBY,XRSTOR,XSETBY"
+
+msgctxt "x86-flag"
+msgid "Advanced Vector Extensions"
+msgstr "Pokročilá rozšíření vektoru"
+
+msgctxt "x86-flag"
+msgid "16-bit fp conversions (CVT16)"
+msgstr "16-bit fp konverze (CVT16)"
+
+msgctxt "x86-flag"
+msgid "Read Random Number from hardware random number generator instruction"
+msgstr "Přečtěte si náhodné číslo z hardwaru návod generátor náhodných čísel"
+
+msgctxt "x86-flag"
+msgid "Running on a hypervisor"
+msgstr "Běžící na hypervizor"
+
+msgctxt "x86-flag"
+msgid "Random Number Generator present (xstore)"
+msgstr "Namátkové číslo Generátor přítomen (xstore)"
+
+msgctxt "x86-flag"
+msgid "Random Number Generator enabled"
+msgstr "Povoleno generátor náhodných čísel"
+
+msgctxt "x86-flag"
+msgid "on-CPU crypto (xcrypt)"
+msgstr "on-CPU krypto (xcrypt)"
+
+msgctxt "x86-flag"
+msgid "on-CPU crypto enabled"
+msgstr "on-CPU šifrování povoleno"
+
+msgctxt "x86-flag"
+msgid "Advanced Cryptography Engine v2"
+msgstr "Pokročilý šifrovací motor v2"
+
+msgctxt "x86-flag"
+msgid "ACE v2 enabled"
+msgstr "ACE v2 povoleno"
+
+msgctxt "x86-flag"
+msgid "PadLock Hash Engine"
+msgstr "Name"
+
+msgctxt "x86-flag"
+msgid "PHE enabled"
+msgstr "PHE zapnuto"
+
+msgctxt "x86-flag"
+msgid "PadLock Montgomery Multiplier"
+msgstr "PadLock Montgomery multiplier"
+
+msgctxt "x86-flag"
+msgid "PMM enabled"
+msgstr "PMM zapnuto"
+
+msgctxt "x86-flag"
+msgid "Load AH from Flags (LAHF) and Store AH into Flags (SAHF) in long mode"
+msgstr ""
+"Načíst AH z vlajek (LAHF) a Store AH do vlajek (SAHF) v dlouhém režimu"
+
+msgctxt "x86-flag"
+msgid "If yes HyperThreading not valid"
+msgstr "Pokud ano, hyperTheading není platný"
+
+msgctxt "x86-flag"
+msgid "\"Secure virtual machine\": AMD-V"
+msgstr "\"Secure virtual machine\": AMD- V"
+
+msgctxt "x86-flag"
+msgid "Extended APIC space"
+msgstr "Rozšířené APIC místo"
+
+msgctxt "x86-flag"
+msgid "CR8 in 32-bit mode"
+msgstr "CR8 palec 32-bitový režim"
+
+msgctxt "x86-flag"
+msgid "Advanced Bit Manipulation"
+msgstr "Pokročilé řízení bitů"
+
+msgctxt "x86-flag"
+msgid "SSE-4A"
+msgstr "SSE-4A"
+
+msgctxt "x86-flag"
+msgid ""
+"indicates if a GP exception is generated when some legacy SSE instructions "
+"operate on unaligned data"
+msgstr ""
+"uvádí, zda a GP výjimka vzniká, když je nějaký odkaz SSE pokyny pracují na "
+"nekoordinovaných údajích"
+
+msgctxt "x86-flag"
+msgid "3DNow prefetch instructions"
+msgstr "3DNow preffer instrukce"
+
+msgctxt "x86-flag"
+msgid ""
+"indicates OS Visible Workaround, which allows the OS to work around "
+"processor errata."
+msgstr ""
+"indikuje OS Viditelné pracovní kolo, které umožňuje OS pracovat s procesorem"
+" errata."
+
+msgctxt "x86-flag"
+msgid "Instruction Based Sampling"
+msgstr "Odběr vzorků na základě instrukcí"
+
+msgctxt "x86-flag"
+msgid "extended AVX instructions"
+msgstr "rozšířený AVX pokyny"
+
+msgctxt "x86-flag"
+msgid "SKINIT/STGI instructions"
+msgstr "SKINIT/STGI pokyny"
+
+msgctxt "x86-flag"
+msgid "Watchdog timer"
+msgstr "Časovač hlídacího psa"
+
+msgctxt "x86-flag"
+msgid "Light Weight Profiling"
+msgstr "Profilování lehké hmotnosti"
+
+msgctxt "x86-flag"
+msgid "4 operands MAC instructions"
+msgstr "4 operandy MAC pokyny"
+
+msgctxt "x86-flag"
+msgid "translation cache extension"
+msgstr "rozšíření překladové cache"
+
+msgctxt "x86-flag"
+msgid "NodeId MSR"
+msgstr "NodeId MSR"
+
+msgctxt "x86-flag"
+msgid "Trailing Bit Manipulation"
+msgstr "Trailing Bit Manipulace"
+
+msgctxt "x86-flag"
+msgid "Topology Extensions CPUID leafs"
+msgstr "Rozšíření topologie CPUID listy"
+
+msgctxt "x86-flag"
+msgid "Core Performance Counter Extensions"
+msgstr "Rozšíření počítadel výkonu jádra"
+
+msgctxt "x86-flag"
+msgid "NB Performance Counter Extensions"
+msgstr "NB Rozšíření počítačů výkonnosti"
+
+msgctxt "x86-flag"
+msgid "data breakpoint extension"
+msgstr "Rozšíření bodu zlomu údajů"
+
+msgctxt "x86-flag"
+msgid "performance time-stamp counter"
+msgstr "počitadlo časového razítka výkonu"
+
+msgctxt "x86-flag"
+msgid "L2 Performance Counter Extensions"
+msgstr "L2 Rozšíření počítačů výkonnosti"
+
+msgctxt "x86-flag"
+msgid "MWAIT extension (MONITORX/MWAITX)"
+msgstr "MWAIT prodloužení (MONITORX/MWAITX)"
+
+msgctxt "x86-flag"
+msgid "Intel CPUID Faulting"
+msgstr "Intel CPUID Selhání"
+
+msgctxt "x86-flag"
+msgid "AMD Core Performance Boost"
+msgstr "AMD Základní podpora výkonnosti"
+
+msgctxt "x86-flag"
+msgid "IA32_ENERGY_PERF_BIAS support"
+msgstr "IA32 _ ENERGIE _ PERF _ BIAS podpora"
+
+msgctxt "x86-flag"
+msgid "AMD HW-PState"
+msgstr "AMD HW- PState"
+
+msgctxt "x86-flag"
+msgid "AMD ProcFeedbackInterface"
+msgstr "AMD ProceedbackInterface"
+
+msgctxt "x86-flag"
+msgid "Intel Processor Tracing"
+msgstr "Sledování procesoru Intel"
+
+msgctxt "x86-flag"
+msgid "Kernel PAge Table Isolation Enabled"
+msgstr "Izolace tabulky s jádrem Page"
+
+msgctxt "x86-flag"
+msgid "Set/clear IBRS on kernel entry/exit"
+msgstr "Nastavit / vyprázdnit IBRS na vstupu / výstupu jádra"
+
+msgctxt "x86-flag"
+msgid "Speculative Store Bypass Disable"
+msgstr "Spekulativní Bypass Store Disable"
+
+msgctxt "x86-flag"
+msgid "Indirect Branch Restricted Speculation"
+msgstr "Nepřímé spekulace v rámci omezeného pobočky"
+
+msgctxt "x86-flag"
+msgid "Indirect Branch Prediction Barrier without guaranteed RSB flush"
+msgstr "Nepřímá předpověď poboček bariéra bez záruky RSB flush"
+
+msgctxt "x86-flag"
+msgid "Single Thread Indirect Branch Predictors"
+msgstr "Předvídače jednoho nepřímého vedení závitu"
+
+msgctxt "x86-flag"
+msgid "Enhanced IBRS"
+msgstr "Vylepšené IBRS"
+
+msgctxt "x86-flag"
+msgid "Intel TPR Shadow"
+msgstr "Intel TPR Stíny"
+
+msgctxt "x86-flag"
+msgid "Intel Virtual NMI"
+msgstr "Virtual Intel NMI"
+
+msgctxt "x86-flag"
+msgid "Intel FlexPriority"
+msgstr "Intel FlexPriority"
+
+msgctxt "x86-flag"
+msgid "Intel Extended Page Table"
+msgstr "Intel Extended Page Table"
+
+msgctxt "x86-flag"
+msgid "Intel Virtual Processor ID"
+msgstr "Virtuální procesor Intel ID"
+
+msgctxt "x86-flag"
+msgid "prefer VMMCALL to VMCALL"
+msgstr "preferovat VMMCALL do VMCALL"
+
+msgctxt "x86-flag"
+msgid "Intel Extended Page Table access-dirty bit"
+msgstr "Intel rozšířená stránka tabulky přístup-špinavý bit"
+
+msgctxt "x86-flag"
+msgid "AVX512 BFLOAT16 instructions"
+msgstr "AVX512 BFLOAT16 pokyny"
+
+msgctxt "x86-flag"
+msgid "{RD/WR}{FS/GS}BASE instructions"
+msgstr "{RD/WR}{FS/GS}BASE pokyny"
+
+msgctxt "x86-flag"
+msgid "TSC adjustment MSR"
+msgstr "TSC úprava MSR"
+
+msgctxt "x86-flag"
+msgid "Software Guard Extensions"
+msgstr "Rozšíření softwarové stráže"
+
+msgctxt "x86-flag"
+msgid "1st group bit manipulation extensions"
+msgstr "Rozšíření prvního bitu skupiny"
+
+msgctxt "x86-flag"
+msgid "Hardware Lock Elision"
+msgstr "@ info: tooltip"
+
+msgctxt "x86-flag"
+msgid "AVX2 instructions"
+msgstr "AVX2 pokyny"
+
+msgctxt "x86-flag"
+msgid "Supervisor Mode Execution Protection"
+msgstr "Ochrana při provádění režimu inspektora"
+
+msgctxt "x86-flag"
+msgid "2nd group bit manipulation extensions"
+msgstr "Prodloužení manipulace 2. skupinovým bitem"
+
+msgctxt "x86-flag"
+msgid "Enhanced REP MOVSB/STOSB"
+msgstr "Vylepšené REP MOVSB/STOSB"
+
+msgctxt "x86-flag"
+msgid "Invalidate Processor Context ID"
+msgstr "Invalidovat Kontext procesoru ID"
+
+msgctxt "x86-flag"
+msgid "Invalidate Processor Context ID (Single)"
+msgstr "Invalidovat Kontext procesoru ID (Single)"
+
+msgctxt "x86-flag"
+msgid "Restricted Transactional Memory"
+msgstr "Omezená transakční paměť"
+
+msgctxt "x86-flag"
+msgid "Cache QoS Monitoring"
+msgstr "Sledování QoS cache"
+
+msgctxt "x86-flag"
+msgid "Memory Protection Extension"
+msgstr "Rozšíření ochrany paměti"
+
+msgctxt "x86-flag"
+msgid "AVX-512 foundation"
+msgstr "AVX-512 základ"
+
+msgctxt "x86-flag"
+msgid "AVX-512 Double/Quad instructions"
+msgstr "AVX-512 Dvojité / Quad pokyny"
+
+msgctxt "x86-flag"
+msgid "The RDSEED instruction"
+msgstr "V RDSEED instrukce"
+
+msgctxt "x86-flag"
+msgid "The ADCX and ADOX instructions"
+msgstr "V ADCX a ADOX pokyny"
+
+msgctxt "x86-flag"
+msgid "Supervisor Mode Access Prevention"
+msgstr "Zabránění v přístupu k režimu supervizoru"
+
+msgctxt "x86-flag"
+msgid "AVX-512 Integer Fused Multiply-Add instructions"
+msgstr "AVX-512 Integer Founded Multiple-Add instrukce"
+
+msgctxt "x86-flag"
+msgid "CLFLUSHOPT instruction"
+msgstr "CLFLUSHOPT instrukce"
+
+msgctxt "x86-flag"
+msgid "CLWB instruction"
+msgstr "CLWB instrukce"
+
+msgctxt "x86-flag"
+msgid "AVX-512 Prefetch"
+msgstr "AVX-512 Prefetch"
+
+msgctxt "x86-flag"
+msgid "AVX-512 Exponential and Reciprocal"
+msgstr "AVX-512 Exponenciální a reciprokální"
+
+msgctxt "x86-flag"
+msgid "AVX-512 Conflict Detection"
+msgstr "AVX-512 Zjišťování konfliktů"
+
+msgctxt "x86-flag"
+msgid "SHA1/SHA256 Instruction Extensions"
+msgstr "SHA1/SHA256 Pokyny pro rozšíření"
+
+msgctxt "x86-flag"
+msgid "AVX-512 Byte/Word instructions"
+msgstr "AVX-512 Pokyny pro byte / Word"
+
+msgctxt "x86-flag"
+msgid "AVX-512 128/256 Vector Length extensions"
+msgstr "AVX-512 128/256 Rozšíření délky vektoru"
+
+msgctxt "x86-flag"
+msgid "VERW clears CPU buffers"
+msgstr "VERW Vyčistit CPU nárazníky"
+
+msgctxt "x86-flag"
+msgid "Flush L1D cache"
+msgstr "Flush L1D cache"
+
+msgctxt "x86-flag"
+msgid "IA32_ARCH_CAPABILITIES MSR (Intel)"
+msgstr "IA32 _ ARCH _ KAPABILITY MSR (Intel)"
+
+msgctxt "x86-flag"
+msgid "Optimized XSAVE"
+msgstr "Optimalizováno XSAVE"
+
+msgctxt "x86-flag"
+msgid "XSAVEC"
+msgstr "XSAVEC"
+
+msgctxt "x86-flag"
+msgid "XGETBV with ECX = 1"
+msgstr "XGETBV s ECX = 1"
+
+msgctxt "x86-flag"
+msgid "XSAVES/XRSTORS"
+msgstr "XSAVES/XRSTORS"
+
+msgctxt "x86-flag"
+msgid "LLC QoS"
+msgstr "LLC QoS"
+
+msgctxt "x86-flag"
+msgid "LLC occupancy monitoring"
+msgstr "LLC Monitorování obsazenosti"
+
+msgctxt "x86-flag"
+msgid "LLC total MBM monitoring"
+msgstr "LLC celkem MBM sledování"
+
+msgctxt "x86-flag"
+msgid "LLC local MBM monitoring"
+msgstr "LLC lokální MBM sledování"
+
+msgctxt "x86-flag"
+msgid "AC for split lock"
+msgstr "AC pro rozdělení zámku"
+
+msgctxt "x86-flag"
+msgid "CLZERO instruction"
+msgstr "CLZERO instrukce"
+
+msgctxt "x86-flag"
+msgid "instructions retired performance counter"
+msgstr "pokyny pro počitadlo výkonu v důchodu"
+
+msgctxt "x86-flag"
+msgid "Always save/restore FP error pointers"
+msgstr "Vždy uložit / obnovit FP Ukazatele chyb"
+
+msgctxt "x86-flag"
+msgid "WBNOINVD instruction"
+msgstr "WBNOINVD instrukce"
+
+msgctxt "x86-flag"
+msgid "digital thermal sensor"
+msgstr "digitální termální senzor"
+
+msgctxt "x86-flag"
+msgid "Intel Dynamic Acceleration"
+msgstr "Dynamická zrychlení Intel"
+
+msgctxt "x86-flag"
+msgid "Always Running APIC Timer"
+msgstr "Vždy běží APIC Samospoušť"
+
+msgctxt "x86-flag"
+msgid "Intel Power Limit Notification"
+msgstr "Oznámení o omezení výkonu Intel"
+
+msgctxt "x86-flag"
+msgid "Intel Package Thermal Status"
+msgstr "Termální stav Intel Package"
+
+msgctxt "x86-flag"
+msgid "Intel Hardware P-states"
+msgstr "Intel Hardware P-stavy"
+
+msgctxt "x86-flag"
+msgid "HWP notification"
+msgstr "HWP oznámení"
+
+msgctxt "x86-flag"
+msgid "HWP Activity Window"
+msgstr "HWP Okno činnosti"
+
+msgctxt "x86-flag"
+msgid "HWP Energy Performance Preference"
+msgstr "HWP Přednost energetické náročnosti"
+
+msgctxt "x86-flag"
+msgid "HWP package-level request"
+msgstr "HWP žádost na úrovni balíčku"
+
+msgctxt "x86-flag"
+msgid "AMD Nested Page Table support"
+msgstr "AMD Nested Page Table support"
+
+msgctxt "x86-flag"
+msgid "AMD LBR Virtualization support"
+msgstr "AMD LBR Podpora virtualizace"
+
+msgctxt "x86-flag"
+msgid "AMD SVM locking MSR"
+msgstr "AMD SVM uzamykání MSR"
+
+msgctxt "x86-flag"
+msgid "AMD SVM next_rip save"
+msgstr "AMD SVM Další _ rip uložení"
+
+msgctxt "x86-flag"
+msgid "AMD TSC scaling support"
+msgstr "AMD TSC Podpora škálování"
+
+msgctxt "x86-flag"
+msgid "AMD VMCB clean bits support"
+msgstr "AMD VMCB Podpora čistých bitů"
+
+msgctxt "x86-flag"
+msgid "AMD flush-by-ASID support"
+msgstr "AMD Spláchnutí...ASID podpora"
+
+msgctxt "x86-flag"
+msgid "AMD Decode Assists support"
+msgstr "AMD Podpora dekódování asistentů"
+
+msgctxt "x86-flag"
+msgid "AMD filtered pause intercept"
+msgstr "AMD filtrovaná pauza zachycení"
+
+msgctxt "x86-flag"
+msgid "AMD pause filter threshold"
+msgstr "AMD práh filtru pauzy"
+
+msgctxt "x86-flag"
+msgid "Virtual Interrupt Controller"
+msgstr "Virtuální přerušovací kontrolor"
+
+msgctxt "x86-flag"
+msgid "Virtual VMSAVE VMLOAD"
+msgstr "Virtuální VMSAVE VMLOAD"
+
+msgctxt "x86-flag"
+msgid "AVX512 Vector Bit Manipulation instructions"
+msgstr "AVX512 Vector Bit Manipulace pokyny"
+
+msgctxt "x86-flag"
+msgid "User Mode Instruction Protection"
+msgstr "Ochrana proti návodu k obsluze"
+
+msgctxt "x86-flag"
+msgid "Protection Keys for Userspace"
+msgstr "Ochranné klíče pro Userspace"
+
+msgctxt "x86-flag"
+msgid "OS Protection Keys Enable"
+msgstr "OS Povolit ochranné klíče"
+
+msgctxt "x86-flag"
+msgid "Additional AVX512 Vector Bit Manipulation instructions"
+msgstr "Dodatečné AVX512 Vector Bit Manipulace pokyny"
+
+msgctxt "x86-flag"
+msgid "Galois Field New instructions"
+msgstr "Galois Field Nové pokyny"
+
+msgctxt "x86-flag"
+msgid "Vector AES"
+msgstr "Vektor AES"
+
+msgctxt "x86-flag"
+msgid "Carry-Less Multiplication Double QuadWord"
+msgstr "Nosit méně násobení Double QuadWord"
+
+msgctxt "x86-flag"
+msgid "Vector Neural Network Instructions"
+msgstr "Vector Neural Network Instructions"
+
+msgctxt "x86-flag"
+msgid "Support for VPOPCNT[B,W] and VPSHUF-BITQMB instructions"
+msgstr "Podpora pro VPOPCNT[B, W] a VPSHUF-BITQMB pokyny"
+
+msgctxt "x86-flag"
+msgid "POPCNT for vectors of DW/DQ"
+msgstr "POPCNT pro vektory DW/DQ"
+
+msgctxt "x86-flag"
+msgid "RDPID instruction"
+msgstr "RDPID instrukce"
+
+msgctxt "x86-flag"
+msgid "Software Guard Extensions Launch Control"
+msgstr "Software Guard Rozšíření Spuštění řízení"
+
+msgctxt "x86-flag"
+msgid "MCA overflow recovery support"
+msgstr "MCA Podpora na obnovu toku"
+
+msgctxt "x86-flag"
+msgid "uncorrectable error containment and recovery"
+msgstr "nespravitelné omezení chyb a jejich využití"
+
+msgctxt "x86-flag"
+msgid "Scalable MCA"
+msgstr "Vyrovnatelné MCA"
+
+msgctxt "x86-flag"
+msgid "Fast Short Rep Mov"
+msgstr "Rychlý krátký rep modul"
+
+msgctxt "x86-flag"
+msgid "Intel F00F bug"
+msgstr "Intel F00F chyba"
+
+msgctxt "x86-flag"
+msgid "FPU FDIV"
+msgstr "FPU FDIV"
+
+msgctxt "x86-flag"
+msgid "Cyrix 6x86 coma"
+msgstr "Cyrix 6x86 kóma"
+
+msgctxt "x86-flag"
+msgid "AMD Erratum 383"
+msgstr "AMD Erratum 383"
+
+msgctxt "x86-flag"
+msgid "AMD Erratum 400"
+msgstr "AMD Erratum 400"
+
+msgctxt "x86-flag"
+msgid "Bad local APIC aka 11AP"
+msgstr "Zlý místní APIC aka 11AP"
+
+msgctxt "x86-flag"
+msgid "FXSAVE leaks FOP/FIP/FOP"
+msgstr "FXSAVE úniky FOP/FIP/FOP"
+
+msgctxt "x86-flag"
+msgid "AAI65, CLFLUSH required before MONITOR"
+msgstr "AAI65, CLFLUSH požadované před MONITOR"
+
+msgctxt "x86-flag"
+msgid "SYSRET doesn't fix up SS attrs"
+msgstr "SYSRET Neopravuje se SS Hrušky"
+
+msgctxt "x86-flag"
+msgid "IRET to 16-bit SS corrupts ESP/RSP high bits"
+msgstr "IRET do 16-bit SS zkažené ESP/RSP vysoké bity"
+
+msgctxt "x86-flag"
+msgid "Nulling a selector preserves the base"
+msgstr "Nulling a selector zachovává základnu"
+
+msgctxt "x86-flag"
+msgid "SWAPGS without input dep on GS"
+msgstr "SWAPGS bez vstupního depu GS"
+
+msgctxt "x86-flag"
+msgid "IPI required to wake up remote CPU"
+msgstr "IPI nutné k probuzení na dálku CPU"
+
+msgctxt "x86-flag"
+msgid ""
+"CPU is affected by meltdown attack and needs kernel page table isolation"
+msgstr ""
+"CPU je ovlivněn tavením útoku a potřebuje izolaci stránky jádra tabulky"
+
+msgctxt "x86-flag"
+msgid "CPU is affected by Spectre variant 1 attack with conditional branches"
+msgstr "CPU je ovlivněn Spectre variantou 1 útok s podmíněnými pobočkami"
+
+msgctxt "x86-flag"
+msgid "CPU is affected by Spectre variant 2 attack with indirect branches"
+msgstr "CPU je ovlivněn Spectre variantou 2 útok s nepřímými pobočkami"
+
+msgctxt "x86-flag"
+msgid "CPU is affected by speculative store bypass attack"
+msgstr "CPU je ovlivněn spekulativním nárazem v obchodě"
+
+msgctxt "x86-flag"
+msgid "CPU is affected by L1 Terminal Fault"
+msgstr "CPU je ovlivněn L1 Chyba terminálu"
+
+msgctxt "x86-flag"
+msgid "CPU is affected by Microarchitectual data sampling"
+msgstr "CPU je ovlivněn odběrem vzorků mikroarchitektonických údajů"
+
+msgctxt "x86-flag"
+msgid "CPU is affected by speculation through SWAPGS"
+msgstr "CPU je ovlivněn spekulacemi prostřednictvím SWAPGS"
+
+msgctxt "x86-flag"
+msgid "CPU may incur MCE during certain page attribute changes"
+msgstr "CPU může vzniknout MCE během určitých změn atributu stránky"
+
+msgctxt "x86-flag"
+msgid "CPU may leak RNG bits if not mitigated"
+msgstr "CPU může unikat RNG bity, nejsou-li zmírněny"
+
+msgctxt "x86-flag"
+msgid "CPU is affected by Proccesor MMIO Stale Data vulnerbilities"
+msgstr "CPU je ovlivněn Proccesorem MMIO Nedostatky v údajích"
+
+msgctxt "x86-flag"
+msgid "MMIO State Data status is unknown"
+msgstr "MMIO Stav státních údajů není znám"
+
+msgctxt "x86-flag"
+msgid "CPU is affected by RETBleed"
+msgstr "CPU je ovlivněna přípravkem RETBleed"
+
+msgctxt "x86-flag"
+msgid "EIBRS is vulnerable to Post Barrier Address Predictions"
+msgstr "EIBRS je náchylný k předpovědi adresy Post Barrier"
+
+msgctxt "x86-flag"
+msgid "CPU is affected by Gather Data Sampling"
+msgstr "CPU je ovlivněn sběrným odběrem údajů"
+
+msgctxt "x86-flag"
+msgid "AMD BTB untrain RETs"
+msgstr "AMD BTB nevlak RET"
+
+msgctxt "x86-flag"
+msgid "CPU is affected by Branch History Injection"
+msgstr "CPU je ovlivněn injektem dějepisu pobočky"
+
+msgctxt "x86-flag"
+msgid "IBPB omits return target predictions"
+msgstr "IBPB vynechání předpovědi návratových cílů"
+
+msgctxt "x86-flag"
+msgid "CPU is affected by Spectre variant 2 attack between user processes"
+msgstr "CPU je ovlivněn Spectre variantou 2 útok mezi uživatelskými procesy"
+
+msgctxt "x86-flag"
+msgid "CPU is affected by Indirect Target Selection"
+msgstr "CPU je ovlivněn nepřímým výběrem cíle"
+
+msgctxt "x86-flag"
+msgid "CPU is affected by ITS, VMX is not affected"
+msgstr "CPU je ovlivněn ITS, VMX není ovlivněn"
+
+msgctxt "x86-flag"
+msgid "CPU is affected by Transient Scheduler Attacks"
+msgstr "CPU je ovlivněn přechodnými útoky Scheduler"
+
+msgctxt "x86-flag"
+msgid "CPU is affected by VMSCAPE attacks from guests"
+msgstr "CPU je ovlivněn VMSCAPE útoky od hostů"
+
+msgctxt "x86-flag"
+msgid "temperature sensor"
+msgstr "čidlo teploty"
+
+msgctxt "x86-flag"
+msgid "frequency id control"
+msgstr "kontrola frekvence id"
+
+msgctxt "x86-flag"
+msgid "voltage id control"
+msgstr "řízení napětí id"
+
+msgctxt "x86-flag"
+msgid "thermal trip"
+msgstr "termální výlet"
+
+msgctxt "x86-flag"
+msgid "hardware thermal control"
+msgstr "hardwarová tepelná kontrola"
+
+msgctxt "x86-flag"
+msgid "software thermal control"
+msgstr "softwarové termální řízení"
+
+msgctxt "x86-flag"
+msgid "100 MHz multiplier control"
+msgstr "100 Řízení multiplikátoru MHz"
+
+msgctxt "x86-flag"
+msgid "hardware P-state control"
+msgstr "hardwarová kontrola P-stav"
+
+msgctxt "x86-flag"
+msgid "core performance boost"
+msgstr "hlavní zvýšení výkonnosti"
+
+msgctxt "x86-flag"
+msgid "Readonly aperf/mperf"
+msgstr "Readonly aperf / mperf"
+
+msgctxt "x86-flag"
+msgid "processor feedback interface"
+msgstr "rozhraní pro zpětnou vazbu procesoru"
+
+msgctxt "x86-flag"
+msgid "accumulated power mechanism"
+msgstr "Nahromaděný napájecí mechanismus"
 
 msgid "Interfaces"
 msgstr "Rozhraní"
@@ -151,6 +4590,253 @@ msgstr "Statistiky"
 
 msgid "Shared Directories"
 msgstr "Sdílené složky"
+
+msgid "IP Address"
+msgstr "IP adresa"
+
+msgid "MAC Address"
+msgstr "MAC Adresa"
+
+msgid "SAMBA"
+msgstr "SAMBA"
+
+msgid "NFS"
+msgstr "NFS"
+
+msgid "Name Servers"
+msgstr "Název Servers"
+
+msgid "Connections"
+msgstr "Spojení"
+
+msgid "Local Address"
+msgstr "Místní adresa"
+
+msgid "Foreign Address"
+msgstr "Cizí adresa"
+
+msgid "State"
+msgstr "Stav"
+
+msgid "Sent"
+msgstr "Odesláno"
+
+msgid "Received"
+msgstr "Přijato"
+
+msgid "IP routing table"
+msgstr "IP směrovací tabulka"
+
+msgid "Destination/Gateway"
+msgstr "Místo určení / brána"
+
+msgid "Mask"
+msgstr "Maska"
+
+msgid "Network"
+msgstr "Síť"
+
+msgid "Gathers information about this computer's network connection"
+msgstr "Shromažďuje informace o síťovém připojení tohoto počítače"
+
+msgctxt "wi-op-mode"
+msgid "Auto"
+msgstr "Automaticky"
+
+msgctxt "wi-op-mode"
+msgid "Ad-Hoc"
+msgstr "Ad-Hoc"
+
+msgctxt "wi-op-mode"
+msgid "Managed"
+msgstr "přístupový bod ‒ klient"
+
+msgctxt "wi-op-mode"
+msgid "Master"
+msgstr "Mistře."
+
+msgctxt "wi-op-mode"
+msgid "Repeater"
+msgstr "Zrušení"
+
+msgctxt "wi-op-mode"
+msgid "Secondary"
+msgstr "Sekundární"
+
+msgctxt "wi-op-mode"
+msgid "(Unknown)"
+msgstr "(neznámý)"
+
+msgctxt "net-if-type"
+msgid "Ethernet"
+msgstr "Drátové připojení"
+
+msgctxt "net-if-type"
+msgid "Loopback"
+msgstr "Loopback"
+
+msgctxt "net-if-type"
+msgid "Point-to-Point"
+msgstr "Bod-k-bodu"
+
+msgctxt "net-if-type"
+msgid "Wireless"
+msgstr "Bezdrátové"
+
+msgctxt "net-if-type"
+msgid "Virtual Point-to-Point (TUN)"
+msgstr "Virtual Point-to-Point (TUN)"
+
+msgctxt "net-if-type"
+msgid "Ethernet (TAP)"
+msgstr "Ethernet (TAP)"
+
+msgctxt "net-if-type"
+msgid "Parallel Line Internet Protocol"
+msgstr "Souběžně Line Internet Protocol"
+
+msgctxt "net-if-type"
+msgid "Infrared"
+msgstr "Infračervené"
+
+msgctxt "net-if-type"
+msgid "Serial Line Internet Protocol"
+msgstr "Pořadové řady Internet Protocol"
+
+msgctxt "net-if-type"
+msgid "Integrated Services Digital Network"
+msgstr "Integrovaná digitální síť služeb"
+
+msgctxt "net-if-type"
+msgid "IPv6-over-IPv4 Tunnel"
+msgstr "Tunel IPv6-over-IPv4"
+
+msgctxt "net-if-type"
+msgid "VMWare Virtual Network Interface (NAT)"
+msgstr "Virtuální síťové rozhraní VMWare (NAT)"
+
+msgctxt "net-if-type"
+msgid "VMWare Virtual Network Interface"
+msgstr "Virtuální síťové rozhraní VMWare"
+
+msgctxt "net-if-type"
+msgid "Personal Area Network (PAN)"
+msgstr "Síť osobní oblasti (PAN)"
+
+msgctxt "net-if-type"
+msgid "Bluetooth"
+msgstr "Bluetooth"
+
+msgctxt "net-if-type"
+msgid "Bridge Interface"
+msgstr "Rozhraní můstku"
+
+msgctxt "net-if-type"
+msgid "Hamachi Virtual Personal Network"
+msgstr "Hamachi Virtual Personal Network"
+
+msgctxt "net-if-type"
+msgid "Intermediate Functional Block"
+msgstr "Středně velký funkční blok"
+
+msgctxt "net-if-type"
+msgid "GRE Network Tunnel"
+msgstr "GRE Síťový tunel"
+
+msgctxt "net-if-type"
+msgid "Mesh Network"
+msgstr "Síť sítí"
+
+msgctxt "net-if-type"
+msgid "Wireless Master Interface"
+msgstr "Bezdrátové master rozhraní"
+
+msgctxt "net-if-type"
+msgid "VirtualBox Virtual Network Interface"
+msgstr "VirtualBox Virtual Network Interface"
+
+msgctxt "net-if-type"
+msgid "Wireless (WAN)"
+msgstr "Bezdrátové (WAN)"
+
+msgctxt "net-if-type"
+msgid "(Unknown)"
+msgstr "(neznámý)"
+
+msgid "Network Interfaces"
+msgstr "Síťová rozhraní"
+
+msgid "None Found"
+msgstr "Nenalezeno žádné"
+
+msgid "Network Adapter Properties"
+msgstr "Vlastnosti síťového adaptéru"
+
+msgid "Interface Type"
+msgstr "Typ rozhraní"
+
+msgid "Hardware Address (MAC)"
+msgstr "Hardwarová adresa (MAC)"
+
+msgid "MTU"
+msgstr "MTU"
+
+msgid "Transfer Details"
+msgstr "Podrobnosti o převodu"
+
+msgid "Bytes Received"
+msgstr "Obdržené byty"
+
+msgid "Bytes Sent"
+msgstr "Odesláno bajty"
+
+msgid "dBm"
+msgstr "dBm"
+
+msgid "mW"
+msgstr "mW"
+
+msgid "Wireless Properties"
+msgstr "Wireless Vlastnosti"
+
+msgid "Network Name (SSID)"
+msgstr "Název sítě (SSID)"
+
+msgid "Bit Rate"
+msgstr "Bit rate"
+
+msgid "Transmission Power"
+msgstr "Převodový výkon"
+
+msgid "Link Quality"
+msgstr "Kvalita odkazu"
+
+msgid "Signal / Noise"
+msgstr "Signál / hluk"
+
+msgid "Internet Protocol (IPv4)"
+msgstr "Internet Protocol (IPv4)"
+
+msgid "(Not set)"
+msgstr "(Nestanoveno)"
+
+msgid "Broadcast Address"
+msgstr "Adresa vysílaného vysílání"
+
+msgid "Benchmark stopped"
+msgstr "Test byl zastaven"
+
+msgid "Benchmark failed. Check that the required tools are installed."
+msgstr "Test selhal. Zkontrolujte, zda jsou nainstalovány potřebné nástroje."
+
+msgid "Running benchmark…"
+msgstr "Probíhá test výkonu…"
+
+msgid "_Stop"
+msgstr "_Zastavit"
+
+msgid "System information and benchmarks for UFlinux, based on HardInfo2."
+msgstr "Informace o systému a testy výkonu pro UFlinux založené na HardInfo2."
 
 msgid "_Generate Report"
 msgstr "_Vytvořit zprávu"
@@ -194,6 +4880,9 @@ msgstr "O _aplikaci Informace o systému"
 msgid "_Quit"
 msgstr "_Ukončit"
 
+msgid "Overview"
+msgstr "Přehled"
+
 msgid "Toggle Sidebar"
 msgstr "Přepnout postranní panel"
 
@@ -206,14 +4895,60 @@ msgstr "Hledat v tabulce"
 msgid "Find in table"
 msgstr "Hledat v tabulce"
 
-msgid "Refresh"
-msgstr "Obnovit"
-
 msgid "Search pages"
 msgstr "Hledat stránky"
 
 msgid "No matching pages"
 msgstr "Žádné odpovídající stránky"
+
+msgid "Could not generate the report"
+msgstr "Zprávu se nepodařilo vytvořit"
+
+msgid "Could not save report"
+msgstr "Zprávu se nepodařilo uložit"
+
+msgid "_Close"
+msgstr "_Zavřít"
+
+msgid "Report saved"
+msgstr "Zpráva byla uložena"
+
+msgid "Open"
+msgstr "Otevřít"
+
+msgid "Generating report…"
+msgstr "Vytváří se zpráva…"
+
+msgid "Save Report"
+msgstr "Uložit zprávu"
+
+msgid "Generate Report"
+msgstr "Vytvořit zprávu"
+
+msgid "_Save…"
+msgstr "_Uložit…"
+
+msgid "Plain Text"
+msgstr "Prostý text"
+
+msgid "Shell Dump"
+msgstr "Výpis pro shell"
+
+msgid "Format"
+msgstr "Formát"
+
+msgid "Sections"
+msgstr "Části"
+
+msgid ""
+"Reports may contain personal data. Only existing benchmark results are "
+"included."
+msgstr ""
+"Zprávy mohou obsahovat osobní údaje. Zahrnou se pouze stávající výsledky "
+"testů."
+
+msgid "All"
+msgstr "Vše"
 
 msgid "No matches"
 msgstr "Žádné výsledky"
@@ -230,23 +4965,41 @@ msgstr "Kopírovat vybraný řádek"
 msgid "Copy All Rows"
 msgstr "Kopírovat všechny řádky"
 
-msgid "Name"
-msgstr "Název"
+msgid "URL"
+msgstr "Adresa URL"
 
-msgid "Value"
-msgstr "Hodnota"
+msgid "Support URL"
+msgstr "Podpora URL"
+
+msgid "Wikipedia"
+msgstr "Wikipedie"
 
 msgid "Progress"
 msgstr "Průběh"
 
+msgid "Extra1"
+msgstr "Extra1"
+
+msgid "Extra2"
+msgstr "Extra2"
+
 msgid "Unavailable"
 msgstr "Nedostupné"
 
-msgid "Information unavailable"
-msgstr "Informace nejsou dostupné"
-
 msgid "No information available"
 msgstr "Nejsou dostupné žádné informace"
+
+msgid "System Overview"
+msgstr "Přehled systému"
+
+msgid "Hardware"
+msgstr "Hardware"
+
+msgid "Software"
+msgstr "Software"
+
+msgid "Information unavailable"
+msgstr "Informace nejsou dostupné"
 
 msgid "Dismiss"
 msgstr "Skrýt"
@@ -254,95 +5007,31 @@ msgstr "Skrýt"
 msgid "Run Benchmark"
 msgstr "Spustit test"
 
-msgid "Running benchmark…"
-msgstr "Probíhá test výkonu…"
-
-msgid "_Stop"
-msgstr "_Zastavit"
-
-msgid "Benchmark stopped"
-msgstr "Test byl zastaven"
-
-msgid "Benchmark failed. Check that the required tools are installed."
-msgstr "Test selhal. Zkontrolujte, zda jsou nainstalovány potřebné nástroje."
-
-msgid "Benchmark comparisons"
-msgstr "Porovnání výkonu"
-
-msgid "This Machine"
-msgstr "Tento počítač"
-
-msgid "Results"
-msgstr "Výsledky"
-
 msgid "No data available"
 msgstr "Nejsou dostupná žádná data"
 
 msgid "No entries were found for this section. Refresh to check again."
 msgstr "Tato část neobsahuje žádné položky. Zkuste ji obnovit."
 
-msgid "Generate Report"
-msgstr "Vytvořit zprávu"
-
-msgid "Generating report…"
-msgstr "Vytváří se zpráva…"
-
-msgid "_Save…"
-msgstr "_Uložit…"
-
-msgid "Save Report"
-msgstr "Uložit zprávu"
-
-msgid "Report saved"
-msgstr "Zpráva byla uložena"
-
-msgid "Could not save report"
-msgstr "Zprávu se nepodařilo uložit"
-
-msgid "Could not generate the report"
-msgstr "Zprávu se nepodařilo vytvořit"
-
-msgid "_Close"
-msgstr "_Zavřít"
-
-msgid "Open"
-msgstr "Otevřít"
-
-msgid "Plain Text"
-msgstr "Prostý text"
-
-msgid "Shell Dump"
-msgstr "Výpis pro shell"
-
-msgid "Format"
-msgstr "Formát"
-
-msgid "Sections"
-msgstr "Části"
-
-msgid "Reports may contain personal data. Only existing benchmark results are included."
-msgstr "Zprávy mohou obsahovat osobní údaje. Zahrnou se pouze stávající výsledky testů."
-
-msgid "All"
-msgstr "Vše"
-
-msgid "None"
-msgstr "Nic"
-
-msgid "Cancel"
-msgstr "Zrušit"
-
-msgid "Download"
-msgstr "Stáhnout"
-
-msgid "Download Data"
-msgstr "Stáhnout data"
+#, c-format
+msgid "Invalid download for %s"
+msgstr "Neplatné stahování pro %s"
 
 msgid "Data downloaded"
 msgstr "Data byla stažena"
 
-msgid "Download databases from HardInfo2. Hardware details and benchmark results stay on this computer."
-msgstr "Stáhnout databáze z HardInfo2. Informace o hardwaru a výsledky testů zůstanou v tomto počítači."
+msgid "Cancel"
+msgstr "Zrušit"
 
-msgid "System information and benchmarks for UFlinux, based on HardInfo2."
-msgstr "Informace o systému a testy výkonu pro UFlinux založené na HardInfo2."
+msgid "Download Data"
+msgstr "Stáhnout data"
+
+msgid "Download"
+msgstr "Stáhnout"
+
+msgid ""
+"Download databases from HardInfo2. Hardware details and benchmark results "
+"stay on this computer."
+msgstr ""
+"Stáhnout databáze z HardInfo2. Informace o hardwaru a výsledky testů "
+"zůstanou v tomto počítači."
