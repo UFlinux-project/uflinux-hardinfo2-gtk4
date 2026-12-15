@@ -18,16 +18,29 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Install GNOME 51 development packages
+        # The image's zstd is older than the libzstd these development packages pull in,
+        # and the CLI refuses to run against a library it was not built against: "Error:
+        # incorrect library version". That is what stops the CodeQL step, which unpacks
+        # its bundle with `tar --zstd`, so the pair has to end up at one version. `dnf
+        # install` will not do it - the package is present, merely behind - so the second
+        # command is an upgrade.
         run: |
           dnf install -y cmake gcc gcc-c++ make glib2-devel libadwaita-devel gtk4-devel \
             json-glib-devel zlib-devel libsoup3-devel libX11-devel gettext lm_sensors-devel \
             appstream libappstream-glib desktop-file-utils git
+          dnf -y upgrade zstd libzstd
       - uses: github/codeql-action/init@v4
         with:
           languages: c-cpp
           build-mode: manual
       - name: Build
         run: |
-          cmake -S . -B build -DHARDINFO2_QT5=0 -DHARDINFO2_QT6=0 -DHARDINFO2_VK=0
+          # Position independent code: Fedora links every executable as a PIE and this
+          # build's early static archive is compiled by a rule of its own, which without
+          # this flag leaves a non-relocatable object for the linker to give up on
+          # ("relocation R_X86_64_32 against `.rodata'"). Alpine's toolchain, which is
+          # where the package is really built, does not ask.
+          cmake -S . -B build -DHARDINFO2_QT5=0 -DHARDINFO2_QT6=0 -DHARDINFO2_VK=0 \
+            -DCMAKE_POSITION_INDEPENDENT_CODE=ON
           cmake --build build
       - uses: github/codeql-action/analyze@v4
