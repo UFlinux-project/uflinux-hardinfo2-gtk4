@@ -16,8 +16,8 @@ endif()
 project(hardinfo2)
 
 #Release settings
-set(HARDINFO2_VERSION "2.3.2")
-set(HARDINFO2_RELEASE_DATE "2026-07-03")
+set(HARDINFO2_VERSION "2.3.5")
+set(HARDINFO2_RELEASE_DATE "2026-12-14")
 set(HARDINFO2_RELEASE_NOTE_HTML "<p>Adaptive GTK 4 interface for UFlinux with system overview, local benchmarks and download-only data updates.</p>")
 
 #Build settings
