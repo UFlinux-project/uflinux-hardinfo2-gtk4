@@ -18,14 +18,17 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Install GNOME 51 development packages
-        # zstd: the CodeQL CLI arrives as a .tar.zst and the image's tar only
-        # learns to unpack one when a stand-alone zstd is on PATH. Without it the
-        # bundled libzstd disagrees with the image's own and extraction dies with
-        # "incorrect library version", before any analysis runs.
+        # The image's zstd is older than the libzstd these development packages pull in,
+        # and the CLI refuses to run against a library it was not built against: "Error:
+        # incorrect library version". That is what stops the CodeQL step, which unpacks
+        # its bundle with `tar --zstd`, so the pair has to end up at one version. `dnf
+        # install` will not do it - the package is present, merely behind - so the second
+        # command is an upgrade.
         run: |
           dnf install -y cmake gcc gcc-c++ make glib2-devel libadwaita-devel gtk4-devel \
             json-glib-devel zlib-devel libsoup3-devel libX11-devel gettext lm_sensors-devel \
-            appstream libappstream-glib desktop-file-utils git zstd tar
+            appstream libappstream-glib desktop-file-utils git
+          dnf -y upgrade zstd libzstd
       - uses: github/codeql-action/init@v4
         with:
           languages: c-cpp
