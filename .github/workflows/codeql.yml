@@ -18,10 +18,14 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Install GNOME 51 development packages
+        # zstd: the CodeQL CLI arrives as a .tar.zst and the image's tar only
+        # learns to unpack one when a stand-alone zstd is on PATH. Without it the
+        # bundled libzstd disagrees with the image's own and extraction dies with
+        # "incorrect library version", before any analysis runs.
         run: |
           dnf install -y cmake gcc gcc-c++ make glib2-devel libadwaita-devel gtk4-devel \
             json-glib-devel zlib-devel libsoup3-devel libX11-devel gettext lm_sensors-devel \
-            appstream libappstream-glib desktop-file-utils git
+            appstream libappstream-glib desktop-file-utils git zstd tar
       - uses: github/codeql-action/init@v4
         with:
           languages: c-cpp
