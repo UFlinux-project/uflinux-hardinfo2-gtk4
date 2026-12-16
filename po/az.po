@@ -21,7 +21,7 @@ msgid "Frequency Scaling"
 msgstr "Tezlik Müqayisəsi"
 
 msgid "Minimum"
-msgstr ""
+msgstr "Minimum"
 
 msgid "kHz"
 msgstr "kHz"
@@ -300,10 +300,10 @@ msgid "Embedded PC"
 msgstr "Daxil edilmiş PC"
 
 msgid "Mini PC"
-msgstr ""
+msgstr "Mini PC"
 
 msgid "Stick PC"
-msgstr ""
+msgstr "Stick PC"
 
 #, c-format
 msgid ""
@@ -326,6 +326,16 @@ msgid ""
 "  Locale         :  %s\n"
 "  Compiled for   :  %s\n"
 msgstr ""
+"Kompilyasiya zamanı seçimlər:\n"
+"  Çıxış versiyası:  %s (%s)\n"
+"  LibSoup versiyası:  %s\n"
+"  OpenGL versiyası :  %s\n"
+"  Vulkan versiyası :  %s\n"
+"  GTK versiyası    :  %s\n"
+"  Məlumat           :  %s\n"
+"  Kitabxana        :  %s\n"
+"  Lokal         :  %s\n"
+"  Üçün kompilyasiya edilmiş:  %s\n"
 
 #, c-format
 msgid "Unknown benchmark ``%s''\n"
@@ -537,7 +547,7 @@ msgstr "kiB"
 
 #, c-format
 msgid "%d-bit"
-msgstr ""
+msgstr "%d-bit"
 
 msgid "Benchmark Result"
 msgstr "Benchmark Nəticəsi"
@@ -597,7 +607,7 @@ msgid "Pointer Size"
 msgstr "İşarəçi Ölçüsü"
 
 msgid "Benchmark"
-msgstr ""
+msgstr "Məlumat ölçüsü"
 
 msgid "Result"
 msgstr "Nəticə"
@@ -630,16 +640,16 @@ msgid "CPU Blowfish (Multi-core)"
 msgstr "CPU Blowfish (Çox yadrolu)"
 
 msgid "CPU Zlib"
-msgstr ""
+msgstr "CPU Zlib"
 
 msgid "CPU CryptoHash"
-msgstr ""
+msgstr "CPU CryptoHash"
 
 msgid "CPU Fibonacci"
-msgstr ""
+msgstr "CPU Fibonacci"
 
 msgid "CPU N-Queens"
-msgstr ""
+msgstr "CPU N-Kraliçalar"
 
 msgid "FPU FFT"
 msgstr "FPU FFT"
@@ -715,7 +725,7 @@ msgid "Results in FPS. Higher is better."
 msgstr "Nəticələr FPS-də. Nə qədər yüksək olsa, bir o qədər yaxşıdır."
 
 msgid "GPU Benchmarking..."
-msgstr ""
+msgstr "GPU benchmarkinqi..."
 
 # Matched against installed GNOME translation catalogs.
 msgid "Summary"
@@ -783,7 +793,7 @@ msgid "Gambas3 (gbr3)"
 msgstr "Gambas3 (gbr3)"
 
 msgid "Python (default)"
-msgstr ""
+msgstr "Python (default)"
 
 msgid "Python2"
 msgstr "Python2"
@@ -886,7 +896,7 @@ msgid "ltrace"
 msgstr "ltrace"
 
 msgid "Powershell"
-msgstr ""
+msgstr "Powershell"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Not found"
@@ -910,19 +920,19 @@ msgid "Value"
 msgstr "Dəyər"
 
 msgid "Virtual (Xen)"
-msgstr ""
+msgstr "Virtuallıq (Xen)"
 
 msgid "Virtual (VirtualBox)"
-msgstr ""
+msgstr "Virtual (VirtualBox)"
 
 msgid "Virtual (VMware)"
-msgstr ""
+msgstr "Virtual (VMware)"
 
 msgid "Virtual (QEMU)"
-msgstr ""
+msgstr "Virtuallı (QEMU)"
 
 msgid "Virtual (WSL2)"
-msgstr ""
+msgstr "Virtual (WSL2)"
 
 msgid "Single-board computer"
 msgstr "Tək lövhəli kompüter"
@@ -1186,7 +1196,7 @@ msgid "OpenGL (GLX)"
 msgstr "OpenGL (GLX)"
 
 msgid "Renderer"
-msgstr ""
+msgstr "Renderləyici"
 
 msgid "Direct Rendering"
 msgstr "Birbaşa Renderinq"
@@ -1571,7 +1581,7 @@ msgid "Update kernel module icon table"
 msgstr "Yadro modulunun ikon cədvəlinin yenilənməsi"
 
 msgid "[Parameters]\n"
-msgstr ""
+msgstr "[Pараметrlər]\n"
 
 msgid "(Not available)"
 msgstr "(Mövcud deyil)"
@@ -1620,7 +1630,7 @@ msgid "diet libc"
 msgstr "diet libc"
 
 msgid "GNOME Shell "
-msgstr ""
+msgstr "GNOME Shell "
 
 msgid "Version: "
 msgstr "Versiya: "
@@ -1690,7 +1700,7 @@ msgid "User Information"
 msgstr "İstifadəçi məlumatları"
 
 msgid "Default Shell"
-msgstr ""
+msgstr "Defolt Shell"
 
 msgid "Graphics Processors"
 msgstr "Qrafika prosessorları"
@@ -1740,13 +1750,13 @@ msgid "WSL2"
 msgstr "WSL2"
 
 msgid "Sensor"
-msgstr ""
+msgstr "Sensor"
 
 msgid "Serial Number"
 msgstr "Seriya nömrəsi"
 
 msgid "Model"
-msgstr ""
+msgstr "Model"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Devices"
@@ -1777,10 +1787,10 @@ msgid "Gathers information about hardware devices"
 msgstr "Aparat qurğuları haqqında məlumat toplayır"
 
 msgid "A copy of <i><b>pci.ids</b></i> is not available on the system."
-msgstr ""
+msgstr "<i><b>pci.ids</b></i>-nin nüsxəsi sistemdə mövcud deyil."
 
 msgid "A full <i><b>pci.ids</b></i> is not available on the system."
-msgstr ""
+msgstr "Sistemdə tam <i><b>pci.ids</b></i> mövcud deyil."
 
 msgid ""
 "Ensure hardinfo2 service is enabled+started: sudo systemctl enable hardinfo2 "
@@ -2047,7 +2057,7 @@ msgid "Architecture"
 msgstr "Arxitektura"
 
 msgid "Variant"
-msgstr ""
+msgstr "Variant"
 
 msgid "Capabilities"
 msgstr "İmkanlar"
@@ -2072,6 +2082,14 @@ msgid ""
 "Model Number=%s\n"
 "Serial Number=%s\n"
 msgstr ""
+"\n"
+"[Batareya: %s]\n"
+"Vəziyyət=%s (yüklənmə: %s)\n"
+"Səlahiyyət=%s / %s (%.2f%%)\n"
+"Batareya texnologiyası=%s (%s)\n"
+"İstehsalçı=%s\n"
+"Model nömrəsi=%s\n"
+"Seriya nömrəsi=%s\n"
 
 #, c-format
 msgid ""
@@ -2082,6 +2100,12 @@ msgid ""
 "Voltage now=%.3f V\n"
 "Voltage max design=%.3f V\n"
 msgstr ""
+"\n"
+"[ƏC enerji təchizatı: %s]\n"
+"Onlayn=%s\n"
+"ƏC enerji növü=%s\n"
+"Cari gərginlik=%.3f V\n"
+"Maksimum dizayn gərginliyi=%.3f V\n"
 
 #, c-format
 msgid ""
@@ -2114,6 +2138,22 @@ msgid ""
 "Model Number=%s\n"
 "Serial Number=%s\n"
 msgstr ""
+"\n"
+"[Batareya: %s]\n"
+"Vəziyyət=%s\n"
+"Səlahiyyət=%s %% / %s\n"
+"Batareya İstifadəsi=%.0f Vt\n"
+"Qalan vaxt=%02dsaat %02ddəq\n"
+"Batareya Sağlamlığı=%.0f %%\n"
+"Projekt Tam Enerjisi=%.3f Vt-saat\n"
+"Hazırda Tam Enerji=%.3f Vt-saat\n"
+"Projekt Tam Səlahiyyəti=%.3f Amper-saat\n"
+"Hazırda Tam Səlahiyyət=%.3f Amper-saat\n"
+"Gərginlik (projekt)=%.3f V\n"
+"Batareya Texnologiyası=%s\n"
+"İstehsalçı=%s\n"
+"Model Nömrəsi=%s\n"
+"Seriya Nömrəsi=%s\n"
 
 #, c-format
 msgid ""
@@ -2125,6 +2165,13 @@ msgid ""
 "APM driver version=%s\n"
 "APM BIOS version=%s\n"
 msgstr ""
+"\n"
+"[Batareya (APM)]\n"
+"Zaryad=%d%%\n"
+"Qalan zaryad=%s, ümumiyyəti %s\n"
+"İstifadə=%s\n"
+"APM sürücü versiyası=%s\n"
+"APM BIOS versiyası=%s\n"
 
 #, c-format
 msgid ""
@@ -2135,6 +2182,12 @@ msgid ""
 "APM driver version=%s\n"
 "APM BIOS version=%s\n"
 msgstr ""
+"\n"
+"[Batareya (APM)]\n"
+"Zaryad=%d%%\n"
+"İstifadə=%s\n"
+"APM sürücü versiyası=%s\n"
+"APM BIOS versiyası=%s\n"
 
 msgid ""
 "[No batteries]\n"
@@ -2367,34 +2420,34 @@ msgid "Extra metadata can be exposed about this device"
 msgstr "Bu cihaz haqqında əlavə meta-məlumatlar açıqlana bilər"
 
 msgid "DeviceId"
-msgstr ""
+msgstr "DeviceId"
 
 msgid "Guid"
-msgstr ""
+msgstr "Bələdçi"
 
 msgid "Plugin"
-msgstr ""
+msgstr "Plugin"
 
 msgid "Flags"
 msgstr "Flaglar"
 
 msgid "VendorId"
-msgstr ""
+msgstr "SatıcıId"
 
 msgid "VersionBootloader"
-msgstr ""
+msgstr "Versiya Bootloader"
 
 msgid "Icon"
 msgstr "İkon"
 
 msgid "InstallDuration"
-msgstr ""
+msgstr "Quraşdırma Müddəti"
 
 msgid "Created"
 msgstr "Yaradılmış"
 
 msgid "Checksum"
-msgstr ""
+msgstr "Yoxlama kodu"
 
 msgid "Protocol"
 msgstr "Protokol"
@@ -2406,10 +2459,10 @@ msgid "Requires the <i><b>fwupd</b></i> daemon."
 msgstr "<i><b>fwupd</b></i> daemon tələb olunur."
 
 msgid "SVendor"
-msgstr ""
+msgstr "Satıcı"
 
 msgid "SDevice"
-msgstr ""
+msgstr "SDevice"
 
 msgid "PCI Express"
 msgstr "PCI Express"
@@ -2519,7 +2572,7 @@ msgid "Week %d of %d"
 msgstr "%d-nin %d həftəsi"
 
 msgid "Ok"
-msgstr ""
+msgstr "Yaxşı"
 
 msgid "Fail"
 msgstr "Uğursuz"
@@ -2552,13 +2605,13 @@ msgid "EDID Device"
 msgstr "EDID Cihazı"
 
 msgid "Serial"
-msgstr ""
+msgstr "Serial"
 
 msgid "Manufacture Date"
 msgstr "İstehsal Tarixi"
 
 msgid "EDID Meta"
-msgstr ""
+msgstr "EDID Meta"
 
 # Matched against installed GNOME translation catalogs.
 msgid "bytes"
@@ -2601,7 +2654,7 @@ msgid "DisplayID Strings"
 msgstr "DisplayID Sətirləri"
 
 msgid "Hex Dump"
-msgstr ""
+msgstr "Hex Dump"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Data"
@@ -2617,10 +2670,10 @@ msgid "PA-RISC Processor"
 msgstr "PA-RISC Prosesoru"
 
 msgid "HVersion"
-msgstr ""
+msgstr "HVersiya"
 
 msgid "SVersion"
-msgstr ""
+msgstr "SVersiya"
 
 msgid "Link Width"
 msgstr "Bağlantı eni"
@@ -2682,7 +2735,7 @@ msgstr ""
 "Yararlı CUPS kitabxanası tapılmadı="
 
 msgid "[Printers (CUPS)]\n"
-msgstr ""
+msgstr "[Printerlər (CUPS)]\n"
 
 msgid ""
 "[Printers]\n"
@@ -2692,19 +2745,19 @@ msgstr ""
 "Heç bir printer tapılmadı=\n"
 
 msgid "uarch"
-msgstr ""
+msgstr "uarch"
 
 msgctxt "rv-ext"
 msgid "RISC-V 32-bit"
-msgstr ""
+msgstr "RISC-V 32-bit"
 
 msgctxt "rv-ext"
 msgid "RISC-V 64-bit"
-msgstr ""
+msgstr "RISC-V 64-bit"
 
 msgctxt "rv-ext"
 msgid "RISC-V 128-bit"
-msgstr ""
+msgstr "RISC-V 128-bit"
 
 msgctxt "rv-ext"
 msgid "Base embedded integer instructions (15 registers)"
@@ -2806,7 +2859,7 @@ msgid "S390 Processor"
 msgstr "S390 Prosesoru"
 
 msgid "ID String"
-msgstr ""
+msgstr "İD Sətri"
 
 msgid "SuperH Processor"
 msgstr "SuperH Prosesoru"
@@ -2892,7 +2945,7 @@ msgid "XMP"
 msgstr "XMP"
 
 msgid "Serial Presence Detect (SPD)"
-msgstr ""
+msgstr "Serial Presence Detect (SPD)"
 
 msgid "SPD Revision"
 msgstr "SPD versiyası"
@@ -3012,7 +3065,7 @@ msgid "Offline Seek Performance"
 msgstr "Oflayn Axtarış Performansı"
 
 msgid "Disk Shift"
-msgstr ""
+msgstr "Disk Shift"
 
 msgid "G-Sense Error Rate"
 msgstr "G-Sense Xəta Dərəcəsi"
@@ -3130,6 +3183,11 @@ msgid ""
 "Size=%s\n"
 "Features=%s\n"
 msgstr ""
+"Reviziya=%s\n"
+"Blok cihazı=%s\n"
+"Serial=%s\n"
+"Ölçü=%s\n"
+"Xüsusiyyətlər=%s\n"
 
 #, c-format
 msgid "Rotation Rate=%d RPM\n"
@@ -3171,7 +3229,7 @@ msgid "Lifetime exceeded"
 msgstr "Xidmət müddəti aşılıb"
 
 msgid "Normal"
-msgstr ""
+msgstr "Normal"
 
 #, c-format
 msgid "Warning >80%% used"
@@ -3189,6 +3247,11 @@ msgid ""
 "MLC Flash Status=%s\n"
 "Pre EOL Status=%s\n"
 msgstr ""
+"[Özünü monitorinq edən ExtCSD]\n"
+"İstehsal tarixi=%s\n"
+"SLC Flash vəziyyəti=%s\n"
+"MLC Flash vəziyyəti=%s\n"
+"EOL-ə qədərki vəziyyət=%s\n"
 
 #, c-format
 msgid ""
@@ -3255,6 +3318,8 @@ msgid ""
 "\n"
 "[SCSI Disks]\n"
 msgstr ""
+"\n"
+"[SCSI Disklər]\n"
 
 #, c-format
 msgid ""
@@ -3274,11 +3339,20 @@ msgid ""
 "ID=%d\n"
 "LUN=%d\n"
 msgstr ""
+"Tip=%s\n"
+"Reviziya=%s\n"
+"[SCSI Nəzarətçisi]\n"
+"Nəzarətçi=scsi%d\n"
+"Kanal=%d\n"
+"ID=%d\n"
+"LUN=%d\n"
 
 msgid ""
 "\n"
 "[IDE Disks]\n"
 msgstr ""
+"\n"
+"[IDE Diskləri]\n"
 
 #, c-format
 msgid "Driver=%s\n"
@@ -3321,7 +3395,7 @@ msgstr ""
 "%s"
 
 msgid "Sub-class"
-msgstr ""
+msgstr "Alt sinif"
 
 msgid "Mb/s"
 msgstr "Mb/s"
@@ -3419,7 +3493,7 @@ msgstr "CMPXCHG8 əmri (64-bit müqayisə və dəyişdirmə)"
 
 msgctxt "x86-flag"
 msgid "Onboard APIC"
-msgstr ""
+msgstr "Bord APIC"
 
 msgctxt "x86-flag"
 msgid "SYSENTER/SYSEXIT"
@@ -3493,7 +3567,7 @@ msgstr "CPU öz-özünü snoopinqi"
 
 msgctxt "x86-flag"
 msgid "Hyper-Threading"
-msgstr ""
+msgstr "Hiperdənələşmə"
 
 msgctxt "x86-flag"
 msgid "Automatic clock control (Thermal Monitor)"
@@ -3522,7 +3596,7 @@ msgstr "Çoxprosesləşməyə qabildir."
 
 msgctxt "x86-flag"
 msgid "Execute Disable"
-msgstr ""
+msgstr "İcranı Dayandır"
 
 msgctxt "x86-flag"
 msgid "AMD MMX extensions"
@@ -3596,7 +3670,7 @@ msgstr "Həmişə İşləyən Timer"
 
 msgctxt "x86-flag"
 msgid "Intel Architectural PerfMon"
-msgstr ""
+msgstr "Intel Arxitektur PerfMon"
 
 msgctxt "x86-flag"
 msgid "Precise-Event Based Sampling"
@@ -3604,7 +3678,7 @@ msgstr "Dəqiq Hadisə Əsaslı Nümunələmə"
 
 msgctxt "x86-flag"
 msgid "Branch Trace Store"
-msgstr ""
+msgstr "Şaxə İzləmə Anbarı"
 
 msgctxt "x86-flag"
 msgid "rep microcode works well"
@@ -3664,7 +3738,7 @@ msgstr "CPU bərpa oluna bilən maşın yoxlamalarına malikdir"
 
 msgctxt "x86-flag"
 msgid "SSE-3 (\"Prescott New Instructions\")"
-msgstr ""
+msgstr "SSE-3 (\"Prescott Yeni Təlimatları\")"
 
 msgctxt "x86-flag"
 msgid ""
@@ -3676,7 +3750,7 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "64-bit Debug Store"
-msgstr ""
+msgstr "64-bit Debug Yaddaşı"
 
 msgctxt "x86-flag"
 msgid "Monitor/Mwait support (Intel SSE3 supplements)"
@@ -3684,7 +3758,7 @@ msgstr "Monitor/Mwait dəstəyi (Intel SSE3 əlavələri)"
 
 msgctxt "x86-flag"
 msgid "CPL Qual. Debug Store"
-msgstr ""
+msgstr "CPL Keyfiyyət Hesabatı Yaddaş Mağazası"
 
 msgctxt "x86-flag"
 msgid "Hardware virtualization, Intel VMX"
@@ -3831,7 +3905,7 @@ msgstr "PHE aktivləşdirilmişdir"
 
 msgctxt "x86-flag"
 msgid "PadLock Montgomery Multiplier"
-msgstr ""
+msgstr "PadLock Montgomery Multiplier"
 
 msgctxt "x86-flag"
 msgid "PMM enabled"
@@ -3917,7 +3991,7 @@ msgstr "tərcümə keşi genişləndirməsi"
 
 msgctxt "x86-flag"
 msgid "NodeId MSR"
-msgstr ""
+msgstr "NodeId MSR"
 
 msgctxt "x86-flag"
 msgid "Trailing Bit Manipulation"
@@ -3953,11 +4027,11 @@ msgstr "MWAIT əlavəsi (MONITORX/MWAITX)"
 
 msgctxt "x86-flag"
 msgid "Intel CPUID Faulting"
-msgstr ""
+msgstr "Intel CPUID Faulting"
 
 msgctxt "x86-flag"
 msgid "AMD Core Performance Boost"
-msgstr ""
+msgstr "AMD Core Performance Boost"
 
 msgctxt "x86-flag"
 msgid "IA32_ENERGY_PERF_BIAS support"
@@ -3965,15 +4039,15 @@ msgstr "IA32_ENERGY_PERF_BIAS dəstəyi"
 
 msgctxt "x86-flag"
 msgid "AMD HW-PState"
-msgstr ""
+msgstr "AMD HW-PState"
 
 msgctxt "x86-flag"
 msgid "AMD ProcFeedbackInterface"
-msgstr ""
+msgstr "AMD ProcFeedbackInterface⟦1⟧"
 
 msgctxt "x86-flag"
 msgid "Intel Processor Tracing"
-msgstr ""
+msgstr "Intel Prosesoru İzləməsi"
 
 msgctxt "x86-flag"
 msgid "Kernel PAge Table Isolation Enabled"
@@ -4005,23 +4079,23 @@ msgstr "Təkmilləşdirilmiş IBRS"
 
 msgctxt "x86-flag"
 msgid "Intel TPR Shadow"
-msgstr ""
+msgstr "Intel TPR Shadow"
 
 msgctxt "x86-flag"
 msgid "Intel Virtual NMI"
-msgstr ""
+msgstr "Intel Virtual NMI"
 
 msgctxt "x86-flag"
 msgid "Intel FlexPriority"
-msgstr ""
+msgstr "Intel FlexPriority"
 
 msgctxt "x86-flag"
 msgid "Intel Extended Page Table"
-msgstr ""
+msgstr "Intel Genişləndirilmiş Səhifə Cədvəli"
 
 msgctxt "x86-flag"
 msgid "Intel Virtual Processor ID"
-msgstr ""
+msgstr "Intel Virtual Prosesor ID-si"
 
 msgctxt "x86-flag"
 msgid "prefer VMMCALL to VMCALL"
@@ -4041,11 +4115,11 @@ msgstr "{RD/WR}{FS/GS}BASE təlimatları"
 
 msgctxt "x86-flag"
 msgid "TSC adjustment MSR"
-msgstr ""
+msgstr "TSC tənzimləməsi MSR"
 
 msgctxt "x86-flag"
 msgid "Software Guard Extensions"
-msgstr ""
+msgstr "Proqram Təminatı Mühafizəsi Ekstensiyaları"
 
 msgctxt "x86-flag"
 msgid "1st group bit manipulation extensions"
@@ -4053,7 +4127,7 @@ msgstr "1-ci qrup bit manipulyasiyası ekstensiyaları"
 
 msgctxt "x86-flag"
 msgid "Hardware Lock Elision"
-msgstr ""
+msgstr "Aparat qfli ilə eliziya"
 
 msgctxt "x86-flag"
 msgid "AVX2 instructions"
@@ -4157,7 +4231,7 @@ msgstr "L1D keşişini təmizlə"
 
 msgctxt "x86-flag"
 msgid "IA32_ARCH_CAPABILITIES MSR (Intel)"
-msgstr ""
+msgstr "IA32_ARCH_CAPABILITIES MSR (Intel)"
 
 msgctxt "x86-flag"
 msgid "Optimized XSAVE"
@@ -4177,7 +4251,7 @@ msgstr "XSAVES/XRSTORS"
 
 msgctxt "x86-flag"
 msgid "LLC QoS"
-msgstr ""
+msgstr "LLC QoS"
 
 msgctxt "x86-flag"
 msgid "LLC occupancy monitoring"
@@ -4217,7 +4291,7 @@ msgstr "rəqəmsal termal sensor"
 
 msgctxt "x86-flag"
 msgid "Intel Dynamic Acceleration"
-msgstr ""
+msgstr "Intel Dinamik Sürətləndirmə"
 
 msgctxt "x86-flag"
 msgid "Always Running APIC Timer"
@@ -4225,15 +4299,15 @@ msgstr "Həmişə İşləyən APIC Timer"
 
 msgctxt "x86-flag"
 msgid "Intel Power Limit Notification"
-msgstr ""
+msgstr "Intel Enerji Məhdudiyyəti Xəbərdarlığı"
 
 msgctxt "x86-flag"
 msgid "Intel Package Thermal Status"
-msgstr ""
+msgstr "Intel Paket Termal Vəziyyəti"
 
 msgctxt "x86-flag"
 msgid "Intel Hardware P-states"
-msgstr ""
+msgstr "Intel Aparat P-vəziyyətləri"
 
 msgctxt "x86-flag"
 msgid "HWP notification"
@@ -4297,7 +4371,7 @@ msgstr "Virtual İnterrupsiya Nəzarətçisi"
 
 msgctxt "x86-flag"
 msgid "Virtual VMSAVE VMLOAD"
-msgstr ""
+msgstr "Virtuallıq VMSAVE VMLOAD"
 
 msgctxt "x86-flag"
 msgid "AVX512 Vector Bit Manipulation instructions"
@@ -4381,11 +4455,11 @@ msgstr "Cyrix 6x86 koması"
 
 msgctxt "x86-flag"
 msgid "AMD Erratum 383"
-msgstr ""
+msgstr "AMD Erratum 383"
 
 msgctxt "x86-flag"
 msgid "AMD Erratum 400"
-msgstr ""
+msgstr "AMD Erratum 400"
 
 msgctxt "x86-flag"
 msgid "Bad local APIC aka 11AP"
@@ -4480,7 +4554,7 @@ msgstr "CPU Gather Data Sampling-dən təsirlənir"
 
 msgctxt "x86-flag"
 msgid "AMD BTB untrain RETs"
-msgstr ""
+msgstr "AMD BTB RET-ləri yenidən təlimdən çıxarır"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by Branch History Injection"
@@ -4637,7 +4711,7 @@ msgstr "Avtomatik"
 
 msgctxt "wi-op-mode"
 msgid "Ad-Hoc"
-msgstr ""
+msgstr "Ad-hoc"
 
 msgctxt "wi-op-mode"
 msgid "Managed"
@@ -4645,7 +4719,7 @@ msgstr "İdarə olunan"
 
 msgctxt "wi-op-mode"
 msgid "Master"
-msgstr ""
+msgstr "Usta"
 
 msgctxt "wi-op-mode"
 msgid "Repeater"
@@ -4661,11 +4735,11 @@ msgstr "(Məlum deyil)"
 
 msgctxt "net-if-type"
 msgid "Ethernet"
-msgstr ""
+msgstr "Ethernet"
 
 msgctxt "net-if-type"
 msgid "Loopback"
-msgstr ""
+msgstr "Loopback"
 
 msgctxt "net-if-type"
 msgid "Point-to-Point"
@@ -4681,7 +4755,7 @@ msgstr "Virtual nöqtədən-nöqtə (TUN)"
 
 msgctxt "net-if-type"
 msgid "Ethernet (TAP)"
-msgstr ""
+msgstr "Ethernet (TAP)"
 
 msgctxt "net-if-type"
 msgid "Parallel Line Internet Protocol"
@@ -4705,7 +4779,7 @@ msgstr "IPv6-over-IPv4 tuneli"
 
 msgctxt "net-if-type"
 msgid "VMWare Virtual Network Interface (NAT)"
-msgstr ""
+msgstr "VMWare Virtual Şəbəkə İnterfeysi (NAT)"
 
 msgctxt "net-if-type"
 msgid "VMWare Virtual Network Interface"
@@ -4930,7 +5004,7 @@ msgid "Plain Text"
 msgstr "Adi Mətn"
 
 msgid "Shell Dump"
-msgstr ""
+msgstr "Shell Dump"
 
 msgid "Format"
 msgstr "Formatla"

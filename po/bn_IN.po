@@ -621,16 +621,16 @@ msgid "CPU Blowfish (Multi-core)"
 msgstr ""
 
 msgid "CPU Zlib"
-msgstr ""
+msgstr "CPU Zlib"
 
 msgid "CPU CryptoHash"
-msgstr ""
+msgstr "CPU CryptoHash"
 
 msgid "CPU Fibonacci"
 msgstr ""
 
 msgid "CPU N-Queens"
-msgstr ""
+msgstr "CPU N-Queens"
 
 msgid "FPU FFT"
 msgstr "FPU FFT"
@@ -663,10 +663,10 @@ msgid "SysBench Memory (Multi-thread)"
 msgstr ""
 
 msgid "GPU Drawing"
-msgstr ""
+msgstr "GPU ড্রয়িং"
 
 msgid "GPU OpenGL Drawing"
-msgstr ""
+msgstr "GPU OpenGL ড্রয়িং"
 
 msgid "GPU OpenGL Drawing2"
 msgstr ""
@@ -876,7 +876,7 @@ msgid "ltrace"
 msgstr "ltrace"
 
 msgid "Powershell"
-msgstr ""
+msgstr "Powershell"
 
 msgid "Not found"
 msgstr ""
@@ -1077,7 +1077,7 @@ msgid "Health"
 msgstr ""
 
 msgid "Available entropy in /dev/random"
-msgstr ""
+msgstr "/dev/random-এ উপলব্ধ এনট্রপি"
 
 msgid "Hardening Features"
 msgstr ""
@@ -1605,7 +1605,7 @@ msgid "diet libc"
 msgstr "diet libc"
 
 msgid "GNOME Shell "
-msgstr ""
+msgstr "GNOME Shell "
 
 msgid "Version: "
 msgstr ""
@@ -1619,7 +1619,7 @@ msgstr ""
 
 #, c-format
 msgid "%s on %s"
-msgstr ""
+msgstr "%s এ %s"
 
 msgid "Terminal"
 msgstr ""
@@ -2323,7 +2323,7 @@ msgid "Extra metadata can be exposed about this device"
 msgstr ""
 
 msgid "DeviceId"
-msgstr ""
+msgstr "DeviceId"
 
 msgid "Guid"
 msgstr ""
@@ -2336,7 +2336,7 @@ msgid "Flags"
 msgstr "ফ্ল্যাগ"
 
 msgid "VendorId"
-msgstr ""
+msgstr "VendorId"
 
 msgid "VersionBootloader"
 msgstr ""
@@ -2364,10 +2364,10 @@ msgid "Requires the <i><b>fwupd</b></i> daemon."
 msgstr ""
 
 msgid "SVendor"
-msgstr ""
+msgstr "SVendor"
 
 msgid "SDevice"
-msgstr ""
+msgstr "SDevice"
 
 msgid "PCI Express"
 msgstr "PCI Express"
@@ -2577,10 +2577,10 @@ msgid "PA-RISC Processor"
 msgstr ""
 
 msgid "HVersion"
-msgstr ""
+msgstr "HVersion"
 
 msgid "SVersion"
-msgstr ""
+msgstr "SVersion"
 
 msgid "Link Width"
 msgstr ""
@@ -2648,7 +2648,7 @@ msgid ""
 msgstr ""
 
 msgid "uarch"
-msgstr ""
+msgstr "uarch"
 
 msgctxt "rv-ext"
 msgid "RISC-V 32-bit"
@@ -2847,7 +2847,7 @@ msgid "XMP"
 msgstr "XMP"
 
 msgid "Serial Presence Detect (SPD)"
-msgstr ""
+msgstr "Serial Presence Detect (SPD)"
 
 msgid "SPD Revision"
 msgstr ""
@@ -3534,11 +3534,11 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "Cyrix ARRs (= MTRRs)"
-msgstr ""
+msgstr "Cyrix ARRs (= MTRRs)"
 
 msgctxt "x86-flag"
 msgid "Centaur MCRs (= MTRRs)"
-msgstr ""
+msgstr "Centaur MCRs (= MTRRs)"
 
 msgctxt "x86-flag"
 msgid "TSC ticks at a constant rate"
@@ -3554,7 +3554,7 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "Intel Architectural PerfMon"
-msgstr ""
+msgstr "Intel Architectural PerfMon"
 
 msgctxt "x86-flag"
 msgid "Precise-Event Based Sampling"
@@ -3622,7 +3622,7 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "SSE-3 (\"Prescott New Instructions\")"
-msgstr ""
+msgstr "SSE-3 (\"Prescott New Instructions\")"
 
 msgctxt "x86-flag"
 msgid ""
@@ -3640,7 +3640,7 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "CPL Qual. Debug Store"
-msgstr ""
+msgstr "CPL Qual. ডিবাগ স্টোর"
 
 msgctxt "x86-flag"
 msgid "Hardware virtualization, Intel VMX"
@@ -3680,7 +3680,7 @@ msgstr "CMPXCHG16B"
 
 msgctxt "x86-flag"
 msgid "Send Task Priority Messages"
-msgstr ""
+msgstr "টাস্ক প্রায়োরিটি বার্তা পাঠান"
 
 msgctxt "x86-flag"
 msgid "Performance Capabilities"
@@ -3862,7 +3862,7 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "NodeId MSR"
-msgstr ""
+msgstr "NodeId MSR"
 
 msgctxt "x86-flag"
 msgid "Trailing Bit Manipulation"
@@ -3902,7 +3902,7 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "AMD Core Performance Boost"
-msgstr ""
+msgstr "AMD Core Performance Boost"
 
 msgctxt "x86-flag"
 msgid "IA32_ENERGY_PERF_BIAS support"
@@ -3910,11 +3910,11 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "AMD HW-PState"
-msgstr ""
+msgstr "AMD HW-PState"
 
 msgctxt "x86-flag"
 msgid "AMD ProcFeedbackInterface"
-msgstr ""
+msgstr "AMD ProcFeedbackInterface"
 
 msgctxt "x86-flag"
 msgid "Intel Processor Tracing"
@@ -3950,15 +3950,15 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "Intel TPR Shadow"
-msgstr ""
+msgstr "Intel TPR Shadow"
 
 msgctxt "x86-flag"
 msgid "Intel Virtual NMI"
-msgstr ""
+msgstr "Intel Virtual NMI"
 
 msgctxt "x86-flag"
 msgid "Intel FlexPriority"
-msgstr ""
+msgstr "Intel FlexPriority"
 
 msgctxt "x86-flag"
 msgid "Intel Extended Page Table"
@@ -3966,7 +3966,7 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "Intel Virtual Processor ID"
-msgstr ""
+msgstr "Intel Virtual Processor ID"
 
 msgctxt "x86-flag"
 msgid "prefer VMMCALL to VMCALL"
@@ -4018,11 +4018,11 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "Invalidate Processor Context ID"
-msgstr ""
+msgstr "Processor Context ID অবৈধ করুন"
 
 msgctxt "x86-flag"
 msgid "Invalidate Processor Context ID (Single)"
-msgstr ""
+msgstr "Processor Context ID অবৈধ করুন (Single)"
 
 msgctxt "x86-flag"
 msgid "Restricted Transactional Memory"
@@ -4034,7 +4034,7 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "Memory Protection Extension"
-msgstr ""
+msgstr "মেমরি প্রোটেকশন এক্সটেনশন"
 
 msgctxt "x86-flag"
 msgid "AVX-512 foundation"
@@ -4102,7 +4102,7 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "IA32_ARCH_CAPABILITIES MSR (Intel)"
-msgstr ""
+msgstr "IA32_ARCH_CAPABILITIES MSR (Intel)"
 
 msgctxt "x86-flag"
 msgid "Optimized XSAVE"
@@ -4122,7 +4122,7 @@ msgstr "XSAVES/XRSTORS"
 
 msgctxt "x86-flag"
 msgid "LLC QoS"
-msgstr ""
+msgstr "LLC QoS"
 
 msgctxt "x86-flag"
 msgid "LLC occupancy monitoring"
@@ -4166,7 +4166,7 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "Always Running APIC Timer"
-msgstr ""
+msgstr "অলওয়েজ রানিং APIC টাইমার"
 
 msgctxt "x86-flag"
 msgid "Intel Power Limit Notification"
@@ -4210,7 +4210,7 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "AMD SVM next_rip save"
-msgstr ""
+msgstr "AMD SVM next_rip save"
 
 msgctxt "x86-flag"
 msgid "AMD TSC scaling support"
@@ -4326,11 +4326,11 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "AMD Erratum 383"
-msgstr ""
+msgstr "AMD Erratum 383"
 
 msgctxt "x86-flag"
 msgid "AMD Erratum 400"
-msgstr ""
+msgstr "AMD Erratum 400"
 
 msgctxt "x86-flag"
 msgid "Bad local APIC aka 11AP"
@@ -4491,7 +4491,7 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "Readonly aperf/mperf"
-msgstr ""
+msgstr "রিড-অনলি aperf/mperf"
 
 msgctxt "x86-flag"
 msgid "processor feedback interface"
@@ -4917,10 +4917,10 @@ msgid "Progress"
 msgstr ""
 
 msgid "Extra1"
-msgstr ""
+msgstr "Extra1"
 
 msgid "Extra2"
-msgstr ""
+msgstr "Extra2"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Unavailable"

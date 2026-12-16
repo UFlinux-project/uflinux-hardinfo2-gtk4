@@ -1576,7 +1576,7 @@ msgid "Update kernel module icon table"
 msgstr "به‌روزرسانی جدول آیکون ماژول کرنل"
 
 msgid "[Parameters]\n"
-msgstr ""
+msgstr "[پارامترها]\n"
 
 msgid "(Not available)"
 msgstr "(در دسترس نیست)"
@@ -1627,7 +1627,7 @@ msgid "diet libc"
 msgstr "diet libc"
 
 msgid "GNOME Shell "
-msgstr ""
+msgstr "پوسته GNOME "
 
 msgid "Version: "
 msgstr "نسخه: "
@@ -1920,15 +1920,15 @@ msgstr "ضرب F2m ۶۴×۶۴→۱۲۸ بیتی (arch>=۸)"
 
 msgctxt "arm-flag"
 msgid "Crypto:AES (arch>=8)"
-msgstr ""
+msgstr "کریپتو:AES (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Crypto:SHA1 (arch>=8)"
-msgstr ""
+msgstr "کریپتو:SHA1 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Crypto:SHA2 (arch>=8)"
-msgstr ""
+msgstr "کریپتو:SHA2 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "CRC32 checksum instructions (arch>=8)"
@@ -2014,7 +2014,7 @@ msgstr "کاش‌ها"
 
 #, c-format
 msgid "Level %d (%s)#%d=%dx %dKB (%dKB), %d-way set-associative, %d sets\n"
-msgstr ""
+msgstr "سطح %d (%s)#%d=%dx %dKB (%dKB)، مجموعه‌های همبسته %d-راهه، %d مجموعه\n"
 
 msgid "ARM Processor"
 msgstr "پردازنده ARM"
@@ -2077,6 +2077,14 @@ msgid ""
 "Model Number=%s\n"
 "Serial Number=%s\n"
 msgstr ""
+"\n"
+"[باتری: %s]\n"
+"وضعیت=%s (بار: %s)\n"
+"ظرفیت=%s / %s (%.2f%%)\n"
+"فناوری باتری=%s (%s)\n"
+"سازنده=%s\n"
+"شماره مدل=%s\n"
+"شماره سریال=%s\n"
 
 #, c-format
 msgid ""
@@ -2087,6 +2095,12 @@ msgid ""
 "Voltage now=%.3f V\n"
 "Voltage max design=%.3f V\n"
 msgstr ""
+"\n"
+"[منبع تغذیه AC: %s]\n"
+"آنلاین=%s\n"
+"نوع تغذیه AC=%s\n"
+"ولتاژ فعلی=%.3f V\n"
+"حداکثر ولتاژ طراحی=%.3f V\n"
 
 #, c-format
 msgid ""
@@ -2119,6 +2133,22 @@ msgid ""
 "Model Number=%s\n"
 "Serial Number=%s\n"
 msgstr ""
+"\n"
+"[باتری: %s]\n"
+"وضعیت=%s\n"
+"ظرفیت=%s %% / %s\n"
+"مصرف باتری=%.0f وات\n"
+"زمان باقی‌مانده=%02dساعت %02dدقیقه\n"
+"سلامت باتری=%.0f %%\n"
+"انرژی کامل طراحی=%.3f وات‌ساعت\n"
+"انرژی کامل فعلی=%.3f وات‌ساعت\n"
+"ظرفیت کامل طراحی=%.3f آمپر‌ساعت\n"
+"ظرفیت کامل فعلی=%.3f آمپر‌ساعت\n"
+"ولتاژ طراحی=%.3f ولت\n"
+"فناوری باتری=%s\n"
+"سازنده=%s\n"
+"شماره مدل=%s\n"
+"شماره سریال=%s\n"
 
 #, c-format
 msgid ""
@@ -2130,6 +2160,13 @@ msgid ""
 "APM driver version=%s\n"
 "APM BIOS version=%s\n"
 msgstr ""
+"\n"
+"[باتری (APM)]\n"
+"شارژ=%d%%\n"
+"شارژ باقی‌مانده=%s از %s\n"
+"مصرف=%s\n"
+"نسخه درایور APM=%s\n"
+"نسخه BIOS APM=%s\n"
 
 #, c-format
 msgid ""
@@ -2140,6 +2177,12 @@ msgid ""
 "APM driver version=%s\n"
 "APM BIOS version=%s\n"
 msgstr ""
+"\n"
+"[باتری (APM)]\n"
+"شارژ=%d%%\n"
+"مصرف=%s\n"
+"نسخه درایور APM=%s\n"
+"نسخه BIOS APM=%s\n"
 
 msgid ""
 "[No batteries]\n"
@@ -2364,40 +2407,40 @@ msgid "Extra metadata can be exposed about this device"
 msgstr "می‌توان اطلاعات متا دادهٔ اضافی مربوط به این دستگاه را نمایش داد"
 
 msgid "DeviceId"
-msgstr ""
+msgstr "شناسه دستگاه"
 
 msgid "Guid"
-msgstr ""
+msgstr "راهنما"
 
 msgid "Plugin"
-msgstr ""
+msgstr "پلاگین"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Flags"
 msgstr "پرچم‌ها"
 
 msgid "VendorId"
-msgstr ""
+msgstr "شناسه فروشنده"
 
 msgid "VersionBootloader"
-msgstr ""
+msgstr "نسخه_بوتلودر"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Icon"
 msgstr "شمایل"
 
 msgid "InstallDuration"
-msgstr ""
+msgstr "مدت_نصب"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Created"
 msgstr "ایجاد شده"
 
 msgid "Checksum"
-msgstr ""
+msgstr "چک‌سوم"
 
 msgid "Protocol"
-msgstr ""
+msgstr "پروتکل"
 
 msgid "Firmware List"
 msgstr "فهرست Firmware"
@@ -2406,10 +2449,10 @@ msgid "Requires the <i><b>fwupd</b></i> daemon."
 msgstr "نیازمند دایمر <i><b>fwupd</b></i> است."
 
 msgid "SVendor"
-msgstr ""
+msgstr "فروشنده_S"
 
 msgid "SDevice"
-msgstr ""
+msgstr "دستگاه_S"
 
 msgid "PCI Express"
 msgstr "PCI Express"
@@ -2620,10 +2663,10 @@ msgid "PA-RISC Processor"
 msgstr "پردازنده PA-RISC"
 
 msgid "HVersion"
-msgstr ""
+msgstr "نسخه H"
 
 msgid "SVersion"
-msgstr ""
+msgstr "نسخه S"
 
 msgid "Link Width"
 msgstr "عرض لینک"
@@ -2685,7 +2728,7 @@ msgstr ""
 "کتابخانه مناسب CUPS یافت نشد="
 
 msgid "[Printers (CUPS)]\n"
-msgstr ""
+msgstr "[چاپگرها (CUPS)]\n"
 
 msgid ""
 "[Printers]\n"
@@ -3172,6 +3215,11 @@ msgid ""
 "Size=%s\n"
 "Features=%s\n"
 msgstr ""
+"بازنگری=%s\n"
+"دستگاه بلوکی=%s\n"
+"شماره سریال=%s\n"
+"اندازه=%s\n"
+"ویژگی‌ها=%s\n"
 
 #, c-format
 msgid "Rotation Rate=%d RPM\n"
@@ -3302,6 +3350,8 @@ msgid ""
 "\n"
 "[SCSI Disks]\n"
 msgstr ""
+"\n"
+"[دیسک‌های SCSI]\n"
 
 #, c-format
 msgid ""
@@ -3321,11 +3371,20 @@ msgid ""
 "ID=%d\n"
 "LUN=%d\n"
 msgstr ""
+"Type=%s\n"
+"Revision=%s\n"
+"[کنترل‌کننده SCSI]\n"
+"Controller=scsi%d\n"
+"Channel=%d\n"
+"ID=%d\n"
+"LUN=%d\n"
 
 msgid ""
 "\n"
 "[IDE Disks]\n"
 msgstr ""
+"\n"
+"[دیسک‌های IDE]\n"
 
 #, c-format
 msgid "Driver=%s\n"
@@ -3620,11 +3679,11 @@ msgstr "MTRRs غیراستاندارد AMD K6"
 
 msgctxt "x86-flag"
 msgid "Cyrix ARRs (= MTRRs)"
-msgstr ""
+msgstr "سایریکس ARRها (= MTRRها)"
 
 msgctxt "x86-flag"
 msgid "Centaur MCRs (= MTRRs)"
-msgstr ""
+msgstr "MCRهای سنتور (= MTRRها)"
 
 msgctxt "x86-flag"
 msgid "TSC ticks at a constant rate"
@@ -3640,7 +3699,7 @@ msgstr "تایمر همیشه-اجرا"
 
 msgctxt "x86-flag"
 msgid "Intel Architectural PerfMon"
-msgstr ""
+msgstr "PerfMon معماری اینتل"
 
 msgctxt "x86-flag"
 msgid "Precise-Event Based Sampling"
@@ -3956,7 +4015,7 @@ msgstr "گسترش کش خوانش"
 
 msgctxt "x86-flag"
 msgid "NodeId MSR"
-msgstr ""
+msgstr "شناسه‌ی عقده MSR"
 
 msgctxt "x86-flag"
 msgid "Trailing Bit Manipulation"
@@ -4004,15 +4063,15 @@ msgstr "پشتیبانی IA32_ENERGY_PERF_BIAS"
 
 msgctxt "x86-flag"
 msgid "AMD HW-PState"
-msgstr ""
+msgstr "AMD HW-PState"
 
 msgctxt "x86-flag"
 msgid "AMD ProcFeedbackInterface"
-msgstr ""
+msgstr "AMD ProcFeedbackInterface"
 
 msgctxt "x86-flag"
 msgid "Intel Processor Tracing"
-msgstr ""
+msgstr "ردیابی پردازنده اینتل"
 
 msgctxt "x86-flag"
 msgid "Kernel PAge Table Isolation Enabled"
@@ -4044,23 +4103,23 @@ msgstr "IBRS تقویت‌شده"
 
 msgctxt "x86-flag"
 msgid "Intel TPR Shadow"
-msgstr ""
+msgstr "سایه TPR اینتل"
 
 msgctxt "x86-flag"
 msgid "Intel Virtual NMI"
-msgstr ""
+msgstr "NMI مجازی اینتل"
 
 msgctxt "x86-flag"
 msgid "Intel FlexPriority"
-msgstr ""
+msgstr "FlexPriority اینتل"
 
 msgctxt "x86-flag"
 msgid "Intel Extended Page Table"
-msgstr ""
+msgstr "جدول صفحات گسترش‌یافته اینتل"
 
 msgctxt "x86-flag"
 msgid "Intel Virtual Processor ID"
-msgstr ""
+msgstr "شناسه پردازنده مجازی اینتل"
 
 msgctxt "x86-flag"
 msgid "prefer VMMCALL to VMCALL"
@@ -4196,7 +4255,7 @@ msgstr "پاک‌سازی کش کردن L1D"
 
 msgctxt "x86-flag"
 msgid "IA32_ARCH_CAPABILITIES MSR (Intel)"
-msgstr ""
+msgstr "MSR IA32_ARCH_CAPABILITIES (اینتل)"
 
 msgctxt "x86-flag"
 msgid "Optimized XSAVE"
@@ -4216,7 +4275,7 @@ msgstr "XSAVES/XRSTORS"
 
 msgctxt "x86-flag"
 msgid "LLC QoS"
-msgstr ""
+msgstr "کیواس ال‌ال‌سی"
 
 msgctxt "x86-flag"
 msgid "LLC occupancy monitoring"
@@ -4420,11 +4479,11 @@ msgstr "کوما Cyrix 6x86"
 
 msgctxt "x86-flag"
 msgid "AMD Erratum 383"
-msgstr ""
+msgstr "اصلاحیه AMD ۳۸۳"
 
 msgctxt "x86-flag"
 msgid "AMD Erratum 400"
-msgstr ""
+msgstr "اصلاحیه AMD ۴۰۰"
 
 msgctxt "x86-flag"
 msgid "Bad local APIC aka 11AP"
@@ -4676,7 +4735,7 @@ msgstr "خودکار"
 
 msgctxt "wi-op-mode"
 msgid "Ad-Hoc"
-msgstr ""
+msgstr "آد-هاک"
 
 msgctxt "wi-op-mode"
 msgid "Managed"
@@ -5021,10 +5080,10 @@ msgid "Progress"
 msgstr "پیشرفت"
 
 msgid "Extra1"
-msgstr ""
+msgstr "اکسترا۱"
 
 msgid "Extra2"
-msgstr ""
+msgstr "اکسترا۲"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Unavailable"

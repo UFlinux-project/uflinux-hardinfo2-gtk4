@@ -12,10 +12,10 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 
 msgid "Little Endian"
-msgstr ""
+msgstr "Endian nhỏ"
 
 msgid "Big Endian"
-msgstr ""
+msgstr "Big Endian"
 
 msgid "Frequency Scaling"
 msgstr "Độ phân giải tần số"
@@ -49,7 +49,7 @@ msgid "(Not Available)"
 msgstr "(Không khả dụng)"
 
 msgid "Socket"
-msgstr ""
+msgstr "Ổ cắm"
 
 msgid "Core"
 msgstr "Nền tảng"
@@ -213,10 +213,10 @@ msgid "Pizza Box"
 msgstr "Hộp pizza"
 
 msgid "Mini Tower"
-msgstr ""
+msgstr "Tháp mini"
 
 msgid "Tower"
-msgstr ""
+msgstr "Tháp"
 
 msgid "Portable"
 msgstr "Di động"
@@ -237,7 +237,7 @@ msgid "All-in-one"
 msgstr "Tất cả trong một"
 
 msgid "Subnotebook"
-msgstr ""
+msgstr "Sổ con"
 
 msgid "Space-saving"
 msgstr "Tiết kiệm không gian"
@@ -279,7 +279,7 @@ msgid "AdvancedTCA"
 msgstr "AdvancedTCA"
 
 msgid "Blade"
-msgstr ""
+msgstr "Lưỡi dao"
 
 msgid "Blade Enclosing"
 msgstr "Bao bọc blade"
@@ -301,7 +301,7 @@ msgid "Embedded PC"
 msgstr "PC tích hợp"
 
 msgid "Mini PC"
-msgstr ""
+msgstr "Máy tính mini"
 
 msgid "Stick PC"
 msgstr "Điện thoại PC"
@@ -538,7 +538,7 @@ msgstr "kiB"
 
 #, c-format
 msgid "%d-bit"
-msgstr ""
+msgstr "%d-bit"
 
 msgid "Benchmark Result"
 msgstr "Kết quả đánh giá"
@@ -617,7 +617,7 @@ msgid "Handles"
 msgstr "Handle"
 
 msgid "mid"
-msgstr ""
+msgstr "trung bình"
 
 msgid "cfg_val"
 msgstr "cfg_val"
@@ -632,16 +632,16 @@ msgid "CPU Blowfish (Multi-core)"
 msgstr "CPU Blowfish (Nhiều nhân)"
 
 msgid "CPU Zlib"
-msgstr ""
+msgstr "CPU Zlib"
 
 msgid "CPU CryptoHash"
-msgstr ""
+msgstr "CPU CryptoHash"
 
 msgid "CPU Fibonacci"
-msgstr ""
+msgstr "CPU Fibonacci"
 
 msgid "CPU N-Queens"
-msgstr ""
+msgstr "CPU N-Queens"
 
 msgid "FPU FFT"
 msgstr "FPU FFT"
@@ -889,7 +889,7 @@ msgid "ltrace"
 msgstr "ltrace"
 
 msgid "Powershell"
-msgstr ""
+msgstr "Powershell"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Not found"
@@ -1046,7 +1046,7 @@ msgid "Disabled"
 msgstr "Tắt"
 
 msgid "Logo"
-msgstr ""
+msgstr "Logo"
 
 msgid "belongs to distro and may be reg. trademark"
 msgstr "thuộc về bản distro và có thể là nhãn hiệu đã đăng ký"
@@ -1067,7 +1067,7 @@ msgid "HardInfo2 running as"
 msgstr "HardInfo2 đang chạy với tư cách"
 
 msgid "Superuser"
-msgstr ""
+msgstr "Người dùng siêu cấp"
 
 msgid "User"
 msgstr "Người dùng"
@@ -1164,7 +1164,7 @@ msgid "Current Display Name"
 msgstr "Tên hiển thị hiện tại"
 
 msgid "X Server"
-msgstr ""
+msgstr "Máy chủ X"
 
 msgid "Vendor"
 msgstr "Nhà sản xuất"
@@ -1573,7 +1573,7 @@ msgid "Update kernel module icon table"
 msgstr "Cập nhật bảng biểu tượng mô-đun kernel"
 
 msgid "[Parameters]\n"
-msgstr ""
+msgstr "[Các tham số]\n"
 
 msgid "(Not available)"
 msgstr "(Không có)"
@@ -1624,7 +1624,7 @@ msgid "diet libc"
 msgstr "diet libc"
 
 msgid "GNOME Shell "
-msgstr ""
+msgstr "GNOME Shell "
 
 msgid "Version: "
 msgstr "Phiên bản: "
@@ -2064,7 +2064,7 @@ msgid "Logical CPU Config"
 msgstr "Cấu hình CPU logic"
 
 msgid "Socket:Core"
-msgstr ""
+msgstr "Ổ cắm: Lõi"
 
 #, c-format
 msgid ""
@@ -2077,6 +2077,14 @@ msgid ""
 "Model Number=%s\n"
 "Serial Number=%s\n"
 msgstr ""
+"\n"
+"[Pin: %s]\n"
+"Trạng thái=%s (tải: %s)\n"
+"Dung lượng=%s / %s (%.2f%%)\n"
+"Công nghệ pin=%s (%s)\n"
+"Nhà sản xuất=%s\n"
+"Số model=%s\n"
+"Số seri=%s\n"
 
 #, c-format
 msgid ""
@@ -2087,6 +2095,12 @@ msgid ""
 "Voltage now=%.3f V\n"
 "Voltage max design=%.3f V\n"
 msgstr ""
+"\n"
+"[Nguồn điện AC: %s]\n"
+"Trực tuyến=%s\n"
+"Loại nguồn điện AC=%s\n"
+"Điện áp hiện tại=%.3f V\n"
+"Điện áp thiết kế tối đa=%.3f V\n"
 
 #, c-format
 msgid ""
@@ -2119,6 +2133,22 @@ msgid ""
 "Model Number=%s\n"
 "Serial Number=%s\n"
 msgstr ""
+"\n"
+"[Pin: %s]\n"
+"Trạng thái=%s\n"
+"Dung lượng=%s %% / %s\n"
+"Mức tiêu thụ pin=%.0f W\n"
+"Thời gian còn lại=%02dh %02dm\n"
+"Tình trạng pin=%.0f %%\n"
+"Dung lượng thiết kế đầy=%.3f Wh\n"
+"Dung lượng thực tế đầy=%.3f Wh\n"
+"Dung lượng thiết kế đầy=%.3f Ah\n"
+"Dung lượng thực tế đầy=%.3f Ah\n"
+"Điện áp thiết kế=%.3f V\n"
+"Công nghệ pin=%s\n"
+"Nhà sản xuất=%s\n"
+"Số model=%s\n"
+"Số seri=%s\n"
 
 #, c-format
 msgid ""
@@ -2130,6 +2160,13 @@ msgid ""
 "APM driver version=%s\n"
 "APM BIOS version=%s\n"
 msgstr ""
+"\n"
+"[Pin (APM)]\n"
+"Độ sạc=%d%%\n"
+"Lượng pin còn lại=%s trong %s\n"
+"Đang sử dụng=%s\n"
+"Phiên bản trình điều khiển APM=%s\n"
+"Phiên bản BIOS APM=%s\n"
 
 #, c-format
 msgid ""
@@ -2140,6 +2177,12 @@ msgid ""
 "APM driver version=%s\n"
 "APM BIOS version=%s\n"
 msgstr ""
+"\n"
+"[Pin (APM)]\n"
+"Đang sạc=%d%%\n"
+"Đang dùng=%s\n"
+"Phiên bản trình điều khiển APM=%s\n"
+"Phiên bản BIOS APM=%s\n"
 
 msgid ""
 "[No batteries]\n"
@@ -2365,40 +2408,40 @@ msgid "Extra metadata can be exposed about this device"
 msgstr "Có thể hiển thị thêm thông tin meta về thiết bị này"
 
 msgid "DeviceId"
-msgstr ""
+msgstr "deviceId"
 
 msgid "Guid"
-msgstr ""
+msgstr "Guid"
 
 msgid "Plugin"
-msgstr ""
+msgstr "Tiện ích mở rộng"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Flags"
 msgstr "Cờ"
 
 msgid "VendorId"
-msgstr ""
+msgstr "VendorId"
 
 msgid "VersionBootloader"
-msgstr ""
+msgstr "Phiên bản Bootloader"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Icon"
 msgstr "Biểu tượng"
 
 msgid "InstallDuration"
-msgstr ""
+msgstr "Thời gian cài đặt"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Created"
 msgstr "Ngày tạo"
 
 msgid "Checksum"
-msgstr ""
+msgstr "Kiểm tra tổng"
 
 msgid "Protocol"
-msgstr ""
+msgstr "Giao thức"
 
 msgid "Firmware List"
 msgstr "Danh sách Firmware"
@@ -2407,10 +2450,10 @@ msgid "Requires the <i><b>fwupd</b></i> daemon."
 msgstr "Cần chạy daemon <i><b>fwupd</b></i>."
 
 msgid "SVendor"
-msgstr ""
+msgstr "Nhà bán hàng SVendor"
 
 msgid "SDevice"
-msgstr ""
+msgstr "SDevice"
 
 msgid "PCI Express"
 msgstr "PCI Express"
@@ -2489,7 +2532,7 @@ msgid "Features"
 msgstr "Tính năng"
 
 msgid "Bus"
-msgstr ""
+msgstr "Xe buýt"
 
 msgid "Connected to"
 msgstr "Được kết nối với"
@@ -2535,7 +2578,7 @@ msgid "Digital"
 msgstr "Kỹ thuật số"
 
 msgid "Analog"
-msgstr ""
+msgstr "Tương tự"
 
 msgid "Interface"
 msgstr "Giao diện"
@@ -2553,7 +2596,7 @@ msgid "EDID Device"
 msgstr "Thiết bị EDID"
 
 msgid "Serial"
-msgstr ""
+msgstr "Tuần tự"
 
 msgid "Manufacture Date"
 msgstr "Ngày sản xuất"
@@ -2618,10 +2661,10 @@ msgid "PA-RISC Processor"
 msgstr "Bộ xử lý PA-RISC"
 
 msgid "HVersion"
-msgstr ""
+msgstr "Phiên bản H"
 
 msgid "SVersion"
-msgstr ""
+msgstr "Phiên bản S"
 
 msgid "Link Width"
 msgstr "Chiều rộng liên kết"
@@ -2683,7 +2726,7 @@ msgstr ""
 "Không tìm thấy thư viện CUPS phù hợp="
 
 msgid "[Printers (CUPS)]\n"
-msgstr ""
+msgstr "[Máy in (CUPS)]\n"
 
 msgid ""
 "[Printers]\n"
@@ -2693,19 +2736,19 @@ msgstr ""
 "Không tìm thấy máy in=\n"
 
 msgid "uarch"
-msgstr ""
+msgstr "uarch"
 
 msgctxt "rv-ext"
 msgid "RISC-V 32-bit"
-msgstr ""
+msgstr "RISC-V 32-bit"
 
 msgctxt "rv-ext"
 msgid "RISC-V 64-bit"
-msgstr ""
+msgstr "RISC-V 64-bit"
 
 msgctxt "rv-ext"
 msgid "RISC-V 128-bit"
-msgstr ""
+msgstr "RISC-V 128-bit"
 
 msgctxt "rv-ext"
 msgid "Base embedded integer instructions (15 registers)"
@@ -3303,6 +3346,8 @@ msgid ""
 "\n"
 "[SCSI Disks]\n"
 msgstr ""
+"\n"
+"[Đĩa SCSI]\n"
 
 #, c-format
 msgid ""
@@ -3322,11 +3367,20 @@ msgid ""
 "ID=%d\n"
 "LUN=%d\n"
 msgstr ""
+"Loại=%s\n"
+"Phiên bản=%s\n"
+"[Bộ điều khiển SCSI]\n"
+"Bộ điều khiển=scsi%d\n"
+"Kênh=%d\n"
+"ID=%d\n"
+"LUN=%d\n"
 
 msgid ""
 "\n"
 "[IDE Disks]\n"
 msgstr ""
+"\n"
+"[Đĩa IDE]\n"
 
 #, c-format
 msgid "Driver=%s\n"
@@ -3642,7 +3696,7 @@ msgstr "Đếm thời gian luôn chạy"
 
 msgctxt "x86-flag"
 msgid "Intel Architectural PerfMon"
-msgstr ""
+msgstr "Intel Architectural PerfMon"
 
 msgctxt "x86-flag"
 msgid "Precise-Event Based Sampling"
@@ -3958,7 +4012,7 @@ msgstr "mở rộng bộ đệm dịch"
 
 msgctxt "x86-flag"
 msgid "NodeId MSR"
-msgstr ""
+msgstr "NodeId MSR"
 
 msgctxt "x86-flag"
 msgid "Trailing Bit Manipulation"
@@ -4006,15 +4060,15 @@ msgstr "hỗ trợ IA32_ENERGY_PERF_BIAS"
 
 msgctxt "x86-flag"
 msgid "AMD HW-PState"
-msgstr ""
+msgstr "AMD HW-PState"
 
 msgctxt "x86-flag"
 msgid "AMD ProcFeedbackInterface"
-msgstr ""
+msgstr "Giao diện AMD ProcFeedback"
 
 msgctxt "x86-flag"
 msgid "Intel Processor Tracing"
-msgstr ""
+msgstr "Theo dõi Bộ xử lý Intel"
 
 msgctxt "x86-flag"
 msgid "Kernel PAge Table Isolation Enabled"
@@ -4046,15 +4100,15 @@ msgstr "IBRS nâng cao"
 
 msgctxt "x86-flag"
 msgid "Intel TPR Shadow"
-msgstr ""
+msgstr "Intel TPR Shadow"
 
 msgctxt "x86-flag"
 msgid "Intel Virtual NMI"
-msgstr ""
+msgstr "NMI ảo Intel"
 
 msgctxt "x86-flag"
 msgid "Intel FlexPriority"
-msgstr ""
+msgstr "Intel FlexPriority"
 
 msgctxt "x86-flag"
 msgid "Intel Extended Page Table"
@@ -4198,7 +4252,7 @@ msgstr "Xả bộ nhớ đệm L1D"
 
 msgctxt "x86-flag"
 msgid "IA32_ARCH_CAPABILITIES MSR (Intel)"
-msgstr ""
+msgstr "MSR IA32_ARCH_CAPABILITIES (Intel)"
 
 msgctxt "x86-flag"
 msgid "Optimized XSAVE"
@@ -4218,7 +4272,7 @@ msgstr "XSAVES/XRSTORS"
 
 msgctxt "x86-flag"
 msgid "LLC QoS"
-msgstr ""
+msgstr "QoS LLC"
 
 msgctxt "x86-flag"
 msgid "LLC occupancy monitoring"
@@ -4258,7 +4312,7 @@ msgstr "cảm biến nhiệt kỹ thuật số"
 
 msgctxt "x86-flag"
 msgid "Intel Dynamic Acceleration"
-msgstr ""
+msgstr "Tăng tốc động của Intel"
 
 msgctxt "x86-flag"
 msgid "Always Running APIC Timer"
@@ -4366,7 +4420,7 @@ msgstr "Các chỉ thị mới trong trường Galois"
 
 msgctxt "x86-flag"
 msgid "Vector AES"
-msgstr ""
+msgstr "AES vector"
 
 msgctxt "x86-flag"
 msgid "Carry-Less Multiplication Double QuadWord"
@@ -4682,7 +4736,7 @@ msgstr "Tự động"
 
 msgctxt "wi-op-mode"
 msgid "Ad-Hoc"
-msgstr ""
+msgstr "Tạm thời"
 
 msgctxt "wi-op-mode"
 msgid "Managed"
@@ -4706,11 +4760,11 @@ msgstr "(Không rõ)"
 
 msgctxt "net-if-type"
 msgid "Ethernet"
-msgstr ""
+msgstr "Ethernet"
 
 msgctxt "net-if-type"
 msgid "Loopback"
-msgstr ""
+msgstr "Vòng lặp"
 
 msgctxt "net-if-type"
 msgid "Point-to-Point"
@@ -4726,7 +4780,7 @@ msgstr "Điểm-đến-Điểm ảo (TUN)"
 
 msgctxt "net-if-type"
 msgid "Ethernet (TAP)"
-msgstr ""
+msgstr "Ethernet (TAP)"
 
 msgctxt "net-if-type"
 msgid "Parallel Line Internet Protocol"

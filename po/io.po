@@ -274,7 +274,7 @@ msgid "AdvancedTCA"
 msgstr "AdvancedTCA"
 
 msgid "Blade"
-msgstr ""
+msgstr "Lamo"
 
 msgid "Blade Enclosing"
 msgstr "Enkapsuligo de Blade"
@@ -542,7 +542,7 @@ msgstr "kiB"
 
 #, c-format
 msgid "%d-bit"
-msgstr ""
+msgstr "%d-bito"
 
 msgid "Benchmark Result"
 msgstr "Rezulto de Benchmark"
@@ -600,7 +600,7 @@ msgid "Pointer Size"
 msgstr "Grando de montrilo"
 
 msgid "Benchmark"
-msgstr ""
+msgstr "Benchmarko"
 
 msgid "Result"
 msgstr "Rezulto"
@@ -633,16 +633,16 @@ msgid "CPU Blowfish (Multi-core)"
 msgstr "CPU Blowfish (Plur-kerna)"
 
 msgid "CPU Zlib"
-msgstr ""
+msgstr "CPU Zlib"
 
 msgid "CPU CryptoHash"
-msgstr ""
+msgstr "CPU CryptoHash"
 
 msgid "CPU Fibonacci"
-msgstr ""
+msgstr "CPU Fibonacci"
 
 msgid "CPU N-Queens"
-msgstr ""
+msgstr "CPU N-Regininoj"
 
 msgid "FPU FFT"
 msgstr "FPU FFT"
@@ -718,7 +718,7 @@ msgid "Results in FPS. Higher is better."
 msgstr "Rezultoj en FPS. Pli alta estas pli bona."
 
 msgid "GPU Benchmarking..."
-msgstr ""
+msgstr "GPU Benchmarkado..."
 
 msgid "Summary"
 msgstr "Resumo"
@@ -887,7 +887,7 @@ msgid "ltrace"
 msgstr "ltrace"
 
 msgid "Powershell"
-msgstr ""
+msgstr "Powershell"
 
 msgid "Not found"
 msgstr "Ne trovita"
@@ -1550,7 +1550,7 @@ msgid "Update kernel module icon table"
 msgstr "Ĝisdatigo de la tablo de ikonoj de moduloj de la kernulo"
 
 msgid "[Parameters]\n"
-msgstr ""
+msgstr "[Parametroj]\n"
 
 msgid "(Not available)"
 msgstr "(Ne disponebla)"
@@ -1599,13 +1599,13 @@ msgid "diet libc"
 msgstr "diet libc"
 
 msgid "GNOME Shell "
-msgstr ""
+msgstr "GNOME Ŝelo "
 
 msgid "Version: "
 msgstr "Versio: "
 
 msgid "MATE Desktop Environment "
-msgstr ""
+msgstr "MATE Desktopa Medio "
 
 #, c-format
 msgid "Unknown (Window Manager: %s)"
@@ -2044,6 +2044,14 @@ msgid ""
 "Model Number=%s\n"
 "Serial Number=%s\n"
 msgstr ""
+"\n"
+"[Baterio: %s]\n"
+"Stato=%s (ŝarĝo: %s)\n"
+"Kapacito=%s / %s (%.2f%%)\n"
+"Teknologio de la baterio=%s (%s)\n"
+"Fabrikanto=%s\n"
+"Numero de modelo=%s\n"
+"Numero seria=%s\n"
 
 #, c-format
 msgid ""
@@ -2092,6 +2100,22 @@ msgid ""
 "Model Number=%s\n"
 "Serial Number=%s\n"
 msgstr ""
+"\n"
+"[Baterio: %s]\n"
+"Stato=%s\n"
+"Kapacito=%s %% / %s\n"
+"Uzo de Baterio=%.0f W\n"
+"Tempo restanta=%02dh %02dm\n"
+"Sano de Baterio=%.0f %%\n"
+"Energio Plena de Dezajno=%.3f Wh\n"
+"Energio Plena Nuntempa=%.3f Wh\n"
+"Kapacito Plena de Dezajno=%.3f Ah\n"
+"Kapacito Plena Nuntempa=%.3f Ah\n"
+"Tensio de Dezajno=%.3f V\n"
+"Teknologio de Baterio=%s\n"
+"Fabrikanto=%s\n"
+"Numero de Modelo=%s\n"
+"Numero Seria=%s\n"
 
 #, c-format
 msgid ""
@@ -2103,6 +2127,13 @@ msgid ""
 "APM driver version=%s\n"
 "APM BIOS version=%s\n"
 msgstr ""
+"\n"
+"[Baterio (APM)]\n"
+"Ŝargo=%d%%\n"
+"Restanta ŝargo=%s el %s\n"
+"Uzo=%s\n"
+"Versio de la APM-drivero=%s\n"
+"Versio de la APM-BIOS=%s\n"
 
 #, c-format
 msgid ""
@@ -2113,6 +2144,12 @@ msgid ""
 "APM driver version=%s\n"
 "APM BIOS version=%s\n"
 msgstr ""
+"\n"
+"[Baterio (APM)]\n"
+"Ŝargo=%d%%\n"
+"Uzo=%s\n"
+"Versio de la APM-drivero=%s\n"
+"Versio de la APM-BIOS=%s\n"
 
 msgid ""
 "[No batteries]\n"
@@ -2339,50 +2376,50 @@ msgid "Extra metadata can be exposed about this device"
 msgstr "Pliaj metadatenoj povas esti malkaŝitaj pri ĉi tiu aparato"
 
 msgid "DeviceId"
-msgstr ""
+msgstr "DeviceId"
 
 msgid "Guid"
-msgstr ""
+msgstr "Gvid"
 
 msgid "Plugin"
-msgstr ""
+msgstr "Plugino"
 
 msgid "Flags"
-msgstr ""
+msgstr "Flagoj"
 
 msgid "VendorId"
-msgstr ""
+msgstr "VendorId ⟦1⟧"
 
 msgid "VersionBootloader"
-msgstr ""
+msgstr "Versio-Bootloader"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Icon"
 msgstr "Ikono"
 
 msgid "InstallDuration"
-msgstr ""
+msgstr "Instalado-Duracio"
 
 msgid "Created"
-msgstr ""
+msgstr "Kreita"
 
 msgid "Checksum"
-msgstr ""
+msgstr "Ĉeksumo"
 
 msgid "Protocol"
-msgstr ""
+msgstr "Protocolo"
 
 msgid "Firmware List"
-msgstr ""
+msgstr "Listo de firmvaroj"
 
 msgid "Requires the <i><b>fwupd</b></i> daemon."
 msgstr "Postulas la <i><b>fwupd</b></i> daemon."
 
 msgid "SVendor"
-msgstr ""
+msgstr "SVendisto"
 
 msgid "SDevice"
-msgstr ""
+msgstr "SDevice"
 
 msgid "PCI Express"
 msgstr "PCI Express"
@@ -2589,10 +2626,10 @@ msgid "PA-RISC Processor"
 msgstr "PA-RISC-Procesoro"
 
 msgid "HVersion"
-msgstr ""
+msgstr "HVersion"
 
 msgid "SVersion"
-msgstr ""
+msgstr "SVersion"
 
 msgid "Link Width"
 msgstr "Lig-Larĝo"
@@ -2653,7 +2690,7 @@ msgstr ""
 "Neniu taŭga CUPS-biblioteko trovita="
 
 msgid "[Printers (CUPS)]\n"
-msgstr ""
+msgstr "[Presiloj (CUPS)]\n"
 
 msgid ""
 "[Printers]\n"
@@ -2663,19 +2700,19 @@ msgstr ""
 "Neniu presilo trovita=\n"
 
 msgid "uarch"
-msgstr ""
+msgstr "uarch"
 
 msgctxt "rv-ext"
 msgid "RISC-V 32-bit"
-msgstr ""
+msgstr "RISC-V 32-bita"
 
 msgctxt "rv-ext"
 msgid "RISC-V 64-bit"
-msgstr ""
+msgstr "RISC-V 64-bit"
 
 msgctxt "rv-ext"
 msgid "RISC-V 128-bit"
-msgstr ""
+msgstr "RISC-V 128-bita"
 
 msgctxt "rv-ext"
 msgid "Base embedded integer instructions (15 registers)"
@@ -2861,7 +2898,7 @@ msgid "XMP"
 msgstr "XMP"
 
 msgid "Serial Presence Detect (SPD)"
-msgstr ""
+msgstr "Serial Presence Detect (SPD)"
 
 msgid "SPD Revision"
 msgstr "Revizio de SPD"
@@ -3149,11 +3186,11 @@ msgstr "Normala"
 
 #, c-format
 msgid "Warning >80%% used"
-msgstr ""
+msgstr "Avertimento >80%% uzata"
 
 #, c-format
 msgid "Failing >90%% used"
-msgstr ""
+msgstr "Faliro >90%% uzata"
 
 #, c-format
 msgid ""
@@ -3233,6 +3270,8 @@ msgid ""
 "\n"
 "[SCSI Disks]\n"
 msgstr ""
+"\n"
+"[SCSI-Diskoj]\n"
 
 #, c-format
 msgid ""
@@ -3252,15 +3291,24 @@ msgid ""
 "ID=%d\n"
 "LUN=%d\n"
 msgstr ""
+"Tipo=%s\n"
+"Revizio=%s\n"
+"[SCSI-Kontrolilo]\n"
+"Kontrolilo=scsi%d\n"
+"Kanalo=%d\n"
+"ID=%d\n"
+"LUN=%d\n"
 
 msgid ""
 "\n"
 "[IDE Disks]\n"
 msgstr ""
+"\n"
+"[IDE-Diskoj]\n"
 
 #, c-format
 msgid "Driver=%s\n"
-msgstr ""
+msgstr "Ŝoforo=%s\n"
 
 #, c-format
 msgid ""
@@ -3469,7 +3517,7 @@ msgstr "CPU mem-snoop"
 
 msgctxt "x86-flag"
 msgid "Hyper-Threading"
-msgstr ""
+msgstr "Hipertredado"
 
 msgctxt "x86-flag"
 msgid "Automatic clock control (Thermal Monitor)"
@@ -3498,7 +3546,7 @@ msgstr "Kapabla je multprocesado."
 
 msgctxt "x86-flag"
 msgid "Execute Disable"
-msgstr ""
+msgstr "Ekzekuti Malpermesi"
 
 msgctxt "x86-flag"
 msgid "AMD MMX extensions"
@@ -3556,7 +3604,7 @@ msgstr "Cyrix ARR-oj (= MTRR-oj)"
 
 msgctxt "x86-flag"
 msgid "Centaur MCRs (= MTRRs)"
-msgstr ""
+msgstr "Centaur MCR-oj (= MTRR-oj)"
 
 msgctxt "x86-flag"
 msgid "TSC ticks at a constant rate"
@@ -3572,7 +3620,7 @@ msgstr "Ĉiam-Runanta Tempigilo"
 
 msgctxt "x86-flag"
 msgid "Intel Architectural PerfMon"
-msgstr ""
+msgstr "Intel Architectural PerfMon"
 
 msgctxt "x86-flag"
 msgid "Precise-Event Based Sampling"
@@ -3580,7 +3628,7 @@ msgstr "Preciza-Event-bazita Samplo"
 
 msgctxt "x86-flag"
 msgid "Branch Trace Store"
-msgstr ""
+msgstr "Branch Trace Store ⟦1⟧"
 
 msgctxt "x86-flag"
 msgid "rep microcode works well"
@@ -3660,39 +3708,39 @@ msgstr "Subteno por Monitor/Mwait (komplementoj de Intel SSE3)"
 
 msgctxt "x86-flag"
 msgid "CPL Qual. Debug Store"
-msgstr ""
+msgstr "CPL Kval. Debug Stoko"
 
 msgctxt "x86-flag"
 msgid "Hardware virtualization, Intel VMX"
-msgstr ""
+msgstr "Hardvaro-virtualizado, Intel VMX"
 
 msgctxt "x86-flag"
 msgid "Safer mode TXT (TPM support)"
-msgstr ""
+msgstr "Sekura reĝimo TXT (TPM-subteno)"
 
 msgctxt "x86-flag"
 msgid "Enhanced SpeedStep"
-msgstr ""
+msgstr "Plibonigita SpeedStep"
 
 msgctxt "x86-flag"
 msgid "Thermal Monitor 2"
-msgstr ""
+msgstr "Termika monitoro 2"
 
 msgctxt "x86-flag"
 msgid "Supplemental SSE-3"
-msgstr ""
+msgstr "Suplementa SSE-3"
 
 msgctxt "x86-flag"
 msgid "Context ID"
-msgstr ""
+msgstr "ID de Konteksto"
 
 msgctxt "x86-flag"
 msgid "silicon debug"
-msgstr ""
+msgstr "silicio debug"
 
 msgctxt "x86-flag"
 msgid "Fused multiply-add"
-msgstr ""
+msgstr "Fuzita multipliko-aldonado"
 
 msgctxt "x86-flag"
 msgid "CMPXCHG16B"
@@ -3700,15 +3748,15 @@ msgstr "CMPXCHG16B"
 
 msgctxt "x86-flag"
 msgid "Send Task Priority Messages"
-msgstr ""
+msgstr "Sendi Taska Prioritata Mesagojn"
 
 msgctxt "x86-flag"
 msgid "Performance Capabilities"
-msgstr ""
+msgstr "Performancaj Kapabloj"
 
 msgctxt "x86-flag"
 msgid "Process Context Identifiers"
-msgstr ""
+msgstr "Procesa Konteksta Identigiloj"
 
 msgctxt "x86-flag"
 msgid "Direct Cache Access"
@@ -3891,7 +3939,7 @@ msgstr "etendaĵo de traduka kaŝo"
 
 msgctxt "x86-flag"
 msgid "NodeId MSR"
-msgstr ""
+msgstr "MSR de NodeId"
 
 msgctxt "x86-flag"
 msgid "Trailing Bit Manipulation"
@@ -3931,7 +3979,7 @@ msgstr "Intel CPUID-Faŭltado"
 
 msgctxt "x86-flag"
 msgid "AMD Core Performance Boost"
-msgstr ""
+msgstr "AMD Core Performance Boost"
 
 msgctxt "x86-flag"
 msgid "IA32_ENERGY_PERF_BIAS support"
@@ -3939,15 +3987,15 @@ msgstr "IA32_ENERGY_PERF_BIAS subteno"
 
 msgctxt "x86-flag"
 msgid "AMD HW-PState"
-msgstr ""
+msgstr "AMD HW-PState"
 
 msgctxt "x86-flag"
 msgid "AMD ProcFeedbackInterface"
-msgstr ""
+msgstr "AMD ProcFeedbackInterface"
 
 msgctxt "x86-flag"
 msgid "Intel Processor Tracing"
-msgstr ""
+msgstr "Intel-procesora-spurado"
 
 msgctxt "x86-flag"
 msgid "Kernel PAge Table Isolation Enabled"
@@ -3980,7 +4028,7 @@ msgstr "Plibonigita IBRS"
 
 msgctxt "x86-flag"
 msgid "Intel TPR Shadow"
-msgstr ""
+msgstr "Intel TPR Ombro"
 
 msgctxt "x86-flag"
 msgid "Intel Virtual NMI"
@@ -3988,7 +4036,7 @@ msgstr "Intel Virtuala NMI"
 
 msgctxt "x86-flag"
 msgid "Intel FlexPriority"
-msgstr ""
+msgstr "Intel FlexPriority"
 
 msgctxt "x86-flag"
 msgid "Intel Extended Page Table"
@@ -4020,7 +4068,7 @@ msgstr "TSC-alĝustiga MSR"
 
 msgctxt "x86-flag"
 msgid "Software Guard Extensions"
-msgstr ""
+msgstr "Programaro-Gvarda-Ekstensioj"
 
 msgctxt "x86-flag"
 msgid "1st group bit manipulation extensions"
@@ -4028,7 +4076,7 @@ msgstr "1-a grupo bit-manipulaciaj ekstensioj"
 
 msgctxt "x86-flag"
 msgid "Hardware Lock Elision"
-msgstr ""
+msgstr "Forigo de Ŝlosilo de Hardvaro"
 
 msgctxt "x86-flag"
 msgid "AVX2 instructions"
@@ -4036,7 +4084,7 @@ msgstr "AVX2 instrukcioj"
 
 msgctxt "x86-flag"
 msgid "Supervisor Mode Execution Protection"
-msgstr ""
+msgstr "Protekto kontraŭ Ekzekuto en Reĝimo Supervizoro"
 
 msgctxt "x86-flag"
 msgid "2nd group bit manipulation extensions"
@@ -4128,11 +4176,11 @@ msgstr "VERW purigas la bufrojn de la CPU"
 
 msgctxt "x86-flag"
 msgid "Flush L1D cache"
-msgstr ""
+msgstr "Flushi la L1D-kachon"
 
 msgctxt "x86-flag"
 msgid "IA32_ARCH_CAPABILITIES MSR (Intel)"
-msgstr ""
+msgstr "IA32_ARCH_CAPABILITIES MSR (Intel)"
 
 msgctxt "x86-flag"
 msgid "Optimized XSAVE"
@@ -4152,7 +4200,7 @@ msgstr "XSAVES/XRSTORS"
 
 msgctxt "x86-flag"
 msgid "LLC QoS"
-msgstr ""
+msgstr "LLC QoS"
 
 msgctxt "x86-flag"
 msgid "LLC occupancy monitoring"
@@ -4192,7 +4240,7 @@ msgstr "cifereca termika sensilo"
 
 msgctxt "x86-flag"
 msgid "Intel Dynamic Acceleration"
-msgstr ""
+msgstr "Intel Dinamika Akcelerado"
 
 msgctxt "x86-flag"
 msgid "Always Running APIC Timer"
@@ -4200,15 +4248,15 @@ msgstr "Ĉiam kuranta APIC-tempigilo"
 
 msgctxt "x86-flag"
 msgid "Intel Power Limit Notification"
-msgstr ""
+msgstr "Intel Avizo pri Potenca Limo"
 
 msgctxt "x86-flag"
 msgid "Intel Package Thermal Status"
-msgstr ""
+msgstr "Intel Status Termika de Paketo"
 
 msgctxt "x86-flag"
 msgid "Intel Hardware P-states"
-msgstr ""
+msgstr "Intel P-statoj de Hardvaro"
 
 msgctxt "x86-flag"
 msgid "HWP notification"
@@ -4455,7 +4503,7 @@ msgstr "CPU estas trafata de Gather Data Sampling"
 
 msgctxt "x86-flag"
 msgid "AMD BTB untrain RETs"
-msgstr ""
+msgstr "AMD BTB: neinstruu ĉiuj RET-oj"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by Branch History Injection"
@@ -4523,7 +4571,7 @@ msgstr "plifortigo de rendimento de kerno"
 
 msgctxt "x86-flag"
 msgid "Readonly aperf/mperf"
-msgstr ""
+msgstr "Nur-legebla aperf/mperf"
 
 msgctxt "x86-flag"
 msgid "processor feedback interface"
@@ -4609,7 +4657,7 @@ msgstr "Aŭtomata"
 
 msgctxt "wi-op-mode"
 msgid "Ad-Hoc"
-msgstr ""
+msgstr "Ad-hoc"
 
 msgctxt "wi-op-mode"
 msgid "Managed"
@@ -4633,11 +4681,11 @@ msgstr "(Nekonata)"
 
 msgctxt "net-if-type"
 msgid "Ethernet"
-msgstr ""
+msgstr "Ethernet"
 
 msgctxt "net-if-type"
 msgid "Loopback"
-msgstr ""
+msgstr "Loopback"
 
 msgctxt "net-if-type"
 msgid "Point-to-Point"
@@ -4653,7 +4701,7 @@ msgstr "Virtuala Punkt-al-Punkt (TUN)"
 
 msgctxt "net-if-type"
 msgid "Ethernet (TAP)"
-msgstr ""
+msgstr "Ethernet (TAP)"
 
 msgctxt "net-if-type"
 msgid "Parallel Line Internet Protocol"
@@ -4946,10 +4994,10 @@ msgid "Progress"
 msgstr "Progreso"
 
 msgid "Extra1"
-msgstr ""
+msgstr "Extra1"
 
 msgid "Extra2"
-msgstr ""
+msgstr "Extra2"
 
 msgid "Unavailable"
 msgstr "Ne disponebla"

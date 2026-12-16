@@ -325,6 +325,16 @@ msgid ""
 "  Locale         :  %s\n"
 "  Compiled for   :  %s\n"
 msgstr ""
+"ตัวเลือกขณะคอมไพล์:\n"
+" เวอร์ชันสำหรับเผยแพร่:  %s (%s)\n"
+" เวอร์ชัน LibSoup:  %s\n"
+" เวอร์ชัน OpenGL :  %s\n"
+" เวอร์ชัน Vulkan :  %s\n"
+" เวอร์ชัน GTK    :  %s\n"
+" ข้อมูล           :  %s\n"
+" ไลบรารี        :  %s\n"
+" โลเคล         :  %s\n"
+" คอมไพล์สำหรับ   :  %s\n"
 
 #, c-format
 msgid "Unknown benchmark ``%s''\n"
@@ -340,22 +350,22 @@ msgstr "(ไม่มี)"
 #, c-format
 msgid "%d day"
 msgid_plural "%d days"
-msgstr[0] ""
+msgstr[0] "%d วัน"
 
 #, c-format
 msgid "%d hour"
 msgid_plural "%d hours"
-msgstr[0] ""
+msgstr[0] "%d ชั่วโมง"
 
 #, c-format
 msgid "%d minute"
 msgid_plural "%d minutes"
-msgstr[0] ""
+msgstr[0] "%d นาที"
 
 #, c-format
 msgid "%d second"
 msgid_plural "%d seconds"
-msgstr[0] ""
+msgstr[0] "%d วินาที"
 
 #, c-format
 msgid "%.1f B"
@@ -494,22 +504,22 @@ msgstr "MHz"
 #, c-format
 msgid "%d physical processor"
 msgid_plural "%d physical processors"
-msgstr[0] ""
+msgstr[0] "%d โปรเซสเซอร์ฟิสิคัล"
 
 #, c-format
 msgid "%d core"
 msgid_plural "%d cores"
-msgstr[0] ""
+msgstr[0] "%d คอร์"
 
 #, c-format
 msgid "%d thread"
 msgid_plural "%d threads"
-msgstr[0] ""
+msgstr[0] "เธรด %d"
 
 #, c-format
 msgid "%d NUMA node"
 msgid_plural "%d NUMA nodes"
-msgstr[0] ""
+msgstr[0] "%d โหนด NUMA"
 
 #, c-format
 msgid "%s; %s across %s; %s"
@@ -607,7 +617,7 @@ msgid "Handles"
 msgstr "แฮนเดิล"
 
 msgid "mid"
-msgstr ""
+msgstr "กลาง"
 
 msgid "cfg_val"
 msgstr "cfg_val"
@@ -622,16 +632,16 @@ msgid "CPU Blowfish (Multi-core)"
 msgstr "CPU Blowfish (หลายคอร์)"
 
 msgid "CPU Zlib"
-msgstr ""
+msgstr "ซีพียู ซิปลิบ"
 
 msgid "CPU CryptoHash"
-msgstr ""
+msgstr "ซีพียู CryptoHash"
 
 msgid "CPU Fibonacci"
-msgstr ""
+msgstr "ซีพียู ฟิโบนัชชี"
 
 msgid "CPU N-Queens"
-msgstr ""
+msgstr "CPU N-Queens"
 
 msgid "FPU FFT"
 msgstr "FPU FFT"
@@ -658,28 +668,28 @@ msgid "SysBench Memory (Two threads)"
 msgstr "SysBench Memory (สองเธรด)"
 
 msgid "SysBench Memory (Quad threads)"
-msgstr ""
+msgstr "SysBench Memory (เธรดควอด)"
 
 msgid "SysBench Memory (Multi-thread)"
-msgstr ""
+msgstr "SysBench Memory (หลายเธรด)"
 
 msgid "GPU Drawing"
-msgstr ""
+msgstr "การวาดด้วย GPU"
 
 msgid "GPU OpenGL Drawing"
-msgstr ""
+msgstr "การวาดภาพด้วย GPU ผ่าน OpenGL"
 
 msgid "GPU OpenGL Drawing2"
-msgstr ""
+msgstr "GPU OpenGL การวาดภาพ2"
 
 msgid "GPU Vulkan Drawing"
-msgstr ""
+msgstr "การวาดภาพด้วย Vulkan บน GPU"
 
 msgid "Storage R/W Speed"
 msgstr "ความเร็วอ่าน/เขียนสตอเรจ"
 
 msgid "Cache/Memory"
-msgstr ""
+msgstr "แคช/หน่วยความจำ"
 
 msgid "Results in events/second. Higher is better."
 msgstr "ผลลัพธ์เป็นเหตุการณ์/วินาที ยิ่งสูงยิ่งดี"
@@ -879,7 +889,7 @@ msgid "ltrace"
 msgstr "ltrace"
 
 msgid "Powershell"
-msgstr ""
+msgstr "Powershell"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Not found"
@@ -1055,7 +1065,7 @@ msgid "HardInfo2 running as"
 msgstr "HardInfo2 ทำงานในฐานะ"
 
 msgid "Superuser"
-msgstr ""
+msgstr "ผู้ใช้ระดับสูง"
 
 msgid "User"
 msgstr "ผู้ใช้"
@@ -1558,7 +1568,7 @@ msgid "Update kernel module icon table"
 msgstr "อัปเดตตารางไอคอนโมดูลเคอร์เนล"
 
 msgid "[Parameters]\n"
-msgstr ""
+msgstr "[พารามิเตอร์]\n"
 
 msgid "(Not available)"
 msgstr "(ไม่พร้อมใช้งาน)"
@@ -1574,7 +1584,7 @@ msgid "Used Memory"
 msgstr "หน่วยความจำที่ใช้"
 
 msgid "Version Magic"
-msgstr ""
+msgstr "เวอร์ชันแมจิก"
 
 msgid "In Linus' Tree"
 msgstr "อยู่ในต้นไม้ Linus"
@@ -1609,7 +1619,7 @@ msgid "diet libc"
 msgstr "diet libc"
 
 msgid "GNOME Shell "
-msgstr ""
+msgstr "GNOME Shell "
 
 msgid "Version: "
 msgstr "เวอร์ชัน: "
@@ -1709,7 +1719,7 @@ msgid "Memory Devices"
 msgstr "อุปกรณ์หน่วยความจำ"
 
 msgid "Device Tree"
-msgstr ""
+msgstr "ต้นไม้อุปกรณ์"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Resources"
@@ -1765,10 +1775,10 @@ msgid "Gathers information about hardware devices"
 msgstr "เก็บรวบรวมข้อมูลเกี่ยวกับอุปกรณ์ฮาร์ดแวร์"
 
 msgid "A copy of <i><b>pci.ids</b></i> is not available on the system."
-msgstr ""
+msgstr "ไม่มีสำเนาของ <i><b>pci.ids</b></i> ในระบบ"
 
 msgid "A full <i><b>pci.ids</b></i> is not available on the system."
-msgstr ""
+msgstr "ไม่มี <i><b>pci.ids</b></i> ฉบับเต็มในระบบ"
 
 msgid ""
 "Ensure hardinfo2 service is enabled+started: sudo systemctl enable hardinfo2 "
@@ -1845,11 +1855,11 @@ msgstr "Jazelle (ตัวเร่งความเร็วไบต์โค
 
 msgctxt "arm-flag"
 msgid "SIMD instructions similar to Intel MMX"
-msgstr ""
+msgstr "คำสั่ง SIMD ที่คล้ายกับ Intel MMX"
 
 msgctxt "arm-flag"
 msgid "MaverickCrunch coprocessor (if kernel support enabled)"
-msgstr ""
+msgstr "โปรเซสเซอร์เสริม MaverickCrunch (หากเปิดใช้งานการรองรับของเคอร์เนล)"
 
 msgctxt "arm-flag"
 msgid "ThumbEE"
@@ -1857,43 +1867,43 @@ msgstr "ThumbEE"
 
 msgctxt "arm-flag"
 msgid "Advanced SIMD/NEON on AArch32"
-msgstr ""
+msgstr "SIMD/NEON ขั้นสูงบน AArch32"
 
 msgctxt "arm-flag"
 msgid "Kernel event stream using generic architected timer"
-msgstr ""
+msgstr "สตรีมเหตุการณ์ของเคอร์เนลที่ใช้ตัวจับเวลาตามสถาปัตยกรรมแบบทั่วไป"
 
 msgctxt "arm-flag"
 msgid "VFP version 3"
-msgstr ""
+msgstr "VFP เวอร์ชัน 3"
 
 msgctxt "arm-flag"
 msgid "VFP version 3 with 16 D-registers"
-msgstr ""
+msgstr "VFP เวอร์ชัน 3 พร้อมรีจิสเตอร์ D จำนวน 16 ตัว"
 
 msgctxt "arm-flag"
 msgid "VFP version 4 with fast context switching"
-msgstr ""
+msgstr "VFP เวอร์ชัน 4 พร้อมการสลับบริบทแบบรวดเร็ว"
 
 msgctxt "arm-flag"
 msgid "VFP with 32 D-registers"
-msgstr ""
+msgstr "VFP พร้อมรีจิสเตอร์ D จำนวน 32 ตัว"
 
 msgctxt "arm-flag"
 msgid "TLS register"
-msgstr ""
+msgstr "รีจิสเตอร์ TLS"
 
 msgctxt "arm-flag"
 msgid "SDIV and UDIV hardware division in ARM mode"
-msgstr ""
+msgstr "การหารด้วยฮาร์ดแวร์ SDIV และ UDIV ในโหมด ARM"
 
 msgctxt "arm-flag"
 msgid "SDIV and UDIV hardware division in Thumb mode"
-msgstr ""
+msgstr "การหารด้วยฮาร์ดแวร์ SDIV และ UDIV ในโหมด Thumb"
 
 msgctxt "arm-flag"
 msgid "40-bit Large Physical Address Extension"
-msgstr ""
+msgstr "การขยายที่อยู่ฟิสิคัลขนาดใหญ่ 40 บิต"
 
 msgctxt "arm-flag"
 msgid "64x64->128-bit F2m multiplication (arch>=8)"
@@ -1988,7 +1998,7 @@ msgstr "ข้อมูลแคชไม่พร้อมใช้งาน=\n
 
 #, c-format
 msgid "Level %d (%s)=%d-way set-associative, %d sets, %dKB size\n"
-msgstr ""
+msgstr "เลเวล %d (%s)=เซ็ตแอสโซซิเอทีฟแบบ %d-เวย์, %d เซ็ต, ขนาด %dKB\n"
 
 msgid "Caches"
 msgstr "แคช"
@@ -2058,6 +2068,14 @@ msgid ""
 "Model Number=%s\n"
 "Serial Number=%s\n"
 msgstr ""
+"\n"
+"[แบตเตอรี่: %s]\n"
+"สถานะ=%s (โหลด: %s)\n"
+"ความจุ=%s / %s (%.2f%%)\n"
+"เทคโนโลยีแบตเตอรี่=%s (%s)\n"
+"ผู้ผลิต=%s\n"
+"หมายเลขรุ่น=%s\n"
+"หมายเลขซีเรียล=%s\n"
 
 #, c-format
 msgid ""
@@ -2068,6 +2086,12 @@ msgid ""
 "Voltage now=%.3f V\n"
 "Voltage max design=%.3f V\n"
 msgstr ""
+"\n"
+"[แหล่งจ่ายไฟ AC: %s]\n"
+"ออนไลน์=%s\n"
+"ประเภทไฟ AC=%s\n"
+"แรงดันไฟฟ้าปัจจุบัน=%.3f โวลต์\n"
+"แรงดันไฟฟ้าสูงสุดตามการออกแบบ=%.3f โวลต์\n"
 
 #, c-format
 msgid ""
@@ -2100,6 +2124,22 @@ msgid ""
 "Model Number=%s\n"
 "Serial Number=%s\n"
 msgstr ""
+"\n"
+"[แบตเตอรี่: %s]\n"
+"สถานะ=%s\n"
+"ความจุ=%s %% / %s\n"
+"การใช้งานแบตเตอรี่=%.0f วัตต์\n"
+"เวลาที่เหลือ=%02dชม. %02dนาที\n"
+"สภาพแบตเตอรี่=%.0f %%\n"
+"พลังงานเต็มตามการออกแบบ=%.3f วัตต์-ชั่วโมง\n"
+"พลังงานเต็มปัจจุบัน=%.3f วัตต์-ชั่วโมง\n"
+"ความจุเต็มตามการออกแบบ=%.3f แอมป์-ชั่วโมง\n"
+"ความจุเต็มปัจจุบัน=%.3f แอมป์-ชั่วโมง\n"
+"แรงดันไฟฟ้าตามการออกแบบ=%.3f โวลต์\n"
+"เทคโนโลยีแบตเตอรี่=%s\n"
+"ผู้ผลิต=%s\n"
+"หมายเลขรุ่น=%s\n"
+"หมายเลขซีเรียล=%s\n"
 
 #, c-format
 msgid ""
@@ -2111,6 +2151,13 @@ msgid ""
 "APM driver version=%s\n"
 "APM BIOS version=%s\n"
 msgstr ""
+"\n"
+"[แบตเตอรี่ (APM)]\n"
+"การชาร์จ=%d%%\n"
+"ปริมาณการชาร์จที่เหลือ=%s จาก %s\n"
+"การใช้งาน=%s\n"
+"เวอร์ชันไดรเวอร์ APM=%s\n"
+"APM BIOS เวอร์ชัน=%s\n"
 
 #, c-format
 msgid ""
@@ -2121,6 +2168,12 @@ msgid ""
 "APM driver version=%s\n"
 "APM BIOS version=%s\n"
 msgstr ""
+"\n"
+"[แบตเตอรี่ (APM)]\n"
+"การชาร์จ=%d%%\n"
+"การใช้งาน=%s\n"
+"เวอร์ชันไดรเวอร์ APM=%s\n"
+"APM BIOS เวอร์ชัน=%s\n"
 
 msgid ""
 "[No batteries]\n"
@@ -2130,25 +2183,25 @@ msgstr ""
 "ไม่พบแบตเตอรี่ในระบบนี้=\n"
 
 msgid "Compatible"
-msgstr ""
+msgstr "เข้ากันได้"
 
 msgid "Memory Map"
-msgstr ""
+msgstr "แผนที่หน่วยความจำ"
 
 msgid "IRQ Map"
-msgstr ""
+msgstr "แผนที่ IRQ"
 
 msgid "Alias Map"
-msgstr ""
+msgstr "แผนที่อีกชื่อ"
 
 msgid "Symbol Map"
-msgstr ""
+msgstr "แผนที่สัญลักษณ์"
 
 msgid "Product"
-msgstr ""
+msgstr "ผลิตภัณฑ์"
 
 msgid "Family"
-msgstr ""
+msgstr "ตระกูล"
 
 msgid "SKU"
 msgstr "SKU"
@@ -2157,99 +2210,101 @@ msgid "BIOS"
 msgstr "BIOS"
 
 msgid "Asset Tag"
-msgstr ""
+msgstr "แท็กสินทรัพย์"
 
 msgid "DMI Unavailable"
-msgstr ""
+msgstr "DMI ไม่พร้อมใช้งาน"
 
 msgid "DMI is not available. Perhaps this platform does not provide DMI."
-msgstr ""
+msgstr "DMI ไม่พร้อมใช้งาน อาจเป็นไปได้ว่าแพลตฟอร์มนี้ไม่มี DMI"
 
 msgid "Memory Device List"
-msgstr ""
+msgstr "รายการอุปกรณ์หน่วยความจำ"
 
 msgid "Memory Array"
-msgstr ""
+msgstr "อาร์เรย์หน่วยความจำ"
 
 msgid "DMI Handle"
-msgstr ""
+msgstr "ดีเอ็มไอแฮนเดิล"
 
 msgid "Locator"
-msgstr ""
+msgstr "โลเคเตอร์"
 
 msgid "Use"
-msgstr ""
+msgstr "การใช้งาน"
 
 msgid "Error Correction Type"
-msgstr ""
+msgstr "ประเภทการแก้ไขข้อผิดพลาด"
 
 msgid "Size (Present / Max)"
-msgstr ""
+msgstr "ขนาด (ปัจจุบัน / สูงสุด)"
 
 msgid "Devices (Populated / Sockets)"
-msgstr ""
+msgstr "อุปกรณ์ (ที่ใช้งานอยู่ / สล็อต)"
 
 msgid "Types Present"
-msgstr ""
+msgstr "ประเภทที่มีอยู่"
 
 msgid "ROM Size"
-msgstr ""
+msgstr "ขนาดโรม"
 
 msgid "Memory Socket"
-msgstr ""
+msgstr "สล็อตหน่วยความจำ"
 
 msgid "DMI Handles (Array, Socket)"
-msgstr ""
+msgstr "ดีเอ็มไอแฮนเดิล (อาร์เรย์, สล็อต)"
 
 msgid "Bank Locator"
-msgstr ""
+msgstr "โลเคเตอร์แบงก์"
 
 msgid "Form Factor"
-msgstr ""
+msgstr "ฟอร์มแฟกเตอร์"
 
 msgid "Part Number"
-msgstr ""
+msgstr "หมายเลขชิ้นส่วน"
 
 msgid "Rated Speed"
-msgstr ""
+msgstr "ความเร็วที่กำหนด"
 
 msgid "Configured Speed"
-msgstr ""
+msgstr "ความเร็วที่กำหนดค่าไว้"
 
 msgid "Data Width/Total Width"
-msgstr ""
+msgstr "ความกว้างข้อมูล/ความกว้างรวม"
 
 msgid "Rank"
-msgstr ""
+msgstr "แรงดันไฟฟ้า"
 
 msgid "Minimum Voltage"
-msgstr ""
+msgstr "แรงดันไฟฟ้าขั้นต่ำ"
 
 msgid "Maximum Voltage"
-msgstr ""
+msgstr "แรงดันไฟฟ้าสูงสุด"
 
 msgid "Configured Voltage"
-msgstr ""
+msgstr "แรงดันไฟฟ้าที่กำหนดค่าไว้"
 
 msgid "(Empty)"
-msgstr ""
+msgstr "(ว่าง)"
 
 msgid "Serial Presence Detect (SPD) Summary"
-msgstr ""
+msgstr "สรุป Serial Presence Detect (SPD)"
 
 msgid "(Not available - See hint box below)"
-msgstr ""
+msgstr "(ไม่พร้อมใช้งาน - ดูกล่องคำใบ้ด้านล่าง)"
 
 msgid "No DMI available"
-msgstr ""
+msgstr "ไม่มี DMI พร้อมใช้งาน"
 
 msgid "<b><i>dmidecode</i></b> package installed"
-msgstr ""
+msgstr "แพ็กเกจ <b><i>dmidecode</i></b> ติดตั้งเรียบร้อยแล้ว"
 
 msgid ""
 "Add yourself to hardinfo2 group: sudo usermod -a -G hardinfo2 $USER\n"
 "Logout/Reboot for groups to be updated..."
 msgstr ""
+"เพิ่มตัวคุณเองเข้ากลุ่ม hardinfo2: sudo usermod -a -G hardinfo2 $USER\n"
+"ออกจากระบบ/รีบูต เพื่อให้กลุ่มอัปเดต..."
 
 msgid "Memory Information requires more Setup:"
 msgstr "ข้อมูลหน่วยความจำต้องการการตั้งค่าเพิ่มเติม:"
@@ -2258,143 +2313,147 @@ msgid ""
 "\"More often than not, information contained in the DMI tables is inaccurate,\n"
 "incomplete or simply wrong.\" -<i><b>dmidecode</b></i> manual page"
 msgstr ""
+"\"บ่อยครั้ง ข้อมูลที่อยู่ในตาราง DMI ไม่ถูกต้อง\n"
+"ไม่สมบูรณ์ หรือเพียงแค่ผิด\" - หน้าคู่มือ <i><b>dmidecode</b></i>"
 
 msgctxt "cache-type"
 msgid "Data"
-msgstr ""
+msgstr "ข้อมูล"
 
 msgctxt "cache-type"
 msgid "Instruction"
-msgstr ""
+msgstr "คำสั่ง"
 
 msgctxt "cache-type"
 msgid "Unified"
-msgstr ""
+msgstr "รวมเป็นหนึ่งเดียว"
 
 msgid "Device cannot be removed easily"
-msgstr ""
+msgstr "อุปกรณ์ไม่สามารถถอดออกได้ง่าย"
 
 msgid "Device is updatable in this or any other mode"
-msgstr ""
+msgstr "อุปกรณ์สามารถอัปเดตได้ในโหมดนี้หรือโหมดอื่นใดก็ได้"
 
 msgid "Update can only be done from offline mode"
-msgstr ""
+msgstr "การอัปเดตสามารถทำได้จากโหมดออฟไลน์เท่านั้น"
 
 msgid "Requires AC power"
-msgstr ""
+msgstr "ต้องใช้ไฟฟ้ากระแสสลับ"
 
 msgid "Is locked and can be unlocked"
-msgstr ""
+msgstr "ถูกล็อกและสามารถปลดล็อกได้"
 
 msgid "Is found in current metadata"
-msgstr ""
+msgstr "พบอยู่ในเมตาดาทาปัจจุบัน"
 
 msgid "Requires a bootloader mode to be manually enabled by the user"
-msgstr ""
+msgstr "ต้องเปิดใช้งานโหมดบูตโหลดเดอร์ด้วยตนเองโดยผู้ใช้"
 
 msgid "Has been registered with other plugins"
-msgstr ""
+msgstr "ได้รับการลงทะเบียนกับปลั๊กอินอื่นแล้ว"
 
 msgid "Requires a reboot to apply firmware or to reload hardware"
-msgstr ""
+msgstr "ต้องรีบูตเพื่อใช้เฟิร์มแวร์หรือเพื่อโหลดฮาร์ดแวร์ใหม่"
 
 msgid "Requires system shutdown to apply firmware"
-msgstr ""
+msgstr "จำเป็นต้องปิดระบบเพื่อใช้งานเฟิร์มแวร์"
 
 msgid "Has been reported to a metadata server"
-msgstr ""
+msgstr "ได้รับการรายงานไปยังเซิร์ฟเวอร์เมตาดาทา"
 
 msgid "User has been notified"
-msgstr ""
+msgstr "ผู้ใช้ได้รับการแจ้งเตือนแล้ว"
 
 msgid "Always use the runtime version rather than the bootloader"
-msgstr ""
+msgstr "ควรใช้เวอร์ชันรันไทม์เสมอ แทนที่จะใช้บูตโหลดเดอร์"
 
 msgid "Install composite firmware on the parent before the child"
-msgstr ""
+msgstr "ติดตั้งเฟิร์มแวร์คอมโพสิตบนพ่อก่อนลูก"
 
 msgid "Is currently in bootloader mode"
-msgstr ""
+msgstr "ปัจจุบันอยู่ในโหมดบูตโหลดเดอร์"
 
 msgid "The hardware is waiting to be replugged"
-msgstr ""
+msgstr "ฮาร์ดแวร์กำลังรอการเสียบกลับเข้าไป"
 
 msgid "Ignore validation safety checks when flashing this device"
-msgstr ""
+msgstr "ละเว้นการตรวจสอบความปลอดภัยในการยืนยันขณะฟลาชอุปกรณ์นี้"
 
 msgid "Requires the update to be retried with a new plugin"
-msgstr ""
+msgstr "จำเป็นต้องลองอัปเดตอีกครั้งโดยใช้ปลั๊กอินใหม่"
 
 msgid "Do not add instance IDs from the device baseclass"
-msgstr ""
+msgstr "อย่าเพิ่ม ID อินสแตนซ์จากคลาสฐานของอุปกรณ์"
 
 msgid "Device update needs to be separately activated"
-msgstr ""
+msgstr "การอัปเดตอุปกรณ์จำเป็นต้องเปิดใช้งานแยกต่างหาก"
 
 msgid ""
 "Ensure the version is a valid semantic version, e.g. numbers separated with "
 "dots"
 msgstr ""
+"ตรวจสอบให้แน่ใจว่าเวอร์ชันเป็นเวอร์ชันเซมันติกที่ถูกต้อง เช่น "
+"ตัวเลขคั่นด้วยจุด"
 
 msgid "Extra metadata can be exposed about this device"
-msgstr ""
+msgstr "สามารถเปิดเผยเมตาดาทาเพิ่มเติมเกี่ยวกับอุปกรณ์นี้ได้"
 
 msgid "DeviceId"
-msgstr ""
+msgstr "DeviceId"
 
 msgid "Guid"
-msgstr ""
+msgstr "กุยด์"
 
 msgid "Plugin"
-msgstr ""
+msgstr "ปลั๊กอิน"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Flags"
 msgstr "แฟล็ก"
 
 msgid "VendorId"
-msgstr ""
+msgstr "VendorId"
 
 msgid "VersionBootloader"
-msgstr ""
+msgstr "เวอร์ชันบูตโหลดเดอร์"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Icon"
 msgstr "ไอคอน"
 
 msgid "InstallDuration"
-msgstr ""
+msgstr "ระยะเวลาการติดตั้ง"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Created"
 msgstr "วันที่สร้าง"
 
 msgid "Checksum"
-msgstr ""
+msgstr "เช็กซัม"
 
 msgid "Protocol"
-msgstr ""
+msgstr "โปรโตคอล"
 
 msgid "Firmware List"
-msgstr ""
+msgstr "รายการเฟิร์มแวร์"
 
 msgid "Requires the <i><b>fwupd</b></i> daemon."
-msgstr ""
+msgstr "ต้องใช้เดมอน <i><b>fwupd</b></i>"
 
 msgid "SVendor"
-msgstr ""
+msgstr "เอสวิดอร์"
 
 msgid "SDevice"
-msgstr ""
+msgstr "SDevice"
 
 msgid "PCI Express"
 msgstr "PCI Express"
 
 msgid "Maximum Link Width"
-msgstr ""
+msgstr "ความกว้างลิงก์สูงสุด"
 
 msgid "Maximum Link Speed"
-msgstr ""
+msgstr "ความเร็วลิงก์สูงสุด"
 
 msgid "GT/s"
 msgstr "GT/s"
@@ -2403,7 +2462,7 @@ msgid "NVIDIA"
 msgstr "NVIDIA"
 
 msgid "BIOS Version"
-msgstr ""
+msgstr "BIOS เวอร์ชัน"
 
 msgid "UUID"
 msgstr "UUID"
@@ -2412,68 +2471,68 @@ msgid "VRAM"
 msgstr "VRAM"
 
 msgid "Device Information"
-msgstr ""
+msgstr "ข้อมูลอุปกรณ์"
 
 msgid "Location"
 msgstr "ตำแหน่ง"
 
 msgid "DRM Device"
-msgstr ""
+msgstr "อุปกรณ์ DRM"
 
 msgid "Class"
-msgstr ""
+msgstr "คลาส"
 
 msgid "In Use"
-msgstr ""
+msgstr "กำลังใช้งาน"
 
 msgid "Unknown integrated GPU"
-msgstr ""
+msgstr "GPU แบบบูรณาการที่ไม่ทราบ"
 
 msgid "clock-frequency property"
-msgstr ""
+msgstr "คุณสมบัติความถี่คล็อก"
 
 msgid "Operating Points (OPPv1)"
-msgstr ""
+msgstr "จุดการทำงาน (OPPv1)"
 
 msgid "Operating Points (OPPv2)"
-msgstr ""
+msgstr "จุดการทำงาน (OPPv2)"
 
 msgid "Device Tree Node"
-msgstr ""
+msgstr "โหนด Device Tree"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Status"
 msgstr "สถานะ"
 
 msgid "GPUs"
-msgstr ""
+msgstr "จีพียู"
 
 msgid "No GPU devices found"
-msgstr ""
+msgstr "ไม่พบอุปกรณ์ GPU"
 
 msgid "IA64 Processor"
-msgstr ""
+msgstr "โปรเซสเซอร์ IA64"
 
 msgid "Architecture Revision"
-msgstr ""
+msgstr "เวอร์ชันสถาปัตยกรรม"
 
 msgid "CPU regs"
-msgstr ""
+msgstr "รีจิสเตอร์ CPU"
 
 msgid "Features"
 msgstr "ฟีเจอร์"
 
 msgid "Bus"
-msgstr ""
+msgstr "บัส"
 
 msgid "Connected to"
-msgstr ""
+msgstr "เชื่อมต่อกับ"
 
 msgid "InfraRed port"
-msgstr ""
+msgstr "พอร์ตอินฟราเรด"
 
 msgid "System Type"
-msgstr ""
+msgstr "ประเภทระบบ"
 
 msgid "BogoMIPS"
 msgstr "BogoMIPS"
@@ -2485,167 +2544,167 @@ msgid "FPU"
 msgstr "FPU"
 
 msgid "Calibration"
-msgstr ""
+msgstr "การปรับเทียบ"
 
 msgid "(Unspecified)"
-msgstr ""
+msgstr "(ไม่ระบุ)"
 
 #, c-format
 msgid "Week %d of %d"
-msgstr ""
+msgstr "สัปดาห์ %d ของ %d"
 
 msgid "Ok"
-msgstr ""
+msgstr "โอเค"
 
 msgid "Fail"
-msgstr ""
+msgstr "ล้มเหลว"
 
 msgid "(Empty List)"
-msgstr ""
+msgstr "(รายการว่าง)"
 
 msgid "Signal Type"
-msgstr ""
+msgstr "ประเภทสัญญาณ"
 
 msgid "Digital"
-msgstr ""
+msgstr "ดิจิทัล"
 
 msgid "Analog"
-msgstr ""
+msgstr "แอนะล็อก"
 
 msgid "Interface"
-msgstr ""
+msgstr "อินเทอร์เฟซ"
 
 msgid "Bits per Color Channel"
-msgstr ""
+msgstr "บิตต่อช่องสี"
 
 msgid "Speaker Allocation"
-msgstr ""
+msgstr "การจัดสรรลำโพง"
 
 msgid "Output (Max)"
-msgstr ""
+msgstr "เอาต์พุต (สูงสุด)"
 
 msgid "EDID Device"
-msgstr ""
+msgstr "อุปกรณ์ EDID"
 
 msgid "Serial"
-msgstr ""
+msgstr "ลำดับ"
 
 msgid "Manufacture Date"
-msgstr ""
+msgstr "วันที่ผลิต"
 
 msgid "EDID Meta"
-msgstr ""
+msgstr "เมตา EDID"
 
 # Matched against installed GNOME translation catalogs.
 msgid "bytes"
 msgstr "ไบต์"
 
 msgid "Extension Blocks"
-msgstr ""
+msgstr "บล็อกขยาย"
 
 msgid "Extended to"
-msgstr ""
+msgstr "ขยายไปถึง"
 
 msgid "EDID Descriptors"
-msgstr ""
+msgstr "คำอธิบาย EDID"
 
 msgid "Detailed Timing Descriptors (DTD)"
-msgstr ""
+msgstr "คำอธิบายจังหวะโดยละเอียด (DTD)"
 
 msgid "Established Timings Bitmap (ETB)"
-msgstr ""
+msgstr "Bitmap จังหวะที่กำหนด (ETB)"
 
 msgid "Standard Timings (STD)"
-msgstr ""
+msgstr "จังหวะมาตรฐาน (STD)"
 
 msgid "E-EDID Extension Blocks"
-msgstr ""
+msgstr "บล็อกขยาย E-EDID"
 
 msgid "EIA/CEA-861 Data Blocks"
-msgstr ""
+msgstr "บล็อกข้อมูล EIA/CEA-861"
 
 msgid "EIA/CEA-861 Short Audio Descriptors"
-msgstr ""
+msgstr "คำอธิบายเสียงแบบย่อ EIA/CEA-861"
 
 msgid "EIA/CEA-861 Short Video Descriptors"
-msgstr ""
+msgstr "EIA/CEA-861 คำอธิบายวิดีโอสั้น"
 
 msgid "DisplayID Timings"
-msgstr ""
+msgstr "เวลาของ DisplayID"
 
 msgid "DisplayID Strings"
-msgstr ""
+msgstr "สตริง DisplayID"
 
 msgid "Hex Dump"
-msgstr ""
+msgstr "ดัมป์เฮ็กซ์"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Data"
 msgstr "ข้อมูล"
 
 msgid "Connection"
-msgstr ""
+msgstr "การเชื่อมต่อ"
 
 msgid "DRM"
 msgstr "DRM"
 
 msgid "PA-RISC Processor"
-msgstr ""
+msgstr "โปรเซสเซอร์ PA-RISC"
 
 msgid "HVersion"
-msgstr ""
+msgstr "เวอร์ชัน H"
 
 msgid "SVersion"
-msgstr ""
+msgstr "เวอร์ชัน S"
 
 msgid "Link Width"
-msgstr ""
+msgstr "ความกว้างของลิงก์"
 
 msgid "Link Speed"
-msgstr ""
+msgstr "ความเร็วของลิงก์"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Domain"
 msgstr "โดเมน"
 
 msgid "Function"
-msgstr ""
+msgstr "ฟังก์ชัน"
 
 msgid "No PCI devices found"
-msgstr ""
+msgstr "ไม่พบอุปกรณ์ PCI"
 
 msgid "POWER Processor"
-msgstr ""
+msgstr "โปรเซสเซอร์ POWER"
 
 msgid "⚬ Can do black and white printing=\n"
-msgstr ""
+msgstr "⚬ สามารถพิมพ์ขาวดำได้=\n"
 
 msgid "⚬ Can do color printing=\n"
-msgstr ""
+msgstr "⚬ สามารถพิมพ์สีได้=\n"
 
 msgid "⚬ Can do duplexing=\n"
-msgstr ""
+msgstr "⚬ สามารถทำดูเพล็กซิงได้=\n"
 
 msgid "⚬ Can do staple output=\n"
-msgstr ""
+msgstr "⚬ สามารถทำเอาต์พุต staple =\n"
 
 msgid "⚬ Can do copies=\n"
-msgstr ""
+msgstr "⚬ สามารถทำสำเนาได้=\n"
 
 msgid "⚬ Can collate copies=\n"
-msgstr ""
+msgstr "⚬ สามารถรวบรวมสำเนา=\n"
 
 msgid "⚬ Printer is rejecting jobs=\n"
-msgstr ""
+msgstr "⚬ เครื่องพิมพ์กำลังปฏิเสธงาน=\n"
 
 msgid "⚬ Printer was automatically discovered and added=\n"
-msgstr ""
+msgstr "⚬ เครื่องพิมพ์ถูกตรวจพบและเพิ่มโดยอัตโนมัติ=\n"
 
 msgid "Idle"
 msgstr "ว่าง"
 
 msgid "Printing a Job"
-msgstr ""
+msgstr "การพิมพ์งาน"
 
 msgid "Stopped"
 msgstr "หยุดแล้ว"
@@ -2654,232 +2713,236 @@ msgid ""
 "[Printers]\n"
 "No suitable CUPS library found="
 msgstr ""
+"[เครื่องพิมพ์]\n"
+"ไม่พบไลบรารี CUPS ที่เหมาะสม="
 
 msgid "[Printers (CUPS)]\n"
-msgstr ""
+msgstr "[เครื่องพิมพ์ (CUPS)]\n"
 
 msgid ""
 "[Printers]\n"
 "No printers found=\n"
 msgstr ""
+"[เครื่องพิมพ์]\n"
+"ไม่พบเครื่องพิมพ์=\n"
 
 msgid "uarch"
-msgstr ""
+msgstr "ยูอาร์ช"
 
 msgctxt "rv-ext"
 msgid "RISC-V 32-bit"
-msgstr ""
+msgstr "RISC-V 32 บิต"
 
 msgctxt "rv-ext"
 msgid "RISC-V 64-bit"
-msgstr ""
+msgstr "RISC-V 64 บิต"
 
 msgctxt "rv-ext"
 msgid "RISC-V 128-bit"
-msgstr ""
+msgstr "RISC-V 128 บิต"
 
 msgctxt "rv-ext"
 msgid "Base embedded integer instructions (15 registers)"
-msgstr ""
+msgstr "คำสั่งจำนวนเต็มแบบฝังตัวพื้นฐาน (รีจิสเตอร์ 15 ตัว)"
 
 msgctxt "rv-ext"
 msgid "Base integer instructions (31 registers)"
-msgstr ""
+msgstr "คำสั่งจำนวนเต็มพื้นฐาน (รีจิสเตอร์ 31 ตัว)"
 
 msgctxt "rv-ext"
 msgid "Hardware integer multiply and divide"
-msgstr ""
+msgstr "การคูณและการหารจำนวนเต็มด้วยฮาร์ดแวร์"
 
 msgctxt "rv-ext"
 msgid "Atomic memory operations"
-msgstr ""
+msgstr "การดำเนินการหน่วยความจำแบบอะตอมิก"
 
 msgctxt "rv-ext"
 msgid "Compressed 16-bit instructions"
-msgstr ""
+msgstr "คำสั่ง 16 บิตแบบบีบอัด"
 
 msgctxt "rv-ext"
 msgid "Floating-point instructions, single-precision"
-msgstr ""
+msgstr "คำสั่งจุดลอยตัว ความแม่นยำเดี่ยว"
 
 msgctxt "rv-ext"
 msgid "Floating-point instructions, double-precision"
-msgstr ""
+msgstr "คำสั่งจุดลอยตัว ความแม่นยำคู่"
 
 msgctxt "rv-ext"
 msgid "Floating-point instructions, quad-precision"
-msgstr ""
+msgstr "คำสั่งจุดลอยตัว ความแม่นยำสี่เท่า"
 
 msgctxt "rv-ext"
 msgid "Bit manipulation instructions"
-msgstr ""
+msgstr "คำสั่งจัดการบิต"
 
 msgctxt "rv-ext"
 msgid "Vector operations"
-msgstr ""
+msgstr "การดำเนินการเวกเตอร์"
 
 msgctxt "rv-ext"
 msgid "Scalar Cryptography"
-msgstr ""
+msgstr "การเข้ารหัสแบบสเกลาร์"
 
 msgctxt "rv-ext"
 msgid "Base Counters and Timers"
-msgstr ""
+msgstr "ตัวนับฐานและตัวจับเวลา"
 
 msgctxt "rv-ext"
 msgid "Control and Status Register"
-msgstr ""
+msgstr "รีจิสเตอร์ควบคุมและสถานะ"
 
 msgctxt "rv-ext"
 msgid "Instruction-Fetch Fence"
-msgstr ""
+msgstr "เฟนซ์การดึงคำสั่ง"
 
 msgctxt "rv-ext"
 msgid "Hardware performance counters"
-msgstr ""
+msgstr "ตัวนับประสิทธิภาพฮาร์ดแวร์"
 
 msgctxt "rv-ext"
 msgid "Accell Index addresses"
-msgstr ""
+msgstr "ที่อยู่ดัชนี Accell"
 
 msgctxt "rv-ext"
 msgid "Basic bit-manipulation"
-msgstr ""
+msgstr "การจัดการบิตขั้นพื้นฐาน"
 
 msgctxt "rv-ext"
 msgid "Supervisor-level Instructions"
-msgstr ""
+msgstr "คำสั่งระดับซูเปอร์ไวเซอร์"
 
 msgctxt "rv-ext"
 msgid "User Mode"
-msgstr ""
+msgstr "โหมดผู้ใช้"
 
 msgctxt "rv-ext"
 msgid "Transactional memory"
-msgstr ""
+msgstr "หน่วยความจำแบบทรานแซกชัน"
 
 msgctxt "rv-ext"
 msgid "Packed SIMD instructions"
-msgstr ""
+msgstr "คำสั่ง SIMD แบบบีบอัด"
 
 msgctxt "rv-ext"
 msgid "Decimal floating-point instructions"
-msgstr ""
+msgstr "คำสั่งจุดลอยตัวแบบทศนิยม"
 
 msgctxt "rv-ext"
 msgid "Dynamically translated languages"
-msgstr ""
+msgstr "ภาษาที่แปลแบบไดนามิก"
 
 msgctxt "rv-ext"
 msgid "User-level interrupts"
-msgstr ""
+msgstr "การขัดจังหวะระดับผู้ใช้"
 
 msgid "S390 Processor"
-msgstr ""
+msgstr "โปรเซสเซอร์ S390"
 
 msgid "ID String"
-msgstr ""
+msgstr "สตริง ID"
 
 msgid "SuperH Processor"
-msgstr ""
+msgstr "โปรเซสเซอร์ SuperH"
 
 msgid "Bus Frequency"
-msgstr ""
+msgstr "ความถี่บัส"
 
 msgid "Module Frequency"
-msgstr ""
+msgstr "ความถี่โมดูล"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Unspecified"
 msgstr "ไม่ได้ระบุ"
 
 msgid "Invalid"
-msgstr ""
+msgstr "ไม่ถูกต้อง"
 
 msgid "Row address bits"
-msgstr ""
+msgstr "บิตที่อยู่แถว"
 
 msgid "Column address bits"
-msgstr ""
+msgstr "บิตที่อยู่คอลัมน์"
 
 msgid "Number of rows"
-msgstr ""
+msgstr "จำนวนแถว"
 
 msgid "Data width"
-msgstr ""
+msgstr "ความกว้างข้อมูล"
 
 msgid "Interface signal levels"
-msgstr ""
+msgstr "เลเวลสัญญาณอินเทอร์เฟซ"
 
 msgid "Configuration type"
-msgstr ""
+msgstr "ประเภทการกำหนดค่า"
 
 msgid "Refresh"
 msgstr "รีเฟรช"
 
 msgid "Timings"
-msgstr ""
+msgstr "ไทมิ่ง"
 
 msgid "Voltage"
-msgstr ""
+msgstr "แรงดันไฟฟ้า"
 
 msgid "JEDEC Timings"
-msgstr ""
+msgstr "ไทมิ่ง JEDEC"
 
 msgid "Ranks"
-msgstr ""
+msgstr "แรงค์"
 
 msgid "IO Pins per Chip"
-msgstr ""
+msgstr "ขา IO ต่อชิป"
 
 msgid "Die count"
-msgstr ""
+msgstr "จำนวนได"
 
 msgid "Thermal Sensor"
-msgstr ""
+msgstr "เซ็นเซอร์อุณหภูมิ"
 
 msgid "Present"
-msgstr ""
+msgstr "มีอยู่"
 
 msgid "Not present"
-msgstr ""
+msgstr "ไม่มี"
 
 msgid "Supported Voltages"
-msgstr ""
+msgstr "แรงดันไฟฟ้าที่รองรับ"
 
 msgid "Supported CAS Latencies"
-msgstr ""
+msgstr "ค่าความล่าช้า CAS ที่รองรับ"
 
 msgid "XMP Profile"
-msgstr ""
+msgstr "โปรไฟล์ XMP"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Speed"
 msgstr "ความเร็ว"
 
 msgid "XMP Timings"
-msgstr ""
+msgstr "เวลาตั้งค่า XMP"
 
 msgid "XMP"
 msgstr "XMP"
 
 msgid "Serial Presence Detect (SPD)"
-msgstr ""
+msgstr "การตรวจจับการมีอยู่แบบต่อเนื่อง (SPD)"
 
 msgid "SPD Revision"
-msgstr ""
+msgstr "เวอร์ชัน SPD"
 
 msgid "Module Vendor"
-msgstr ""
+msgstr "ผู้ผลิตโมดูล"
 
 msgid "DRAM Vendor"
-msgstr ""
+msgstr "ผู้ผลิต DRAM"
 
 msgid "Manufacturing Date (Year / Week)"
-msgstr ""
+msgstr "วันที่ผลิต (ปี / สัปดาห์)"
 
 msgid "NVMe Controller"
-msgstr ""
+msgstr "คอนโทรลเลอร์ NVMe"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Read Error Rate"
@@ -2890,7 +2953,7 @@ msgid "Throughput Performance"
 msgstr "ประสิทธิภาพการถ่ายข้อมูล"
 
 msgid "Spin-Up Time"
-msgstr ""
+msgstr "เวลาในการหมุนเร็วขึ้น"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Start/Stop Count"
@@ -2917,7 +2980,7 @@ msgid "Power-On Hours"
 msgstr "ชั่วโมงที่เปิดทำงาน"
 
 msgid "Spin Retry Count"
-msgstr ""
+msgstr "จำนวนการลองหมุนซ้ำ"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Calibration Retry Count"
@@ -2932,17 +2995,17 @@ msgid "Soft Read Error Rate"
 msgstr "อัตราผิดพลาดในการอ่านจากซอฟต์แวร์"
 
 msgid "Runtime Bad Block"
-msgstr ""
+msgstr "บล็อกเสียระหว่างทำงาน"
 
 msgid "End-to-End error"
-msgstr ""
+msgstr "ข้อผิดพลาดแบบปลายทางถึงปลายทาง"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Reported Uncorrectable Errors"
 msgstr "ข้อผิดพลาดที่ได้รับรายงานว่าแก้ไขไม่ได้"
 
 msgid "Command Timeout"
-msgstr ""
+msgstr "เวลาคำสั่งหมดเวลา"
 
 # Matched against installed GNOME translation catalogs.
 msgid "High Fly Writes"
@@ -2961,7 +3024,7 @@ msgid "Power-off Retract Count"
 msgstr "จำนวนการถอนหัวอ่าน"
 
 msgid "Load Cycle Count"
-msgstr ""
+msgstr "จำนวนรอบการโหลด"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Temperature"
@@ -2972,7 +3035,7 @@ msgid "Hardware ECC Recovered"
 msgstr "การกู้ข้อมูลกลับด้วย ECC ของฮาร์ดแวร์"
 
 msgid "Reallocation Event Count"
-msgstr ""
+msgstr "จำนวนเหตุการณ์การจัดสรรใหม่"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Current Pending Sector Count"
@@ -2983,10 +3046,10 @@ msgid "Uncorrectable Sector Count"
 msgstr "จำนวนเซ็กเตอร์ที่กู้คืนไม่ได้"
 
 msgid "UltraDMA CRC Error Count"
-msgstr ""
+msgstr "จำนวนข้อผิดพลาด CRC ของ UltraDMA"
 
 msgid "Multi-Zone Error Rate"
-msgstr ""
+msgstr "อัตราข้อผิดพลาดแบบหลายโซน"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Run Out Cancel"
@@ -3013,7 +3076,7 @@ msgid "Disk Shift"
 msgstr "ระยะเลื่อนของดิสก์"
 
 msgid "G-Sense Error Rate"
-msgstr ""
+msgstr "อัตราข้อผิดพลาด G-Sense"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Loaded Hours"
@@ -3032,14 +3095,14 @@ msgid "Load/Unload Cycle Count"
 msgstr "จำนวนรอบการโหลด/เลิกโหลด"
 
 msgid "Load-in time"
-msgstr ""
+msgstr "เวลาการโหลดเข้า"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Torque Amplification Count"
 msgstr "จำนวนการขยายทอร์ก"
 
 msgid "Power-Off Retract Count"
-msgstr ""
+msgstr "จำนวนการดึงกลับเมื่อปิดไฟ"
 
 # Matched against installed GNOME translation catalogs.
 msgid "GMR Head Amplitude"
@@ -3062,37 +3125,37 @@ msgid "Read Error Retry Rate"
 msgstr "อัตราการพยายามอ่านใหม่เมื่อผิดพลาด"
 
 msgid "Total LBAs Written"
-msgstr ""
+msgstr "จำนวน LBA ทั้งหมดที่เขียน"
 
 msgid "Total LBAs Read"
-msgstr ""
+msgstr "จำนวน LBA ที่อ่านทั้งหมด"
 
 msgid "Wear leveling Count"
-msgstr ""
+msgstr "จำนวนการเวียร์เลเวลลิ่ง"
 
 msgid "Total Used Reserved Block Count"
-msgstr ""
+msgstr "จำนวนบล็อกสำรองที่ใช้แล้วทั้งหมด"
 
 msgid "Total Program Fail Count"
-msgstr ""
+msgstr "จำนวนความล้มเหลวในการเขียนโปรแกรมทั้งหมด"
 
 msgid "Total Erase Fail Count"
-msgstr ""
+msgstr "จำนวนความล้มเหลวในการลบทั้งหมด"
 
 msgid "Available Reserved Space"
-msgstr ""
+msgstr "พื้นที่สำรองที่ยังว่างอยู่"
 
 msgid "Program Fail Count"
-msgstr ""
+msgstr "จำนวนความล้มเหลวในการเขียนโปรแกรม"
 
 msgid "Erase Fail Count"
-msgstr ""
+msgstr "จำนวนความล้มเหลวในการลบ"
 
 msgid "TA Counter Increased"
-msgstr ""
+msgstr "ตัวนับ TA เพิ่มขึ้น"
 
 msgid "Total Unused Reserved Block Count"
-msgstr ""
+msgstr "จำนวนบล็อกสำรองที่ยังไม่ได้ใช้ทั้งหมด"
 
 msgid ""
 "\n"
@@ -3102,31 +3165,33 @@ msgstr ""
 "[UDisks2]\n"
 
 msgid "Removable"
-msgstr ""
+msgstr "ถอดออกได้"
 
 msgid "Fixed"
-msgstr ""
+msgstr "ติดตั้งแบบถาวร"
 
 msgid "Ejectable"
-msgstr ""
+msgstr "แบบขับออกได้"
 
 msgid "Self-monitoring (S.M.A.R.T.)"
-msgstr ""
+msgstr "การตรวจสอบตนเอง (S.M.A.R.T.)"
 
 msgid "Power Management"
-msgstr ""
+msgstr "การจัดการพลังงาน"
 
 msgid "Advanced Power Management"
-msgstr ""
+msgstr "การจัดการพลังงานขั้นสูง"
 
 msgid "Automatic Acoustic Management"
-msgstr ""
+msgstr "การจัดการเสียงอัตโนมัติ"
 
 #, c-format
 msgid ""
 "[Drive Information]\n"
 "Model=%s\n"
 msgstr ""
+"[ข้อมูลการขับเคลื่อน]\n"
+"Model=%s\n"
 
 #, c-format
 msgid ""
@@ -3136,24 +3201,31 @@ msgid ""
 "Size=%s\n"
 "Features=%s\n"
 msgstr ""
+"การแก้ไข=%s\n"
+"อุปกรณ์บล็อก=%s\n"
+"ซีเรียล=%s\n"
+"ขนาด=%s\n"
+"คุณสมบัติ=%s\n"
 
 #, c-format
 msgid "Rotation Rate=%d RPM\n"
-msgstr ""
+msgstr "อัตราการหมุน=%d รอบต่อนาที\n"
 
 #, c-format
 msgid ""
 "Media=%s\n"
 "Media compatibility=%s\n"
 msgstr ""
+"สื่อ=%s\n"
+"ความเข้ากันได้ของสื่อ=%s\n"
 
 #, c-format
 msgid "I/F Speed=%s, %s (%llu MHz)\n"
-msgstr ""
+msgstr "ความเร็ว I/F=%s, %s (%llu เมกะเฮิรตซ์)\n"
 
 #, c-format
 msgid "Connection bus=%s\n"
-msgstr ""
+msgstr "บัสการเชื่อมต่อ=%s\n"
 
 msgid "WWN"
 msgstr "WWN"
@@ -3172,18 +3244,18 @@ msgid "IEEE OUI"
 msgstr "IEEE OUI"
 
 msgid "Lifetime exceeded"
-msgstr ""
+msgstr "อายุการใช้งานเกิน"
 
 msgid "Normal"
-msgstr ""
+msgstr "ปกติ"
 
 #, c-format
 msgid "Warning >80%% used"
-msgstr ""
+msgstr "เตือน >80%% ใช้งาน"
 
 #, c-format
 msgid "Failing >90%% used"
-msgstr ""
+msgstr "ล้มเหลว >90%% ใช้งาน"
 
 #, c-format
 msgid ""
@@ -3193,6 +3265,11 @@ msgid ""
 "MLC Flash Status=%s\n"
 "Pre EOL Status=%s\n"
 msgstr ""
+"[การตรวจสอบตนเอง ExtCSD]\n"
+"วันที่ผลิต=%s\n"
+"สถานะแฟลช SLC=%s\n"
+"สถานะแฟลช MLC=%s\n"
+"สถานะก่อน EOL=%s\n"
 
 #, c-format
 msgid ""
@@ -3202,9 +3279,14 @@ msgid ""
 "Power on time=%lld days %lld hours\n"
 "Temperature=%d°C\n"
 msgstr ""
+"[การตรวจสอบตนเอง (S.M.A.R.T.)]\n"
+"สถานะ=%s\n"
+"เซกเตอร์เสีย=%lld\n"
+"ระยะเวลาเปิดเครื่อง=%lld วัน %lld ชั่วโมง\n"
+"อุณหภูมิ=%d°C\n"
 
 msgid "Failing"
-msgstr ""
+msgstr "ล้มเหลว"
 
 # Matched against installed GNOME translation catalogs.
 msgid "OK"
@@ -3214,16 +3296,20 @@ msgid ""
 "[S.M.A.R.T. Attributes]\n"
 "Attribute=<tt>Value</tt>\n"
 msgstr ""
+"[คุณลักษณะ S.M.A.R.T.]\n"
+"คุณลักษณะ=<tt>ค่า</tt>\n"
 
 msgid ""
 "[S.M.A.R.T. Attributes]\n"
 "Attribute=<tt>Value      / Normalized / Worst / Threshold</tt>\n"
 msgstr ""
+"[คุณลักษณะ S.M.A.R.T.]\n"
+"คุณลักษณะ=<tt>ค่า      / ปรับให้เป็นมาตรฐาน / แย่ที่สุด / ค่าเกณฑ์</tt>\n"
 
 #, c-format
 msgid "%lld sector"
 msgid_plural "%lld sectors"
-msgstr[0] ""
+msgstr[0] "%lld เซกเตอร์"
 
 #, c-format
 msgid "%s=<tt>%s</tt>\n"
@@ -3238,21 +3324,27 @@ msgid ""
 "[Partition table]\n"
 "Type=%s\n"
 msgstr ""
+"[ตารางพาร์ทิชัน]\n"
+"Type=%s\n"
 
 #, c-format
 msgid "Partition %s=%s\n"
-msgstr ""
+msgstr "พาร์ทิชัน %s=%s\n"
 
 msgid ""
 "\n"
 "[SCSI Disks]\n"
 msgstr ""
+"\n"
+"[ดิสก์ SCSI]\n"
 
 #, c-format
 msgid ""
 "[Device Information]\n"
 "Model=%s\n"
 msgstr ""
+"[ข้อมูลอุปกรณ์]\n"
+"รุ่น=%s\n"
 
 #, c-format
 msgid ""
@@ -3264,15 +3356,24 @@ msgid ""
 "ID=%d\n"
 "LUN=%d\n"
 msgstr ""
+"Type=%s\n"
+"Revision=%s\n"
+"[คอนโทรลเลอร์ SCSI]\n"
+"Controller=scsi%d\n"
+"Channel=%d\n"
+"ID=%d\n"
+"LUN=%d\n"
 
 msgid ""
 "\n"
 "[IDE Disks]\n"
 msgstr ""
+"\n"
+"[ไดรฟ์ IDE]\n"
 
 #, c-format
 msgid "Driver=%s\n"
-msgstr ""
+msgstr "ไดรเวอร์=%s\n"
 
 #, c-format
 msgid ""
@@ -3280,6 +3381,9 @@ msgid ""
 "Media=%s\n"
 "Cache=%dkb\n"
 msgstr ""
+"ชื่ออุปกรณ์=hd%c\n"
+"สื่อ=%s\n"
+"แคช=%dkb\n"
 
 #, c-format
 msgid ""
@@ -3287,21 +3391,28 @@ msgid ""
 "Physical=%s\n"
 "Logical=%s\n"
 msgstr ""
+"[เรขาคณิต]\n"
+"ทางกายภาพ=%s\n"
+"ทางตรรกะ=%s\n"
 
 #, c-format
 msgid ""
 "[Capabilities]\n"
 "%s"
 msgstr ""
+"[ความสามารถ]\n"
+"%s"
 
 #, c-format
 msgid ""
 "[Speeds]\n"
 "%s"
 msgstr ""
+"[ความเร็ว]\n"
+"%s"
 
 msgid "Sub-class"
-msgstr ""
+msgstr "ย่อหมวด"
 
 msgid "Mb/s"
 msgstr "Mb/s"
@@ -3311,95 +3422,95 @@ msgid "Manufacturer"
 msgstr "ผู้ผลิต"
 
 msgid "Max Current"
-msgstr ""
+msgstr "กระแสไฟสูงสุด"
 
 msgid "mA"
 msgstr "mA"
 
 msgid "USB Version"
-msgstr ""
+msgstr "เวอร์ชัน USB"
 
 msgid "Device Version"
-msgstr ""
+msgstr "เวอร์ชันอุปกรณ์"
 
 msgid "No USB devices found."
-msgstr ""
+msgstr "ไม่พบอุปกรณ์ USB"
 
 msgid "Model Name"
-msgstr ""
+msgstr "ชื่อโมเดล"
 
 msgid "Family, model, stepping"
-msgstr ""
+msgstr "ตระกูล โมเดล สเต็ปปิ้ง"
 
 msgid "Microcode Version"
-msgstr ""
+msgstr "เวอร์ชันไมโครโค้ด"
 
 msgid "Configuration"
-msgstr ""
+msgstr "การกำหนดค่า"
 
 msgid "Cache Size"
-msgstr ""
+msgstr "ขนาดแคช"
 
 msgid "kb"
 msgstr "kb"
 
 msgid "Bug Workarounds"
-msgstr ""
+msgstr "วิธีแก้ไขข้อบกพร่อง"
 
 msgid "Socket Information"
-msgstr ""
+msgstr "ข้อมูลสล็อต"
 
 msgid "CPU Socket"
-msgstr ""
+msgstr "สล็อต CPU"
 
 msgid "External Clock"
-msgstr ""
+msgstr "นาฬิกาภายนอก"
 
 msgid "Max Frequency"
-msgstr ""
+msgstr "ความถี่สูงสุด"
 
 msgid "Package Information"
-msgstr ""
+msgstr "ข้อมูลแพ็กเกจ"
 
 msgctxt "x86-flag"
 msgid "Onboard FPU (floating point support)"
-msgstr ""
+msgstr "FPU บนชิป (การรองรับจุดลอยตัว)"
 
 msgctxt "x86-flag"
 msgid "Virtual 8086 mode enhancements"
-msgstr ""
+msgstr "การเสริมฟังก์ชันโหมด Virtual 8086"
 
 msgctxt "x86-flag"
 msgid "Debugging Extensions (CR4.DE)"
-msgstr ""
+msgstr "ส่วนขยายการดีบัก (CR4.DE)"
 
 msgctxt "x86-flag"
 msgid "Page Size Extensions (4MB memory pages)"
-msgstr ""
+msgstr "ส่วนขยายขนาดหน้า (หน้าหน่วยความจำ 4MB)"
 
 msgctxt "x86-flag"
 msgid "Time Stamp Counter (RDTSC)"
-msgstr ""
+msgstr "ตัวนับตราประทับเวลา (RDTSC)"
 
 msgctxt "x86-flag"
 msgid "Model-Specific Registers (RDMSR, WRMSR)"
-msgstr ""
+msgstr "รีจิสเตอร์เฉพาะโมเดล (RDMSR, WRMSR)"
 
 msgctxt "x86-flag"
 msgid "Physical Address Extensions (support for more than 4GB of RAM)"
-msgstr ""
+msgstr "ส่วนขยายที่อยู่ทางกายภาพ (การรองรับ RAM มากกว่า 4GB)"
 
 msgctxt "x86-flag"
 msgid "Machine Check Exception"
-msgstr ""
+msgstr "ข้อยกเว้น Machine Check"
 
 msgctxt "x86-flag"
 msgid "CMPXCHG8 instruction (64-bit compare-and-swap)"
-msgstr ""
+msgstr "คำสั่ง CMPXCHG8 (การเปรียบเทียบและสลับแบบ 64 บิต)"
 
 msgctxt "x86-flag"
 msgid "Onboard APIC"
-msgstr ""
+msgstr "APIC บนชิป"
 
 msgctxt "x86-flag"
 msgid "SYSENTER/SYSEXIT"
@@ -3407,49 +3518,51 @@ msgstr "SYSENTER/SYSEXIT"
 
 msgctxt "x86-flag"
 msgid "Memory Type Range Registers"
-msgstr ""
+msgstr "รีจิสเตอร์ช่วงประเภทหน่วยความจำ"
 
 msgctxt "x86-flag"
 msgid "Page Global Enable (global bit in PDEs and PTEs)"
-msgstr ""
+msgstr "Page Global Enable (บิต global ใน PDEs และ PTEs)"
 
 msgctxt "x86-flag"
 msgid "Machine Check Architecture"
-msgstr ""
+msgstr "สถาปัตยกรรมการตรวจสอบเครื่อง"
 
 msgctxt "x86-flag"
 msgid "CMOV instructions (conditional move) (also FCMOV)"
-msgstr ""
+msgstr "คำสั่ง CMOV (การย้ายข้อมูลแบบมีเงื่อนไข) (รวมถึง FCMOV)"
 
 msgctxt "x86-flag"
 msgid "Page Attribute Table"
-msgstr ""
+msgstr "ตารางแอตทริบิวต์หน้า"
 
 msgctxt "x86-flag"
 msgid "36-bit PSEs (huge pages)"
-msgstr ""
+msgstr "PSE 36 บิต (หน้าขนาดใหญ่)"
 
 msgctxt "x86-flag"
 msgid "Processor serial number"
-msgstr ""
+msgstr "หมายเลขซีเรียลของโปรเซสเซอร์"
 
 msgctxt "x86-flag"
 msgid "Cache Line Flush instruction"
-msgstr ""
+msgstr "คำสั่ง Cache Line Flush"
 
 msgctxt "x86-flag"
 msgid ""
 "Debug Store (buffer for debugging and profiling instructions), or "
 "alternately: digital thermal sensor"
 msgstr ""
+"Debug Store (บัฟเฟอร์สำหรับคำสั่งดีบักและโปรไฟล์) หรือทางเลือกอื่น: "
+"เซ็นเซอร์อุณหภูมิดิจิทัล"
 
 msgctxt "x86-flag"
 msgid "ACPI via MSR (temperature monitoring and clock speed modulation)"
-msgstr ""
+msgstr "ACPI ผ่าน MSR (การตรวจสอบอุณหภูมิและการปรับความเร็วนาฬิกา)"
 
 msgctxt "x86-flag"
 msgid "Multimedia Extensions"
-msgstr ""
+msgstr "ส่วนขยายมัลติมีเดีย"
 
 msgctxt "x86-flag"
 msgid "FXSAVE/FXRSTOR, CR4.OSFXSR"
@@ -3457,7 +3570,7 @@ msgstr "FXSAVE/FXRSTOR, CR4.OSFXSR"
 
 msgctxt "x86-flag"
 msgid "Intel SSE vector instructions"
-msgstr ""
+msgstr "คำสั่งเวกเตอร์ Intel SSE"
 
 msgctxt "x86-flag"
 msgid "SSE2"
@@ -3465,153 +3578,156 @@ msgstr "SSE2"
 
 msgctxt "x86-flag"
 msgid "CPU self snoop"
-msgstr ""
+msgstr "การสอดแนมตัวเองของ CPU"
 
 msgctxt "x86-flag"
 msgid "Hyper-Threading"
-msgstr ""
+msgstr "ไฮเปอร์เธรดดิ้ง"
 
 msgctxt "x86-flag"
 msgid "Automatic clock control (Thermal Monitor)"
-msgstr ""
+msgstr "การควบคุมคล็อกอัตโนมัติ (Thermal Monitor)"
 
 msgctxt "x86-flag"
 msgid ""
 "Intel Itanium Architecture 64-bit (not to be confused with Intel's 64-bit x86"
 " architecture with flag x86-64 or \"AMD64\" bit indicated by flag lm)"
 msgstr ""
+"สถาปัตยกรรม Intel Itanium 64 บิต (อย่าสับสนกับสถาปัตยกรรม x86 64 บิตของ "
+"Intel ที่มีแฟล็ก x86-64 หรือ \"AMD64\" บิตซึ่งระบุด้วยแฟล็ก lm)"
 
 msgctxt "x86-flag"
 msgid "Pending Break Enable (PBE# pin) wakeup support"
-msgstr ""
+msgstr "การรองรับการปลุก Pending Break Enable (PBE# pin)"
 
 msgctxt "x86-flag"
 msgid "SYSCALL (Fast System Call) and SYSRET (Return From Fast System Call)"
-msgstr ""
+msgstr "SYSCALL (Fast System Call) และ SYSRET (Return From Fast System Call)"
 
 msgctxt "x86-flag"
 msgid "Multiprocessing Capable."
-msgstr ""
+msgstr "รองรับการประมวลผลแบบหลายโพรเซส"
 
 msgctxt "x86-flag"
 msgid "Execute Disable"
-msgstr ""
+msgstr "ดำเนินการปิดใช้งาน"
 
 msgctxt "x86-flag"
 msgid "AMD MMX extensions"
-msgstr ""
+msgstr "ส่วนขยาย AMD MMX"
 
 msgctxt "x86-flag"
 msgid "FXSAVE/FXRSTOR optimizations"
-msgstr ""
+msgstr "การปรับปรุง FXSAVE/FXRSTOR"
 
 msgctxt "x86-flag"
 msgid "One GB pages (allows hugepagesz=1G)"
-msgstr ""
+msgstr "เพจขนาดหนึ่ง GB (อนุญาตให้ใช้ hugepagesz=1G)"
 
 msgctxt "x86-flag"
 msgid "Read Time-Stamp Counter and Processor ID"
-msgstr ""
+msgstr "อ่านตัวนับเวลาสแตมป์และ ID ของโปรเซสเซอร์"
 
 msgctxt "x86-flag"
 msgid "Long Mode (x86-64: amd64, also known as Intel 64, i.e. 64-bit capable)"
 msgstr ""
+"โหมด Long (x86-64: amd64 หรือที่รู้จักในชื่อ Intel 64 กล่าวคือรองรับ 64 บิต)"
 
 msgctxt "x86-flag"
 msgid "3DNow! (AMD vector instructions, competing with Intel's SSE1)"
-msgstr ""
+msgstr "3DNow! (คำสั่งเวกเตอร์ของ AMD ซึ่งแข่งขันกับ SSE1 ของ Intel)"
 
 msgctxt "x86-flag"
 msgid "AMD 3DNow! extensions"
-msgstr ""
+msgstr "ส่วนขยาย AMD 3DNow!"
 
 msgctxt "x86-flag"
 msgid "CPU in recovery mode"
-msgstr ""
+msgstr "CPU ในโหมดการฟื้นตัว"
 
 msgctxt "x86-flag"
 msgid "Longrun power control"
-msgstr ""
+msgstr "การควบคุมพลังงานแบบ Longrun"
 
 msgctxt "x86-flag"
 msgid "LongRun table interface"
-msgstr ""
+msgstr "อินเทอร์เฟซตาราง LongRun"
 
 msgctxt "x86-flag"
 msgid "Cyrix MMX extensions"
-msgstr ""
+msgstr "ส่วนขยาย MMX ของ Cyrix"
 
 msgctxt "x86-flag"
 msgid "AMD K6 nonstandard MTRRs"
-msgstr ""
+msgstr "MTRR ที่ไม่เป็นมาตรฐานของ AMD K6"
 
 msgctxt "x86-flag"
 msgid "Cyrix ARRs (= MTRRs)"
-msgstr ""
+msgstr "ARR ของ Cyrix (= MTRR)"
 
 msgctxt "x86-flag"
 msgid "Centaur MCRs (= MTRRs)"
-msgstr ""
+msgstr "MCR ของ Centaur (= MTRR)"
 
 msgctxt "x86-flag"
 msgid "TSC ticks at a constant rate"
-msgstr ""
+msgstr "TSC ticks ด้วยอัตราคงที่"
 
 msgctxt "x86-flag"
 msgid "SMP kernel running on UP"
-msgstr ""
+msgstr "เคอร์เนล SMP ที่ทำงานบน UP"
 
 msgctxt "x86-flag"
 msgid "Always-Running Timer"
-msgstr ""
+msgstr "ตัวจับเวลาที่ทำงานต่อเนื่องเสมอ"
 
 msgctxt "x86-flag"
 msgid "Intel Architectural PerfMon"
-msgstr ""
+msgstr "PerfMon สถาปัตยกรรมอินเทล"
 
 msgctxt "x86-flag"
 msgid "Precise-Event Based Sampling"
-msgstr ""
+msgstr "การสุ่มตัวอย่างแบบอิงเหตุการณ์ที่แม่นยำ"
 
 msgctxt "x86-flag"
 msgid "Branch Trace Store"
-msgstr ""
+msgstr "แบ็กซ์เทรซสโตร์"
 
 msgctxt "x86-flag"
 msgid "rep microcode works well"
-msgstr ""
+msgstr "ไมโครโค้ด rep ทำงานได้ดี"
 
 msgctxt "x86-flag"
 msgid "AMD accumulated power mechanism"
-msgstr ""
+msgstr "กลไกการสะสมพลังงานของ AMD"
 
 msgctxt "x86-flag"
 msgid "The NOPL (0F 1F) instructions"
-msgstr ""
+msgstr "คำสั่ง NOPL (0F 1F)"
 
 msgctxt "x86-flag"
 msgid "cpu topology enum extensions"
-msgstr ""
+msgstr "ส่วนขยาย enum โครงสร้าง CPU"
 
 msgctxt "x86-flag"
 msgid "TSC is known to be reliable"
-msgstr ""
+msgstr "เป็นที่ทราบกันว่า TSC เชื่อถือได้"
 
 msgctxt "x86-flag"
 msgid "TSC does not stop in C states"
-msgstr ""
+msgstr "TSC ไม่หยุดในสถานะ C"
 
 msgctxt "x86-flag"
 msgid "CPU has CPUID instruction itself"
-msgstr ""
+msgstr "CPU มีคำสั่ง CPUID อยู่ในตัวเอง"
 
 msgctxt "x86-flag"
 msgid "has extended APICID (8 bits)"
-msgstr ""
+msgstr "มี APICID ขยายแล้ว (8 บิต)"
 
 msgctxt "x86-flag"
 msgid "multi-node processor"
-msgstr ""
+msgstr "โปรเซสเซอร์หลายโหนด"
 
 msgctxt "x86-flag"
 msgid "APERFMPERF"
@@ -3619,73 +3735,75 @@ msgstr "APERFMPERF"
 
 msgctxt "x86-flag"
 msgid "Non lazy FPU restore"
-msgstr ""
+msgstr "การคืนค่า FPU แบบไม่ใช้ lazy"
 
 msgctxt "x86-flag"
 msgid "TSC doesn't stop in S3 state"
-msgstr ""
+msgstr "TSC ไม่หยุดในสถานะ S3"
 
 msgctxt "x86-flag"
 msgid "TSC has known frequency"
-msgstr ""
+msgstr "TSC มีความถี่ที่ทราบแน่นอน"
 
 msgctxt "x86-flag"
 msgid "CPU has recoverable machine checks"
-msgstr ""
+msgstr "CPU มี machine check ที่สามารถกู้คืนได้"
 
 msgctxt "x86-flag"
 msgid "SSE-3 (\"Prescott New Instructions\")"
-msgstr ""
+msgstr "SSE-3 (\"คำสั่งใหม่ของเพรสคอตต์\")"
 
 msgctxt "x86-flag"
 msgid ""
 "Perform a Carry-Less Multiplication of Quadword instruction - accelerator for"
 " GCM)"
 msgstr ""
+"ดำเนินการคูณ Quadword instruction แบบไม่มี Carry - ตัวเร่งความเร็วสำหรับ "
+"GCM)"
 
 msgctxt "x86-flag"
 msgid "64-bit Debug Store"
-msgstr ""
+msgstr "Debug Store แบบ 64 บิต"
 
 msgctxt "x86-flag"
 msgid "Monitor/Mwait support (Intel SSE3 supplements)"
-msgstr ""
+msgstr "รองรับ Monitor/Mwait (ส่วนเสริม Intel SSE3)"
 
 msgctxt "x86-flag"
 msgid "CPL Qual. Debug Store"
-msgstr ""
+msgstr "CPL Qual. ดีบักสโตร์"
 
 msgctxt "x86-flag"
 msgid "Hardware virtualization, Intel VMX"
-msgstr ""
+msgstr "การเสมือนจริงด้วยฮาร์ดแวร์, Intel VMX"
 
 msgctxt "x86-flag"
 msgid "Safer mode TXT (TPM support)"
-msgstr ""
+msgstr "โหมดที่ปลอดภัยกว่า TXT (รองรับ TPM)"
 
 msgctxt "x86-flag"
 msgid "Enhanced SpeedStep"
-msgstr ""
+msgstr "SpeedStep เพิ่มประสิทธิภาพ"
 
 msgctxt "x86-flag"
 msgid "Thermal Monitor 2"
-msgstr ""
+msgstr "เทอร์มัลมอนิเตอร์ 2"
 
 msgctxt "x86-flag"
 msgid "Supplemental SSE-3"
-msgstr ""
+msgstr "SSE-3 เสริม"
 
 msgctxt "x86-flag"
 msgid "Context ID"
-msgstr ""
+msgstr "คอนเท็กซ์ไอดี"
 
 msgctxt "x86-flag"
 msgid "silicon debug"
-msgstr ""
+msgstr "ซิลิคอนดีบัก"
 
 msgctxt "x86-flag"
 msgid "Fused multiply-add"
-msgstr ""
+msgstr "ฟิวสด์มัลติไพล์-แอด"
 
 msgctxt "x86-flag"
 msgid "CMPXCHG16B"
@@ -3693,19 +3811,19 @@ msgstr "CMPXCHG16B"
 
 msgctxt "x86-flag"
 msgid "Send Task Priority Messages"
-msgstr ""
+msgstr "ส่งข้อความลำดับความสำคัญของงาน"
 
 msgctxt "x86-flag"
 msgid "Performance Capabilities"
-msgstr ""
+msgstr "ความสามารถด้านประสิทธิภาพ"
 
 msgctxt "x86-flag"
 msgid "Process Context Identifiers"
-msgstr ""
+msgstr "ตัวระบุบริบทของโปรเซส"
 
 msgctxt "x86-flag"
 msgid "Direct Cache Access"
-msgstr ""
+msgstr "การเข้าถึงแคชโดยตรง"
 
 msgctxt "x86-flag"
 msgid "SSE-4.1"
@@ -3721,109 +3839,110 @@ msgstr "x2APIC"
 
 msgctxt "x86-flag"
 msgid "Move Data After Swapping Bytes instruction"
-msgstr ""
+msgstr "คำสั่ง Move Data After Swapping Bytes"
 
 msgctxt "x86-flag"
 msgid ""
 "Return the Count of Number of Bits Set to 1 instruction (Hamming weight, i.e."
 " bit count)"
 msgstr ""
+"ส่งคืนจำนวนบิตที่ตั้งเป็น 1 ของคำสั่ง (Hamming weight กล่าวคือ จำนวนบิต)"
 
 msgctxt "x86-flag"
 msgid "Tsc deadline timer"
-msgstr ""
+msgstr "ตัวจับเวลากำหนดเส้นตาย Tsc"
 
 msgctxt "x86-flag"
 msgid "Advanced Encryption Standard"
-msgstr ""
+msgstr "มาตรฐานการเข้ารหัสขั้นสูง"
 
 msgctxt "x86-flag"
 msgid "Advanced Encryption Standard (New Instructions)"
-msgstr ""
+msgstr "มาตรฐานการเข้ารหัสขั้นสูง (คำสั่งใหม่)"
 
 msgctxt "x86-flag"
 msgid "Save Processor Extended States: also provides XGETBY,XRSTOR,XSETBY"
-msgstr ""
+msgstr "บันทึกสถานะขยายของโปรเซสเซอร์: ยังให้ XGETBY, XRSTOR, XSETBY"
 
 msgctxt "x86-flag"
 msgid "Advanced Vector Extensions"
-msgstr ""
+msgstr "การขยายเวกเตอร์ขั้นสูง"
 
 msgctxt "x86-flag"
 msgid "16-bit fp conversions (CVT16)"
-msgstr ""
+msgstr "การแปลง FP แบบ 16 บิต (CVT16)"
 
 msgctxt "x86-flag"
 msgid "Read Random Number from hardware random number generator instruction"
-msgstr ""
+msgstr "คำสั่งอ่านจำนวนสุ่มจากตัวสร้างจำนวนสุ่มฮาร์ดแวร์"
 
 msgctxt "x86-flag"
 msgid "Running on a hypervisor"
-msgstr ""
+msgstr "ทำงานบนไฮเปอร์ไวเซอร์"
 
 msgctxt "x86-flag"
 msgid "Random Number Generator present (xstore)"
-msgstr ""
+msgstr "มีตัวสร้างจำนวนสุ่ม (xstore)"
 
 msgctxt "x86-flag"
 msgid "Random Number Generator enabled"
-msgstr ""
+msgstr "เปิดใช้งานตัวสร้างจำนวนสุ่ม"
 
 msgctxt "x86-flag"
 msgid "on-CPU crypto (xcrypt)"
-msgstr ""
+msgstr "การเข้ารหัสบน CPU (xcrypt)"
 
 msgctxt "x86-flag"
 msgid "on-CPU crypto enabled"
-msgstr ""
+msgstr "เปิดใช้งานการเข้ารหัสบน CPU"
 
 msgctxt "x86-flag"
 msgid "Advanced Cryptography Engine v2"
-msgstr ""
+msgstr "เอนจินการเข้ารหัสขั้นสูง v2"
 
 msgctxt "x86-flag"
 msgid "ACE v2 enabled"
-msgstr ""
+msgstr "เปิดใช้งาน ACE v2"
 
 msgctxt "x86-flag"
 msgid "PadLock Hash Engine"
-msgstr ""
+msgstr "เอนจินแฮช PadLock"
 
 msgctxt "x86-flag"
 msgid "PHE enabled"
-msgstr ""
+msgstr "เปิดใช้งาน PHE"
 
 msgctxt "x86-flag"
 msgid "PadLock Montgomery Multiplier"
-msgstr ""
+msgstr "ตัวคูณ Montgomery ของ PadLock"
 
 msgctxt "x86-flag"
 msgid "PMM enabled"
-msgstr ""
+msgstr "เปิดใช้งาน PMM"
 
 msgctxt "x86-flag"
 msgid "Load AH from Flags (LAHF) and Store AH into Flags (SAHF) in long mode"
-msgstr ""
+msgstr "โหลด AH จาก Flags (LAHF) และจัดเก็บ AH ลงใน Flags (SAHF) ในโหมด long"
 
 msgctxt "x86-flag"
 msgid "If yes HyperThreading not valid"
-msgstr ""
+msgstr "หากใช่ HyperThreading จะไม่ถูกต้อง"
 
 msgctxt "x86-flag"
 msgid "\"Secure virtual machine\": AMD-V"
-msgstr ""
+msgstr "\"เครื่องเสมือนที่ปลอดภัย\": AMD-V"
 
 msgctxt "x86-flag"
 msgid "Extended APIC space"
-msgstr ""
+msgstr "พื้นที่ APIC ขยาย"
 
 msgctxt "x86-flag"
 msgid "CR8 in 32-bit mode"
-msgstr ""
+msgstr "CR8 ในโหมด 32 บิต"
 
 msgctxt "x86-flag"
 msgid "Advanced Bit Manipulation"
-msgstr ""
+msgstr "การจัดการบิตขั้นสูง"
 
 msgctxt "x86-flag"
 msgid "SSE-4A"
@@ -3834,292 +3953,297 @@ msgid ""
 "indicates if a GP exception is generated when some legacy SSE instructions "
 "operate on unaligned data"
 msgstr ""
+"ระบุว่ามีการเกิดข้อยกเว้น GP เมื่อคำสั่ง SSE "
+"เวอร์ชันเก่าบางคำสั่งทำงานกับข้อมูลที่ไม่อยู่ในตำแหน่งที่จัดแนวแล้วหรือไม่"
 
 msgctxt "x86-flag"
 msgid "3DNow prefetch instructions"
-msgstr ""
+msgstr "คำสั่ง prefetch ของ 3DNow"
 
 msgctxt "x86-flag"
 msgid ""
 "indicates OS Visible Workaround, which allows the OS to work around processor"
 " errata."
 msgstr ""
+"ระบุว่าเป็นวิธีแก้ปัญหาที่ OS สามารถมองเห็นได้ ซึ่งช่วยให้ OS "
+"สามารถหลีกเลี่ยงข้อบกพร่องของโปรเซสเซอร์ได้"
 
 msgctxt "x86-flag"
 msgid "Instruction Based Sampling"
-msgstr ""
+msgstr "การสุ่มตัวอย่างแบบใช้คำสั่ง"
 
 msgctxt "x86-flag"
 msgid "extended AVX instructions"
-msgstr ""
+msgstr "คำสั่ง AVX แบบขยาย"
 
 msgctxt "x86-flag"
 msgid "SKINIT/STGI instructions"
-msgstr ""
+msgstr "คำสั่ง SKINIT/STGI"
 
 msgctxt "x86-flag"
 msgid "Watchdog timer"
-msgstr ""
+msgstr "ตัวจับเวลา Watchdog"
 
 msgctxt "x86-flag"
 msgid "Light Weight Profiling"
-msgstr ""
+msgstr "การวิเคราะห์โปรไฟล์แบบน้ำหนักเบา"
 
 msgctxt "x86-flag"
 msgid "4 operands MAC instructions"
-msgstr ""
+msgstr "คำสั่ง MAC ที่มีออปเพอรันด์ 4 ตัว"
 
 msgctxt "x86-flag"
 msgid "translation cache extension"
-msgstr ""
+msgstr "การขยายแคชการแปล"
 
 msgctxt "x86-flag"
 msgid "NodeId MSR"
-msgstr ""
+msgstr "โหนดไอดี เอ็มเอสอาร์"
 
 msgctxt "x86-flag"
 msgid "Trailing Bit Manipulation"
-msgstr ""
+msgstr "การจัดการบิตท้าย"
 
 msgctxt "x86-flag"
 msgid "Topology Extensions CPUID leafs"
-msgstr ""
+msgstr "ส่วนขยายโทโพโลยี CPUID leafs"
 
 msgctxt "x86-flag"
 msgid "Core Performance Counter Extensions"
-msgstr ""
+msgstr "ส่วนขยายตัวนับประสิทธิภาพคอร์"
 
 msgctxt "x86-flag"
 msgid "NB Performance Counter Extensions"
-msgstr ""
+msgstr "ส่วนขยายตัวนับประสิทธิภาพ NB"
 
 msgctxt "x86-flag"
 msgid "data breakpoint extension"
-msgstr ""
+msgstr "ส่วนขยายจุดหยุดข้อมูล"
 
 msgctxt "x86-flag"
 msgid "performance time-stamp counter"
-msgstr ""
+msgstr "ตัวนับเวลาประทับประสิทธิภาพ"
 
 msgctxt "x86-flag"
 msgid "L2 Performance Counter Extensions"
-msgstr ""
+msgstr "ส่วนขยายตัวนับประสิทธิภาพ L2"
 
 msgctxt "x86-flag"
 msgid "MWAIT extension (MONITORX/MWAITX)"
-msgstr ""
+msgstr "ส่วนขยาย MWAIT (MONITORX/MWAITX)"
 
 msgctxt "x86-flag"
 msgid "Intel CPUID Faulting"
-msgstr ""
+msgstr "การเกิดข้อผิดพลาด Intel CPUID"
 
 msgctxt "x86-flag"
 msgid "AMD Core Performance Boost"
-msgstr ""
+msgstr "AMD Core Performance Boost"
 
 msgctxt "x86-flag"
 msgid "IA32_ENERGY_PERF_BIAS support"
-msgstr ""
+msgstr "การรองรับ IA32_ENERGY_PERF_BIAS"
 
 msgctxt "x86-flag"
 msgid "AMD HW-PState"
-msgstr ""
+msgstr "AMD HW-PState"
 
 msgctxt "x86-flag"
 msgid "AMD ProcFeedbackInterface"
-msgstr ""
+msgstr "AMD ProcFeedbackInterface"
 
 msgctxt "x86-flag"
 msgid "Intel Processor Tracing"
-msgstr ""
+msgstr "การติดตามโปรเซสเซอร์อินเทล"
 
 msgctxt "x86-flag"
 msgid "Kernel PAge Table Isolation Enabled"
-msgstr ""
+msgstr "การแยก Kernel PAge Table เปิดใช้งาน"
 
 msgctxt "x86-flag"
 msgid "Set/clear IBRS on kernel entry/exit"
-msgstr ""
+msgstr "ตั้ง/ล้าง IBRS ที่จุดเข้า/ออกของเคอร์เนล"
 
 msgctxt "x86-flag"
 msgid "Speculative Store Bypass Disable"
-msgstr ""
+msgstr "การหลีกเลี่ยง Speculative Store ปิดใช้งาน"
 
 msgctxt "x86-flag"
 msgid "Indirect Branch Restricted Speculation"
-msgstr ""
+msgstr "การคาดการณ์แบบ Speculation สำหรับ Indirect Branch ที่ถูกจำกัด"
 
 msgctxt "x86-flag"
 msgid "Indirect Branch Prediction Barrier without guaranteed RSB flush"
 msgstr ""
+"สิ่งกีดขวางการคาดการณ์ Indirect Branch โดยไม่มีการ flush RSB ที่รับประกัน"
 
 msgctxt "x86-flag"
 msgid "Single Thread Indirect Branch Predictors"
-msgstr ""
+msgstr "ตัวคาดการณ์ Indirect Branch แบบเธรดเดียว"
 
 msgctxt "x86-flag"
 msgid "Enhanced IBRS"
-msgstr ""
+msgstr "IBRS แบบเสริม"
 
 msgctxt "x86-flag"
 msgid "Intel TPR Shadow"
-msgstr ""
+msgstr "อินเทล ทีพีอาร์ แชโดว์"
 
 msgctxt "x86-flag"
 msgid "Intel Virtual NMI"
-msgstr ""
+msgstr "Intel Virtual NMI"
 
 msgctxt "x86-flag"
 msgid "Intel FlexPriority"
-msgstr ""
+msgstr "Intel FlexPriority"
 
 msgctxt "x86-flag"
 msgid "Intel Extended Page Table"
-msgstr ""
+msgstr "ตารางหน้าขยายของอินเทล"
 
 msgctxt "x86-flag"
 msgid "Intel Virtual Processor ID"
-msgstr ""
+msgstr "ID โปรเซสเซอร์เสมือนของ Intel"
 
 msgctxt "x86-flag"
 msgid "prefer VMMCALL to VMCALL"
-msgstr ""
+msgstr "ให้เลือกใช้ VMMCALL แทน VMCALL"
 
 msgctxt "x86-flag"
 msgid "Intel Extended Page Table access-dirty bit"
-msgstr ""
+msgstr "บิต access-dirty ของ Intel Extended Page Table"
 
 msgctxt "x86-flag"
 msgid "AVX512 BFLOAT16 instructions"
-msgstr ""
+msgstr "คำสั่ง AVX512 BFLOAT16"
 
 msgctxt "x86-flag"
 msgid "{RD/WR}{FS/GS}BASE instructions"
-msgstr ""
+msgstr "{RD/WR}{FS/GS}คำสั่ง BASE"
 
 msgctxt "x86-flag"
 msgid "TSC adjustment MSR"
-msgstr ""
+msgstr "MSR สำหรับการปรับ TSC"
 
 msgctxt "x86-flag"
 msgid "Software Guard Extensions"
-msgstr ""
+msgstr "ส่วนขยายซอฟต์แวร์การ์ด"
 
 msgctxt "x86-flag"
 msgid "1st group bit manipulation extensions"
-msgstr ""
+msgstr "ส่วนขยายการจัดการบิตกลุ่มที่ 1"
 
 msgctxt "x86-flag"
 msgid "Hardware Lock Elision"
-msgstr ""
+msgstr "การละเว้นการล็อกฮาร์ดแวร์"
 
 msgctxt "x86-flag"
 msgid "AVX2 instructions"
-msgstr ""
+msgstr "คำสั่ง AVX2"
 
 msgctxt "x86-flag"
 msgid "Supervisor Mode Execution Protection"
-msgstr ""
+msgstr "การป้องกันการเรียกใช้ในโหมดซูพีเรอร์ไวเซอร์"
 
 msgctxt "x86-flag"
 msgid "2nd group bit manipulation extensions"
-msgstr ""
+msgstr "ส่วนขยายการจัดการบิตกลุ่มที่ 2"
 
 msgctxt "x86-flag"
 msgid "Enhanced REP MOVSB/STOSB"
-msgstr ""
+msgstr "REP MOVSB/STOSB แบบเพิ่มประสิทธิภาพ"
 
 msgctxt "x86-flag"
 msgid "Invalidate Processor Context ID"
-msgstr ""
+msgstr "ยกเลิกความถูกต้องของ ID บริบทโปรเซสเซอร์"
 
 msgctxt "x86-flag"
 msgid "Invalidate Processor Context ID (Single)"
-msgstr ""
+msgstr "ยกเลิกความถูกต้องของ ID บริบทโปรเซสเซอร์ (แบบเดี่ยว)"
 
 msgctxt "x86-flag"
 msgid "Restricted Transactional Memory"
-msgstr ""
+msgstr "หน่วยความจำแบบทรานแซกชันที่ถูกจำกัด"
 
 msgctxt "x86-flag"
 msgid "Cache QoS Monitoring"
-msgstr ""
+msgstr "การตรวจสอบ QoS ของแคช"
 
 msgctxt "x86-flag"
 msgid "Memory Protection Extension"
-msgstr ""
+msgstr "ส่วนขยายการป้องกันหน่วยความจำ"
 
 msgctxt "x86-flag"
 msgid "AVX-512 foundation"
-msgstr ""
+msgstr "รากฐาน AVX-512"
 
 msgctxt "x86-flag"
 msgid "AVX-512 Double/Quad instructions"
-msgstr ""
+msgstr "คำสั่ง AVX-512 แบบคู่/สี่เท่า"
 
 msgctxt "x86-flag"
 msgid "The RDSEED instruction"
-msgstr ""
+msgstr "คำสั่ง RDSEED"
 
 msgctxt "x86-flag"
 msgid "The ADCX and ADOX instructions"
-msgstr ""
+msgstr "คำสั่ง ADCX และ ADOX"
 
 msgctxt "x86-flag"
 msgid "Supervisor Mode Access Prevention"
-msgstr ""
+msgstr "การป้องกันการเข้าถึงโหมดซูเปอร์ไวเซอร์"
 
 msgctxt "x86-flag"
 msgid "AVX-512 Integer Fused Multiply-Add instructions"
-msgstr ""
+msgstr "คำสั่ง AVX-512 Integer Fused Multiply-Add"
 
 msgctxt "x86-flag"
 msgid "CLFLUSHOPT instruction"
-msgstr ""
+msgstr "คำสั่ง CLFLUSHOPT"
 
 msgctxt "x86-flag"
 msgid "CLWB instruction"
-msgstr ""
+msgstr "คำสั่ง CLWB"
 
 msgctxt "x86-flag"
 msgid "AVX-512 Prefetch"
-msgstr ""
+msgstr "การดึงข้อมูลล่วงหน้า AVX-512"
 
 msgctxt "x86-flag"
 msgid "AVX-512 Exponential and Reciprocal"
-msgstr ""
+msgstr "ฟังก์ชันเอ็กซ์โพเนนเชียลและรีซิปรอคัลของ AVX-512"
 
 msgctxt "x86-flag"
 msgid "AVX-512 Conflict Detection"
-msgstr ""
+msgstr "การตรวจจับความขัดแย้งของ AVX-512"
 
 msgctxt "x86-flag"
 msgid "SHA1/SHA256 Instruction Extensions"
-msgstr ""
+msgstr "ส่วนขยายคำสั่ง SHA1/SHA256"
 
 msgctxt "x86-flag"
 msgid "AVX-512 Byte/Word instructions"
-msgstr ""
+msgstr "คำสั่ง AVX-512 Byte/Word"
 
 msgctxt "x86-flag"
 msgid "AVX-512 128/256 Vector Length extensions"
-msgstr ""
+msgstr "ส่วนขยายความยาวเวกเตอร์ AVX-512 128/256"
 
 msgctxt "x86-flag"
 msgid "VERW clears CPU buffers"
-msgstr ""
+msgstr "VERW ล้างบัฟเฟอร์ CPU"
 
 msgctxt "x86-flag"
 msgid "Flush L1D cache"
-msgstr ""
+msgstr "ล้างแคช L1D"
 
 msgctxt "x86-flag"
 msgid "IA32_ARCH_CAPABILITIES MSR (Intel)"
-msgstr ""
+msgstr "IA32_ARCH_CAPABILITIES MSR (อินเทล)"
 
 msgctxt "x86-flag"
 msgid "Optimized XSAVE"
-msgstr ""
+msgstr "XSAVE ที่ปรับให้เหมาะสม"
 
 msgctxt "x86-flag"
 msgid "XSAVEC"
@@ -4127,7 +4251,7 @@ msgstr "XSAVEC"
 
 msgctxt "x86-flag"
 msgid "XGETBV with ECX = 1"
-msgstr ""
+msgstr "XGETBV โดยมี ECX = 1"
 
 msgctxt "x86-flag"
 msgid "XSAVES/XRSTORS"
@@ -4135,199 +4259,199 @@ msgstr "XSAVES/XRSTORS"
 
 msgctxt "x86-flag"
 msgid "LLC QoS"
-msgstr ""
+msgstr "LLC QoS"
 
 msgctxt "x86-flag"
 msgid "LLC occupancy monitoring"
-msgstr ""
+msgstr "การตรวจสอบการใช้งาน LLC"
 
 msgctxt "x86-flag"
 msgid "LLC total MBM monitoring"
-msgstr ""
+msgstr "การตรวจสอบ MBM รวมของ LLC"
 
 msgctxt "x86-flag"
 msgid "LLC local MBM monitoring"
-msgstr ""
+msgstr "การตรวจสอบ MBM ภายในเครื่องของ LLC"
 
 msgctxt "x86-flag"
 msgid "AC for split lock"
-msgstr ""
+msgstr "AC สำหรับ split lock"
 
 msgctxt "x86-flag"
 msgid "CLZERO instruction"
-msgstr ""
+msgstr "คำสั่ง CLZERO"
 
 msgctxt "x86-flag"
 msgid "instructions retired performance counter"
-msgstr ""
+msgstr "ตัวนับประสิทธิภาพสำหรับคำสั่งที่ถูกยกเลิกแล้ว"
 
 msgctxt "x86-flag"
 msgid "Always save/restore FP error pointers"
-msgstr ""
+msgstr "เก็บ/คืนตัวชี้ข้อผิดพลาด FP อยู่เสมอ"
 
 msgctxt "x86-flag"
 msgid "WBNOINVD instruction"
-msgstr ""
+msgstr "คำสั่ง WBNOINVD"
 
 msgctxt "x86-flag"
 msgid "digital thermal sensor"
-msgstr ""
+msgstr "เซ็นเซอร์อุณหภูมิแบบดิจิทัล"
 
 msgctxt "x86-flag"
 msgid "Intel Dynamic Acceleration"
-msgstr ""
+msgstr "การเร่งความเร็วแบบไดนามิกของอินเทล"
 
 msgctxt "x86-flag"
 msgid "Always Running APIC Timer"
-msgstr ""
+msgstr "ตัวจับเวลา APIC ทำงานอยู่ตลอดเวลา"
 
 msgctxt "x86-flag"
 msgid "Intel Power Limit Notification"
-msgstr ""
+msgstr "การแจ้งขีดจำกัดพลังงานของ Intel"
 
 msgctxt "x86-flag"
 msgid "Intel Package Thermal Status"
-msgstr ""
+msgstr "สถานะความร้อนของแพ็กเกจ Intel"
 
 msgctxt "x86-flag"
 msgid "Intel Hardware P-states"
-msgstr ""
+msgstr "โหมด P-state ของฮาร์ดแวร์ Intel"
 
 msgctxt "x86-flag"
 msgid "HWP notification"
-msgstr ""
+msgstr "การแจ้งเตือน HWP"
 
 msgctxt "x86-flag"
 msgid "HWP Activity Window"
-msgstr ""
+msgstr "หน้าต่างกิจกรรม HWP"
 
 msgctxt "x86-flag"
 msgid "HWP Energy Performance Preference"
-msgstr ""
+msgstr "การตั้งค่าความชอบด้านประสิทธิภาพพลังงานของ HWP"
 
 msgctxt "x86-flag"
 msgid "HWP package-level request"
-msgstr ""
+msgstr "คำขอในระดับแพ็กเกจของ HWP"
 
 msgctxt "x86-flag"
 msgid "AMD Nested Page Table support"
-msgstr ""
+msgstr "การรองรับ Nested Page Table ของ AMD"
 
 msgctxt "x86-flag"
 msgid "AMD LBR Virtualization support"
-msgstr ""
+msgstr "การรองรับ Virtualization ของ AMD LBR"
 
 msgctxt "x86-flag"
 msgid "AMD SVM locking MSR"
-msgstr ""
+msgstr "MSR การล็อกของ AMD SVM"
 
 msgctxt "x86-flag"
 msgid "AMD SVM next_rip save"
-msgstr ""
+msgstr "AMD SVM next_rip บันทึก"
 
 msgctxt "x86-flag"
 msgid "AMD TSC scaling support"
-msgstr ""
+msgstr "การรองรับการปรับขนาด AMD TSC"
 
 msgctxt "x86-flag"
 msgid "AMD VMCB clean bits support"
-msgstr ""
+msgstr "การรองรับ clean bits ของ AMD VMCB"
 
 msgctxt "x86-flag"
 msgid "AMD flush-by-ASID support"
-msgstr ""
+msgstr "การรองรับ flush-by-ASID ของ AMD"
 
 msgctxt "x86-flag"
 msgid "AMD Decode Assists support"
-msgstr ""
+msgstr "การรองรับ Decode Assists ของ AMD"
 
 msgctxt "x86-flag"
 msgid "AMD filtered pause intercept"
-msgstr ""
+msgstr "การดักจับ pause แบบกรองของ AMD"
 
 msgctxt "x86-flag"
 msgid "AMD pause filter threshold"
-msgstr ""
+msgstr "ค่าเกณฑ์ตัวกรอง pause ของ AMD"
 
 msgctxt "x86-flag"
 msgid "Virtual Interrupt Controller"
-msgstr ""
+msgstr "ตัวควบคุมการขัดจังหวะเสมือน"
 
 msgctxt "x86-flag"
 msgid "Virtual VMSAVE VMLOAD"
-msgstr ""
+msgstr "VMSAVE แบบเสมือน VMLOAD"
 
 msgctxt "x86-flag"
 msgid "AVX512 Vector Bit Manipulation instructions"
-msgstr ""
+msgstr "คำสั่งจัดการบิตเวกเตอร์ AVX512"
 
 msgctxt "x86-flag"
 msgid "User Mode Instruction Protection"
-msgstr ""
+msgstr "การป้องกันคำสั่งในโหมดผู้ใช้"
 
 msgctxt "x86-flag"
 msgid "Protection Keys for Userspace"
-msgstr ""
+msgstr "Protection Keys สำหรับ Userspace"
 
 msgctxt "x86-flag"
 msgid "OS Protection Keys Enable"
-msgstr ""
+msgstr "เปิดใช้งานคีย์การปกป้องระบบปฏิบัติการ"
 
 msgctxt "x86-flag"
 msgid "Additional AVX512 Vector Bit Manipulation instructions"
-msgstr ""
+msgstr "คำสั่งจัดการบิตเวกเตอร์ AVX512 เพิ่มเติม"
 
 msgctxt "x86-flag"
 msgid "Galois Field New instructions"
-msgstr ""
+msgstr "คำสั่งใหม่สำหรับฟิลด์กาโลอิส"
 
 msgctxt "x86-flag"
 msgid "Vector AES"
-msgstr ""
+msgstr "AES เวกเตอร์"
 
 msgctxt "x86-flag"
 msgid "Carry-Less Multiplication Double QuadWord"
-msgstr ""
+msgstr "การคูณแบบไม่มีคาร์รี ดับเบิลควอดเวิร์ด"
 
 msgctxt "x86-flag"
 msgid "Vector Neural Network Instructions"
-msgstr ""
+msgstr "คำสั่งเครือข่ายประสาทเวกเตอร์"
 
 msgctxt "x86-flag"
 msgid "Support for VPOPCNT[B,W] and VPSHUF-BITQMB instructions"
-msgstr ""
+msgstr "การรองรับคำสั่ง VPOPCNT[B,W] และ VPSHUF-BITQMB"
 
 msgctxt "x86-flag"
 msgid "POPCNT for vectors of DW/DQ"
-msgstr ""
+msgstr "POPCNT สำหรับเวกเตอร์ DW/DQ"
 
 msgctxt "x86-flag"
 msgid "RDPID instruction"
-msgstr ""
+msgstr "คำสั่ง RDPID"
 
 msgctxt "x86-flag"
 msgid "Software Guard Extensions Launch Control"
-msgstr ""
+msgstr "การควบคุมการเริ่มต้นของ Software Guard Extensions"
 
 msgctxt "x86-flag"
 msgid "MCA overflow recovery support"
-msgstr ""
+msgstr "การรองรับการฟื้นตัวจากโอเวอร์โฟลว์ MCA"
 
 msgctxt "x86-flag"
 msgid "uncorrectable error containment and recovery"
-msgstr ""
+msgstr "การกักกันและการฟื้นตัวจากข้อผิดพลาดที่ไม่สามารถแก้ไขได้"
 
 msgctxt "x86-flag"
 msgid "Scalable MCA"
-msgstr ""
+msgstr "MCA แบบขยายได้"
 
 msgctxt "x86-flag"
 msgid "Fast Short Rep Mov"
-msgstr ""
+msgstr "การเคลื่อนไหวสั้นความเร็วสูง"
 
 msgctxt "x86-flag"
 msgid "Intel F00F bug"
-msgstr ""
+msgstr "ข้อบกพร่อง Intel F00F"
 
 msgctxt "x86-flag"
 msgid "FPU FDIV"
@@ -4335,213 +4459,216 @@ msgstr "FPU FDIV"
 
 msgctxt "x86-flag"
 msgid "Cyrix 6x86 coma"
-msgstr ""
+msgstr "coma ของ Cyrix 6x86"
 
 msgctxt "x86-flag"
 msgid "AMD Erratum 383"
-msgstr ""
+msgstr "แก้ไข AMD 383"
 
 msgctxt "x86-flag"
 msgid "AMD Erratum 400"
-msgstr ""
+msgstr "แก้ไขข้อผิดพลาด AMD 400"
 
 msgctxt "x86-flag"
 msgid "Bad local APIC aka 11AP"
-msgstr ""
+msgstr "Bad local APIC หรือที่เรียกว่า 11AP"
 
 msgctxt "x86-flag"
 msgid "FXSAVE leaks FOP/FIP/FOP"
-msgstr ""
+msgstr "FXSAVE รั่วไหล FOP/FIP/FOP"
 
 msgctxt "x86-flag"
 msgid "AAI65, CLFLUSH required before MONITOR"
-msgstr ""
+msgstr "AAI65, CLFLUSH จำเป็นก่อน MONITOR"
 
 msgctxt "x86-flag"
 msgid "SYSRET doesn't fix up SS attrs"
-msgstr ""
+msgstr "SYSRET ไม่แก้ไขแอตทริบิวต์ SS"
 
 msgctxt "x86-flag"
 msgid "IRET to 16-bit SS corrupts ESP/RSP high bits"
-msgstr ""
+msgstr "IRET ไปยัง SS แบบ 16 บิตทำให้บิตสูงของ ESP/RSP เสียหาย"
 
 msgctxt "x86-flag"
 msgid "Nulling a selector preserves the base"
-msgstr ""
+msgstr "การทำให้ selector เป็น null จะรักษา base ไว้"
 
 msgctxt "x86-flag"
 msgid "SWAPGS without input dep on GS"
-msgstr ""
+msgstr "SWAPGS โดยไม่มีอินพุตขึ้นอยู่กับ GS"
 
 msgctxt "x86-flag"
 msgid "IPI required to wake up remote CPU"
-msgstr ""
+msgstr "จำเป็นต้องใช้ IPI เพื่อปลุก CPU ระยะไกล"
 
 msgctxt "x86-flag"
 msgid ""
 "CPU is affected by meltdown attack and needs kernel page table isolation"
 msgstr ""
+"CPU ได้รับผลกระทบจากการโจมตี meltdown และจำเป็นต้องมีการแยกตารางหน้า kernel"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by Spectre variant 1 attack with conditional branches"
 msgstr ""
+"CPU ได้รับผลกระทบจากการโจมตี Spectre variant 1 พร้อม conditional branches"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by Spectre variant 2 attack with indirect branches"
 msgstr ""
+"CPU ได้รับผลกระทบจากการโจมตี Spectre variant 2 พร้อม indirect branches"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by speculative store bypass attack"
-msgstr ""
+msgstr "CPU ได้รับผลกระทบจากการโจมตี speculative store bypass"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by L1 Terminal Fault"
-msgstr ""
+msgstr "CPU ได้รับผลกระทบจาก L1 Terminal Fault"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by Microarchitectual data sampling"
-msgstr ""
+msgstr "CPU ได้รับผลกระทบจากการสุ่มตัวอย่างข้อมูลในระดับไมโครอาร์คิเทกเจอร์"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by speculation through SWAPGS"
-msgstr ""
+msgstr "CPU ได้รับผลกระทบจากการคาดการณ์ผ่าน SWAPGS"
 
 msgctxt "x86-flag"
 msgid "CPU may incur MCE during certain page attribute changes"
-msgstr ""
+msgstr "CPU อาจเกิด MCE ระหว่างการเปลี่ยนแปลงแอตทริบิวต์หน้าบางประเภท"
 
 msgctxt "x86-flag"
 msgid "CPU may leak RNG bits if not mitigated"
-msgstr ""
+msgstr "CPU อาจรั่วไหลข้อมูล RNG bits หากไม่มีมาตรการบรรเทา"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by Proccesor MMIO Stale Data vulnerbilities"
-msgstr ""
+msgstr "CPU ได้รับผลกระทบจากช่องโหว่ Proccesor MMIO Stale Data"
 
 msgctxt "x86-flag"
 msgid "MMIO State Data status is unknown"
-msgstr ""
+msgstr "สถานะข้อมูลสถานะ MMIO เป็นที่ไม่ทราบ"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by RETBleed"
-msgstr ""
+msgstr "CPU ได้รับผลกระทบจาก RETBleed"
 
 msgctxt "x86-flag"
 msgid "EIBRS is vulnerable to Post Barrier Address Predictions"
-msgstr ""
+msgstr "EIBRS เปราะบางต่อการคาดการณ์ที่อยู่หลังบาเรีย"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by Gather Data Sampling"
-msgstr ""
+msgstr "CPU ได้รับผลกระทบจาก Gather Data Sampling"
 
 msgctxt "x86-flag"
 msgid "AMD BTB untrain RETs"
-msgstr ""
+msgstr "RETs ที่ไม่ได้ฝึกใน AMD BTB"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by Branch History Injection"
-msgstr ""
+msgstr "CPU ได้รับผลกระทบจาก Branch History Injection"
 
 msgctxt "x86-flag"
 msgid "IBPB omits return target predictions"
-msgstr ""
+msgstr "IBPB ละเว้นการคาดการณ์เป้าหมายการกลับ"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by Spectre variant 2 attack between user processes"
-msgstr ""
+msgstr "CPU ได้รับผลกระทบจากการโจมตี Spectre variant 2 ระหว่างโปรเซสของผู้ใช้"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by Indirect Target Selection"
-msgstr ""
+msgstr "CPU ได้รับผลกระทบจาก Indirect Target Selection"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by ITS, VMX is not affected"
-msgstr ""
+msgstr "CPU ได้รับผลกระทบจาก ITS, VMX ไม่ได้รับผลกระทบ"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by Transient Scheduler Attacks"
-msgstr ""
+msgstr "CPU ได้รับผลกระทบจากการโจมตี Transient Scheduler"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by VMSCAPE attacks from guests"
-msgstr ""
+msgstr "CPU ได้รับผลกระทบจากการโจมตี VMSCAPE จากเกสต์"
 
 msgctxt "x86-flag"
 msgid "temperature sensor"
-msgstr ""
+msgstr "เซ็นเซอร์อุณหภูมิ"
 
 msgctxt "x86-flag"
 msgid "frequency id control"
-msgstr ""
+msgstr "การควบคุม ID ความถี่"
 
 msgctxt "x86-flag"
 msgid "voltage id control"
-msgstr ""
+msgstr "การควบคุม ID แรงดันไฟฟ้า"
 
 msgctxt "x86-flag"
 msgid "thermal trip"
-msgstr ""
+msgstr "การตัดไฟเนื่องจากความร้อน"
 
 msgctxt "x86-flag"
 msgid "hardware thermal control"
-msgstr ""
+msgstr "การควบคุมความร้อนแบบฮาร์ดแวร์"
 
 msgctxt "x86-flag"
 msgid "software thermal control"
-msgstr ""
+msgstr "การควบคุมความร้อนแบบซอฟต์แวร์"
 
 msgctxt "x86-flag"
 msgid "100 MHz multiplier control"
-msgstr ""
+msgstr "การควบคุมตัวคูณ 100 MHz"
 
 msgctxt "x86-flag"
 msgid "hardware P-state control"
-msgstr ""
+msgstr "การควบคุมสถานะ P แบบฮาร์ดแวร์"
 
 msgctxt "x86-flag"
 msgid "core performance boost"
-msgstr ""
+msgstr "การเพิ่มประสิทธิภาพคอร์"
 
 msgctxt "x86-flag"
 msgid "Readonly aperf/mperf"
-msgstr ""
+msgstr "อ่านอย่างเดียว aperf/mperf"
 
 msgctxt "x86-flag"
 msgid "processor feedback interface"
-msgstr ""
+msgstr "อินเทอร์เฟซข้อมูลป้อนกลับของโปรเซสเซอร์"
 
 msgctxt "x86-flag"
 msgid "accumulated power mechanism"
-msgstr ""
+msgstr "กลไกการสะสมพลังงาน"
 
 msgid "Interfaces"
-msgstr ""
+msgstr "อินเทอร์เฟซ"
 
 msgid "IP Connections"
-msgstr ""
+msgstr "การเชื่อมต่อ IP"
 
 msgid "Routing Table"
-msgstr ""
+msgstr "ตารางเส้นทาง"
 
 msgid "ARP Table"
-msgstr ""
+msgstr "ตาราง ARP"
 
 msgid "DNS Servers"
-msgstr ""
+msgstr "เซิร์ฟเวอร์ DNS"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Statistics"
 msgstr "สถิติ"
 
 msgid "Shared Directories"
-msgstr ""
+msgstr "ไดเรกทอรีร่วม"
 
 # Matched against installed GNOME translation catalogs.
 msgid "IP Address"
 msgstr "ที่อยู่ไอพี"
 
 msgid "MAC Address"
-msgstr ""
+msgstr "ที่อยู่ MAC"
 
 msgid "SAMBA"
 msgstr "SAMBA"
@@ -4550,35 +4677,35 @@ msgid "NFS"
 msgstr "NFS"
 
 msgid "Name Servers"
-msgstr ""
+msgstr "เซิร์ฟเวอร์ชื่อ"
 
 msgid "Connections"
 msgstr "การเชื่อมต่อ"
 
 msgid "Local Address"
-msgstr ""
+msgstr "ที่อยู่ภายในเครือข่าย"
 
 msgid "Foreign Address"
-msgstr ""
+msgstr "ที่อยู่ภายนอกเครือข่าย"
 
 # Matched against installed GNOME translation catalogs.
 msgid "State"
 msgstr "สถานะ"
 
 msgid "Sent"
-msgstr ""
+msgstr "ส่ง"
 
 msgid "Received"
-msgstr ""
+msgstr "รับ"
 
 msgid "IP routing table"
-msgstr ""
+msgstr "ตารางเส้นทาง IP"
 
 msgid "Destination/Gateway"
-msgstr ""
+msgstr "จุดหมายปลายทาง/เกตเวย์"
 
 msgid "Mask"
-msgstr ""
+msgstr "มาสก์"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Network"
@@ -4586,6 +4713,7 @@ msgstr "เครือข่าย"
 
 msgid "Gathers information about this computer's network connection"
 msgstr ""
+"เก็บรวบรวมข้อมูลเกี่ยวกับการเชื่อมต่อเครือข่ายของคอมพิวเตอร์เครื่องนี้"
 
 msgctxt "wi-op-mode"
 msgid "Auto"
@@ -4593,23 +4721,23 @@ msgstr "อัตโนมัติ"
 
 msgctxt "wi-op-mode"
 msgid "Ad-Hoc"
-msgstr ""
+msgstr "แบบ Ad-Hoc"
 
 msgctxt "wi-op-mode"
 msgid "Managed"
-msgstr ""
+msgstr "แบบจัดการ"
 
 msgctxt "wi-op-mode"
 msgid "Master"
-msgstr ""
+msgstr "แบบ Master"
 
 msgctxt "wi-op-mode"
 msgid "Repeater"
-msgstr ""
+msgstr "แบบ Repeater"
 
 msgctxt "wi-op-mode"
 msgid "Secondary"
-msgstr ""
+msgstr "แบบ Secondary"
 
 msgctxt "wi-op-mode"
 msgid "(Unknown)"
@@ -4617,59 +4745,59 @@ msgstr "(ไม่ทราบ)"
 
 msgctxt "net-if-type"
 msgid "Ethernet"
-msgstr ""
+msgstr "อีเทอร์เน็ต"
 
 msgctxt "net-if-type"
 msgid "Loopback"
-msgstr ""
+msgstr "ลูปแบ็ก"
 
 msgctxt "net-if-type"
 msgid "Point-to-Point"
-msgstr ""
+msgstr "จุดต่อจุด"
 
 msgctxt "net-if-type"
 msgid "Wireless"
-msgstr ""
+msgstr "ไร้สาย"
 
 msgctxt "net-if-type"
 msgid "Virtual Point-to-Point (TUN)"
-msgstr ""
+msgstr "จุดต่อจุดเสมือน (TUN)"
 
 msgctxt "net-if-type"
 msgid "Ethernet (TAP)"
-msgstr ""
+msgstr "เอเทอร์เน็ต (TAP)"
 
 msgctxt "net-if-type"
 msgid "Parallel Line Internet Protocol"
-msgstr ""
+msgstr "โปรโตคอลอินเทอร์เน็ตบนสายขนาน"
 
 msgctxt "net-if-type"
 msgid "Infrared"
-msgstr ""
+msgstr "อินฟราเรด"
 
 msgctxt "net-if-type"
 msgid "Serial Line Internet Protocol"
-msgstr ""
+msgstr "โปรโตคอลอินเทอร์เน็ตบนสายอนุกรม"
 
 msgctxt "net-if-type"
 msgid "Integrated Services Digital Network"
-msgstr ""
+msgstr "เครือข่ายดิจิทัลบริการรวม"
 
 msgctxt "net-if-type"
 msgid "IPv6-over-IPv4 Tunnel"
-msgstr ""
+msgstr "อุโมงค์ IPv6-over-IPv4"
 
 msgctxt "net-if-type"
 msgid "VMWare Virtual Network Interface (NAT)"
-msgstr ""
+msgstr "อินเทอร์เฟซเครือข่ายเสมือนของ VMWare (NAT)"
 
 msgctxt "net-if-type"
 msgid "VMWare Virtual Network Interface"
-msgstr ""
+msgstr "อินเทอร์เฟซเครือข่ายเสมือนของ VMWare"
 
 msgctxt "net-if-type"
 msgid "Personal Area Network (PAN)"
-msgstr ""
+msgstr "เครือข่ายพื้นที่ส่วนบุคคล (PAN)"
 
 msgctxt "net-if-type"
 msgid "Bluetooth"
@@ -4677,66 +4805,66 @@ msgstr "Bluetooth"
 
 msgctxt "net-if-type"
 msgid "Bridge Interface"
-msgstr ""
+msgstr "อินเทอร์เฟซสะพาน"
 
 msgctxt "net-if-type"
 msgid "Hamachi Virtual Personal Network"
-msgstr ""
+msgstr "เครือข่ายส่วนตัวเสมือน Hamachi"
 
 msgctxt "net-if-type"
 msgid "Intermediate Functional Block"
-msgstr ""
+msgstr "บล็อกฟังก์ชันระดับกลาง"
 
 msgctxt "net-if-type"
 msgid "GRE Network Tunnel"
-msgstr ""
+msgstr "อุโมงค์เครือข่าย GRE"
 
 msgctxt "net-if-type"
 msgid "Mesh Network"
-msgstr ""
+msgstr "เครือข่ายแบบเมช"
 
 msgctxt "net-if-type"
 msgid "Wireless Master Interface"
-msgstr ""
+msgstr "อินเทอร์เฟซหลักไร้สาย"
 
 msgctxt "net-if-type"
 msgid "VirtualBox Virtual Network Interface"
-msgstr ""
+msgstr "อินเทอร์เฟซเครือข่ายเสมือน VirtualBox"
 
 msgctxt "net-if-type"
 msgid "Wireless (WAN)"
-msgstr ""
+msgstr "ไร้สาย (WAN)"
 
 msgctxt "net-if-type"
 msgid "(Unknown)"
 msgstr "(ไม่ทราบ)"
 
 msgid "Network Interfaces"
-msgstr ""
+msgstr "อินเทอร์เฟซเครือข่าย"
 
 msgid "None Found"
-msgstr ""
+msgstr "ไม่พบ"
 
 msgid "Network Adapter Properties"
-msgstr ""
+msgstr "คุณสมบัติอะแดปเตอร์เครือข่าย"
 
 msgid "Interface Type"
-msgstr ""
+msgstr "ประเภทอินเทอร์เฟซ"
 
 msgid "Hardware Address (MAC)"
-msgstr ""
+msgstr "ที่อยู่ฮาร์ดแวร์ (MAC)"
 
 msgid "MTU"
 msgstr "MTU"
 
 msgid "Transfer Details"
-msgstr ""
+msgstr "รายละเอียดการถ่ายโอน"
 
 msgid "Bytes Received"
-msgstr ""
+msgstr "ไบต์ที่รับ"
 
 msgid "Bytes Sent"
-msgstr ""
+msgstr "ไบต์ที่ส่ง"
 
 msgid "dBm"
 msgstr "dBm"
@@ -4745,87 +4873,87 @@ msgid "mW"
 msgstr "mW"
 
 msgid "Wireless Properties"
-msgstr ""
+msgstr "คุณสมบัติไร้สาย"
 
 msgid "Network Name (SSID)"
-msgstr ""
+msgstr "ชื่อเครือข่าย (SSID)"
 
 msgid "Bit Rate"
-msgstr ""
+msgstr "อัตราบิต"
 
 msgid "Transmission Power"
-msgstr ""
+msgstr "กำลังส่ง"
 
 msgid "Link Quality"
-msgstr ""
+msgstr "คุณภาพการเชื่อมต่อ"
 
 msgid "Signal / Noise"
-msgstr ""
+msgstr "สัญญาณ / นอยซ์"
 
 msgid "Internet Protocol (IPv4)"
-msgstr ""
+msgstr "โปรโตคอลอินเทอร์เน็ต (IPv4)"
 
 msgid "(Not set)"
-msgstr ""
+msgstr "(ยังไม่ได้กำหนด)"
 
 msgid "Broadcast Address"
-msgstr ""
+msgstr "ที่อยู่บรอดแคสต์"
 
 msgid "Benchmark stopped"
-msgstr ""
+msgstr "Benchmark หยุดแล้ว"
 
 msgid "Benchmark failed. Check that the required tools are installed."
-msgstr ""
+msgstr "Benchmark ล้มเหลว โปรดตรวจสอบว่าได้ติดตั้งเครื่องมือที่จำเป็นแล้ว"
 
 msgid "Running benchmark…"
-msgstr ""
+msgstr "กำลังรัน benchmark…"
 
 # Matched against installed GNOME translation catalogs.
 msgid "_Stop"
 msgstr "_หยุด"
 
 msgid "System information and benchmarks for UFlinux, based on HardInfo2."
-msgstr ""
+msgstr "ข้อมูลระบบและ benchmark สำหรับ UFlinux โดยอิงจาก HardInfo2"
 
 msgid "_Generate Report"
-msgstr ""
+msgstr "_สร้างรายงาน"
 
 msgid "_Download Data…"
-msgstr ""
+msgstr "_ดาวน์โหลดข้อมูล…"
 
 msgid "_Copy to Clipboard"
-msgstr ""
+msgstr "_คัดลอกไปยังคลิปบอร์ด"
 
 msgid "Search _Pages"
-msgstr ""
+msgstr "ค้นหา _หน้า"
 
 msgid "_Refresh"
-msgstr ""
+msgstr "_รีเฟรช"
 
 msgid "Show _Side Pane"
-msgstr ""
+msgstr "แสดง _แผงด้านข้าง"
 
 # Matched against installed GNOME translation catalogs.
 msgid "_Search"
 msgstr "_การค้นหา"
 
 msgid "Download Data on _Startup"
-msgstr ""
+msgstr "ดาวน์โหลดข้อมูลเมื่อ _เริ่มต้นระบบ"
 
 msgid "Project _Website"
-msgstr ""
+msgstr "เว็บไซต์ _โปรเจกต์"
 
 msgid "HardInfo2 User _Guide"
-msgstr ""
+msgstr "HardInfo2 คู่มือผู้ใช้ (_G)"
 
 msgid "Open in _Store"
-msgstr ""
+msgstr "เปิดใน _Store"
 
 msgid "_Report bug"
-msgstr ""
+msgstr "_รายงานข้อบกพร่อง"
 
 msgid "_About System Information"
-msgstr ""
+msgstr "_เกี่ยวกับข้อมูลระบบ"
 
 # Matched against installed GNOME translation catalogs.
 msgid "_Quit"
@@ -4844,63 +4972,64 @@ msgid "Main Menu"
 msgstr "เมนูหลัก"
 
 msgid "Find in Table"
-msgstr ""
+msgstr "ค้นหาในตาราง"
 
 msgid "Find in table"
-msgstr ""
+msgstr "ค้นหาในตาราง"
 
 msgid "Search pages"
-msgstr ""
+msgstr "ค้นหาหน้า"
 
 msgid "No matching pages"
-msgstr ""
+msgstr "ไม่มีหน้าที่ตรงกัน"
 
 msgid "Could not generate the report"
-msgstr ""
+msgstr "ไม่สามารถสร้างรายงานได้"
 
 msgid "Could not save report"
-msgstr ""
+msgstr "ไม่สามารถบันทึกรายงานได้"
 
 # Matched against installed GNOME translation catalogs.
 msgid "_Close"
 msgstr "ปิ_ด"
 
 msgid "Report saved"
-msgstr ""
+msgstr "บันทึกรายงานแล้ว"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Open"
 msgstr "เปิด"
 
 msgid "Generating report…"
-msgstr ""
+msgstr "กำลังสร้างรายงาน…"
 
 msgid "Save Report"
-msgstr ""
+msgstr "บันทึกรายงาน"
 
 msgid "Generate Report"
-msgstr ""
+msgstr "สร้างรายงาน"
 
 msgid "_Save…"
-msgstr ""
+msgstr "_บันทึก…"
 
 msgid "Plain Text"
-msgstr ""
+msgstr "ข้อความธรรมดา"
 
 msgid "Shell Dump"
-msgstr ""
+msgstr "เชลล์ดัมพ์"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Format"
 msgstr "รูปแบบ"
 
 msgid "Sections"
-msgstr ""
+msgstr "ส่วนต่างๆ"
 
 msgid ""
 "Reports may contain personal data. Only existing benchmark results are "
 "included."
 msgstr ""
+"รายงานอาจมีข้อมูลส่วนบุคคล รวมเฉพาะผลการทดสอบเบนช์มาร์กที่มีอยู่เท่านั้น"
 
 msgid "All"
 msgstr "ทั้งหมด"
@@ -4913,41 +5042,41 @@ msgid "Copied to clipboard"
 msgstr "คัดลอกไปยังคลิปบอร์ดแล้ว"
 
 msgid "Copy All Text"
-msgstr ""
+msgstr "คัดลอกข้อความทั้งหมด"
 
 msgid "Copy Selected Row"
-msgstr ""
+msgstr "คัดลอกระเบียนที่เลือก"
 
 msgid "Copy All Rows"
-msgstr ""
+msgstr "คัดลอกระเบียนทั้งหมด"
 
 msgid "URL"
 msgstr "URL"
 
 msgid "Support URL"
-msgstr ""
+msgstr "รองรับ URL"
 
 msgid "Wikipedia"
 msgstr "Wikipedia"
 
 msgid "Progress"
-msgstr ""
+msgstr "ความคืบหน้า"
 
 msgid "Extra1"
-msgstr ""
+msgstr "เพิ่มเติม1"
 
 msgid "Extra2"
-msgstr ""
+msgstr "เอ็กซ์ตร้า2"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Unavailable"
 msgstr "ใช้งานไม่ได้"
 
 msgid "No information available"
-msgstr ""
+msgstr "ไม่มีข้อมูลให้"
 
 msgid "System Overview"
-msgstr ""
+msgstr "ภาพรวมระบบ"
 
 msgid "Hardware"
 msgstr "ฮาร์ดแวร์"
@@ -4957,33 +5086,33 @@ msgid "Software"
 msgstr "ซอฟต์แวร์"
 
 msgid "Information unavailable"
-msgstr ""
+msgstr "ข้อมูลไม่พร้อมใช้งาน"
 
 msgid "Dismiss"
 msgstr "ปิด"
 
 msgid "Run Benchmark"
-msgstr ""
+msgstr "เรียกใช้ Benchmark"
 
 msgid "No data available"
-msgstr ""
+msgstr "ไม่มีข้อมูลให้"
 
 msgid "No entries were found for this section. Refresh to check again."
-msgstr ""
+msgstr "ไม่พบรายการสำหรับส่วนนี้ โปรดรีเฟรชเพื่อตรวจสอบอีกครั้ง"
 
 #, c-format
 msgid "Invalid download for %s"
-msgstr ""
+msgstr "การดาวน์โหลดไม่ถูกต้องสำหรับ %s"
 
 msgid "Data downloaded"
-msgstr ""
+msgstr "ข้อมูลถูกดาวน์โหลดแล้ว"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Cancel"
 msgstr "ยกเลิก"
 
 msgid "Download Data"
-msgstr ""
+msgstr "ดาวน์โหลดข้อมูล"
 
 msgid "Download"
 msgstr "ดาวน์โหลด"
@@ -4992,3 +5121,5 @@ msgid ""
 "Download databases from HardInfo2. Hardware details and benchmark results "
 "stay on this computer."
 msgstr ""
+"ดาวน์โหลดฐานข้อมูลจาก HardInfo2 "
+"รายละเอียดฮาร์ดแวร์และผลการทดสอบประสิทธิภาพจะยังคงอยู่ในคอมพิวเตอร์เครื่องนี้"

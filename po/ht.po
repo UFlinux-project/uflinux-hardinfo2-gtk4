@@ -12,10 +12,10 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=(0);\n"
 
 msgid "Little Endian"
-msgstr ""
+msgstr "Ti Endyen"
 
 msgid "Big Endian"
-msgstr ""
+msgstr "Big Endian"
 
 msgid "Frequency Scaling"
 msgstr "Echèl Frekans"
@@ -198,7 +198,7 @@ msgid "Unknown chassis type"
 msgstr "Kalite chasi ki pa konnen"
 
 msgid "Desktop"
-msgstr ""
+msgstr "Bout ekran"
 
 msgid "Low-profile Desktop"
 msgstr "Desktop Profil Ba"
@@ -231,7 +231,7 @@ msgid "All-in-one"
 msgstr "Tout-an-yon"
 
 msgid "Subnotebook"
-msgstr ""
+msgstr "Soubnòtbook"
 
 msgid "Space-saving"
 msgstr "Ekonomize espas"
@@ -273,7 +273,7 @@ msgid "AdvancedTCA"
 msgstr "AdvancedTCA"
 
 msgid "Blade"
-msgstr ""
+msgstr "Lame"
 
 msgid "Blade Enclosing"
 msgstr "Enklosi Blade"
@@ -285,7 +285,7 @@ msgid "Convertible"
 msgstr "Konvètib"
 
 msgid "Detachable"
-msgstr ""
+msgstr "Ki ka detache"
 
 msgid "IoT Gateway"
 msgstr "Pòtay IoT"
@@ -294,10 +294,10 @@ msgid "Embedded PC"
 msgstr "PC entegre"
 
 msgid "Mini PC"
-msgstr ""
+msgstr "Mini PC"
 
 msgid "Stick PC"
-msgstr ""
+msgstr "Stick PC"
 
 #, c-format
 msgid ""
@@ -531,7 +531,7 @@ msgstr "kiB"
 
 #, c-format
 msgid "%d-bit"
-msgstr ""
+msgstr "%d-bit"
 
 msgid "Benchmark Result"
 msgstr "Rezilta referans"
@@ -589,7 +589,7 @@ msgid "Pointer Size"
 msgstr "Gwosè Pwenèt"
 
 msgid "Benchmark"
-msgstr ""
+msgstr "Referans"
 
 msgid "Result"
 msgstr "Rezilta"
@@ -622,16 +622,16 @@ msgid "CPU Blowfish (Multi-core)"
 msgstr "CPU Blowfish (Plizyè kò)"
 
 msgid "CPU Zlib"
-msgstr ""
+msgstr "CPU Zlib"
 
 msgid "CPU CryptoHash"
-msgstr ""
+msgstr "CPU CryptoHash"
 
 msgid "CPU Fibonacci"
-msgstr ""
+msgstr "CPU Fibonacci"
 
 msgid "CPU N-Queens"
-msgstr ""
+msgstr "CPU N-Queen"
 
 msgid "FPU FFT"
 msgstr "FPU FFT"
@@ -874,7 +874,7 @@ msgid "ltrace"
 msgstr "ltrace"
 
 msgid "Powershell"
-msgstr ""
+msgstr "Powershell"
 
 msgid "Not found"
 msgstr "Pa jwenn"
@@ -1019,7 +1019,7 @@ msgid "Disabled"
 msgstr "Dezaktive"
 
 msgid "Logo"
-msgstr ""
+msgstr "Logo"
 
 msgid "belongs to distro and may be reg. trademark"
 msgstr "apati distro a epi ka yon mak komèsyal anrejistre"
@@ -1269,7 +1269,7 @@ msgstr "Zouti <i><b>glxinfo</b></i> Mesa obligatwa pou enfòmasyon OpenGL."
 msgid ""
 "Vulkan's <i><b>vulkaninfo</b></i> utility is required for Vulkan "
 "information."
-msgstr ""
+msgstr "Zouti <i><b>vulkaninfo</b></i> Vulkan nesesè pou enfòmasyon Vulkan."
 
 msgid "Audio Adapter"
 msgstr "Adaptè Odyo"
@@ -1521,7 +1521,7 @@ msgid "Update kernel module icon table"
 msgstr "Mete ajou tab ikòn modil nwayo a"
 
 msgid "[Parameters]\n"
-msgstr ""
+msgstr "[Paramèt]\n"
 
 msgid "(Not available)"
 msgstr "(Pa disponib)"
@@ -1560,7 +1560,7 @@ msgid "GNU C Library"
 msgstr "Bibliyotèk GNU C"
 
 msgid "musl C Library"
-msgstr ""
+msgstr "Bibliyotèk musl C"
 
 msgid "uClibc or uClibc-ng"
 msgstr "uClibc oswa uClibc-ng"
@@ -1569,13 +1569,13 @@ msgid "diet libc"
 msgstr "diet libc"
 
 msgid "GNOME Shell "
-msgstr ""
+msgstr "GNOME Shell "
 
 msgid "Version: "
 msgstr "Vèsyon: "
 
 msgid "MATE Desktop Environment "
-msgstr ""
+msgstr "Anviwònman Desktop MATE "
 
 #, c-format
 msgid "Unknown (Window Manager: %s)"
@@ -1725,7 +1725,7 @@ msgid "A copy of <i><b>pci.ids</b></i> is not available on the system."
 msgstr "Yon kopi <i><b>pci.ids</b></i> pa disponib sou sistèm nan."
 
 msgid "A full <i><b>pci.ids</b></i> is not available on the system."
-msgstr ""
+msgstr "Yon <i><b>pci.ids</b></i> konplè pa disponib sou sistèm nan."
 
 msgid ""
 "Ensure hardinfo2 service is enabled+started: sudo systemctl enable hardinfo2"
@@ -1989,7 +1989,7 @@ msgid "Architecture"
 msgstr "Achitekti"
 
 msgid "Variant"
-msgstr ""
+msgstr "Varyant"
 
 msgid "Capabilities"
 msgstr "Kapasite"
@@ -2014,6 +2014,14 @@ msgid ""
 "Model Number=%s\n"
 "Serial Number=%s\n"
 msgstr ""
+"\n"
+"[Batri: %s]\n"
+"Eta=%s (chaj: %s)\n"
+"Kapasite=%s / %s (%.2f%%)\n"
+"Teknoloji Batri=%s (%s)\n"
+"Manifakti=%s\n"
+"Nimewo Modèl=%s\n"
+"Nimewo Seri=%s\n"
 
 #, c-format
 msgid ""
@@ -2024,6 +2032,12 @@ msgid ""
 "Voltage now=%.3f V\n"
 "Voltage max design=%.3f V\n"
 msgstr ""
+"\n"
+"[Alimantasyon kouran AC: %s]\n"
+"An liy=%s\n"
+"Kalite kouran AC=%s\n"
+"Vòltaj kounye a=%.3f V\n"
+"Vòltaj maksimòm konsepsyon=%.3f V\n"
 
 #, c-format
 msgid ""
@@ -2056,6 +2070,22 @@ msgid ""
 "Model Number=%s\n"
 "Serial Number=%s\n"
 msgstr ""
+"\n"
+"[Batri: %s]\n"
+"Eta=%s\n"
+"Kapasite=%s %% / %s\n"
+"Itilizasyon Batri=%.0f W\n"
+"Tan ki rete=%02dh %02dm\n"
+"Sante Batri=%.0f %%\n"
+"Enèji Konsepsyon Nòmal=%.3f Wh\n"
+"Enèji Aktyèl Nòmal=%.3f Wh\n"
+"Kapasite Konsepsyon Nòmal=%.3f Ah\n"
+"Kapasite Aktyèl Nòmal=%.3f Ah\n"
+"Vòltaj Konsepsyon=%.3f V\n"
+"Teknoloji Batri=%s\n"
+"Manifakti=%s\n"
+"Nimewo Modèl=%s\n"
+"Nimewo Seri=%s\n"
 
 #, c-format
 msgid ""
@@ -2067,6 +2097,13 @@ msgid ""
 "APM driver version=%s\n"
 "APM BIOS version=%s\n"
 msgstr ""
+"\n"
+"[Batri (APM)]\n"
+"Chaj=%d%%\n"
+"Chaj ki rete=%s sou %s\n"
+"Itilizasyon=%s\n"
+"Vèsyon chofè APM=%s\n"
+"Vèsyon BIOS APM=%s\n"
 
 #, c-format
 msgid ""
@@ -2077,6 +2114,12 @@ msgid ""
 "APM driver version=%s\n"
 "APM BIOS version=%s\n"
 msgstr ""
+"\n"
+"[Batri (APM)]\n"
+"Chaj=%d%%\n"
+"Itilizasyon=%s\n"
+"Vèsyon chofè APM=%s\n"
+"Vèsyon BIOS APM=%s\n"
 
 msgid ""
 "[No batteries]\n"
@@ -2200,7 +2243,7 @@ msgid "No DMI available"
 msgstr "Pa gen DMI disponib"
 
 msgid "<b><i>dmidecode</i></b> package installed"
-msgstr ""
+msgstr "<b><i>dmidecode</i></b> pake enstale"
 
 msgid ""
 "Add yourself to hardinfo2 group: sudo usermod -a -G hardinfo2 $USER\n"
@@ -2304,49 +2347,49 @@ msgid "Extra metadata can be exposed about this device"
 msgstr "Yo ka ekspoze meta done siplemantè sou aparèy sa a"
 
 msgid "DeviceId"
-msgstr ""
+msgstr "Id Dispozitif"
 
 msgid "Guid"
-msgstr ""
+msgstr "Gid"
 
 msgid "Plugin"
-msgstr ""
+msgstr "Pwogram entegre"
 
 msgid "Flags"
-msgstr ""
+msgstr "Flag"
 
 msgid "VendorId"
-msgstr ""
+msgstr "Id Founisè"
 
 msgid "VersionBootloader"
-msgstr ""
+msgstr "VèsyonBootloader"
 
 msgid "Icon"
-msgstr ""
+msgstr "Ikòn"
 
 msgid "InstallDuration"
-msgstr ""
+msgstr "DuréeEnstalasyon"
 
 msgid "Created"
-msgstr ""
+msgstr "Kreye"
 
 msgid "Checksum"
-msgstr ""
+msgstr "Kontwòl chèk"
 
 msgid "Protocol"
-msgstr ""
+msgstr "Pwotokòl"
 
 msgid "Firmware List"
 msgstr "Lis firmwè"
 
 msgid "Requires the <i><b>fwupd</b></i> daemon."
-msgstr ""
+msgstr "Rekòmande demoun <i><b>fwupd</b></i>."
 
 msgid "SVendor"
-msgstr ""
+msgstr "SVandè"
 
 msgid "SDevice"
-msgstr ""
+msgstr "SDevice"
 
 msgid "PCI Express"
 msgstr "PCI Express"
@@ -2424,7 +2467,7 @@ msgid "Features"
 msgstr "Karakteristik"
 
 msgid "Bus"
-msgstr ""
+msgstr "Otobis"
 
 msgid "Connected to"
 msgstr "Konekte ak"
@@ -2455,7 +2498,7 @@ msgid "Week %d of %d"
 msgstr "Semèn %d nan %d"
 
 msgid "Ok"
-msgstr ""
+msgstr "Oke"
 
 msgid "Fail"
 msgstr "Echèk"
@@ -2497,7 +2540,7 @@ msgid "EDID Meta"
 msgstr "Meta EDID"
 
 msgid "bytes"
-msgstr ""
+msgstr "bayt"
 
 msgid "Extension Blocks"
 msgstr "Blòk Ekstansyon"
@@ -2551,10 +2594,10 @@ msgid "PA-RISC Processor"
 msgstr "Pwosesè PA-RISC"
 
 msgid "HVersion"
-msgstr ""
+msgstr "Vèsyon H"
 
 msgid "SVersion"
-msgstr ""
+msgstr "SVersion"
 
 msgid "Link Width"
 msgstr "Lajè lyen"
@@ -2615,7 +2658,7 @@ msgstr ""
 "Pa gen okenn bibliyotèk CUPS ki apwopriye ki jwenn="
 
 msgid "[Printers (CUPS)]\n"
-msgstr ""
+msgstr "[Enprimant (CUPS)]\n"
 
 msgid ""
 "[Printers]\n"
@@ -2625,19 +2668,19 @@ msgstr ""
 "Pa gen okenn enprimant yo jwenn=\n"
 
 msgid "uarch"
-msgstr ""
+msgstr "uarch"
 
 msgctxt "rv-ext"
 msgid "RISC-V 32-bit"
-msgstr ""
+msgstr "RISC-V 32-bit"
 
 msgctxt "rv-ext"
 msgid "RISC-V 64-bit"
-msgstr ""
+msgstr "RISC-V 64 bit"
 
 msgctxt "rv-ext"
 msgid "RISC-V 128-bit"
-msgstr ""
+msgstr "RISC-V 128-bit"
 
 msgctxt "rv-ext"
 msgid "Base embedded integer instructions (15 registers)"
@@ -2943,7 +2986,7 @@ msgid "Offline Seek Performance"
 msgstr "Pèfòmans Rechèch Offline"
 
 msgid "Disk Shift"
-msgstr ""
+msgstr "Disk Shift"
 
 msgid "G-Sense Error Rate"
 msgstr "To Erè G-Sense"
@@ -3111,11 +3154,11 @@ msgstr "Nòmal"
 
 #, c-format
 msgid "Warning >80%% used"
-msgstr ""
+msgstr "Avètisman >80%% itilize"
 
 #, c-format
 msgid "Failing >90%% used"
-msgstr ""
+msgstr "Echèk >90%% itilize"
 
 #, c-format
 msgid ""
@@ -3194,6 +3237,8 @@ msgid ""
 "\n"
 "[SCSI Disks]\n"
 msgstr ""
+"\n"
+"[Disk SCSI]\n"
 
 #, c-format
 msgid ""
@@ -3213,11 +3258,20 @@ msgid ""
 "ID=%d\n"
 "LUN=%d\n"
 msgstr ""
+"Tip=%s\n"
+"Revizyon=%s\n"
+"[Kontwolè SCSI]\n"
+"Kontwolè=scsi%d\n"
+"Chanèl=%d\n"
+"ID=%d\n"
+"LUN=%d\n"
 
 msgid ""
 "\n"
 "[IDE Disks]\n"
 msgstr ""
+"\n"
+"[Disk IDE]\n"
 
 #, c-format
 msgid "Driver=%s\n"
@@ -3429,7 +3483,7 @@ msgstr "Auto-snoop CPU"
 
 msgctxt "x86-flag"
 msgid "Hyper-Threading"
-msgstr ""
+msgstr "Iper-Threadage"
 
 msgctxt "x86-flag"
 msgid "Automatic clock control (Thermal Monitor)"
@@ -3457,7 +3511,7 @@ msgstr "Kapab multipwosesis."
 
 msgctxt "x86-flag"
 msgid "Execute Disable"
-msgstr ""
+msgstr "Egzekite Enfim"
 
 msgctxt "x86-flag"
 msgid "AMD MMX extensions"
@@ -3514,7 +3568,7 @@ msgstr "ARR Cyrix (= MTRR)"
 
 msgctxt "x86-flag"
 msgid "Centaur MCRs (= MTRRs)"
-msgstr ""
+msgstr "MCR Centaur (= MTRR)"
 
 msgctxt "x86-flag"
 msgid "TSC ticks at a constant rate"
@@ -3530,7 +3584,7 @@ msgstr "Timer Toujou K ap Kouri"
 
 msgctxt "x86-flag"
 msgid "Intel Architectural PerfMon"
-msgstr ""
+msgstr "Intel Architectural PerfMon"
 
 msgctxt "x86-flag"
 msgid "Precise-Event Based Sampling"
@@ -3598,7 +3652,7 @@ msgstr "CPU a gen tchek machin ki ka rekiperé"
 
 msgctxt "x86-flag"
 msgid "SSE-3 (\"Prescott New Instructions\")"
-msgstr ""
+msgstr "SSE-3 (\"Enstriksyon Nouvo Prescott\")"
 
 msgctxt "x86-flag"
 msgid ""
@@ -3618,7 +3672,7 @@ msgstr "Sipò Monitor/Mwait (suplemant Intel SSE3)"
 
 msgctxt "x86-flag"
 msgid "CPL Qual. Debug Store"
-msgstr ""
+msgstr "Depo Depibaj Kalifikasyon CPL"
 
 msgctxt "x86-flag"
 msgid "Hardware virtualization, Intel VMX"
@@ -3889,7 +3943,7 @@ msgstr "Defo Intel CPUID"
 
 msgctxt "x86-flag"
 msgid "AMD Core Performance Boost"
-msgstr ""
+msgstr "AMD Core Performance Boost"
 
 msgctxt "x86-flag"
 msgid "IA32_ENERGY_PERF_BIAS support"
@@ -3897,11 +3951,11 @@ msgstr "Sipò IA32_ENERGY_PERF_BIAS"
 
 msgctxt "x86-flag"
 msgid "AMD HW-PState"
-msgstr ""
+msgstr "AMD HW-PState"
 
 msgctxt "x86-flag"
 msgid "AMD ProcFeedbackInterface"
-msgstr ""
+msgstr "AMD ProcFeedbackInterface"
 
 msgctxt "x86-flag"
 msgid "Intel Processor Tracing"
@@ -3937,23 +3991,23 @@ msgstr "IBRS Amelyore"
 
 msgctxt "x86-flag"
 msgid "Intel TPR Shadow"
-msgstr ""
+msgstr "Intel TPR Shadow"
 
 msgctxt "x86-flag"
 msgid "Intel Virtual NMI"
-msgstr ""
+msgstr "Intel Virtual NMI"
 
 msgctxt "x86-flag"
 msgid "Intel FlexPriority"
-msgstr ""
+msgstr "Intel FlexPriority"
 
 msgctxt "x86-flag"
 msgid "Intel Extended Page Table"
-msgstr ""
+msgstr "Tabaj Paj Ekstann Intel"
 
 msgctxt "x86-flag"
 msgid "Intel Virtual Processor ID"
-msgstr ""
+msgstr "ID Pwosesè Vityèl Intel"
 
 msgctxt "x86-flag"
 msgid "prefer VMMCALL to VMCALL"
@@ -3977,7 +4031,7 @@ msgstr "MSR ajisteman TSC"
 
 msgctxt "x86-flag"
 msgid "Software Guard Extensions"
-msgstr ""
+msgstr "Ekstansyon Garanti Lojisyèl"
 
 msgctxt "x86-flag"
 msgid "1st group bit manipulation extensions"
@@ -4109,7 +4163,7 @@ msgstr "XSAVES/XRSTORS"
 
 msgctxt "x86-flag"
 msgid "LLC QoS"
-msgstr ""
+msgstr "Kwasite Sèvis LLC"
 
 msgctxt "x86-flag"
 msgid "LLC occupancy monitoring"
@@ -4297,7 +4351,7 @@ msgstr "MCA eskalab"
 
 msgctxt "x86-flag"
 msgid "Fast Short Rep Mov"
-msgstr ""
+msgstr "Mouvman Repetisyon Kout rapid"
 
 msgctxt "x86-flag"
 msgid "Intel F00F bug"
@@ -4313,11 +4367,11 @@ msgstr "Koma Cyrix 6x86"
 
 msgctxt "x86-flag"
 msgid "AMD Erratum 383"
-msgstr ""
+msgstr "Erratum AMD 383"
 
 msgctxt "x86-flag"
 msgid "AMD Erratum 400"
-msgstr ""
+msgstr "Erratum AMD 400"
 
 msgctxt "x86-flag"
 msgid "Bad local APIC aka 11AP"
@@ -4478,7 +4532,7 @@ msgstr "amelyorasyon pèfòmans nwayo"
 
 msgctxt "x86-flag"
 msgid "Readonly aperf/mperf"
-msgstr ""
+msgstr "Sèlman lekti aperf/mperf"
 
 msgctxt "x86-flag"
 msgid "processor feedback interface"
@@ -4549,7 +4603,7 @@ msgid "Destination/Gateway"
 msgstr "Destinasyon/Pòtay"
 
 msgid "Mask"
-msgstr ""
+msgstr "Mask"
 
 msgid "Network"
 msgstr "Rezo"
@@ -4563,7 +4617,7 @@ msgstr "Otomatik"
 
 msgctxt "wi-op-mode"
 msgid "Ad-Hoc"
-msgstr ""
+msgstr "Ad-Hoc"
 
 msgctxt "wi-op-mode"
 msgid "Managed"
@@ -4587,11 +4641,11 @@ msgstr "(Enkoni)"
 
 msgctxt "net-if-type"
 msgid "Ethernet"
-msgstr ""
+msgstr "Ethernet"
 
 msgctxt "net-if-type"
 msgid "Loopback"
-msgstr ""
+msgstr "Loopback"
 
 msgctxt "net-if-type"
 msgid "Point-to-Point"
@@ -4607,7 +4661,7 @@ msgstr "Pwen-a-pwen vityèl (TUN)"
 
 msgctxt "net-if-type"
 msgid "Ethernet (TAP)"
-msgstr ""
+msgstr "Ethernet (TAP)"
 
 msgctxt "net-if-type"
 msgid "Parallel Line Internet Protocol"
@@ -4896,10 +4950,10 @@ msgid "Progress"
 msgstr "Pwogrè"
 
 msgid "Extra1"
-msgstr ""
+msgstr "Ekstra1"
 
 msgid "Extra2"
-msgstr ""
+msgstr "Ekstra2"
 
 msgid "Unavailable"
 msgstr "Pa disponib"

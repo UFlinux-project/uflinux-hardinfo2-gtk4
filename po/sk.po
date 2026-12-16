@@ -21,13 +21,13 @@ msgid "Frequency Scaling"
 msgstr "Štandardizácia frekvencie"
 
 msgid "Minimum"
-msgstr ""
+msgstr "Minimálne"
 
 msgid "kHz"
 msgstr "kHz"
 
 msgid "Maximum"
-msgstr ""
+msgstr "Maximálny"
 
 msgid "Current"
 msgstr "Aktuálny"
@@ -224,7 +224,7 @@ msgid "Laptop"
 msgstr "Notebook"
 
 msgid "Notebook"
-msgstr ""
+msgstr "Zápisník"
 
 msgid "Handheld"
 msgstr "Prenosný"
@@ -236,7 +236,7 @@ msgid "All-in-one"
 msgstr "Všetko v jednom"
 
 msgid "Subnotebook"
-msgstr ""
+msgstr "Podzápisník"
 
 msgid "Space-saving"
 msgstr "Úsporový"
@@ -284,7 +284,7 @@ msgid "Blade Enclosing"
 msgstr "Ochranné pouzdro pre Blade"
 
 msgid "Tablet"
-msgstr ""
+msgstr "Tablieta"
 
 msgid "Convertible"
 msgstr "Premenlivý"
@@ -299,10 +299,10 @@ msgid "Embedded PC"
 msgstr "Vnútorný PC"
 
 msgid "Mini PC"
-msgstr ""
+msgstr "Mini PC"
 
 msgid "Stick PC"
-msgstr ""
+msgstr "Stick PC"
 
 #, c-format
 msgid ""
@@ -552,7 +552,7 @@ msgstr "kiB"
 
 #, c-format
 msgid "%d-bit"
-msgstr ""
+msgstr "%d-bit"
 
 msgid "Benchmark Result"
 msgstr "Výsledok benchmarku"
@@ -646,16 +646,16 @@ msgid "CPU Blowfish (Multi-core)"
 msgstr "CPU Blowfish (viacjadrový)"
 
 msgid "CPU Zlib"
-msgstr ""
+msgstr "CPU Zlib"
 
 msgid "CPU CryptoHash"
-msgstr ""
+msgstr "CPU CryptoHash"
 
 msgid "CPU Fibonacci"
-msgstr ""
+msgstr "CPU Fibonacci"
 
 msgid "CPU N-Queens"
-msgstr ""
+msgstr "CPU N-kráľovné"
 
 msgid "FPU FFT"
 msgstr "FPU FFT"
@@ -903,14 +903,14 @@ msgid "ltrace"
 msgstr "ltrace"
 
 msgid "Powershell"
-msgstr ""
+msgstr "Powershell"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Not found"
 msgstr "Nenájdené"
 
 msgid "Program"
-msgstr ""
+msgstr "Program"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Version"
@@ -1177,7 +1177,7 @@ msgid "Current Display Name"
 msgstr "Aktuálny názov zobrazenia"
 
 msgid "X Server"
-msgstr ""
+msgstr "X server"
 
 msgid "Vendor"
 msgstr "Výrobca"
@@ -1378,7 +1378,7 @@ msgid "Address"
 msgstr "Adresa"
 
 msgid "E-mail"
-msgstr ""
+msgstr "E-mail"
 
 msgid "Territory"
 msgstr "Teritorium"
@@ -1590,7 +1590,7 @@ msgid "Update kernel module icon table"
 msgstr "Aktualizácia tabuľky ikon modulov jádra"
 
 msgid "[Parameters]\n"
-msgstr ""
+msgstr "[Parameteri]\n"
 
 msgid "(Not available)"
 msgstr "(Nedostupné)"
@@ -1641,7 +1641,7 @@ msgid "diet libc"
 msgstr "diet libc"
 
 msgid "GNOME Shell "
-msgstr ""
+msgstr "GNOME Shell "
 
 msgid "Version: "
 msgstr "Verzia: "
@@ -1726,7 +1726,7 @@ msgid "USB Devices"
 msgstr "Zariadenia USB"
 
 msgid "Firmware"
-msgstr ""
+msgstr "Firmvér"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Battery"
@@ -1742,7 +1742,7 @@ msgid "Memory Devices"
 msgstr "Zariadenia pamäte"
 
 msgid "Device Tree"
-msgstr ""
+msgstr "Strom zariadenia"
 
 msgid "Resources"
 msgstr "Zdroje"
@@ -1767,7 +1767,7 @@ msgid "Serial Number"
 msgstr "Sériové číslo"
 
 msgid "Model"
-msgstr ""
+msgstr "Model"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Devices"
@@ -1934,15 +1934,15 @@ msgstr "64x64->128-bit F2m násobenie (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Crypto:AES (arch>=8)"
-msgstr ""
+msgstr "Kryptografia:AES (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Crypto:SHA1 (arch>=8)"
-msgstr ""
+msgstr "Crypto:SHA1 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Crypto:SHA2 (arch>=8)"
-msgstr ""
+msgstr "Crypto:SHA2 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "CRC32 checksum instructions (arch>=8)"
@@ -2067,7 +2067,7 @@ msgid "Architecture"
 msgstr "Architektúra"
 
 msgid "Variant"
-msgstr ""
+msgstr "Varianta"
 
 msgid "Capabilities"
 msgstr "Schopnosti"
@@ -2079,7 +2079,7 @@ msgid "Logical CPU Config"
 msgstr "Logické nastavenie CPU"
 
 msgid "Socket:Core"
-msgstr ""
+msgstr "Zásuvka:Jadro"
 
 #, c-format
 msgid ""
@@ -2092,6 +2092,14 @@ msgid ""
 "Model Number=%s\n"
 "Serial Number=%s\n"
 msgstr ""
+"\n"
+"[Batéria: %s]\n"
+"Stav=%s (zaťaženie: %s)\n"
+"Kapacita=%s / %s (%.2f%%)\n"
+"Technológia batérie=%s (%s)\n"
+"Výrobca=%s\n"
+"Číslo modelu=%s\n"
+"Sériové číslo=%s\n"
 
 #, c-format
 msgid ""
@@ -2102,6 +2110,12 @@ msgid ""
 "Voltage now=%.3f V\n"
 "Voltage max design=%.3f V\n"
 msgstr ""
+"\n"
+"[Zdroj striedavého prúdu: %s]\n"
+"Online=%s\n"
+"Typ zdroja striedavého prúdu=%s\n"
+"Napätie teraz=%.3f V\n"
+"Maximálne projektované napätie=%.3f V\n"
 
 #, c-format
 msgid ""
@@ -2134,6 +2148,22 @@ msgid ""
 "Model Number=%s\n"
 "Serial Number=%s\n"
 msgstr ""
+"\n"
+"[Batéria: %s]\n"
+"Stav=%s\n"
+"Kapacita=%s %% / %s\n"
+"Využitie batérie=%.0f W\n"
+"Zvyšný čas=%02dh %02dm\n"
+"Stav batérie=%.0f %%\n"
+"Návrhová plná energia=%.3f Wh\n"
+"Aktuálna plná energia=%.3f Wh\n"
+"Návrhová plná kapacita=%.3f Ah\n"
+"Aktuálna plná kapacita=%.3f Ah\n"
+"Návrhové napätie=%.3f V\n"
+"Technológia batérie=%s\n"
+"Výrobca=%s\n"
+"Číslo modelu=%s\n"
+"Sériové číslo=%s\n"
 
 #, c-format
 msgid ""
@@ -2145,6 +2175,13 @@ msgid ""
 "APM driver version=%s\n"
 "APM BIOS version=%s\n"
 msgstr ""
+"\n"
+"[Batéria (APM)]\n"
+"Nabíjanie=%d%%\n"
+"Zvyšok nabitia=%s z %s\n"
+"Použitie=%s\n"
+"Verzia ovládača APM=%s\n"
+"APM BIOS verzia=%s\n"
 
 #, c-format
 msgid ""
@@ -2155,6 +2192,12 @@ msgid ""
 "APM driver version=%s\n"
 "APM BIOS version=%s\n"
 msgstr ""
+"\n"
+"[Batéria (APM)]\n"
+"Nabíjanie=%d%%\n"
+"Použitie=%s\n"
+"Verzia ovládača APM=%s\n"
+"APM BIOS verzia=%s\n"
 
 msgid ""
 "[No batteries]\n"
@@ -2382,19 +2425,19 @@ msgid "Extra metadata can be exposed about this device"
 msgstr "O tomto zariadení možno odhaliť ďalšie metadáta"
 
 msgid "DeviceId"
-msgstr ""
+msgstr "DeviceId"
 
 msgid "Guid"
-msgstr ""
+msgstr "Guid"
 
 msgid "Plugin"
-msgstr ""
+msgstr "Plugin"
 
 msgid "Flags"
 msgstr "Flagy"
 
 msgid "VendorId"
-msgstr ""
+msgstr "VendorId"
 
 msgid "VersionBootloader"
 msgstr "VerziaBootloader"
@@ -2423,10 +2466,10 @@ msgid "Requires the <i><b>fwupd</b></i> daemon."
 msgstr "Vyžaduje daemon <i><b>fwupd</b></i>."
 
 msgid "SVendor"
-msgstr ""
+msgstr "SVendor"
 
 msgid "SDevice"
-msgstr ""
+msgstr "SDevice"
 
 msgid "PCI Express"
 msgstr "PCI Express"
@@ -2506,7 +2549,7 @@ msgid "Features"
 msgstr "Funkcie"
 
 msgid "Bus"
-msgstr ""
+msgstr "Autobus"
 
 msgid "Connected to"
 msgstr "Spojené s"
@@ -2537,7 +2580,7 @@ msgid "Week %d of %d"
 msgstr "Týždeň %d z %d"
 
 msgid "Ok"
-msgstr ""
+msgstr "Dobře"
 
 msgid "Fail"
 msgstr "Neúspech"
@@ -2576,7 +2619,7 @@ msgid "Manufacture Date"
 msgstr "Dátum výroby"
 
 msgid "EDID Meta"
-msgstr ""
+msgstr "EDID meta"
 
 # Matched against installed GNOME translation catalogs.
 msgid "bytes"
@@ -2619,7 +2662,7 @@ msgid "DisplayID Strings"
 msgstr "Stringy DisplayID"
 
 msgid "Hex Dump"
-msgstr ""
+msgstr "Hex dump"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Data"
@@ -2635,10 +2678,10 @@ msgid "PA-RISC Processor"
 msgstr "Procesor PA-RISC"
 
 msgid "HVersion"
-msgstr ""
+msgstr "HVerzia"
 
 msgid "SVersion"
-msgstr ""
+msgstr "SVerzia"
 
 msgid "Link Width"
 msgstr "Šírka linky"
@@ -2700,7 +2743,7 @@ msgstr ""
 "Nie je nájdená vhodná knižnica CUPS="
 
 msgid "[Printers (CUPS)]\n"
-msgstr ""
+msgstr "[Tlačiarne (CUPS)]\n"
 
 msgid ""
 "[Printers]\n"
@@ -2710,19 +2753,19 @@ msgstr ""
 "Žiadne tlačiareň nenájdené=\n"
 
 msgid "uarch"
-msgstr ""
+msgstr "uarch"
 
 msgctxt "rv-ext"
 msgid "RISC-V 32-bit"
-msgstr ""
+msgstr "RISC-V 32-bitový"
 
 msgctxt "rv-ext"
 msgid "RISC-V 64-bit"
-msgstr ""
+msgstr "RISC-V 64-bit"
 
 msgctxt "rv-ext"
 msgid "RISC-V 128-bit"
-msgstr ""
+msgstr "RISC-V 128-bitový"
 
 msgctxt "rv-ext"
 msgid "Base embedded integer instructions (15 registers)"
@@ -2911,7 +2954,7 @@ msgid "XMP"
 msgstr "XMP"
 
 msgid "Serial Presence Detect (SPD)"
-msgstr ""
+msgstr "Serial Presence Detect (SPD)"
 
 msgid "SPD Revision"
 msgstr "SPD revízia"
@@ -3322,6 +3365,8 @@ msgid ""
 "\n"
 "[SCSI Disks]\n"
 msgstr ""
+"\n"
+"[SCSI disky]\n"
 
 #, c-format
 msgid ""
@@ -3341,15 +3386,24 @@ msgid ""
 "ID=%d\n"
 "LUN=%d\n"
 msgstr ""
+"Typ=%s\n"
+"Revízia=%s\n"
+"[SCSI ovládač]\n"
+"Ovládač=scsi%d\n"
+"Kanál=%d\n"
+"ID=%d\n"
+"LUN=%d\n"
 
 msgid ""
 "\n"
 "[IDE Disks]\n"
 msgstr ""
+"\n"
+"[IDE disky]\n"
 
 #, c-format
 msgid "Driver=%s\n"
-msgstr ""
+msgstr "Ovládač=%s\n"
 
 #, c-format
 msgid ""
@@ -3555,11 +3609,11 @@ msgstr "SSE2"
 
 msgctxt "x86-flag"
 msgid "CPU self snoop"
-msgstr ""
+msgstr "Self-snoop CPU"
 
 msgctxt "x86-flag"
 msgid "Hyper-Threading"
-msgstr ""
+msgstr "Hyper-Threading"
 
 msgctxt "x86-flag"
 msgid "Automatic clock control (Thermal Monitor)"
@@ -3590,7 +3644,7 @@ msgstr "Schopnosť multiprocesovania."
 
 msgctxt "x86-flag"
 msgid "Execute Disable"
-msgstr ""
+msgstr "Spusti zakázať"
 
 msgctxt "x86-flag"
 msgid "AMD MMX extensions"
@@ -3660,19 +3714,19 @@ msgstr "SMP jádro pracujúce na UP"
 
 msgctxt "x86-flag"
 msgid "Always-Running Timer"
-msgstr ""
+msgstr "Timer, ktorý beží neustále"
 
 msgctxt "x86-flag"
 msgid "Intel Architectural PerfMon"
-msgstr ""
+msgstr "Intel Architectural PerfMon"
 
 msgctxt "x86-flag"
 msgid "Precise-Event Based Sampling"
-msgstr ""
+msgstr "Vzorkovanie založené na presných udalostiach"
 
 msgctxt "x86-flag"
 msgid "Branch Trace Store"
-msgstr ""
+msgstr "Pamäť pre sledovanie vetiev"
 
 msgctxt "x86-flag"
 msgid "rep microcode works well"
@@ -3732,7 +3786,7 @@ msgstr "CPU má obnoviteľné kontroly stroja"
 
 msgctxt "x86-flag"
 msgid "SSE-3 (\"Prescott New Instructions\")"
-msgstr ""
+msgstr "SSE-3 (\"Prescott New Instructions\")"
 
 msgctxt "x86-flag"
 msgid ""
@@ -3834,7 +3888,7 @@ msgstr "Tsc časový spúšťač"
 
 msgctxt "x86-flag"
 msgid "Advanced Encryption Standard"
-msgstr ""
+msgstr "Pokročilý štandard šifrovania"
 
 msgctxt "x86-flag"
 msgid "Advanced Encryption Standard (New Instructions)"
@@ -3847,7 +3901,7 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "Advanced Vector Extensions"
-msgstr ""
+msgstr "Pokročilé vektorové rozšírenia"
 
 msgctxt "x86-flag"
 msgid "16-bit fp conversions (CVT16)"
@@ -3980,7 +4034,7 @@ msgstr "rozšírenie cache pre preklad"
 
 msgctxt "x86-flag"
 msgid "NodeId MSR"
-msgstr ""
+msgstr "NodeId MSR"
 
 msgctxt "x86-flag"
 msgid "Trailing Bit Manipulation"
@@ -4020,7 +4074,7 @@ msgstr "Intel CPUID chyby"
 
 msgctxt "x86-flag"
 msgid "AMD Core Performance Boost"
-msgstr ""
+msgstr "AMD Core Performance Boost"
 
 msgctxt "x86-flag"
 msgid "IA32_ENERGY_PERF_BIAS support"
@@ -4028,15 +4082,15 @@ msgstr "podpora IA32_ENERGY_PERF_BIAS"
 
 msgctxt "x86-flag"
 msgid "AMD HW-PState"
-msgstr ""
+msgstr "AMD HW-PState"
 
 msgctxt "x86-flag"
 msgid "AMD ProcFeedbackInterface"
-msgstr ""
+msgstr "AMD ProcFeedbackInterface"
 
 msgctxt "x86-flag"
 msgid "Intel Processor Tracing"
-msgstr ""
+msgstr "Sledovanie procesora Intel"
 
 msgctxt "x86-flag"
 msgid "Kernel PAge Table Isolation Enabled"
@@ -4068,23 +4122,23 @@ msgstr "Vylepšený IBRS"
 
 msgctxt "x86-flag"
 msgid "Intel TPR Shadow"
-msgstr ""
+msgstr "Intel TPR Shadow"
 
 msgctxt "x86-flag"
 msgid "Intel Virtual NMI"
-msgstr ""
+msgstr "Intel Virtual NMI"
 
 msgctxt "x86-flag"
 msgid "Intel FlexPriority"
-msgstr ""
+msgstr "Intel FlexPriority"
 
 msgctxt "x86-flag"
 msgid "Intel Extended Page Table"
-msgstr ""
+msgstr "Rozšírená tabuľka stránok Intel"
 
 msgctxt "x86-flag"
 msgid "Intel Virtual Processor ID"
-msgstr ""
+msgstr "ID virtuálneho procesora Intel"
 
 msgctxt "x86-flag"
 msgid "prefer VMMCALL to VMCALL"
@@ -4092,7 +4146,7 @@ msgstr "prefer VMMCALL pred VMCALL"
 
 msgctxt "x86-flag"
 msgid "Intel Extended Page Table access-dirty bit"
-msgstr ""
+msgstr "Bit access-dirty tabuľky rozšírených stránok Intel"
 
 msgctxt "x86-flag"
 msgid "AVX512 BFLOAT16 instructions"
@@ -4108,7 +4162,7 @@ msgstr "MSR pre úpravu TSC"
 
 msgctxt "x86-flag"
 msgid "Software Guard Extensions"
-msgstr ""
+msgstr "Rozšírenia softvérového zabezpečenia"
 
 msgctxt "x86-flag"
 msgid "1st group bit manipulation extensions"
@@ -4116,7 +4170,7 @@ msgstr "Rozšírenia manipulácie bitmi 1. skupiny"
 
 msgctxt "x86-flag"
 msgid "Hardware Lock Elision"
-msgstr ""
+msgstr "Eliminácia hardvérových zámkov"
 
 msgctxt "x86-flag"
 msgid "AVX2 instructions"
@@ -4220,7 +4274,7 @@ msgstr "Vyčistenie L1D cache"
 
 msgctxt "x86-flag"
 msgid "IA32_ARCH_CAPABILITIES MSR (Intel)"
-msgstr ""
+msgstr "MSR IA32_ARCH_CAPABILITIES (Intel)"
 
 msgctxt "x86-flag"
 msgid "Optimized XSAVE"
@@ -4240,7 +4294,7 @@ msgstr "XSAVES/XRSTORS"
 
 msgctxt "x86-flag"
 msgid "LLC QoS"
-msgstr ""
+msgstr "QoS LLC"
 
 msgctxt "x86-flag"
 msgid "LLC occupancy monitoring"
@@ -4280,7 +4334,7 @@ msgstr "digitálny tepelný senzor"
 
 msgctxt "x86-flag"
 msgid "Intel Dynamic Acceleration"
-msgstr ""
+msgstr "Intel Dynamic Acceleration"
 
 msgctxt "x86-flag"
 msgid "Always Running APIC Timer"
@@ -4288,27 +4342,27 @@ msgstr "APIC timer vždy aktívny"
 
 msgctxt "x86-flag"
 msgid "Intel Power Limit Notification"
-msgstr ""
+msgstr "Oznámenie o limite výkonu Intel"
 
 msgctxt "x86-flag"
 msgid "Intel Package Thermal Status"
-msgstr ""
+msgstr "Teplotný stav balenia Intel"
 
 msgctxt "x86-flag"
 msgid "Intel Hardware P-states"
-msgstr ""
+msgstr "Hardvérové stavy P od Intelu"
 
 msgctxt "x86-flag"
 msgid "HWP notification"
-msgstr ""
+msgstr "Oznámenie HWP"
 
 msgctxt "x86-flag"
 msgid "HWP Activity Window"
-msgstr ""
+msgstr "Okno aktivity HWP"
 
 msgctxt "x86-flag"
 msgid "HWP Energy Performance Preference"
-msgstr ""
+msgstr "Preferencia energetickej výkonnosti HWP"
 
 msgctxt "x86-flag"
 msgid "HWP package-level request"
@@ -4328,7 +4382,7 @@ msgstr "AMD SVM lockovanie MSR"
 
 msgctxt "x86-flag"
 msgid "AMD SVM next_rip save"
-msgstr ""
+msgstr "AMD SVM next_rip save"
 
 msgctxt "x86-flag"
 msgid "AMD TSC scaling support"
@@ -4611,7 +4665,7 @@ msgstr "zvýšenie výkonu jadra"
 
 msgctxt "x86-flag"
 msgid "Readonly aperf/mperf"
-msgstr ""
+msgstr "Len na čítanie aperf/mperf"
 
 msgctxt "x86-flag"
 msgid "processor feedback interface"
@@ -4700,7 +4754,7 @@ msgstr "Automatické"
 
 msgctxt "wi-op-mode"
 msgid "Ad-Hoc"
-msgstr ""
+msgstr "Ad-hoc"
 
 msgctxt "wi-op-mode"
 msgid "Managed"
@@ -4708,7 +4762,7 @@ msgstr "Spravované"
 
 msgctxt "wi-op-mode"
 msgid "Master"
-msgstr ""
+msgstr "Majster"
 
 msgctxt "wi-op-mode"
 msgid "Repeater"
@@ -4724,11 +4778,11 @@ msgstr "(Neznáme)"
 
 msgctxt "net-if-type"
 msgid "Ethernet"
-msgstr ""
+msgstr "Ethernet"
 
 msgctxt "net-if-type"
 msgid "Loopback"
-msgstr ""
+msgstr "Loopback"
 
 msgctxt "net-if-type"
 msgid "Point-to-Point"
@@ -4744,7 +4798,7 @@ msgstr "Virtuálny Point-to-Point (TUN)"
 
 msgctxt "net-if-type"
 msgid "Ethernet (TAP)"
-msgstr ""
+msgstr "Ethernet (TAP)"
 
 msgctxt "net-if-type"
 msgid "Parallel Line Internet Protocol"
@@ -4992,7 +5046,7 @@ msgid "Plain Text"
 msgstr "Jednoduchý text"
 
 msgid "Shell Dump"
-msgstr ""
+msgstr "Výstup Shellu"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Format"
@@ -5041,10 +5095,10 @@ msgid "Progress"
 msgstr "Pokrok"
 
 msgid "Extra1"
-msgstr ""
+msgstr "Extra1"
 
 msgid "Extra2"
-msgstr ""
+msgstr "Extra2"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Unavailable"

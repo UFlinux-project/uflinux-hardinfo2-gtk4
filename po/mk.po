@@ -325,6 +325,16 @@ msgid ""
 "  Locale         :  %s\n"
 "  Compiled for   :  %s\n"
 msgstr ""
+"Опции за време на компајлирање:\n"
+"  Верзија за издавање:  %s (%s)\n"
+"  Верзија на LibSoup:  %s\n"
+"  Верзија на OpenGL :  %s\n"
+"  Верзија на Vulkan :  %s\n"
+"  Верзија на GTK    :  %s\n"
+"  Податоци           :  %s\n"
+"  Библиотека        :  %s\n"
+"  Локал         :  %s\n"
+"  Компајлирано за   :  %s\n"
 
 #, c-format
 msgid "Unknown benchmark ``%s''\n"
@@ -628,16 +638,16 @@ msgid "CPU Blowfish (Multi-core)"
 msgstr "CPU Blowfish (Више јадра)"
 
 msgid "CPU Zlib"
-msgstr ""
+msgstr "ЦПУ Злиб"
 
 msgid "CPU CryptoHash"
-msgstr ""
+msgstr "CPU Криптохеш"
 
 msgid "CPU Fibonacci"
-msgstr ""
+msgstr "ЦПУ Фибоначи"
 
 msgid "CPU N-Queens"
-msgstr ""
+msgstr "CPU N-кралици"
 
 msgid "FPU FFT"
 msgstr "FPU FFT"
@@ -713,7 +723,7 @@ msgid "Results in FPS. Higher is better."
 msgstr "Резултати во FPS. Повисоко е подобро."
 
 msgid "GPU Benchmarking..."
-msgstr ""
+msgstr "Бенчмаркирање на GPU..."
 
 # Matched against installed GNOME translation catalogs.
 msgid "Summary"
@@ -884,7 +894,7 @@ msgid "ltrace"
 msgstr "ltrace"
 
 msgid "Powershell"
-msgstr ""
+msgstr "ПауерШел"
 
 msgid "Not found"
 msgstr "Не е најдено"
@@ -1289,14 +1299,19 @@ msgid ""
 "X.org's <i><b>xrandr</b></i> utility provides additional details when "
 "available."
 msgstr ""
+"Алатката <i><b>xrandr</b></i> на X.org обезбедува дополнителни детали кога "
+"се достапни."
 
 msgid ""
 "Mesa's <i><b>glxinfo</b></i> utility is required for OpenGL information."
 msgstr ""
+"Алатката <i><b>glxinfo</b></i> на Mesa е потребна за информации за OpenGL."
 
 msgid ""
 "Vulkan's <i><b>vulkaninfo</b></i> utility is required for Vulkan information."
 msgstr ""
+"Алатката <i><b>vulkaninfo</b></i> на Vulkan е потребна за информации за "
+"Vulkan."
 
 msgid "Audio Adapter"
 msgstr "Аудио адаптер"
@@ -1578,7 +1593,7 @@ msgid "Update kernel module icon table"
 msgstr "Ажурирање на табелата со икони на модулите на јадрото"
 
 msgid "[Parameters]\n"
-msgstr ""
+msgstr "[Параметри]\n"
 
 msgid "(Not available)"
 msgstr "(Недостапно)"
@@ -1627,13 +1642,13 @@ msgid "diet libc"
 msgstr "diet libc"
 
 msgid "GNOME Shell "
-msgstr ""
+msgstr "GNOME Shell "
 
 msgid "Version: "
 msgstr "Верзија: "
 
 msgid "MATE Desktop Environment "
-msgstr ""
+msgstr "MATE работна средина "
 
 #, c-format
 msgid "Unknown (Window Manager: %s)"
@@ -1783,10 +1798,10 @@ msgid "Gathers information about hardware devices"
 msgstr "Собира информации за хардверските уреди"
 
 msgid "A copy of <i><b>pci.ids</b></i> is not available on the system."
-msgstr ""
+msgstr "Копија од <i><b>pci.ids</b></i> не е достапна на системот."
 
 msgid "A full <i><b>pci.ids</b></i> is not available on the system."
-msgstr ""
+msgstr "Целосен <i><b>pci.ids</b></i> не е достапен на системот."
 
 msgid ""
 "Ensure hardinfo2 service is enabled+started: sudo systemctl enable hardinfo2 "
@@ -2080,6 +2095,14 @@ msgid ""
 "Model Number=%s\n"
 "Serial Number=%s\n"
 msgstr ""
+"\n"
+"[Батерија: %s]\n"
+"Статус=%s (оптоварување: %s)\n"
+"Капацитет=%s / %s (%.2f%%)\n"
+"Технологија на батеријата=%s (%s)\n"
+"Производител=%s\n"
+"Број на моделот=%s\n"
+"Сериски број=%s\n"
 
 #, c-format
 msgid ""
@@ -2090,6 +2113,12 @@ msgid ""
 "Voltage now=%.3f V\n"
 "Voltage max design=%.3f V\n"
 msgstr ""
+"\n"
+"[Напојување со наизменичен струј: %s]\n"
+"Онлајн=%s\n"
+"Тип на напојување со наизменичен струј=%s\n"
+"Моментално напон=%.3f V\n"
+"Максимален проектиран напон=%.3f V\n"
 
 #, c-format
 msgid ""
@@ -2098,6 +2127,10 @@ msgid ""
 "Online=%s\n"
 "AC Power Type=%s\n"
 msgstr ""
+"\n"
+"[Напојување со наизменична струја: %s]\n"
+"Онлајн=%s\n"
+"Тип на напојување со наизменична струја=%s\n"
 
 #, c-format
 msgid ""
@@ -2118,6 +2151,22 @@ msgid ""
 "Model Number=%s\n"
 "Serial Number=%s\n"
 msgstr ""
+"\n"
+"[Батерија: %s]\n"
+"Статус=%s\n"
+"Капацитет=%s %% / %s\n"
+"Употреба на батеријата=%.0f W\n"
+"Остаток време=%02dч %02dм\n"
+"Здравје на батеријата=%.0f %%\n"
+"Дизајнерска полна енергија=%.3f Wh\n"
+"Тековна полна енергија=%.3f Wh\n"
+"Дизајнерски полен капацитет=%.3f Ah\n"
+"Тековен полен капацитет=%.3f Ah\n"
+"Напон при дизајн=%.3f V\n"
+"Технологија на батеријата=%s\n"
+"Производител=%s\n"
+"Број на моделот=%s\n"
+"Сериски број=%s\n"
 
 #, c-format
 msgid ""
@@ -2129,6 +2178,13 @@ msgid ""
 "APM driver version=%s\n"
 "APM BIOS version=%s\n"
 msgstr ""
+"\n"
+"[Батерија (АПМ)]\n"
+"Полнење=%d%%\n"
+"Остаток од полнењето=%s од %s\n"
+"Употреба=%s\n"
+"Верзија на драјверот за АПМ=%s\n"
+"АПМ BIOS верзија=%s\n"
 
 #, c-format
 msgid ""
@@ -2139,6 +2195,12 @@ msgid ""
 "APM driver version=%s\n"
 "APM BIOS version=%s\n"
 msgstr ""
+"\n"
+"[Батерија (АПМ)]\n"
+"Полнење=%d%%\n"
+"Употреба=%s\n"
+"Верзија на драјверот за АПМ=%s\n"
+"АПМ BIOS верзија=%s\n"
 
 msgid ""
 "[No batteries]\n"
@@ -2369,50 +2431,50 @@ msgid "Extra metadata can be exposed about this device"
 msgstr "Дополнителни метаподатоци можат да бидат изложени за овој уред"
 
 msgid "DeviceId"
-msgstr ""
+msgstr "УредИД"
 
 msgid "Guid"
-msgstr ""
+msgstr "Водич"
 
 msgid "Plugin"
-msgstr ""
+msgstr "Плугин"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Flags"
 msgstr "Флегови"
 
 msgid "VendorId"
-msgstr ""
+msgstr "Идентификатор на продавач"
 
 msgid "VersionBootloader"
-msgstr ""
+msgstr "Верзија на бутлоадерот"
 
 msgid "Icon"
-msgstr ""
+msgstr "Иконка"
 
 msgid "InstallDuration"
-msgstr ""
+msgstr "Време на инсталација"
 
 msgid "Created"
-msgstr ""
+msgstr "Создадено"
 
 msgid "Checksum"
-msgstr ""
+msgstr "Чексума"
 
 msgid "Protocol"
-msgstr ""
+msgstr "Протокол"
 
 msgid "Firmware List"
-msgstr ""
+msgstr "Листа на фирмвер"
 
 msgid "Requires the <i><b>fwupd</b></i> daemon."
 msgstr "Бара го <i><b>fwupd</b></i> демонот."
 
 msgid "SVendor"
-msgstr ""
+msgstr "Продавач"
 
 msgid "SDevice"
-msgstr ""
+msgstr "SУред"
 
 msgid "PCI Express"
 msgstr "PCI Express"
@@ -2564,7 +2626,7 @@ msgid "Manufacture Date"
 msgstr "Датум на производство"
 
 msgid "EDID Meta"
-msgstr ""
+msgstr "EDID мета"
 
 msgid "bytes"
 msgstr "бајти"
@@ -2622,10 +2684,10 @@ msgid "PA-RISC Processor"
 msgstr "Процесор PA-RISC"
 
 msgid "HVersion"
-msgstr ""
+msgstr "Верзија"
 
 msgid "SVersion"
-msgstr ""
+msgstr "СВерзија"
 
 msgid "Link Width"
 msgstr "Ширина на врската"
@@ -2687,7 +2749,7 @@ msgstr ""
 "Не е пронајдена соодветна библиотека на CUPS="
 
 msgid "[Printers (CUPS)]\n"
-msgstr ""
+msgstr "[Печатачи (CUPS)]\n"
 
 msgid ""
 "[Printers]\n"
@@ -2697,7 +2759,7 @@ msgstr ""
 "Не се најдени печатачи=\n"
 
 msgid "uarch"
-msgstr ""
+msgstr "уарч"
 
 msgctxt "rv-ext"
 msgid "RISC-V 32-bit"
@@ -2897,7 +2959,7 @@ msgid "XMP"
 msgstr "XMP"
 
 msgid "Serial Presence Detect (SPD)"
-msgstr ""
+msgstr "Сериско откривање на присуство (SPD)"
 
 msgid "SPD Revision"
 msgstr "Ревизија на SPD"
@@ -3170,6 +3232,11 @@ msgid ""
 "Size=%s\n"
 "Features=%s\n"
 msgstr ""
+"Ревизија=%s\n"
+"Блок уред=%s\n"
+"Сериски број=%s\n"
+"Големина=%s\n"
+"Карактеристики=%s\n"
 
 #, c-format
 msgid "Rotation Rate=%d RPM\n"
@@ -3229,6 +3296,11 @@ msgid ""
 "MLC Flash Status=%s\n"
 "Pre EOL Status=%s\n"
 msgstr ""
+"[Самомониторинг ExtCSD]\n"
+"Датум на производство=%s\n"
+"Статус на SLC Flash=%s\n"
+"Статус на MLC Flash=%s\n"
+"Статус пред EOL=%s\n"
 
 #, c-format
 msgid ""
@@ -3238,6 +3310,11 @@ msgid ""
 "Power on time=%lld days %lld hours\n"
 "Temperature=%d°C\n"
 msgstr ""
+"[Самомониторинг (S.M.A.R.T.)]\n"
+"Статус=%s\n"
+"Лоши сектори=%lld\n"
+"Време на вклучување=%lld дена %lld часа\n"
+"Температура=%d°C\n"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Failing"
@@ -3291,6 +3368,8 @@ msgid ""
 "\n"
 "[SCSI Disks]\n"
 msgstr ""
+"\n"
+"[SCSI дискови]\n"
 
 #, c-format
 msgid ""
@@ -3310,11 +3389,20 @@ msgid ""
 "ID=%d\n"
 "LUN=%d\n"
 msgstr ""
+"Тип=%s\n"
+"Ревизија=%s\n"
+"[SCSI контролер]\n"
+"Контролер=scsi%d\n"
+"Канал=%d\n"
+"ИД=%d\n"
+"LUN=%d\n"
 
 msgid ""
 "\n"
 "[IDE Disks]\n"
 msgstr ""
+"\n"
+"[IDE дискови]\n"
 
 #, c-format
 msgid "Driver=%s\n"
@@ -3558,7 +3646,7 @@ msgstr "Способен за мултипроцесирање."
 
 msgctxt "x86-flag"
 msgid "Execute Disable"
-msgstr ""
+msgstr "Изврши Забрани"
 
 msgctxt "x86-flag"
 msgid "AMD MMX extensions"
@@ -3611,11 +3699,11 @@ msgstr "Нестандардни MTRR на AMD K6"
 
 msgctxt "x86-flag"
 msgid "Cyrix ARRs (= MTRRs)"
-msgstr ""
+msgstr "Цирикс АРР-ови (= МТРР-ови)"
 
 msgctxt "x86-flag"
 msgid "Centaur MCRs (= MTRRs)"
-msgstr ""
+msgstr "Центаур МКР-и (= МТРР-и)"
 
 msgctxt "x86-flag"
 msgid "TSC ticks at a constant rate"
@@ -3631,7 +3719,7 @@ msgstr "Секогаш-работечки тајмер"
 
 msgctxt "x86-flag"
 msgid "Intel Architectural PerfMon"
-msgstr ""
+msgstr "Intel Architectural PerfMon"
 
 msgctxt "x86-flag"
 msgid "Precise-Event Based Sampling"
@@ -3699,7 +3787,7 @@ msgstr "CPU има опоравливи машински проверки"
 
 msgctxt "x86-flag"
 msgid "SSE-3 (\"Prescott New Instructions\")"
-msgstr ""
+msgstr "SSE-3 (\"Prescott New Instructions\")"
 
 msgctxt "x86-flag"
 msgid ""
@@ -3718,7 +3806,7 @@ msgstr "Поддршка за Monitor/Mwait (Intel SSE3 дополнувања)"
 
 msgctxt "x86-flag"
 msgid "CPL Qual. Debug Store"
-msgstr ""
+msgstr "CPL Квал. Дебаг меморија"
 
 msgctxt "x86-flag"
 msgid "Hardware virtualization, Intel VMX"
@@ -3952,7 +4040,7 @@ msgstr "проширение на кешот за превод"
 
 msgctxt "x86-flag"
 msgid "NodeId MSR"
-msgstr ""
+msgstr "NodeId MSR"
 
 msgctxt "x86-flag"
 msgid "Trailing Bit Manipulation"
@@ -3992,7 +4080,7 @@ msgstr "грешки при Intel CPUID"
 
 msgctxt "x86-flag"
 msgid "AMD Core Performance Boost"
-msgstr ""
+msgstr "AMD Core Performance Boost"
 
 msgctxt "x86-flag"
 msgid "IA32_ENERGY_PERF_BIAS support"
@@ -4000,15 +4088,15 @@ msgstr "IA32_ENERGY_PERF_BIAS поддршка"
 
 msgctxt "x86-flag"
 msgid "AMD HW-PState"
-msgstr ""
+msgstr "AMD HW-PState"
 
 msgctxt "x86-flag"
 msgid "AMD ProcFeedbackInterface"
-msgstr ""
+msgstr "AMD ProcFeedbackInterface"
 
 msgctxt "x86-flag"
 msgid "Intel Processor Tracing"
-msgstr ""
+msgstr "Проследување на процесорот на Intel"
 
 msgctxt "x86-flag"
 msgid "Kernel PAge Table Isolation Enabled"
@@ -4041,23 +4129,23 @@ msgstr "Подобрен IBRS"
 
 msgctxt "x86-flag"
 msgid "Intel TPR Shadow"
-msgstr ""
+msgstr "Интел ТПР Шадоу"
 
 msgctxt "x86-flag"
 msgid "Intel Virtual NMI"
-msgstr ""
+msgstr "Intel Виртуелен NMI"
 
 msgctxt "x86-flag"
 msgid "Intel FlexPriority"
-msgstr ""
+msgstr "Интел ФлексПриорити"
 
 msgctxt "x86-flag"
 msgid "Intel Extended Page Table"
-msgstr ""
+msgstr "Интел проширена табела на страници"
 
 msgctxt "x86-flag"
 msgid "Intel Virtual Processor ID"
-msgstr ""
+msgstr "ИД на виртуелен процесор на Intel"
 
 msgctxt "x86-flag"
 msgid "prefer VMMCALL to VMCALL"
@@ -4065,7 +4153,7 @@ msgstr "претпочитај VMMCALL пред VMCALL"
 
 msgctxt "x86-flag"
 msgid "Intel Extended Page Table access-dirty bit"
-msgstr ""
+msgstr "Бит за пристап-заматено на проширената табела со страници на Intel"
 
 msgctxt "x86-flag"
 msgid "AVX512 BFLOAT16 instructions"
@@ -4077,11 +4165,11 @@ msgstr "{RD/WR}{FS/GS}BASE инструкции"
 
 msgctxt "x86-flag"
 msgid "TSC adjustment MSR"
-msgstr ""
+msgstr "MSR за прилагодување на TSC"
 
 msgctxt "x86-flag"
 msgid "Software Guard Extensions"
-msgstr ""
+msgstr "Проширени функции за заштита на софтверот"
 
 msgctxt "x86-flag"
 msgid "1st group bit manipulation extensions"
@@ -4089,7 +4177,7 @@ msgstr "1-ва група екстензии за манипулација со 
 
 msgctxt "x86-flag"
 msgid "Hardware Lock Elision"
-msgstr ""
+msgstr "Елиминација на хардверски заклучувања"
 
 msgctxt "x86-flag"
 msgid "AVX2 instructions"
@@ -4097,7 +4185,7 @@ msgstr "AVX2 инструкции"
 
 msgctxt "x86-flag"
 msgid "Supervisor Mode Execution Protection"
-msgstr ""
+msgstr "Заштита при извршување во режим на надзор"
 
 msgctxt "x86-flag"
 msgid "2nd group bit manipulation extensions"
@@ -4193,7 +4281,7 @@ msgstr "Исчисти L1D кеш"
 
 msgctxt "x86-flag"
 msgid "IA32_ARCH_CAPABILITIES MSR (Intel)"
-msgstr ""
+msgstr "IA32_ARCH_CAPABILITIES MSR (Intel)"
 
 msgctxt "x86-flag"
 msgid "Optimized XSAVE"
@@ -4213,7 +4301,7 @@ msgstr "XSAVES/XRSTORS"
 
 msgctxt "x86-flag"
 msgid "LLC QoS"
-msgstr ""
+msgstr "QoS на LLC"
 
 msgctxt "x86-flag"
 msgid "LLC occupancy monitoring"
@@ -4253,7 +4341,7 @@ msgstr "дигитален термички сензор"
 
 msgctxt "x86-flag"
 msgid "Intel Dynamic Acceleration"
-msgstr ""
+msgstr "Интел Динамичко забрзување"
 
 msgctxt "x86-flag"
 msgid "Always Running APIC Timer"
@@ -4417,11 +4505,11 @@ msgstr "Кома на Cyrix 6x86"
 
 msgctxt "x86-flag"
 msgid "AMD Erratum 383"
-msgstr ""
+msgstr "AMD Ераратум 383"
 
 msgctxt "x86-flag"
 msgid "AMD Erratum 400"
-msgstr ""
+msgstr "AMD Ератум 400"
 
 msgctxt "x86-flag"
 msgid "Bad local APIC aka 11AP"
@@ -4517,7 +4605,7 @@ msgstr "CPU е подложен на Gather Data Sampling"
 
 msgctxt "x86-flag"
 msgid "AMD BTB untrain RETs"
-msgstr ""
+msgstr "AMD BTB деобучува RETs"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by Branch History Injection"

@@ -12,10 +12,10 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 msgid "Little Endian"
-msgstr ""
+msgstr "Endianiñu"
 
 msgid "Big Endian"
-msgstr ""
+msgstr "Big Endian"
 
 msgid "Frequency Scaling"
 msgstr "Escala de frecuencia"
@@ -208,13 +208,13 @@ msgid "Low-profile Desktop"
 msgstr "Desktop de perfil baixo"
 
 msgid "Pizza Box"
-msgstr ""
+msgstr "Caixa de pizza"
 
 msgid "Mini Tower"
-msgstr ""
+msgstr "Torre mini"
 
 msgid "Tower"
-msgstr ""
+msgstr "Torre"
 
 msgid "Portable"
 msgstr "Portátil"
@@ -277,7 +277,7 @@ msgid "AdvancedTCA"
 msgstr "AdvancedTCA"
 
 msgid "Blade"
-msgstr ""
+msgstr "Lámina"
 
 msgid "Blade Enclosing"
 msgstr "Recinto para blade"
@@ -287,7 +287,7 @@ msgid "Tablet"
 msgstr "Tableta"
 
 msgid "Convertible"
-msgstr ""
+msgstr "Convertible"
 
 msgid "Detachable"
 msgstr "Desmontable"
@@ -299,10 +299,10 @@ msgid "Embedded PC"
 msgstr "PC integráu"
 
 msgid "Mini PC"
-msgstr ""
+msgstr "Mini PC"
 
 msgid "Stick PC"
-msgstr ""
+msgstr "PC de palo"
 
 #, c-format
 msgid ""
@@ -494,7 +494,7 @@ msgid "CPU"
 msgstr "CPU"
 
 msgid "Benchmarks"
-msgstr ""
+msgstr "Puntuacións de referencia"
 
 msgid "Perform tasks and compare with other systems"
 msgstr "Realiza tarefas e compára con outros sistemas"
@@ -545,7 +545,7 @@ msgstr "kiB"
 
 #, c-format
 msgid "%d-bit"
-msgstr ""
+msgstr "%d bits"
 
 msgid "Benchmark Result"
 msgstr "Resultáu de referencia"
@@ -604,7 +604,7 @@ msgid "Pointer Size"
 msgstr "Tamaño del punteru"
 
 msgid "Benchmark"
-msgstr ""
+msgstr "Benchmarc"
 
 msgid "Result"
 msgstr "Resultáu"
@@ -622,7 +622,7 @@ msgid "Handles"
 msgstr "Manexadores"
 
 msgid "mid"
-msgstr ""
+msgstr "mediu"
 
 msgid "cfg_val"
 msgstr "cfg_val"
@@ -637,16 +637,16 @@ msgid "CPU Blowfish (Multi-core)"
 msgstr "CPU Blowfish (Múltiples núcleos)"
 
 msgid "CPU Zlib"
-msgstr ""
+msgstr "CPU Zlib"
 
 msgid "CPU CryptoHash"
-msgstr ""
+msgstr "CPU CryptoHash"
 
 msgid "CPU Fibonacci"
-msgstr ""
+msgstr "CPU Fibonacci"
 
 msgid "CPU N-Queens"
-msgstr ""
+msgstr "CPU N-reines"
 
 msgid "FPU FFT"
 msgstr "FPU FFT"
@@ -893,7 +893,7 @@ msgid "ltrace"
 msgstr "ltrace"
 
 msgid "Powershell"
-msgstr ""
+msgstr "Powershell"
 
 msgid "Not found"
 msgstr "Non atopáu"
@@ -916,19 +916,19 @@ msgid "Value"
 msgstr "Valor"
 
 msgid "Virtual (Xen)"
-msgstr ""
+msgstr "Virtual (Xen)"
 
 msgid "Virtual (VirtualBox)"
-msgstr ""
+msgstr "Virtual (VirtualBox)"
 
 msgid "Virtual (VMware)"
-msgstr ""
+msgstr "Virtual (VMware)"
 
 msgid "Virtual (QEMU)"
-msgstr ""
+msgstr "Virtual (QEMU)"
 
 msgid "Virtual (WSL2)"
-msgstr ""
+msgstr "Virtual (WSL2)"
 
 msgid "Single-board computer"
 msgstr "Ordenador de placa única"
@@ -1165,7 +1165,7 @@ msgid "X Server"
 msgstr "Servidor X"
 
 msgid "Vendor"
-msgstr ""
+msgstr "Vendedor"
 
 msgid "Release Number"
 msgstr "Número de versión"
@@ -1283,7 +1283,7 @@ msgid "Printers"
 msgstr "Imprentadores"
 
 msgid "Audio"
-msgstr ""
+msgstr "Áudio"
 
 msgid "Gathers high-level computer information"
 msgstr "Recopila información informática de nivel alto"
@@ -1295,14 +1295,20 @@ msgid ""
 "X.org's <i><b>xrandr</b></i> utility provides additional details when "
 "available."
 msgstr ""
+"A utilidade <i><b>xrandr</b></i> de X.org proporciona detalles adicionais "
+"cando estean dispoñibles."
 
 msgid ""
 "Mesa's <i><b>glxinfo</b></i> utility is required for OpenGL information."
 msgstr ""
+"Requírese a utilidade <i><b>glxinfo</b></i> de Mesa para a información "
+"d'OpenGL."
 
 msgid ""
 "Vulkan's <i><b>vulkaninfo</b></i> utility is required for Vulkan information."
 msgstr ""
+"Requírese a utilidade <i><b>vulkaninfo</b></i> de Vulkan para a información "
+"de Vulkan."
 
 msgid "Audio Adapter"
 msgstr "Adaptador de son"
@@ -1575,7 +1581,7 @@ msgid "Update kernel module icon table"
 msgstr "Actualizar a táboa d'íconos do módulu do núcleo"
 
 msgid "[Parameters]\n"
-msgstr ""
+msgstr "[Parámetros]\n"
 
 msgid "(Not available)"
 msgstr "(Non dispoñible)"
@@ -1624,13 +1630,13 @@ msgid "diet libc"
 msgstr "diet libc"
 
 msgid "GNOME Shell "
-msgstr ""
+msgstr "GNOME Shell "
 
 msgid "Version: "
 msgstr "Versión: "
 
 msgid "MATE Desktop Environment "
-msgstr ""
+msgstr "MATE Entornu de Mesa "
 
 #, c-format
 msgid "Unknown (Window Manager: %s)"
@@ -1709,7 +1715,7 @@ msgid "USB Devices"
 msgstr "Dispositivos USB"
 
 msgid "Firmware"
-msgstr ""
+msgstr "Firmware"
 
 msgid "Battery"
 msgstr "Batería"
@@ -1742,7 +1748,7 @@ msgid "WSL2"
 msgstr "WSL2"
 
 msgid "Sensor"
-msgstr ""
+msgstr "Sensor"
 
 msgid "Serial Number"
 msgstr "Número de serie"
@@ -2012,7 +2018,7 @@ msgstr ""
 "%dtamaño KB\n"
 
 msgid "Caches"
-msgstr ""
+msgstr "Caches"
 
 #, c-format
 msgid "Level %d (%s)#%d=%dx %dKB (%dKB), %d-way set-associative, %d sets\n"
@@ -2080,6 +2086,14 @@ msgid ""
 "Model Number=%s\n"
 "Serial Number=%s\n"
 msgstr ""
+"\n"
+"[Batería: %s]\n"
+"Estado=%s (carga: %s)\n"
+"Capacidade=%s / %s (%.2f%%)\n"
+"Tecnoloxía da batería=%s (%s)\n"
+"Fabricante=%s\n"
+"Número de modelo=%s\n"
+"Número de serie=%s\n"
 
 #, c-format
 msgid ""
@@ -2090,6 +2104,12 @@ msgid ""
 "Voltage now=%.3f V\n"
 "Voltage max design=%.3f V\n"
 msgstr ""
+"\n"
+"[Subministración eléctrica CA: %s]\n"
+"En liña=%s\n"
+"Tipo de subministración CA=%s\n"
+"Tensión actual=%.3f V\n"
+"Tensión máxima de deseño=%.3f V\n"
 
 #, c-format
 msgid ""
@@ -2122,6 +2142,22 @@ msgid ""
 "Model Number=%s\n"
 "Serial Number=%s\n"
 msgstr ""
+"\n"
+"[Pila: %s]\n"
+"Estado=%s\n"
+"Capacidade=%s %% / %s\n"
+"Uso da pila=%.0f W\n"
+"Tempo restante=%02dh %02dm\n"
+"Saúde da pila=%.0f %%\n"
+"Enerxía total de deseño=%.3f Wh\n"
+"Enerxía total actual=%.3f Wh\n"
+"Capacidade total de deseño=%.3f Ah\n"
+"Capacidade total actual=%.3f Ah\n"
+"Tensión de deseño=%.3f V\n"
+"Tecnoloxía da pila=%s\n"
+"Fabricante=%s\n"
+"Número de modelo=%s\n"
+"Número de serie=%s\n"
 
 #, c-format
 msgid ""
@@ -2133,6 +2169,13 @@ msgid ""
 "APM driver version=%s\n"
 "APM BIOS version=%s\n"
 msgstr ""
+"\n"
+"[Batería (APM)]\n"
+"Carga=%d%%\n"
+"Carga restante=%s de %s\n"
+"En uso=%s\n"
+"Versión del controlador APM=%s\n"
+"Versión del BIOS APM=%s\n"
 
 #, c-format
 msgid ""
@@ -2143,6 +2186,12 @@ msgid ""
 "APM driver version=%s\n"
 "APM BIOS version=%s\n"
 msgstr ""
+"\n"
+"[Batería (APM)]\n"
+"Carga=%d%%\n"
+"En uso=%s\n"
+"Versión del controlador APM=%s\n"
+"Versión del BIOS APM=%s\n"
 
 msgid ""
 "[No batteries]\n"
@@ -2152,7 +2201,7 @@ msgstr ""
 "Non hai baterías atopadas neste sistema=\n"
 
 msgid "Compatible"
-msgstr ""
+msgstr "Compatible"
 
 msgid "Memory Map"
 msgstr "Mapa de memoria"
@@ -2227,7 +2276,7 @@ msgid "Bank Locator"
 msgstr "Localizador de banca"
 
 msgid "Form Factor"
-msgstr ""
+msgstr "Factor de forma"
 
 msgid "Part Number"
 msgstr "Número de peza"
@@ -2372,38 +2421,38 @@ msgid "Extra metadata can be exposed about this device"
 msgstr "Pódense exponer metadatos adicionales sobre este dispositivo"
 
 msgid "DeviceId"
-msgstr ""
+msgstr "DeviceId"
 
 msgid "Guid"
-msgstr ""
+msgstr "Guíu"
 
 msgid "Plugin"
-msgstr ""
+msgstr "Plugin"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Flags"
 msgstr "Indicadores"
 
 msgid "VendorId"
-msgstr ""
+msgstr "VendorId"
 
 msgid "VersionBootloader"
-msgstr ""
+msgstr "VersiónBootloader"
 
 msgid "Icon"
-msgstr ""
+msgstr "Ícono"
 
 msgid "InstallDuration"
-msgstr ""
+msgstr "Duración_d'instalación"
 
 msgid "Created"
-msgstr ""
+msgstr "Creáu"
 
 msgid "Checksum"
-msgstr ""
+msgstr "Comprobación de sumas"
 
 msgid "Protocol"
-msgstr ""
+msgstr "Protocolo"
 
 msgid "Firmware List"
 msgstr "Llista de firmware"
@@ -2412,10 +2461,10 @@ msgid "Requires the <i><b>fwupd</b></i> daemon."
 msgstr "Requiere el daemon <i><b>fwupd</b></i>."
 
 msgid "SVendor"
-msgstr ""
+msgstr "SVendedor"
 
 msgid "SDevice"
-msgstr ""
+msgstr "SDevice"
 
 msgid "PCI Express"
 msgstr "PCI Express"
@@ -2476,7 +2525,7 @@ msgid "Status"
 msgstr "Estáu"
 
 msgid "GPUs"
-msgstr ""
+msgstr "GPUs"
 
 msgid "No GPU devices found"
 msgstr "Non s'atoparon dispositivos GPU"
@@ -2494,7 +2543,7 @@ msgid "Features"
 msgstr "Características"
 
 msgid "Bus"
-msgstr ""
+msgstr "Autobús"
 
 msgid "Connected to"
 msgstr "Conectado a"
@@ -2559,7 +2608,7 @@ msgid "EDID Device"
 msgstr "Dispositivo EDID"
 
 msgid "Serial"
-msgstr ""
+msgstr "Secuencial"
 
 msgid "Manufacture Date"
 msgstr "Data de fabricación"
@@ -2568,7 +2617,7 @@ msgid "EDID Meta"
 msgstr "Meta EDID"
 
 msgid "bytes"
-msgstr ""
+msgstr "bytes"
 
 msgid "Extension Blocks"
 msgstr "Bloques d'extensión"
@@ -2623,10 +2672,10 @@ msgid "PA-RISC Processor"
 msgstr "Procesador PA-RISC"
 
 msgid "HVersion"
-msgstr ""
+msgstr "HVersion"
 
 msgid "SVersion"
-msgstr ""
+msgstr "SVersion"
 
 msgid "Link Width"
 msgstr "Ancho de enlace"
@@ -2688,7 +2737,7 @@ msgstr ""
 "Non se atopou ningunha librería CUPS axeitada="
 
 msgid "[Printers (CUPS)]\n"
-msgstr ""
+msgstr "[Impresores (CUPS)]\n"
 
 msgid ""
 "[Printers]\n"
@@ -2698,7 +2747,7 @@ msgstr ""
 "Ningún impresor atopáu=\n"
 
 msgid "uarch"
-msgstr ""
+msgstr "uarch"
 
 msgctxt "rv-ext"
 msgid "RISC-V 32-bit"
@@ -2898,7 +2947,7 @@ msgid "XMP"
 msgstr "XMP"
 
 msgid "Serial Presence Detect (SPD)"
-msgstr ""
+msgstr "Detectaxe Serie de Presentia (SPD)"
 
 msgid "SPD Revision"
 msgstr "Revisión SPD"
@@ -3218,7 +3267,7 @@ msgid "Lifetime exceeded"
 msgstr "Vida útil superada"
 
 msgid "Normal"
-msgstr ""
+msgstr "Normal"
 
 #, c-format
 msgid "Warning >80%% used"
@@ -3308,6 +3357,8 @@ msgid ""
 "\n"
 "[SCSI Disks]\n"
 msgstr ""
+"\n"
+"[Diskos SCSI]\n"
 
 #, c-format
 msgid ""
@@ -3327,11 +3378,20 @@ msgid ""
 "ID=%d\n"
 "LUN=%d\n"
 msgstr ""
+"Tipo=%s\n"
+"Revisión=%s\n"
+"[Controlador SCSI]\n"
+"Controlador=scsi%d\n"
+"Canal=%d\n"
+"ID=%d\n"
+"LUN=%d\n"
 
 msgid ""
 "\n"
 "[IDE Disks]\n"
 msgstr ""
+"\n"
+"[Diskos IDE]\n"
 
 #, c-format
 msgid "Driver=%s\n"
@@ -3546,7 +3606,7 @@ msgstr "Auto-snoop de la CPU"
 
 msgctxt "x86-flag"
 msgid "Hyper-Threading"
-msgstr ""
+msgstr "Hiperhilos"
 
 msgctxt "x86-flag"
 msgid "Automatic clock control (Thermal Monitor)"
@@ -3575,7 +3635,7 @@ msgstr "Capaz de multiprocesamentu."
 
 msgctxt "x86-flag"
 msgid "Execute Disable"
-msgstr ""
+msgstr "Executar Desactibar"
 
 msgctxt "x86-flag"
 msgid "AMD MMX extensions"
@@ -3633,7 +3693,7 @@ msgstr "ARRs de Cyrix (= MTRRs)"
 
 msgctxt "x86-flag"
 msgid "Centaur MCRs (= MTRRs)"
-msgstr ""
+msgstr "MCRs centauros (= MTRRs)"
 
 msgctxt "x86-flag"
 msgid "TSC ticks at a constant rate"
@@ -3649,7 +3709,7 @@ msgstr "Temporizador Siempre en Execución"
 
 msgctxt "x86-flag"
 msgid "Intel Architectural PerfMon"
-msgstr ""
+msgstr "Intel Architectural PerfMon"
 
 msgctxt "x86-flag"
 msgid "Precise-Event Based Sampling"
@@ -3717,7 +3777,7 @@ msgstr "A CPU ten comprobaciones de máquina recuperables"
 
 msgctxt "x86-flag"
 msgid "SSE-3 (\"Prescott New Instructions\")"
-msgstr ""
+msgstr "SSE-3 (\"Prescott New Instructions\")"
 
 msgctxt "x86-flag"
 msgid ""
@@ -3737,7 +3797,7 @@ msgstr "Compatibilidade con Monitor/Mwait (suplementos Intel SSE3)"
 
 msgctxt "x86-flag"
 msgid "CPL Qual. Debug Store"
-msgstr ""
+msgstr "Almacén de depuración de calidade CPL"
 
 msgctxt "x86-flag"
 msgid "Hardware virtualization, Intel VMX"
@@ -4008,7 +4068,7 @@ msgstr "Fallas Intel CPUID"
 
 msgctxt "x86-flag"
 msgid "AMD Core Performance Boost"
-msgstr ""
+msgstr "AMD Core Performance Boost"
 
 msgctxt "x86-flag"
 msgid "IA32_ENERGY_PERF_BIAS support"
@@ -4016,15 +4076,15 @@ msgstr "IA32_ENERGY_PERF_BIAS soporte"
 
 msgctxt "x86-flag"
 msgid "AMD HW-PState"
-msgstr ""
+msgstr "AMD HW-PState"
 
 msgctxt "x86-flag"
 msgid "AMD ProcFeedbackInterface"
-msgstr ""
+msgstr "AMD ProcFeedbackInterface"
 
 msgctxt "x86-flag"
 msgid "Intel Processor Tracing"
-msgstr ""
+msgstr "Rastrexamento de procesadores Intel"
 
 msgctxt "x86-flag"
 msgid "Kernel PAge Table Isolation Enabled"
@@ -4056,23 +4116,23 @@ msgstr "IBRS melloráu"
 
 msgctxt "x86-flag"
 msgid "Intel TPR Shadow"
-msgstr ""
+msgstr "Intel TPR Shadow"
 
 msgctxt "x86-flag"
 msgid "Intel Virtual NMI"
-msgstr ""
+msgstr "Intel Virtual NMI"
 
 msgctxt "x86-flag"
 msgid "Intel FlexPriority"
-msgstr ""
+msgstr "Intel FlexPriority"
 
 msgctxt "x86-flag"
 msgid "Intel Extended Page Table"
-msgstr ""
+msgstr "Taula estendida de páxinas d'Intel"
 
 msgctxt "x86-flag"
 msgid "Intel Virtual Processor ID"
-msgstr ""
+msgstr "ID de Procesador Virtual d'Intel"
 
 msgctxt "x86-flag"
 msgid "prefer VMMCALL to VMCALL"
@@ -4096,7 +4156,7 @@ msgstr "MSR de axuste TSC"
 
 msgctxt "x86-flag"
 msgid "Software Guard Extensions"
-msgstr ""
+msgstr "Estensións de Protección de Software"
 
 msgctxt "x86-flag"
 msgid "1st group bit manipulation extensions"
@@ -4104,7 +4164,7 @@ msgstr "estensións de manipulación de bits do 1r grupu"
 
 msgctxt "x86-flag"
 msgid "Hardware Lock Elision"
-msgstr ""
+msgstr "Elisión de Bloqueo de Hardware"
 
 msgctxt "x86-flag"
 msgid "AVX2 instructions"
@@ -4112,7 +4172,7 @@ msgstr "instruccións AVX2"
 
 msgctxt "x86-flag"
 msgid "Supervisor Mode Execution Protection"
-msgstr ""
+msgstr "Protección d'Exeución en Modu Supervisor"
 
 msgctxt "x86-flag"
 msgid "2nd group bit manipulation extensions"
@@ -4348,7 +4408,7 @@ msgstr "Controlador virtual d'interrupcions"
 
 msgctxt "x86-flag"
 msgid "Virtual VMSAVE VMLOAD"
-msgstr ""
+msgstr "VMSAVE VMLOAD Virtuales"
 
 msgctxt "x86-flag"
 msgid "AVX512 Vector Bit Manipulation instructions"
@@ -4602,7 +4662,7 @@ msgstr "potenciación del rendimientu del núcleu"
 
 msgctxt "x86-flag"
 msgid "Readonly aperf/mperf"
-msgstr ""
+msgstr "aperf/mperf de só lectura"
 
 msgctxt "x86-flag"
 msgid "processor feedback interface"
@@ -4613,7 +4673,7 @@ msgid "accumulated power mechanism"
 msgstr "mecanismo de potencia acumulada"
 
 msgid "Interfaces"
-msgstr ""
+msgstr "Interfazes"
 
 msgid "IP Connections"
 msgstr "Conexiones IP"
@@ -4690,7 +4750,7 @@ msgstr "Automático"
 
 msgctxt "wi-op-mode"
 msgid "Ad-Hoc"
-msgstr ""
+msgstr "Ad hoc"
 
 msgctxt "wi-op-mode"
 msgid "Managed"
@@ -4698,7 +4758,7 @@ msgstr "Xestionáu"
 
 msgctxt "wi-op-mode"
 msgid "Master"
-msgstr ""
+msgstr "Mestre"
 
 msgctxt "wi-op-mode"
 msgid "Repeater"
@@ -4714,11 +4774,11 @@ msgstr "(Descoñecido)"
 
 msgctxt "net-if-type"
 msgid "Ethernet"
-msgstr ""
+msgstr "Ethernet"
 
 msgctxt "net-if-type"
 msgid "Loopback"
-msgstr ""
+msgstr "Bucle de retorno"
 
 msgctxt "net-if-type"
 msgid "Point-to-Point"
@@ -4734,7 +4794,7 @@ msgstr "Puntu-a-puntu virtual (TUN)"
 
 msgctxt "net-if-type"
 msgid "Ethernet (TAP)"
-msgstr ""
+msgstr "Ethernet (TAP)"
 
 msgctxt "net-if-type"
 msgid "Parallel Line Internet Protocol"
@@ -5032,10 +5092,10 @@ msgid "Progress"
 msgstr "Progreso"
 
 msgid "Extra1"
-msgstr ""
+msgstr "Extra1"
 
 msgid "Extra2"
-msgstr ""
+msgstr "Extra2"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Unavailable"

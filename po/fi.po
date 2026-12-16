@@ -452,6 +452,7 @@ msgstr ""
 
 msgid "The --user-note option is ignored. Benchmark uploads have been removed."
 msgstr ""
+"Valinta --user-note jätetään huomiotta. Benchmark-aineistot on poistettu."
 
 #, c-format
 msgid "Scanning: %s..."
@@ -626,7 +627,7 @@ msgid "Handles"
 msgstr "käsittelyt"
 
 msgid "mid"
-msgstr ""
+msgstr "keskikohdassa"
 
 msgid "cfg_val"
 msgstr "cfg_val"
@@ -641,16 +642,16 @@ msgid "CPU Blowfish (Multi-core)"
 msgstr "CPU Blowfish (monikärki)"
 
 msgid "CPU Zlib"
-msgstr ""
+msgstr "CPU Zlib"
 
 msgid "CPU CryptoHash"
-msgstr ""
+msgstr "CPU CryptoHash"
 
 msgid "CPU Fibonacci"
-msgstr ""
+msgstr "CPU Fibonacci"
 
 msgid "CPU N-Queens"
-msgstr ""
+msgstr "CPU-N-queens"
 
 msgid "FPU FFT"
 msgstr "FPU FFT"
@@ -898,7 +899,7 @@ msgid "ltrace"
 msgstr "ltrace"
 
 msgid "Powershell"
-msgstr ""
+msgstr "PowerShell"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Not found"
@@ -1597,7 +1598,7 @@ msgid "Update kernel module icon table"
 msgstr "Kernel-moodulin ikonitablon päivitys"
 
 msgid "[Parameters]\n"
-msgstr ""
+msgstr "[Parametrit]\n"
 
 msgid "(Not available)"
 msgstr "(Ei saatavilla)"
@@ -1648,7 +1649,7 @@ msgid "diet libc"
 msgstr "diet libc"
 
 msgid "GNOME Shell "
-msgstr ""
+msgstr "GNOME Shell "
 
 msgid "Version: "
 msgstr "Versio: "
@@ -1662,7 +1663,7 @@ msgstr "Tuntematon (ikkunankäyttäjäohjain: %s)"
 
 #, c-format
 msgid "%s on %s"
-msgstr ""
+msgstr "%s %s:ssä"
 
 msgid "Terminal"
 msgstr "Pääte"
@@ -2106,6 +2107,14 @@ msgid ""
 "Model Number=%s\n"
 "Serial Number=%s\n"
 msgstr ""
+"\n"
+"[Akku: %s]\n"
+"Tila=%s (kuormitus: %s)\n"
+"Kapasiteetti=%s / %s (%.2f%%)\n"
+"Akun teknologia=%s (%s)\n"
+"Valmistaja=%s\n"
+"Mallinumero=%s\n"
+"Sarjanumero=%s\n"
 
 #, c-format
 msgid ""
@@ -2116,6 +2125,12 @@ msgid ""
 "Voltage now=%.3f V\n"
 "Voltage max design=%.3f V\n"
 msgstr ""
+"\n"
+"[Vaihtovirtalähde: %s]\n"
+"Verkossa=%s\n"
+"Vaihtovirran tyyppi=%s\n"
+"Jännite nyt=%.3f V\n"
+"Enimmäismitoitettu jännite=%.3f V\n"
 
 #, c-format
 msgid ""
@@ -2148,6 +2163,22 @@ msgid ""
 "Model Number=%s\n"
 "Serial Number=%s\n"
 msgstr ""
+"\n"
+"[Akku: %s]\n"
+"Tila=%s\n"
+"Kapasiteetti=%s %% / %s\n"
+"Akun käyttö=%.0f W\n"
+"Jäljellä oleva aika=%02dh %02dm\n"
+"Akun kunto=%.0f %%\n"
+"Suunniteltu täysi energia=%.3f Wh\n"
+"Nykyinen täysi energia=%.3f Wh\n"
+"Suunniteltu täysi kapasiteetti=%.3f Ah\n"
+"Nykyinen täysi kapasiteetti=%.3f Ah\n"
+"Jännite (suunnitelma)=%.3f V\n"
+"Akutekniikka=%s\n"
+"Valmistaja=%s\n"
+"Mallinumero=%s\n"
+"Sarjanumero=%s\n"
 
 #, c-format
 msgid ""
@@ -2159,6 +2190,13 @@ msgid ""
 "APM driver version=%s\n"
 "APM BIOS version=%s\n"
 msgstr ""
+"\n"
+"[Akku (APM)]\n"
+"Lataus=%d%%\n"
+"Jäljellä oleva lataus=%s %s\n"
+"Käyttö=%s\n"
+"APM-ohjaimen versio=%s\n"
+"APM BIOS versio=%s\n"
 
 #, c-format
 msgid ""
@@ -2169,6 +2207,12 @@ msgid ""
 "APM driver version=%s\n"
 "APM BIOS version=%s\n"
 msgstr ""
+"\n"
+"[Akku (APM)]\n"
+"Lataus=%d%%\n"
+"Käyttö=%s\n"
+"APM-ohjaimen versio=%s\n"
+"APM BIOS versio=%s\n"
 
 msgid ""
 "[No batteries]\n"
@@ -2399,30 +2443,30 @@ msgid "Extra metadata can be exposed about this device"
 msgstr "Tämän laitteen kohdalla voidaan paljastaa lisämetatietoja"
 
 msgid "DeviceId"
-msgstr ""
+msgstr "Laitteen tunnus"
 
 msgid "Guid"
-msgstr ""
+msgstr "Ohje"
 
 msgid "Plugin"
-msgstr ""
+msgstr "Pluginki"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Flags"
 msgstr "Liput"
 
 msgid "VendorId"
-msgstr ""
+msgstr "VendorId"
 
 msgid "VersionBootloader"
-msgstr ""
+msgstr "Versio-Bootloader"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Icon"
 msgstr "Kuvake"
 
 msgid "InstallDuration"
-msgstr ""
+msgstr "Asennusaika"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Created"
@@ -2432,19 +2476,19 @@ msgid "Checksum"
 msgstr "Tarkistussumma"
 
 msgid "Protocol"
-msgstr ""
+msgstr "Protokolla"
 
 msgid "Firmware List"
-msgstr ""
+msgstr "Laiteohjelmistoluettelo"
 
 msgid "Requires the <i><b>fwupd</b></i> daemon."
 msgstr "Vaatii <i><b>fwupd</b></i> daemonin."
 
 msgid "SVendor"
-msgstr ""
+msgstr "SVendor"
 
 msgid "SDevice"
-msgstr ""
+msgstr "SDevice"
 
 msgid "PCI Express"
 msgstr "PCI Express"
@@ -2555,7 +2599,7 @@ msgid "Week %d of %d"
 msgstr "Viikko %d viikosta %d"
 
 msgid "Ok"
-msgstr ""
+msgstr "Okei"
 
 msgid "Fail"
 msgstr "Virhe"
@@ -2588,7 +2632,7 @@ msgid "EDID Device"
 msgstr "EDID-laitteisto"
 
 msgid "Serial"
-msgstr ""
+msgstr "Sarja"
 
 msgid "Manufacture Date"
 msgstr "Valmistuspäivämäärä"
@@ -2653,10 +2697,10 @@ msgid "PA-RISC Processor"
 msgstr "PA-RISC-prosessori"
 
 msgid "HVersion"
-msgstr ""
+msgstr "HVersion"
 
 msgid "SVersion"
-msgstr ""
+msgstr "SVersion"
 
 msgid "Link Width"
 msgstr "Linkin leveys"
@@ -2718,7 +2762,7 @@ msgstr ""
 "Ei sopivaa CUPS-kirjastoa löytynyt="
 
 msgid "[Printers (CUPS)]\n"
-msgstr ""
+msgstr "[Tulostimet (CUPS)]\n"
 
 msgid ""
 "[Printers]\n"
@@ -2728,7 +2772,7 @@ msgstr ""
 "Ei löytynyt koneita=\n"
 
 msgid "uarch"
-msgstr ""
+msgstr "uarkki"
 
 msgctxt "rv-ext"
 msgid "RISC-V 32-bit"
@@ -2929,7 +2973,7 @@ msgid "XMP"
 msgstr "XMP"
 
 msgid "Serial Presence Detect (SPD)"
-msgstr ""
+msgstr "Serial Presence Detect (SPD)"
 
 msgid "SPD Revision"
 msgstr "SPD versio"
@@ -3339,6 +3383,8 @@ msgid ""
 "\n"
 "[SCSI Disks]\n"
 msgstr ""
+"\n"
+"[SCSI-levyt]\n"
 
 #, c-format
 msgid ""
@@ -3358,11 +3404,20 @@ msgid ""
 "ID=%d\n"
 "LUN=%d\n"
 msgstr ""
+"Tyyppi=%s\n"
+"Päivitys=%s\n"
+"[SCSI-ohjain]\n"
+"Ohjain=scsi%d\n"
+"Kanava=%d\n"
+"ID=%d\n"
+"LUN=%d\n"
 
 msgid ""
 "\n"
 "[IDE Disks]\n"
 msgstr ""
+"\n"
+"[IDE-asemat]\n"
 
 #, c-format
 msgid "Driver=%s\n"
@@ -3503,7 +3558,7 @@ msgstr "CMPXCHG8 -ohje (64-bittinen vertailu- ja vaihto)"
 
 msgctxt "x86-flag"
 msgid "Onboard APIC"
-msgstr ""
+msgstr "Lauta-asennettu APIC"
 
 msgctxt "x86-flag"
 msgid "SYSENTER/SYSEXIT"
@@ -3576,7 +3631,7 @@ msgstr "CPU:n itsekatselu"
 
 msgctxt "x86-flag"
 msgid "Hyper-Threading"
-msgstr ""
+msgstr "Hyper-Threading"
 
 msgctxt "x86-flag"
 msgid "Automatic clock control (Thermal Monitor)"
@@ -3608,7 +3663,7 @@ msgstr "Moniprosessointikykyinen."
 
 msgctxt "x86-flag"
 msgid "Execute Disable"
-msgstr ""
+msgstr "Suorita estä"
 
 msgctxt "x86-flag"
 msgid "AMD MMX extensions"
@@ -3662,11 +3717,11 @@ msgstr "AMD K6 ei-standardiset MTRRs"
 
 msgctxt "x86-flag"
 msgid "Cyrix ARRs (= MTRRs)"
-msgstr ""
+msgstr "Cyrix ARR:t (= MTRR:t)"
 
 msgctxt "x86-flag"
 msgid "Centaur MCRs (= MTRRs)"
-msgstr ""
+msgstr "Centaur MCR:t (= MTRR:t)"
 
 msgctxt "x86-flag"
 msgid "TSC ticks at a constant rate"
@@ -3682,7 +3737,7 @@ msgstr "Aina käynnissä oleva aikajännite"
 
 msgctxt "x86-flag"
 msgid "Intel Architectural PerfMon"
-msgstr ""
+msgstr "Intelin arkkitehtuurinen PerfMon"
 
 msgctxt "x86-flag"
 msgid "Precise-Event Based Sampling"
@@ -3750,7 +3805,7 @@ msgstr "CPU:llä on palautettavat konekontrollit"
 
 msgctxt "x86-flag"
 msgid "SSE-3 (\"Prescott New Instructions\")"
-msgstr ""
+msgstr "SSE-3 (\"Prescottin uudet ohjeet\")"
 
 msgctxt "x86-flag"
 msgid ""
@@ -3770,7 +3825,7 @@ msgstr "Seuranta/Mwait-tuki (Intel SSE3 lisäykset)"
 
 msgctxt "x86-flag"
 msgid "CPL Qual. Debug Store"
-msgstr ""
+msgstr "CPL-kvaliteettivianmääritysvarastointi"
 
 msgctxt "x86-flag"
 msgid "Hardware virtualization, Intel VMX"
@@ -3854,7 +3909,7 @@ msgstr "Tsc deadline-timeri"
 
 msgctxt "x86-flag"
 msgid "Advanced Encryption Standard"
-msgstr ""
+msgstr "Edistynyt salauksen standardi"
 
 msgctxt "x86-flag"
 msgid "Advanced Encryption Standard (New Instructions)"
@@ -3867,7 +3922,7 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "Advanced Vector Extensions"
-msgstr ""
+msgstr "Edistyneet vektorilisäykset"
 
 msgctxt "x86-flag"
 msgid "16-bit fp conversions (CVT16)"
@@ -4001,7 +4056,7 @@ msgstr "käännöskahvien laajennus"
 
 msgctxt "x86-flag"
 msgid "NodeId MSR"
-msgstr ""
+msgstr "NodeId MSR"
 
 msgctxt "x86-flag"
 msgid "Trailing Bit Manipulation"
@@ -4049,15 +4104,15 @@ msgstr "IA32_ENERGY_PERF_BIAS-tuki"
 
 msgctxt "x86-flag"
 msgid "AMD HW-PState"
-msgstr ""
+msgstr "AMD HW-PState"
 
 msgctxt "x86-flag"
 msgid "AMD ProcFeedbackInterface"
-msgstr ""
+msgstr "AMD ProcFeedbackInterface"
 
 msgctxt "x86-flag"
 msgid "Intel Processor Tracing"
-msgstr ""
+msgstr "Intel-prosessorin jäljittäminen"
 
 msgctxt "x86-flag"
 msgid "Kernel PAge Table Isolation Enabled"
@@ -4089,23 +4144,23 @@ msgstr "Parannettu IBRS"
 
 msgctxt "x86-flag"
 msgid "Intel TPR Shadow"
-msgstr ""
+msgstr "Intel TPR Shadow"
 
 msgctxt "x86-flag"
 msgid "Intel Virtual NMI"
-msgstr ""
+msgstr "Intelin virtuaalinen NMI"
 
 msgctxt "x86-flag"
 msgid "Intel FlexPriority"
-msgstr ""
+msgstr "Intel FlexPriority"
 
 msgctxt "x86-flag"
 msgid "Intel Extended Page Table"
-msgstr ""
+msgstr "Intelin laajennettu sivutaulukko"
 
 msgctxt "x86-flag"
 msgid "Intel Virtual Processor ID"
-msgstr ""
+msgstr "Intelin virtuaalisen prosessorin tunnus"
 
 msgctxt "x86-flag"
 msgid "prefer VMMCALL to VMCALL"
@@ -4129,7 +4184,7 @@ msgstr "TSC-korjaus MSR"
 
 msgctxt "x86-flag"
 msgid "Software Guard Extensions"
-msgstr ""
+msgstr "Software Guard -laajennukset"
 
 msgctxt "x86-flag"
 msgid "1st group bit manipulation extensions"
@@ -4137,7 +4192,7 @@ msgstr "1. ryhmän bittikäsittelylaajennukset"
 
 msgctxt "x86-flag"
 msgid "Hardware Lock Elision"
-msgstr ""
+msgstr "Laitteistolukituksen poistaminen"
 
 msgctxt "x86-flag"
 msgid "AVX2 instructions"
@@ -4209,7 +4264,7 @@ msgstr "CLWB -ohje"
 
 msgctxt "x86-flag"
 msgid "AVX-512 Prefetch"
-msgstr ""
+msgstr "AVX-512-esilataus"
 
 msgctxt "x86-flag"
 msgid "AVX-512 Exponential and Reciprocal"
@@ -4241,7 +4296,7 @@ msgstr "Lämmittää L1D-kahvipussin"
 
 msgctxt "x86-flag"
 msgid "IA32_ARCH_CAPABILITIES MSR (Intel)"
-msgstr ""
+msgstr "IA32_ARCH_CAPABILITIES MSR (Intel)"
 
 msgctxt "x86-flag"
 msgid "Optimized XSAVE"
@@ -4261,7 +4316,7 @@ msgstr "XSAVES/XRSTORS"
 
 msgctxt "x86-flag"
 msgid "LLC QoS"
-msgstr ""
+msgstr "LLC-QoS"
 
 msgctxt "x86-flag"
 msgid "LLC occupancy monitoring"
@@ -4301,7 +4356,7 @@ msgstr "digitaalinen lämpöanturi"
 
 msgctxt "x86-flag"
 msgid "Intel Dynamic Acceleration"
-msgstr ""
+msgstr "Intel Dynamic Acceleration"
 
 msgctxt "x86-flag"
 msgid "Always Running APIC Timer"
@@ -4309,15 +4364,15 @@ msgstr "Aina käynnissä oleva APIC-timeri"
 
 msgctxt "x86-flag"
 msgid "Intel Power Limit Notification"
-msgstr ""
+msgstr "Intelin teh rajoituksen ilmoitus"
 
 msgctxt "x86-flag"
 msgid "Intel Package Thermal Status"
-msgstr ""
+msgstr "Intelin paketin lämpötila-tila"
 
 msgctxt "x86-flag"
 msgid "Intel Hardware P-states"
-msgstr ""
+msgstr "Intelin laitteistop-tilat"
 
 msgctxt "x86-flag"
 msgid "HWP notification"
@@ -4465,11 +4520,11 @@ msgstr "Cyrix 6x86-koma"
 
 msgctxt "x86-flag"
 msgid "AMD Erratum 383"
-msgstr ""
+msgstr "AMD:n korjaus 383"
 
 msgctxt "x86-flag"
 msgid "AMD Erratum 400"
-msgstr ""
+msgstr "AMD:n korjaus 400"
 
 msgctxt "x86-flag"
 msgid "Bad local APIC aka 11AP"
@@ -4725,7 +4780,7 @@ msgstr "Automaattinen"
 
 msgctxt "wi-op-mode"
 msgid "Ad-Hoc"
-msgstr ""
+msgstr "Ad-hoc"
 
 msgctxt "wi-op-mode"
 msgid "Managed"
@@ -4749,11 +4804,11 @@ msgstr "(Tuntematon)"
 
 msgctxt "net-if-type"
 msgid "Ethernet"
-msgstr ""
+msgstr "Ethernet"
 
 msgctxt "net-if-type"
 msgid "Loopback"
-msgstr ""
+msgstr "Loopback"
 
 msgctxt "net-if-type"
 msgid "Point-to-Point"
@@ -4769,7 +4824,7 @@ msgstr "Virtuaalinen point-to-point (TUN)"
 
 msgctxt "net-if-type"
 msgid "Ethernet (TAP)"
-msgstr ""
+msgstr "Ethernet (TAP)"
 
 msgctxt "net-if-type"
 msgid "Parallel Line Internet Protocol"
@@ -5068,10 +5123,10 @@ msgid "Progress"
 msgstr "Edistyminen"
 
 msgid "Extra1"
-msgstr ""
+msgstr "Extra1"
 
 msgid "Extra2"
-msgstr ""
+msgstr "Extra2"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Unavailable"

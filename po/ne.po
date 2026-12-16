@@ -311,6 +311,8 @@ msgid ""
 "Copyright (C) 2003-2023 L. A. F. Pereira. 2024-%d Hardinfo2 Project.\n"
 "\n"
 msgstr ""
+"कपीराइट (C) 2003-2023 एल. ए. एफ. पेरेरा। 2024-%d हार्डिन्फो2 प्रकल्प।\n"
+"\n"
 
 #, c-format
 msgid ""
@@ -325,6 +327,16 @@ msgid ""
 "  Locale         :  %s\n"
 "  Compiled for   :  %s\n"
 msgstr ""
+"कम्पाइल-समय विकल्पहरू:\n"
+"  रिलिज संस्करण:  %s (%s)\n"
+"  LibSoup संस्करण:  %s\n"
+"  OpenGL संस्करण :  %s\n"
+"  Vulkan संस्करण :  %s\n"
+"  GTK संस्करण    :  %s\n"
+"  डाटा           :  %s\n"
+"  लाइब्रेरी        :  %s\n"
+"  लोकेल         :  %s\n"
+"  कम्पाइल गरिएको:   %s\n"
 
 #, c-format
 msgid "Unknown benchmark ``%s''\n"
@@ -435,6 +447,8 @@ msgid ""
 "Unrecognized arguments.\n"
 "Try ``%s --help'' for more information.\n"
 msgstr ""
+"पहिचान नगरिएका आर्गुमेन्टहरू।\n"
+" थप जानकारीका लागि ``%s --help'' प्रयास गर्नुहोस्।\n"
 
 msgid "The --user-note option is ignored. Benchmark uploads have been removed."
 msgstr ""
@@ -628,16 +642,16 @@ msgid "CPU Blowfish (Multi-core)"
 msgstr "CPU Blowfish (मल्टि-कोर)"
 
 msgid "CPU Zlib"
-msgstr ""
+msgstr "सीपीयू ज़िलिब"
 
 msgid "CPU CryptoHash"
-msgstr ""
+msgstr "सीपीयू क्रिप्टोह्यास"
 
 msgid "CPU Fibonacci"
-msgstr ""
+msgstr "CPU फिबोनाची"
 
 msgid "CPU N-Queens"
-msgstr ""
+msgstr "CPU एन-क्वीन्स"
 
 msgid "FPU FFT"
 msgstr "FPU FFT"
@@ -664,22 +678,22 @@ msgid "SysBench Memory (Two threads)"
 msgstr "SysBench Memory (दुई थ्रेड)"
 
 msgid "SysBench Memory (Quad threads)"
-msgstr ""
+msgstr "SysBench मेमोरी (क्वाड थ्रेडहरू)"
 
 msgid "SysBench Memory (Multi-thread)"
-msgstr ""
+msgstr "SysBench मेमोरी (मल्टि-थ्रेड)"
 
 msgid "GPU Drawing"
-msgstr ""
+msgstr "GPU ड्रोइंग"
 
 msgid "GPU OpenGL Drawing"
-msgstr ""
+msgstr "GPU OpenGL ड्रोइंग"
 
 msgid "GPU OpenGL Drawing2"
-msgstr ""
+msgstr "GPU OpenGL ड्रोइंग2"
 
 msgid "GPU Vulkan Drawing"
-msgstr ""
+msgstr "GPU Vulkan ड्रोइंग"
 
 msgid "Storage R/W Speed"
 msgstr "सङ्ग्रहण R/W गति"
@@ -1288,14 +1302,19 @@ msgid ""
 "X.org's <i><b>xrandr</b></i> utility provides additional details when "
 "available."
 msgstr ""
+"X.org को <i><b>xrandr</b></i> उपयोगिताले उपलब्ध हुँदा थप विवरणहरू प्रदान "
+"गर्दछ।"
 
 msgid ""
 "Mesa's <i><b>glxinfo</b></i> utility is required for OpenGL information."
 msgstr ""
+"OpenGL जानकारीका लागि Mesa को <i><b>glxinfo</b></i> उपयोगिता आवश्यक हुन्छ।"
 
 msgid ""
 "Vulkan's <i><b>vulkaninfo</b></i> utility is required for Vulkan information."
 msgstr ""
+"Vulkan जानकारीका लागि Vulkan को <i><b>vulkaninfo</b></i> उपयोगिता आवश्यक "
+"हुन्छ।"
 
 msgid "Audio Adapter"
 msgstr "अडियो एडाप्टर"
@@ -1554,7 +1573,7 @@ msgid "Update kernel module icon table"
 msgstr "कर्नेल मोड्युल आइकन टेबल अद्यावधिक गर्नु"
 
 msgid "[Parameters]\n"
-msgstr ""
+msgstr "[प्यारामिटरहरू]\n"
 
 msgid "(Not available)"
 msgstr "(उपलब्ध छैन)"
@@ -1605,7 +1624,7 @@ msgid "diet libc"
 msgstr "diet libc"
 
 msgid "GNOME Shell "
-msgstr ""
+msgstr "ग्नोम शेल "
 
 msgid "Version: "
 msgstr "संस्करण: "
@@ -1762,10 +1781,10 @@ msgid "Gathers information about hardware devices"
 msgstr "हार्डवेयर उपकरणहरूबारे जानकारी संकलन गर्दछ"
 
 msgid "A copy of <i><b>pci.ids</b></i> is not available on the system."
-msgstr ""
+msgstr "⟦1⟧ सिस्टममा <i><b>pci.ids</b></i> को प्रतिलिपि उपलब्ध छैन।"
 
 msgid "A full <i><b>pci.ids</b></i> is not available on the system."
-msgstr ""
+msgstr "⟦1⟧ सिस्टममा पूर्ण <i><b>pci.ids</b></i> उपलब्ध छैन।"
 
 msgid ""
 "Ensure hardinfo2 service is enabled+started: sudo systemctl enable hardinfo2 "
@@ -1990,7 +2009,7 @@ msgstr "क्यासेहरू"
 
 #, c-format
 msgid "Level %d (%s)#%d=%dx %dKB (%dKB), %d-way set-associative, %d sets\n"
-msgstr ""
+msgstr "लेभल %d (%s)#%d=%dx %dKB (%dKB), %d-वे सेट-एसोसिएटिभ, %d सेट\n"
 
 msgid "ARM Processor"
 msgstr "ARM प्रोसेसर"
@@ -2053,6 +2072,14 @@ msgid ""
 "Model Number=%s\n"
 "Serial Number=%s\n"
 msgstr ""
+"\n"
+"[ब्याट्री: %s]\n"
+"अवस्था=%s (लोड: %s)\n"
+"क्षमता=%s / %s (%.2f%%)\n"
+"ब्याट्री प्रविधि=%s (%s)\n"
+"निर्माता=%s\n"
+"मोडेल नम्बर=%s\n"
+"सिरियल नम्बर=%s\n"
 
 #, c-format
 msgid ""
@@ -2063,6 +2090,12 @@ msgid ""
 "Voltage now=%.3f V\n"
 "Voltage max design=%.3f V\n"
 msgstr ""
+"\n"
+"[एसी पावर सप्लाई: %s]\n"
+"अनलाइन=%s\n"
+"एसी पावर प्रकार=%s\n"
+"हालको भोल्टेज=%.3f V\n"
+"अधिकतम डिजाइन भोल्टेज=%.3f V\n"
 
 #, c-format
 msgid ""
@@ -2095,6 +2128,22 @@ msgid ""
 "Model Number=%s\n"
 "Serial Number=%s\n"
 msgstr ""
+"\n"
+"[ब्याट्री: %s]\n"
+"अवस्था=%s\n"
+"क्षमता=%s %% / %s\n"
+"ब्याट्री प्रयोग=%.0f वाट\n"
+"बाँकी समय=%02dघण्टा %02dमिनेट\n"
+"ब्याट्री स्वास्थ्य=%.0f %%\n"
+"डिजाइन पूर्ण ऊर्जा=%.3f वाट-घण्टा\n"
+"वर्तमान पूर्ण ऊर्जा=%.3f वाट-घण्टा\n"
+"डिजाइन पूर्ण क्षमता=%.3f अम्पियर-घण्टा\n"
+"वर्तमान पूर्ण क्षमता=%.3f अम्पियर-घण्टा\n"
+"भोल्टेज डिजाइन=%.3f भोल्ट\n"
+"ब्याट्री प्रविधि=%s\n"
+"निर्माता=%s\n"
+"मोडेल नम्बर=%s\n"
+"सिरियल नम्बर=%s\n"
 
 #, c-format
 msgid ""
@@ -2106,6 +2155,13 @@ msgid ""
 "APM driver version=%s\n"
 "APM BIOS version=%s\n"
 msgstr ""
+"\n"
+"[ब्याट्री (APM)]\n"
+"चार्ज=%d%%\n"
+"बाँकी चार्ज=%s भित्र %s\n"
+"प्रयोग=%s\n"
+"APM ड्राइभर संस्करण=%s\n"
+"APM BIOS संस्करण=%s\n"
 
 #, c-format
 msgid ""
@@ -2116,6 +2172,12 @@ msgid ""
 "APM driver version=%s\n"
 "APM BIOS version=%s\n"
 msgstr ""
+"\n"
+"[ब्याट्री (APM)]\n"
+"चार्ज=%d%%\n"
+"प्रयोग=%s\n"
+"APM ड्राइभर संस्करण=%s\n"
+"APM BIOS संस्करण=%s\n"
 
 msgid ""
 "[No batteries]\n"
@@ -2343,10 +2405,10 @@ msgid "Extra metadata can be exposed about this device"
 msgstr "यस उपकरणबारे अतिरिक्त मेटाडाटा प्रकट गर्न सकिन्छ"
 
 msgid "DeviceId"
-msgstr ""
+msgstr "डिभाइसआईडी"
 
 msgid "Guid"
-msgstr ""
+msgstr "गाइड"
 
 msgid "Plugin"
 msgstr "प्लगइन"
@@ -2355,39 +2417,39 @@ msgid "Flags"
 msgstr "फ्ल्यागहरू"
 
 msgid "VendorId"
-msgstr ""
+msgstr "वेन्डरआईडी"
 
 msgid "VersionBootloader"
-msgstr ""
+msgstr "संस्करण बुटलोडर"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Icon"
 msgstr "छविचित्र"
 
 msgid "InstallDuration"
-msgstr ""
+msgstr "इन्स्टल अवधि"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Created"
 msgstr "सिर्जना गरियो"
 
 msgid "Checksum"
-msgstr ""
+msgstr "चेकसम"
 
 msgid "Protocol"
-msgstr ""
+msgstr "प्रोटोकल"
 
 msgid "Firmware List"
-msgstr ""
+msgstr "फर्मवेयर सूची"
 
 msgid "Requires the <i><b>fwupd</b></i> daemon."
 msgstr "<i><b>fwupd</b></i> डेमन आवश्यक पर्छ।"
 
 msgid "SVendor"
-msgstr ""
+msgstr "एसविक्रेता"
 
 msgid "SDevice"
-msgstr ""
+msgstr "एसडिभाइस"
 
 msgid "PCI Express"
 msgstr "PCI Express"
@@ -2595,10 +2657,10 @@ msgid "PA-RISC Processor"
 msgstr "PA-RISC प्रोसेसर"
 
 msgid "HVersion"
-msgstr ""
+msgstr "एचसंस्करण"
 
 msgid "SVersion"
-msgstr ""
+msgstr "एससंस्करण"
 
 msgid "Link Width"
 msgstr "लिङ्क चौडाइ"
@@ -2629,7 +2691,7 @@ msgid "⚬ Can do duplexing=\n"
 msgstr "⚬ डुप्लेक्सिङ गर्न सकिन्छ=\n"
 
 msgid "⚬ Can do staple output=\n"
-msgstr ""
+msgstr "⚬ स्टेपल आउटपुट गर्न सकिन्छ=\n"
 
 msgid "⚬ Can do copies=\n"
 msgstr "⚬ प्रतिलिपि बनाउन सक्छ=\n"
@@ -2660,7 +2722,7 @@ msgstr ""
 "उपयुक्त CUPS लाइब्रेरी भेटिएन="
 
 msgid "[Printers (CUPS)]\n"
-msgstr ""
+msgstr "[प्रिन्टरहरू (CUPS)]\n"
 
 msgid ""
 "[Printers]\n"
@@ -3119,6 +3181,11 @@ msgid ""
 "Size=%s\n"
 "Features=%s\n"
 msgstr ""
+"समीक्षा=%s\n"
+"ब्लक डिभाइस=%s\n"
+"सिरियल=%s\n"
+"आकार=%s\n"
+"विशेषताहरू=%s\n"
 
 #, c-format
 msgid "Rotation Rate=%d RPM\n"
@@ -3178,6 +3245,11 @@ msgid ""
 "MLC Flash Status=%s\n"
 "Pre EOL Status=%s\n"
 msgstr ""
+"[स्व-निगरानी ExtCSD]\n"
+"उत्पादन मिति=%s\n"
+"SLC फ्ल्यास स्थिति=%s\n"
+"MLC फ्ल्यास स्थिति=%s\n"
+"EOL पूर्व स्थिति=%s\n"
 
 #, c-format
 msgid ""
@@ -3187,6 +3259,11 @@ msgid ""
 "Power on time=%lld days %lld hours\n"
 "Temperature=%d°C\n"
 msgstr ""
+"[स्व-निगरानी (S.M.A.R.T.)]\n"
+"स्थिति=%s\n"
+"खराब सेक्टरहरू=%lld\n"
+"पावर चालु रहने समय=%lld दिन %lld घण्टा\n"
+"तापक्रम=%d°C\n"
 
 msgid "Failing"
 msgstr "असफल हुने"
@@ -3206,6 +3283,8 @@ msgid ""
 "[S.M.A.R.T. Attributes]\n"
 "Attribute=<tt>Value      / Normalized / Worst / Threshold</tt>\n"
 msgstr ""
+"[एस.एम.ए.आर.टी. गुणहरू]\n"
+"गुण=<tt>मान      / सामान्यीकृत / विपरीततम / सीमा</tt>\n"
 
 #, c-format
 msgid "%lld sector"
@@ -3237,6 +3316,8 @@ msgid ""
 "\n"
 "[SCSI Disks]\n"
 msgstr ""
+"\n"
+"[SCSI डिस्कहरू]\n"
 
 #, c-format
 msgid ""
@@ -3256,11 +3337,20 @@ msgid ""
 "ID=%d\n"
 "LUN=%d\n"
 msgstr ""
+"प्रकार=%s\n"
+"संशोधन=%s\n"
+"[SCSI कन्ट्रोलर]\n"
+"कन्ट्रोलर=scsi%d\n"
+"च्यानल=%d\n"
+"आईडी=%d\n"
+"LUN=%d\n"
 
 msgid ""
 "\n"
 "[IDE Disks]\n"
 msgstr ""
+"\n"
+"[IDE डिस्कहरू]\n"
 
 #, c-format
 msgid "Driver=%s\n"
@@ -3555,11 +3645,11 @@ msgstr "AMD K6 गैर-मानक MTRRs"
 
 msgctxt "x86-flag"
 msgid "Cyrix ARRs (= MTRRs)"
-msgstr ""
+msgstr "साइरिक्स ARRs (= MTRRs)"
 
 msgctxt "x86-flag"
 msgid "Centaur MCRs (= MTRRs)"
-msgstr ""
+msgstr "सेन्टोर MCRs (= MTRRs)"
 
 msgctxt "x86-flag"
 msgid "TSC ticks at a constant rate"
@@ -3575,7 +3665,7 @@ msgstr "सधैं-चलिरहने टाइमर"
 
 msgctxt "x86-flag"
 msgid "Intel Architectural PerfMon"
-msgstr ""
+msgstr "इन्टेल आर्किटेक्चरल PerfMon"
 
 msgctxt "x86-flag"
 msgid "Precise-Event Based Sampling"
@@ -3643,7 +3733,7 @@ msgstr "CPU मा पुनःप्राप्य मेसिन चेक�
 
 msgctxt "x86-flag"
 msgid "SSE-3 (\"Prescott New Instructions\")"
-msgstr ""
+msgstr "SSE-3 (\"प्रेस्कट न्यू इन्स्ट्रक्शन्स\")"
 
 msgctxt "x86-flag"
 msgid ""
@@ -3663,7 +3753,7 @@ msgstr "Monitor/Mwait समर्थन (Intel SSE3 पूरकहरू)"
 
 msgctxt "x86-flag"
 msgid "CPL Qual. Debug Store"
-msgstr ""
+msgstr "CPL क्वालिटी डिबग स्टोर"
 
 msgctxt "x86-flag"
 msgid "Hardware virtualization, Intel VMX"
@@ -3743,15 +3833,15 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "Tsc deadline timer"
-msgstr ""
+msgstr "ट्स्क डेडलाइन टाइमर"
 
 msgctxt "x86-flag"
 msgid "Advanced Encryption Standard"
-msgstr ""
+msgstr "एडभान्स्ड एन्क्रिप्शन स्ट्यान्डर्ड"
 
 msgctxt "x86-flag"
 msgid "Advanced Encryption Standard (New Instructions)"
-msgstr ""
+msgstr "एडभान्स्ड एन्क्रिप्शन स्ट्यान्डर्ड (नयाँ निर्देशहरू)"
 
 msgctxt "x86-flag"
 msgid "Save Processor Extended States: also provides XGETBY,XRSTOR,XSETBY"
@@ -3760,11 +3850,11 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "Advanced Vector Extensions"
-msgstr ""
+msgstr "एडभान्स्ड भेक्टर एक्सटेन्सनहरू"
 
 msgctxt "x86-flag"
 msgid "16-bit fp conversions (CVT16)"
-msgstr ""
+msgstr "16-बिट एफपी रूपान्तरणहरू (CVT16)"
 
 msgctxt "x86-flag"
 msgid "Read Random Number from hardware random number generator instruction"
@@ -3833,11 +3923,11 @@ msgstr "विस्तारित APIC स्थान"
 
 msgctxt "x86-flag"
 msgid "CR8 in 32-bit mode"
-msgstr ""
+msgstr "32-बिट मोडमा CR8"
 
 msgctxt "x86-flag"
 msgid "Advanced Bit Manipulation"
-msgstr ""
+msgstr "उन्नत बिट हेरफेर"
 
 msgctxt "x86-flag"
 msgid "SSE-4A"
@@ -3893,7 +3983,7 @@ msgstr "ट्रान्सलेसन क्यास विस्तार"
 
 msgctxt "x86-flag"
 msgid "NodeId MSR"
-msgstr ""
+msgstr "NodeId MSR"
 
 msgctxt "x86-flag"
 msgid "Trailing Bit Manipulation"
@@ -3941,55 +4031,55 @@ msgstr "IA32_ENERGY_PERF_BIAS समर्थन"
 
 msgctxt "x86-flag"
 msgid "AMD HW-PState"
-msgstr ""
+msgstr "AMD HW-PState"
 
 msgctxt "x86-flag"
 msgid "AMD ProcFeedbackInterface"
-msgstr ""
+msgstr "AMD प्रोसेस फिडब्याक इन्टरफेस"
 
 msgctxt "x86-flag"
 msgid "Intel Processor Tracing"
-msgstr ""
+msgstr "इन्टेल प्रोसेसर ट्रेसिङ"
 
 msgctxt "x86-flag"
 msgid "Kernel PAge Table Isolation Enabled"
-msgstr ""
+msgstr "कर्नेल पेज टेबल आइसोलेसन सक्षम"
 
 msgctxt "x86-flag"
 msgid "Set/clear IBRS on kernel entry/exit"
-msgstr ""
+msgstr "कर्नेल प्रवेश/निस्क्रमणमा IBRS सेट/क्लियर गर्नुहोस्"
 
 msgctxt "x86-flag"
 msgid "Speculative Store Bypass Disable"
-msgstr ""
+msgstr "स्पेक्युलेटिभ स्टोर बाइपास अक्षम"
 
 msgctxt "x86-flag"
 msgid "Indirect Branch Restricted Speculation"
-msgstr ""
+msgstr "इन्डाइरेक्ट ब्रान्च रेस्ट्रिक्टेड स्पेक्युलेसन"
 
 msgctxt "x86-flag"
 msgid "Indirect Branch Prediction Barrier without guaranteed RSB flush"
-msgstr ""
+msgstr "आश्वासित RSB फ्लस बिना अप्रत्यक्ष ब्रान्च पूर्वानुमान ब्यारियर"
 
 msgctxt "x86-flag"
 msgid "Single Thread Indirect Branch Predictors"
-msgstr ""
+msgstr "एकल थ्रेड अप्रत्यक्ष ब्रान्च पूर्वानुमानकर्ता"
 
 msgctxt "x86-flag"
 msgid "Enhanced IBRS"
-msgstr ""
+msgstr "सुधारिएको IBRS"
 
 msgctxt "x86-flag"
 msgid "Intel TPR Shadow"
-msgstr ""
+msgstr "इन्टेल टीपीआर श्याडो"
 
 msgctxt "x86-flag"
 msgid "Intel Virtual NMI"
-msgstr ""
+msgstr "इन्टेल भर्चुअल NMI"
 
 msgctxt "x86-flag"
 msgid "Intel FlexPriority"
-msgstr ""
+msgstr "इन्टेल फ्लेक्सप्रायोरिटी"
 
 msgctxt "x86-flag"
 msgid "Intel Extended Page Table"
@@ -4133,7 +4223,7 @@ msgstr "L1D क्याश सफा गर्नुहोस्"
 
 msgctxt "x86-flag"
 msgid "IA32_ARCH_CAPABILITIES MSR (Intel)"
-msgstr ""
+msgstr "IA32_ARCH_CAPABILITIES MSR (इन्टेल)"
 
 msgctxt "x86-flag"
 msgid "Optimized XSAVE"
@@ -4153,7 +4243,7 @@ msgstr "XSAVES/XRSTORS"
 
 msgctxt "x86-flag"
 msgid "LLC QoS"
-msgstr ""
+msgstr "एलएलसी क्युओएस"
 
 msgctxt "x86-flag"
 msgid "LLC occupancy monitoring"
@@ -4241,51 +4331,51 @@ msgstr "AMD SVM लकिङ MSR"
 
 msgctxt "x86-flag"
 msgid "AMD SVM next_rip save"
-msgstr ""
+msgstr "AMD SVM next_rip बचत"
 
 msgctxt "x86-flag"
 msgid "AMD TSC scaling support"
-msgstr ""
+msgstr "AMD TSC स्केलिङ समर्थन"
 
 msgctxt "x86-flag"
 msgid "AMD VMCB clean bits support"
-msgstr ""
+msgstr "AMD VMCB clean bits समर्थन"
 
 msgctxt "x86-flag"
 msgid "AMD flush-by-ASID support"
-msgstr ""
+msgstr "AMD flush-by-ASID समर्थन"
 
 msgctxt "x86-flag"
 msgid "AMD Decode Assists support"
-msgstr ""
+msgstr "AMD Decode Assists समर्थन"
 
 msgctxt "x86-flag"
 msgid "AMD filtered pause intercept"
-msgstr ""
+msgstr "AMD फिल्टर गरिएको पज इन्टरसेप्ट"
 
 msgctxt "x86-flag"
 msgid "AMD pause filter threshold"
-msgstr ""
+msgstr "AMD पज फिल्टर सीमा"
 
 msgctxt "x86-flag"
 msgid "Virtual Interrupt Controller"
-msgstr ""
+msgstr "भर्चुअल इन्टरपट कन्ट्रोलर"
 
 msgctxt "x86-flag"
 msgid "Virtual VMSAVE VMLOAD"
-msgstr ""
+msgstr "भर्चुअल VMSAVE VMLOAD"
 
 msgctxt "x86-flag"
 msgid "AVX512 Vector Bit Manipulation instructions"
-msgstr ""
+msgstr "AVX512 भेक्टर बिट म्यानिपुलेसन निर्देशनहरू"
 
 msgctxt "x86-flag"
 msgid "User Mode Instruction Protection"
-msgstr ""
+msgstr "युजर मोड इन्स्ट्रक्सन प्रोटेक्सन"
 
 msgctxt "x86-flag"
 msgid "Protection Keys for Userspace"
-msgstr ""
+msgstr "युजरस्पेसका लागि प्रोटेक्सन कीहरू"
 
 msgctxt "x86-flag"
 msgid "OS Protection Keys Enable"
@@ -4325,7 +4415,7 @@ msgstr "RDPID निर्देशन"
 
 msgctxt "x86-flag"
 msgid "Software Guard Extensions Launch Control"
-msgstr ""
+msgstr "सफ्टवेयर गार्ड एक्सटेन्सनहरू लान्च कन्ट्रोल"
 
 msgctxt "x86-flag"
 msgid "MCA overflow recovery support"
@@ -4357,11 +4447,11 @@ msgstr "Cyrix 6x86 कोमा"
 
 msgctxt "x86-flag"
 msgid "AMD Erratum 383"
-msgstr ""
+msgstr "AMD एराटम ३८३"
 
 msgctxt "x86-flag"
 msgid "AMD Erratum 400"
-msgstr ""
+msgstr "AMD एराटम ४००"
 
 msgctxt "x86-flag"
 msgid "Bad local APIC aka 11AP"
@@ -4524,7 +4614,7 @@ msgstr "कोर प्रदर्शन बूस्ट"
 
 msgctxt "x86-flag"
 msgid "Readonly aperf/mperf"
-msgstr ""
+msgstr "रिड-ओन्ली aperf/mperf"
 
 msgctxt "x86-flag"
 msgid "processor feedback interface"
@@ -4806,7 +4896,7 @@ msgid "_Stop"
 msgstr "रोक्नुहोस्"
 
 msgid "System information and benchmarks for UFlinux, based on HardInfo2."
-msgstr ""
+msgstr "UFlinux का लागि सिस्टम जानकारी र बेन्चमार्कहरू, HardInfo2 मा आधारित।"
 
 msgid "_Generate Report"
 msgstr "_रिपोर्ट तयार गर्नुहोस्"

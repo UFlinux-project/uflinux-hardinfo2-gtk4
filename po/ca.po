@@ -289,7 +289,7 @@ msgid "Tablet"
 msgstr "Tauleta gràfica"
 
 msgid "Convertible"
-msgstr ""
+msgstr "Convertible"
 
 msgid "Detachable"
 msgstr "Desmuntable"
@@ -301,7 +301,7 @@ msgid "Embedded PC"
 msgstr "PC embegut"
 
 msgid "Mini PC"
-msgstr ""
+msgstr "Mini PC"
 
 msgid "Stick PC"
 msgstr "PC fix"
@@ -558,7 +558,7 @@ msgstr "kiB"
 
 #, c-format
 msgid "%d-bit"
-msgstr ""
+msgstr "%d-bit"
 
 msgid "Benchmark Result"
 msgstr "Resultat de benchmark"
@@ -652,16 +652,16 @@ msgid "CPU Blowfish (Multi-core)"
 msgstr "CPU Blowfish (Multicore)"
 
 msgid "CPU Zlib"
-msgstr ""
+msgstr "CPU Zlib"
 
 msgid "CPU CryptoHash"
-msgstr ""
+msgstr "CPU CryptoHash"
 
 msgid "CPU Fibonacci"
-msgstr ""
+msgstr "CPU Fibonacci"
 
 msgid "CPU N-Queens"
-msgstr ""
+msgstr "CPU N-queens"
 
 msgid "FPU FFT"
 msgstr "FPU FFT"
@@ -908,7 +908,7 @@ msgid "ltrace"
 msgstr "ltrace"
 
 msgid "Powershell"
-msgstr ""
+msgstr "Powershell"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Not found"
@@ -934,19 +934,19 @@ msgid "Value"
 msgstr "Valor"
 
 msgid "Virtual (Xen)"
-msgstr ""
+msgstr "Virtual (Xen)"
 
 msgid "Virtual (VirtualBox)"
-msgstr ""
+msgstr "Virtual (VirtualBox)"
 
 msgid "Virtual (VMware)"
-msgstr ""
+msgstr "Virtual (VMware)"
 
 msgid "Virtual (QEMU)"
-msgstr ""
+msgstr "Virtual (QEMU)"
 
 msgid "Virtual (WSL2)"
-msgstr ""
+msgstr "Virtual (WSL2)"
 
 msgid "Single-board computer"
 msgstr "Ordinador de placa única"
@@ -1610,7 +1610,7 @@ msgid "Update kernel module icon table"
 msgstr "Actualitzar la taula d'icones del mòdul del kernel"
 
 msgid "[Parameters]\n"
-msgstr ""
+msgstr "[Paràmetres]\n"
 
 msgid "(Not available)"
 msgstr "(No disponible)"
@@ -1660,7 +1660,7 @@ msgid "diet libc"
 msgstr "diet libc"
 
 msgid "GNOME Shell "
-msgstr ""
+msgstr "GNOME Shell "
 
 msgid "Version: "
 msgstr "Versió: "
@@ -1736,7 +1736,7 @@ msgid "Graphics Processors"
 msgstr "Processadors gràfics"
 
 msgid "Monitors"
-msgstr ""
+msgstr "Monitors"
 
 msgid "PCI Devices"
 msgstr "Dispositius PCI"
@@ -1745,7 +1745,7 @@ msgid "USB Devices"
 msgstr "Dispositius USB"
 
 msgid "Firmware"
-msgstr ""
+msgstr "Firmware"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Battery"
@@ -1780,14 +1780,14 @@ msgid "WSL2"
 msgstr "WSL2"
 
 msgid "Sensor"
-msgstr ""
+msgstr "Sensor"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Serial Number"
 msgstr "Número de sèrie"
 
 msgid "Model"
-msgstr ""
+msgstr "Model"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Devices"
@@ -2051,7 +2051,7 @@ msgstr ""
 "de 1 KB\n"
 
 msgid "Caches"
-msgstr ""
+msgstr "Caches"
 
 #, c-format
 msgid "Level %d (%s)#%d=%dx %dKB (%dKB), %d-way set-associative, %d sets\n"
@@ -2093,7 +2093,7 @@ msgid "Architecture"
 msgstr "Arquitectura"
 
 msgid "Variant"
-msgstr ""
+msgstr "Variant"
 
 msgid "Capabilities"
 msgstr "Capacitats"
@@ -2105,7 +2105,7 @@ msgid "Logical CPU Config"
 msgstr "Configuració lògica de la CPU"
 
 msgid "Socket:Core"
-msgstr ""
+msgstr "Zocle:nucli"
 
 #, c-format
 msgid ""
@@ -2118,6 +2118,14 @@ msgid ""
 "Model Number=%s\n"
 "Serial Number=%s\n"
 msgstr ""
+"\n"
+"[Bateria: %s]\n"
+"Estat=%s (càrrega: %s)\n"
+"Capacitat=%s / %s (%.2f%%)\n"
+"Tecnologia de bateria=%s (%s)\n"
+"Fabricant=%s\n"
+"Número de model=%s\n"
+"Número de sèrie=%s\n"
 
 #, c-format
 msgid ""
@@ -2128,6 +2136,12 @@ msgid ""
 "Voltage now=%.3f V\n"
 "Voltage max design=%.3f V\n"
 msgstr ""
+"\n"
+"[Subministrament d'energia CA: %s]\n"
+"En línia=%s\n"
+"Tipus d'energia CA=%s\n"
+"Tensió actual=%.3f V\n"
+"Tensió màxima de disseny=%.3f V\n"
 
 #, c-format
 msgid ""
@@ -2160,6 +2174,22 @@ msgid ""
 "Model Number=%s\n"
 "Serial Number=%s\n"
 msgstr ""
+"\n"
+"[Bateria: %s]\n"
+"Estat=%s\n"
+"Capacitat=%s %% / %s\n"
+"Ús de la bateria=%.0f W\n"
+"Temps restant=%02dh %02dm\n"
+"Salut de la bateria=%.0f %%\n"
+"Energia nominal=%.3f Wh\n"
+"Energia actual=%.3f Wh\n"
+"Capacitat nominal=%.3f Ah\n"
+"Capacitat actual=%.3f Ah\n"
+"Tensió nominal=%.3f V\n"
+"Tecnologia de la bateria=%s\n"
+"Fabricant=%s\n"
+"Número de model=%s\n"
+"Número de sèrie=%s\n"
 
 #, c-format
 msgid ""
@@ -2171,6 +2201,13 @@ msgid ""
 "APM driver version=%s\n"
 "APM BIOS version=%s\n"
 msgstr ""
+"\n"
+"[Bateria (APM)]\n"
+"Càrrega=%d%%\n"
+"Càrrega restant=%s de %s\n"
+"Ús=%s\n"
+"Versió del controlador APM=%s\n"
+"Versió del BIOS APM=%s\n"
 
 #, c-format
 msgid ""
@@ -2181,6 +2218,12 @@ msgid ""
 "APM driver version=%s\n"
 "APM BIOS version=%s\n"
 msgstr ""
+"\n"
+"[Bateria (APM)]\n"
+"Càrrega=%d%%\n"
+"Ús=%s\n"
+"Versió del controlador APM=%s\n"
+"Versió del BIOS APM=%s\n"
 
 msgid ""
 "[No batteries]\n"
@@ -2190,7 +2233,7 @@ msgstr ""
 "No s'han trobat bateries en aquest sistema=\n"
 
 msgid "Compatible"
-msgstr ""
+msgstr "Compatible"
 
 msgid "Memory Map"
 msgstr "Mapa de memòria"
@@ -2410,29 +2453,29 @@ msgid "Extra metadata can be exposed about this device"
 msgstr "Es poden exposar metadades addicionals sobre aquest dispositi"
 
 msgid "DeviceId"
-msgstr ""
+msgstr "DeviceId"
 
 msgid "Guid"
-msgstr ""
+msgstr "Guia"
 
 msgid "Plugin"
-msgstr ""
+msgstr "Plugin"
 
 msgid "Flags"
 msgstr "Etiquetes"
 
 msgid "VendorId"
-msgstr ""
+msgstr "VendorId"
 
 msgid "VersionBootloader"
-msgstr ""
+msgstr "VersióBootloader"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Icon"
 msgstr "Icona"
 
 msgid "InstallDuration"
-msgstr ""
+msgstr "DuradaD'instal·lació"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Created"
@@ -2442,7 +2485,7 @@ msgid "Checksum"
 msgstr "Suma de verificació"
 
 msgid "Protocol"
-msgstr ""
+msgstr "Protocol"
 
 msgid "Firmware List"
 msgstr "Llista de firmware"
@@ -2451,10 +2494,10 @@ msgid "Requires the <i><b>fwupd</b></i> daemon."
 msgstr "Requereix el daemon <i><b>fwupd</b></i>."
 
 msgid "SVendor"
-msgstr ""
+msgstr "SVenedor"
 
 msgid "SDevice"
-msgstr ""
+msgstr "SDevice"
 
 msgid "PCI Express"
 msgstr "PCI Express"
@@ -2534,7 +2577,7 @@ msgid "Features"
 msgstr "Funcions"
 
 msgid "Bus"
-msgstr ""
+msgstr "Autobús"
 
 msgid "Connected to"
 msgstr "Connectat a"
@@ -2565,7 +2608,7 @@ msgid "Week %d of %d"
 msgstr "Setmana %d de %d"
 
 msgid "Ok"
-msgstr ""
+msgstr "D'acord"
 
 msgid "Fail"
 msgstr "Fallit"
@@ -2577,7 +2620,7 @@ msgid "Signal Type"
 msgstr "Tipus de senyal"
 
 msgid "Digital"
-msgstr ""
+msgstr "Digital"
 
 msgid "Analog"
 msgstr "Analògic"
@@ -2599,7 +2642,7 @@ msgid "EDID Device"
 msgstr "Dispositiu EDID"
 
 msgid "Serial"
-msgstr ""
+msgstr "Sèrie"
 
 msgid "Manufacture Date"
 msgstr "Data de fabricació"
@@ -2608,7 +2651,7 @@ msgid "EDID Meta"
 msgstr "Meta EDID"
 
 msgid "bytes"
-msgstr ""
+msgstr "bytes"
 
 msgid "Extension Blocks"
 msgstr "Blocs d'extensió"
@@ -2663,10 +2706,10 @@ msgid "PA-RISC Processor"
 msgstr "Processador PA-RISC"
 
 msgid "HVersion"
-msgstr ""
+msgstr "HVersion"
 
 msgid "SVersion"
-msgstr ""
+msgstr "SVersion"
 
 msgid "Link Width"
 msgstr "Amplada de lligam"
@@ -2728,7 +2771,7 @@ msgstr ""
 "No s'ha trobat una biblioteca CUPS adequada="
 
 msgid "[Printers (CUPS)]\n"
-msgstr ""
+msgstr "[Impressores (CUPS)]\n"
 
 msgid ""
 "[Printers]\n"
@@ -2738,7 +2781,7 @@ msgstr ""
 "No s'han trobat impresores=\n"
 
 msgid "uarch"
-msgstr ""
+msgstr "uarch"
 
 msgctxt "rv-ext"
 msgid "RISC-V 32-bit"
@@ -2914,7 +2957,7 @@ msgid "Thermal Sensor"
 msgstr "Sensor tèrmic"
 
 msgid "Present"
-msgstr ""
+msgstr "Present"
 
 msgid "Not present"
 msgstr "No present"
@@ -3185,7 +3228,7 @@ msgid "Fixed"
 msgstr "Fixe"
 
 msgid "Ejectable"
-msgstr ""
+msgstr "Ejectable"
 
 msgid "Self-monitoring (S.M.A.R.T.)"
 msgstr "Automonitoratge (S.M.A.R.T.)"
@@ -3261,7 +3304,7 @@ msgid "Lifetime exceeded"
 msgstr "Exhaurida la vida útil"
 
 msgid "Normal"
-msgstr ""
+msgstr "Normal"
 
 #, c-format
 msgid "Warning >80%% used"
@@ -3351,6 +3394,8 @@ msgid ""
 "\n"
 "[SCSI Disks]\n"
 msgstr ""
+"\n"
+"[Discos SCSI]\n"
 
 #, c-format
 msgid ""
@@ -3370,15 +3415,24 @@ msgid ""
 "ID=%d\n"
 "LUN=%d\n"
 msgstr ""
+"Tipus=%s\n"
+"Revisió=%s\n"
+"[Controlador SCSI]\n"
+"Controlador=scsi%d\n"
+"Canal=%d\n"
+"ID=%d\n"
+"LUN=%d\n"
 
 msgid ""
 "\n"
 "[IDE Disks]\n"
 msgstr ""
+"\n"
+"[Discs IDE]\n"
 
 #, c-format
 msgid "Driver=%s\n"
-msgstr ""
+msgstr "Controlador=%s\n"
 
 #, c-format
 msgid ""
@@ -3618,7 +3672,7 @@ msgstr "Capacitat multiprocessament."
 
 msgctxt "x86-flag"
 msgid "Execute Disable"
-msgstr ""
+msgstr "Executar Desactivar"
 
 msgctxt "x86-flag"
 msgid "AMD MMX extensions"
@@ -3693,7 +3747,7 @@ msgstr "Timer sempre en execució"
 
 msgctxt "x86-flag"
 msgid "Intel Architectural PerfMon"
-msgstr ""
+msgstr "Intel Architectural PerfMon"
 
 msgctxt "x86-flag"
 msgid "Precise-Event Based Sampling"
@@ -3761,7 +3815,7 @@ msgstr "La CPU té comprovacions de màquina recuperables"
 
 msgctxt "x86-flag"
 msgid "SSE-3 (\"Prescott New Instructions\")"
-msgstr ""
+msgstr "SSE-3 (\"Instruccions noves de Prescott\")"
 
 msgctxt "x86-flag"
 msgid ""
@@ -3773,7 +3827,7 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "64-bit Debug Store"
-msgstr ""
+msgstr "Emmagatzematge de depuració de 64 bits"
 
 msgctxt "x86-flag"
 msgid "Monitor/Mwait support (Intel SSE3 supplements)"
@@ -3781,7 +3835,7 @@ msgstr "Suport Monitor/Mwait (suplements Intel SSE3)"
 
 msgctxt "x86-flag"
 msgid "CPL Qual. Debug Store"
-msgstr ""
+msgstr "CPL Qual. Almacén de depuració"
 
 msgctxt "x86-flag"
 msgid "Hardware virtualization, Intel VMX"
@@ -3865,7 +3919,7 @@ msgstr "Timer deadline Tsc"
 
 msgctxt "x86-flag"
 msgid "Advanced Encryption Standard"
-msgstr ""
+msgstr "Estàndard Avançat de Xifratge"
 
 msgctxt "x86-flag"
 msgid "Advanced Encryption Standard (New Instructions)"
@@ -4015,7 +4069,7 @@ msgstr "extensió del cachè de traducció"
 
 msgctxt "x86-flag"
 msgid "NodeId MSR"
-msgstr ""
+msgstr "MSR NodeId"
 
 msgctxt "x86-flag"
 msgid "Trailing Bit Manipulation"
@@ -4063,19 +4117,19 @@ msgstr "suport IA32_ENERGY_PERF_BIAS"
 
 msgctxt "x86-flag"
 msgid "AMD HW-PState"
-msgstr ""
+msgstr "AMD HW-PState"
 
 msgctxt "x86-flag"
 msgid "AMD ProcFeedbackInterface"
-msgstr ""
+msgstr "AMD ProcFeedbackInterface"
 
 msgctxt "x86-flag"
 msgid "Intel Processor Tracing"
-msgstr ""
+msgstr "Rastreig del Processador Intel"
 
 msgctxt "x86-flag"
 msgid "Kernel PAge Table Isolation Enabled"
-msgstr ""
+msgstr "Aïllament de la taula de pàgines del kernel activat"
 
 msgctxt "x86-flag"
 msgid "Set/clear IBRS on kernel entry/exit"
@@ -4103,7 +4157,7 @@ msgstr "IBRS millorat"
 
 msgctxt "x86-flag"
 msgid "Intel TPR Shadow"
-msgstr ""
+msgstr "Ombra TPR d'Intel"
 
 msgctxt "x86-flag"
 msgid "Intel Virtual NMI"
@@ -4740,7 +4794,7 @@ msgstr "Automàtic"
 
 msgctxt "wi-op-mode"
 msgid "Ad-Hoc"
-msgstr ""
+msgstr "Ad hoc"
 
 msgctxt "wi-op-mode"
 msgid "Managed"
@@ -4764,11 +4818,11 @@ msgstr "(Desconegut)"
 
 msgctxt "net-if-type"
 msgid "Ethernet"
-msgstr ""
+msgstr "Ethernet"
 
 msgctxt "net-if-type"
 msgid "Loopback"
-msgstr ""
+msgstr "Loopback"
 
 msgctxt "net-if-type"
 msgid "Point-to-Point"
@@ -4784,7 +4838,7 @@ msgstr "Punt a punt virtual (TUN)"
 
 msgctxt "net-if-type"
 msgid "Ethernet (TAP)"
-msgstr ""
+msgstr "Ethernet (TAP)"
 
 msgctxt "net-if-type"
 msgid "Parallel Line Internet Protocol"
@@ -5080,10 +5134,10 @@ msgid "Progress"
 msgstr "Progrés"
 
 msgid "Extra1"
-msgstr ""
+msgstr "Extra1"
 
 msgid "Extra2"
-msgstr ""
+msgstr "Extra2"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Unavailable"

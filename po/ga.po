@@ -12,10 +12,10 @@ msgstr ""
 "Plural-Forms: nplurals=5; plural=(n == 1 ? 0 : n == 2 ? 1 : n >= 3 && n <= 6 ? 2 : n >= 7 && n <= 10 ? 3 : 4);\n"
 
 msgid "Little Endian"
-msgstr ""
+msgstr "Endian Beag"
 
 msgid "Big Endian"
-msgstr ""
+msgstr "Big Endian"
 
 msgid "Frequency Scaling"
 msgstr "Scála Minicíochta"
@@ -301,7 +301,7 @@ msgid "Embedded PC"
 msgstr "Ríomhaire PC Ionchlannaithe"
 
 msgid "Mini PC"
-msgstr ""
+msgstr "Mini-ríomhaire"
 
 msgid "Stick PC"
 msgstr "PC Stick"
@@ -430,6 +430,8 @@ msgstr ""
 
 msgid "run single benchmark eg. -b 'FPU FFT' (Default all Benchmarks runs)"
 msgstr ""
+"Rith aon Bhenchmark tástála amháin - b 'FPU FFT' (De réir réamhshocraithe, "
+"ritheann gach Benchmark)"
 
 msgid "Deprecated. Benchmark uploads have been removed."
 msgstr "Seanscéimnithe. Tá uaslódálacha benchmark bainte."
@@ -652,7 +654,7 @@ msgid "Handles"
 msgstr "Lámhaigh"
 
 msgid "mid"
-msgstr ""
+msgstr "lár"
 
 msgid "cfg_val"
 msgstr "cfg_val"
@@ -923,7 +925,7 @@ msgid "ltrace"
 msgstr "ltrace"
 
 msgid "Powershell"
-msgstr ""
+msgstr "Powershell"
 
 msgid "Not found"
 msgstr "Níor aimsíodh"
@@ -1102,7 +1104,7 @@ msgid "HardInfo2 running as"
 msgstr "HardInfo2 ag rith mar"
 
 msgid "Superuser"
-msgstr ""
+msgstr "Superúsáideoir"
 
 msgid "User"
 msgstr "Úsáideoir"
@@ -1629,7 +1631,7 @@ msgid "Update kernel module icon table"
 msgstr "Nuashonrú tábla íocón modúl croí"
 
 msgid "[Parameters]\n"
-msgstr ""
+msgstr "[Paraiméadair]\n"
 
 msgid "(Not available)"
 msgstr "(Níl ar fáil)"
@@ -1680,7 +1682,7 @@ msgid "diet libc"
 msgstr "diet libc"
 
 msgid "GNOME Shell "
-msgstr ""
+msgstr "GNOME Shell "
 
 msgid "Version: "
 msgstr "Leagan: "
@@ -1765,7 +1767,7 @@ msgid "USB Devices"
 msgstr "Feistí USB"
 
 msgid "Firmware"
-msgstr ""
+msgstr "Bogearraí Feiste"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Battery"
@@ -2066,7 +2068,7 @@ msgstr "Eolas cíche níl ar fáil=\n"
 
 #, c-format
 msgid "Level %d (%s)=%d-way set-associative, %d sets, %dKB size\n"
-msgstr ""
+msgstr "Leibhéal %d (%s)=socrú comhghaolmhar %d-bhealach, %d tacar, méid %dKB\n"
 
 msgid "Caches"
 msgstr "Caiséid"
@@ -2138,6 +2140,14 @@ msgid ""
 "Model Number=%s\n"
 "Serial Number=%s\n"
 msgstr ""
+"\n"
+"[Ceallra: %s]\n"
+"Staid=%s (ualach: %s)\n"
+"Acmhainn=%s / %s (%.2f%%)\n"
+"Teicneolaíocht Ceallrae=%s (%s)\n"
+"Monaróir=%s\n"
+"Uimhir Mhúnla=%s\n"
+"Uimhir Sraithe=%s\n"
 
 #, c-format
 msgid ""
@@ -2148,6 +2158,12 @@ msgid ""
 "Voltage now=%.3f V\n"
 "Voltage max design=%.3f V\n"
 msgstr ""
+"\n"
+"[Soláthar Cumhachta AC: %s]\n"
+"Ar Líne=%s\n"
+"Cineál Cumhachta AC=%s\n"
+"Voltas faoi láthair=%.3f V\n"
+"Voltas uasta dearaidh=%.3f V\n"
 
 #, c-format
 msgid ""
@@ -2180,6 +2196,22 @@ msgid ""
 "Model Number=%s\n"
 "Serial Number=%s\n"
 msgstr ""
+"\n"
+"[Ceallra: %s]\n"
+"Staid=%s\n"
+"Acmhainn=%s %% / %s\n"
+"Úsáid Ceallra=%.0f W\n"
+"Am atá fágtha=%02dh %02dm\n"
+"Sláinte Ceallra=%.0f %%\n"
+"Lánfuinneamh Dearaidh=%.3f Wh\n"
+"Lánfuinneamh Reatha=%.3f Wh\n"
+"Lánacmhainn Dearaidh=%.3f Ah\n"
+"Lánacmhainn Reatha=%.3f Ah\n"
+"Voltas Dearaidh=%.3f V\n"
+"Teicneolaíocht Ceallra=%s\n"
+"Monaróir=%s\n"
+"Uimhir Mhúnla=%s\n"
+"Uimhir Sraithe=%s\n"
 
 #, c-format
 msgid ""
@@ -2191,6 +2223,13 @@ msgid ""
 "APM driver version=%s\n"
 "APM BIOS version=%s\n"
 msgstr ""
+"\n"
+"[Ceallraí (APM)]\n"
+"Luchtú=%d%%\n"
+"Luchtú Fágtha=%s de %s\n"
+"Ag Úsáid=%s\n"
+"Leagan tiománaí APM=%s\n"
+"Leagan BIOS APM=%s\n"
 
 #, c-format
 msgid ""
@@ -2201,6 +2240,12 @@ msgid ""
 "APM driver version=%s\n"
 "APM BIOS version=%s\n"
 msgstr ""
+"\n"
+"[Ceallraí (APM)]\n"
+"Luchtú=%d%%\n"
+"I bhfeidhm=%s\n"
+"Leagan tiománaí APM=%s\n"
+"Leagan BIOS APM=%s\n"
 
 msgid ""
 "[No batteries]\n"
@@ -2428,42 +2473,44 @@ msgid ""
 "Ensure the version is a valid semantic version, e.g. numbers separated with "
 "dots"
 msgstr ""
+"Déan cinnte gur leagan semantach bailí é an leagan, mar shampla uimhreacha "
+"atá scartha le poncaí."
 
 msgid "Extra metadata can be exposed about this device"
 msgstr "Is féidir meiteashonra breise a nochtadh faoin bhfeiste seo"
 
 msgid "DeviceId"
-msgstr ""
+msgstr "Id an Fheiste"
 
 msgid "Guid"
-msgstr ""
+msgstr "Treoir"
 
 msgid "Plugin"
-msgstr ""
+msgstr "Ionchlann"
 
 msgid "Flags"
-msgstr ""
+msgstr "Bratacha"
 
 msgid "VendorId"
-msgstr ""
+msgstr "Aitheantóir Déileálaí"
 
 msgid "VersionBootloader"
-msgstr ""
+msgstr "LeaganBootloader"
 
 msgid "Icon"
-msgstr ""
+msgstr "Íocón"
 
 msgid "InstallDuration"
-msgstr ""
+msgstr "FadSuiteála"
 
 msgid "Created"
-msgstr ""
+msgstr "Cruthaithe"
 
 msgid "Checksum"
-msgstr ""
+msgstr "Seiceamhshuim"
 
 msgid "Protocol"
-msgstr ""
+msgstr "Prótacal"
 
 msgid "Firmware List"
 msgstr "Liosta Firmware"
@@ -2472,10 +2519,10 @@ msgid "Requires the <i><b>fwupd</b></i> daemon."
 msgstr "Teastaíonn an <i><b>fwupd</b></i> daemon."
 
 msgid "SVendor"
-msgstr ""
+msgstr "SVendor"
 
 msgid "SDevice"
-msgstr ""
+msgstr "SDevice"
 
 msgid "PCI Express"
 msgstr "PCI Express"
@@ -2554,7 +2601,7 @@ msgid "Features"
 msgstr "Gnéithe"
 
 msgid "Bus"
-msgstr ""
+msgstr "Bus"
 
 msgid "Connected to"
 msgstr "Ceangailte le"
@@ -2682,10 +2729,10 @@ msgid "PA-RISC Processor"
 msgstr "Próiseálaí PA-RISC"
 
 msgid "HVersion"
-msgstr ""
+msgstr "HVersion"
 
 msgid "SVersion"
-msgstr ""
+msgstr "SVersion"
 
 msgid "Link Width"
 msgstr "Leithead Naisc"
@@ -2746,7 +2793,7 @@ msgstr ""
 "Níor aimsíodh aon leabharlann CUPS oiriúnach="
 
 msgid "[Printers (CUPS)]\n"
-msgstr ""
+msgstr "[Priontálaithe (CUPS)]\n"
 
 msgid ""
 "[Printers]\n"
@@ -2756,7 +2803,7 @@ msgstr ""
 "Níor aimsíodh aon phriontálaí=\n"
 
 msgid "uarch"
-msgstr ""
+msgstr "uarch"
 
 msgctxt "rv-ext"
 msgid "RISC-V 32-bit"
@@ -3288,6 +3335,8 @@ msgid ""
 "[S.M.A.R.T. Attributes]\n"
 "Attribute=<tt>Value</tt>\n"
 msgstr ""
+"[Tréithe S.M.A.R.T.]\n"
+"Tréith=<tt>Luach</tt>\n"
 
 msgid ""
 "[S.M.A.R.T. Attributes]\n"
@@ -3329,6 +3378,8 @@ msgid ""
 "\n"
 "[SCSI Disks]\n"
 msgstr ""
+"\n"
+"[Dioscaí SCSI]\n"
 
 #, c-format
 msgid ""
@@ -3348,11 +3399,20 @@ msgid ""
 "ID=%d\n"
 "LUN=%d\n"
 msgstr ""
+"Cineál=%s\n"
+"Athbhreithniú=%s\n"
+"[Rialtóir SCSI]\n"
+"Rialtóir=scsi%d\n"
+"Cainéal=%d\n"
+"ID=%d\n"
+"LUN=%d\n"
 
 msgid ""
 "\n"
 "[IDE Disks]\n"
 msgstr ""
+"\n"
+"[Dioscaí IDE]\n"
 
 #, c-format
 msgid "Driver=%s\n"
@@ -3565,7 +3625,7 @@ msgstr "Féinsnoop an LAP"
 
 msgctxt "x86-flag"
 msgid "Hyper-Threading"
-msgstr ""
+msgstr "Hipear-íoslíneáil"
 
 msgctxt "x86-flag"
 msgid "Automatic clock control (Thermal Monitor)"
@@ -3835,11 +3895,11 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "Tsc deadline timer"
-msgstr ""
+msgstr "Tsc teirmiméadar spriocdháta"
 
 msgctxt "x86-flag"
 msgid "Advanced Encryption Standard"
-msgstr ""
+msgstr "Caighdeán Criptithe Ardleibhéil"
 
 msgctxt "x86-flag"
 msgid "Advanced Encryption Standard (New Instructions)"
@@ -3852,7 +3912,7 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "Advanced Vector Extensions"
-msgstr ""
+msgstr "Leathnuithe Veicteora Ardleibhéil"
 
 msgctxt "x86-flag"
 msgid "16-bit fp conversions (CVT16)"
@@ -3985,7 +4045,7 @@ msgstr "leathnú cíche aistriúcháin"
 
 msgctxt "x86-flag"
 msgid "NodeId MSR"
-msgstr ""
+msgstr "MSR NodeId"
 
 msgctxt "x86-flag"
 msgid "Trailing Bit Manipulation"
@@ -4025,7 +4085,7 @@ msgstr "Lochtú Intel CPUID"
 
 msgctxt "x86-flag"
 msgid "AMD Core Performance Boost"
-msgstr ""
+msgstr "Boost Feidhmíochta Croí AMD"
 
 msgctxt "x86-flag"
 msgid "IA32_ENERGY_PERF_BIAS support"
@@ -4033,15 +4093,15 @@ msgstr "tacaíocht IA32_ENERGY_PERF_BIAS"
 
 msgctxt "x86-flag"
 msgid "AMD HW-PState"
-msgstr ""
+msgstr "AMD HW-PState"
 
 msgctxt "x86-flag"
 msgid "AMD ProcFeedbackInterface"
-msgstr ""
+msgstr "AMD ProcFeedbackInterface"
 
 msgctxt "x86-flag"
 msgid "Intel Processor Tracing"
-msgstr ""
+msgstr "Rianú Próiseálaí Intel"
 
 msgctxt "x86-flag"
 msgid "Kernel PAge Table Isolation Enabled"
@@ -4073,15 +4133,15 @@ msgstr "IBRS Feabhsaithe"
 
 msgctxt "x86-flag"
 msgid "Intel TPR Shadow"
-msgstr ""
+msgstr "Intel TPR Shadow"
 
 msgctxt "x86-flag"
 msgid "Intel Virtual NMI"
-msgstr ""
+msgstr "NMI Fíorúil Intel"
 
 msgctxt "x86-flag"
 msgid "Intel FlexPriority"
-msgstr ""
+msgstr "Intel FlexPriority"
 
 msgctxt "x86-flag"
 msgid "Intel Extended Page Table"
@@ -4710,7 +4770,7 @@ msgstr "Uathoibríoch"
 
 msgctxt "wi-op-mode"
 msgid "Ad-Hoc"
-msgstr ""
+msgstr "Ad-Hoc"
 
 msgctxt "wi-op-mode"
 msgid "Managed"
@@ -4734,11 +4794,11 @@ msgstr "(Neamhaisithe)"
 
 msgctxt "net-if-type"
 msgid "Ethernet"
-msgstr ""
+msgstr "Ethernet"
 
 msgctxt "net-if-type"
 msgid "Loopback"
-msgstr ""
+msgstr "Lúb ar ais"
 
 msgctxt "net-if-type"
 msgid "Point-to-Point"
@@ -4754,7 +4814,7 @@ msgstr "Pointe-go-Pointe Fíorúil (TUN)"
 
 msgctxt "net-if-type"
 msgid "Ethernet (TAP)"
-msgstr ""
+msgstr "Ethernet (TAP)"
 
 msgctxt "net-if-type"
 msgid "Parallel Line Internet Protocol"
@@ -5051,10 +5111,10 @@ msgid "Progress"
 msgstr "Dul chun cinn"
 
 msgid "Extra1"
-msgstr ""
+msgstr "Breise1"
 
 msgid "Extra2"
-msgstr ""
+msgstr "Breise2"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Unavailable"

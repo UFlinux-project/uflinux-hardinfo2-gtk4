@@ -647,16 +647,16 @@ msgid "CPU Blowfish (Multi-core)"
 msgstr "CPU Blowfish (daugelio branduolių)"
 
 msgid "CPU Zlib"
-msgstr ""
+msgstr "CPU Zlib"
 
 msgid "CPU CryptoHash"
-msgstr ""
+msgstr "CPU CryptoHash"
 
 msgid "CPU Fibonacci"
-msgstr ""
+msgstr "CPU Fibonaccio"
 
 msgid "CPU N-Queens"
-msgstr ""
+msgstr "CPU N karalienės"
 
 msgid "FPU FFT"
 msgstr "FPU FFT"
@@ -903,7 +903,7 @@ msgid "ltrace"
 msgstr "ltrace"
 
 msgid "Powershell"
-msgstr ""
+msgstr "PowerShell"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Not found"
@@ -1599,7 +1599,7 @@ msgid "Update kernel module icon table"
 msgstr "Atnaujinti kernel modulio ikonų lentelės"
 
 msgid "[Parameters]\n"
-msgstr ""
+msgstr "[Parametrai]\n"
 
 msgid "(Not available)"
 msgstr "(Neprieinama)"
@@ -1650,7 +1650,7 @@ msgid "diet libc"
 msgstr "diet libc"
 
 msgid "GNOME Shell "
-msgstr ""
+msgstr "GNOME Shell "
 
 msgid "Version: "
 msgstr "Versija: "
@@ -1735,7 +1735,7 @@ msgid "USB Devices"
 msgstr "USB įrenginiai"
 
 msgid "Firmware"
-msgstr ""
+msgstr "Firmveras"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Battery"
@@ -1945,15 +1945,15 @@ msgstr "64x64->128 bitų F2m daugyba (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Crypto:AES (arch>=8)"
-msgstr ""
+msgstr "Kriptografija: AES (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Crypto:SHA1 (arch>=8)"
-msgstr ""
+msgstr "Kripto:SHA1 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Crypto:SHA2 (arch>=8)"
-msgstr ""
+msgstr "Kriptografija:SHA2 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "CRC32 checksum instructions (arch>=8)"
@@ -2091,7 +2091,7 @@ msgid "Logical CPU Config"
 msgstr "Logiška CPU konfigūracija"
 
 msgid "Socket:Core"
-msgstr ""
+msgstr "Lizdas: branduolys"
 
 #, c-format
 msgid ""
@@ -2104,6 +2104,14 @@ msgid ""
 "Model Number=%s\n"
 "Serial Number=%s\n"
 msgstr ""
+"\n"
+"[Baterija: %s]\n"
+"Būsena=%s (krūvis: %s)\n"
+"Talpa=%s / %s (%.2f%%)\n"
+"Baterijos technologija=%s (%s)\n"
+"Gamybininkas=%s\n"
+"Modelio numeris=%s\n"
+"Serijos numeris=%s\n"
 
 #, c-format
 msgid ""
@@ -2114,6 +2122,12 @@ msgid ""
 "Voltage now=%.3f V\n"
 "Voltage max design=%.3f V\n"
 msgstr ""
+"\n"
+"[Kintamosios srovės maitinimas: %s]\n"
+"Tinklinis=%s\n"
+"Kintamosios srovės maitinimo tipas=%s\n"
+"Dabartinė įtampa=%.3f V\n"
+"Maksimali projektinė įtampa=%.3f V\n"
 
 #, c-format
 msgid ""
@@ -2146,6 +2160,22 @@ msgid ""
 "Model Number=%s\n"
 "Serial Number=%s\n"
 msgstr ""
+"\n"
+"[Baterija: %s]\n"
+"Būsena=%s\n"
+"Talpa=%s %% / %s\n"
+"Baterijos naudojimas=%.0f W\n"
+"Likęs laikas=%02dh %02dm\n"
+"Baterijos būklė=%.0f %%\n"
+"Projektinė pilna energija=%.3f Wh\n"
+"Dabartinė pilna energija=%.3f Wh\n"
+"Projektinė pilna talpa=%.3f Ah\n"
+"Dabartinė pilna talpa=%.3f Ah\n"
+"Projektinis įtampas=%.3f V\n"
+"Baterijos technologija=%s\n"
+"Gamybininkas=%s\n"
+"Modelio numeris=%s\n"
+"Serijos numeris=%s\n"
 
 #, c-format
 msgid ""
@@ -2157,6 +2187,13 @@ msgid ""
 "APM driver version=%s\n"
 "APM BIOS version=%s\n"
 msgstr ""
+"\n"
+"[Baterija (APM)]\n"
+"Įkrovimas=%d%%\n"
+"Likusi įkrova=%s iš %s\n"
+"Naudojama=%s\n"
+"APM tvarkyklės versija=%s\n"
+"APM BIOS versija=%s\n"
 
 #, c-format
 msgid ""
@@ -2167,6 +2204,12 @@ msgid ""
 "APM driver version=%s\n"
 "APM BIOS version=%s\n"
 msgstr ""
+"\n"
+"[Baterija (APM)]\n"
+"Įkrovimas=%d%%\n"
+"Naudojimas=%s\n"
+"APM tvarkyklės versija=%s\n"
+"APM BIOS versija=%s\n"
 
 msgid ""
 "[No batteries]\n"
@@ -2394,29 +2437,29 @@ msgid "Extra metadata can be exposed about this device"
 msgstr "Apie šį įrenginį galima atskleisti papildomus metaduomenis"
 
 msgid "DeviceId"
-msgstr ""
+msgstr "Įrenginio ID"
 
 msgid "Guid"
-msgstr ""
+msgstr "Gidas"
 
 msgid "Plugin"
-msgstr ""
+msgstr "Pridėtinis modulis"
 
 msgid "Flags"
 msgstr "Požymiai"
 
 msgid "VendorId"
-msgstr ""
+msgstr "Pardavėjo ID"
 
 msgid "VersionBootloader"
-msgstr ""
+msgstr "VersijaBootloader"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Icon"
 msgstr "Piktograma"
 
 msgid "InstallDuration"
-msgstr ""
+msgstr "Įdiegimo trukmė"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Created"
@@ -2426,19 +2469,19 @@ msgid "Checksum"
 msgstr "Kontrolinė suma"
 
 msgid "Protocol"
-msgstr ""
+msgstr "Protocolas"
 
 msgid "Firmware List"
-msgstr ""
+msgstr "Firmware sąrašas"
 
 msgid "Requires the <i><b>fwupd</b></i> daemon."
 msgstr "Reikalauja <i><b>fwupd</b></i> daemono."
 
 msgid "SVendor"
-msgstr ""
+msgstr "SVpardavėjas"
 
 msgid "SDevice"
-msgstr ""
+msgstr "SDevice"
 
 msgid "PCI Express"
 msgstr "PCI Express"
@@ -2589,7 +2632,7 @@ msgid "Manufacture Date"
 msgstr "Pagaminimo data"
 
 msgid "EDID Meta"
-msgstr ""
+msgstr "EDID meta"
 
 # Matched against installed GNOME translation catalogs.
 msgid "bytes"
@@ -2713,7 +2756,7 @@ msgstr ""
 "Nėra tinkamos CUPS bibliotekos="
 
 msgid "[Printers (CUPS)]\n"
-msgstr ""
+msgstr "[Spausdintuvai (CUPS)]\n"
 
 msgid ""
 "[Printers]\n"
@@ -2723,7 +2766,7 @@ msgstr ""
 "Nėra rasta spausdintuvų=\n"
 
 msgid "uarch"
-msgstr ""
+msgstr "uarch"
 
 msgctxt "rv-ext"
 msgid "RISC-V 32-bit"
@@ -3339,6 +3382,8 @@ msgid ""
 "\n"
 "[SCSI Disks]\n"
 msgstr ""
+"\n"
+"[SCSI diskai]\n"
 
 #, c-format
 msgid ""
@@ -3358,11 +3403,20 @@ msgid ""
 "ID=%d\n"
 "LUN=%d\n"
 msgstr ""
+"Tipas=%s\n"
+"Redakcija=%s\n"
+"[SCSI valdiklis]\n"
+"Valdiklis=scsi%d\n"
+"Kanalas=%d\n"
+"ID=%d\n"
+"LUN=%d\n"
 
 msgid ""
 "\n"
 "[IDE Disks]\n"
 msgstr ""
+"\n"
+"[IDE diskai]\n"
 
 #, c-format
 msgid "Driver=%s\n"
@@ -3659,11 +3713,11 @@ msgstr "AMD K6 ne standartiniai MTRRs"
 
 msgctxt "x86-flag"
 msgid "Cyrix ARRs (= MTRRs)"
-msgstr ""
+msgstr "Cyrix ARR ( = MTRR)"
 
 msgctxt "x86-flag"
 msgid "Centaur MCRs (= MTRRs)"
-msgstr ""
+msgstr "Centaur MCR (= MTRR)"
 
 msgctxt "x86-flag"
 msgid "TSC ticks at a constant rate"
@@ -3679,7 +3733,7 @@ msgstr "Visada veikiantis laikmatis"
 
 msgctxt "x86-flag"
 msgid "Intel Architectural PerfMon"
-msgstr ""
+msgstr "„Intel“ architektūrinis „PerfMon“"
 
 msgctxt "x86-flag"
 msgid "Precise-Event Based Sampling"
@@ -3998,7 +4052,7 @@ msgstr "vertimo kietojo disko papildymas"
 
 msgctxt "x86-flag"
 msgid "NodeId MSR"
-msgstr ""
+msgstr "NodeId MSR"
 
 msgctxt "x86-flag"
 msgid "Trailing Bit Manipulation"
@@ -4046,11 +4100,11 @@ msgstr "IA32_ENERGY_PERF_BIAS palaikymas"
 
 msgctxt "x86-flag"
 msgid "AMD HW-PState"
-msgstr ""
+msgstr "AMD HW-PState"
 
 msgctxt "x86-flag"
 msgid "AMD ProcFeedbackInterface"
-msgstr ""
+msgstr "AMD ProcFeedbackInterface"
 
 msgctxt "x86-flag"
 msgid "Intel Processor Tracing"
@@ -4094,7 +4148,7 @@ msgstr "Intel virtualus NMI"
 
 msgctxt "x86-flag"
 msgid "Intel FlexPriority"
-msgstr ""
+msgstr "„Intel FlexPriority“"
 
 msgctxt "x86-flag"
 msgid "Intel Extended Page Table"
@@ -4238,7 +4292,7 @@ msgstr "Išvalyti L1D saugyklą"
 
 msgctxt "x86-flag"
 msgid "IA32_ARCH_CAPABILITIES MSR (Intel)"
-msgstr ""
+msgstr "IA32_ARCH_CAPABILITIES MSR („Intel“)"
 
 msgctxt "x86-flag"
 msgid "Optimized XSAVE"
@@ -4258,7 +4312,7 @@ msgstr "XSAVES/XRSTORS"
 
 msgctxt "x86-flag"
 msgid "LLC QoS"
-msgstr ""
+msgstr "LLC QoS"
 
 msgctxt "x86-flag"
 msgid "LLC occupancy monitoring"
@@ -4718,7 +4772,7 @@ msgstr "Automatinis"
 
 msgctxt "wi-op-mode"
 msgid "Ad-Hoc"
-msgstr ""
+msgstr "Ad hoc"
 
 msgctxt "wi-op-mode"
 msgid "Managed"
@@ -4742,11 +4796,11 @@ msgstr "(Nežinoma)"
 
 msgctxt "net-if-type"
 msgid "Ethernet"
-msgstr ""
+msgstr "Ethernetas"
 
 msgctxt "net-if-type"
 msgid "Loopback"
-msgstr ""
+msgstr "Loopback"
 
 msgctxt "net-if-type"
 msgid "Point-to-Point"
@@ -5058,10 +5112,10 @@ msgid "Progress"
 msgstr "Progressas"
 
 msgid "Extra1"
-msgstr ""
+msgstr "Papildomas1"
 
 msgid "Extra2"
-msgstr ""
+msgstr "Papildoma2"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Unavailable"

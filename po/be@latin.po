@@ -648,16 +648,16 @@ msgid "CPU Blowfish (Multi-core)"
 msgstr "CPU Blowfish (Многакірусны)"
 
 msgid "CPU Zlib"
-msgstr ""
+msgstr "CPU Zlib"
 
 msgid "CPU CryptoHash"
-msgstr ""
+msgstr "ЦПУ CryptoHash"
 
 msgid "CPU Fibonacci"
-msgstr ""
+msgstr "CPU Fibanačy"
 
 msgid "CPU N-Queens"
-msgstr ""
+msgstr "CPU N-karalevy"
 
 msgid "FPU FFT"
 msgstr "FPU FFT"
@@ -907,7 +907,7 @@ msgid "ltrace"
 msgstr "ltrace"
 
 msgid "Powershell"
-msgstr ""
+msgstr "PowerShell"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Not found"
@@ -1336,7 +1336,7 @@ msgid "Mounted As"
 msgstr "Montaž u roli"
 
 msgid "Read-Write"
-msgstr ""
+msgstr "Dostup da čytannia i zapisu"
 
 msgid "Read-Only"
 msgstr "Tolki čytannie"
@@ -1605,7 +1605,7 @@ msgid "Update kernel module icon table"
 msgstr "Abnaŭlennie tablicy ikon kłastara jadra"
 
 msgid "[Parameters]\n"
-msgstr ""
+msgstr "[Paramietry]\n"
 
 msgid "(Not available)"
 msgstr "(Niedastupna)"
@@ -1656,7 +1656,7 @@ msgid "diet libc"
 msgstr "diet libc"
 
 msgid "GNOME Shell "
-msgstr ""
+msgstr "GNOME Shell "
 
 msgid "Version: "
 msgstr "Viersija: "
@@ -1950,15 +1950,15 @@ msgstr "Мультыплікацыя F2m 64x64->128-бітная (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Crypto:AES (arch>=8)"
-msgstr ""
+msgstr "Krypta:AES (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Crypto:SHA1 (arch>=8)"
-msgstr ""
+msgstr "Krypta:SHA1 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Crypto:SHA2 (arch>=8)"
-msgstr ""
+msgstr "Krypta:SHA2 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "CRC32 checksum instructions (arch>=8)"
@@ -2110,6 +2110,14 @@ msgid ""
 "Model Number=%s\n"
 "Serial Number=%s\n"
 msgstr ""
+"\n"
+"[Akumulatar: %s]\n"
+"Stan=%s (nahruzka: %s)\n"
+"Jemistasć=%s / %s (%.2f%%)\n"
+"Technałohija akumulatara=%s (%s)\n"
+"Vytvorca=%s\n"
+"Numar madeli=%s\n"
+"Sieryjny numar=%s\n"
 
 #, c-format
 msgid ""
@@ -2120,6 +2128,12 @@ msgid ""
 "Voltage now=%.3f V\n"
 "Voltage max design=%.3f V\n"
 msgstr ""
+"\n"
+"[Krynica siłkavannia ad pieramiennaha toku: %s]\n"
+"Anłajn=%s\n"
+"Typ siłkavannia ad pieramiennaha toku=%s\n"
+"Biahučaje napružannie=%.3f V\n"
+"Maksimalnaje prajektnaje napružannie=%.3f V\n"
 
 #, c-format
 msgid ""
@@ -2152,6 +2166,22 @@ msgid ""
 "Model Number=%s\n"
 "Serial Number=%s\n"
 msgstr ""
+"\n"
+"[Akumulatar: %s]\n"
+"Stan=%s\n"
+"Jemistasć=%s %% / %s\n"
+"Vykarystannie akumulatara=%.0f Vt\n"
+"Čas, što zastaŭsia=%02dh %02dchv\n"
+"Stan akumulatara=%.0f %%\n"
+"Razlikovaja poŭnaja enierhija=%.3f Vt·hadz\n"
+"Biahučaja poŭnaja enierhija=%.3f Vt·hadz\n"
+"Razlikovaja poŭnaja jemistasć=%.3f A·hadz\n"
+"Biahučaja poŭnaja jemistasć=%.3f A·hadz\n"
+"Razlikovaje napružannie=%.3f V\n"
+"Technałohija akumulatara=%s\n"
+"Vytvorca=%s\n"
+"Numar madeli=%s\n"
+"Sieryjny numar=%s\n"
 
 #, c-format
 msgid ""
@@ -2163,6 +2193,13 @@ msgid ""
 "APM driver version=%s\n"
 "APM BIOS version=%s\n"
 msgstr ""
+"\n"
+"[Akumulatar (APM)]\n"
+"Zarad=%d%%\n"
+"Zastałosia zaradu=%s z %s\n"
+"Vykarystannie=%s\n"
+"Viersija drajviera APM=%s\n"
+"Viersija BIOS APM=%s\n"
 
 #, c-format
 msgid ""
@@ -2173,6 +2210,12 @@ msgid ""
 "APM driver version=%s\n"
 "APM BIOS version=%s\n"
 msgstr ""
+"\n"
+"[Batareja (APM)]\n"
+"Zarad=%d%%\n"
+"Vykarystannie=%s\n"
+"Viersija drajviera APM=%s\n"
+"Viersija BIOS APM=%s\n"
 
 msgid ""
 "[No batteries]\n"
@@ -2308,6 +2351,7 @@ msgstr ""
 
 msgid "Memory Information requires more Setup:"
 msgstr ""
+"Dla adlustravannia infarmacyi pra pamiać patrabujecca dadatkovaja nałada:"
 
 msgid ""
 "\"More often than not, information contained in the DMI tables is inaccurate,\n"
@@ -2402,10 +2446,10 @@ msgid "Extra metadata can be exposed about this device"
 msgstr "Možna vykarystać dadatkovyja mietadanni pra hety prybor"
 
 msgid "DeviceId"
-msgstr ""
+msgstr "DeviceId"
 
 msgid "Guid"
-msgstr ""
+msgstr "Hajd"
 
 msgid "Plugin"
 msgstr "Płahin"
@@ -2414,23 +2458,23 @@ msgid "Flags"
 msgstr "Sciahi"
 
 msgid "VendorId"
-msgstr ""
+msgstr "VendorId"
 
 msgid "VersionBootloader"
-msgstr ""
+msgstr "ViersijaButładar"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Icon"
 msgstr "Ikona"
 
 msgid "InstallDuration"
-msgstr ""
+msgstr "ČasUstalavannia"
 
 msgid "Created"
 msgstr "Stvorana"
 
 msgid "Checksum"
-msgstr ""
+msgstr "Kantrolnaja suma"
 
 msgid "Protocol"
 msgstr "Pratakoł"
@@ -2442,10 +2486,10 @@ msgid "Requires the <i><b>fwupd</b></i> daemon."
 msgstr "Патрабуе даемана <i><b>fwupd</b></i>."
 
 msgid "SVendor"
-msgstr ""
+msgstr "Pradaŭca"
 
 msgid "SDevice"
-msgstr ""
+msgstr "SDevice"
 
 msgid "PCI Express"
 msgstr "PCI Express"
@@ -2653,10 +2697,10 @@ msgid "PA-RISC Processor"
 msgstr "Працэсар PA-RISC"
 
 msgid "HVersion"
-msgstr ""
+msgstr "HVersion"
 
 msgid "SVersion"
-msgstr ""
+msgstr "SViersija"
 
 msgid "Link Width"
 msgstr "Šyrynia linii"
@@ -2718,7 +2762,7 @@ msgstr ""
 "Не знойдзена падходная бібліятэка CUPS="
 
 msgid "[Printers (CUPS)]\n"
-msgstr ""
+msgstr "[Pryntary (CUPS)]\n"
 
 msgid ""
 "[Printers]\n"
@@ -3165,6 +3209,11 @@ msgid ""
 "Size=%s\n"
 "Features=%s\n"
 msgstr ""
+"Revizija=%s\n"
+"Błočny pryłada=%s\n"
+"Sieryjny numar=%s\n"
+"Pamier=%s\n"
+"Funkcyi=%s\n"
 
 #, c-format
 msgid "Rotation Rate=%d RPM\n"
@@ -3295,6 +3344,8 @@ msgid ""
 "\n"
 "[SCSI Disks]\n"
 msgstr ""
+"\n"
+"[SCSI-dyski]\n"
 
 #, c-format
 msgid ""
@@ -3314,11 +3365,20 @@ msgid ""
 "ID=%d\n"
 "LUN=%d\n"
 msgstr ""
+"Typ=%s\n"
+"Revizija=%s\n"
+"[Kantroler SCSI]\n"
+"Kantroler=scsi%d\n"
+"Kanał=%d\n"
+"ID=%d\n"
+"LUN=%d\n"
 
 msgid ""
 "\n"
 "[IDE Disks]\n"
 msgstr ""
+"\n"
+"[Dyski IDE]\n"
 
 #, c-format
 msgid "Driver=%s\n"
@@ -3562,7 +3622,7 @@ msgstr "Mahčymasć multypracesavannia."
 
 msgctxt "x86-flag"
 msgid "Execute Disable"
-msgstr ""
+msgstr "Vykanannie — vyklučana"
 
 msgctxt "x86-flag"
 msgid "AMD MMX extensions"
@@ -3636,7 +3696,7 @@ msgstr "Tajmier zaŭsiody pracoŭny"
 
 msgctxt "x86-flag"
 msgid "Intel Architectural PerfMon"
-msgstr ""
+msgstr "Intel Architectural PerfMon"
 
 msgctxt "x86-flag"
 msgid "Precise-Event Based Sampling"
@@ -3704,7 +3764,7 @@ msgstr "CPU мае аднаўляльныя машынныя праверкі"
 
 msgctxt "x86-flag"
 msgid "SSE-3 (\"Prescott New Instructions\")"
-msgstr ""
+msgstr "SSE-3 («Prescott New Instructions»)"
 
 msgctxt "x86-flag"
 msgid ""
@@ -3723,7 +3783,7 @@ msgstr "падтрымка Monitor/Mwait (дапаўненні Intel SSE3)"
 
 msgctxt "x86-flag"
 msgid "CPL Qual. Debug Store"
-msgstr ""
+msgstr "CPL Qual. Debug Store"
 
 msgctxt "x86-flag"
 msgid "Hardware virtualization, Intel VMX"
@@ -3870,7 +3930,7 @@ msgstr "PHE уключанае"
 
 msgctxt "x86-flag"
 msgid "PadLock Montgomery Multiplier"
-msgstr ""
+msgstr "PadLock Montgomery Multiplier"
 
 msgctxt "x86-flag"
 msgid "PMM enabled"
@@ -3955,7 +4015,7 @@ msgstr "pašyrennie kešu pieraŭtvarenniaŭ"
 
 msgctxt "x86-flag"
 msgid "NodeId MSR"
-msgstr ""
+msgstr "NodeId MSR"
 
 msgctxt "x86-flag"
 msgid "Trailing Bit Manipulation"
@@ -4003,11 +4063,11 @@ msgstr "падтрымка IA32_ENERGY_PERF_BIAS"
 
 msgctxt "x86-flag"
 msgid "AMD HW-PState"
-msgstr ""
+msgstr "AMD HW-PState"
 
 msgctxt "x86-flag"
 msgid "AMD ProcFeedbackInterface"
-msgstr ""
+msgstr "Інтэрфейс AMD ProcFeedbackInterface"
 
 msgctxt "x86-flag"
 msgid "Intel Processor Tracing"
@@ -4045,23 +4105,23 @@ msgstr "Удасканалены IBRS"
 
 msgctxt "x86-flag"
 msgid "Intel TPR Shadow"
-msgstr ""
+msgstr "Intel TPR Shadow"
 
 msgctxt "x86-flag"
 msgid "Intel Virtual NMI"
-msgstr ""
+msgstr "Intel Virtual NMI"
 
 msgctxt "x86-flag"
 msgid "Intel FlexPriority"
-msgstr ""
+msgstr "Intel FlexPriority"
 
 msgctxt "x86-flag"
 msgid "Intel Extended Page Table"
-msgstr ""
+msgstr "Rasšyranaja tablica staronak Intel"
 
 msgctxt "x86-flag"
 msgid "Intel Virtual Processor ID"
-msgstr ""
+msgstr "ID віртуальнага працэсара Intel"
 
 msgctxt "x86-flag"
 msgid "prefer VMMCALL to VMCALL"
@@ -4085,7 +4145,7 @@ msgstr "TSC адаптацыя MSR"
 
 msgctxt "x86-flag"
 msgid "Software Guard Extensions"
-msgstr ""
+msgstr "Rasšyrenni achovy prahramnaha zabiespiačennia"
 
 msgctxt "x86-flag"
 msgid "1st group bit manipulation extensions"
@@ -4198,7 +4258,7 @@ msgstr "Выпампванне кэша L1D"
 
 msgctxt "x86-flag"
 msgid "IA32_ARCH_CAPABILITIES MSR (Intel)"
-msgstr ""
+msgstr "MSR IA32_ARCH_CAPABILITIES (Intel)"
 
 msgctxt "x86-flag"
 msgid "Optimized XSAVE"
@@ -4218,7 +4278,7 @@ msgstr "XSAVES/XRSTORS"
 
 msgctxt "x86-flag"
 msgid "LLC QoS"
-msgstr ""
+msgstr "Jakasć absłuhoŭvannia LLC"
 
 msgctxt "x86-flag"
 msgid "LLC occupancy monitoring"
@@ -4258,7 +4318,7 @@ msgstr "ličbavy termalny datčyk"
 
 msgctxt "x86-flag"
 msgid "Intel Dynamic Acceleration"
-msgstr ""
+msgstr "Дынамічнае паскарэнне Intel"
 
 msgctxt "x86-flag"
 msgid "Always Running APIC Timer"
@@ -4266,11 +4326,11 @@ msgstr "APIC Timer, заўсёды працуючы"
 
 msgctxt "x86-flag"
 msgid "Intel Power Limit Notification"
-msgstr ""
+msgstr "Паведамленне аб ліміце сілкавання Intel"
 
 msgctxt "x86-flag"
 msgid "Intel Package Thermal Status"
-msgstr ""
+msgstr "Тэрмастатус кампакета Intel"
 
 msgctxt "x86-flag"
 msgid "Intel Hardware P-states"
@@ -4422,11 +4482,11 @@ msgstr "Кома Cyrix 6x86"
 
 msgctxt "x86-flag"
 msgid "AMD Erratum 383"
-msgstr ""
+msgstr "AMD Eratam 383"
 
 msgctxt "x86-flag"
 msgid "AMD Erratum 400"
-msgstr ""
+msgstr "AMD Eratam 400"
 
 msgctxt "x86-flag"
 msgid "Bad local APIC aka 11AP"
@@ -4677,7 +4737,7 @@ msgstr "Aŭto"
 
 msgctxt "wi-op-mode"
 msgid "Ad-Hoc"
-msgstr ""
+msgstr "Ad-Chok"
 
 msgctxt "wi-op-mode"
 msgid "Managed"
@@ -4701,7 +4761,7 @@ msgstr "(Nie viadoma)"
 
 msgctxt "net-if-type"
 msgid "Ethernet"
-msgstr ""
+msgstr "Eterniet"
 
 msgctxt "net-if-type"
 msgid "Loopback"
@@ -5016,10 +5076,10 @@ msgid "Progress"
 msgstr "Prahres"
 
 msgid "Extra1"
-msgstr ""
+msgstr "Ekstra1"
 
 msgid "Extra2"
-msgstr ""
+msgstr "Ekstra2"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Unavailable"

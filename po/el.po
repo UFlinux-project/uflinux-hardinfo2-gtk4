@@ -298,10 +298,10 @@ msgid "Embedded PC"
 msgstr "Ενσωματωμένο PC"
 
 msgid "Mini PC"
-msgstr ""
+msgstr "Μίνι PC"
 
 msgid "Stick PC"
-msgstr ""
+msgstr "Υπέροχος υπολογιστής"
 
 #, c-format
 msgid ""
@@ -324,6 +324,16 @@ msgid ""
 "  Locale         :  %s\n"
 "  Compiled for   :  %s\n"
 msgstr ""
+"Επιλογές κατά τη συγκρότηση:\n"
+"  Έκδοση κυκλοφορίας:  %s (%s)\n"
+"  Έκδοση LibSoup:  %s\n"
+"  Έκδοση OpenGL :  %s\n"
+"  Έκδοση Vulkan :  %s\n"
+"  Έκδοση GTK    :  %s\n"
+"  Δεδομένα           :  %s\n"
+"  Βιβλιοθήκη        :  %s\n"
+"  Γλωσσικό περιβάλλον         :  %s\n"
+"  Συγκροτήθηκε για   :  %s\n"
 
 #, c-format
 msgid "Unknown benchmark ``%s''\n"
@@ -536,7 +546,7 @@ msgstr "kiB"
 
 #, c-format
 msgid "%d-bit"
-msgstr ""
+msgstr "%d-βίτ"
 
 msgid "Benchmark Result"
 msgstr "Αποτέλεσμα Benchmark"
@@ -616,7 +626,7 @@ msgid "Handles"
 msgstr "Χειρισμοί"
 
 msgid "mid"
-msgstr ""
+msgstr "μέσο"
 
 msgid "cfg_val"
 msgstr "cfg_val"
@@ -631,16 +641,16 @@ msgid "CPU Blowfish (Multi-core)"
 msgstr "CPU Blowfish (Πολλαπλά κορμιά)"
 
 msgid "CPU Zlib"
-msgstr ""
+msgstr "CPU Zlib"
 
 msgid "CPU CryptoHash"
-msgstr ""
+msgstr "CPU CryptoHash"
 
 msgid "CPU Fibonacci"
-msgstr ""
+msgstr "CPU Φιμπονάτσι"
 
 msgid "CPU N-Queens"
-msgstr ""
+msgstr "CPU N-Βασίλισσες"
 
 msgid "FPU FFT"
 msgstr "FPU FFT"
@@ -888,7 +898,7 @@ msgid "ltrace"
 msgstr "ltrace"
 
 msgid "Powershell"
-msgstr ""
+msgstr "Powershell"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Not found"
@@ -1065,7 +1075,7 @@ msgid "HardInfo2 running as"
 msgstr "HardInfo2 λειτουργώντας ως"
 
 msgid "Superuser"
-msgstr ""
+msgstr "Υπερχρήστης"
 
 msgid "User"
 msgstr "Χρήστης"
@@ -1602,7 +1612,7 @@ msgid "Update kernel module icon table"
 msgstr "Αναβάθμιση πίνακα εικόνων module του kernel"
 
 msgid "[Parameters]\n"
-msgstr ""
+msgstr "[Παράμετροι]\n"
 
 msgid "(Not available)"
 msgstr "(Δεν είναι διαθέσιμο)"
@@ -1653,7 +1663,7 @@ msgid "diet libc"
 msgstr "diet libc"
 
 msgid "GNOME Shell "
-msgstr ""
+msgstr "GNOME Shell "
 
 msgid "Version: "
 msgstr "Έκδοση: "
@@ -1951,15 +1961,15 @@ msgstr "Πολλαπλασιασμός F2m 64x64->128-bit (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Crypto:AES (arch>=8)"
-msgstr ""
+msgstr "Κρυπτογραφία: AES (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Crypto:SHA1 (arch>=8)"
-msgstr ""
+msgstr "Κρυπτογράφηση:SHA1 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Crypto:SHA2 (arch>=8)"
-msgstr ""
+msgstr "Κρυπτογραφία:SHA2 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "CRC32 checksum instructions (arch>=8)"
@@ -2111,6 +2121,14 @@ msgid ""
 "Model Number=%s\n"
 "Serial Number=%s\n"
 msgstr ""
+"\n"
+"[Μπαταρία: %s]\n"
+"Κατάσταση=%s (φορτίο: %s)\n"
+"Χωρητικότητα=%s / %s (%.2f%%)\n"
+"Τεχνολογία Μπαταρίας=%s (%s)\n"
+"Κατασκευαστής=%s\n"
+"Αριθμός Μοντέλου=%s\n"
+"Αριθμός Σειράς=%s\n"
 
 #, c-format
 msgid ""
@@ -2121,6 +2139,12 @@ msgid ""
 "Voltage now=%.3f V\n"
 "Voltage max design=%.3f V\n"
 msgstr ""
+"\n"
+"[Τροφοδοσία Εναλλασσόμενου Ρεύματος: %s]\n"
+"Online=%s\n"
+"Τύπος Τροφοδοσίας Εναλλασσόμενου Ρεύματος=%s\n"
+"Τάση τώρα=%.3f V\n"
+"Μέγιστη σχεδιαστική τάση=%.3f V\n"
 
 #, c-format
 msgid ""
@@ -2153,6 +2177,22 @@ msgid ""
 "Model Number=%s\n"
 "Serial Number=%s\n"
 msgstr ""
+"\n"
+"[Μπαταρία: %s]\n"
+"Κατάσταση=%s\n"
+"Χωρητικότητα=%s %% / %s\n"
+"Χρήση μπαταρίας=%.0f W\n"
+"Χρόνος που απομένει=%02dh %02dm\n"
+"Κατάσταση μπαταρίας=%.0f %%\n"
+"Σχεδιαστική πλήρης ενέργεια=%.3f Wh\n"
+"Τρέχουσα πλήρης ενέργεια=%.3f Wh\n"
+"Σχεδιαστική πλήρης χωρητικότητα=%.3f Ah\n"
+"Τρέχουσα πλήρης χωρητικότητα=%.3f Ah\n"
+"Τάση σχεδιασμού=%.3f V\n"
+"Τεχνολογία μπαταρίας=%s\n"
+"Κατασκευαστής=%s\n"
+"Αριθμός μοντέλου=%s\n"
+"Αριθμός σειράς=%s\n"
 
 #, c-format
 msgid ""
@@ -2164,6 +2204,13 @@ msgid ""
 "APM driver version=%s\n"
 "APM BIOS version=%s\n"
 msgstr ""
+"\n"
+"[Μπαταρία (APM)]\n"
+"Φόρτιση=%d%%\n"
+"Υπόλοιπη φόρτιση=%s από %s\n"
+"Χρήση=%s\n"
+"Έκδοση οδηγού APM=%s\n"
+"APM BIOS έκδοση=%s\n"
 
 #, c-format
 msgid ""
@@ -2174,6 +2221,12 @@ msgid ""
 "APM driver version=%s\n"
 "APM BIOS version=%s\n"
 msgstr ""
+"\n"
+"[Μπαταρία (APM)]\n"
+"Φόρτιση=%d%%\n"
+"Χρήση=%s\n"
+"Έκδοση οδηγού APM=%s\n"
+"APM BIOS έκδοση=%s\n"
 
 msgid ""
 "[No batteries]\n"
@@ -2404,40 +2457,40 @@ msgstr ""
 "Μπορούν να αποκαλυφθούν επιπλέον μεταδεδομένα σχετικά με αυτό το σύστημα"
 
 msgid "DeviceId"
-msgstr ""
+msgstr "DeviceId"
 
 msgid "Guid"
-msgstr ""
+msgstr "Οδηγός"
 
 msgid "Plugin"
-msgstr ""
+msgstr "Επέκταση"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Flags"
 msgstr "Σημαίες"
 
 msgid "VendorId"
-msgstr ""
+msgstr "Αριθμός Προμηθευτή"
 
 msgid "VersionBootloader"
-msgstr ""
+msgstr "Έκδοση Εκκινητή"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Icon"
 msgstr "Εικονίδιο"
 
 msgid "InstallDuration"
-msgstr ""
+msgstr "Διάρκεια_Εγκατάστασης"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Created"
 msgstr "Δημιουργήθηκε"
 
 msgid "Checksum"
-msgstr ""
+msgstr "Σύνολο_Ελέγχου"
 
 msgid "Protocol"
-msgstr ""
+msgstr "Πρωτόκολλο"
 
 msgid "Firmware List"
 msgstr "Λίστα Firmware"
@@ -2446,10 +2499,10 @@ msgid "Requires the <i><b>fwupd</b></i> daemon."
 msgstr "Απαιτεί τον δαίμονα <i><b>fwupd</b></i>."
 
 msgid "SVendor"
-msgstr ""
+msgstr "SVendor"
 
 msgid "SDevice"
-msgstr ""
+msgstr "SDevice"
 
 msgid "PCI Express"
 msgstr "PCI Express"
@@ -2511,7 +2564,7 @@ msgid "Status"
 msgstr "Κατάσταση"
 
 msgid "GPUs"
-msgstr ""
+msgstr "Επεξεργαστές γραφικών"
 
 msgid "No GPU devices found"
 msgstr "Δεν βρέθηκαν συσκευές με GPU"
@@ -2602,7 +2655,7 @@ msgid "EDID Meta"
 msgstr "EDID Μετα"
 
 msgid "bytes"
-msgstr ""
+msgstr "μπάιτ"
 
 msgid "Extension Blocks"
 msgstr "Επεκτάσεις Block"
@@ -2657,10 +2710,10 @@ msgid "PA-RISC Processor"
 msgstr "Επεξεργαστής PA-RISC"
 
 msgid "HVersion"
-msgstr ""
+msgstr "Έκδοση H"
 
 msgid "SVersion"
-msgstr ""
+msgstr "Έκδοση S"
 
 msgid "Link Width"
 msgstr "Πλάτος σύνδεσης"
@@ -2722,7 +2775,7 @@ msgstr ""
 "Δεν βρέθηκε κατάλληλη βιβλιοθήκη CUPS="
 
 msgid "[Printers (CUPS)]\n"
-msgstr ""
+msgstr "[Εκτυπωτές (CUPS)]\n"
 
 msgid ""
 "[Printers]\n"
@@ -2732,19 +2785,19 @@ msgstr ""
 "Κανένας εκτυπωτής δεν βρέθηκε=\n"
 
 msgid "uarch"
-msgstr ""
+msgstr "uarch"
 
 msgctxt "rv-ext"
 msgid "RISC-V 32-bit"
-msgstr ""
+msgstr "Αρχιτεκτονική RISC-V 32-bit"
 
 msgctxt "rv-ext"
 msgid "RISC-V 64-bit"
-msgstr ""
+msgstr "Αρχιτεκτονική RISC-V 64-bit"
 
 msgctxt "rv-ext"
 msgid "RISC-V 128-bit"
-msgstr ""
+msgstr "Αρχιτεκτονική RISC-V 128-bit"
 
 msgctxt "rv-ext"
 msgid "Base embedded integer instructions (15 registers)"
@@ -3209,6 +3262,11 @@ msgid ""
 "Size=%s\n"
 "Features=%s\n"
 msgstr ""
+"Επανεξέταση=%s\n"
+"Μονάδα Μπλοκ=%s\n"
+"Σειριακό=%s\n"
+"Μέγεθος=%s\n"
+"Χαρακτηριστικά=%s\n"
 
 #, c-format
 msgid "Rotation Rate=%d RPM\n"
@@ -3268,6 +3326,11 @@ msgid ""
 "MLC Flash Status=%s\n"
 "Pre EOL Status=%s\n"
 msgstr ""
+"[Αυτοπαρακολούθηση ExtCSD]\n"
+"Ημερομηνία Παραγωγής=%s\n"
+"Κατάσταση Flash SLC=%s\n"
+"Κατάσταση Flash MLC=%s\n"
+"Κατάσταση Πριν από το EOL=%s\n"
 
 #, c-format
 msgid ""
@@ -3277,6 +3340,11 @@ msgid ""
 "Power on time=%lld days %lld hours\n"
 "Temperature=%d°C\n"
 msgstr ""
+"[Αυτοπαρακολούθηση (S.M.A.R.T.)]\n"
+"Κατάσταση=%s\n"
+"Λανθασμένοι τομείς=%lld\n"
+"Χρόνος λειτουργίας με ισχύ=%lld ημέρες %lld ώρες\n"
+"Θερμοκρασία=%d°C\n"
 
 msgid "Failing"
 msgstr "Αποτυχία"
@@ -3329,6 +3397,8 @@ msgid ""
 "\n"
 "[SCSI Disks]\n"
 msgstr ""
+"\n"
+"[Δίσκοι SCSI]\n"
 
 #, c-format
 msgid ""
@@ -3348,11 +3418,20 @@ msgid ""
 "ID=%d\n"
 "LUN=%d\n"
 msgstr ""
+"Type=%s\n"
+"Revision=%s\n"
+"[Ελεγκτής SCSI]\n"
+"Controller=scsi%d\n"
+"Channel=%d\n"
+"ID=%d\n"
+"LUN=%d\n"
 
 msgid ""
 "\n"
 "[IDE Disks]\n"
 msgstr ""
+"\n"
+"[Δίσκοι IDE]\n"
 
 #, c-format
 msgid "Driver=%s\n"
@@ -3493,7 +3572,7 @@ msgstr "Οδηγία CMPXCHG8 (σύγκριση και αντικατάστασ�
 
 msgctxt "x86-flag"
 msgid "Onboard APIC"
-msgstr ""
+msgstr "APIC ενσωματωμένο στο σύστημα"
 
 msgctxt "x86-flag"
 msgid "SYSENTER/SYSEXIT"
@@ -3654,11 +3733,11 @@ msgstr "Μη τυποποιημένοι MTRRs AMD K6"
 
 msgctxt "x86-flag"
 msgid "Cyrix ARRs (= MTRRs)"
-msgstr ""
+msgstr "Cyrix ARRs (= MTRRs)"
 
 msgctxt "x86-flag"
 msgid "Centaur MCRs (= MTRRs)"
-msgstr ""
+msgstr "Κεντάυροι MCR (= MTRR)"
 
 msgctxt "x86-flag"
 msgid "TSC ticks at a constant rate"
@@ -3674,7 +3753,7 @@ msgstr "Ταχυκίνητρο Πάντα Λειτουργούμενο"
 
 msgctxt "x86-flag"
 msgid "Intel Architectural PerfMon"
-msgstr ""
+msgstr "Intel Architectural PerfMon"
 
 msgctxt "x86-flag"
 msgid "Precise-Event Based Sampling"
@@ -3742,7 +3821,7 @@ msgstr "Η CPU διαθέτει εκτελέσιμες επαναφορές μη
 
 msgctxt "x86-flag"
 msgid "SSE-3 (\"Prescott New Instructions\")"
-msgstr ""
+msgstr "SSE-3 («Νέες Οδηγίες Prescott»)"
 
 msgctxt "x86-flag"
 msgid ""
@@ -3754,7 +3833,7 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "64-bit Debug Store"
-msgstr ""
+msgstr "Αποθήκευση Διαγνωστικών 64-bit"
 
 msgctxt "x86-flag"
 msgid "Monitor/Mwait support (Intel SSE3 supplements)"
@@ -3762,7 +3841,7 @@ msgstr "Υποστήριξη Monitor/Mwait (επιπλέον Intel SSE3)"
 
 msgctxt "x86-flag"
 msgid "CPL Qual. Debug Store"
-msgstr ""
+msgstr "Αποθήκευση Διαγνωστικών CPL Qual."
 
 msgctxt "x86-flag"
 msgid "Hardware virtualization, Intel VMX"
@@ -3994,7 +4073,7 @@ msgstr "επέκταση κάσετα μετάφρασης"
 
 msgctxt "x86-flag"
 msgid "NodeId MSR"
-msgstr ""
+msgstr "NodeId MSR"
 
 msgctxt "x86-flag"
 msgid "Trailing Bit Manipulation"
@@ -4042,15 +4121,15 @@ msgstr "υποστήριξη IA32_ENERGY_PERF_BIAS"
 
 msgctxt "x86-flag"
 msgid "AMD HW-PState"
-msgstr ""
+msgstr "AMD HW-PState"
 
 msgctxt "x86-flag"
 msgid "AMD ProcFeedbackInterface"
-msgstr ""
+msgstr "AMD ProcFeedbackInterface"
 
 msgctxt "x86-flag"
 msgid "Intel Processor Tracing"
-msgstr ""
+msgstr "Παρακολούθηση Επεξεργαστή Intel"
 
 msgctxt "x86-flag"
 msgid "Kernel PAge Table Isolation Enabled"
@@ -4083,23 +4162,23 @@ msgstr "Ενισχυμένη IBRS"
 
 msgctxt "x86-flag"
 msgid "Intel TPR Shadow"
-msgstr ""
+msgstr "Intel TPR Shadow"
 
 msgctxt "x86-flag"
 msgid "Intel Virtual NMI"
-msgstr ""
+msgstr "Intel Virtual NMI"
 
 msgctxt "x86-flag"
 msgid "Intel FlexPriority"
-msgstr ""
+msgstr "Intel FlexPriority"
 
 msgctxt "x86-flag"
 msgid "Intel Extended Page Table"
-msgstr ""
+msgstr "Επεκταμένος Πίνακας Σελίδων Intel"
 
 msgctxt "x86-flag"
 msgid "Intel Virtual Processor ID"
-msgstr ""
+msgstr "Αναγνωριστικό Εικονικού Επεξεργαστή Intel"
 
 msgctxt "x86-flag"
 msgid "prefer VMMCALL to VMCALL"
@@ -4107,7 +4186,7 @@ msgstr "προτιμώ VMMCALL από VMCALL"
 
 msgctxt "x86-flag"
 msgid "Intel Extended Page Table access-dirty bit"
-msgstr ""
+msgstr "Bit πρόσβασης-μολυσμένου του επεκταμένου πίνακα σελίδων Intel"
 
 msgctxt "x86-flag"
 msgid "AVX512 BFLOAT16 instructions"
@@ -4131,7 +4210,7 @@ msgstr "επεκτάσεις χειρισμού bit της 1ης ομάδας"
 
 msgctxt "x86-flag"
 msgid "Hardware Lock Elision"
-msgstr ""
+msgstr "Εξάλειψη κλειδώματος υλικού"
 
 msgctxt "x86-flag"
 msgid "AVX2 instructions"
@@ -4236,7 +4315,7 @@ msgstr "Καθάριση κάρτας L1D"
 
 msgctxt "x86-flag"
 msgid "IA32_ARCH_CAPABILITIES MSR (Intel)"
-msgstr ""
+msgstr "IA32_ARCH_CAPABILITIES MSR (Intel)"
 
 msgctxt "x86-flag"
 msgid "Optimized XSAVE"
@@ -4256,7 +4335,7 @@ msgstr "XSAVES/XRSTORS"
 
 msgctxt "x86-flag"
 msgid "LLC QoS"
-msgstr ""
+msgstr "LLC QoS"
 
 msgctxt "x86-flag"
 msgid "LLC occupancy monitoring"
@@ -4296,7 +4375,7 @@ msgstr "ψηφιακός θερμικός αισθητήρας"
 
 msgctxt "x86-flag"
 msgid "Intel Dynamic Acceleration"
-msgstr ""
+msgstr "Δυναμική Επιτάχυνση Intel"
 
 msgctxt "x86-flag"
 msgid "Always Running APIC Timer"
@@ -4460,11 +4539,11 @@ msgstr "Κομής Cyrix 6x86"
 
 msgctxt "x86-flag"
 msgid "AMD Erratum 383"
-msgstr ""
+msgstr "AMD Erratum 383"
 
 msgctxt "x86-flag"
 msgid "AMD Erratum 400"
-msgstr ""
+msgstr "AMD Erratum 400"
 
 msgctxt "x86-flag"
 msgid "Bad local APIC aka 11AP"
@@ -4725,7 +4804,7 @@ msgstr "Αυτόματα"
 
 msgctxt "wi-op-mode"
 msgid "Ad-Hoc"
-msgstr ""
+msgstr "Ειδικά για την περίπτωση"
 
 msgctxt "wi-op-mode"
 msgid "Managed"
@@ -4749,7 +4828,7 @@ msgstr "(Αγνωστο)"
 
 msgctxt "net-if-type"
 msgid "Ethernet"
-msgstr ""
+msgstr "Εθερνέτ"
 
 msgctxt "net-if-type"
 msgid "Loopback"
@@ -4769,7 +4848,7 @@ msgstr "Εικονική νότι-τον-πόιντ (TUN)"
 
 msgctxt "net-if-type"
 msgid "Ethernet (TAP)"
-msgstr ""
+msgstr "Εθερνέτ (TAP)"
 
 msgctxt "net-if-type"
 msgid "Parallel Line Internet Protocol"
@@ -5021,7 +5100,7 @@ msgid "Plain Text"
 msgstr "Χαρακτήρας κειμένου"
 
 msgid "Shell Dump"
-msgstr ""
+msgstr "Απόρριψη Shell"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Format"

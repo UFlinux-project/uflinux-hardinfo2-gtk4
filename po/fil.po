@@ -12,52 +12,52 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1 && n != 2 && n != 3 && (n % 10 == 4 || n % 10 == 6 || n % 10 == 9);\n"
 
 msgid "Little Endian"
-msgstr ""
+msgstr "Maliit na Endian"
 
 msgid "Big Endian"
-msgstr ""
+msgstr "Big Endian"
 
 msgid "Frequency Scaling"
-msgstr ""
+msgstr "Pagskala ng Dalas"
 
 msgid "Minimum"
-msgstr ""
+msgstr "Pinakamababa"
 
 msgid "kHz"
 msgstr "kHz"
 
 msgid "Maximum"
-msgstr ""
+msgstr "Pinakamataas"
 
 msgid "Current"
 msgstr "Kasalukuyan"
 
 msgid "Transition Latency"
-msgstr ""
+msgstr "Latensya sa Transisyon"
 
 msgid "ns"
 msgstr "ns"
 
 msgid "Governor"
-msgstr ""
+msgstr "Gobernador"
 
 msgid "Driver"
-msgstr ""
+msgstr "Drayber"
 
 msgid "(Not Available)"
 msgstr "(Hindi Magagamit)"
 
 msgid "Socket"
-msgstr ""
+msgstr "Soket"
 
 msgid "Core"
-msgstr ""
+msgstr "Puso"
 
 msgid "Book"
 msgstr "Aklat"
 
 msgid "Drawer"
-msgstr ""
+msgstr "Drawer"
 
 msgid "Topology"
 msgstr "Topolohiya"
@@ -72,25 +72,25 @@ msgid "System"
 msgstr "Sistema"
 
 msgid "Base Board"
-msgstr ""
+msgstr "Base Board"
 
 msgid "Chassis"
-msgstr ""
+msgstr "Chassis"
 
 msgid "Processor"
-msgstr ""
+msgstr "Prosesor"
 
 msgid "Memory Controller"
-msgstr ""
+msgstr "Tagapagkontrol ng Memorya"
 
 msgid "Memory Module"
-msgstr ""
+msgstr "Module ng Memorya"
 
 msgid "Cache"
-msgstr ""
+msgstr "Cache"
 
 msgid "Port Connector"
-msgstr ""
+msgstr "Konektor ng Port"
 
 msgid "System Slots"
 msgstr "Mga System Slot"
@@ -198,7 +198,7 @@ msgid "Unknown chassis type"
 msgstr "Hindi kilalang uri ng chassis"
 
 msgid "Desktop"
-msgstr ""
+msgstr "Desktop"
 
 msgid "Low-profile Desktop"
 msgstr "Desktop na Mababa ang Profile"
@@ -207,31 +207,31 @@ msgid "Pizza Box"
 msgstr "Kahon ng Pizza"
 
 msgid "Mini Tower"
-msgstr ""
+msgstr "Mini Tore"
 
 msgid "Tower"
-msgstr ""
+msgstr "Tore"
 
 msgid "Portable"
 msgstr "Madaling Dalhin"
 
 msgid "Laptop"
-msgstr ""
+msgstr "Laptop"
 
 msgid "Notebook"
-msgstr ""
+msgstr "Talaarawan"
 
 msgid "Handheld"
-msgstr ""
+msgstr "Hawak sa Kamay"
 
 msgid "Docking Station"
-msgstr ""
+msgstr "Estasyon ng Pagdocking"
 
 msgid "All-in-one"
-msgstr ""
+msgstr "Isa-sa-isang solusyon"
 
 msgid "Subnotebook"
-msgstr ""
+msgstr "Subnotebook"
 
 msgid "Space-saving"
 msgstr "Nakakatipid ng Espasyo"
@@ -264,7 +264,7 @@ msgid "Sealed-case PC"
 msgstr "PC na may Selyadong Kaso"
 
 msgid "Multi-system"
-msgstr ""
+msgstr "Maraming sistema"
 
 msgid "CompactPCI"
 msgstr "CompactPCI"
@@ -273,31 +273,31 @@ msgid "AdvancedTCA"
 msgstr "AdvancedTCA"
 
 msgid "Blade"
-msgstr ""
+msgstr "Bilao"
 
 msgid "Blade Enclosing"
 msgstr "Balot ng Blade"
 
 msgid "Tablet"
-msgstr ""
+msgstr "Tableta"
 
 msgid "Convertible"
-msgstr ""
+msgstr "Nagagawang Convertible"
 
 msgid "Detachable"
 msgstr "Natatanggal"
 
 msgid "IoT Gateway"
-msgstr ""
+msgstr "IoT Gateway"
 
 msgid "Embedded PC"
 msgstr "Nakapaloob na PC"
 
 msgid "Mini PC"
-msgstr ""
+msgstr "Mini PC"
 
 msgid "Stick PC"
-msgstr ""
+msgstr "Stick PC"
 
 #, c-format
 msgid ""
@@ -540,7 +540,7 @@ msgstr "kiB"
 
 #, c-format
 msgid "%d-bit"
-msgstr ""
+msgstr "%d-bit"
 
 msgid "Benchmark Result"
 msgstr "Resulta ng Benchmark"
@@ -576,7 +576,7 @@ msgid "Machine"
 msgstr "Makina"
 
 msgid "Board"
-msgstr ""
+msgstr "Tabla"
 
 msgid "Machine Type"
 msgstr "Uri ng Makina"
@@ -591,7 +591,7 @@ msgid "Threads Available"
 msgstr "Mga Thread na Magagamit"
 
 msgid "OpenGL Renderer"
-msgstr ""
+msgstr "Renderer ng OpenGL"
 
 msgid "Memory"
 msgstr "Memorya"
@@ -600,7 +600,7 @@ msgid "Pointer Size"
 msgstr "Laki ng Pointer"
 
 msgid "Benchmark"
-msgstr ""
+msgstr "Pantukoy"
 
 msgid "Result"
 msgstr "Resulta"
@@ -633,16 +633,16 @@ msgid "CPU Blowfish (Multi-core)"
 msgstr "CPU Blowfish (Maraming core)"
 
 msgid "CPU Zlib"
-msgstr ""
+msgstr "CPU Zlib"
 
 msgid "CPU CryptoHash"
-msgstr ""
+msgstr "CPU CryptoHash"
 
 msgid "CPU Fibonacci"
-msgstr ""
+msgstr "CPU Fibonacci"
 
 msgid "CPU N-Queens"
-msgstr ""
+msgstr "CPU N-Queens"
 
 msgid "FPU FFT"
 msgstr "FPU FFT"
@@ -783,7 +783,7 @@ msgid "Gambas3 (gbr3)"
 msgstr "Gambas3 (gbr3)"
 
 msgid "Python (default)"
-msgstr ""
+msgstr "Python (default)"
 
 msgid "Python2"
 msgstr "Python2"
@@ -885,7 +885,7 @@ msgid "ltrace"
 msgstr "ltrace"
 
 msgid "Powershell"
-msgstr ""
+msgstr "Powershell"
 
 msgid "Not found"
 msgstr "Hindi natagpuan"
@@ -906,19 +906,19 @@ msgid "Value"
 msgstr "Halaga"
 
 msgid "Virtual (Xen)"
-msgstr ""
+msgstr "Birtwal (Xen)"
 
 msgid "Virtual (VirtualBox)"
-msgstr ""
+msgstr "Birtwal (VirtualBox)"
 
 msgid "Virtual (VMware)"
-msgstr ""
+msgstr "Birtwal (VMware)"
 
 msgid "Virtual (QEMU)"
-msgstr ""
+msgstr "Birtwal (QEMU)"
 
 msgid "Virtual (WSL2)"
-msgstr ""
+msgstr "Birtwal (WSL2)"
 
 msgid "Single-board computer"
 msgstr "Kompyuter na isang board"
@@ -937,7 +937,7 @@ msgstr "Resolusyon"
 
 #, c-format
 msgid "%dx%d pixels"
-msgstr ""
+msgstr "%dx%d pixels"
 
 msgid "Display Adapter"
 msgstr "Adapter ng Display"
@@ -952,13 +952,13 @@ msgid "Input Devices"
 msgstr "Mga Device ng Input"
 
 msgid "Kernel"
-msgstr ""
+msgstr "Kernel"
 
 msgid "Command Line"
-msgstr ""
+msgstr "Linya ng Utos"
 
 msgid "C Library"
-msgstr ""
+msgstr "Aklatan ng C"
 
 msgid "Distribution"
 msgstr "Distribusyon"
@@ -1030,7 +1030,7 @@ msgid "Disabled"
 msgstr "Hindi Naka-enable"
 
 msgid "Logo"
-msgstr ""
+msgstr "Logo"
 
 msgid "belongs to distro and may be reg. trademark"
 msgstr "Kabilang sa distro at maaaring rehistradong trademark"
@@ -1051,10 +1051,10 @@ msgid "HardInfo2 running as"
 msgstr "Ang HardInfo2 ay tumatakbo bilang"
 
 msgid "Superuser"
-msgstr ""
+msgstr "Superuser"
 
 msgid "User"
-msgstr ""
+msgstr "Gumagamit"
 
 msgid "User System Type"
 msgstr "Uri ng Sistema ng User"
@@ -1130,7 +1130,7 @@ msgid "Usage"
 msgstr "Paggamit"
 
 msgid "Device"
-msgstr ""
+msgstr "Kagamitan"
 
 msgid "Session"
 msgstr "Sesyon"
@@ -1145,10 +1145,10 @@ msgid "Current Display Name"
 msgstr "Kasalukuyang Pangalan sa Display"
 
 msgid "X Server"
-msgstr ""
+msgstr "Server ng X"
 
 msgid "Vendor"
-msgstr ""
+msgstr "Tagapagtustos"
 
 msgid "Release Number"
 msgstr "Numero ng Release"
@@ -1167,7 +1167,7 @@ msgstr "Hindi Ginagamit"
 
 #, c-format
 msgid "%dx%d pixels, offset (%d, %d)"
-msgstr ""
+msgstr "%dx%d pixel, offset (%d, %d)"
 
 msgid "Outputs (XRandR)"
 msgstr "Mga Output (XRandR)"
@@ -1176,7 +1176,7 @@ msgid "OpenGL (GLX)"
 msgstr "OpenGL (GLX)"
 
 msgid "Renderer"
-msgstr ""
+msgstr "Tagapag-render"
 
 msgid "Direct Rendering"
 msgstr "Direktang Rendering"
@@ -1252,35 +1252,41 @@ msgid "KiB"
 msgstr "KiB"
 
 msgid "Motherboard"
-msgstr ""
+msgstr "Motherboard"
 
 msgid "Graphics"
-msgstr ""
+msgstr "Grafika"
 
 msgid "Printers"
 msgstr "Mga Printer"
 
 msgid "Audio"
-msgstr ""
+msgstr "Audio"
 
 msgid "Gathers high-level computer information"
 msgstr "Nangongolekta ng mataas-antas na impormasyon ng computer"
 
 msgid "<i><b>lsmod</b></i> is required."
-msgstr ""
+msgstr "<i><b>lsmod</b></i> ay kinakailangan."
 
 msgid ""
 "X.org's <i><b>xrandr</b></i> utility provides additional details when "
 "available."
 msgstr ""
+"Ang <i><b>xrandr</b></i> utility ng X.org ay nagbibigay ng karagdagang "
+"detalye kapag available."
 
 msgid ""
 "Mesa's <i><b>glxinfo</b></i> utility is required for OpenGL information."
 msgstr ""
+"Ang <i><b>glxinfo</b></i> utility ng Mesa ay kinakailangan para sa "
+"impormasyon ng OpenGL."
 
 msgid ""
 "Vulkan's <i><b>vulkaninfo</b></i> utility is required for Vulkan information."
 msgstr ""
+"Ang <i><b>vulkaninfo</b></i> utility ng Vulkan ay kinakailangan para sa "
+"impormasyon ng Vulkan."
 
 msgid "Audio Adapter"
 msgstr "Adapter ng Audio"
@@ -1289,7 +1295,7 @@ msgid "Variable"
 msgstr "Nagbabago"
 
 msgid "Filesystem"
-msgstr ""
+msgstr "Sistema ng mga File"
 
 msgid "Mounted As"
 msgstr "Nakamount Bilang"
@@ -1331,7 +1337,7 @@ msgid "Address"
 msgstr "Tirahan"
 
 msgid "E-mail"
-msgstr ""
+msgstr "E-mail"
 
 msgid "Territory"
 msgstr "Teritoryo"
@@ -1340,7 +1346,7 @@ msgid "Date"
 msgstr "Petsa"
 
 msgid "Codeset"
-msgstr ""
+msgstr "Mga Codeset"
 
 msgid "Couldn't obtain load average"
 msgstr "Hindi nakuha ang load average"
@@ -1554,7 +1560,7 @@ msgid "Update kernel module icon table"
 msgstr "I-update ang talahanayan ng mga icon ng kernel module"
 
 msgid "[Parameters]\n"
-msgstr ""
+msgstr "[Mga Parameter]\n"
 
 msgid "(Not available)"
 msgstr "(Hindi available)"
@@ -1569,7 +1575,7 @@ msgid "Used Memory"
 msgstr "Ginamit na Memorya"
 
 msgid "Version Magic"
-msgstr ""
+msgstr "Mahika ng Bersyon"
 
 msgid "In Linus' Tree"
 msgstr "Sa Puno ni Linus"
@@ -1590,10 +1596,10 @@ msgid "Dependencies"
 msgstr "Mga Dependency"
 
 msgid "GNU C Library"
-msgstr ""
+msgstr "GNU C Library"
 
 msgid "musl C Library"
-msgstr ""
+msgstr "Musl C Library"
 
 msgid "uClibc or uClibc-ng"
 msgstr "uClibc o uClibc-ng"
@@ -1602,13 +1608,13 @@ msgid "diet libc"
 msgstr "diet libc"
 
 msgid "GNOME Shell "
-msgstr ""
+msgstr "GNOME Shell "
 
 msgid "Version: "
 msgstr "Bersyon: "
 
 msgid "MATE Desktop Environment "
-msgstr ""
+msgstr "MATE Desktop Environment "
 
 #, c-format
 msgid "Unknown (Window Manager: %s)"
@@ -1686,7 +1692,7 @@ msgid "USB Devices"
 msgstr "Mga USB Device"
 
 msgid "Firmware"
-msgstr ""
+msgstr "Firmware"
 
 msgid "Battery"
 msgstr "Baterya"
@@ -1695,13 +1701,13 @@ msgid "Sensors"
 msgstr "Mga Sensor"
 
 msgid "System DMI"
-msgstr ""
+msgstr "System DMI"
 
 msgid "Memory Devices"
 msgstr "Mga Memory Device"
 
 msgid "Device Tree"
-msgstr ""
+msgstr "Tree ng Device"
 
 msgid "Resources"
 msgstr "Mga Resource"
@@ -1719,10 +1725,10 @@ msgid "WSL2"
 msgstr "WSL2"
 
 msgid "Sensor"
-msgstr ""
+msgstr "Sensor"
 
 msgid "Serial Number"
-msgstr ""
+msgstr "Numero ng Serye"
 
 msgid "Model"
 msgstr "Modelo"
@@ -1755,10 +1761,10 @@ msgid "Gathers information about hardware devices"
 msgstr "Nangongolekta ng impormasyon tungkol sa mga hardware device"
 
 msgid "A copy of <i><b>pci.ids</b></i> is not available on the system."
-msgstr ""
+msgstr "Walang kopya ng <i><b>pci.ids</b></i> na available sa sistema."
 
 msgid "A full <i><b>pci.ids</b></i> is not available on the system."
-msgstr ""
+msgstr "Walang buong <i><b>pci.ids</b></i> na available sa sistema."
 
 msgid ""
 "Ensure hardinfo2 service is enabled+started: sudo systemctl enable hardinfo2 "
@@ -1888,7 +1894,7 @@ msgstr "Hardware division na SDIV at UDIV sa mode ng Thumb"
 
 msgctxt "arm-flag"
 msgid "40-bit Large Physical Address Extension"
-msgstr ""
+msgstr "40-bit na Pagpapalawak ng Malaking Pisikal na Address"
 
 msgctxt "arm-flag"
 msgid "64x64->128-bit F2m multiplication (arch>=8)"
@@ -1896,15 +1902,15 @@ msgstr "64x64->128-bit na pagpaparami F2m (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Crypto:AES (arch>=8)"
-msgstr ""
+msgstr "Crypto:AES (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Crypto:SHA1 (arch>=8)"
-msgstr ""
+msgstr "Crypto:SHA1 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Crypto:SHA2 (arch>=8)"
-msgstr ""
+msgstr "Crypto:SHA2 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "CRC32 checksum instructions (arch>=8)"
@@ -2014,7 +2020,7 @@ msgid "Decoded Name"
 msgstr "Nadekodek na Pangalan"
 
 msgid "Mode"
-msgstr ""
+msgstr "Mode"
 
 msgid "ARM"
 msgstr "ARM"
@@ -2041,7 +2047,7 @@ msgid "Logical CPU Config"
 msgstr "Lohikal na Config ng CPU"
 
 msgid "Socket:Core"
-msgstr ""
+msgstr "Socket:Core"
 
 #, c-format
 msgid ""
@@ -2054,6 +2060,14 @@ msgid ""
 "Model Number=%s\n"
 "Serial Number=%s\n"
 msgstr ""
+"\n"
+"[Baterya: %s]\n"
+"Kalagayan=%s (karga: %s)\n"
+"Kapasidad=%s / %s (%.2f%%)\n"
+"Teknolohiya ng Baterya=%s (%s)\n"
+"Tagagawa=%s\n"
+"Numero ng Modelo=%s\n"
+"Numero ng Serye=%s\n"
 
 #, c-format
 msgid ""
@@ -2064,6 +2078,12 @@ msgid ""
 "Voltage now=%.3f V\n"
 "Voltage max design=%.3f V\n"
 msgstr ""
+"\n"
+"[Suplay ng Kuryenteng AC: %s]\n"
+"Online=%s\n"
+"Uri ng Kuryenteng AC=%s\n"
+"Kasalukuyang Boltahe=%.3f V\n"
+"Pinakamataas na Dinisenyong Boltahe=%.3f V\n"
 
 #, c-format
 msgid ""
@@ -2096,6 +2116,22 @@ msgid ""
 "Model Number=%s\n"
 "Serial Number=%s\n"
 msgstr ""
+"\n"
+"[Baterya: %s]\n"
+"Estado=%s\n"
+"Kapasidad=%s %% / %s\n"
+"Paggamit ng Baterya=%.0f W\n"
+"Oras na natitira=%02dh %02dm\n"
+"Kalusugan ng Baterya=%.0f %%\n"
+"Disenyong Buong Enerhiya=%.3f Wh\n"
+"Kasalukuyang Buong Enerhiya=%.3f Wh\n"
+"Disenyong Buong Kapasidad=%.3f Ah\n"
+"Kasalukuyang Buong Kapasidad=%.3f Ah\n"
+"Boltahe ng Disenyo=%.3f V\n"
+"Teknolohiya ng Baterya=%s\n"
+"Tagagawa=%s\n"
+"Numero ng Modelo=%s\n"
+"Numero ng Serye=%s\n"
 
 #, c-format
 msgid ""
@@ -2107,6 +2143,13 @@ msgid ""
 "APM driver version=%s\n"
 "APM BIOS version=%s\n"
 msgstr ""
+"\n"
+"[Baterya (APM)]\n"
+"Karga=%d%%\n"
+"Natitirang Karga=%s ng %s\n"
+"Ginagamit=%s\n"
+"Bersyon ng driver ng APM=%s\n"
+"Bersyon ng BIOS ng APM=%s\n"
 
 #, c-format
 msgid ""
@@ -2117,6 +2160,12 @@ msgid ""
 "APM driver version=%s\n"
 "APM BIOS version=%s\n"
 msgstr ""
+"\n"
+"[Baterya (APM)]\n"
+"Karga=%d%%\n"
+"Ginagamit=%s\n"
+"Bersyon ng driver ng APM=%s\n"
+"Bersyon ng BIOS ng APM=%s\n"
 
 msgid ""
 "[No batteries]\n"
@@ -2126,19 +2175,19 @@ msgstr ""
 "Walang bateryang natagpuan sa sistemang ito=\n"
 
 msgid "Compatible"
-msgstr ""
+msgstr "Compatible"
 
 msgid "Memory Map"
-msgstr ""
+msgstr "Mapa ng Memorya"
 
 msgid "IRQ Map"
-msgstr ""
+msgstr "Mapa ng IRQ"
 
 msgid "Alias Map"
-msgstr ""
+msgstr "Mapa ng Alias"
 
 msgid "Symbol Map"
-msgstr ""
+msgstr "Mapa ng Simbolo"
 
 msgid "Product"
 msgstr "Produkto"
@@ -2153,7 +2202,7 @@ msgid "BIOS"
 msgstr "BIOS"
 
 msgid "Asset Tag"
-msgstr ""
+msgstr "Tag ng Ari-arian"
 
 msgid "DMI Unavailable"
 msgstr "Hindi Magagamit ang DMI"
@@ -2167,13 +2216,13 @@ msgid "Memory Device List"
 msgstr "Listahan ng Memory Device"
 
 msgid "Memory Array"
-msgstr ""
+msgstr "Array ng Memorya"
 
 msgid "DMI Handle"
-msgstr ""
+msgstr "Hawakan ng DMI"
 
 msgid "Locator"
-msgstr ""
+msgstr "Tagapag-locate"
 
 msgid "Use"
 msgstr "Paggamit"
@@ -2194,16 +2243,16 @@ msgid "ROM Size"
 msgstr "Laki ng ROM"
 
 msgid "Memory Socket"
-msgstr ""
+msgstr "Socket ng Memorya"
 
 msgid "DMI Handles (Array, Socket)"
 msgstr "Mga DMI Handle (Array, Socket)"
 
 msgid "Bank Locator"
-msgstr ""
+msgstr "Lokasyon ng Bangko"
 
 msgid "Form Factor"
-msgstr ""
+msgstr "Pormat ng Disenyo"
 
 msgid "Part Number"
 msgstr "Numero ng Bahagi"
@@ -2218,7 +2267,7 @@ msgid "Data Width/Total Width"
 msgstr "Lapad ng Data/Kabuuang Lapad"
 
 msgid "Rank"
-msgstr ""
+msgstr "Ranggo"
 
 msgid "Minimum Voltage"
 msgstr "Pinakamababang Boltahe"
@@ -2348,37 +2397,37 @@ msgid "Extra metadata can be exposed about this device"
 msgstr "Maaaring ilantad ang karagdagang metadata tungkol sa device na ito"
 
 msgid "DeviceId"
-msgstr ""
+msgstr "DeviceId"
 
 msgid "Guid"
-msgstr ""
+msgstr "Gabay"
 
 msgid "Plugin"
-msgstr ""
+msgstr "Plugin"
 
 msgid "Flags"
-msgstr ""
+msgstr "Mga Flag"
 
 msgid "VendorId"
-msgstr ""
+msgstr "VendorId"
 
 msgid "VersionBootloader"
-msgstr ""
+msgstr "BersyonBootloader"
 
 msgid "Icon"
-msgstr ""
+msgstr "Icono"
 
 msgid "InstallDuration"
-msgstr ""
+msgstr "TagalNgPag-install"
 
 msgid "Created"
-msgstr ""
+msgstr "Nilikha"
 
 msgid "Checksum"
-msgstr ""
+msgstr "Checksum"
 
 msgid "Protocol"
-msgstr ""
+msgstr "Protokol"
 
 msgid "Firmware List"
 msgstr "Listahan ng Firmware"
@@ -2387,10 +2436,10 @@ msgid "Requires the <i><b>fwupd</b></i> daemon."
 msgstr "Nangangailangan ng <i><b>fwupd</b></i> daemon."
 
 msgid "SVendor"
-msgstr ""
+msgstr "SVendor"
 
 msgid "SDevice"
-msgstr ""
+msgstr "SDevice"
 
 msgid "PCI Express"
 msgstr "PCI Express"
@@ -2423,7 +2472,7 @@ msgid "Location"
 msgstr "Lokasyon"
 
 msgid "DRM Device"
-msgstr ""
+msgstr "Device ng DRM"
 
 msgid "Class"
 msgstr "Klase"
@@ -2468,7 +2517,7 @@ msgid "Features"
 msgstr "Mga Feature"
 
 msgid "Bus"
-msgstr ""
+msgstr "Bus"
 
 msgid "Connected to"
 msgstr "Nakakonekta sa"
@@ -2499,7 +2548,7 @@ msgid "Week %d of %d"
 msgstr "Linggo %d ng %d"
 
 msgid "Ok"
-msgstr ""
+msgstr "Sige"
 
 msgid "Fail"
 msgstr "Nabigo"
@@ -2511,13 +2560,13 @@ msgid "Signal Type"
 msgstr "Uri ng Signal"
 
 msgid "Digital"
-msgstr ""
+msgstr "Digital"
 
 msgid "Analog"
-msgstr ""
+msgstr "Analog"
 
 msgid "Interface"
-msgstr ""
+msgstr "Interface"
 
 msgid "Bits per Color Channel"
 msgstr "Mga Bit bawat Channel ng Kulay"
@@ -2526,13 +2575,13 @@ msgid "Speaker Allocation"
 msgstr "Paglalaan ng Speaker"
 
 msgid "Output (Max)"
-msgstr ""
+msgstr "Output (Pinakamataas)"
 
 msgid "EDID Device"
 msgstr "Kagamitang EDID"
 
 msgid "Serial"
-msgstr ""
+msgstr "Serye"
 
 msgid "Manufacture Date"
 msgstr "Petsa ng Paggawa"
@@ -2541,7 +2590,7 @@ msgid "EDID Meta"
 msgstr "Meta ng EDID"
 
 msgid "bytes"
-msgstr ""
+msgstr "mga byte"
 
 msgid "Extension Blocks"
 msgstr "Mga Bloke ng Extension"
@@ -2580,7 +2629,7 @@ msgid "DisplayID Strings"
 msgstr "Mga String ng DisplayID"
 
 msgid "Hex Dump"
-msgstr ""
+msgstr "Dump ng Hex"
 
 msgid "Data"
 msgstr "Datos"
@@ -2595,10 +2644,10 @@ msgid "PA-RISC Processor"
 msgstr "Prosesor na PA-RISC"
 
 msgid "HVersion"
-msgstr ""
+msgstr "HVersion"
 
 msgid "SVersion"
-msgstr ""
+msgstr "SVersion"
 
 msgid "Link Width"
 msgstr "Lapad ng Link"
@@ -2607,7 +2656,7 @@ msgid "Link Speed"
 msgstr "Bilis ng Link"
 
 msgid "Domain"
-msgstr ""
+msgstr "Dominyo"
 
 msgid "Function"
 msgstr "Tungkulin"
@@ -2616,7 +2665,7 @@ msgid "No PCI devices found"
 msgstr "Walang natagpuang mga device na PCI"
 
 msgid "POWER Processor"
-msgstr ""
+msgstr "PROSESOR NG POWER"
 
 msgid "⚬ Can do black and white printing=\n"
 msgstr "⚬ Kaya mag-print ng itim at puti=\n"
@@ -2659,7 +2708,7 @@ msgstr ""
 "Walang angkop na CUPS library na natagpuan="
 
 msgid "[Printers (CUPS)]\n"
-msgstr ""
+msgstr "[Mga Printer (CUPS)]\n"
 
 msgid ""
 "[Printers]\n"
@@ -2669,19 +2718,19 @@ msgstr ""
 "Walang natagpuang mga printer=\n"
 
 msgid "uarch"
-msgstr ""
+msgstr "uarch"
 
 msgctxt "rv-ext"
 msgid "RISC-V 32-bit"
-msgstr ""
+msgstr "RISC-V 32-bit"
 
 msgctxt "rv-ext"
 msgid "RISC-V 64-bit"
-msgstr ""
+msgstr "RISC-V 64-bit"
 
 msgctxt "rv-ext"
 msgid "RISC-V 128-bit"
-msgstr ""
+msgstr "RISC-V 128-bit"
 
 msgctxt "rv-ext"
 msgid "Base embedded integer instructions (15 registers)"
@@ -2757,7 +2806,7 @@ msgstr "Mga tagubiling antas supervisor"
 
 msgctxt "rv-ext"
 msgid "User Mode"
-msgstr ""
+msgstr "Mode ng User"
 
 msgctxt "rv-ext"
 msgid "Transactional memory"
@@ -2783,7 +2832,7 @@ msgid "S390 Processor"
 msgstr "Prosesor S390"
 
 msgid "ID String"
-msgstr ""
+msgstr "String ng ID"
 
 msgid "SuperH Processor"
 msgstr "Prosesor SuperH"
@@ -2867,7 +2916,7 @@ msgid "XMP"
 msgstr "XMP"
 
 msgid "Serial Presence Detect (SPD)"
-msgstr ""
+msgstr "Serial Presence Detect (SPD)"
 
 msgid "SPD Revision"
 msgstr "Rebisyon ng SPD"
@@ -2924,19 +2973,19 @@ msgid "Soft Read Error Rate"
 msgstr "Rate ng Soft Read Error"
 
 msgid "Runtime Bad Block"
-msgstr ""
+msgstr "Runtime na Masamang Bloke"
 
 msgid "End-to-End error"
-msgstr ""
+msgstr "Pagkakamali mula Simula hanggang Wakas"
 
 msgid "Reported Uncorrectable Errors"
 msgstr "Iniulat na Uncorrectable Errors"
 
 msgid "Command Timeout"
-msgstr ""
+msgstr "Oras ng Pag-expire ng Utos"
 
 msgid "High Fly Writes"
-msgstr ""
+msgstr "Mga Isinusulat ng High Fly"
 
 msgid "Airflow Temperature"
 msgstr "Temperatura ng Airflow"
@@ -2975,19 +3024,19 @@ msgid "Run Out Cancel"
 msgstr "Cancel Dahil sa Pagkaubos"
 
 msgid "Flying Height"
-msgstr ""
+msgstr "Taas ng Paglipad"
 
 msgid "Spin High Current"
 msgstr "Mataas na Current sa Spin"
 
 msgid "Spin Buzz"
-msgstr ""
+msgstr "Spin Buzz"
 
 msgid "Offline Seek Performance"
 msgstr "Performance sa Offline Seek"
 
 msgid "Disk Shift"
-msgstr ""
+msgstr "Disko Shift"
 
 msgid "G-Sense Error Rate"
 msgstr "Rate ng Pagkakamali sa G-Sense"
@@ -3151,15 +3200,15 @@ msgid "Lifetime exceeded"
 msgstr "Lumampas na ang buhay ng serbisyo"
 
 msgid "Normal"
-msgstr ""
+msgstr "Normal"
 
 #, c-format
 msgid "Warning >80%% used"
-msgstr ""
+msgstr "Babala >80%% nagamit"
 
 #, c-format
 msgid "Failing >90%% used"
-msgstr ""
+msgstr "Nabibigo >90%% nagamit"
 
 #, c-format
 msgid ""
@@ -3233,12 +3282,14 @@ msgstr ""
 
 #, c-format
 msgid "Partition %s=%s\n"
-msgstr ""
+msgstr "Partition %s=%s\n"
 
 msgid ""
 "\n"
 "[SCSI Disks]\n"
 msgstr ""
+"\n"
+"[Mga Disk na SCSI]\n"
 
 #, c-format
 msgid ""
@@ -3258,15 +3309,24 @@ msgid ""
 "ID=%d\n"
 "LUN=%d\n"
 msgstr ""
+"Uri=%s\n"
+"Rebisyon=%s\n"
+"[SCSI Controller]\n"
+"Controller=scsi%d\n"
+"Channel=%d\n"
+"ID=%d\n"
+"LUN=%d\n"
 
 msgid ""
 "\n"
 "[IDE Disks]\n"
 msgstr ""
+"\n"
+"[Mga Disk ng IDE]\n"
 
 #, c-format
 msgid "Driver=%s\n"
-msgstr ""
+msgstr "Driver=%s\n"
 
 #, c-format
 msgid ""
@@ -3382,7 +3442,7 @@ msgstr "Mga Extension sa Laki ng Page (mga memory page na 4MB)"
 
 msgctxt "x86-flag"
 msgid "Time Stamp Counter (RDTSC)"
-msgstr ""
+msgstr "Tagapagbilang ng Time Stamp (RDTSC)"
 
 msgctxt "x86-flag"
 msgid "Model-Specific Registers (RDMSR, WRMSR)"
@@ -3403,7 +3463,7 @@ msgstr "Instruksyong CMPXCHG8 (64-bit na ihambing-at-palitan)"
 
 msgctxt "x86-flag"
 msgid "Onboard APIC"
-msgstr ""
+msgstr "APIC sa loob ng board"
 
 msgctxt "x86-flag"
 msgid "SYSENTER/SYSEXIT"
@@ -3473,11 +3533,11 @@ msgstr "SSE2"
 
 msgctxt "x86-flag"
 msgid "CPU self snoop"
-msgstr ""
+msgstr "Pag-snoop sa sarili ng CPU"
 
 msgctxt "x86-flag"
 msgid "Hyper-Threading"
-msgstr ""
+msgstr "Hyper-Threading"
 
 msgctxt "x86-flag"
 msgid "Automatic clock control (Thermal Monitor)"
@@ -3508,7 +3568,7 @@ msgstr "Kayang mag-multiprocessing."
 
 msgctxt "x86-flag"
 msgid "Execute Disable"
-msgstr ""
+msgstr "Pag-disable sa Pagpapatupad"
 
 msgctxt "x86-flag"
 msgid "AMD MMX extensions"
@@ -3568,7 +3628,7 @@ msgstr "Mga ARR ng Cyrix (= MTRR)"
 
 msgctxt "x86-flag"
 msgid "Centaur MCRs (= MTRRs)"
-msgstr ""
+msgstr "Mga Centaur MCR (= MTRR)"
 
 msgctxt "x86-flag"
 msgid "TSC ticks at a constant rate"
@@ -3580,19 +3640,19 @@ msgstr "SMP kernel na tumatakbo sa UP"
 
 msgctxt "x86-flag"
 msgid "Always-Running Timer"
-msgstr ""
+msgstr "Palaging-Tumatakbo na Timer"
 
 msgctxt "x86-flag"
 msgid "Intel Architectural PerfMon"
-msgstr ""
+msgstr "Intel Architectural PerfMon"
 
 msgctxt "x86-flag"
 msgid "Precise-Event Based Sampling"
-msgstr ""
+msgstr "Pagsusuri Batay sa Tumpak na Pangyayari"
 
 msgctxt "x86-flag"
 msgid "Branch Trace Store"
-msgstr ""
+msgstr "Imbakan ng Trace ng Sangay"
 
 msgctxt "x86-flag"
 msgid "rep microcode works well"
@@ -3652,7 +3712,7 @@ msgstr "Mayroon ang CPU ng mga makakabawiing machine check"
 
 msgctxt "x86-flag"
 msgid "SSE-3 (\"Prescott New Instructions\")"
-msgstr ""
+msgstr "SSE-3 (\"Mga Bagong Tagubilin ng Prescott\")"
 
 msgctxt "x86-flag"
 msgid ""
@@ -3664,7 +3724,7 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "64-bit Debug Store"
-msgstr ""
+msgstr "64-bit na Debug Store"
 
 msgctxt "x86-flag"
 msgid "Monitor/Mwait support (Intel SSE3 supplements)"
@@ -3672,7 +3732,7 @@ msgstr "Suporta sa Monitor/Mwait (mga suplemento ng Intel SSE3)"
 
 msgctxt "x86-flag"
 msgid "CPL Qual. Debug Store"
-msgstr ""
+msgstr "CPL Qual. Debug Store"
 
 msgctxt "x86-flag"
 msgid "Hardware virtualization, Intel VMX"
@@ -3688,7 +3748,7 @@ msgstr "Pinahusay na SpeedStep"
 
 msgctxt "x86-flag"
 msgid "Thermal Monitor 2"
-msgstr ""
+msgstr "Monitor ng Temperatura 2"
 
 msgctxt "x86-flag"
 msgid "Supplemental SSE-3"
@@ -3696,7 +3756,7 @@ msgstr "Karagdagang SSE-3"
 
 msgctxt "x86-flag"
 msgid "Context ID"
-msgstr ""
+msgstr "ID ng Konteksto"
 
 msgctxt "x86-flag"
 msgid "silicon debug"
@@ -3704,7 +3764,7 @@ msgstr "debug ng silicon"
 
 msgctxt "x86-flag"
 msgid "Fused multiply-add"
-msgstr ""
+msgstr "Pinagsamang multiply-add"
 
 msgctxt "x86-flag"
 msgid "CMPXCHG16B"
@@ -3752,11 +3812,11 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "Tsc deadline timer"
-msgstr ""
+msgstr "Tsc timer ng deadline"
 
 msgctxt "x86-flag"
 msgid "Advanced Encryption Standard"
-msgstr ""
+msgstr "Advanced na Pamantayan sa Pag-encrypt"
 
 msgctxt "x86-flag"
 msgid "Advanced Encryption Standard (New Instructions)"
@@ -3803,7 +3863,7 @@ msgstr "Naka-enable ang crypto sa CPU"
 
 msgctxt "x86-flag"
 msgid "Advanced Cryptography Engine v2"
-msgstr ""
+msgstr "Advanced na Engine ng Kriptograpiya v2"
 
 msgctxt "x86-flag"
 msgid "ACE v2 enabled"
@@ -3811,7 +3871,7 @@ msgstr "Naka-enable ang ACE v2"
 
 msgctxt "x86-flag"
 msgid "PadLock Hash Engine"
-msgstr ""
+msgstr "PadLock Hash Engine"
 
 msgctxt "x86-flag"
 msgid "PHE enabled"
@@ -3819,7 +3879,7 @@ msgstr "Naka-enable ang PHE"
 
 msgctxt "x86-flag"
 msgid "PadLock Montgomery Multiplier"
-msgstr ""
+msgstr "PadLock Montgomery Multiplier"
 
 msgctxt "x86-flag"
 msgid "PMM enabled"
@@ -3837,7 +3897,7 @@ msgstr "Kung oo, hindi valid ang HyperThreading"
 
 msgctxt "x86-flag"
 msgid "\"Secure virtual machine\": AMD-V"
-msgstr ""
+msgstr "\"Ligtas na virtual machine\": AMD-V"
 
 msgctxt "x86-flag"
 msgid "Extended APIC space"
@@ -3889,7 +3949,7 @@ msgstr "Mga instruksyong SKINIT/STGI"
 
 msgctxt "x86-flag"
 msgid "Watchdog timer"
-msgstr ""
+msgstr "Timer ng tagabantay"
 
 msgctxt "x86-flag"
 msgid "Light Weight Profiling"
@@ -3905,7 +3965,7 @@ msgstr "extension ng cache ng pagsasalin"
 
 msgctxt "x86-flag"
 msgid "NodeId MSR"
-msgstr ""
+msgstr "NodeId MSR"
 
 msgctxt "x86-flag"
 msgid "Trailing Bit Manipulation"
@@ -3945,7 +4005,7 @@ msgstr "Pagkakamali sa Intel CPUID"
 
 msgctxt "x86-flag"
 msgid "AMD Core Performance Boost"
-msgstr ""
+msgstr "AMD Core Performance Boost"
 
 msgctxt "x86-flag"
 msgid "IA32_ENERGY_PERF_BIAS support"
@@ -3953,15 +4013,15 @@ msgstr "Suporta sa IA32_ENERGY_PERF_BIAS"
 
 msgctxt "x86-flag"
 msgid "AMD HW-PState"
-msgstr ""
+msgstr "AMD HW-PState"
 
 msgctxt "x86-flag"
 msgid "AMD ProcFeedbackInterface"
-msgstr ""
+msgstr "AMD ProcFeedbackInterface"
 
 msgctxt "x86-flag"
 msgid "Intel Processor Tracing"
-msgstr ""
+msgstr "Pagsubaybay sa Intel Processor"
 
 msgctxt "x86-flag"
 msgid "Kernel PAge Table Isolation Enabled"
@@ -3977,7 +4037,7 @@ msgstr "I-disable ang Speculative Store Bypass"
 
 msgctxt "x86-flag"
 msgid "Indirect Branch Restricted Speculation"
-msgstr ""
+msgstr "Di-tuwirang Sangay na Limitadong Espekulasyon"
 
 msgctxt "x86-flag"
 msgid "Indirect Branch Prediction Barrier without guaranteed RSB flush"
@@ -3986,7 +4046,7 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "Single Thread Indirect Branch Predictors"
-msgstr ""
+msgstr "Mga Tagahula ng Hindi Direktang Sangay na Isang Hilo"
 
 msgctxt "x86-flag"
 msgid "Enhanced IBRS"
@@ -3994,23 +4054,23 @@ msgstr "Pinahusay na IBRS"
 
 msgctxt "x86-flag"
 msgid "Intel TPR Shadow"
-msgstr ""
+msgstr "Intel TPR Shadow"
 
 msgctxt "x86-flag"
 msgid "Intel Virtual NMI"
-msgstr ""
+msgstr "Intel Virtual NMI"
 
 msgctxt "x86-flag"
 msgid "Intel FlexPriority"
-msgstr ""
+msgstr "Intel FlexPriority"
 
 msgctxt "x86-flag"
 msgid "Intel Extended Page Table"
-msgstr ""
+msgstr "Pinalawak na Talaan ng mga Pahina ng Intel"
 
 msgctxt "x86-flag"
 msgid "Intel Virtual Processor ID"
-msgstr ""
+msgstr "Intel Virtual Processor ID"
 
 msgctxt "x86-flag"
 msgid "prefer VMMCALL to VMCALL"
@@ -4018,31 +4078,31 @@ msgstr "mas pinipili ang VMMCALL kaysa VMCALL"
 
 msgctxt "x86-flag"
 msgid "Intel Extended Page Table access-dirty bit"
-msgstr ""
+msgstr "Bit na access-dirty ng Intel Extended Page Table"
 
 msgctxt "x86-flag"
 msgid "AVX512 BFLOAT16 instructions"
-msgstr ""
+msgstr "Mga instruksyong AVX512 BFLOAT16"
 
 msgctxt "x86-flag"
 msgid "{RD/WR}{FS/GS}BASE instructions"
-msgstr ""
+msgstr "{RD/WR}{FS/GS}Mga instruksyong BASE"
 
 msgctxt "x86-flag"
 msgid "TSC adjustment MSR"
-msgstr ""
+msgstr "MSR para sa pagsasaayos ng TSC"
 
 msgctxt "x86-flag"
 msgid "Software Guard Extensions"
-msgstr ""
+msgstr "Mga Extension ng Software Guard"
 
 msgctxt "x86-flag"
 msgid "1st group bit manipulation extensions"
-msgstr ""
+msgstr "Mga extension para sa manipulasyon ng bit sa unang grupo"
 
 msgctxt "x86-flag"
 msgid "Hardware Lock Elision"
-msgstr ""
+msgstr "Pagtanggal ng Hardware Lock"
 
 msgctxt "x86-flag"
 msgid "AVX2 instructions"
@@ -4050,7 +4110,7 @@ msgstr "Mga instruksyon ng AVX2"
 
 msgctxt "x86-flag"
 msgid "Supervisor Mode Execution Protection"
-msgstr ""
+msgstr "Proteksyon sa Pagpapatupad sa Supervisor Mode"
 
 msgctxt "x86-flag"
 msgid "2nd group bit manipulation extensions"
@@ -4062,23 +4122,23 @@ msgstr "Pinahusay na REP MOVSB/STOSB"
 
 msgctxt "x86-flag"
 msgid "Invalidate Processor Context ID"
-msgstr ""
+msgstr "Ibalewala ang Processor Context ID"
 
 msgctxt "x86-flag"
 msgid "Invalidate Processor Context ID (Single)"
-msgstr ""
+msgstr "I-invalid ang Processor Context ID (Isahan)"
 
 msgctxt "x86-flag"
 msgid "Restricted Transactional Memory"
-msgstr ""
+msgstr "Restriktadong Transaksyonal na Memorya"
 
 msgctxt "x86-flag"
 msgid "Cache QoS Monitoring"
-msgstr ""
+msgstr "Pagsubaybay sa QoS ng Cache"
 
 msgctxt "x86-flag"
 msgid "Memory Protection Extension"
-msgstr ""
+msgstr "Pagpapalawak ng Proteksyon sa Memorya"
 
 msgctxt "x86-flag"
 msgid "AVX-512 foundation"
@@ -4114,7 +4174,7 @@ msgstr "Instruksyong CLWB"
 
 msgctxt "x86-flag"
 msgid "AVX-512 Prefetch"
-msgstr ""
+msgstr "AVX-512 Prefetch"
 
 msgctxt "x86-flag"
 msgid "AVX-512 Exponential and Reciprocal"
@@ -4146,11 +4206,11 @@ msgstr "I-flush ang L1D cache"
 
 msgctxt "x86-flag"
 msgid "IA32_ARCH_CAPABILITIES MSR (Intel)"
-msgstr ""
+msgstr "IA32_ARCH_CAPABILITIES MSR (Intel)"
 
 msgctxt "x86-flag"
 msgid "Optimized XSAVE"
-msgstr ""
+msgstr "Na-optimize na XSAVE"
 
 msgctxt "x86-flag"
 msgid "XSAVEC"
@@ -4166,7 +4226,7 @@ msgstr "XSAVES/XRSTORS"
 
 msgctxt "x86-flag"
 msgid "LLC QoS"
-msgstr ""
+msgstr "QoS ng LLC"
 
 msgctxt "x86-flag"
 msgid "LLC occupancy monitoring"
@@ -4186,7 +4246,7 @@ msgstr "AC para sa split lock"
 
 msgctxt "x86-flag"
 msgid "CLZERO instruction"
-msgstr ""
+msgstr "instruksyong CLZERO"
 
 msgctxt "x86-flag"
 msgid "instructions retired performance counter"
@@ -4198,51 +4258,51 @@ msgstr "Laging i-save/i-restore ang mga FP error pointer"
 
 msgctxt "x86-flag"
 msgid "WBNOINVD instruction"
-msgstr ""
+msgstr "instruksyong WBNOINVD"
 
 msgctxt "x86-flag"
 msgid "digital thermal sensor"
-msgstr ""
+msgstr "digital na thermal sensor"
 
 msgctxt "x86-flag"
 msgid "Intel Dynamic Acceleration"
-msgstr ""
+msgstr "Intel Dynamic Acceleration"
 
 msgctxt "x86-flag"
 msgid "Always Running APIC Timer"
-msgstr ""
+msgstr "Palaging Tumatakbo na APIC Timer"
 
 msgctxt "x86-flag"
 msgid "Intel Power Limit Notification"
-msgstr ""
+msgstr "Abiso sa Limitasyon ng Kapangyarihan ng Intel"
 
 msgctxt "x86-flag"
 msgid "Intel Package Thermal Status"
-msgstr ""
+msgstr "Katayuan sa Temperatura ng Pakete ng Intel"
 
 msgctxt "x86-flag"
 msgid "Intel Hardware P-states"
-msgstr ""
+msgstr "Mga P-state ng Hardware ng Intel"
 
 msgctxt "x86-flag"
 msgid "HWP notification"
-msgstr ""
+msgstr "Abiso ng HWP"
 
 msgctxt "x86-flag"
 msgid "HWP Activity Window"
-msgstr ""
+msgstr "Bintana ng Aktibidad ng HWP"
 
 msgctxt "x86-flag"
 msgid "HWP Energy Performance Preference"
-msgstr ""
+msgstr "Kagustuhan sa Pagganap ng Enerhiya ng HWP"
 
 msgctxt "x86-flag"
 msgid "HWP package-level request"
-msgstr ""
+msgstr "Kahilingan sa antas ng pakete ng HWP"
 
 msgctxt "x86-flag"
 msgid "AMD Nested Page Table support"
-msgstr ""
+msgstr "Suporta sa Nested Page Table ng AMD"
 
 msgctxt "x86-flag"
 msgid "AMD LBR Virtualization support"
@@ -4282,11 +4342,11 @@ msgstr "Threshold ng pause filter ng AMD"
 
 msgctxt "x86-flag"
 msgid "Virtual Interrupt Controller"
-msgstr ""
+msgstr "Virtual na Tagapagkontrol ng Pagputol"
 
 msgctxt "x86-flag"
 msgid "Virtual VMSAVE VMLOAD"
-msgstr ""
+msgstr "Virtual na VMSAVE VMLOAD"
 
 msgctxt "x86-flag"
 msgid "AVX512 Vector Bit Manipulation instructions"
@@ -4314,7 +4374,7 @@ msgstr "Mga Bagong Tagubilin sa Galois Field"
 
 msgctxt "x86-flag"
 msgid "Vector AES"
-msgstr ""
+msgstr "Vector AES"
 
 msgctxt "x86-flag"
 msgid "Carry-Less Multiplication Double QuadWord"
@@ -4350,11 +4410,11 @@ msgstr "Pagpigil at pagbawi mula sa hindi maayos na error"
 
 msgctxt "x86-flag"
 msgid "Scalable MCA"
-msgstr ""
+msgstr "Makakalawak na MCA"
 
 msgctxt "x86-flag"
 msgid "Fast Short Rep Mov"
-msgstr ""
+msgstr "Mabilis na Maikling Rep Mov"
 
 msgctxt "x86-flag"
 msgid "Intel F00F bug"
@@ -4370,11 +4430,11 @@ msgstr "Coma ng Cyrix 6x86"
 
 msgctxt "x86-flag"
 msgid "AMD Erratum 383"
-msgstr ""
+msgstr "AMD Erratum 383"
 
 msgctxt "x86-flag"
 msgid "AMD Erratum 400"
-msgstr ""
+msgstr "AMD Erratum 400"
 
 msgctxt "x86-flag"
 msgid "Bad local APIC aka 11AP"
@@ -4520,7 +4580,7 @@ msgstr "kontrol ng voltage ID"
 
 msgctxt "x86-flag"
 msgid "thermal trip"
-msgstr ""
+msgstr "thermal trip"
 
 msgctxt "x86-flag"
 msgid "hardware thermal control"
@@ -4544,7 +4604,7 @@ msgstr "pagpapataas ng performance ng core"
 
 msgctxt "x86-flag"
 msgid "Readonly aperf/mperf"
-msgstr ""
+msgstr "Read-only na aperf/mperf"
 
 msgctxt "x86-flag"
 msgid "processor feedback interface"
@@ -4631,7 +4691,7 @@ msgstr "Awtomatiko"
 
 msgctxt "wi-op-mode"
 msgid "Ad-Hoc"
-msgstr ""
+msgstr "Ad-Hoc"
 
 msgctxt "wi-op-mode"
 msgid "Managed"
@@ -4639,15 +4699,15 @@ msgstr "Pinamamahalaan"
 
 msgctxt "wi-op-mode"
 msgid "Master"
-msgstr ""
+msgstr "Guro"
 
 msgctxt "wi-op-mode"
 msgid "Repeater"
-msgstr ""
+msgstr "Tagapaulit"
 
 msgctxt "wi-op-mode"
 msgid "Secondary"
-msgstr ""
+msgstr "Sekondarya"
 
 msgctxt "wi-op-mode"
 msgid "(Unknown)"
@@ -4655,59 +4715,59 @@ msgstr "(Hindi kilala)"
 
 msgctxt "net-if-type"
 msgid "Ethernet"
-msgstr ""
+msgstr "Ethernet"
 
 msgctxt "net-if-type"
 msgid "Loopback"
-msgstr ""
+msgstr "Loopback"
 
 msgctxt "net-if-type"
 msgid "Point-to-Point"
-msgstr ""
+msgstr "Punto-sa-Punto"
 
 msgctxt "net-if-type"
 msgid "Wireless"
-msgstr ""
+msgstr "Walang Kable"
 
 msgctxt "net-if-type"
 msgid "Virtual Point-to-Point (TUN)"
-msgstr ""
+msgstr "Virtual na Point-to-Point (TUN)"
 
 msgctxt "net-if-type"
 msgid "Ethernet (TAP)"
-msgstr ""
+msgstr "Ethernet (TAP)"
 
 msgctxt "net-if-type"
 msgid "Parallel Line Internet Protocol"
-msgstr ""
+msgstr "Internet Protocol ng Magkakatulad na Linya"
 
 msgctxt "net-if-type"
 msgid "Infrared"
-msgstr ""
+msgstr "Infrared"
 
 msgctxt "net-if-type"
 msgid "Serial Line Internet Protocol"
-msgstr ""
+msgstr "Protokol ng Internet sa Serial na Linya"
 
 msgctxt "net-if-type"
 msgid "Integrated Services Digital Network"
-msgstr ""
+msgstr "Integrated na Serbisyo ng Digital na Network"
 
 msgctxt "net-if-type"
 msgid "IPv6-over-IPv4 Tunnel"
-msgstr ""
+msgstr "Tunnel ng IPv6-over-IPv4"
 
 msgctxt "net-if-type"
 msgid "VMWare Virtual Network Interface (NAT)"
-msgstr ""
+msgstr "Interface ng virtual na network ng VMWare (NAT)"
 
 msgctxt "net-if-type"
 msgid "VMWare Virtual Network Interface"
-msgstr ""
+msgstr "Interface ng virtual na network ng VMWare"
 
 msgctxt "net-if-type"
 msgid "Personal Area Network (PAN)"
-msgstr ""
+msgstr "Personal na Network ng Lugar (PAN)"
 
 msgctxt "net-if-type"
 msgid "Bluetooth"
@@ -4715,31 +4775,31 @@ msgstr "Bluetooth"
 
 msgctxt "net-if-type"
 msgid "Bridge Interface"
-msgstr ""
+msgstr "Interface ng Tulay"
 
 msgctxt "net-if-type"
 msgid "Hamachi Virtual Personal Network"
-msgstr ""
+msgstr "Hamachi Virtual na Personal na Network"
 
 msgctxt "net-if-type"
 msgid "Intermediate Functional Block"
-msgstr ""
+msgstr "Gitnang Bloke ng Pag-andar"
 
 msgctxt "net-if-type"
 msgid "GRE Network Tunnel"
-msgstr ""
+msgstr "Tunnel ng Network ng GRE"
 
 msgctxt "net-if-type"
 msgid "Mesh Network"
-msgstr ""
+msgstr "Network na Mesh"
 
 msgctxt "net-if-type"
 msgid "Wireless Master Interface"
-msgstr ""
+msgstr "Wireless Master Interface"
 
 msgctxt "net-if-type"
 msgid "VirtualBox Virtual Network Interface"
-msgstr ""
+msgstr "VirtualBox Virtual na Interface ng Network"
 
 msgctxt "net-if-type"
 msgid "Wireless (WAN)"
@@ -4762,7 +4822,7 @@ msgid "Interface Type"
 msgstr "Uri ng Interface"
 
 msgid "Hardware Address (MAC)"
-msgstr ""
+msgstr "Tirahan ng Hardware (MAC)"
 
 msgid "MTU"
 msgstr "MTU"
@@ -4789,7 +4849,7 @@ msgid "Network Name (SSID)"
 msgstr "Pangalan ng Network (SSID)"
 
 msgid "Bit Rate"
-msgstr ""
+msgstr "Rate ng Bit"
 
 msgid "Transmission Power"
 msgstr "Kapangyarihan ng Transmisyon"
@@ -4801,7 +4861,7 @@ msgid "Signal / Noise"
 msgstr "Signal / Ingay"
 
 msgid "Internet Protocol (IPv4)"
-msgstr ""
+msgstr "Protokol sa Internet (IPv4)"
 
 msgid "(Not set)"
 msgstr "(Hindi naitakda)"
@@ -4924,7 +4984,7 @@ msgid "Shell Dump"
 msgstr "Dump ng Shell"
 
 msgid "Format"
-msgstr ""
+msgstr "Formato"
 
 msgid "Sections"
 msgstr "Mga Seksyon"
@@ -4968,10 +5028,10 @@ msgid "Progress"
 msgstr "Pag-unlad"
 
 msgid "Extra1"
-msgstr ""
+msgstr "Extra1"
 
 msgid "Extra2"
-msgstr ""
+msgstr "Extra2"
 
 msgid "Unavailable"
 msgstr "Hindi available"

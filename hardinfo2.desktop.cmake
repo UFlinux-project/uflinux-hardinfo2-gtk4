@@ -1,6 +1,6 @@
 [Desktop Entry]
 Name=UFlinux System Information
-Name[cs]=UFlinux Informace o systému
+Name[cs]=Informace o systému
 Name[zh_CN]=UFlinux 系统信息
 Comment=System Information and Benchmark
 Comment[cs]=Informace o systému a testy výkonu

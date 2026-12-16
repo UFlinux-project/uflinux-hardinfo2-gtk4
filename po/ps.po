@@ -12,260 +12,260 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 msgid "Little Endian"
-msgstr ""
+msgstr "لټل اینډیان"
 
 msgid "Big Endian"
-msgstr ""
+msgstr "بګ اینډیان"
 
 msgid "Frequency Scaling"
-msgstr ""
+msgstr "د فریکونسۍ سکیلینګ"
 
 msgid "Minimum"
-msgstr ""
+msgstr "لږترلږه"
 
 msgid "kHz"
 msgstr "kHz"
 
 msgid "Maximum"
-msgstr ""
+msgstr "اعظمي"
 
 msgid "Current"
-msgstr ""
+msgstr "اوسنی"
 
 msgid "Transition Latency"
-msgstr ""
+msgstr "د بدلون ځنډ"
 
 msgid "ns"
 msgstr "ns"
 
 msgid "Governor"
-msgstr ""
+msgstr "ګورنر"
 
 msgid "Driver"
-msgstr ""
+msgstr "ډرایور"
 
 msgid "(Not Available)"
-msgstr ""
+msgstr "(نه شته)"
 
 msgid "Socket"
-msgstr ""
+msgstr "ساکټ"
 
 msgid "Core"
-msgstr ""
+msgstr "کور"
 
 msgid "Book"
-msgstr ""
+msgstr "کتاب"
 
 msgid "Drawer"
-msgstr ""
+msgstr "دراور"
 
 msgid "Topology"
-msgstr ""
+msgstr "ټوپولوژي"
 
 msgid "ID"
 msgstr "ID"
 
 msgid "BIOS Information"
-msgstr ""
+msgstr "BIOS معلومات"
 
 msgid "System"
-msgstr ""
+msgstr "سیستم"
 
 msgid "Base Board"
-msgstr ""
+msgstr "بیس بورډ"
 
 msgid "Chassis"
-msgstr ""
+msgstr "شاسي"
 
 msgid "Processor"
-msgstr ""
+msgstr "پروسیسر"
 
 msgid "Memory Controller"
-msgstr ""
+msgstr "د حافظې کنټرولر"
 
 msgid "Memory Module"
-msgstr ""
+msgstr "د حافظې ماډل"
 
 msgid "Cache"
-msgstr ""
+msgstr "کیش"
 
 msgid "Port Connector"
-msgstr ""
+msgstr "د پورټ نښلونکی"
 
 msgid "System Slots"
-msgstr ""
+msgstr "د سیستم سلاټونه"
 
 msgid "On Board Devices"
-msgstr ""
+msgstr "په بورډ کې وسایل"
 
 msgid "OEM Strings"
-msgstr ""
+msgstr "د OEM تارونه"
 
 msgid "System Configuration Options"
-msgstr ""
+msgstr "د سیستم د ترتیباتو اختیارونه"
 
 msgid "BIOS Language"
-msgstr ""
+msgstr "BIOS ژبه"
 
 msgid "Group Associations"
-msgstr ""
+msgstr "د ګروپونو اړیکې"
 
 msgid "System Event Log"
-msgstr ""
+msgstr "د سیستم د پېښو لاګ"
 
 msgid "Physical Memory Array"
-msgstr ""
+msgstr "فزیکي حافظې آرې"
 
 msgid "Memory Device"
-msgstr ""
+msgstr "د حافظې وسیله"
 
 msgid "32-bit Memory Error"
-msgstr ""
+msgstr "د 32-بټ حافظې تېروتنه"
 
 msgid "Memory Array Mapped Address"
-msgstr ""
+msgstr "د حافظې آرې نقشه شوی پته"
 
 msgid "Memory Device Mapped Address"
-msgstr ""
+msgstr "د حافظې وسیلې نقشه شوی پته"
 
 msgid "Built-in Pointing Device"
-msgstr ""
+msgstr "جوړ شوې اشاره کوونکې وسیله"
 
 msgid "Portable Battery"
-msgstr ""
+msgstr "د لېږد وړ بیټرۍ"
 
 msgid "System Reset"
-msgstr ""
+msgstr "د سیستم ریسیټ"
 
 msgid "Hardware Security"
-msgstr ""
+msgstr "د هارډویر امنیت"
 
 msgid "System Power Controls"
-msgstr ""
+msgstr "د سیستم د بریښنا کنټرولونه"
 
 msgid "Voltage Probe"
-msgstr ""
+msgstr "د ولټاژ پروب"
 
 msgid "Cooling Device"
-msgstr ""
+msgstr "د سړولو وسیله"
 
 msgid "Temperature Probe"
-msgstr ""
+msgstr "د تودوخې پروب"
 
 msgid "Electrical Current Probe"
-msgstr ""
+msgstr "د بریښنایي جریان پروب"
 
 msgid "Out-of-band Remote Access"
-msgstr ""
+msgstr "له بینډ څخه بهر لیرې لاسرسی"
 
 msgid "Boot Integrity Services"
-msgstr ""
+msgstr "د بوټ بشپړتیا خدمات"
 
 msgid "System Boot"
-msgstr ""
+msgstr "د سیستم بوټ"
 
 msgid "64-bit Memory Error"
-msgstr ""
+msgstr "د 64-بټ حافظې تېروتنه"
 
 msgid "Management Device"
-msgstr ""
+msgstr "د مدیریت وسیله"
 
 msgid "Management Device Component"
-msgstr ""
+msgstr "د مدیریت وسیلې برخه"
 
 msgid "Management Device Threshold Data"
-msgstr ""
+msgstr "د مدیریت وسیلې د حد معلومات"
 
 msgid "Memory Channel"
-msgstr ""
+msgstr "د حافظې چینل"
 
 msgid "IPMI Device"
-msgstr ""
+msgstr "IPMI وسیله"
 
 msgid "Power Supply"
-msgstr ""
+msgstr "د بریښنا رسولو سرچینه"
 
 msgid "Additional Information"
-msgstr ""
+msgstr "اضافي معلومات"
 
 msgid "Onboard Device"
-msgstr ""
+msgstr "د بورډ پر سر وسیله"
 
 msgid "Invalid chassis type (0)"
-msgstr ""
+msgstr "نامعتبر د شاسي ډول (0)"
 
 msgid "Unknown chassis type"
-msgstr ""
+msgstr "نامعلوم د شاسي ډول"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Desktop"
 msgstr "سرپاڼه"
 
 msgid "Low-profile Desktop"
-msgstr ""
+msgstr "ټیټ-پروفایل ډیسکټاپ"
 
 msgid "Pizza Box"
-msgstr ""
+msgstr "پیزا بکس"
 
 msgid "Mini Tower"
-msgstr ""
+msgstr "مني برج"
 
 msgid "Tower"
-msgstr ""
+msgstr "برج"
 
 msgid "Portable"
-msgstr ""
+msgstr "موبایل"
 
 msgid "Laptop"
-msgstr ""
+msgstr "لپ ټاپ"
 
 msgid "Notebook"
-msgstr ""
+msgstr "نوټ بک"
 
 msgid "Handheld"
-msgstr ""
+msgstr "د لاس په واسطه کارېدونکی"
 
 msgid "Docking Station"
-msgstr ""
+msgstr "ډاکینګ سټیشن"
 
 msgid "All-in-one"
-msgstr ""
+msgstr "هر څه په یوه کې"
 
 msgid "Subnotebook"
-msgstr ""
+msgstr "سب نوټ بک"
 
 msgid "Space-saving"
-msgstr ""
+msgstr "د ځای خوندي کوونکی"
 
 msgid "Lunch Box"
-msgstr ""
+msgstr "د غرمې صندوق"
 
 msgid "Main Server Chassis"
-msgstr ""
+msgstr "د اصلي سرور شاسي"
 
 msgid "Expansion Chassis"
-msgstr ""
+msgstr "د پراختیا شاسي"
 
 msgid "Sub Chassis"
-msgstr ""
+msgstr "فرعي شاسي"
 
 msgid "Bus Expansion Chassis"
-msgstr ""
+msgstr "د بس د پراختیا شاسي"
 
 msgid "Peripheral Chassis"
-msgstr ""
+msgstr "د پیریفیرل شاسي"
 
 msgid "RAID Chassis"
-msgstr ""
+msgstr "د RAID شاسي"
 
 msgid "Rack Mount Chassis"
-msgstr ""
+msgstr "د رک نصب شوی شاسي"
 
 msgid "Sealed-case PC"
-msgstr ""
+msgstr "د مهر شوي قاب PC"
 
 msgid "Multi-system"
-msgstr ""
+msgstr "څو سیستم"
 
 msgid "CompactPCI"
 msgstr "CompactPCI"
@@ -274,37 +274,39 @@ msgid "AdvancedTCA"
 msgstr "AdvancedTCA"
 
 msgid "Blade"
-msgstr ""
+msgstr "بلیډ"
 
 msgid "Blade Enclosing"
-msgstr ""
+msgstr "د بلیډ احاطه"
 
 msgid "Tablet"
-msgstr ""
+msgstr "ټابلیټ"
 
 msgid "Convertible"
-msgstr ""
+msgstr "د بدلېدونکي"
 
 msgid "Detachable"
-msgstr ""
+msgstr "جلا کېدونکی"
 
 msgid "IoT Gateway"
-msgstr ""
+msgstr "د IoT ګېټوې"
 
 msgid "Embedded PC"
-msgstr ""
+msgstr "مدغم PC"
 
 msgid "Mini PC"
-msgstr ""
+msgstr "مني PC"
 
 msgid "Stick PC"
-msgstr ""
+msgstr "سټیک PC"
 
 #, c-format
 msgid ""
 "Copyright (C) 2003-2023 L. A. F. Pereira. 2024-%d Hardinfo2 Project.\n"
 "\n"
 msgstr ""
+"کاپي حق (C) ۲۰۰۳-۲۰۲۳ اېل. اې. اېف. پریرا. ۲۰۲۴-%d د هارډینفو۲ پروژه.\n"
+"\n"
 
 #, c-format
 msgid ""
@@ -319,13 +321,23 @@ msgid ""
 "  Locale         :  %s\n"
 "  Compiled for   :  %s\n"
 msgstr ""
+"د کمپایل وخت انتخابونه:\n"
+" د خپرېدو نسخه:  %s (%s)\n"
+" د LibSoup نسخه:  %s\n"
+" د OpenGL نسخه :  %s\n"
+" د Vulkan نسخه :  %s\n"
+" د GTK نسخه    :  %s\n"
+" معلومات           :  %s\n"
+" کتابتون        :  %s\n"
+" سیمه         :  %s\n"
+" د دې لپاره کمپایل شوی:  %s\n"
 
 #, c-format
 msgid "Unknown benchmark ``%s''\n"
-msgstr ""
+msgstr "نامعلوم بنچمارک ``%s''\n"
 
 msgid "Don't know what to do. Exiting."
-msgstr ""
+msgstr "نه پوهېږم څه وکړم. وتل."
 
 # Matched against installed GNOME translation catalogs.
 msgid "(None)"
@@ -334,26 +346,26 @@ msgstr "(هېڅ)"
 #, c-format
 msgid "%d day"
 msgid_plural "%d days"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d ورځ"
+msgstr[1] "%d ورځې"
 
 #, c-format
 msgid "%d hour"
 msgid_plural "%d hours"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d ساعت"
+msgstr[1] "%d ساعتونه"
 
 #, c-format
 msgid "%d minute"
 msgid_plural "%d minutes"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d دقیقه"
+msgstr[1] "%d دقیقې"
 
 #, c-format
 msgid "%d second"
 msgid_plural "%d seconds"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d ثانیه"
+msgstr[1] "%d ثانیې"
 
 #, c-format
 msgid "%.1f B"
@@ -380,104 +392,111 @@ msgid "%.1f PiB"
 msgstr "%.1f PiB"
 
 msgid "do not print status messages to standard output"
-msgstr ""
+msgstr "د حالت پیغامونه معیاري آوټپوټ ته مه چاپوه"
 
 msgid "creates a report and prints to standard output"
-msgstr ""
+msgstr "راپور جوړوي او معیاري آوټپوټ ته چاپوي"
 
 msgid "chooses a report format ([text], html)"
-msgstr ""
+msgstr "د راپور بڼه غوره کوي ([text], html)"
 
 msgid "search for a topic in CLI report (-t getlist shows available)"
-msgstr ""
+msgstr "په CLI راپور کې د یوې موضوع لټون (-t getlist شته موضوعات ښیي)"
 
 msgid "search for a topic in Cached CLI report (-t getlist shows available)"
-msgstr ""
+msgstr "په Cached CLI راپور کې د یوې موضوع لټون (-t getlist شته موضوعات ښیي)"
 
 msgid "run single benchmark eg. -b 'FPU FFT' (Default all Benchmarks runs)"
 msgstr ""
+"یو واحد بینچمارک چلوه، د بېلګې په توګه -b 'FPU FFT' (په ډیفالټ ډول ټول "
+"بینچمارکونه چلېږي)"
 
 msgid "Deprecated. Benchmark uploads have been removed."
-msgstr ""
+msgstr "زاړه شوی. د بینچمارک اپلوډونه لرې شوي دي."
 
 msgid "benchmark result format ([short], conf, shell)"
-msgstr ""
+msgstr "د بینچمارک د پایلې بڼه ([short], conf, shell)"
 
 msgid ""
 "maximum number of benchmark results to include (-1 for no limit, default is "
 "250)"
 msgstr ""
+"د شاملولو لپاره د بینچمارک د پایلو اعظمي شمېر (-1 د هیڅ محدودیت لپاره، "
+"ډیفالټ 250 دی)"
 
 msgid "shows program version and quit"
-msgstr ""
+msgstr "د پروګرام نسخه ښیي او وتل"
 
 msgid "do not run benchmarks"
-msgstr ""
+msgstr "بینچمارکونه مه چلوه"
 
 msgid "show all details"
-msgstr ""
+msgstr "ټول تفصیلات وښایه"
 
 msgid "- System Information and Benchmark"
-msgstr ""
+msgstr "- د سیستم معلومات او بنچمارک"
 
 #, c-format
 msgid ""
 "Unrecognized arguments.\n"
 "Try ``%s --help'' for more information.\n"
 msgstr ""
+"ناپېژندل شوي ارګومانونه.\n"
+" د نورو معلوماتو لپاره «%s --help» وآزموئ.\n"
 
 msgid "The --user-note option is ignored. Benchmark uploads have been removed."
 msgstr ""
+"د --user-note انتخاب له پامه غورځول کیږي. د بینچمارک اپلوډونه لرې شوي دي."
 
 #, c-format
 msgid "Scanning: %s..."
-msgstr ""
+msgstr "سکن کول: %s..."
 
 msgid "Done."
-msgstr ""
+msgstr "بشپړ شو."
 
 msgid "Update vendor list"
-msgstr ""
+msgstr "د وینډور لیست تازه کړئ"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Unknown"
 msgstr "ناپېژندلی"
 
 msgid "(Unknown)"
-msgstr ""
+msgstr "(نامعلوم)"
 
 msgid "UFlinux System Information"
-msgstr ""
+msgstr "UFlinux د سیستم معلومات"
 
 msgid "RAM"
 msgstr "RAM"
 
 msgid "This Machine"
-msgstr ""
+msgstr "دا ماشین"
 
 msgid "Results"
-msgstr ""
+msgstr "پایلې"
 
 msgid "GPU"
 msgstr "GPU"
 
 msgid "Storage"
-msgstr ""
+msgstr "ذخیره"
 
 msgid "CPU Config"
-msgstr ""
+msgstr "د CPU ترتیبات"
 
 msgid "CPU"
 msgstr "CPU"
 
 msgid "Benchmarks"
-msgstr ""
+msgstr "بینچمارکونه"
 
 msgid "Perform tasks and compare with other systems"
-msgstr ""
+msgstr "دندې ترسره کړئ او له نورو سیستمونو سره پرتله کړئ"
 
 msgid "Benchmark comparisons"
-msgstr ""
+msgstr "د بینچمارک پرتلې"
 
 msgid "MHz"
 msgstr "MHz"
@@ -485,30 +504,30 @@ msgstr "MHz"
 #, c-format
 msgid "%d physical processor"
 msgid_plural "%d physical processors"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d فزیکي پروسیسر"
+msgstr[1] "%d فزیکي پروسیسرونه"
 
 #, c-format
 msgid "%d core"
 msgid_plural "%d cores"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d هسته"
+msgstr[1] "%d هستې"
 
 #, c-format
 msgid "%d thread"
 msgid_plural "%d threads"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d تړلی"
+msgstr[1] "%d تړلي"
 
 #, c-format
 msgid "%d NUMA node"
 msgid_plural "%d NUMA nodes"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d NUMA نوډ"
+msgstr[1] "%d NUMA نوډونه"
 
 #, c-format
 msgid "%s; %s across %s; %s"
-msgstr ""
+msgstr "%s; %s په اوږدو کې %s; %s"
 
 #, c-format
 msgid "%s; %s; %s"
@@ -522,245 +541,249 @@ msgstr "kiB"
 
 #, c-format
 msgid "%d-bit"
-msgstr ""
+msgstr "%d-بټ"
 
 msgid "Benchmark Result"
-msgstr ""
+msgstr "د بنچمارک پایله"
 
 msgid "Threads"
-msgstr ""
+msgstr "تارونه"
 
 msgid "Elapsed Time"
-msgstr ""
+msgstr "تېر شوی وخت"
 
 msgid "seconds"
-msgstr ""
+msgstr "ثانیې"
 
 msgid "Revision"
-msgstr ""
+msgstr "بیاکتنه"
 
 msgid "Extra Information"
-msgstr ""
+msgstr "اضافي معلومات"
 
 msgid "Note"
-msgstr ""
+msgstr "یادښت"
 
 msgid ""
 "This result is from an old version of HardInfo. Results might not be "
 "comparable to current version. Some details are missing."
 msgstr ""
+"دا پایله د HardInfo له زوړ نسخې څخه ده. پایلې ممکن د اوسني نسخې سره پرتله "
+"ونه شي. ځینې تفصیلات نشته."
 
 msgid "Machine"
-msgstr ""
+msgstr "ماشین"
 
 msgid "Board"
-msgstr ""
+msgstr "تخته"
 
 msgid "Machine Type"
-msgstr ""
+msgstr "د ماشین ډول"
 
 msgid "CPU Name"
-msgstr ""
+msgstr "د CPU نوم"
 
 msgid "CPU Description"
-msgstr ""
+msgstr "د CPU تشریح"
 
 msgid "Threads Available"
-msgstr ""
+msgstr "شته تارونه"
 
 msgid "OpenGL Renderer"
-msgstr ""
+msgstr "د OpenGL رینډرر"
 
 msgid "Memory"
-msgstr ""
+msgstr "حافظه"
 
 msgid "Pointer Size"
-msgstr ""
+msgstr "د پوینټر اندازه"
 
 msgid "Benchmark"
-msgstr ""
+msgstr "بنچمارک"
 
 msgid "Result"
-msgstr ""
+msgstr "پایله"
 
 msgid "Linux Kernel"
-msgstr ""
+msgstr "د لینکس کرنل"
 
 msgid "Linux OS"
-msgstr ""
+msgstr "د لینکس عملیاتي سیستم"
 
 msgid "Physical Memory"
-msgstr ""
+msgstr "فزیکي حافظه"
 
 msgid "Handles"
-msgstr ""
+msgstr "هینډلونه"
 
 msgid "mid"
-msgstr ""
+msgstr "منځنی"
 
 msgid "cfg_val"
 msgstr "cfg_val"
 
 msgid "CPU Blowfish (Single-thread)"
-msgstr ""
+msgstr "د CPU Blowfish (یوه تار)"
 
 msgid "CPU Blowfish (Multi-thread)"
-msgstr ""
+msgstr "د CPU Blowfish (څو تارونه)"
 
 msgid "CPU Blowfish (Multi-core)"
-msgstr ""
+msgstr "د CPU Blowfish (څو هستې)"
 
 msgid "CPU Zlib"
-msgstr ""
+msgstr "د CPU Zlib"
 
 msgid "CPU CryptoHash"
-msgstr ""
+msgstr "د CPU CryptoHash"
 
 msgid "CPU Fibonacci"
-msgstr ""
+msgstr "د CPU Fibonacci"
 
 msgid "CPU N-Queens"
-msgstr ""
+msgstr "د CPU N-Queens"
 
 msgid "FPU FFT"
 msgstr "FPU FFT"
 
 msgid "FPU Raytracing (Single-thread)"
-msgstr ""
+msgstr "FPU Raytracing (یوه تار)"
 
 msgid "Internal Network Speed"
-msgstr ""
+msgstr "د داخلي شبکې سرعت"
 
 msgid "SysBench CPU (Single-thread)"
-msgstr ""
+msgstr "SysBench CPU (یوه تار)"
 
 msgid "SysBench CPU (Multi-thread)"
-msgstr ""
+msgstr "SysBench CPU (څو تارونه)"
 
 msgid "SysBench CPU (Four threads)"
-msgstr ""
+msgstr "SysBench CPU (څلور تارونه)"
 
 msgid "SysBench Memory (Single-thread)"
-msgstr ""
+msgstr "SysBench Memory (یو تار)"
 
 msgid "SysBench Memory (Two threads)"
-msgstr ""
+msgstr "SysBench Memory (دوه تارونه)"
 
 msgid "SysBench Memory (Quad threads)"
-msgstr ""
+msgstr "SysBench Memory (څلور تارونه)"
 
 msgid "SysBench Memory (Multi-thread)"
-msgstr ""
+msgstr "SysBench Memory (څوتاره)"
 
 msgid "GPU Drawing"
-msgstr ""
+msgstr "GPU رسم"
 
 msgid "GPU OpenGL Drawing"
-msgstr ""
+msgstr "GPU OpenGL رسم"
 
 msgid "GPU OpenGL Drawing2"
-msgstr ""
+msgstr "GPU OpenGL رسم2"
 
 msgid "GPU Vulkan Drawing"
-msgstr ""
+msgstr "GPU Vulkan رسم"
 
 msgid "Storage R/W Speed"
-msgstr ""
+msgstr "د ذخیرې لوستل/لیکل سرعت"
 
 msgid "Cache/Memory"
-msgstr ""
+msgstr "کیش/حافظه"
 
 msgid "Results in events/second. Higher is better."
-msgstr ""
+msgstr "په ثانیه کې په پېښو کې پایلې. څومره لوړ وي، هومره ښه دی."
 
 msgid "Results in MiB/second. Higher is better."
-msgstr ""
+msgstr "پایله په MiB/ثانیه کې ده. څومره لوړه وي، هومره ښه ده."
 
 msgid "Results in Gbits/s. Higher is better."
-msgstr ""
+msgstr "پایله په Gbits/s کې ده. څومره لوړه وي، هومره ښه ده."
 
 msgid "Results in HIMarks. Higher is better."
-msgstr ""
+msgstr "پایله په HIMarks کې ده. څومره لوړه وي، هومره ښه ده."
 
 msgid ""
 "Results in HIMarks. Higher is better.\n"
 "Many Desktop Environments only uses software."
 msgstr ""
+"په HIMarks کې پایلې. څومره لوړ وي، هومره ښه.\n"
+"ډېری ډیسکټاپ چاپېریالونه یوازې سافټ"
 
 msgid "Results in MB/s. Higher is better."
-msgstr ""
+msgstr "پایلې په MB/s کې دي. څومره لوړه وي، هومره ښه ده."
 
 msgid "Results in FPS. Higher is better."
-msgstr ""
+msgstr "پایلې په FPS کې دي. څومره لوړه وي، هومره ښه ده."
 
 msgid "GPU Benchmarking..."
-msgstr ""
+msgstr "د GPU بنچمارکینګ..."
 
 msgid "Summary"
-msgstr ""
+msgstr "لنډیز"
 
 msgid "Operating System"
-msgstr ""
+msgstr "عملیاتي سیستم"
 
 msgid "Security"
-msgstr ""
+msgstr "امنیت"
 
 msgid "Kernel Modules"
-msgstr ""
+msgstr "د کرنل ماډولونه"
 
 msgid "Boots"
-msgstr ""
+msgstr "بوټونه"
 
 msgid "Languages"
-msgstr ""
+msgstr "ژبې"
 
 msgid "Memory Usage"
-msgstr ""
+msgstr "د حافظې کارونه"
 
 msgid "Filesystems"
-msgstr ""
+msgstr "فایل سیستمونه"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Display"
 msgstr "ښوون"
 
 msgid "Environment Variables"
-msgstr ""
+msgstr "د چاپیریال متغیرونه"
 
 msgid "Development"
-msgstr ""
+msgstr "پراختیا"
 
 msgid "Users"
-msgstr ""
+msgstr "کاروونکي"
 
 msgid "Groups"
-msgstr ""
+msgstr "ګروپونه"
 
 #, c-format
 msgid "%dMB (%dMB used, %dMB compressed)"
-msgstr ""
+msgstr "%dMB (%dMB کارول شوي، %dMB فشرده شوي)"
 
 #, c-format
 msgid "%dMB (%dMB used)"
-msgstr ""
+msgstr "%dMB (%dMB کارول شوي)"
 
 msgid "Uptime"
-msgstr ""
+msgstr "د فعالیت وخت"
 
 msgid "Date/Time"
-msgstr ""
+msgstr "نېټه/وخت"
 
 msgid "Load Average"
-msgstr ""
+msgstr "د بار منځنی ارزښت"
 
 msgid "Scripting Languages"
-msgstr ""
+msgstr "د سکریپټینګ ژبې"
 
 msgid "Gambas3 (gbr3)"
 msgstr "Gambas3 (gbr3)"
 
 msgid "Python (default)"
-msgstr ""
+msgstr "پایتون (ډیفالټ)"
 
 msgid "Python2"
 msgstr "Python2"
@@ -790,7 +813,7 @@ msgid "awk"
 msgstr "awk"
 
 msgid "Compilers"
-msgstr ""
+msgstr "کمپایلرونه"
 
 msgid "C (GCC)"
 msgstr "C (GCC)"
@@ -827,7 +850,7 @@ msgid "Rust"
 msgstr "Rust"
 
 msgid "Tools"
-msgstr ""
+msgstr "وسایل"
 
 msgid "make"
 msgstr "make"
@@ -863,54 +886,54 @@ msgid "ltrace"
 msgstr "ltrace"
 
 msgid "Powershell"
-msgstr ""
+msgstr "پاورشیل"
 
 msgid "Not found"
-msgstr ""
+msgstr "نه موندل شو"
 
 msgid "Program"
-msgstr ""
+msgstr "پروګرام"
 
 msgid "Version"
-msgstr ""
+msgstr "نسخه"
 
 msgid "Field"
-msgstr ""
+msgstr "ساحه"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Description"
 msgstr "سپړاوی"
 
 msgid "Value"
-msgstr ""
+msgstr "ارزښت"
 
 msgid "Virtual (Xen)"
-msgstr ""
+msgstr "مجازي (Xen)"
 
 msgid "Virtual (VirtualBox)"
-msgstr ""
+msgstr "مجازي (VirtualBox)"
 
 msgid "Virtual (VMware)"
-msgstr ""
+msgstr "مجازي (VMware)"
 
 msgid "Virtual (QEMU)"
-msgstr ""
+msgstr "مجازي (QEMU)"
 
 msgid "Virtual (WSL2)"
-msgstr ""
+msgstr "مجازي (WSL2)"
 
 msgid "Single-board computer"
-msgstr ""
+msgstr "یو-بورډ کمپیوټر"
 
 msgid "Unknown physical machine type"
-msgstr ""
+msgstr "نامعلوم فزیکي ماشین ډول"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Computer"
 msgstr "سولګر"
 
 msgid "User Name"
-msgstr ""
+msgstr "د کاروونکي نوم"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Resolution"
@@ -918,149 +941,149 @@ msgstr "ژورکوت"
 
 #, c-format
 msgid "%dx%d pixels"
-msgstr ""
+msgstr "%dx%d پکسلونه"
 
 msgid "Display Adapter"
-msgstr ""
+msgstr "د ښودنې اډاپټر"
 
 msgid "Session Display Server"
-msgstr ""
+msgstr "د سیشن د ښودنې سرور"
 
 msgid "Audio Devices"
-msgstr ""
+msgstr "د غږ وسایل"
 
 msgid "Input Devices"
-msgstr ""
+msgstr "د ننوتلو وسایل"
 
 msgid "Kernel"
-msgstr ""
+msgstr "کرنل"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Command Line"
 msgstr "بولۍ ليکه"
 
 msgid "C Library"
-msgstr ""
+msgstr "د C کتابتون"
 
 msgid "Distribution"
-msgstr ""
+msgstr "توزیع"
 
 msgid "Current Session"
-msgstr ""
+msgstr "اوسنی سیشن"
 
 msgid "Computer Name"
-msgstr ""
+msgstr "د کمپیوټر نوم"
 
 msgid "Language"
-msgstr ""
+msgstr "ژبه"
 
 msgid "Home Directory"
-msgstr ""
+msgstr "کورنی ډایرکټوري"
 
 msgid "Desktop Environment"
-msgstr ""
+msgstr "د ډیسکټاپ چاپېریال"
 
 msgid "Misc"
-msgstr ""
+msgstr "متفرقه"
 
 msgid "Memory Compression (ZRam)"
-msgstr ""
+msgstr "د حافظې فشرول (ZRam)"
 
 msgid "Compression"
-msgstr ""
+msgstr "فشرول"
 
 msgid "N/A"
 msgstr "N/A"
 
 msgid "Compression Ratio"
-msgstr ""
+msgstr "د فشرولو نسبت"
 
 msgid "Disk Size"
-msgstr ""
+msgstr "د ډیسک اندازه"
 
 msgid "Data Size"
-msgstr ""
+msgstr "د معلوماتو اندازه"
 
 msgid "Compressed Size"
-msgstr ""
+msgstr "فشرده شوې اندازه"
 
 msgid "Total Size"
-msgstr ""
+msgstr "ټوله اندازه"
 
 msgid "Memory Compression (ZSwap)"
-msgstr ""
+msgstr "د حافظې فشرول (ZSwap)"
 
 msgid "Shrinker Enabled"
-msgstr ""
+msgstr "Shrinker فعال شوی"
 
 msgid "Yes"
-msgstr ""
+msgstr "هو"
 
 msgid "No"
-msgstr ""
+msgstr "نه"
 
 msgid "Maximum Pool Percent"
-msgstr ""
+msgstr "اعظمي د پول سلنه"
 
 msgid "Accept Threshold Percent"
-msgstr ""
+msgstr "د منلو حد سلنه"
 
 msgid "Memory Compression (ZSwap/ZRam)"
-msgstr ""
+msgstr "د حافظې فشرول (ZSwap/ZRam)"
 
 msgid "Disabled"
-msgstr ""
+msgstr "غیرفعال"
 
 msgid "Logo"
-msgstr ""
+msgstr "لوګو"
 
 msgid "belongs to distro and may be reg. trademark"
-msgstr ""
+msgstr "د ډیسټرو پورې اړه لري او کېدای شي ثبت شوی سوداګریز نښان وي"
 
 msgid "Root Only System"
-msgstr ""
+msgstr "یوازې روټ سیستم"
 
 msgid "Single User System"
-msgstr ""
+msgstr "د یو کاروونکي سیستم"
 
 msgid "Multi User System"
-msgstr ""
+msgstr "د څو کاروونکو سیستم"
 
 msgid "HardInfo2"
 msgstr "HardInfo2"
 
 msgid "HardInfo2 running as"
-msgstr ""
+msgstr "HardInfo2 د دې په توګه چلېږي"
 
 msgid "Superuser"
-msgstr ""
+msgstr "سوپرکاروونکی"
 
 msgid "User"
-msgstr ""
+msgstr "کاروونکی"
 
 msgid "User System Type"
-msgstr ""
+msgstr "د کاروونکي د سیستم ډول"
 
 msgid "Hardinfo2 Service not enabled/started"
-msgstr ""
+msgstr "د Hardinfo2 خدمت فعال/پیل شوی نه دی"
 
 msgid "Linux Boot"
-msgstr ""
+msgstr "د لینکس بوټ"
 
 msgid "Secure Boot State"
-msgstr ""
+msgstr "د سیکور بوټ حالت"
 
 msgid "Boot Certificates"
-msgstr ""
+msgstr "د بوټ سندونه"
 
 msgid "Health"
-msgstr ""
+msgstr "روغتیا"
 
 msgid "Available entropy in /dev/random"
-msgstr ""
+msgstr "په /dev/random کې شته انټروپي"
 
 msgid "Hardening Features"
-msgstr ""
+msgstr "د سختولو ځانګړنې"
 
 msgid "ASLR"
 msgstr "ASLR"
@@ -1069,53 +1092,53 @@ msgid "dmesg"
 msgstr "dmesg"
 
 msgid "Linux Security Modules"
-msgstr ""
+msgstr "د لینکس امنیتي ماډلونه"
 
 msgid "Modules available"
-msgstr ""
+msgstr "شته ماډلونه"
 
 msgid "SELinux status"
-msgstr ""
+msgstr "د SELinux حالت"
 
 msgid "Landlock ABI version"
-msgstr ""
+msgstr "د Landlock ABI نسخه"
 
 msgid "CPU Vulnerabilities"
-msgstr ""
+msgstr "د CPU زیانمنتیاوې"
 
 msgid "Loaded Modules"
-msgstr ""
+msgstr "بار شوي ماډلونه"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Name"
 msgstr "نوم"
 
 msgid "Date & Time"
-msgstr ""
+msgstr "نېټه او وخت"
 
 msgid "Kernel Version"
-msgstr ""
+msgstr "د کرنل نسخه"
 
 msgid "Available Languages"
-msgstr ""
+msgstr "شته ژبې"
 
 msgid "Language Code"
-msgstr ""
+msgstr "د ژبې کوډ"
 
 msgid "Mounted File Systems"
-msgstr ""
+msgstr "نصب شوي فایل سیستمونه"
 
 msgid "Mount Point"
-msgstr ""
+msgstr "د نصب نقطه"
 
 msgid "Usage"
-msgstr ""
+msgstr "کارونه"
 
 msgid "Device"
-msgstr ""
+msgstr "وسیله"
 
 msgid "Session"
-msgstr ""
+msgstr "سیشن"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Type"
@@ -1125,109 +1148,109 @@ msgid "Wayland"
 msgstr "Wayland"
 
 msgid "Current Display Name"
-msgstr ""
+msgstr "اوسنی د ښودنې نوم"
 
 msgid "X Server"
-msgstr ""
+msgstr "X سرور"
 
 msgid "Vendor"
-msgstr ""
+msgstr "عرضه کوونکی"
 
 msgid "Release Number"
-msgstr ""
+msgstr "د خپرېدو شمېره"
 
 msgid "Screens"
-msgstr ""
+msgstr "سکرینونه"
 
 msgid "Disconnected"
-msgstr ""
+msgstr "جلا شوی"
 
 msgid "Connected"
-msgstr ""
+msgstr "نښلول شوی"
 
 msgid "Unused"
-msgstr ""
+msgstr "نه کارول شوي"
 
 #, c-format
 msgid "%dx%d pixels, offset (%d, %d)"
-msgstr ""
+msgstr "%dx%d پکسلونه، آفسټ (%d, %d)"
 
 msgid "Outputs (XRandR)"
-msgstr ""
+msgstr "وتنې (XRandR)"
 
 msgid "OpenGL (GLX)"
 msgstr "OpenGL (GLX)"
 
 msgid "Renderer"
-msgstr ""
+msgstr "رینډرر"
 
 msgid "Direct Rendering"
-msgstr ""
+msgstr "مستقیم رینډر کول"
 
 msgid "Version (Compatibility)"
-msgstr ""
+msgstr "نسخه (مطابقت)"
 
 msgid "Shading Language Version (Compatibility)"
-msgstr ""
+msgstr "د شیډینګ ژبې نسخه (مطابقت)"
 
 msgid "Version (Core)"
-msgstr ""
+msgstr "نسخه (کور)"
 
 msgid "Shading Language Version (Core)"
-msgstr ""
+msgstr "د شیډینګ ژبې نسخه (کور)"
 
 msgid "Version (ES)"
-msgstr ""
+msgstr "نسخه (ES)"
 
 msgid "Shading Language Version (ES)"
-msgstr ""
+msgstr "د شیډینګ ژبې نسخه (ES)"
 
 msgid "GLX Version"
-msgstr ""
+msgstr "د GLX نسخه"
 
 msgid "Vulkan"
 msgstr "Vulkan"
 
 msgid "Instance Version"
-msgstr ""
+msgstr "د انسټانس نسخه"
 
 msgid "Api Version"
-msgstr ""
+msgstr "د API نسخه"
 
 msgid "Driver Version"
-msgstr ""
+msgstr "د ډرایور نسخه"
 
 msgid "Device Type"
-msgstr ""
+msgstr "د وسیلې ډول"
 
 msgid "Device Name"
-msgstr ""
+msgstr "د وسیلې نوم"
 
 msgid "Driver Name"
-msgstr ""
+msgstr "د ډرایور نوم"
 
 msgid "Driver Info"
-msgstr ""
+msgstr "د ډرایور معلومات"
 
 msgid "Conformance Version"
-msgstr ""
+msgstr "د مطابقت نسخه"
 
 msgid "Login"
-msgstr ""
+msgstr "ننوتل"
 
 msgid "User ID"
-msgstr ""
+msgstr "د کاروونکي ID"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Group"
 msgstr "ډله"
 
 msgid "Group ID"
-msgstr ""
+msgstr "د ګروپ ID"
 
 #, c-format
 msgid "%0.1f %s available to Linux"
-msgstr ""
+msgstr "%0.1f %s د لینکس لپاره شته"
 
 msgid "GiB"
 msgstr "GiB"
@@ -1236,567 +1259,591 @@ msgid "KiB"
 msgstr "KiB"
 
 msgid "Motherboard"
-msgstr ""
+msgstr "مدر بورډ"
 
 msgid "Graphics"
-msgstr ""
+msgstr "ګرافیک"
 
 msgid "Printers"
-msgstr ""
+msgstr "پرنټرونه"
 
 msgid "Audio"
-msgstr ""
+msgstr "غږ"
 
 msgid "Gathers high-level computer information"
-msgstr ""
+msgstr "د کمپیوټر لوړې کچې معلومات راټولوي"
 
 msgid "<i><b>lsmod</b></i> is required."
-msgstr ""
+msgstr "<i><b>lsmod</b></i> اړین دی."
 
 msgid ""
 "X.org's <i><b>xrandr</b></i> utility provides additional details when "
 "available."
 msgstr ""
+"د X.org <i><b>xrandr</b></i> وسیله کله چې شتون ولري اضافي معلومات برابروي."
 
 msgid ""
 "Mesa's <i><b>glxinfo</b></i> utility is required for OpenGL information."
-msgstr ""
+msgstr "د Mesa <i><b>glxinfo</b></i> وسیله د OpenGL لپاره اړینه ده."
 
 msgid ""
 "Vulkan's <i><b>vulkaninfo</b></i> utility is required for Vulkan information."
-msgstr ""
+msgstr "د Vulkan <i><b>vulkaninfo</b></i> وسیله د Vulkan لپاره اړینه ده."
 
 msgid "Audio Adapter"
-msgstr ""
+msgstr "د غږ اډاپټر"
 
 msgid "Variable"
-msgstr ""
+msgstr "بدلېدونکی"
 
 msgid "Filesystem"
-msgstr ""
+msgstr "فایل سیستم"
 
 msgid "Mounted As"
-msgstr ""
+msgstr "په دې توګه نصب شوی"
 
 msgid "Read-Write"
-msgstr ""
+msgstr "لوستل-لیکل"
 
 msgid "Read-Only"
-msgstr ""
+msgstr "یوازې لوستل"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Size"
 msgstr "کچ"
 
 msgid "Used"
-msgstr ""
+msgstr "کارول شوی"
 
 msgid "Available"
-msgstr ""
+msgstr "شته"
 
 # Matched against installed GNOME translation catalogs.
 msgid "None"
 msgstr "هېڅ"
 
 msgid "Group Information"
-msgstr ""
+msgstr "د ګروپ معلومات"
 
 msgid "Group Name"
-msgstr ""
+msgstr "د ګروپ نوم"
 
 msgid "Members"
-msgstr ""
+msgstr "غړي"
 
 msgid "Locale Information"
-msgstr ""
+msgstr "د سیمې معلومات"
 
 msgid "Source"
-msgstr ""
+msgstr "سرچینه"
 
 msgid "Address"
-msgstr ""
+msgstr "پته"
 
 msgid "E-mail"
-msgstr ""
+msgstr "برېښنالیک"
 
 msgid "Territory"
-msgstr ""
+msgstr "سیمه"
 
 msgid "Date"
-msgstr ""
+msgstr "نېټه"
 
 msgid "Codeset"
-msgstr ""
+msgstr "کوډسیټ"
 
 msgid "Couldn't obtain load average"
-msgstr ""
+msgstr "د بار منځنی ارزښت ترلاسه کول نشو ممکن"
 
 msgid "Total physical memory usable by the system"
-msgstr ""
+msgstr "ټول فزیکي حافظه چې سیستم یې کارولی شي"
 
 msgid "Free memory which is not used for anything"
-msgstr ""
+msgstr "آزاد حافظه چې د هیڅ شي لپاره نه کارول کیږي"
 
 msgid "Virtual memory, total swap space available"
-msgstr ""
+msgstr "مجازي حافظه، ټول شته سواپ فضا"
 
 msgid "Virtual memory, remaining swap space available"
-msgstr ""
+msgstr "مجازي حافظه، پاتې شته سواپ فضا"
 
 msgid "Memory present within main memory and in the swapfile"
-msgstr ""
+msgstr "حافظه چې د اصلي حافظې په دننه کې او په swapfile کې موجوده ده"
 
 msgid "HighTotal value can vary based on the type of kernel used"
-msgstr ""
+msgstr "د HighTotal ارزښت کولای شي د کارول شوي کرنل د ډول له مخې توپیر وکړي"
 
 msgid "Amount of memory that is not directly mapped into kernel space"
-msgstr ""
+msgstr "هغه اندازه حافظه چې مستقیم په کرنل فضا کې نقشه نه شوې ده"
 
 msgid "LowTotal value can vary based on the type of kernel used"
-msgstr ""
+msgstr "د LowTotal ارزښت کولای شي د کارول شوي کرنل د ډول له مخې توپیر وکړي"
 
 msgid "Total and free memory directly mapped into kernel space"
-msgstr ""
+msgstr "ټوله او آزاده حافظه چې مستقیم په کرنل فضا کې نقشه شوې ده"
 
 msgid "Available memory for allocation to any process, without swapping"
 msgstr ""
+"شته حافظه چې کولای شي هرې پروسې ته د ټاکلو لپاره وکارول شي، پرته له سواپ "
+"کولو"
 
 msgid "Memory in buffer cache, temporary storage for raw disk blocks"
-msgstr ""
+msgstr "حافظه په بفر کیش کې، د خام ډیسک بلاکونو لپاره لنډمهاله ذخیره"
 
 msgid "Memory in the page cache (diskcache, shared memory, tmpfs and shmem)"
-msgstr ""
+msgstr "حافظه په پاژ کیش کې (diskcache، shared memory، tmpfs او shmem)"
 
 msgid "Memory used more recently and not swapped out or reclaimed"
 msgstr ""
+"حافظه چې په وروستیو کې ډیره کارول شوې ده او نه د سواپ له مخې بهر شوې ده او "
+"نه بیرته ترلاسه شوې ده"
 
 msgid "Memory not been used recently and can be swapped out or reclaimed"
 msgstr ""
+"حافظه په دې وروستیو کې نه ده کارول شوې او کولای شي بدله شي یا بیرته ترلاسه "
+"شي"
 
 msgid "Anonymous memory used more recently and not swapped out"
-msgstr ""
+msgstr "بېنومه حافظه په دې وروستیو کې ډېره کارول شوې او نه ده بدله شوې"
 
 msgid "Anonymous memory not been used and can be swapped out"
-msgstr ""
+msgstr "بېنومه حافظه نه ده کارول شوې او کولای شي بدله شي"
 
 msgid "Pagecache memory been used more recently and not reclaimed"
 msgstr ""
+"د پاژکیش حافظه په دې وروستیو کې ډېره کارول شوې او نه ده بیرته ترلاسه شوې"
 
 msgid "Pagecache memory reclaimable without huge performance impact"
 msgstr ""
+"د پاژکیش حافظه کولای شي بیرته ترلاسه شي پرته له دې چې پر فعالیت لوی اغېز "
+"ولري"
 
 msgid "Unevictable pages can't be swapped out for a variety of reasons"
-msgstr ""
+msgstr "هغه پاژې چې نشي بېلېدای، د بېلابېلو دلایلو له امله نشي کولای بدلې شي"
 
 msgid "Pages locked to memory using the mlock() system call"
 msgstr ""
+"هغه پاژې چې د mlock() سیستمي غوښتنې په کارولو سره په حافظه کې قفل شوې دي"
 
 msgid "Memory consumed by the zswap backend (compressed size)"
-msgstr ""
+msgstr "هغه حافظه چې د zswap بیکینډ لخوا مصرفېږي (فشرده اندازه)"
 
 msgid "Amount of anonymous memory stored in zswap (original size)"
-msgstr ""
+msgstr "په zswap کې ذخیره شوې بېنومه حافظه (اصلي اندازه)"
 
 msgid "Memory waiting to be written back to disk"
-msgstr ""
+msgstr "هغه حافظه چې انتظار کوي بېرته ډیسک ته ولیکل شي"
 
 msgid "Memory which is actively being written back to disk"
-msgstr ""
+msgstr "هغه حافظه چې په فعاله توګه بېرته ډیسک ته لیکل کېږي"
 
 msgid "Non-file backed pages mapped into userspace page tables"
 msgstr ""
+"هغه غیرفایلي ملاتړ شوې پاژې چې د کاروونکي فضا د پاژ جدولونو ته نقشه شوې دي"
 
 msgid "Files which have been mmapped, such as libraries"
-msgstr ""
+msgstr "هغه فایلونه چې mmapped شوي دي، لکه کتابتونونه"
 
 msgid "Total memory used by shared memory (shmem) and tmpfs"
-msgstr ""
+msgstr "هغه ټول حافظه چې د شریکې حافظې (shmem) او tmpfs لخوا کارول کیږي"
 
 msgid "Kernel allocations reclaimable under memory pressure"
-msgstr ""
+msgstr "د کرنل تخصیصونه چې د حافظې د فشار لاندې بیرته ترلاسه کیدای شي"
 
 msgid "In-kernel data structures cache"
-msgstr ""
+msgstr "د کرنل دننه د معلوماتو جوړښتونو کیش"
 
 msgid "Part of Slab, that might be reclaimed, such as caches"
-msgstr ""
+msgstr "د Slab هغه برخه چې کیدای شي بیرته ترلاسه شي، لکه کیشونه"
 
 msgid "Part of Slab, that cannot be reclaimed on memory pressure"
-msgstr ""
+msgstr "د Slab هغه برخه چې د حافظې د فشار لاندې نشي بیرته ترلاسه کیدای"
 
 msgid "Memory consumed by the kernel stacks of all tasks"
-msgstr ""
+msgstr "هغه حافظه چې د ټولو ټاسکونو د کرنل سټکونو لخوا مصرفیږي"
 
 msgid "Memory consumed by userspace page tables"
-msgstr ""
+msgstr "هغه حافظه چې د کاروونکي فضا د پاڼو جدولونو لخوا مصرفیږي"
 
 msgid "Memory consumed by secondary page tables"
-msgstr ""
+msgstr "هغه حافظه چې د ثانوي پاڼو جدولونو لخوا مصرفیږي"
 
 msgid "Previous counted pages which had been written to the server"
-msgstr ""
+msgstr "مخکیني شمیرل شوي پاڼې چې سرور ته لیکل شوې وې"
 
 msgid "Memory used for block device bounce buffers"
-msgstr ""
+msgstr "هغه حافظه چې د بلاک وسایلو د bounce بفرونو لپاره کارول کیږي"
 
 msgid "Memory used by FUSE for temporary writeback buffers"
-msgstr ""
+msgstr "هغه حافظه چې FUSE د لنډمهاله writeback بفرونو لپاره کاروي"
 
 msgid "Total memory currently available to be allocated on the system"
-msgstr ""
+msgstr "هغه ټول حافظه چې اوس مهال په سیستم کې د تخصیص لپاره شته"
 
 msgid "The amount of memory presently allocated on the system"
-msgstr ""
+msgstr "هغه اندازه حافظه چې اوس مهال په سیستم کې تخصیص شوې ده"
 
 msgid "Total size of vmalloc virtual address space"
-msgstr ""
+msgstr "د vmalloc مجازي پته فضا ټوله اندازه"
 
 msgid "Amount of vmalloc area which is used"
-msgstr ""
+msgstr "هغه اندازه د vmalloc سیمه چې کارول کیږي"
 
 msgid "Largest contiguous block of vmalloc area which is free"
-msgstr ""
+msgstr "تر ټولو لوی پرله‌پسې بلاک د vmalloc سیمې چې آزاد دی"
 
 msgid "Memory allocated to the percpu allocator"
-msgstr ""
+msgstr "هغه حافظه چې percpu allocator ته تخصیص شوې ده"
 
 msgid "Amount of memory the kernel identifies as corrupted"
-msgstr ""
+msgstr "هغه اندازه حافظه چې کرنل یې خرابه بولي"
 
 msgid "Non-file backed huge pages mapped into userspace page tables"
 msgstr ""
+"هغه لویې پاڼې چې د فایل په ملاتړ نه دي او په userspace پاڼه جدولونو کې نقشه "
+"شوې دي"
 
 msgid "Memory used by shmem and tmpfs allocated with huge pages"
 msgstr ""
+"هغه حافظه چې shmem او tmpfs یې کاروي، او د huge pages سره تخصیص شوې ده"
 
 msgid "Shared memory mapped into userspace with huge pages"
-msgstr ""
+msgstr "شریکه حافظه چې په userspace کې د huge pages سره نقشه شوې ده"
 
 msgid "Memory used for fs data (page cache) allocated with huge pages"
 msgstr ""
+"هغه حافظه چې د fs معلوماتو (page cache) لپاره کارول کیږي، او د huge pages "
+"سره تخصیص شوې ده"
 
 msgid "Page cache mapped into userspace with huge pages"
-msgstr ""
+msgstr "page cache چې په userspace کې د huge pages سره نقشه شوی دی"
 
 msgid "Memory reserved for the Contiguous Memory Allocator (CMA)"
-msgstr ""
+msgstr "هغه حافظه چې د Contiguous Memory Allocator (CMA) لپاره رزرو شوې ده"
 
 msgid "Free remaining memory in the CMA reserves"
-msgstr ""
+msgstr "په CMA رزروونو کې پاتې آزاده حافظه"
 
 msgid "Amount of unaccepted memory usable by the kernel"
-msgstr ""
+msgstr "د نه منل شوې حافظې هغه اندازه چې کرنل یې کارولی شي"
 
 msgid "Size of the pool of huge pages"
-msgstr ""
+msgstr "د لویو پاڼو د پولې اندازه"
 
 msgid "Number of huge pages available"
-msgstr ""
+msgstr "د شته لویو پاڼو شمېر"
 
 msgid "Number of huge pages reserved"
-msgstr ""
+msgstr "د رزرو شوو لویو پاڼو شمېر"
 
 msgid "Number of huge pages surplus"
-msgstr ""
+msgstr "د زیاتو لویو پاڼو شمېر"
 
 msgid "Huge page size, used in conjunction with hugepages parameter"
-msgstr ""
+msgstr "د لویې پاڼې اندازه، چې د hugepages پارامیټر سره یوځای کارول کیږي"
 
 msgid "Total amount of memory consumed by huge pages of all sizes"
-msgstr ""
+msgstr "د ټولو اندازو لویو پاڼو لخوا مصرف شوې حافظې ټوله اندازه"
 
 msgid "Breakdown of page table sizes of 4k size"
-msgstr ""
+msgstr "د 4k اندازې د پاڼې جدولونو د اندازو وېش"
 
 msgid "Breakdown of page table sizes of 2M size"
-msgstr ""
+msgstr "د 2M اندازې د پاڼې جدولونو د اندازو وېش"
 
 msgid "Breakdown of page table sizes of 1G size"
-msgstr ""
+msgstr "د 1G اندازې د پاڼې جدولونو د اندازو وېش"
 
 msgid "Update kernel module icon table"
-msgstr ""
+msgstr "د کرنل ماډیول د آیکونونو جدول تازه کړئ"
 
 msgid "[Parameters]\n"
-msgstr ""
+msgstr "[پارامیټرونه]\n"
 
 msgid "(Not available)"
-msgstr ""
+msgstr "(نه شته)"
 
 msgid "Module Information"
-msgstr ""
+msgstr "د ماډل معلومات"
 
 msgid "Path"
-msgstr ""
+msgstr "لار"
 
 msgid "Used Memory"
-msgstr ""
+msgstr "کارول شوې حافظه"
 
 msgid "Version Magic"
-msgstr ""
+msgstr "د نسخې جادو"
 
 msgid "In Linus' Tree"
-msgstr ""
+msgstr "په لینوس ونه کې"
 
 msgid "Retpoline Enabled"
-msgstr ""
+msgstr "ریټپولاین فعال"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Copyright"
 msgstr "چاپرښتې"
 
 msgid "Author"
-msgstr ""
+msgstr "لیکوال"
 
 # Matched against installed GNOME translation catalogs.
 msgid "License"
 msgstr "منښتليک"
 
 msgid "Dependencies"
-msgstr ""
+msgstr "تړاوونه"
 
 msgid "GNU C Library"
-msgstr ""
+msgstr "د GNU C کتابتون"
 
 msgid "musl C Library"
-msgstr ""
+msgstr "د musl C کتابتون"
 
 msgid "uClibc or uClibc-ng"
-msgstr ""
+msgstr "uClibc یا uClibc-ng"
 
 msgid "diet libc"
 msgstr "diet libc"
 
 msgid "GNOME Shell "
-msgstr ""
+msgstr "GNOME Shell "
 
 msgid "Version: "
-msgstr ""
+msgstr "نسخه: "
 
 msgid "MATE Desktop Environment "
-msgstr ""
+msgstr "MATE د ډیسکټاپ چاپېریال "
 
 #, c-format
 msgid "Unknown (Window Manager: %s)"
-msgstr ""
+msgstr "نامعلوم (Window Manager: %s)"
 
 #, c-format
 msgid "%s on %s"
-msgstr ""
+msgstr "%s پر %s"
 
 msgid "Terminal"
-msgstr ""
+msgstr "ټرمینل"
 
 msgid "User access allowed"
-msgstr ""
+msgstr "د کاروونکي لاسرسی اجازه شوی"
 
 msgid "User access forbidden"
-msgstr ""
+msgstr "د کاروونکي لاسرسی منع شوی"
 
 msgid "Access allowed (running as superuser)"
-msgstr ""
+msgstr "لاسرسی اجازه شوی (د superuser په توګه چلېږي)"
 
 msgid "Access forbidden? (running as superuser)"
-msgstr ""
+msgstr "آیا لاسرسی منع دی؟ (د superuser په توګه چلېږي)"
 
 msgid "Partially enabled (mmap base+stack+VDSO base)"
-msgstr ""
+msgstr "جزوي فعال شوی (mmap base+stack+VDSO base)"
 
 msgid "Fully enabled (mmap base+stack+VDSO base+heap)"
-msgstr ""
+msgstr "په بشپړ ډول فعال شوی (mmap base+stack+VDSO base+heap)"
 
 msgid "(None or not available)"
-msgstr ""
+msgstr "(هیڅ نه دی یا نه شته)"
 
 #, c-format
 msgid "%d bits (low)"
-msgstr ""
+msgstr "%d بټونه (ټیټ)"
 
 #, c-format
 msgid "%d bits (medium)"
-msgstr ""
+msgstr "%d بټونه (متوسط)"
 
 #, c-format
 msgid "%d bits (healthy)"
-msgstr ""
+msgstr "%d بټونه (روغ)"
 
 msgid "Not installed"
-msgstr ""
+msgstr "نصب نه دی"
 
 msgid "Enabled"
-msgstr ""
+msgstr "فعال"
 
 msgid "Not built with Landlock support"
-msgstr ""
+msgstr "د لینډلاک ملاتړ سره نه دی جوړ شوی"
 
 #, c-format
 msgid "Version %d"
-msgstr ""
+msgstr "نسخه %d"
 
 msgid "User Information"
-msgstr ""
+msgstr "د کاروونکي معلومات"
 
 msgid "Default Shell"
-msgstr ""
+msgstr "ډیفالټ شیل"
 
 msgid "Graphics Processors"
-msgstr ""
+msgstr "ګرافیک پروسیسورونه"
 
 msgid "Monitors"
-msgstr ""
+msgstr "مانیټرونه"
 
 msgid "PCI Devices"
-msgstr ""
+msgstr "د PCI وسایل"
 
 msgid "USB Devices"
-msgstr ""
+msgstr "د USB وسایل"
 
 msgid "Firmware"
-msgstr ""
+msgstr "فرمور"
 
 msgid "Battery"
-msgstr ""
+msgstr "بیټرۍ"
 
 msgid "Sensors"
-msgstr ""
+msgstr "سینسرونه"
 
 msgid "System DMI"
-msgstr ""
+msgstr "د سیستم DMI"
 
 msgid "Memory Devices"
-msgstr ""
+msgstr "د حافظې وسایل"
 
 msgid "Device Tree"
-msgstr ""
+msgstr "د وسیلې درخت"
 
 msgid "Resources"
-msgstr ""
+msgstr "سرچینې"
 
 msgid "Released"
-msgstr ""
+msgstr "خپور شوی"
 
 msgid "Release Date"
-msgstr ""
+msgstr "د خپرېدو نېټه"
 
 msgid "Distro and CPU Supported Profiles"
-msgstr ""
+msgstr "د ډیسټرو او CPU ملاتړ شوي پروفایلونه"
 
 msgid "WSL2"
 msgstr "WSL2"
 
 msgid "Sensor"
-msgstr ""
+msgstr "سینسر"
 
 msgid "Serial Number"
-msgstr ""
+msgstr "لړیزه شمېره"
 
 msgid "Model"
-msgstr ""
+msgstr "ماډل"
 
 msgid "Devices"
-msgstr ""
+msgstr "وسایل"
 
 msgid "Update CPU database"
-msgstr ""
+msgstr "د CPU ډیټابیس تازه کړئ"
 
 msgid "Update PCI ID listing"
-msgstr ""
+msgstr "د PCI ID لیست تازه کړئ"
 
 msgid "Update USB ID listing"
-msgstr ""
+msgstr "د USB ID لیست تازه کړئ"
 
 msgid "Update EDID vendor codes"
-msgstr ""
+msgstr "د EDID د جوړونکو کوډونه تازه کړئ"
 
 msgid "Update IEEE OUI vendor codes"
-msgstr ""
+msgstr "د IEEE OUI د جوړونکو کوډونه تازه کړئ"
 
 msgid "Update SD card manufacturer information"
-msgstr ""
+msgstr "د SD کارت د جوړونکي معلومات تازه کړئ"
 
 msgid "Update CPU flags database"
-msgstr ""
+msgstr "د CPU فلاګونو ډیټابیس تازه کړئ"
 
 msgid "Gathers information about hardware devices"
-msgstr ""
+msgstr "د هارډویر وسایلو په اړه معلومات راټولوي"
 
 msgid "A copy of <i><b>pci.ids</b></i> is not available on the system."
-msgstr ""
+msgstr "د <i><b>pci.ids</b></i> یوه کاپي په سیستم کې نشته."
 
 msgid "A full <i><b>pci.ids</b></i> is not available on the system."
-msgstr ""
+msgstr "بشپړ <i><b>pci.ids</b></i> په سیستم کې نشته."
 
 msgid ""
 "Ensure hardinfo2 service is enabled+started: sudo systemctl enable hardinfo2 "
 "--now (systemd distro)"
 msgstr ""
+"ډاډ ترلاسه کړئ چې د hardinfo2 خدمت فعال او پیل شوی دی: sudo systemctl enable"
+" hardinfo2 --now (systemd distro)"
 
 msgid ""
 "Add yourself to hardinfo2 group:\n"
 "sudo usermod -a -G hardinfo2 $USER\n"
 "Logout/Reboot for groups to be updated..."
 msgstr ""
+"خپل ځان د hardinfo2 ګروپ ته ورزیات کړئ:\n"
+"sudo usermod -a -G hardinfo2 $USER\n"
+"د ګروپونو د تازه کېدو لپاره لاسلیک وباسئ/بیا پیل کړئ..."
 
 msgid ""
 "Any NVMe storage devices present are not listed.\n"
 "<b><i>udisks2</i></b> is required for NVMe devices."
 msgstr ""
+"هر هغه شته NVMe ذخیره کوونکي وسایل چې موجود دي، نه دي لیست شوي.\n"
+"<b><i>udisks2</i></b> د NVMe وسایلو لپاره اړین دی."
 
 msgid "Platform String"
-msgstr ""
+msgstr "د پلیټ فارم سټرینګ"
 
 msgid "Frequency"
-msgstr ""
+msgstr "فریکونسي"
 
 msgid "BogoMips"
 msgstr "BogoMips"
 
 msgid "Byte Order"
-msgstr ""
+msgstr "د بایټ ترتیب"
 
 msgctxt "arm-flag"
 msgid "SWP instruction (atomic read-modify-write)"
-msgstr ""
+msgstr "SWP لارښوونه (اتومي لوستل-بدلول-لیکل)"
 
 msgctxt "arm-flag"
 msgid "Half-word loads and stores"
-msgstr ""
+msgstr "د نیمې کلمې بارول او ذخیره کول"
 
 msgctxt "arm-flag"
 msgid "Thumb (16-bit instruction set)"
-msgstr ""
+msgstr "Thumb (د ۱۶-بټ لارښوونو ټولګه)"
 
 msgctxt "arm-flag"
 msgid "26-Bit Model (Processor status register folded into program counter)"
-msgstr ""
+msgstr "۲۶-بټ ماډل (د پروسیسر د حالت رجسټر چې په پروګرام کاونټر کې تاو شوی)"
 
 msgctxt "arm-flag"
 msgid "32x32->64-bit multiplication"
-msgstr ""
+msgstr "۳۲x۳۲->۶۴-بټ ضرب"
 
 msgctxt "arm-flag"
 msgid "Floating point accelerator"
-msgstr ""
+msgstr "د فلوټینګ پوائنټ چټکوونکی"
 
 msgctxt "arm-flag"
 msgid "VFP (early SIMD vector floating point instructions)"
-msgstr ""
+msgstr "VFP (د SIMD لومړني ویکتور فلوټینګ پوائنټ لارښوونې)"
 
 msgctxt "arm-flag"
 msgid "DSP extensions (the 'e' variant of the ARM9 CPUs, and all others above)"
-msgstr ""
+msgstr "د DSP غځونې (د ARM9 CPUونو 'e' بڼه، او پورته ټول نور)"
 
 msgctxt "arm-flag"
 msgid "Jazelle (Java bytecode accelerator)"
-msgstr ""
+msgstr "Jazelle (د جاوا بایټ کوډ چټکوونکی)"
 
 msgctxt "arm-flag"
 msgid "SIMD instructions similar to Intel MMX"
-msgstr ""
+msgstr "د SIMD لارښوونې چې د Intel MMX سره ورته دي"
 
 msgctxt "arm-flag"
 msgid "MaverickCrunch coprocessor (if kernel support enabled)"
-msgstr ""
+msgstr "MaverickCrunch کوپروسیسر (که د کرنل ملاتړ فعال وي)"
 
 msgctxt "arm-flag"
 msgid "ThumbEE"
@@ -1804,194 +1851,194 @@ msgstr "ThumbEE"
 
 msgctxt "arm-flag"
 msgid "Advanced SIMD/NEON on AArch32"
-msgstr ""
+msgstr "پرمختللی SIMD/NEON پر AArch32"
 
 msgctxt "arm-flag"
 msgid "Kernel event stream using generic architected timer"
-msgstr ""
+msgstr "د کرنل د پېښو بهیر چې عمومي جوړښت لرونکی ټایمر کاروي"
 
 msgctxt "arm-flag"
 msgid "VFP version 3"
-msgstr ""
+msgstr "VFP نسخه 3"
 
 msgctxt "arm-flag"
 msgid "VFP version 3 with 16 D-registers"
-msgstr ""
+msgstr "VFP نسخه 3 د 16 D-رجسټرونو سره"
 
 msgctxt "arm-flag"
 msgid "VFP version 4 with fast context switching"
-msgstr ""
+msgstr "VFP نسخه 4 د چټک کانټیکسټ بدلون سره"
 
 msgctxt "arm-flag"
 msgid "VFP with 32 D-registers"
-msgstr ""
+msgstr "VFP د 32 D-رجسټرونو سره"
 
 msgctxt "arm-flag"
 msgid "TLS register"
-msgstr ""
+msgstr "TLS رجسټر"
 
 msgctxt "arm-flag"
 msgid "SDIV and UDIV hardware division in ARM mode"
-msgstr ""
+msgstr "SDIV او UDIV هارډویري وېش په ARM حالت کې"
 
 msgctxt "arm-flag"
 msgid "SDIV and UDIV hardware division in Thumb mode"
-msgstr ""
+msgstr "SDIV او UDIV هارډویري وېش په Thumb حالت کې"
 
 msgctxt "arm-flag"
 msgid "40-bit Large Physical Address Extension"
-msgstr ""
+msgstr "40-بټه د لوی فزیکي پتې پراختیا"
 
 msgctxt "arm-flag"
 msgid "64x64->128-bit F2m multiplication (arch>=8)"
-msgstr ""
+msgstr "64x64->128-bit F2m ضرب (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Crypto:AES (arch>=8)"
-msgstr ""
+msgstr "کریپټو:AES (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Crypto:SHA1 (arch>=8)"
-msgstr ""
+msgstr "کریپټو:SHA1 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Crypto:SHA2 (arch>=8)"
-msgstr ""
+msgstr "کریپټو:SHA2 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "CRC32 checksum instructions (arch>=8)"
-msgstr ""
+msgstr "د CRC32 چیکسم ډاټریکټونه (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Floating-point on AArch64 (arch>=8)"
-msgstr ""
+msgstr "په AArch64 باندې فلوټینګ-پوائنټ (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Advanced SIMD/NEON on AArch64 (arch>=8)"
-msgstr ""
+msgstr "په AArch64 باندې پرمختللی SIMD/NEON (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Atomic instructions on AArch64 (arch>=8)"
-msgstr ""
+msgstr "په AArch64 باندې اټومي ډاټریکټونه (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Half precision floating point on AArch64 (arch>=8)"
-msgstr ""
+msgstr "په AArch64 باندې نیم دقت فلوټینګ-پوائنټ (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Advanced SIMD with BFloat16 on AArch64 (arch>=8)"
-msgstr ""
+msgstr "په AArch64 باندې د BFloat16 سره پرمختللی SIMD (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "CPU features can be read on AArch64 (arch>=8)"
-msgstr ""
+msgstr "په AArch64 باندې د CPU ځانګړنې لوستل کېدای شي (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Advanced SIMD rounding Double MulAcc on AArch64 (arch>=8)"
-msgstr ""
+msgstr "په AArch64 باندې پرمختللی SIMD راؤنډینګ Double MulAcc (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "JacaScript conversion on AArch64 (arch>=8)"
-msgstr ""
+msgstr "د JacaScript بدلون پر AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Complex number SIMD on AArch64 (arch>=8)"
-msgstr ""
+msgstr "د مرکب عدد SIMD پر AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Weak release consistency on AArch64 (arch>=8)"
-msgstr ""
+msgstr "کمزورې خپرېدنې یووالی پر AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Data cache clean to Point of Persistence on AArch64 (arch>=8)"
-msgstr ""
+msgstr "د ډاټا کیش پاکول تر Point of Persistence پورې پر AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "SHA-3 instructions on AArch64 (arch>=8)"
-msgstr ""
+msgstr "د SHA-3 لارښوونې پر AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "SM3 instructions on AArch64 (arch>=8)"
-msgstr ""
+msgstr "د SM3 لارښوونې پر AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "SM4 instructions on AArch64 (arch>=8)"
-msgstr ""
+msgstr "د SM4 لارښوونې پر AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "SIMD Dot Product on AArch64 (arch>=8)"
-msgstr ""
+msgstr "SIMD Dot Product پر AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "SHA512 instructions on AArch64 (arch>=8)"
-msgstr ""
+msgstr "د SHA512 لارښوونې پر AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Scalable Vector Extension on AArch64 (arch>=8)"
-msgstr ""
+msgstr "Scalable Vector Extension پر AArch64 (arch>=8)"
 
 msgid "Cache information not available=\n"
-msgstr ""
+msgstr "د کیش معلومات نه شته=\n"
 
 #, c-format
 msgid "Level %d (%s)=%d-way set-associative, %d sets, %dKB size\n"
-msgstr ""
+msgstr "کچه %d (%s)=%d-لارې د ټولګو اړیکه‌من، %d ټولګې، %d د KB اندازه\n"
 
 msgid "Caches"
-msgstr ""
+msgstr "کیشونه"
 
 #, c-format
 msgid "Level %d (%s)#%d=%dx %dKB (%dKB), %d-way set-associative, %d sets\n"
-msgstr ""
+msgstr "کچه %d (%s)#%d=%dx %dKB (%dKB)، %d-لاره سیټ-اشویټیو، %d سیټونه\n"
 
 msgid "ARM Processor"
-msgstr ""
+msgstr "د ARM پروسیسر"
 
 msgid "Empty List"
-msgstr ""
+msgstr "تشه لیست"
 
 msgid "Clocks"
-msgstr ""
+msgstr "ساعتونه"
 
 #, c-format
 msgid "%.2f-%.2f %s=%dx\n"
 msgstr "%.2f-%.2f %s=%dx\n"
 
 msgid "Linux Name"
-msgstr ""
+msgstr "د لینکس نوم"
 
 msgid "Decoded Name"
-msgstr ""
+msgstr "ډیکوډ شوی نوم"
 
 msgid "Mode"
-msgstr ""
+msgstr "حالت"
 
 msgid "ARM"
 msgstr "ARM"
 
 msgid "Implementer"
-msgstr ""
+msgstr "پلي کوونکی"
 
 msgid "Part"
-msgstr ""
+msgstr "برخه"
 
 msgid "Architecture"
-msgstr ""
+msgstr "معماري"
 
 msgid "Variant"
-msgstr ""
+msgstr "ډول"
 
 msgid "Capabilities"
-msgstr ""
+msgstr "وړتیاوې"
 
 msgid "SOC/Package"
-msgstr ""
+msgstr "SOC/پیکج"
 
 msgid "Logical CPU Config"
-msgstr ""
+msgstr "منطقي د CPU ترتیب"
 
 msgid "Socket:Core"
-msgstr ""
+msgstr "ساکټ: کور"
 
 #, c-format
 msgid ""
@@ -2004,6 +2051,14 @@ msgid ""
 "Model Number=%s\n"
 "Serial Number=%s\n"
 msgstr ""
+"\n"
+"[بیټرۍ: %s]\n"
+"حالت=%s (بار: %s)\n"
+"ظرفیت=%s / %s (%.2f%%)\n"
+"د بیټرۍ ټکنالوژي=%s (%s)\n"
+"جوړونکی=%s\n"
+"د ماډل شمېره=%s\n"
+"د سیریال شمېره=%s\n"
 
 #, c-format
 msgid ""
@@ -2014,6 +2069,12 @@ msgid ""
 "Voltage now=%.3f V\n"
 "Voltage max design=%.3f V\n"
 msgstr ""
+"\n"
+"[د AC بریښنا رسول: %s]\n"
+"آنلاین=%s\n"
+"د AC بریښنا ډول=%s\n"
+"اوسنی ولټاژ=%.3f V\n"
+"اعظمي ډیزاین ولټاژ=%.3f V\n"
 
 #, c-format
 msgid ""
@@ -2022,6 +2083,10 @@ msgid ""
 "Online=%s\n"
 "AC Power Type=%s\n"
 msgstr ""
+"\n"
+"[د AC بریښنا رسول: %s]\n"
+"آنلاین=%s\n"
+"د AC بریښنا ډول=%s\n"
 
 #, c-format
 msgid ""
@@ -2042,6 +2107,22 @@ msgid ""
 "Model Number=%s\n"
 "Serial Number=%s\n"
 msgstr ""
+"\n"
+"[بیټرۍ: %s]\n"
+"حالت=%s\n"
+"ظرفیت=%s %% / %s\n"
+"د بیټرۍ کارونه=%.0f واټ\n"
+"پاتې وخت=%02dساعت %02dدقیقه\n"
+"د بیټرۍ روغتیا=%.0f %%\n"
+"د ډیزاین بشپړه انرژي=%.3f واټ-ساعت\n"
+"اوسنۍ بشپړه انرژي=%.3f واټ-ساعت\n"
+"د ډیزاین بشپړ ظرفیت=%.3f امپیر-ساعت\n"
+"اوسنی بشپړ ظرفیت=%.3f امپیر-ساعت\n"
+"د ډیزاین ولټاژ=%.3f ولټ\n"
+"د بیټرۍ ټکنالوژي=%s\n"
+"تولیدوونکی=%s\n"
+"د ماډل شمېره=%s\n"
+"د سیریل شمېره=%s\n"
 
 #, c-format
 msgid ""
@@ -2053,6 +2134,13 @@ msgid ""
 "APM driver version=%s\n"
 "APM BIOS version=%s\n"
 msgstr ""
+"\n"
+"[بیټرۍ (APM)]\n"
+"چارج=%d%%\n"
+"پاتې چارج=%s د %s\n"
+"کارول=%s\n"
+"د APM ډرایور نسخه=%s\n"
+"د APM BIOS نسخه=%s\n"
 
 #, c-format
 msgid ""
@@ -2063,32 +2151,40 @@ msgid ""
 "APM driver version=%s\n"
 "APM BIOS version=%s\n"
 msgstr ""
+"\n"
+"[بیټرۍ (APM)]\n"
+"چارج=%d%%\n"
+"کارول=%s\n"
+"د APM ډرایور نسخه=%s\n"
+"د APM BIOS نسخه=%s\n"
 
 msgid ""
 "[No batteries]\n"
 "No batteries found on this system=\n"
 msgstr ""
+"[هیڅ بیټرۍ نشته]\n"
+"په دې سیستم کې هیڅ بیټرۍ ونه موندل شوه=\n"
 
 msgid "Compatible"
-msgstr ""
+msgstr "مطابقت لرونکی"
 
 msgid "Memory Map"
-msgstr ""
+msgstr "د حافظې نقشه"
 
 msgid "IRQ Map"
-msgstr ""
+msgstr "د IRQ نقشه"
 
 msgid "Alias Map"
-msgstr ""
+msgstr "د الیاس نقشه"
 
 msgid "Symbol Map"
-msgstr ""
+msgstr "د سمبولونو نقشه"
 
 msgid "Product"
-msgstr ""
+msgstr "محصول"
 
 msgid "Family"
-msgstr ""
+msgstr "کورنۍ"
 
 msgid "SKU"
 msgstr "SKU"
@@ -2097,243 +2193,251 @@ msgid "BIOS"
 msgstr "BIOS"
 
 msgid "Asset Tag"
-msgstr ""
+msgstr "د شتمنۍ ټګ"
 
 msgid "DMI Unavailable"
-msgstr ""
+msgstr "DMI نه شته"
 
 msgid "DMI is not available. Perhaps this platform does not provide DMI."
-msgstr ""
+msgstr "DMI نه شته. شاید دا پلیټ فارم DMI نه وړاندې کوي."
 
 msgid "Memory Device List"
-msgstr ""
+msgstr "د حافظې وسایلو لیست"
 
 msgid "Memory Array"
-msgstr ""
+msgstr "د حافظې آرې"
 
 msgid "DMI Handle"
-msgstr ""
+msgstr "د DMI هینډل"
 
 msgid "Locator"
-msgstr ""
+msgstr "لوکیټر"
 
 msgid "Use"
-msgstr ""
+msgstr "کارول"
 
 msgid "Error Correction Type"
-msgstr ""
+msgstr "د تېروتنې د سمون ډول"
 
 msgid "Size (Present / Max)"
-msgstr ""
+msgstr "اندازه (اوسنۍ / اعظمي)"
 
 msgid "Devices (Populated / Sockets)"
-msgstr ""
+msgstr "وسایل (ډک شوي / ساکټونه)"
 
 msgid "Types Present"
-msgstr ""
+msgstr "موجود ډولونه"
 
 msgid "ROM Size"
-msgstr ""
+msgstr "د ROM اندازه"
 
 msgid "Memory Socket"
-msgstr ""
+msgstr "د حافظې ساکټ"
 
 msgid "DMI Handles (Array, Socket)"
-msgstr ""
+msgstr "د DMI هینډلونه (ارې، ساکټ)"
 
 msgid "Bank Locator"
-msgstr ""
+msgstr "د بانک لوکیټر"
 
 msgid "Form Factor"
-msgstr ""
+msgstr "فورم فکتور"
 
 msgid "Part Number"
-msgstr ""
+msgstr "د برخې شمېره"
 
 msgid "Rated Speed"
-msgstr ""
+msgstr "ټاکل شوې سرعت"
 
 msgid "Configured Speed"
-msgstr ""
+msgstr "تنظیم شوې سرعت"
 
 msgid "Data Width/Total Width"
-msgstr ""
+msgstr "د معلوماتو پلنوالی/ټول پلنوالی"
 
 msgid "Rank"
-msgstr ""
+msgstr "رتبه"
 
 msgid "Minimum Voltage"
-msgstr ""
+msgstr "لږترلږه ولټاژ"
 
 msgid "Maximum Voltage"
-msgstr ""
+msgstr "اعظمي ولټاژ"
 
 msgid "Configured Voltage"
-msgstr ""
+msgstr "تنظیم شوی ولټاژ"
 
 # Matched against installed GNOME translation catalogs.
 msgid "(Empty)"
 msgstr "(تش)"
 
 msgid "Serial Presence Detect (SPD) Summary"
-msgstr ""
+msgstr "د سیریل حضور کشف (SPD) لنډیز"
 
 msgid "(Not available - See hint box below)"
-msgstr ""
+msgstr "(نه شته - لاندې د لارښوونې بکس وګورئ)"
 
 msgid "No DMI available"
-msgstr ""
+msgstr "هیڅ DMI نشته"
 
 msgid "<b><i>dmidecode</i></b> package installed"
-msgstr ""
+msgstr "<b><i>dmidecode</i></b> پیکج نصب شوی"
 
 msgid ""
 "Add yourself to hardinfo2 group: sudo usermod -a -G hardinfo2 $USER\n"
 "Logout/Reboot for groups to be updated..."
 msgstr ""
+"خپل ځان د hardinfo2 ګروپ ته ورزیات کړئ: sudo usermod -a -G hardinfo2 $USER\n"
+"د ګروپونو د تازه کېدو لپاره لاسلیک وکړئ/بیا پیل کړئ..."
 
 msgid "Memory Information requires more Setup:"
-msgstr ""
+msgstr "د حافظې معلوماتو ته ډېر تنظیم ته اړتیا ده:"
 
 msgid ""
 "\"More often than not, information contained in the DMI tables is inaccurate,\n"
 "incomplete or simply wrong.\" -<i><b>dmidecode</b></i> manual page"
 msgstr ""
+"«ډېری وختونه، په DMI جدولونو کې شامل معلومات ناسم،\n"
+"نیمګړي یا یوازې غلط وي.» -<i><b>dmidecode</b></i> د لارښود پاڼه"
 
 msgctxt "cache-type"
 msgid "Data"
-msgstr ""
+msgstr "معلومات"
 
 msgctxt "cache-type"
 msgid "Instruction"
-msgstr ""
+msgstr "لارښوونه"
 
 msgctxt "cache-type"
 msgid "Unified"
-msgstr ""
+msgstr "یووالی"
 
 msgid "Device cannot be removed easily"
-msgstr ""
+msgstr "وسیله په اسانۍ سره نشي لرې کېدای"
 
 msgid "Device is updatable in this or any other mode"
-msgstr ""
+msgstr "وسیله په دې یا هر بل حالت کې تازه کېدای شي"
 
 msgid "Update can only be done from offline mode"
-msgstr ""
+msgstr "تازه کول یوازې له آفلاین حالت څخه ترسره کېدای شي"
 
 msgid "Requires AC power"
-msgstr ""
+msgstr "د AC بریښنا ته اړتیا لري"
 
 msgid "Is locked and can be unlocked"
-msgstr ""
+msgstr "قفل شوې ده او کولای شي خلاصه شي"
 
 msgid "Is found in current metadata"
-msgstr ""
+msgstr "په اوسنیو میټاډاټا کې موندل کېږي"
 
 msgid "Requires a bootloader mode to be manually enabled by the user"
-msgstr ""
+msgstr "د کاروونکي لخوا په لاسي ډول د بوټلوډر حالت فعالولو ته اړتیا لري"
 
 msgid "Has been registered with other plugins"
-msgstr ""
+msgstr "له نورو پلاګینونو سره ثبت شوې ده"
 
 msgid "Requires a reboot to apply firmware or to reload hardware"
 msgstr ""
+"د فرم ویئر تطبیقولو یا د هارډویر بیا بارولو لپاره د بیا پیل کولو ته اړتیا "
+"لري"
 
 msgid "Requires system shutdown to apply firmware"
-msgstr ""
+msgstr "د فرمور تطبیق لپاره د سیستم بندول اړین دي"
 
 msgid "Has been reported to a metadata server"
-msgstr ""
+msgstr "یو میټاډیټا سرور ته راپور شوی دی"
 
 msgid "User has been notified"
-msgstr ""
+msgstr "کاروونکي ته خبر ورکړل شوی دی"
 
 msgid "Always use the runtime version rather than the bootloader"
-msgstr ""
+msgstr "تل د رن ټایم نسخه وکاروئ، نه بوټلوډر"
 
 msgid "Install composite firmware on the parent before the child"
-msgstr ""
+msgstr "کامپوزیټ فرمور په پیرنټ باندې د چایلډ څخه مخکې نصب کړئ"
 
 msgid "Is currently in bootloader mode"
-msgstr ""
+msgstr "اوس مهال په بوټلوډر حالت کې دی"
 
 msgid "The hardware is waiting to be replugged"
-msgstr ""
+msgstr "هارډویر د بیا وصل کیدو په تمه دی"
 
 msgid "Ignore validation safety checks when flashing this device"
-msgstr ""
+msgstr "د دې وسیلې د فلیش کولو پر مهال د تصدیق امنیتي کتنې له پامه غورځوئ"
 
 msgid "Requires the update to be retried with a new plugin"
-msgstr ""
+msgstr "اړینه ده چې تازه کول د نوي پلګ ان سره بیا هڅه شي"
 
 msgid "Do not add instance IDs from the device baseclass"
-msgstr ""
+msgstr "د وسیلې له بیس کلاس څخه د انسټانس آی ډيونه مه اضافه کوئ"
 
 msgid "Device update needs to be separately activated"
-msgstr ""
+msgstr "د وسیلې تازه کول باید جلا فعال شي"
 
 msgid ""
 "Ensure the version is a valid semantic version, e.g. numbers separated with "
 "dots"
 msgstr ""
+"ډاډ ترلاسه کړئ چې نسخه یوه معتبره سیمانټیک نسخه ده، د بېلګې په توګه شمېرې د "
+"نقطو په واسطه جلا شوې"
 
 msgid "Extra metadata can be exposed about this device"
-msgstr ""
+msgstr "د دې وسیلې په اړه اضافي میټاډاټا ښکاره کېدای شي"
 
 msgid "DeviceId"
-msgstr ""
+msgstr "ډیوایس آیډي"
 
 msgid "Guid"
-msgstr ""
+msgstr "لارښود"
 
 msgid "Plugin"
-msgstr ""
+msgstr "پلګ ان"
 
 msgid "Flags"
-msgstr ""
+msgstr "بیرغونه"
 
 msgid "VendorId"
-msgstr ""
+msgstr "وینډرایډ"
 
 msgid "VersionBootloader"
-msgstr ""
+msgstr "د نسخې بوټلوډر"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Icon"
 msgstr "انځورن"
 
 msgid "InstallDuration"
-msgstr ""
+msgstr "د نصب موده"
 
 msgid "Created"
-msgstr ""
+msgstr "جوړ شوی"
 
 msgid "Checksum"
-msgstr ""
+msgstr "چیکسم"
 
 msgid "Protocol"
-msgstr ""
+msgstr "پروتوکول"
 
 msgid "Firmware List"
-msgstr ""
+msgstr "د فرمویر لیست"
 
 msgid "Requires the <i><b>fwupd</b></i> daemon."
-msgstr ""
+msgstr "د <i><b>fwupd</b></i> ډیمن ته اړتیا لري."
 
 msgid "SVendor"
-msgstr ""
+msgstr "سپلایر"
 
 msgid "SDevice"
-msgstr ""
+msgstr "SDevice"
 
 msgid "PCI Express"
 msgstr "PCI Express"
 
 msgid "Maximum Link Width"
-msgstr ""
+msgstr "د لینک اعظمي پلنوالی"
 
 msgid "Maximum Link Speed"
-msgstr ""
+msgstr "د لینک اعظمي سرعت"
 
 msgid "GT/s"
 msgstr "GT/s"
@@ -2342,7 +2446,7 @@ msgid "NVIDIA"
 msgstr "NVIDIA"
 
 msgid "BIOS Version"
-msgstr ""
+msgstr "BIOS نسخه"
 
 msgid "UUID"
 msgstr "UUID"
@@ -2351,69 +2455,69 @@ msgid "VRAM"
 msgstr "VRAM"
 
 msgid "Device Information"
-msgstr ""
+msgstr "د وسیلې معلومات"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Location"
 msgstr "ځای"
 
 msgid "DRM Device"
-msgstr ""
+msgstr "DRM وسیله"
 
 msgid "Class"
-msgstr ""
+msgstr "ټولګی"
 
 msgid "In Use"
-msgstr ""
+msgstr "په کار کې"
 
 msgid "Unknown integrated GPU"
-msgstr ""
+msgstr "نامعلومه مدغمه GPU"
 
 msgid "clock-frequency property"
-msgstr ""
+msgstr "د کلاک فریکونسي خاصیت"
 
 msgid "Operating Points (OPPv1)"
-msgstr ""
+msgstr "د کار نقطې (OPPv1)"
 
 msgid "Operating Points (OPPv2)"
-msgstr ""
+msgstr "د کار نقطې (OPPv2)"
 
 msgid "Device Tree Node"
-msgstr ""
+msgstr "د وسیلې د ونې ګره"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Status"
 msgstr "انکړ"
 
 msgid "GPUs"
-msgstr ""
+msgstr "جي پي یوونه"
 
 msgid "No GPU devices found"
-msgstr ""
+msgstr "هیڅ GPU وسایل نه دي موندل شوي"
 
 msgid "IA64 Processor"
-msgstr ""
+msgstr "IA64 پروسیسر"
 
 msgid "Architecture Revision"
-msgstr ""
+msgstr "د معمارۍ بیاکتنه"
 
 msgid "CPU regs"
-msgstr ""
+msgstr "د CPU رجسترونه"
 
 msgid "Features"
-msgstr ""
+msgstr "ځانګړنې"
 
 msgid "Bus"
-msgstr ""
+msgstr "باس"
 
 msgid "Connected to"
-msgstr ""
+msgstr "سره نښلول شوی"
 
 msgid "InfraRed port"
-msgstr ""
+msgstr "انفراریډ پورټ"
 
 msgid "System Type"
-msgstr ""
+msgstr "د سیستم ډول"
 
 msgid "BogoMIPS"
 msgstr "BogoMIPS"
@@ -2425,573 +2529,577 @@ msgid "FPU"
 msgstr "FPU"
 
 msgid "Calibration"
-msgstr ""
+msgstr "کالیبریشن"
 
 msgid "(Unspecified)"
-msgstr ""
+msgstr "(نه ټاکل شوی)"
 
 #, c-format
 msgid "Week %d of %d"
-msgstr ""
+msgstr "د %d %d اونۍ"
 
 msgid "Ok"
-msgstr ""
+msgstr "ښه"
 
 msgid "Fail"
-msgstr ""
+msgstr "ناکامي"
 
 msgid "(Empty List)"
-msgstr ""
+msgstr "(تشه لیست)"
 
 msgid "Signal Type"
-msgstr ""
+msgstr "د سیګنال ډول"
 
 msgid "Digital"
-msgstr ""
+msgstr "ډیجیټل"
 
 msgid "Analog"
-msgstr ""
+msgstr "انالوګ"
 
 msgid "Interface"
-msgstr ""
+msgstr "انټرفیس"
 
 msgid "Bits per Color Channel"
-msgstr ""
+msgstr "د هر رنګ چینل لپاره بټونه"
 
 msgid "Speaker Allocation"
-msgstr ""
+msgstr "د سپیکرونو تخصیص"
 
 msgid "Output (Max)"
-msgstr ""
+msgstr "آوټپوټ (اعظمي)"
 
 msgid "EDID Device"
-msgstr ""
+msgstr "د EDID وسیله"
 
 msgid "Serial"
-msgstr ""
+msgstr "سیریل"
 
 msgid "Manufacture Date"
-msgstr ""
+msgstr "د تولید نېټه"
 
 msgid "EDID Meta"
-msgstr ""
+msgstr "د EDID میټا"
 
 msgid "bytes"
-msgstr ""
+msgstr "بایټونه"
 
 msgid "Extension Blocks"
-msgstr ""
+msgstr "د غځېدو بلاکونه"
 
 msgid "Extended to"
-msgstr ""
+msgstr "تر ... پورې غځول شوی"
 
 msgid "EDID Descriptors"
-msgstr ""
+msgstr "د EDID ډسکرپټرونه"
 
 msgid "Detailed Timing Descriptors (DTD)"
-msgstr ""
+msgstr "د وخت دقیق ډسکرپټرونه (DTD)"
 
 msgid "Established Timings Bitmap (ETB)"
-msgstr ""
+msgstr "د ټاکل شوو وختونو بټمپ (ETB)"
 
 msgid "Standard Timings (STD)"
-msgstr ""
+msgstr "معیاري وختونه (STD)"
 
 msgid "E-EDID Extension Blocks"
-msgstr ""
+msgstr "د E-EDID غځېدونکي بلاکونه"
 
 msgid "EIA/CEA-861 Data Blocks"
-msgstr ""
+msgstr "د EIA/CEA-861 معلوماتي بلاکونه"
 
 msgid "EIA/CEA-861 Short Audio Descriptors"
-msgstr ""
+msgstr "د EIA/CEA-861 لنډ غږیز توصیفونه"
 
 msgid "EIA/CEA-861 Short Video Descriptors"
-msgstr ""
+msgstr "د EIA/CEA-861 لنډ ویډیویي توصیفونه"
 
 msgid "DisplayID Timings"
-msgstr ""
+msgstr "د DisplayID وختونه"
 
 msgid "DisplayID Strings"
-msgstr ""
+msgstr "د DisplayID سټرینګونه"
 
 msgid "Hex Dump"
-msgstr ""
+msgstr "هکس ډمپ"
 
 msgid "Data"
-msgstr ""
+msgstr "معلومات"
 
 msgid "Connection"
-msgstr ""
+msgstr "نښلون"
 
 msgid "DRM"
 msgstr "DRM"
 
 msgid "PA-RISC Processor"
-msgstr ""
+msgstr "PA-RISC پروسېسر"
 
 msgid "HVersion"
-msgstr ""
+msgstr "Hنسخه"
 
 msgid "SVersion"
-msgstr ""
+msgstr "Sنسخه"
 
 msgid "Link Width"
-msgstr ""
+msgstr "د لینک پلنوالی"
 
 msgid "Link Speed"
-msgstr ""
+msgstr "د لینک سرعت"
 
 msgid "Domain"
-msgstr ""
+msgstr "ډومین"
 
 msgid "Function"
-msgstr ""
+msgstr "فنکشن"
 
 msgid "No PCI devices found"
-msgstr ""
+msgstr "هیڅ PCI وسایل نه دي موندل شوي"
 
 msgid "POWER Processor"
-msgstr ""
+msgstr "POWER پروسیسور"
 
 msgid "⚬ Can do black and white printing=\n"
-msgstr ""
+msgstr "⚬ کولای شي تور او سپین چاپ وکړي=\n"
 
 msgid "⚬ Can do color printing=\n"
-msgstr ""
+msgstr "⚬ کولای شي د رنګ چاپ وکړي=\n"
 
 msgid "⚬ Can do duplexing=\n"
-msgstr ""
+msgstr "⚬ کولای شي ډوپلکسینګ وکړي=\n"
 
 msgid "⚬ Can do staple output=\n"
-msgstr ""
+msgstr "⚬ کولای شي د سټیپل آوټپوټ=\n"
 
 msgid "⚬ Can do copies=\n"
-msgstr ""
+msgstr "⚬ کولای شي کاپيون جوړې کړي=\n"
 
 msgid "⚬ Can collate copies=\n"
-msgstr ""
+msgstr "⚬ کولای شي نسخې سره یوځای کړي=\n"
 
 msgid "⚬ Printer is rejecting jobs=\n"
-msgstr ""
+msgstr "⚬ پرنټر د کارونو ردول=\n"
 
 msgid "⚬ Printer was automatically discovered and added=\n"
-msgstr ""
+msgstr "⚬ پرنټر په اتوماتیک ډول وموندل شو او اضافه شو=\n"
 
 msgid "Idle"
-msgstr ""
+msgstr "بې فعال"
 
 msgid "Printing a Job"
-msgstr ""
+msgstr "د یو کار چاپول"
 
 msgid "Stopped"
-msgstr ""
+msgstr "ودرول شوی"
 
 msgid ""
 "[Printers]\n"
 "No suitable CUPS library found="
 msgstr ""
+"[چاپګران]\n"
+"هیڅ مناسبه د CUPS کتابتون ونه موندل شو="
 
 msgid "[Printers (CUPS)]\n"
-msgstr ""
+msgstr "[پرنټرونه (CUPS)]\n"
 
 msgid ""
 "[Printers]\n"
 "No printers found=\n"
 msgstr ""
+"[چاپګران]\n"
+"هیڅ چاپګر نه دی موندل شوی=\n"
 
 msgid "uarch"
-msgstr ""
+msgstr "یوارچ"
 
 msgctxt "rv-ext"
 msgid "RISC-V 32-bit"
-msgstr ""
+msgstr "RISC-V ۳۲-بټ"
 
 msgctxt "rv-ext"
 msgid "RISC-V 64-bit"
-msgstr ""
+msgstr "RISC-V ۶۴-بټ"
 
 msgctxt "rv-ext"
 msgid "RISC-V 128-bit"
-msgstr ""
+msgstr "RISC-V ۱۲۸-بټ"
 
 msgctxt "rv-ext"
 msgid "Base embedded integer instructions (15 registers)"
-msgstr ""
+msgstr "بنسټیزې د ایمبیډ شوي عددي لارښوونې (15 رجسټرونه)"
 
 msgctxt "rv-ext"
 msgid "Base integer instructions (31 registers)"
-msgstr ""
+msgstr "بنسټیزې عددي لارښوونې (31 رجسټرونه)"
 
 msgctxt "rv-ext"
 msgid "Hardware integer multiply and divide"
-msgstr ""
+msgstr "د هارډویر عددي ضرب او تقسیم"
 
 msgctxt "rv-ext"
 msgid "Atomic memory operations"
-msgstr ""
+msgstr "اتومي حافظې عملیات"
 
 msgctxt "rv-ext"
 msgid "Compressed 16-bit instructions"
-msgstr ""
+msgstr "فشرده 16-bit لارښوونې"
 
 msgctxt "rv-ext"
 msgid "Floating-point instructions, single-precision"
-msgstr ""
+msgstr "د فلوټینګ-پوائنټ لارښوونې، یوه دقت"
 
 msgctxt "rv-ext"
 msgid "Floating-point instructions, double-precision"
-msgstr ""
+msgstr "د فلوټینګ-پوائنټ لارښوونې، دوه دقت"
 
 msgctxt "rv-ext"
 msgid "Floating-point instructions, quad-precision"
-msgstr ""
+msgstr "د فلوټینګ-پوائنټ لارښوونې، څلور دقت"
 
 msgctxt "rv-ext"
 msgid "Bit manipulation instructions"
-msgstr ""
+msgstr "د بټونو د مدیریت لارښوونې"
 
 msgctxt "rv-ext"
 msgid "Vector operations"
-msgstr ""
+msgstr "د ویکټور عملیات"
 
 msgctxt "rv-ext"
 msgid "Scalar Cryptography"
-msgstr ""
+msgstr "اسکالر کریپټوګرافي"
 
 msgctxt "rv-ext"
 msgid "Base Counters and Timers"
-msgstr ""
+msgstr "بنسټیز شمېرونکي او ټایمرونه"
 
 msgctxt "rv-ext"
 msgid "Control and Status Register"
-msgstr ""
+msgstr "د کنټرول او حالت رجسټر"
 
 msgctxt "rv-ext"
 msgid "Instruction-Fetch Fence"
-msgstr ""
+msgstr "د لارښوونې د راټولولو فینس"
 
 msgctxt "rv-ext"
 msgid "Hardware performance counters"
-msgstr ""
+msgstr "د هارډویر د فعالیت شمېرونکي"
 
 msgctxt "rv-ext"
 msgid "Accell Index addresses"
-msgstr ""
+msgstr "د اکسل انډیکس پتې"
 
 msgctxt "rv-ext"
 msgid "Basic bit-manipulation"
-msgstr ""
+msgstr "بنسټیزه د بټونو مدیریت"
 
 msgctxt "rv-ext"
 msgid "Supervisor-level Instructions"
-msgstr ""
+msgstr "د سوپرایزر کچې لارښوونې"
 
 msgctxt "rv-ext"
 msgid "User Mode"
-msgstr ""
+msgstr "د کاروونکي حالت"
 
 msgctxt "rv-ext"
 msgid "Transactional memory"
-msgstr ""
+msgstr "ترانزاکشنل حافظه"
 
 msgctxt "rv-ext"
 msgid "Packed SIMD instructions"
-msgstr ""
+msgstr "بسته شوي SIMD لارښوونې"
 
 msgctxt "rv-ext"
 msgid "Decimal floating-point instructions"
-msgstr ""
+msgstr "د اعشاري فلوټینګ-پوائنټ لارښوونې"
 
 msgctxt "rv-ext"
 msgid "Dynamically translated languages"
-msgstr ""
+msgstr "په ډینامیکي ډول ژباړل شوې ژبې"
 
 msgctxt "rv-ext"
 msgid "User-level interrupts"
-msgstr ""
+msgstr "د کاروونکي کچې مداخلې"
 
 msgid "S390 Processor"
-msgstr ""
+msgstr "S390 پروسیسر"
 
 msgid "ID String"
-msgstr ""
+msgstr "ID سټرینګ"
 
 msgid "SuperH Processor"
-msgstr ""
+msgstr "SuperH پروسیسر"
 
 msgid "Bus Frequency"
-msgstr ""
+msgstr "د بس فریکونسي"
 
 msgid "Module Frequency"
-msgstr ""
+msgstr "د ماډول فریکونسي"
 
 msgid "Unspecified"
-msgstr ""
+msgstr "نه ټاکل شوی"
 
 msgid "Invalid"
-msgstr ""
+msgstr "نامعتبر"
 
 msgid "Row address bits"
-msgstr ""
+msgstr "د قطار پتې بټونه"
 
 msgid "Column address bits"
-msgstr ""
+msgstr "د کالم پتې بټونه"
 
 msgid "Number of rows"
-msgstr ""
+msgstr "د قطارونو شمېر"
 
 msgid "Data width"
-msgstr ""
+msgstr "د معلوماتو عرض"
 
 msgid "Interface signal levels"
-msgstr ""
+msgstr "د انټرفیس د سیګنال کچې"
 
 msgid "Configuration type"
-msgstr ""
+msgstr "د ترتیب ډول"
 
 msgid "Refresh"
-msgstr ""
+msgstr "تازه کړئ"
 
 msgid "Timings"
-msgstr ""
+msgstr "وختونه"
 
 msgid "Voltage"
-msgstr ""
+msgstr "ولټاژ"
 
 msgid "JEDEC Timings"
-msgstr ""
+msgstr "JEDEC وختونه"
 
 msgid "Ranks"
-msgstr ""
+msgstr "رینکونه"
 
 msgid "IO Pins per Chip"
-msgstr ""
+msgstr "د هر چپ لپاره IO پینونه"
 
 msgid "Die count"
-msgstr ""
+msgstr "د ډای شمېر"
 
 msgid "Thermal Sensor"
-msgstr ""
+msgstr "تودوخې سینسر"
 
 msgid "Present"
-msgstr ""
+msgstr "موجود"
 
 msgid "Not present"
-msgstr ""
+msgstr "نه موجود"
 
 msgid "Supported Voltages"
-msgstr ""
+msgstr "ملاتړ شوي ولټاژونه"
 
 msgid "Supported CAS Latencies"
-msgstr ""
+msgstr "ملاتړ شوې CAS ځنډونه"
 
 msgid "XMP Profile"
-msgstr ""
+msgstr "XMP پروفایل"
 
 msgid "Speed"
-msgstr ""
+msgstr "سرعت"
 
 msgid "XMP Timings"
-msgstr ""
+msgstr "XMP ټایمینګونه"
 
 msgid "XMP"
 msgstr "XMP"
 
 msgid "Serial Presence Detect (SPD)"
-msgstr ""
+msgstr "سیریل پریزنس ډیټکټ (SPD)"
 
 msgid "SPD Revision"
-msgstr ""
+msgstr "SPD نسخه"
 
 msgid "Module Vendor"
-msgstr ""
+msgstr "د ماډول جوړونکی"
 
 msgid "DRAM Vendor"
-msgstr ""
+msgstr "د DRAM جوړونکی"
 
 msgid "Manufacturing Date (Year / Week)"
-msgstr ""
+msgstr "د تولید نېټه (کال / اونۍ)"
 
 msgid "NVMe Controller"
-msgstr ""
+msgstr "د NVMe کنټرولر"
 
 msgid "Read Error Rate"
-msgstr ""
+msgstr "د لوستلو د تېروتنې کچه"
 
 msgid "Throughput Performance"
-msgstr ""
+msgstr "د ترلاسه کولو د سرعت فعالیت"
 
 msgid "Spin-Up Time"
-msgstr ""
+msgstr "د څرخېدو د پیل وخت"
 
 msgid "Start/Stop Count"
-msgstr ""
+msgstr "د پیل/بندولو شمېر"
 
 msgid "Reallocated Sector Count"
-msgstr ""
+msgstr "د بیا تخصیص شوو سیکټرونو شمېر"
 
 msgid "Read Channel Margin"
-msgstr ""
+msgstr "د لوستلو چینل حاشیه"
 
 msgid "Seek Error Rate"
-msgstr ""
+msgstr "د سیک ستونزې کچه"
 
 msgid "Seek Timer Performance"
-msgstr ""
+msgstr "د سیک ټایمر فعالیت"
 
 msgid "Power-On Hours"
-msgstr ""
+msgstr "د بریښنا د فعالېدو ساعتونه"
 
 msgid "Spin Retry Count"
-msgstr ""
+msgstr "د څرخېدو د بیا هڅې شمېر"
 
 msgid "Calibration Retry Count"
-msgstr ""
+msgstr "د کالیبریشن د بیا هڅې شمېر"
 
 msgid "Power Cycle Count"
-msgstr ""
+msgstr "د بریښنا د دورې شمېر"
 
 msgid "Soft Read Error Rate"
-msgstr ""
+msgstr "د نرم لوستلو د تېروتنې کچه"
 
 msgid "Runtime Bad Block"
-msgstr ""
+msgstr "د کار پر مهال خراب بلاک"
 
 msgid "End-to-End error"
-msgstr ""
+msgstr "له پیل څخه تر پایه تېروتنه"
 
 msgid "Reported Uncorrectable Errors"
-msgstr ""
+msgstr "راپور شوې نه سمېدونکې تېروتنې"
 
 msgid "Command Timeout"
-msgstr ""
+msgstr "د کمانډ د وخت تېرېدل"
 
 msgid "High Fly Writes"
-msgstr ""
+msgstr "لوړ فلای لیکنې"
 
 msgid "Airflow Temperature"
-msgstr ""
+msgstr "د هوا جریان تودوخه"
 
 msgid "G-sense Error Rate"
-msgstr ""
+msgstr "د G-sense د تېروتنې کچه"
 
 msgid "Power-off Retract Count"
-msgstr ""
+msgstr "د بریښنا د بندېدو پر مهال د عقب کشېدو شمېر"
 
 msgid "Load Cycle Count"
-msgstr ""
+msgstr "د بار د دورې شمېر"
 
 msgid "Temperature"
-msgstr ""
+msgstr "تودوخه"
 
 msgid "Hardware ECC Recovered"
-msgstr ""
+msgstr "د هارډویر ECC بیا ترلاسه شو"
 
 msgid "Reallocation Event Count"
-msgstr ""
+msgstr "د بیا ټاکلو پېښو شمېر"
 
 msgid "Current Pending Sector Count"
-msgstr ""
+msgstr "د اوسنیو په تمه سیکټرونو شمېر"
 
 msgid "Uncorrectable Sector Count"
-msgstr ""
+msgstr "د نه سمېدونکو سیکټرونو شمېر"
 
 msgid "UltraDMA CRC Error Count"
-msgstr ""
+msgstr "د UltraDMA CRC د تېروتنو شمېر"
 
 msgid "Multi-Zone Error Rate"
-msgstr ""
+msgstr "د څو زونونو د تېروتنې کچه"
 
 msgid "Run Out Cancel"
-msgstr ""
+msgstr "د پای ته رسېدو له امله لغوه کول"
 
 msgid "Flying Height"
-msgstr ""
+msgstr "د الوتنې لوړوالی"
 
 msgid "Spin High Current"
-msgstr ""
+msgstr "د سپین لوړ جریان"
 
 msgid "Spin Buzz"
-msgstr ""
+msgstr "د سپین بز"
 
 msgid "Offline Seek Performance"
-msgstr ""
+msgstr "د آفلاین سیک غوره‌والی"
 
 msgid "Disk Shift"
-msgstr ""
+msgstr "ډسک Shift"
 
 msgid "G-Sense Error Rate"
-msgstr ""
+msgstr "د G-Sense د تېروتنې کچه"
 
 msgid "Loaded Hours"
-msgstr ""
+msgstr "د بارولو ساعتونه"
 
 msgid "Load/Unload Retry Count"
-msgstr ""
+msgstr "د بارولو/خالي کولو د بیا هڅو شمېر"
 
 msgid "Load Friction"
-msgstr ""
+msgstr "د بار اصطکاک"
 
 msgid "Load/Unload Cycle Count"
-msgstr ""
+msgstr "د بارولو/خالي کولو د دورې شمېر"
 
 msgid "Load-in time"
-msgstr ""
+msgstr "د بارولو وخت"
 
 msgid "Torque Amplification Count"
-msgstr ""
+msgstr "د ټارک د زیاتولو شمېر"
 
 msgid "Power-Off Retract Count"
-msgstr ""
+msgstr "د بریښنا قطعېدو پر مهال د عقب کشېدو شمېر"
 
 msgid "GMR Head Amplitude"
-msgstr ""
+msgstr "د GMR سر د امپلیټیوډ"
 
 msgid "Endurance Remaining"
-msgstr ""
+msgstr "پاتې زغم"
 
 msgid "Good Block Rate"
-msgstr ""
+msgstr "د ښه بلاک کچه"
 
 msgid "Head Flying Hours"
-msgstr ""
+msgstr "د سر د الوتنې ساعتونه"
 
 msgid "Read Error Retry Rate"
-msgstr ""
+msgstr "د لوستلو د تېروتنې د بیا هڅې کچه"
 
 msgid "Total LBAs Written"
-msgstr ""
+msgstr "ټول لیکل شوي LBAs"
 
 msgid "Total LBAs Read"
-msgstr ""
+msgstr "ټول لوستل شوي LBAs"
 
 msgid "Wear leveling Count"
-msgstr ""
+msgstr "د ویئر لیولینګ شمېر"
 
 msgid "Total Used Reserved Block Count"
-msgstr ""
+msgstr "ټول کارول شوي رزرو شوي بلاکونو شمېر"
 
 msgid "Total Program Fail Count"
-msgstr ""
+msgstr "ټول د پروګرام کولو د ناکامۍ شمېر"
 
 msgid "Total Erase Fail Count"
-msgstr ""
+msgstr "ټول د محو کولو د ناکامۍ شمېر"
 
 msgid "Available Reserved Space"
-msgstr ""
+msgstr "شته رزرو شوی ځای"
 
 msgid "Program Fail Count"
-msgstr ""
+msgstr "د پروګرام کولو د ناکامۍ شمېر"
 
 msgid "Erase Fail Count"
-msgstr ""
+msgstr "د محو کولو د ناکامۍ شمېر"
 
 msgid "TA Counter Increased"
-msgstr ""
+msgstr "د TA شمېرونکی زیات شو"
 
 msgid "Total Unused Reserved Block Count"
-msgstr ""
+msgstr "ټول نه کارول شوي رزرو شوي بلاکونو شمېر"
 
 msgid ""
 "\n"
@@ -3001,31 +3109,33 @@ msgstr ""
 "[UDisks2]\n"
 
 msgid "Removable"
-msgstr ""
+msgstr "لرې کېدونکی"
 
 msgid "Fixed"
-msgstr ""
+msgstr "ثابت"
 
 msgid "Ejectable"
-msgstr ""
+msgstr "وتلو وړ"
 
 msgid "Self-monitoring (S.M.A.R.T.)"
-msgstr ""
+msgstr "ځان-څارنه (S.M.A.R.T.)"
 
 msgid "Power Management"
-msgstr ""
+msgstr "د بریښنا مدیریت"
 
 msgid "Advanced Power Management"
-msgstr ""
+msgstr "پرمختللی د بریښنا مدیریت"
 
 msgid "Automatic Acoustic Management"
-msgstr ""
+msgstr "اتوماتیک اکوسټیک مدیریت"
 
 #, c-format
 msgid ""
 "[Drive Information]\n"
 "Model=%s\n"
 msgstr ""
+"[د ډرایو معلومات]\n"
+"ماډل=%s\n"
 
 #, c-format
 msgid ""
@@ -3035,24 +3145,31 @@ msgid ""
 "Size=%s\n"
 "Features=%s\n"
 msgstr ""
+"بیاکتنه=%s\n"
+"د بلاک وسیله=%s\n"
+"سیریال=%s\n"
+"اندازه=%s\n"
+"ځانګړنې=%s\n"
 
 #, c-format
 msgid "Rotation Rate=%d RPM\n"
-msgstr ""
+msgstr "د څرخېدو کچه=%d RPM\n"
 
 #, c-format
 msgid ""
 "Media=%s\n"
 "Media compatibility=%s\n"
 msgstr ""
+"میډیا=%s\n"
+"د میډیا سازګاري=%s\n"
 
 #, c-format
 msgid "I/F Speed=%s, %s (%llu MHz)\n"
-msgstr ""
+msgstr "I/F سرعت=%s، %s (%llu MHz)\n"
 
 #, c-format
 msgid "Connection bus=%s\n"
-msgstr ""
+msgstr "د نښلونې بس=%s\n"
 
 msgid "WWN"
 msgstr "WWN"
@@ -3071,18 +3188,18 @@ msgid "IEEE OUI"
 msgstr "IEEE OUI"
 
 msgid "Lifetime exceeded"
-msgstr ""
+msgstr "د ژوند موده تېره شوې"
 
 msgid "Normal"
-msgstr ""
+msgstr "نورمال"
 
 #, c-format
 msgid "Warning >80%% used"
-msgstr ""
+msgstr "خبرداری: له 80%% څخه زیات کارول شوی"
 
 #, c-format
 msgid "Failing >90%% used"
-msgstr ""
+msgstr "ناکامي: له 90%% څخه زیات کارول شوی"
 
 #, c-format
 msgid ""
@@ -3092,6 +3209,11 @@ msgid ""
 "MLC Flash Status=%s\n"
 "Pre EOL Status=%s\n"
 msgstr ""
+"[د ځان څارنې ExtCSD]\n"
+"د تولید نېټه=%s\n"
+"د SLC فلیش حالت=%s\n"
+"د MLC فلیش حالت=%s\n"
+"د EOL څخه مخکې حالت=%s\n"
 
 #, c-format
 msgid ""
@@ -3101,9 +3223,14 @@ msgid ""
 "Power on time=%lld days %lld hours\n"
 "Temperature=%d°C\n"
 msgstr ""
+"[ځان څارنه (S.M.A.R.T.)]\n"
+"حالت=%s\n"
+"خراب سیکټورونه=%lld\n"
+"د بریښنا د فعالېدو وخت=%lld ورځې %lld ساعتونه\n"
+"تودوخه=%d°C\n"
 
 msgid "Failing"
-msgstr ""
+msgstr "ناکامېدل"
 
 msgid "OK"
 msgstr "OK"
@@ -3112,17 +3239,21 @@ msgid ""
 "[S.M.A.R.T. Attributes]\n"
 "Attribute=<tt>Value</tt>\n"
 msgstr ""
+"[د S.M.A.R.T. ځانګړنې]\n"
+"ځانګړنه=<tt>ارزښت</tt>\n"
 
 msgid ""
 "[S.M.A.R.T. Attributes]\n"
 "Attribute=<tt>Value      / Normalized / Worst / Threshold</tt>\n"
 msgstr ""
+"[د S.M.A.R.T. ځانګړنې]\n"
+"ځانګړنه=<tt>ارزښت      / نورمال شوی / تر ټولو بد / حد</tt>\n"
 
 #, c-format
 msgid "%lld sector"
 msgid_plural "%lld sectors"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%lld سکتور"
+msgstr[1] "%lld سکتورونه"
 
 #, c-format
 msgid "%s=<tt>%s</tt>\n"
@@ -3137,21 +3268,27 @@ msgid ""
 "[Partition table]\n"
 "Type=%s\n"
 msgstr ""
+"[د پارټیشن جدول]\n"
+"ډول=%s\n"
 
 #, c-format
 msgid "Partition %s=%s\n"
-msgstr ""
+msgstr "پارټیشن %s=%s\n"
 
 msgid ""
 "\n"
 "[SCSI Disks]\n"
 msgstr ""
+"\n"
+"[SCSI ډیسکونه]\n"
 
 #, c-format
 msgid ""
 "[Device Information]\n"
 "Model=%s\n"
 msgstr ""
+"[د وسیلې معلومات]\n"
+"ماډل=%s\n"
 
 #, c-format
 msgid ""
@@ -3163,15 +3300,24 @@ msgid ""
 "ID=%d\n"
 "LUN=%d\n"
 msgstr ""
+"ډول=%s\n"
+"نسخه=%s\n"
+"[SCSI کنټرولر]\n"
+"کنټرولر=scsi%d\n"
+"چینل=%d\n"
+"ID=%d\n"
+"LUN=%d\n"
 
 msgid ""
 "\n"
 "[IDE Disks]\n"
 msgstr ""
+"\n"
+"[IDE ډیسکونه]\n"
 
 #, c-format
 msgid "Driver=%s\n"
-msgstr ""
+msgstr "ډرایور=%s\n"
 
 #, c-format
 msgid ""
@@ -3179,6 +3325,9 @@ msgid ""
 "Media=%s\n"
 "Cache=%dkb\n"
 msgstr ""
+"د وسیلې نوم=hd%c\n"
+"میډیا=%s\n"
+"کیش=%dkb\n"
 
 #, c-format
 msgid ""
@@ -3186,118 +3335,125 @@ msgid ""
 "Physical=%s\n"
 "Logical=%s\n"
 msgstr ""
+"[هندسه]\n"
+"فزیکي=%s\n"
+"منطقي=%s\n"
 
 #, c-format
 msgid ""
 "[Capabilities]\n"
 "%s"
 msgstr ""
+"[وړتیاوې]\n"
+"%s"
 
 #, c-format
 msgid ""
 "[Speeds]\n"
 "%s"
 msgstr ""
+"[سرعتونه]\n"
+"%s"
 
 msgid "Sub-class"
-msgstr ""
+msgstr "فرعي ټولګی"
 
 msgid "Mb/s"
 msgstr "Mb/s"
 
 msgid "Manufacturer"
-msgstr ""
+msgstr "جوړونکی"
 
 msgid "Max Current"
-msgstr ""
+msgstr "اعظمي جریان"
 
 msgid "mA"
 msgstr "mA"
 
 msgid "USB Version"
-msgstr ""
+msgstr "د USB نسخه"
 
 msgid "Device Version"
-msgstr ""
+msgstr "د وسیلې نسخه"
 
 msgid "No USB devices found."
-msgstr ""
+msgstr "هیڅ USB وسایل ونه موندل شول."
 
 msgid "Model Name"
-msgstr ""
+msgstr "د ماډل نوم"
 
 msgid "Family, model, stepping"
-msgstr ""
+msgstr "کورنۍ، ماډل، سټیپینګ"
 
 msgid "Microcode Version"
-msgstr ""
+msgstr "د مایکروکوډ نسخه"
 
 msgid "Configuration"
-msgstr ""
+msgstr "ترتیبات"
 
 msgid "Cache Size"
-msgstr ""
+msgstr "د کیش اندازه"
 
 msgid "kb"
 msgstr "kb"
 
 msgid "Bug Workarounds"
-msgstr ""
+msgstr "د باګ حل لارې"
 
 msgid "Socket Information"
-msgstr ""
+msgstr "د ساکټ معلومات"
 
 msgid "CPU Socket"
-msgstr ""
+msgstr "د CPU ساکټ"
 
 msgid "External Clock"
-msgstr ""
+msgstr "بهرنی کلاک"
 
 msgid "Max Frequency"
-msgstr ""
+msgstr "اعظمي فریکونسي"
 
 msgid "Package Information"
-msgstr ""
+msgstr "د پیکج معلومات"
 
 msgctxt "x86-flag"
 msgid "Onboard FPU (floating point support)"
-msgstr ""
+msgstr "د بورډ پر سر FPU (د فلوټینګ پوائنټ ملاتړ)"
 
 msgctxt "x86-flag"
 msgid "Virtual 8086 mode enhancements"
-msgstr ""
+msgstr "د ویرچوال 8086 حالت ښه والي"
 
 msgctxt "x86-flag"
 msgid "Debugging Extensions (CR4.DE)"
-msgstr ""
+msgstr "د ډیبګ کولو غځونې (CR4.DE)"
 
 msgctxt "x86-flag"
 msgid "Page Size Extensions (4MB memory pages)"
-msgstr ""
+msgstr "د پاڼې اندازې غځونې (د 4MB حافظې پاڼې)"
 
 msgctxt "x86-flag"
 msgid "Time Stamp Counter (RDTSC)"
-msgstr ""
+msgstr "د وخت نښې شمېرونکی (RDTSC)"
 
 msgctxt "x86-flag"
 msgid "Model-Specific Registers (RDMSR, WRMSR)"
-msgstr ""
+msgstr "د ماډل ځانګړي رجسټرونه (RDMSR, WRMSR)"
 
 msgctxt "x86-flag"
 msgid "Physical Address Extensions (support for more than 4GB of RAM)"
-msgstr ""
+msgstr "د فزیکي پتې غځونې (د 4GB څخه ډېر RAM لپاره ملاتړ)"
 
 msgctxt "x86-flag"
 msgid "Machine Check Exception"
-msgstr ""
+msgstr "د ماشین د کتنې استثنا"
 
 msgctxt "x86-flag"
 msgid "CMPXCHG8 instruction (64-bit compare-and-swap)"
-msgstr ""
+msgstr "د CMPXCHG8 لارښوونه (64-بټه پرتله او بدلون)"
 
 msgctxt "x86-flag"
 msgid "Onboard APIC"
-msgstr ""
+msgstr "د بورډ دننه APIC"
 
 msgctxt "x86-flag"
 msgid "SYSENTER/SYSEXIT"
@@ -3305,49 +3461,51 @@ msgstr "SYSENTER/SYSEXIT"
 
 msgctxt "x86-flag"
 msgid "Memory Type Range Registers"
-msgstr ""
+msgstr "د حافظې د ډول د حد راجسټرونه"
 
 msgctxt "x86-flag"
 msgid "Page Global Enable (global bit in PDEs and PTEs)"
-msgstr ""
+msgstr "د پاڼې نړیوال فعالول (په PDEs او PTEs کې نړیوال بټ)"
 
 msgctxt "x86-flag"
 msgid "Machine Check Architecture"
-msgstr ""
+msgstr "د ماشین د کتنې معماري"
 
 msgctxt "x86-flag"
 msgid "CMOV instructions (conditional move) (also FCMOV)"
-msgstr ""
+msgstr "د CMOV لارښوونې (شرطي لېږد) (همدارنګه FCMOV)"
 
 msgctxt "x86-flag"
 msgid "Page Attribute Table"
-msgstr ""
+msgstr "د پاڼې د ځانګړتیاوو جدول"
 
 msgctxt "x86-flag"
 msgid "36-bit PSEs (huge pages)"
-msgstr ""
+msgstr "36-بټه PSEs (لویې پاڼې)"
 
 msgctxt "x86-flag"
 msgid "Processor serial number"
-msgstr ""
+msgstr "د پروسیسر سیریال شمېره"
 
 msgctxt "x86-flag"
 msgid "Cache Line Flush instruction"
-msgstr ""
+msgstr "د کیش د کرښې فلش لارښوونه"
 
 msgctxt "x86-flag"
 msgid ""
 "Debug Store (buffer for debugging and profiling instructions), or "
 "alternately: digital thermal sensor"
 msgstr ""
+"د ډیبګ ذخیره (د ډیبګ کولو او پروفایل کولو لارښوونو لپاره بفر)، یا په بدیل "
+"ډول: ډیجیټل تودوخې سینسر"
 
 msgctxt "x86-flag"
 msgid "ACPI via MSR (temperature monitoring and clock speed modulation)"
-msgstr ""
+msgstr "ACPI د MSR له لارې (د تودوخې څارنه او د ساعت د سرعت ماډولیشن)"
 
 msgctxt "x86-flag"
 msgid "Multimedia Extensions"
-msgstr ""
+msgstr "څو رسنیزې غځونې"
 
 msgctxt "x86-flag"
 msgid "FXSAVE/FXRSTOR, CR4.OSFXSR"
@@ -3355,7 +3513,7 @@ msgstr "FXSAVE/FXRSTOR, CR4.OSFXSR"
 
 msgctxt "x86-flag"
 msgid "Intel SSE vector instructions"
-msgstr ""
+msgstr "د Intel SSE ویکټور لارښوونې"
 
 msgctxt "x86-flag"
 msgid "SSE2"
@@ -3363,153 +3521,157 @@ msgstr "SSE2"
 
 msgctxt "x86-flag"
 msgid "CPU self snoop"
-msgstr ""
+msgstr "د CPU ځان سنوپ"
 
 msgctxt "x86-flag"
 msgid "Hyper-Threading"
-msgstr ""
+msgstr "هایپر-تړل"
 
 msgctxt "x86-flag"
 msgid "Automatic clock control (Thermal Monitor)"
-msgstr ""
+msgstr "اتوماتیک د ساعت کنټرول (Thermal Monitor)"
 
 msgctxt "x86-flag"
 msgid ""
 "Intel Itanium Architecture 64-bit (not to be confused with Intel's 64-bit x86"
 " architecture with flag x86-64 or \"AMD64\" bit indicated by flag lm)"
 msgstr ""
+"د Intel Itanium معماري ۶۴-بټ (د Intel له ۶۴-بټ x86 معمارۍ سره چې د x86-64 "
+"فلګ یا د lm فلګ لخوا ښودل شوی \"AMD64\" بټ لري، یو نه باید ګډ شي)"
 
 msgctxt "x86-flag"
 msgid "Pending Break Enable (PBE# pin) wakeup support"
-msgstr ""
+msgstr "د Pending Break Enable (PBE# پین) د ویژاړېدو ملاتړ"
 
 msgctxt "x86-flag"
 msgid "SYSCALL (Fast System Call) and SYSRET (Return From Fast System Call)"
-msgstr ""
+msgstr "SYSCALL (Fast System Call) او SYSRET (Return From Fast System Call)"
 
 msgctxt "x86-flag"
 msgid "Multiprocessing Capable."
-msgstr ""
+msgstr "د څو پروسس کولو وړ."
 
 msgctxt "x86-flag"
 msgid "Execute Disable"
-msgstr ""
+msgstr "اجرا معطل کړه"
 
 msgctxt "x86-flag"
 msgid "AMD MMX extensions"
-msgstr ""
+msgstr "د AMD MMX غځونې"
 
 msgctxt "x86-flag"
 msgid "FXSAVE/FXRSTOR optimizations"
-msgstr ""
+msgstr "د FXSAVE/FXRSTOR غوره کولونه"
 
 msgctxt "x86-flag"
 msgid "One GB pages (allows hugepagesz=1G)"
-msgstr ""
+msgstr "یو GB پاڼې (د hugepagesz=1G اجازه ورکوي)"
 
 msgctxt "x86-flag"
 msgid "Read Time-Stamp Counter and Processor ID"
-msgstr ""
+msgstr "د لوستلو د وخت-ټامپ کاونټر او د پروسیسور ID"
 
 msgctxt "x86-flag"
 msgid "Long Mode (x86-64: amd64, also known as Intel 64, i.e. 64-bit capable)"
 msgstr ""
+"اوږد حالت (x86-64: amd64، چې د Intel 64 په نوم هم پېژندل کېږي، یعنې د 64-بټ "
+"وړ)"
 
 msgctxt "x86-flag"
 msgid "3DNow! (AMD vector instructions, competing with Intel's SSE1)"
-msgstr ""
+msgstr "3DNow! (د AMD ویکتور لارښوونې، چې د Intel د SSE1 سره سیالي کوي)"
 
 msgctxt "x86-flag"
 msgid "AMD 3DNow! extensions"
-msgstr ""
+msgstr "د AMD 3DNow! غځونې"
 
 msgctxt "x86-flag"
 msgid "CPU in recovery mode"
-msgstr ""
+msgstr "CPU په بیا رغونې حالت کې"
 
 msgctxt "x86-flag"
 msgid "Longrun power control"
-msgstr ""
+msgstr "د اوږدمهاله کارونې د بریښنا کنټرول"
 
 msgctxt "x86-flag"
 msgid "LongRun table interface"
-msgstr ""
+msgstr "د LongRun جدول انټرفیس"
 
 msgctxt "x86-flag"
 msgid "Cyrix MMX extensions"
-msgstr ""
+msgstr "د Cyrix MMX غځونې"
 
 msgctxt "x86-flag"
 msgid "AMD K6 nonstandard MTRRs"
-msgstr ""
+msgstr "د AMD K6 غیرمعیاري MTRRs"
 
 msgctxt "x86-flag"
 msgid "Cyrix ARRs (= MTRRs)"
-msgstr ""
+msgstr "د Cyrix ARRs (= MTRRs)"
 
 msgctxt "x86-flag"
 msgid "Centaur MCRs (= MTRRs)"
-msgstr ""
+msgstr "سینټور MCRs (= MTRRs)"
 
 msgctxt "x86-flag"
 msgid "TSC ticks at a constant rate"
-msgstr ""
+msgstr "TSC په ثابته کچه ټکي نیسي"
 
 msgctxt "x86-flag"
 msgid "SMP kernel running on UP"
-msgstr ""
+msgstr "SMP کرنل چې پر UP چلېږي"
 
 msgctxt "x86-flag"
 msgid "Always-Running Timer"
-msgstr ""
+msgstr "تل-چلېدونکی ټایمر"
 
 msgctxt "x86-flag"
 msgid "Intel Architectural PerfMon"
-msgstr ""
+msgstr "اینټل معماري پرفمون"
 
 msgctxt "x86-flag"
 msgid "Precise-Event Based Sampling"
-msgstr ""
+msgstr "د دقیقو پېښو پر بنسټ نمونه اخیستنه"
 
 msgctxt "x86-flag"
 msgid "Branch Trace Store"
-msgstr ""
+msgstr "د څانګې د تعقیب ذخیره"
 
 msgctxt "x86-flag"
 msgid "rep microcode works well"
-msgstr ""
+msgstr "rep مایکروکوډ ښه کار کوي"
 
 msgctxt "x86-flag"
 msgid "AMD accumulated power mechanism"
-msgstr ""
+msgstr "AMD د راټول شوي توان میکانیزم"
 
 msgctxt "x86-flag"
 msgid "The NOPL (0F 1F) instructions"
-msgstr ""
+msgstr "NOPL (0F 1F) لارښوونې"
 
 msgctxt "x86-flag"
 msgid "cpu topology enum extensions"
-msgstr ""
+msgstr "د cpu topology enum پراختیاوې"
 
 msgctxt "x86-flag"
 msgid "TSC is known to be reliable"
-msgstr ""
+msgstr "TSC باوري ګڼل کېږي"
 
 msgctxt "x86-flag"
 msgid "TSC does not stop in C states"
-msgstr ""
+msgstr "TSC په C حالتونو کې نه ودروي"
 
 msgctxt "x86-flag"
 msgid "CPU has CPUID instruction itself"
-msgstr ""
+msgstr "CPU خپله CPUID لارښوونه لري"
 
 msgctxt "x86-flag"
 msgid "has extended APICID (8 bits)"
-msgstr ""
+msgstr "پراخه شوی APICID (8 بټونه) لري"
 
 msgctxt "x86-flag"
 msgid "multi-node processor"
-msgstr ""
+msgstr "څو-نوډه پروسیسر"
 
 msgctxt "x86-flag"
 msgid "APERFMPERF"
@@ -3517,73 +3679,73 @@ msgstr "APERFMPERF"
 
 msgctxt "x86-flag"
 msgid "Non lazy FPU restore"
-msgstr ""
+msgstr "غیر-تنبل FPU بیا رغونه"
 
 msgctxt "x86-flag"
 msgid "TSC doesn't stop in S3 state"
-msgstr ""
+msgstr "TSC په S3 حالت کې نه ودروي"
 
 msgctxt "x86-flag"
 msgid "TSC has known frequency"
-msgstr ""
+msgstr "TSC معلوم فریکونسي لري"
 
 msgctxt "x86-flag"
 msgid "CPU has recoverable machine checks"
-msgstr ""
+msgstr "CPU د بیا رغیدو وړ ماشین چیکونه لري"
 
 msgctxt "x86-flag"
 msgid "SSE-3 (\"Prescott New Instructions\")"
-msgstr ""
+msgstr "SSE-3 («پرسکاټ نوي لارښوونې»)"
 
 msgctxt "x86-flag"
 msgid ""
 "Perform a Carry-Less Multiplication of Quadword instruction - accelerator for"
 " GCM)"
-msgstr ""
+msgstr "د Quadword لارښوونې Carry-Less ضرب ترسره کړئ - د GCM لپاره اکسلیریټر)"
 
 msgctxt "x86-flag"
 msgid "64-bit Debug Store"
-msgstr ""
+msgstr "64-بټ Debug Store"
 
 msgctxt "x86-flag"
 msgid "Monitor/Mwait support (Intel SSE3 supplements)"
-msgstr ""
+msgstr "Monitor/Mwait ملاتړ (د Intel SSE3 تکمیلات)"
 
 msgctxt "x86-flag"
 msgid "CPL Qual. Debug Store"
-msgstr ""
+msgstr "CPL کوالیټي ډیبګ سټور"
 
 msgctxt "x86-flag"
 msgid "Hardware virtualization, Intel VMX"
-msgstr ""
+msgstr "د هارډویر مجازی کول، Intel VMX"
 
 msgctxt "x86-flag"
 msgid "Safer mode TXT (TPM support)"
-msgstr ""
+msgstr "خوندي حالت TXT (د TPM ملاتړ)"
 
 msgctxt "x86-flag"
 msgid "Enhanced SpeedStep"
-msgstr ""
+msgstr "لوړ شوی SpeedStep"
 
 msgctxt "x86-flag"
 msgid "Thermal Monitor 2"
-msgstr ""
+msgstr "ترمال مانیټر 2"
 
 msgctxt "x86-flag"
 msgid "Supplemental SSE-3"
-msgstr ""
+msgstr "اضافي SSE-3"
 
 msgctxt "x86-flag"
 msgid "Context ID"
-msgstr ""
+msgstr "کانټیکسټ ID"
 
 msgctxt "x86-flag"
 msgid "silicon debug"
-msgstr ""
+msgstr "سیلیکون ډیبګ"
 
 msgctxt "x86-flag"
 msgid "Fused multiply-add"
-msgstr ""
+msgstr "یوځای شوی ضرب-جمع"
 
 msgctxt "x86-flag"
 msgid "CMPXCHG16B"
@@ -3591,19 +3753,19 @@ msgstr "CMPXCHG16B"
 
 msgctxt "x86-flag"
 msgid "Send Task Priority Messages"
-msgstr ""
+msgstr "د دندې د لومړیتوب پیغامونه ولېږل"
 
 msgctxt "x86-flag"
 msgid "Performance Capabilities"
-msgstr ""
+msgstr "د فعالیت وړتیاوې"
 
 msgctxt "x86-flag"
 msgid "Process Context Identifiers"
-msgstr ""
+msgstr "د پروسس د زمینې پېژندونکي"
 
 msgctxt "x86-flag"
 msgid "Direct Cache Access"
-msgstr ""
+msgstr "مستقیم کېش لاسرسی"
 
 msgctxt "x86-flag"
 msgid "SSE-4.1"
@@ -3619,109 +3781,115 @@ msgstr "x2APIC"
 
 msgctxt "x86-flag"
 msgid "Move Data After Swapping Bytes instruction"
-msgstr ""
+msgstr "د بایټونو د تبادلې وروسته د معلوماتو د حرکت لارښوونه"
 
 msgctxt "x86-flag"
 msgid ""
 "Return the Count of Number of Bits Set to 1 instruction (Hamming weight, i.e."
 " bit count)"
 msgstr ""
+"د ۱ ته ټاکل شوو بټونو د شمېر د شمېر بیرته راګرځولو لارښوونه (د هامینګ وزن، "
+"یعنې د بټونو شمېر)"
 
 msgctxt "x86-flag"
 msgid "Tsc deadline timer"
-msgstr ""
+msgstr "د Tsc د مهلت ټایمر"
 
 msgctxt "x86-flag"
 msgid "Advanced Encryption Standard"
-msgstr ""
+msgstr "پرمختللی د کوډ کولو معیار"
 
 msgctxt "x86-flag"
 msgid "Advanced Encryption Standard (New Instructions)"
-msgstr ""
+msgstr "پرمختللی د کوډ کولو معیار (نوي لارښوونې)"
 
 msgctxt "x86-flag"
 msgid "Save Processor Extended States: also provides XGETBY,XRSTOR,XSETBY"
 msgstr ""
+"د پروسسور پراخ شوي حالتونه خوندي کول: همدارنګه XGETBY، XRSTOR، XSETBY "
+"برابروي"
 
 msgctxt "x86-flag"
 msgid "Advanced Vector Extensions"
-msgstr ""
+msgstr "پرمختللي ویکټر پراختیاوې"
 
 msgctxt "x86-flag"
 msgid "16-bit fp conversions (CVT16)"
-msgstr ""
+msgstr "د ۱۶-بټ fp انتقالونه (CVT16)"
 
 msgctxt "x86-flag"
 msgid "Read Random Number from hardware random number generator instruction"
-msgstr ""
+msgstr "له هارډویر تصادفي عدد جوړونکي څخه تصادفي عدد لوستلو لارښوونه"
 
 msgctxt "x86-flag"
 msgid "Running on a hypervisor"
-msgstr ""
+msgstr "پر هایپروویزور کې چلېدل"
 
 msgctxt "x86-flag"
 msgid "Random Number Generator present (xstore)"
-msgstr ""
+msgstr "تصادفي عدد جوړونکی شته (xstore)"
 
 msgctxt "x86-flag"
 msgid "Random Number Generator enabled"
-msgstr ""
+msgstr "د تصادفي عدد جوړونکی فعال شوی"
 
 msgctxt "x86-flag"
 msgid "on-CPU crypto (xcrypt)"
-msgstr ""
+msgstr "پر CPU کریپټو (xcrypt)"
 
 msgctxt "x86-flag"
 msgid "on-CPU crypto enabled"
-msgstr ""
+msgstr "پر CPU کریپټو فعال شوی"
 
 msgctxt "x86-flag"
 msgid "Advanced Cryptography Engine v2"
-msgstr ""
+msgstr "پرمختللی د کریپټوګرافي انجن v2"
 
 msgctxt "x86-flag"
 msgid "ACE v2 enabled"
-msgstr ""
+msgstr "ACE v2 فعال شوی"
 
 msgctxt "x86-flag"
 msgid "PadLock Hash Engine"
-msgstr ""
+msgstr "PadLock هش انجن"
 
 msgctxt "x86-flag"
 msgid "PHE enabled"
-msgstr ""
+msgstr "PHE فعال شوی"
 
 msgctxt "x86-flag"
 msgid "PadLock Montgomery Multiplier"
-msgstr ""
+msgstr "PadLock مونټګومري ضرب کوونکی"
 
 msgctxt "x86-flag"
 msgid "PMM enabled"
-msgstr ""
+msgstr "PMM فعال شوی"
 
 msgctxt "x86-flag"
 msgid "Load AH from Flags (LAHF) and Store AH into Flags (SAHF) in long mode"
 msgstr ""
+"په اوږد حالت کې AH له فلګونو څخه بار کړه (LAHF) او AH په فلګونو کې ذخیره کړه"
+" (SAHF)"
 
 msgctxt "x86-flag"
 msgid "If yes HyperThreading not valid"
-msgstr ""
+msgstr "که هو، HyperThreading معتبر نه دی"
 
 msgctxt "x86-flag"
 msgid "\"Secure virtual machine\": AMD-V"
-msgstr ""
+msgstr "\"امنه مجازي ماشین\": AMD-V"
 
 msgctxt "x86-flag"
 msgid "Extended APIC space"
-msgstr ""
+msgstr "پراخ شوی APIC فضا"
 
 msgctxt "x86-flag"
 msgid "CR8 in 32-bit mode"
-msgstr ""
+msgstr "CR8 په 32-بټ حالت کې"
 
 msgctxt "x86-flag"
 msgid "Advanced Bit Manipulation"
-msgstr ""
+msgstr "پرمختللې د بټونو مدیریت"
 
 msgctxt "x86-flag"
 msgid "SSE-4A"
@@ -3732,292 +3900,296 @@ msgid ""
 "indicates if a GP exception is generated when some legacy SSE instructions "
 "operate on unaligned data"
 msgstr ""
+"ښیي چې آیا د GP استثنا رامنځته کیږي کله چې ځینې پخواني SSE لارښوونې پر "
+"ناهمغږو معلوماتو کار وکړي"
 
 msgctxt "x86-flag"
 msgid "3DNow prefetch instructions"
-msgstr ""
+msgstr "د 3DNow مخکیني ترلاسه کولو لارښوونې"
 
 msgctxt "x86-flag"
 msgid ""
 "indicates OS Visible Workaround, which allows the OS to work around processor"
 " errata."
 msgstr ""
+"د OS د لیدل کیدونکي حل لارې ښیي، چې OS ته اجازه ورکوي د پروسیسور د تېروتنو "
+"شاوخوا کار وکړي."
 
 msgctxt "x86-flag"
 msgid "Instruction Based Sampling"
-msgstr ""
+msgstr "د لارښوونو پر بنسټ نمونه اخیستنه"
 
 msgctxt "x86-flag"
 msgid "extended AVX instructions"
-msgstr ""
+msgstr "پراخ شوې AVX لارښوونې"
 
 msgctxt "x86-flag"
 msgid "SKINIT/STGI instructions"
-msgstr ""
+msgstr "SKINIT/STGI لارښوونې"
 
 msgctxt "x86-flag"
 msgid "Watchdog timer"
-msgstr ""
+msgstr "واچډاګ ټایمر"
 
 msgctxt "x86-flag"
 msgid "Light Weight Profiling"
-msgstr ""
+msgstr "سپک وزن پروفایلینګ"
 
 msgctxt "x86-flag"
 msgid "4 operands MAC instructions"
-msgstr ""
+msgstr "د 4 عملیاتي توکو MAC لارښوونې"
 
 msgctxt "x86-flag"
 msgid "translation cache extension"
-msgstr ""
+msgstr "د ژباړې کیش پراخونه"
 
 msgctxt "x86-flag"
 msgid "NodeId MSR"
-msgstr ""
+msgstr "د نوډ شمېره MSR"
 
 msgctxt "x86-flag"
 msgid "Trailing Bit Manipulation"
-msgstr ""
+msgstr "د شاته بټ لاسوهنه"
 
 msgctxt "x86-flag"
 msgid "Topology Extensions CPUID leafs"
-msgstr ""
+msgstr "د ټوپولوژي پراخونه CPUID پاڼې"
 
 msgctxt "x86-flag"
 msgid "Core Performance Counter Extensions"
-msgstr ""
+msgstr "د کور فعالیت شمېرونکي پراخونه"
 
 msgctxt "x86-flag"
 msgid "NB Performance Counter Extensions"
-msgstr ""
+msgstr "د NB فعالیت شمېرونکي پراخونه"
 
 msgctxt "x86-flag"
 msgid "data breakpoint extension"
-msgstr ""
+msgstr "د ډاټا بریکپوینټ پراخونه"
 
 msgctxt "x86-flag"
 msgid "performance time-stamp counter"
-msgstr ""
+msgstr "د فعالیت د وخت-ټامپ شمېرونکی"
 
 msgctxt "x86-flag"
 msgid "L2 Performance Counter Extensions"
-msgstr ""
+msgstr "د L2 فعالیت شمېرونکي پراخونه"
 
 msgctxt "x86-flag"
 msgid "MWAIT extension (MONITORX/MWAITX)"
-msgstr ""
+msgstr "د MWAIT پراخونه (MONITORX/MWAITX)"
 
 msgctxt "x86-flag"
 msgid "Intel CPUID Faulting"
-msgstr ""
+msgstr "د Intel CPUID خطاوې"
 
 msgctxt "x86-flag"
 msgid "AMD Core Performance Boost"
-msgstr ""
+msgstr "د AMD کور فعالیت لوړول"
 
 msgctxt "x86-flag"
 msgid "IA32_ENERGY_PERF_BIAS support"
-msgstr ""
+msgstr "IA32_ENERGY_PERF_BIAS ملاتړ"
 
 msgctxt "x86-flag"
 msgid "AMD HW-PState"
-msgstr ""
+msgstr "AMD HW-PState"
 
 msgctxt "x86-flag"
 msgid "AMD ProcFeedbackInterface"
-msgstr ""
+msgstr "AMD د پروسې د فیډبیک انټرفیس"
 
 msgctxt "x86-flag"
 msgid "Intel Processor Tracing"
-msgstr ""
+msgstr "د اینټل پروسیسر تعقیب"
 
 msgctxt "x86-flag"
 msgid "Kernel PAge Table Isolation Enabled"
-msgstr ""
+msgstr "د کرنل PAge Table جلاوالی فعال شوی"
 
 msgctxt "x86-flag"
 msgid "Set/clear IBRS on kernel entry/exit"
-msgstr ""
+msgstr "د کرنل په ننوتلو/وتلو کې IBRS ټاکل/پاکول"
 
 msgctxt "x86-flag"
 msgid "Speculative Store Bypass Disable"
-msgstr ""
+msgstr "Speculative Store Bypass غیرفعال"
 
 msgctxt "x86-flag"
 msgid "Indirect Branch Restricted Speculation"
-msgstr ""
+msgstr "Indirect Branch محدود Speculation"
 
 msgctxt "x86-flag"
 msgid "Indirect Branch Prediction Barrier without guaranteed RSB flush"
-msgstr ""
+msgstr "Indirect Branch Prediction Barrier پرته له تضمین شوي RSB flush"
 
 msgctxt "x86-flag"
 msgid "Single Thread Indirect Branch Predictors"
-msgstr ""
+msgstr "د یو وتر غیرمستقیم برانچ وړاندوینه کوونکي"
 
 msgctxt "x86-flag"
 msgid "Enhanced IBRS"
-msgstr ""
+msgstr "لوړ شوی IBRS"
 
 msgctxt "x86-flag"
 msgid "Intel TPR Shadow"
-msgstr ""
+msgstr "انټل ټي پي آر شیډو"
 
 msgctxt "x86-flag"
 msgid "Intel Virtual NMI"
-msgstr ""
+msgstr "انټل ورچوال NMI"
 
 msgctxt "x86-flag"
 msgid "Intel FlexPriority"
-msgstr ""
+msgstr "انټل فلیکسپرایورټي"
 
 msgctxt "x86-flag"
 msgid "Intel Extended Page Table"
-msgstr ""
+msgstr "انټل پراخه شوې پاڼې جدول"
 
 msgctxt "x86-flag"
 msgid "Intel Virtual Processor ID"
-msgstr ""
+msgstr "انټل ورچوال پروسیسر ID"
 
 msgctxt "x86-flag"
 msgid "prefer VMMCALL to VMCALL"
-msgstr ""
+msgstr "VMMCALL ته د VMCALL په پرتله لومړیتوب ورکړئ"
 
 msgctxt "x86-flag"
 msgid "Intel Extended Page Table access-dirty bit"
-msgstr ""
+msgstr "انټل پراخه شوې پاڼې جدول د لاسرسي-چټل بټ"
 
 msgctxt "x86-flag"
 msgid "AVX512 BFLOAT16 instructions"
-msgstr ""
+msgstr "AVX512 BFLOAT16 لارښوونې"
 
 msgctxt "x86-flag"
 msgid "{RD/WR}{FS/GS}BASE instructions"
-msgstr ""
+msgstr "{RD/WR}{FS/GS}BASE لارښوونې"
 
 msgctxt "x86-flag"
 msgid "TSC adjustment MSR"
-msgstr ""
+msgstr "TSC د تنظیم MSR"
 
 msgctxt "x86-flag"
 msgid "Software Guard Extensions"
-msgstr ""
+msgstr "سافټویر ګارډ اکستنشنونه"
 
 msgctxt "x86-flag"
 msgid "1st group bit manipulation extensions"
-msgstr ""
+msgstr "د لومړي ګروپ د بټ مانیپولیشن اکستنشنونه"
 
 msgctxt "x86-flag"
 msgid "Hardware Lock Elision"
-msgstr ""
+msgstr "هارډویر لاک الیشن"
 
 msgctxt "x86-flag"
 msgid "AVX2 instructions"
-msgstr ""
+msgstr "د AVX2 لارښوونې"
 
 msgctxt "x86-flag"
 msgid "Supervisor Mode Execution Protection"
-msgstr ""
+msgstr "د سپریوایزر حالت د اجرا محافظت"
 
 msgctxt "x86-flag"
 msgid "2nd group bit manipulation extensions"
-msgstr ""
+msgstr "د دوهمې ډلې د بټونو د مدیریت پراختیاوې"
 
 msgctxt "x86-flag"
 msgid "Enhanced REP MOVSB/STOSB"
-msgstr ""
+msgstr "لوړ شوی REP MOVSB/STOSB"
 
 msgctxt "x86-flag"
 msgid "Invalidate Processor Context ID"
-msgstr ""
+msgstr "د پروسسور د کانټکسټ ID باطلول"
 
 msgctxt "x86-flag"
 msgid "Invalidate Processor Context ID (Single)"
-msgstr ""
+msgstr "د پروسسور د کانټکسټ ID باطلول (یوازینی)"
 
 msgctxt "x86-flag"
 msgid "Restricted Transactional Memory"
-msgstr ""
+msgstr "محدوده تراکشنل حافظه"
 
 msgctxt "x86-flag"
 msgid "Cache QoS Monitoring"
-msgstr ""
+msgstr "د کیش د کیفیت د خدمت څارنه"
 
 msgctxt "x86-flag"
 msgid "Memory Protection Extension"
-msgstr ""
+msgstr "د حافظې د محافظت پراختیا"
 
 msgctxt "x86-flag"
 msgid "AVX-512 foundation"
-msgstr ""
+msgstr "د AVX-512 بنسټ"
 
 msgctxt "x86-flag"
 msgid "AVX-512 Double/Quad instructions"
-msgstr ""
+msgstr "د AVX-512 دوهګونې/څلورګونې لارښوونې"
 
 msgctxt "x86-flag"
 msgid "The RDSEED instruction"
-msgstr ""
+msgstr "د RDSEED لارښوونه"
 
 msgctxt "x86-flag"
 msgid "The ADCX and ADOX instructions"
-msgstr ""
+msgstr "د ADCX او ADOX لارښوونې"
 
 msgctxt "x86-flag"
 msgid "Supervisor Mode Access Prevention"
-msgstr ""
+msgstr "د سوپرایزر حالت ته د لاسرسي مخنیوی"
 
 msgctxt "x86-flag"
 msgid "AVX-512 Integer Fused Multiply-Add instructions"
-msgstr ""
+msgstr "د AVX-512 صحیح عددونو د یوځای شوي ضرب او جمع لارښوونې"
 
 msgctxt "x86-flag"
 msgid "CLFLUSHOPT instruction"
-msgstr ""
+msgstr "د CLFLUSHOPT لارښوونه"
 
 msgctxt "x86-flag"
 msgid "CLWB instruction"
-msgstr ""
+msgstr "د CLWB لارښوونه"
 
 msgctxt "x86-flag"
 msgid "AVX-512 Prefetch"
-msgstr ""
+msgstr "د AVX-512 مخکینی راټولول"
 
 msgctxt "x86-flag"
 msgid "AVX-512 Exponential and Reciprocal"
-msgstr ""
+msgstr "د AVX-512 تواني او معکوس"
 
 msgctxt "x86-flag"
 msgid "AVX-512 Conflict Detection"
-msgstr ""
+msgstr "د AVX-512 د تضاد کشف"
 
 msgctxt "x86-flag"
 msgid "SHA1/SHA256 Instruction Extensions"
-msgstr ""
+msgstr "د SHA1/SHA256 د لارښوونو پراختیاوې"
 
 msgctxt "x86-flag"
 msgid "AVX-512 Byte/Word instructions"
-msgstr ""
+msgstr "د AVX-512 بایټ/ورډ لارښوونې"
 
 msgctxt "x86-flag"
 msgid "AVX-512 128/256 Vector Length extensions"
-msgstr ""
+msgstr "د AVX-512 د 128/256 ویکتور اوږدوالي پراختیاوې"
 
 msgctxt "x86-flag"
 msgid "VERW clears CPU buffers"
-msgstr ""
+msgstr "VERW د CPU بفرونه پاکوي"
 
 msgctxt "x86-flag"
 msgid "Flush L1D cache"
-msgstr ""
+msgstr "د L1D کیش فلش کړه"
 
 msgctxt "x86-flag"
 msgid "IA32_ARCH_CAPABILITIES MSR (Intel)"
-msgstr ""
+msgstr "IA32_ARCH_CAPABILITIES MSR (انټل)"
 
 msgctxt "x86-flag"
 msgid "Optimized XSAVE"
-msgstr ""
+msgstr "غوره شوی XSAVE"
 
 msgctxt "x86-flag"
 msgid "XSAVEC"
@@ -4025,7 +4197,7 @@ msgstr "XSAVEC"
 
 msgctxt "x86-flag"
 msgid "XGETBV with ECX = 1"
-msgstr ""
+msgstr "XGETBV چې ECX = 1 وي"
 
 msgctxt "x86-flag"
 msgid "XSAVES/XRSTORS"
@@ -4033,199 +4205,199 @@ msgstr "XSAVES/XRSTORS"
 
 msgctxt "x86-flag"
 msgid "LLC QoS"
-msgstr ""
+msgstr "LLC QoS"
 
 msgctxt "x86-flag"
 msgid "LLC occupancy monitoring"
-msgstr ""
+msgstr "د LLC د اشغال څارنه"
 
 msgctxt "x86-flag"
 msgid "LLC total MBM monitoring"
-msgstr ""
+msgstr "د LLC د ټول MBM څارنه"
 
 msgctxt "x86-flag"
 msgid "LLC local MBM monitoring"
-msgstr ""
+msgstr "د LLC محلي MBM څارنه"
 
 msgctxt "x86-flag"
 msgid "AC for split lock"
-msgstr ""
+msgstr "د سپلیټ لاک لپاره AC"
 
 msgctxt "x86-flag"
 msgid "CLZERO instruction"
-msgstr ""
+msgstr "CLZERO لارښوونه"
 
 msgctxt "x86-flag"
 msgid "instructions retired performance counter"
-msgstr ""
+msgstr "د لارښوونو د ریټایرمنټ فعالیت شمېرونکی"
 
 msgctxt "x86-flag"
 msgid "Always save/restore FP error pointers"
-msgstr ""
+msgstr "تل د FP د تېروتنو پوائنټرونه خوندي/بیا رغاوه کړه"
 
 msgctxt "x86-flag"
 msgid "WBNOINVD instruction"
-msgstr ""
+msgstr "د WBNOINVD لارښوونه"
 
 msgctxt "x86-flag"
 msgid "digital thermal sensor"
-msgstr ""
+msgstr "ډیجیټل ترمال سینسر"
 
 msgctxt "x86-flag"
 msgid "Intel Dynamic Acceleration"
-msgstr ""
+msgstr "انټل ډاینامیک اکسلریشن"
 
 msgctxt "x86-flag"
 msgid "Always Running APIC Timer"
-msgstr ""
+msgstr "تل چلېدونکی د APIC ټایمر"
 
 msgctxt "x86-flag"
 msgid "Intel Power Limit Notification"
-msgstr ""
+msgstr "د انټل د بریښنا محدودیت خبرتیا"
 
 msgctxt "x86-flag"
 msgid "Intel Package Thermal Status"
-msgstr ""
+msgstr "د انټل د پیکج ترمال حالت"
 
 msgctxt "x86-flag"
 msgid "Intel Hardware P-states"
-msgstr ""
+msgstr "د انټل هارډویر P-حالتونه"
 
 msgctxt "x86-flag"
 msgid "HWP notification"
-msgstr ""
+msgstr "د HWP خبرتیا"
 
 msgctxt "x86-flag"
 msgid "HWP Activity Window"
-msgstr ""
+msgstr "د HWP د فعالیت کړکۍ"
 
 msgctxt "x86-flag"
 msgid "HWP Energy Performance Preference"
-msgstr ""
+msgstr "د HWP د انرژي فعالیت ترجیح"
 
 msgctxt "x86-flag"
 msgid "HWP package-level request"
-msgstr ""
+msgstr "د HWP د پیکج کچې غوښتنه"
 
 msgctxt "x86-flag"
 msgid "AMD Nested Page Table support"
-msgstr ""
+msgstr "د AMD د نسټ شوي پاڼې جدول ملاتړ"
 
 msgctxt "x86-flag"
 msgid "AMD LBR Virtualization support"
-msgstr ""
+msgstr "د AMD LBR مجازي کول ملاتړ"
 
 msgctxt "x86-flag"
 msgid "AMD SVM locking MSR"
-msgstr ""
+msgstr "د AMD SVM د MSR قفل کول"
 
 msgctxt "x86-flag"
 msgid "AMD SVM next_rip save"
-msgstr ""
+msgstr "د AMD SVM next_rip خوندي کول"
 
 msgctxt "x86-flag"
 msgid "AMD TSC scaling support"
-msgstr ""
+msgstr "د AMD TSC د اندازه کولو ملاتړ"
 
 msgctxt "x86-flag"
 msgid "AMD VMCB clean bits support"
-msgstr ""
+msgstr "د AMD VMCB د پاکو بټونو ملاتړ"
 
 msgctxt "x86-flag"
 msgid "AMD flush-by-ASID support"
-msgstr ""
+msgstr "د AMD د flush-by-ASID ملاتړ"
 
 msgctxt "x86-flag"
 msgid "AMD Decode Assists support"
-msgstr ""
+msgstr "د AMD د ډیکوډ کولو مرستې ملاتړ"
 
 msgctxt "x86-flag"
 msgid "AMD filtered pause intercept"
-msgstr ""
+msgstr "د AMD فلټر شوی د وقفې منځګړیتوب"
 
 msgctxt "x86-flag"
 msgid "AMD pause filter threshold"
-msgstr ""
+msgstr "د AMD د وقفې فلټر حد"
 
 msgctxt "x86-flag"
 msgid "Virtual Interrupt Controller"
-msgstr ""
+msgstr "مجازي د مداخلې کنټرولر"
 
 msgctxt "x86-flag"
 msgid "Virtual VMSAVE VMLOAD"
-msgstr ""
+msgstr "مجازي VMSAVE VMLOAD"
 
 msgctxt "x86-flag"
 msgid "AVX512 Vector Bit Manipulation instructions"
-msgstr ""
+msgstr "د AVX512 د ویکټور بټونو د لاسوهنې لارښوونې"
 
 msgctxt "x86-flag"
 msgid "User Mode Instruction Protection"
-msgstr ""
+msgstr "د کاروونکي حالت د لارښوونو ساتنه"
 
 msgctxt "x86-flag"
 msgid "Protection Keys for Userspace"
-msgstr ""
+msgstr "د کاروونکي فضا لپاره د ساتنې کیلي"
 
 msgctxt "x86-flag"
 msgid "OS Protection Keys Enable"
-msgstr ""
+msgstr "د عملیاتي سیستم د ساتنې کیلي فعالې کړئ"
 
 msgctxt "x86-flag"
 msgid "Additional AVX512 Vector Bit Manipulation instructions"
-msgstr ""
+msgstr "اضافي د AVX512 ویکټور بټ دستکاري لارښوونې"
 
 msgctxt "x86-flag"
 msgid "Galois Field New instructions"
-msgstr ""
+msgstr "د ګالوا ساحې نوي لارښوونې"
 
 msgctxt "x86-flag"
 msgid "Vector AES"
-msgstr ""
+msgstr "ویکټور AES"
 
 msgctxt "x86-flag"
 msgid "Carry-Less Multiplication Double QuadWord"
-msgstr ""
+msgstr "د کیري پرته ضرب دوه ګونی QuadWord"
 
 msgctxt "x86-flag"
 msgid "Vector Neural Network Instructions"
-msgstr ""
+msgstr "د ویکټور عصبي شبکې لارښوونې"
 
 msgctxt "x86-flag"
 msgid "Support for VPOPCNT[B,W] and VPSHUF-BITQMB instructions"
-msgstr ""
+msgstr "د VPOPCNT[B,W] او VPSHUF-BITQMB لارښوونو ملاتړ"
 
 msgctxt "x86-flag"
 msgid "POPCNT for vectors of DW/DQ"
-msgstr ""
+msgstr "د DW/DQ ویکټورونو لپاره POPCNT"
 
 msgctxt "x86-flag"
 msgid "RDPID instruction"
-msgstr ""
+msgstr "د RDPID لارښوونه"
 
 msgctxt "x86-flag"
 msgid "Software Guard Extensions Launch Control"
-msgstr ""
+msgstr "د سافټویر ګارډ پراختیاوې د پیل کنټرول"
 
 msgctxt "x86-flag"
 msgid "MCA overflow recovery support"
-msgstr ""
+msgstr "د MCA د اوورفلو بیا رغونې ملاتړ"
 
 msgctxt "x86-flag"
 msgid "uncorrectable error containment and recovery"
-msgstr ""
+msgstr "د نه سمیدونکي تېروتنې محدودول او بیا رغونه"
 
 msgctxt "x86-flag"
 msgid "Scalable MCA"
-msgstr ""
+msgstr "د پراخېدو وړ MCA"
 
 msgctxt "x86-flag"
 msgid "Fast Short Rep Mov"
-msgstr ""
+msgstr "چټک لنډ Rep Mov"
 
 msgctxt "x86-flag"
 msgid "Intel F00F bug"
-msgstr ""
+msgstr "د Intel F00F باګ"
 
 msgctxt "x86-flag"
 msgid "FPU FDIV"
@@ -4233,211 +4405,217 @@ msgstr "FPU FDIV"
 
 msgctxt "x86-flag"
 msgid "Cyrix 6x86 coma"
-msgstr ""
+msgstr "د Cyrix 6x86 کوما"
 
 msgctxt "x86-flag"
 msgid "AMD Erratum 383"
-msgstr ""
+msgstr "د AMD Erratum 383"
 
 msgctxt "x86-flag"
 msgid "AMD Erratum 400"
-msgstr ""
+msgstr "د AMD Erratum 400"
 
 msgctxt "x86-flag"
 msgid "Bad local APIC aka 11AP"
-msgstr ""
+msgstr "خراب محلي APIC، چې 11AP هم بلل کېږي"
 
 msgctxt "x86-flag"
 msgid "FXSAVE leaks FOP/FIP/FOP"
-msgstr ""
+msgstr "FXSAVE FOP/FIP/FOP تویوي"
 
 msgctxt "x86-flag"
 msgid "AAI65, CLFLUSH required before MONITOR"
-msgstr ""
+msgstr "AAI65، CLFLUSH د MONITOR څخه مخکې اړین دی"
 
 msgctxt "x86-flag"
 msgid "SYSRET doesn't fix up SS attrs"
-msgstr ""
+msgstr "SYSRET د SS ځانګړنې سمې نه کوي"
 
 msgctxt "x86-flag"
 msgid "IRET to 16-bit SS corrupts ESP/RSP high bits"
-msgstr ""
+msgstr "IRET to 16-bit SS د ESP/RSP لوړ بټونه خرابوي"
 
 msgctxt "x86-flag"
 msgid "Nulling a selector preserves the base"
-msgstr ""
+msgstr "د سیلیکټر نول کول بیس ساتي"
 
 msgctxt "x86-flag"
 msgid "SWAPGS without input dep on GS"
-msgstr ""
+msgstr "SWAPGS پرته له انپوټ GS ته تکیه کوي"
 
 msgctxt "x86-flag"
 msgid "IPI required to wake up remote CPU"
-msgstr ""
+msgstr "د لیرې CPU د ویښولو لپاره IPI اړین دی"
 
 msgctxt "x86-flag"
 msgid ""
 "CPU is affected by meltdown attack and needs kernel page table isolation"
 msgstr ""
+"CPU د meltdown برید له امله اغیزمن کیږي او د کرنل د پاڼې جدول جلاوالی ته "
+"اړتیا لري"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by Spectre variant 1 attack with conditional branches"
-msgstr ""
+msgstr "CPU د Spectre variant 1 برید له امله اغیزمن کیږي چې شرطي څانګې لري"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by Spectre variant 2 attack with indirect branches"
 msgstr ""
+"CPU د Spectre variant 2 برید له امله اغیزمن کیږي چې غیرمستقیم څانګې لري"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by speculative store bypass attack"
-msgstr ""
+msgstr "CPU د speculative store bypass برید له امله اغیزمن کیږي"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by L1 Terminal Fault"
-msgstr ""
+msgstr "CPU د L1 Terminal Fault له امله اغیزمن کیږي"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by Microarchitectual data sampling"
-msgstr ""
+msgstr "CPU د Microarchitectual data sampling له امله اغیزمن کیږي"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by speculation through SWAPGS"
-msgstr ""
+msgstr "CPU د SWAPGS له لارې د speculation له امله اغیزمن کیږي"
 
 msgctxt "x86-flag"
 msgid "CPU may incur MCE during certain page attribute changes"
 msgstr ""
+"CPU کیدای شي د ځینو د پاڼې د ځانګړتیاوو بدلونونو پر مهال MCE تجربه کړي"
 
 msgctxt "x86-flag"
 msgid "CPU may leak RNG bits if not mitigated"
-msgstr ""
+msgstr "CPU کېدای شي RNG بټونه توی کړي که چېرې مخنیوی ونه شي"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by Proccesor MMIO Stale Data vulnerbilities"
-msgstr ""
+msgstr "CPU د Proccesor MMIO Stale Data زیانمنتیاوو له امله اغېزمن کېږي"
 
 msgctxt "x86-flag"
 msgid "MMIO State Data status is unknown"
-msgstr ""
+msgstr "د MMIO State Data حالت نامعلوم دی"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by RETBleed"
-msgstr ""
+msgstr "CPU د RETBleed له امله اغېزمن کېږي"
 
 msgctxt "x86-flag"
 msgid "EIBRS is vulnerable to Post Barrier Address Predictions"
-msgstr ""
+msgstr "EIBRS د Post Barrier Address Predictions په وړاندې زیانمن دی"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by Gather Data Sampling"
-msgstr ""
+msgstr "CPU د Gather Data Sampling له امله اغېزمن کېږي"
 
 msgctxt "x86-flag"
 msgid "AMD BTB untrain RETs"
-msgstr ""
+msgstr "AMD BTB RETs نه روزي"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by Branch History Injection"
-msgstr ""
+msgstr "CPU د Branch History Injection له امله اغېزمن کېږي"
 
 msgctxt "x86-flag"
 msgid "IBPB omits return target predictions"
-msgstr ""
+msgstr "IBPB د return target وړاندوینې پرېږدي"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by Spectre variant 2 attack between user processes"
 msgstr ""
+"CPU د Spectre variant 2 برید له امله اغېزمن کېږي چې د کاروونکو پروسو ترمنځ "
+"وي"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by Indirect Target Selection"
-msgstr ""
+msgstr "CPU د Indirect Target Selection له امله اغېزمن کېږي"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by ITS, VMX is not affected"
-msgstr ""
+msgstr "CPU د ITS له امله اغېزمن کېږي، VMX اغېزمن نه کېږي"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by Transient Scheduler Attacks"
-msgstr ""
+msgstr "CPU د لنډمهاله شیډولر بریدونو له امله اغېزمن کېږي"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by VMSCAPE attacks from guests"
-msgstr ""
+msgstr "CPU د مېلمنو له خوا د VMSCAPE بریدونو له امله اغېزمن کېږي"
 
 msgctxt "x86-flag"
 msgid "temperature sensor"
-msgstr ""
+msgstr "د تودوخې سینسر"
 
 msgctxt "x86-flag"
 msgid "frequency id control"
-msgstr ""
+msgstr "د فریکونسۍ ID کنټرول"
 
 msgctxt "x86-flag"
 msgid "voltage id control"
-msgstr ""
+msgstr "د ولټاژ ID کنټرول"
 
 msgctxt "x86-flag"
 msgid "thermal trip"
-msgstr ""
+msgstr "ترمال ټرپ"
 
 msgctxt "x86-flag"
 msgid "hardware thermal control"
-msgstr ""
+msgstr "د هارډویر ترمال کنټرول"
 
 msgctxt "x86-flag"
 msgid "software thermal control"
-msgstr ""
+msgstr "د سافټویر ترمال کنټرول"
 
 msgctxt "x86-flag"
 msgid "100 MHz multiplier control"
-msgstr ""
+msgstr "د 100 MHz ملټیپلایر کنټرول"
 
 msgctxt "x86-flag"
 msgid "hardware P-state control"
-msgstr ""
+msgstr "د هارډویر P-حالت کنټرول"
 
 msgctxt "x86-flag"
 msgid "core performance boost"
-msgstr ""
+msgstr "د کور فعالیت لوړول"
 
 msgctxt "x86-flag"
 msgid "Readonly aperf/mperf"
-msgstr ""
+msgstr "یوازې لوستل aperf/mperf"
 
 msgctxt "x86-flag"
 msgid "processor feedback interface"
-msgstr ""
+msgstr "د پروسیسر د فیدبیک انټرفیس"
 
 msgctxt "x86-flag"
 msgid "accumulated power mechanism"
-msgstr ""
+msgstr "د راټول شوي ځواک میکانیزم"
 
 msgid "Interfaces"
-msgstr ""
+msgstr "انټرفیسونه"
 
 msgid "IP Connections"
-msgstr ""
+msgstr "د IP نښلونې"
 
 msgid "Routing Table"
-msgstr ""
+msgstr "د مسیر جدول"
 
 msgid "ARP Table"
-msgstr ""
+msgstr "د ARP جدول"
 
 msgid "DNS Servers"
-msgstr ""
+msgstr "د DNS سرورونه"
 
 msgid "Statistics"
-msgstr ""
+msgstr "احصایې"
 
 msgid "Shared Directories"
-msgstr ""
+msgstr "شریکې ډایرکټريونه"
 
 msgid "IP Address"
-msgstr ""
+msgstr "د IP پته"
 
 msgid "MAC Address"
-msgstr ""
+msgstr "د MAC پته"
 
 msgid "SAMBA"
 msgstr "SAMBA"
@@ -4446,125 +4624,125 @@ msgid "NFS"
 msgstr "NFS"
 
 msgid "Name Servers"
-msgstr ""
+msgstr "د نوم سرورونه"
 
 msgid "Connections"
-msgstr ""
+msgstr "نښلونې"
 
 msgid "Local Address"
-msgstr ""
+msgstr "محلي پته"
 
 msgid "Foreign Address"
-msgstr ""
+msgstr "بهرنی پته"
 
 msgid "State"
-msgstr ""
+msgstr "ایالت"
 
 msgid "Sent"
-msgstr ""
+msgstr "لېږل شوی"
 
 msgid "Received"
-msgstr ""
+msgstr "ترلاسه شوی"
 
 msgid "IP routing table"
-msgstr ""
+msgstr "د IP د لارښوونې جدول"
 
 msgid "Destination/Gateway"
-msgstr ""
+msgstr "منزل/ګېټوې"
 
 msgid "Mask"
-msgstr ""
+msgstr "ماسک"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Network"
 msgstr "ځال"
 
 msgid "Gathers information about this computer's network connection"
-msgstr ""
+msgstr "د دې کمپیوټر د شبکې اړیکې په اړه معلومات راټولوي"
 
 msgctxt "wi-op-mode"
 msgid "Auto"
-msgstr ""
+msgstr "اتوماتیک"
 
 msgctxt "wi-op-mode"
 msgid "Ad-Hoc"
-msgstr ""
+msgstr "اډ-هوک"
 
 msgctxt "wi-op-mode"
 msgid "Managed"
-msgstr ""
+msgstr "مدیریت شوی"
 
 msgctxt "wi-op-mode"
 msgid "Master"
-msgstr ""
+msgstr "ماسټر"
 
 msgctxt "wi-op-mode"
 msgid "Repeater"
-msgstr ""
+msgstr "تکراروونکی"
 
 msgctxt "wi-op-mode"
 msgid "Secondary"
-msgstr ""
+msgstr "ثانوي"
 
 msgctxt "wi-op-mode"
 msgid "(Unknown)"
-msgstr ""
+msgstr "(نامعلوم)"
 
 msgctxt "net-if-type"
 msgid "Ethernet"
-msgstr ""
+msgstr "ایترنېټ"
 
 msgctxt "net-if-type"
 msgid "Loopback"
-msgstr ""
+msgstr "لوپبک"
 
 msgctxt "net-if-type"
 msgid "Point-to-Point"
-msgstr ""
+msgstr "نقطه‌ته‌نقطه"
 
 msgctxt "net-if-type"
 msgid "Wireless"
-msgstr ""
+msgstr "بې‌تار"
 
 msgctxt "net-if-type"
 msgid "Virtual Point-to-Point (TUN)"
-msgstr ""
+msgstr "مجازي نقطه‌ته‌نقطه (TUN)"
 
 msgctxt "net-if-type"
 msgid "Ethernet (TAP)"
-msgstr ""
+msgstr "ایترنېټ (TAP)"
 
 msgctxt "net-if-type"
 msgid "Parallel Line Internet Protocol"
-msgstr ""
+msgstr "د موازي کرښې انټرنېټ پروتوکول"
 
 msgctxt "net-if-type"
 msgid "Infrared"
-msgstr ""
+msgstr "انفرارېډ"
 
 msgctxt "net-if-type"
 msgid "Serial Line Internet Protocol"
-msgstr ""
+msgstr "د سیریال کرښې انټرنېټ پروتوکول"
 
 msgctxt "net-if-type"
 msgid "Integrated Services Digital Network"
-msgstr ""
+msgstr "د یوځای شوو خدماتو ډیجیټل شبکه"
 
 msgctxt "net-if-type"
 msgid "IPv6-over-IPv4 Tunnel"
-msgstr ""
+msgstr "IPv6-over-IPv4 ټنل"
 
 msgctxt "net-if-type"
 msgid "VMWare Virtual Network Interface (NAT)"
-msgstr ""
+msgstr "د VMWare مجازي شبکه انټرفیس (NAT)"
 
 msgctxt "net-if-type"
 msgid "VMWare Virtual Network Interface"
-msgstr ""
+msgstr "د VMWare مجازي شبکه انټرفیس"
 
 msgctxt "net-if-type"
 msgid "Personal Area Network (PAN)"
-msgstr ""
+msgstr "شخصي سیمه ییزه شبکه (PAN)"
 
 msgctxt "net-if-type"
 msgid "Bluetooth"
@@ -4572,66 +4750,66 @@ msgstr "Bluetooth"
 
 msgctxt "net-if-type"
 msgid "Bridge Interface"
-msgstr ""
+msgstr "د پل انټرفیس"
 
 msgctxt "net-if-type"
 msgid "Hamachi Virtual Personal Network"
-msgstr ""
+msgstr "د Hamachi مجازي شخصي شبکه"
 
 msgctxt "net-if-type"
 msgid "Intermediate Functional Block"
-msgstr ""
+msgstr "منځنی فعال بلاک"
 
 msgctxt "net-if-type"
 msgid "GRE Network Tunnel"
-msgstr ""
+msgstr "د GRE شبکه ټنل"
 
 msgctxt "net-if-type"
 msgid "Mesh Network"
-msgstr ""
+msgstr "مېش شبکه"
 
 msgctxt "net-if-type"
 msgid "Wireless Master Interface"
-msgstr ""
+msgstr "بې سیمه ماسټر انټرفیس"
 
 msgctxt "net-if-type"
 msgid "VirtualBox Virtual Network Interface"
-msgstr ""
+msgstr "د VirtualBox مجازي شبکه انټرفیس"
 
 msgctxt "net-if-type"
 msgid "Wireless (WAN)"
-msgstr ""
+msgstr "بې سیمه (WAN)"
 
 msgctxt "net-if-type"
 msgid "(Unknown)"
-msgstr ""
+msgstr "(نامعلوم)"
 
 msgid "Network Interfaces"
-msgstr ""
+msgstr "شبکه انټرفیسونه"
 
 msgid "None Found"
-msgstr ""
+msgstr "هیڅ ونه موندل شو"
 
 msgid "Network Adapter Properties"
-msgstr ""
+msgstr "د شبکې اډاپټر ځانګړتیاوې"
 
 msgid "Interface Type"
-msgstr ""
+msgstr "د انټرفیس ډول"
 
 msgid "Hardware Address (MAC)"
-msgstr ""
+msgstr "د هارډویر پته (MAC)"
 
 msgid "MTU"
 msgstr "MTU"
 
 msgid "Transfer Details"
-msgstr ""
+msgstr "د لېږد تفصیلات"
 
 msgid "Bytes Received"
-msgstr ""
+msgstr "ترلاسه شوي بایټونه"
 
 msgid "Bytes Sent"
-msgstr ""
+msgstr "لېږل شوي بایټونه"
 
 msgid "dBm"
 msgstr "dBm"
@@ -4640,40 +4818,40 @@ msgid "mW"
 msgstr "mW"
 
 msgid "Wireless Properties"
-msgstr ""
+msgstr "بې‌تار ځانګړتیاوې"
 
 msgid "Network Name (SSID)"
-msgstr ""
+msgstr "د شبکې نوم (SSID)"
 
 msgid "Bit Rate"
-msgstr ""
+msgstr "د بټ کچه"
 
 msgid "Transmission Power"
-msgstr ""
+msgstr "د لېږد ځواک"
 
 msgid "Link Quality"
-msgstr ""
+msgstr "د لینک کیفیت"
 
 msgid "Signal / Noise"
-msgstr ""
+msgstr "سیګنال / شور"
 
 msgid "Internet Protocol (IPv4)"
-msgstr ""
+msgstr "د انټرنېټ پروتوکول (IPv4)"
 
 msgid "(Not set)"
-msgstr ""
+msgstr "(نه دی ټاکل شوی)"
 
 msgid "Broadcast Address"
-msgstr ""
+msgstr "د براډکاسټ پته"
 
 msgid "Benchmark stopped"
-msgstr ""
+msgstr "بینچمارک ودرېد"
 
 msgid "Benchmark failed. Check that the required tools are installed."
-msgstr ""
+msgstr "بینچمارک ناکام شو. وګورئ چې اړین وسایل نصب دي."
 
 msgid "Running benchmark…"
-msgstr ""
+msgstr "بینچمارک روان دی…"
 
 # Matched against installed GNOME translation catalogs.
 msgid "_Stop"
@@ -4681,201 +4859,206 @@ msgstr "تمول_"
 
 msgid "System information and benchmarks for UFlinux, based on HardInfo2."
 msgstr ""
+"د سیستم معلومات او بینچمارکونه د UFlinux لپاره، چې پر HardInfo2 ولاړ دي."
 
 msgid "_Generate Report"
-msgstr ""
+msgstr "_راپور جوړ کړه"
 
 msgid "_Download Data…"
-msgstr ""
+msgstr "_ډاټا ډاونلوډ کړه…"
 
 msgid "_Copy to Clipboard"
-msgstr ""
+msgstr "_کلیپبورډ ته کاپي کړه"
 
 msgid "Search _Pages"
-msgstr ""
+msgstr "د _پاڼو پلټنه"
 
 msgid "_Refresh"
-msgstr ""
+msgstr "_تازه کړه"
 
 msgid "Show _Side Pane"
-msgstr ""
+msgstr "_د اړخ پین ښکاره کړه"
 
 # Matched against installed GNOME translation catalogs.
 msgid "_Search"
 msgstr "لټول_"
 
 msgid "Download Data on _Startup"
-msgstr ""
+msgstr "د پیل پر مهال ډاټا ډاونلوډ کړه (_S)"
 
 msgid "Project _Website"
-msgstr ""
+msgstr "د پروژې _وېبسایټ"
 
 msgid "HardInfo2 User _Guide"
-msgstr ""
+msgstr "د HardInfo2 کاروونکي _لارښود"
 
 msgid "Open in _Store"
-msgstr ""
+msgstr "په _پلورنځي کې خلاص کړه"
 
 msgid "_Report bug"
-msgstr ""
+msgstr "_د خطا راپور ورکړه"
 
 msgid "_About System Information"
-msgstr ""
+msgstr "_د سیستم د معلوماتو په اړه"
 
 msgid "_Quit"
-msgstr ""
+msgstr "_وتل"
 
 msgid "Overview"
-msgstr ""
+msgstr "لنډیز"
 
 msgid "Toggle Sidebar"
-msgstr ""
+msgstr "د اړخ بار بدل کړئ"
 
 msgid "Main Menu"
-msgstr ""
+msgstr "اصلي مینو"
 
 msgid "Find in Table"
-msgstr ""
+msgstr "په جدول کې ومومه"
 
 msgid "Find in table"
-msgstr ""
+msgstr "په جدول کې ومومه"
 
 msgid "Search pages"
-msgstr ""
+msgstr "مخونه وپلټه"
 
 msgid "No matching pages"
-msgstr ""
+msgstr "هیڅ سمون لرونکي مخونه نشته"
 
 msgid "Could not generate the report"
-msgstr ""
+msgstr "نشو کولی راپور جوړ کړم"
 
 msgid "Could not save report"
-msgstr ""
+msgstr "نشو کولی راپور خوندي کړم"
 
 # Matched against installed GNOME translation catalogs.
 msgid "_Close"
 msgstr "بندول_"
 
 msgid "Report saved"
-msgstr ""
+msgstr "راپور خوندي شو"
 
 msgid "Open"
 msgstr "پرانیستل"
 
 msgid "Generating report…"
-msgstr ""
+msgstr "راپور جوړېږي…"
 
 msgid "Save Report"
-msgstr ""
+msgstr "راپور خوندي کړه"
 
 msgid "Generate Report"
-msgstr ""
+msgstr "راپور جوړ کړه"
 
 msgid "_Save…"
-msgstr ""
+msgstr "_خوندي کړه…"
 
 msgid "Plain Text"
-msgstr ""
+msgstr "ساده متن"
 
 msgid "Shell Dump"
-msgstr ""
+msgstr "شیل ډمپ"
 
 msgid "Format"
-msgstr ""
+msgstr "فارمټ"
 
 msgid "Sections"
-msgstr ""
+msgstr "برخې"
 
 msgid ""
 "Reports may contain personal data. Only existing benchmark results are "
 "included."
 msgstr ""
+"راپورونه کېدای شي شخصي معلومات ولري. یوازې موجود بینچمارک پایلې شاملې دي."
 
 msgid "All"
-msgstr ""
+msgstr "ټول"
 
 msgid "No matches"
-msgstr ""
+msgstr "هیڅ سمون نشته"
 
 msgid "Copied to clipboard"
-msgstr ""
+msgstr "کلیپبورډ ته کاپي شو"
 
 msgid "Copy All Text"
-msgstr ""
+msgstr "ټول متن کاپي کړه"
 
 msgid "Copy Selected Row"
-msgstr ""
+msgstr "غوره شوې قطار کاپي کړه"
 
 msgid "Copy All Rows"
-msgstr ""
+msgstr "ټولې قطارونه کاپي کړه"
 
 msgid "URL"
 msgstr "URL"
 
 msgid "Support URL"
-msgstr ""
+msgstr "د URL ملاتړ"
 
 msgid "Wikipedia"
 msgstr "Wikipedia"
 
 msgid "Progress"
-msgstr ""
+msgstr "پرمختګ"
 
 msgid "Extra1"
-msgstr ""
+msgstr "اضافي۱"
 
 msgid "Extra2"
-msgstr ""
+msgstr "اضافي۲"
 
 msgid "Unavailable"
-msgstr ""
+msgstr "نه شته"
 
 msgid "No information available"
-msgstr ""
+msgstr "هیڅ معلومات نه شته"
 
 msgid "System Overview"
-msgstr ""
+msgstr "د سیستم عمومي کتنه"
 
 msgid "Hardware"
-msgstr ""
+msgstr "هارډویر"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Software"
 msgstr "ساوتری"
 
 msgid "Information unavailable"
-msgstr ""
+msgstr "معلومات نه شته"
 
 msgid "Dismiss"
-msgstr ""
+msgstr "رد کړه"
 
 msgid "Run Benchmark"
-msgstr ""
+msgstr "بینچمارک چل کړه"
 
 msgid "No data available"
-msgstr ""
+msgstr "هیڅ معلومات نشته"
 
 msgid "No entries were found for this section. Refresh to check again."
 msgstr ""
+"د دې برخې لپاره هیڅ نوټونه ونه موندل شول. بیا تازه کړئ ترڅو بیا وګورئ."
 
 #, c-format
 msgid "Invalid download for %s"
-msgstr ""
+msgstr "د %s لپاره ناسم ډاونلوډ"
 
 msgid "Data downloaded"
-msgstr ""
+msgstr "معلومات ډاونلوډ شول"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Cancel"
 msgstr "بندول"
 
 msgid "Download Data"
-msgstr ""
+msgstr "معلومات ډاونلوډ کړئ"
 
 msgid "Download"
-msgstr ""
+msgstr "ډاونلوډ"
 
 msgid ""
 "Download databases from HardInfo2. Hardware details and benchmark results "
 "stay on this computer."
 msgstr ""
+"ډیټابیسونه له HardInfo2 څخه ډاونلوډ کړئ. د هارډویر تفصیلات او د بینچمارک "
+"پایلې په دې کمپیوټر کې پاتې کیږي."

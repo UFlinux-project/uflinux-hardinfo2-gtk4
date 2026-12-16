@@ -221,10 +221,10 @@ msgid "Portable"
 msgstr "Prijenosni"
 
 msgid "Laptop"
-msgstr ""
+msgstr "Laptop"
 
 msgid "Notebook"
-msgstr ""
+msgstr "Zapisnik"
 
 msgid "Handheld"
 msgstr "Ručni uređaj"
@@ -233,10 +233,10 @@ msgid "Docking Station"
 msgstr "Docking stanica"
 
 msgid "All-in-one"
-msgstr ""
+msgstr "Sve u jednom"
 
 msgid "Subnotebook"
-msgstr ""
+msgstr "Podnotebook"
 
 msgid "Space-saving"
 msgstr "Ušteda prostora"
@@ -284,7 +284,7 @@ msgid "Blade Enclosing"
 msgstr "Omeđivanje bladea"
 
 msgid "Tablet"
-msgstr ""
+msgstr "Tableta"
 
 msgid "Convertible"
 msgstr "Prijenosni"
@@ -293,16 +293,16 @@ msgid "Detachable"
 msgstr "Odvojivi"
 
 msgid "IoT Gateway"
-msgstr ""
+msgstr "IoT vrata"
 
 msgid "Embedded PC"
 msgstr "Ugrađeni PC"
 
 msgid "Mini PC"
-msgstr ""
+msgstr "Mini PC"
 
 msgid "Stick PC"
-msgstr ""
+msgstr "Stick PC"
 
 #, c-format
 msgid ""
@@ -552,7 +552,7 @@ msgstr "kiB"
 
 #, c-format
 msgid "%d-bit"
-msgstr ""
+msgstr "%d-bit"
 
 msgid "Benchmark Result"
 msgstr "Rezultat benchmarka"
@@ -602,7 +602,7 @@ msgid "Threads Available"
 msgstr "Dostupni niti"
 
 msgid "OpenGL Renderer"
-msgstr ""
+msgstr "OpenGL renderer"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Memory"
@@ -619,7 +619,7 @@ msgid "Result"
 msgstr "Rezultat"
 
 msgid "Linux Kernel"
-msgstr ""
+msgstr "Linux jezgra"
 
 msgid "Linux OS"
 msgstr "Linux operativni sustav"
@@ -631,7 +631,7 @@ msgid "Handles"
 msgstr "Handleri"
 
 msgid "mid"
-msgstr ""
+msgstr "sredina"
 
 msgid "cfg_val"
 msgstr "cfg_val"
@@ -646,16 +646,16 @@ msgid "CPU Blowfish (Multi-core)"
 msgstr "CPU Blowfish (više jezgra)"
 
 msgid "CPU Zlib"
-msgstr ""
+msgstr "CPU Zlib"
 
 msgid "CPU CryptoHash"
-msgstr ""
+msgstr "CPU CryptoHash"
 
 msgid "CPU Fibonacci"
-msgstr ""
+msgstr "CPU Fibonacci"
 
 msgid "CPU N-Queens"
-msgstr ""
+msgstr "CPU N-queene"
 
 msgid "FPU FFT"
 msgstr "FPU FFT"
@@ -903,14 +903,14 @@ msgid "ltrace"
 msgstr "ltrace"
 
 msgid "Powershell"
-msgstr ""
+msgstr "Powershell"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Not found"
 msgstr "Nije pronađeno"
 
 msgid "Program"
-msgstr ""
+msgstr "Program"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Version"
@@ -1058,7 +1058,7 @@ msgid "Disabled"
 msgstr "Onemogućen"
 
 msgid "Logo"
-msgstr ""
+msgstr "Logo"
 
 msgid "belongs to distro and may be reg. trademark"
 msgstr "pripada distribuciji i može biti registrirani zaštitni znak"
@@ -1175,7 +1175,7 @@ msgid "Current Display Name"
 msgstr "Trenutno ime prikaza"
 
 msgid "X Server"
-msgstr ""
+msgstr "X Server"
 
 msgid "Vendor"
 msgstr "Proizvođač"
@@ -1323,7 +1323,7 @@ msgstr ""
 "Alat Vulkan <i><b>vulkaninfo</b></i> potreban je za informacije o Vulkanu."
 
 msgid "Audio Adapter"
-msgstr ""
+msgstr "Audio adapter"
 
 msgid "Variable"
 msgstr "Promjenjiva"
@@ -1598,7 +1598,7 @@ msgid "Update kernel module icon table"
 msgstr "Ažuriranje tablice ikona modula jezgra"
 
 msgid "[Parameters]\n"
-msgstr ""
+msgstr "[Pараметri]\n"
 
 msgid "(Not available)"
 msgstr "(Nije dostupan)"
@@ -1649,13 +1649,13 @@ msgid "diet libc"
 msgstr "diet libc"
 
 msgid "GNOME Shell "
-msgstr ""
+msgstr "GNOME Shell "
 
 msgid "Version: "
 msgstr "Verzija: "
 
 msgid "MATE Desktop Environment "
-msgstr ""
+msgstr "MATE desktop okruženje "
 
 #, c-format
 msgid "Unknown (Window Manager: %s)"
@@ -1733,7 +1733,7 @@ msgid "USB Devices"
 msgstr "USB uređaji"
 
 msgid "Firmware"
-msgstr ""
+msgstr "Firmware"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Battery"
@@ -1749,7 +1749,7 @@ msgid "Memory Devices"
 msgstr "Uređaji memorije"
 
 msgid "Device Tree"
-msgstr ""
+msgstr "Drvo uređaja"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Resources"
@@ -1775,7 +1775,7 @@ msgid "Serial Number"
 msgstr "Serijski broj"
 
 msgid "Model"
-msgstr ""
+msgstr "Model"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Devices"
@@ -1941,15 +1941,15 @@ msgstr "Množenje F2m 64x64->128-bit (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Crypto:AES (arch>=8)"
-msgstr ""
+msgstr "Kriptografija:AES (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Crypto:SHA1 (arch>=8)"
-msgstr ""
+msgstr "Kriptografija:SHA1 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Crypto:SHA2 (arch>=8)"
-msgstr ""
+msgstr "Kriptografija:SHA2 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "CRC32 checksum instructions (arch>=8)"
@@ -2086,7 +2086,7 @@ msgid "Logical CPU Config"
 msgstr "Logička konfiguracija CPU"
 
 msgid "Socket:Core"
-msgstr ""
+msgstr "Soket:Core"
 
 #, c-format
 msgid ""
@@ -2099,6 +2099,14 @@ msgid ""
 "Model Number=%s\n"
 "Serial Number=%s\n"
 msgstr ""
+"\n"
+"[Baterija: %s]\n"
+"Stanje=%s (opterećenje: %s)\n"
+"Kapacitet=%s / %s (%.2f%%)\n"
+"Tehnologija baterije=%s (%s)\n"
+"Proizvođač=%s\n"
+"Broj modela=%s\n"
+"Serijski broj=%s\n"
 
 #, c-format
 msgid ""
@@ -2109,6 +2117,12 @@ msgid ""
 "Voltage now=%.3f V\n"
 "Voltage max design=%.3f V\n"
 msgstr ""
+"\n"
+"[Napajanje iz mreže: %s]\n"
+"U mreži=%s\n"
+"Tip napajanja iz mreže=%s\n"
+"Napon sada=%.3f V\n"
+"Maks. projektirani napon=%.3f V\n"
 
 #, c-format
 msgid ""
@@ -2141,6 +2155,22 @@ msgid ""
 "Model Number=%s\n"
 "Serial Number=%s\n"
 msgstr ""
+"\n"
+"[Baterija: %s]\n"
+"Stanje=%s\n"
+"Kapacitet=%s %% / %s\n"
+"Potrošnja baterije=%.0f W\n"
+"Preostalo vrijeme=%02dh %02dm\n"
+"Stanje baterije=%.0f %%\n"
+"Projektirana puna energija=%.3f Wh\n"
+"Trenutačna puna energija=%.3f Wh\n"
+"Projektirani puni kapacitet=%.3f Ah\n"
+"Trenutačni puni kapacitet=%.3f Ah\n"
+"Napon po projektu=%.3f V\n"
+"Tehnologija baterije=%s\n"
+"Proizvođač=%s\n"
+"Broj modela=%s\n"
+"Serijski broj=%s\n"
 
 #, c-format
 msgid ""
@@ -2152,6 +2182,13 @@ msgid ""
 "APM driver version=%s\n"
 "APM BIOS version=%s\n"
 msgstr ""
+"\n"
+"[Baterija (APM)]\n"
+"Napunjenost=%d%%\n"
+"Preostala napunjenost=%s od %s\n"
+"Upotreba=%s\n"
+"Verzija drajvera APM=%s\n"
+"Verzija BIOS-a APM=%s\n"
 
 #, c-format
 msgid ""
@@ -2162,6 +2199,12 @@ msgid ""
 "APM driver version=%s\n"
 "APM BIOS version=%s\n"
 msgstr ""
+"\n"
+"[Baterija (APM)]\n"
+"Napunjenost=%d%%\n"
+"Upotreba=%s\n"
+"Verzija drajvera APM=%s\n"
+"Verzija BIOS-a APM=%s\n"
 
 msgid ""
 "[No batteries]\n"
@@ -2390,29 +2433,29 @@ msgid "Extra metadata can be exposed about this device"
 msgstr "Osim metapodataka o ovom uređaju može se eksponirati"
 
 msgid "DeviceId"
-msgstr ""
+msgstr "Identifikator uređaja"
 
 msgid "Guid"
-msgstr ""
+msgstr "Guid"
 
 msgid "Plugin"
-msgstr ""
+msgstr "Dodatak"
 
 msgid "Flags"
 msgstr "Oznake"
 
 msgid "VendorId"
-msgstr ""
+msgstr "VendorId"
 
 msgid "VersionBootloader"
-msgstr ""
+msgstr "VerzijaBootloader"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Icon"
 msgstr "Ikona"
 
 msgid "InstallDuration"
-msgstr ""
+msgstr "Trajanje instalacije"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Created"
@@ -2422,7 +2465,7 @@ msgid "Checksum"
 msgstr "Kontrolni zbroj"
 
 msgid "Protocol"
-msgstr ""
+msgstr "Protokol"
 
 msgid "Firmware List"
 msgstr "Popis firmvera"
@@ -2431,10 +2474,10 @@ msgid "Requires the <i><b>fwupd</b></i> daemon."
 msgstr "Zahtijeva da se daemon <i><b>fwupd</b></i> instalira."
 
 msgid "SVendor"
-msgstr ""
+msgstr "Prodavatelj"
 
 msgid "SDevice"
-msgstr ""
+msgstr "SDevice"
 
 msgid "PCI Express"
 msgstr "PCI Express"
@@ -2514,7 +2557,7 @@ msgid "Features"
 msgstr "Funkcije"
 
 msgid "Bus"
-msgstr ""
+msgstr "Autobus"
 
 msgid "Connected to"
 msgstr "Povezan s"
@@ -2626,7 +2669,7 @@ msgid "DisplayID Strings"
 msgstr "Stringovi DisplayID-a"
 
 msgid "Hex Dump"
-msgstr ""
+msgstr "Hex ispis"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Data"
@@ -2642,7 +2685,7 @@ msgid "PA-RISC Processor"
 msgstr "PA-RISC procesor"
 
 msgid "HVersion"
-msgstr ""
+msgstr "HVerzija"
 
 msgid "SVersion"
 msgstr "S verzija"
@@ -2707,7 +2750,7 @@ msgstr ""
 "Nije pronađena prikladna biblioteka CUPS="
 
 msgid "[Printers (CUPS)]\n"
-msgstr ""
+msgstr "[Ispisivači (CUPS)]\n"
 
 msgid ""
 "[Printers]\n"
@@ -2717,19 +2760,19 @@ msgstr ""
 "Nije pronađeno nijedan printer=\n"
 
 msgid "uarch"
-msgstr ""
+msgstr "uarch"
 
 msgctxt "rv-ext"
 msgid "RISC-V 32-bit"
-msgstr ""
+msgstr "RISC-V 32-bit"
 
 msgctxt "rv-ext"
 msgid "RISC-V 64-bit"
-msgstr ""
+msgstr "RISC-V 64-bit"
 
 msgctxt "rv-ext"
 msgid "RISC-V 128-bit"
-msgstr ""
+msgstr "RISC-V 128-bit"
 
 msgctxt "rv-ext"
 msgid "Base embedded integer instructions (15 registers)"
@@ -2831,7 +2874,7 @@ msgid "S390 Processor"
 msgstr "Procesor S390"
 
 msgid "ID String"
-msgstr ""
+msgstr "Niz ID-a"
 
 msgid "SuperH Processor"
 msgstr "Procesor SuperH"
@@ -3329,6 +3372,8 @@ msgid ""
 "\n"
 "[SCSI Disks]\n"
 msgstr ""
+"\n"
+"[SCSI diskovi]\n"
 
 #, c-format
 msgid ""
@@ -3348,15 +3393,24 @@ msgid ""
 "ID=%d\n"
 "LUN=%d\n"
 msgstr ""
+"Tip=%s\n"
+"Revizija=%s\n"
+"[SCSI kontroler]\n"
+"Kontroler=scsi%d\n"
+"Kanal=%d\n"
+"ID=%d\n"
+"LUN=%d\n"
 
 msgid ""
 "\n"
 "[IDE Disks]\n"
 msgstr ""
+"\n"
+"[IDE diskovi]\n"
 
 #, c-format
 msgid "Driver=%s\n"
-msgstr ""
+msgstr "Driver=%s\n"
 
 #, c-format
 msgid ""
@@ -3562,11 +3616,11 @@ msgstr "SSE2"
 
 msgctxt "x86-flag"
 msgid "CPU self snoop"
-msgstr ""
+msgstr "CPU samosnoop"
 
 msgctxt "x86-flag"
 msgid "Hyper-Threading"
-msgstr ""
+msgstr "Hyper-Threading"
 
 msgctxt "x86-flag"
 msgid "Automatic clock control (Thermal Monitor)"
@@ -3597,7 +3651,7 @@ msgstr "Sposobnost multiprocesiranja."
 
 msgctxt "x86-flag"
 msgid "Execute Disable"
-msgstr ""
+msgstr "Pokreni onemogići"
 
 msgctxt "x86-flag"
 msgid "AMD MMX extensions"
@@ -3671,15 +3725,15 @@ msgstr "Timer stalnog rada"
 
 msgctxt "x86-flag"
 msgid "Intel Architectural PerfMon"
-msgstr ""
+msgstr "Intel Architectural PerfMon"
 
 msgctxt "x86-flag"
 msgid "Precise-Event Based Sampling"
-msgstr ""
+msgstr "Uzorkovanje temeljeno na točnim događajima"
 
 msgctxt "x86-flag"
 msgid "Branch Trace Store"
-msgstr ""
+msgstr "Pohrana tragova grana"
 
 msgctxt "x86-flag"
 msgid "rep microcode works well"
@@ -3739,7 +3793,7 @@ msgstr "CPU ima moguće ispravljanje strojnih provjera"
 
 msgctxt "x86-flag"
 msgid "SSE-3 (\"Prescott New Instructions\")"
-msgstr ""
+msgstr "SSE-3 (\"Prescott New Instructions\")"
 
 msgctxt "x86-flag"
 msgid ""
@@ -3898,7 +3952,7 @@ msgstr "Omogućen ACE v2"
 
 msgctxt "x86-flag"
 msgid "PadLock Hash Engine"
-msgstr ""
+msgstr "PadLock motor za hashiranje"
 
 msgctxt "x86-flag"
 msgid "PHE enabled"
@@ -3906,7 +3960,7 @@ msgstr "Omogućen PHE"
 
 msgctxt "x86-flag"
 msgid "PadLock Montgomery Multiplier"
-msgstr ""
+msgstr "PadLock Montgomery množitelj"
 
 msgctxt "x86-flag"
 msgid "PMM enabled"
@@ -4030,7 +4084,7 @@ msgstr "Intel CPUID greške"
 
 msgctxt "x86-flag"
 msgid "AMD Core Performance Boost"
-msgstr ""
+msgstr "AMD Core Performance Boost"
 
 msgctxt "x86-flag"
 msgid "IA32_ENERGY_PERF_BIAS support"
@@ -4038,11 +4092,11 @@ msgstr "podrška IA32_ENERGY_PERF_BIAS"
 
 msgctxt "x86-flag"
 msgid "AMD HW-PState"
-msgstr ""
+msgstr "AMD HW-PState"
 
 msgctxt "x86-flag"
 msgid "AMD ProcFeedbackInterface"
-msgstr ""
+msgstr "AMD ProcFeedbackInterface"
 
 msgctxt "x86-flag"
 msgid "Intel Processor Tracing"
@@ -4079,7 +4133,7 @@ msgstr "Pojačani IBRS"
 
 msgctxt "x86-flag"
 msgid "Intel TPR Shadow"
-msgstr ""
+msgstr "Intel TPR Shadow"
 
 msgctxt "x86-flag"
 msgid "Intel Virtual NMI"
@@ -4087,15 +4141,15 @@ msgstr "Intel virtualni NMI"
 
 msgctxt "x86-flag"
 msgid "Intel FlexPriority"
-msgstr ""
+msgstr "Intel FlexPriority"
 
 msgctxt "x86-flag"
 msgid "Intel Extended Page Table"
-msgstr ""
+msgstr "Intel proširena tablica stranica"
 
 msgctxt "x86-flag"
 msgid "Intel Virtual Processor ID"
-msgstr ""
+msgstr "Intel ID virtualnog procesora"
 
 msgctxt "x86-flag"
 msgid "prefer VMMCALL to VMCALL"
@@ -4119,7 +4173,7 @@ msgstr "MSR za podešavanje TSC-a"
 
 msgctxt "x86-flag"
 msgid "Software Guard Extensions"
-msgstr ""
+msgstr "Proširenja zaštite softvera"
 
 msgctxt "x86-flag"
 msgid "1st group bit manipulation extensions"
@@ -4127,7 +4181,7 @@ msgstr "Proširenja za manipulaciju bitovima 1. skupine"
 
 msgctxt "x86-flag"
 msgid "Hardware Lock Elision"
-msgstr ""
+msgstr "Eliminacija hardverskog zaključavanja"
 
 msgctxt "x86-flag"
 msgid "AVX2 instructions"
@@ -4135,7 +4189,7 @@ msgstr "AVX2 instrukcije"
 
 msgctxt "x86-flag"
 msgid "Supervisor Mode Execution Protection"
-msgstr ""
+msgstr "Zaštita izvršavanja u režimu supervizora"
 
 msgctxt "x86-flag"
 msgid "2nd group bit manipulation extensions"
@@ -4199,7 +4253,7 @@ msgstr "Instrukcija CLWB"
 
 msgctxt "x86-flag"
 msgid "AVX-512 Prefetch"
-msgstr ""
+msgstr "AVX-512 preduzimanje"
 
 msgctxt "x86-flag"
 msgid "AVX-512 Exponential and Reciprocal"
@@ -4251,7 +4305,7 @@ msgstr "XSAVES/XRSTORS"
 
 msgctxt "x86-flag"
 msgid "LLC QoS"
-msgstr ""
+msgstr "QoS LLC"
 
 msgctxt "x86-flag"
 msgid "LLC occupancy monitoring"
@@ -4291,7 +4345,7 @@ msgstr "Digitalni termalni senzor"
 
 msgctxt "x86-flag"
 msgid "Intel Dynamic Acceleration"
-msgstr ""
+msgstr "Intel Dynamic Acceleration"
 
 msgctxt "x86-flag"
 msgid "Always Running APIC Timer"
@@ -4299,11 +4353,11 @@ msgstr "APIC timer koji stalno radi"
 
 msgctxt "x86-flag"
 msgid "Intel Power Limit Notification"
-msgstr ""
+msgstr "Obavijest o ograničenju snage Intela"
 
 msgctxt "x86-flag"
 msgid "Intel Package Thermal Status"
-msgstr ""
+msgstr "Termalni status Intel paketa"
 
 msgctxt "x86-flag"
 msgid "Intel Hardware P-states"
@@ -4455,11 +4509,11 @@ msgstr "Cyrix 6x86 koma"
 
 msgctxt "x86-flag"
 msgid "AMD Erratum 383"
-msgstr ""
+msgstr "AMD Erratum 383"
 
 msgctxt "x86-flag"
 msgid "AMD Erratum 400"
-msgstr ""
+msgstr "AMD Erratum 400"
 
 msgctxt "x86-flag"
 msgid "Bad local APIC aka 11AP"
@@ -4710,7 +4764,7 @@ msgstr "Automatski"
 
 msgctxt "wi-op-mode"
 msgid "Ad-Hoc"
-msgstr ""
+msgstr "Ad hoc"
 
 msgctxt "wi-op-mode"
 msgid "Managed"
@@ -4734,11 +4788,11 @@ msgstr "(Nepoznato)"
 
 msgctxt "net-if-type"
 msgid "Ethernet"
-msgstr ""
+msgstr "Ethernet"
 
 msgctxt "net-if-type"
 msgid "Loopback"
-msgstr ""
+msgstr "Loopback"
 
 msgctxt "net-if-type"
 msgid "Point-to-Point"
@@ -4754,7 +4808,7 @@ msgstr "Virtuelni Point-to-Point (TUN)"
 
 msgctxt "net-if-type"
 msgid "Ethernet (TAP)"
-msgstr ""
+msgstr "Ethernet (TAP)"
 
 msgctxt "net-if-type"
 msgid "Parallel Line Internet Protocol"
@@ -5003,7 +5057,7 @@ msgid "Plain Text"
 msgstr "Jednostavni tekst"
 
 msgid "Shell Dump"
-msgstr ""
+msgstr "Izlučivanje Shell-a"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Format"

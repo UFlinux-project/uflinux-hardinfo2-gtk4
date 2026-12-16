@@ -12,16 +12,16 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 
 msgid "Little Endian"
-msgstr ""
+msgstr "Endian Kecil"
 
 msgid "Big Endian"
-msgstr ""
+msgstr "Big Endian"
 
 msgid "Frequency Scaling"
 msgstr "Skala Frekuensi"
 
 msgid "Minimum"
-msgstr ""
+msgstr "Minimal"
 
 msgid "kHz"
 msgstr "kHz"
@@ -39,7 +39,7 @@ msgid "ns"
 msgstr "ns"
 
 msgid "Governor"
-msgstr ""
+msgstr "Gubernur"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Driver"
@@ -49,7 +49,7 @@ msgid "(Not Available)"
 msgstr "(Tidak Tersedia)"
 
 msgid "Socket"
-msgstr ""
+msgstr "Soket"
 
 msgid "Core"
 msgstr "Inti"
@@ -77,7 +77,7 @@ msgid "Base Board"
 msgstr "Papan Dasar"
 
 msgid "Chassis"
-msgstr ""
+msgstr "Sasis"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Processor"
@@ -202,28 +202,28 @@ msgid "Unknown chassis type"
 msgstr "Jenis chassis tidak diketahui"
 
 msgid "Desktop"
-msgstr ""
+msgstr "Desktop"
 
 msgid "Low-profile Desktop"
 msgstr "Desktop Rendah"
 
 msgid "Pizza Box"
-msgstr ""
+msgstr "Kotak Pizza"
 
 msgid "Mini Tower"
-msgstr ""
+msgstr "Menara Mini"
 
 msgid "Tower"
-msgstr ""
+msgstr "Menara"
 
 msgid "Portable"
 msgstr "Portabel"
 
 msgid "Laptop"
-msgstr ""
+msgstr "Laptop"
 
 msgid "Notebook"
-msgstr ""
+msgstr "Buku Catatan"
 
 msgid "Handheld"
 msgstr "Genggam"
@@ -235,7 +235,7 @@ msgid "All-in-one"
 msgstr "Serba-serbi"
 
 msgid "Subnotebook"
-msgstr ""
+msgstr "Subbuku Catatan"
 
 msgid "Space-saving"
 msgstr "Hemat Ruang"
@@ -250,7 +250,7 @@ msgid "Expansion Chassis"
 msgstr "Chassis Ekspansi"
 
 msgid "Sub Chassis"
-msgstr ""
+msgstr "Subchasis"
 
 msgid "Bus Expansion Chassis"
 msgstr "Chassis Ekspansi Bus"
@@ -277,16 +277,16 @@ msgid "AdvancedTCA"
 msgstr "AdvancedTCA"
 
 msgid "Blade"
-msgstr ""
+msgstr "Pedang"
 
 msgid "Blade Enclosing"
 msgstr "Penutup Blade"
 
 msgid "Tablet"
-msgstr ""
+msgstr "Tablet"
 
 msgid "Convertible"
-msgstr ""
+msgstr "Dapat Diubah"
 
 msgid "Detachable"
 msgstr "Dapat dilepas"
@@ -298,10 +298,10 @@ msgid "Embedded PC"
 msgstr "PC Terintegrasi"
 
 msgid "Mini PC"
-msgstr ""
+msgstr "Mini PC"
 
 msgid "Stick PC"
-msgstr ""
+msgstr "Stik PC"
 
 #, c-format
 msgid ""
@@ -538,7 +538,7 @@ msgstr "kiB"
 
 #, c-format
 msgid "%d-bit"
-msgstr ""
+msgstr "%d-bit"
 
 msgid "Benchmark Result"
 msgstr "Hasil Benchmark"
@@ -598,7 +598,7 @@ msgid "Pointer Size"
 msgstr "Ukuran Pointer"
 
 msgid "Benchmark"
-msgstr ""
+msgstr "Pengukuran Acuan"
 
 msgid "Result"
 msgstr "Hasil"
@@ -616,7 +616,7 @@ msgid "Handles"
 msgstr "Handle"
 
 msgid "mid"
-msgstr ""
+msgstr "tengah"
 
 msgid "cfg_val"
 msgstr "cfg_val"
@@ -625,22 +625,22 @@ msgid "CPU Blowfish (Single-thread)"
 msgstr "CPU Blowfish (Tunggal-thread)"
 
 msgid "CPU Blowfish (Multi-thread)"
-msgstr ""
+msgstr "CPU Blowfish (Multi-thread)"
 
 msgid "CPU Blowfish (Multi-core)"
-msgstr ""
+msgstr "CPU Blowfish (Multi-core)"
 
 msgid "CPU Zlib"
-msgstr ""
+msgstr "CPU Zlib"
 
 msgid "CPU CryptoHash"
-msgstr ""
+msgstr "CPU CryptoHash"
 
 msgid "CPU Fibonacci"
-msgstr ""
+msgstr "CPU Fibonacci"
 
 msgid "CPU N-Queens"
-msgstr ""
+msgstr "CPU N-Queens"
 
 msgid "FPU FFT"
 msgstr "FPU FFT"
@@ -673,16 +673,16 @@ msgid "SysBench Memory (Multi-thread)"
 msgstr "SysBench Memory (Banyak benang)"
 
 msgid "GPU Drawing"
-msgstr ""
+msgstr "Penggambaran GPU"
 
 msgid "GPU OpenGL Drawing"
-msgstr ""
+msgstr "Gambar OpenGL GPU"
 
 msgid "GPU OpenGL Drawing2"
-msgstr ""
+msgstr "Penggambaran GPU OpenGL2"
 
 msgid "GPU Vulkan Drawing"
-msgstr ""
+msgstr "Penggambaran GPU Vulkan"
 
 msgid "Storage R/W Speed"
 msgstr "Kecepatan Baca/Tulis Penyimpanan"
@@ -786,7 +786,7 @@ msgid "Gambas3 (gbr3)"
 msgstr "Gambas3 (gbr3)"
 
 msgid "Python (default)"
-msgstr ""
+msgstr "Python (bawaan)"
 
 msgid "Python2"
 msgstr "Python2"
@@ -888,14 +888,14 @@ msgid "ltrace"
 msgstr "ltrace"
 
 msgid "Powershell"
-msgstr ""
+msgstr "Powershell"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Not found"
 msgstr "Tak ditemukan"
 
 msgid "Program"
-msgstr ""
+msgstr "Program"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Version"
@@ -913,19 +913,19 @@ msgid "Value"
 msgstr "Nilai"
 
 msgid "Virtual (Xen)"
-msgstr ""
+msgstr "Virtual (Xen)"
 
 msgid "Virtual (VirtualBox)"
-msgstr ""
+msgstr "Virtual (VirtualBox)"
 
 msgid "Virtual (VMware)"
-msgstr ""
+msgstr "Virtual (VMware)"
 
 msgid "Virtual (QEMU)"
-msgstr ""
+msgstr "Virtual (QEMU)"
 
 msgid "Virtual (WSL2)"
-msgstr ""
+msgstr "Virtual (WSL2)"
 
 msgid "Single-board computer"
 msgstr "Komputer papan tunggal"
@@ -960,7 +960,7 @@ msgid "Input Devices"
 msgstr "Perangkat Masukan"
 
 msgid "Kernel"
-msgstr ""
+msgstr "Inti"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Command Line"
@@ -1043,7 +1043,7 @@ msgid "Disabled"
 msgstr "Dimatikan"
 
 msgid "Logo"
-msgstr ""
+msgstr "Logo"
 
 msgid "belongs to distro and may be reg. trademark"
 msgstr "milik distro dan mungkin merupakan merek dagang terdaftar"
@@ -1064,7 +1064,7 @@ msgid "HardInfo2 running as"
 msgstr "HardInfo2 berjalan sebagai"
 
 msgid "Superuser"
-msgstr ""
+msgstr "Pengguna Super"
 
 msgid "User"
 msgstr "Pengguna"
@@ -1163,7 +1163,7 @@ msgid "X Server"
 msgstr "Server X"
 
 msgid "Vendor"
-msgstr ""
+msgstr "Penjual"
 
 msgid "Release Number"
 msgstr "Nomor Rilis"
@@ -1247,7 +1247,7 @@ msgid "Conformance Version"
 msgstr "Versi Konformitas"
 
 msgid "Login"
-msgstr ""
+msgstr "Masuk"
 
 msgid "User ID"
 msgstr "ID Pengguna"
@@ -1281,7 +1281,7 @@ msgid "Printers"
 msgstr "Pencetak"
 
 msgid "Audio"
-msgstr ""
+msgstr "Audio"
 
 msgid "Gathers high-level computer information"
 msgstr "Mengumpulkan informasi komputer tingkat tinggi"
@@ -1360,7 +1360,7 @@ msgid "Address"
 msgstr "Alamat"
 
 msgid "E-mail"
-msgstr ""
+msgstr "Email"
 
 msgid "Territory"
 msgstr "Wilayah"
@@ -1369,7 +1369,7 @@ msgid "Date"
 msgstr "Tanggal"
 
 msgid "Codeset"
-msgstr ""
+msgstr "Kumpulan Kode"
 
 msgid "Couldn't obtain load average"
 msgstr "Tidak dapat memperoleh rata-rata beban"
@@ -1577,7 +1577,7 @@ msgid "Update kernel module icon table"
 msgstr "Perbarui tabel ikon modul kernel"
 
 msgid "[Parameters]\n"
-msgstr ""
+msgstr "[Gunakan skrip normal untuk Indonesia dan pertahankan penanda]\n"
 
 msgid "(Not available)"
 msgstr "(Tidak tersedia)"
@@ -1627,7 +1627,7 @@ msgid "diet libc"
 msgstr "diet libc"
 
 msgid "GNOME Shell "
-msgstr ""
+msgstr "GNOME Shell "
 
 msgid "Version: "
 msgstr "Versi: "
@@ -1711,7 +1711,7 @@ msgid "USB Devices"
 msgstr "Perangkat USB"
 
 msgid "Firmware"
-msgstr ""
+msgstr "Firmware"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Battery"
@@ -1746,14 +1746,14 @@ msgid "WSL2"
 msgstr "WSL2"
 
 msgid "Sensor"
-msgstr ""
+msgstr "Sensor"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Serial Number"
 msgstr "Nomor Seri"
 
 msgid "Model"
-msgstr ""
+msgstr "Model"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Devices"
@@ -2007,7 +2007,7 @@ msgstr "Informasi Cache tidak tersedia=\n"
 
 #, c-format
 msgid "Level %d (%s)=%d-way set-associative, %d sets, %dKB size\n"
-msgstr ""
+msgstr "Level %d (%s)=set-asosiatif %d-jalan, %d set, ukuran %dKB\n"
 
 msgid "Caches"
 msgstr "Cache"
@@ -2037,7 +2037,7 @@ msgid "Decoded Name"
 msgstr "Nama yang Didekodekan"
 
 msgid "Mode"
-msgstr ""
+msgstr "Mode"
 
 msgid "ARM"
 msgstr "ARM"
@@ -2077,6 +2077,14 @@ msgid ""
 "Model Number=%s\n"
 "Serial Number=%s\n"
 msgstr ""
+"\n"
+"[Baterai: %s]\n"
+"Status=%s (beban: %s)\n"
+"Kapasitas=%s / %s (%.2f%%)\n"
+"Teknologi Baterai=%s (%s)\n"
+"Produsen=%s\n"
+"Nomor Model=%s\n"
+"Nomor Seri=%s\n"
 
 #, c-format
 msgid ""
@@ -2125,6 +2133,22 @@ msgid ""
 "Model Number=%s\n"
 "Serial Number=%s\n"
 msgstr ""
+"\n"
+"[Baterai: %s]\n"
+"Status=%s\n"
+"Kapasitas=%s %% / %s\n"
+"Penggunaan Baterai=%.0f W\n"
+"Waktu tersisa=%02dj %02dm\n"
+"Kesehatan Baterai=%.0f %%\n"
+"Energi Penuh Desain=%.3f Wh\n"
+"Energi Penuh Saat Ini=%.3f Wh\n"
+"Kapasitas Penuh Desain=%.3f Ah\n"
+"Kapasitas Penuh Saat Ini=%.3f Ah\n"
+"Tegangan Desain=%.3f V\n"
+"Teknologi Baterai=%s\n"
+"Produsen=%s\n"
+"Nomor Model=%s\n"
+"Nomor Seri=%s\n"
 
 #, c-format
 msgid ""
@@ -2136,6 +2160,13 @@ msgid ""
 "APM driver version=%s\n"
 "APM BIOS version=%s\n"
 msgstr ""
+"\n"
+"[Baterai (APM)]\n"
+"Muatan=%d%%\n"
+"Muatan Sisa=%s dari %s\n"
+"Penggunaan=%s\n"
+"Versi driver APM=%s\n"
+"Versi BIOS APM=%s\n"
 
 #, c-format
 msgid ""
@@ -2146,6 +2177,12 @@ msgid ""
 "APM driver version=%s\n"
 "APM BIOS version=%s\n"
 msgstr ""
+"\n"
+"[Baterai (APM)]\n"
+"Muatan=%d%%\n"
+"Penggunaan=%s\n"
+"Versi driver APM=%s\n"
+"Versi BIOS APM=%s\n"
 
 msgid ""
 "[No batteries]\n"
@@ -2285,10 +2322,12 @@ msgid ""
 "\"More often than not, information contained in the DMI tables is inaccurate,\n"
 "incomplete or simply wrong.\" -<i><b>dmidecode</b></i> manual page"
 msgstr ""
+"\"Sering kali, informasi yang terkandung dalam tabel DMI tidak akurat,\n"
+"tidak lengkap, atau sekadar salah.\" - halaman panduan <i><b>dmidecode</b></i>"
 
 msgctxt "cache-type"
 msgid "Data"
-msgstr ""
+msgstr "Data"
 
 msgctxt "cache-type"
 msgid "Instruction"
@@ -2372,39 +2411,39 @@ msgid "Extra metadata can be exposed about this device"
 msgstr "Metadata tambahan dapat ditampilkan tentang perangkat ini"
 
 msgid "DeviceId"
-msgstr ""
+msgstr "deviceId"
 
 msgid "Guid"
-msgstr ""
+msgstr "Guid"
 
 msgid "Plugin"
-msgstr ""
+msgstr "Plugin"
 
 msgid "Flags"
 msgstr "Flag"
 
 msgid "VendorId"
-msgstr ""
+msgstr "VendorId"
 
 msgid "VersionBootloader"
-msgstr ""
+msgstr "VersiBootloader"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Icon"
 msgstr "Ikon"
 
 msgid "InstallDuration"
-msgstr ""
+msgstr "Durasi Instalasi"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Created"
 msgstr "Dibuat"
 
 msgid "Checksum"
-msgstr ""
+msgstr "Checksum"
 
 msgid "Protocol"
-msgstr ""
+msgstr "Protokol"
 
 msgid "Firmware List"
 msgstr "Daftar Firmware"
@@ -2413,10 +2452,10 @@ msgid "Requires the <i><b>fwupd</b></i> daemon."
 msgstr "Memerlukan <i><b>fwupd</b></i> daemon."
 
 msgid "SVendor"
-msgstr ""
+msgstr "SVendor"
 
 msgid "SDevice"
-msgstr ""
+msgstr "SDevice"
 
 msgid "PCI Express"
 msgstr "PCI Express"
@@ -2474,7 +2513,7 @@ msgid "Device Tree Node"
 msgstr "Node Pohon Perangkat"
 
 msgid "Status"
-msgstr ""
+msgstr "Status"
 
 msgid "GPUs"
 msgstr "GPU"
@@ -2495,7 +2534,7 @@ msgid "Features"
 msgstr "Fitur"
 
 msgid "Bus"
-msgstr ""
+msgstr "Bus"
 
 msgid "Connected to"
 msgstr "Terhubung ke"
@@ -2538,10 +2577,10 @@ msgid "Signal Type"
 msgstr "Jenis Sinyal"
 
 msgid "Digital"
-msgstr ""
+msgstr "Digital"
 
 msgid "Analog"
-msgstr ""
+msgstr "Analog"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Interface"
@@ -2560,7 +2599,7 @@ msgid "EDID Device"
 msgstr "Perangkat EDID"
 
 msgid "Serial"
-msgstr ""
+msgstr "Serial"
 
 msgid "Manufacture Date"
 msgstr "Tanggal Pembuatan"
@@ -2611,7 +2650,7 @@ msgid "Hex Dump"
 msgstr "Dump Hex"
 
 msgid "Data"
-msgstr ""
+msgstr "Data"
 
 msgid "Connection"
 msgstr "Koneksi"
@@ -2623,10 +2662,10 @@ msgid "PA-RISC Processor"
 msgstr "Prosesor PA-RISC"
 
 msgid "HVersion"
-msgstr ""
+msgstr "HVersion"
 
 msgid "SVersion"
-msgstr ""
+msgstr "Versi S"
 
 msgid "Link Width"
 msgstr "Lebar Link"
@@ -2635,7 +2674,7 @@ msgid "Link Speed"
 msgstr "Kecepatan Link"
 
 msgid "Domain"
-msgstr ""
+msgstr "Domain"
 
 msgid "Function"
 msgstr "Fungsi"
@@ -2687,7 +2726,7 @@ msgstr ""
 "Tidak ditemukan pustaka CUPS yang sesuai="
 
 msgid "[Printers (CUPS)]\n"
-msgstr ""
+msgstr "[Pencetak (CUPS)]\n"
 
 msgid ""
 "[Printers]\n"
@@ -2697,19 +2736,19 @@ msgstr ""
 "Tidak ditemukan pencetak=\n"
 
 msgid "uarch"
-msgstr ""
+msgstr "uarch"
 
 msgctxt "rv-ext"
 msgid "RISC-V 32-bit"
-msgstr ""
+msgstr "RISC-V 32-bit"
 
 msgctxt "rv-ext"
 msgid "RISC-V 64-bit"
-msgstr ""
+msgstr "RISC-V 64-bit"
 
 msgctxt "rv-ext"
 msgid "RISC-V 128-bit"
-msgstr ""
+msgstr "RISC-V 128-bit"
 
 msgctxt "rv-ext"
 msgid "Base embedded integer instructions (15 registers)"
@@ -2811,7 +2850,7 @@ msgid "S390 Processor"
 msgstr "Prosesor S390"
 
 msgid "ID String"
-msgstr ""
+msgstr "String ID"
 
 msgid "SuperH Processor"
 msgstr "Prosesor SuperH"
@@ -2898,7 +2937,7 @@ msgid "XMP"
 msgstr "XMP"
 
 msgid "Serial Presence Detect (SPD)"
-msgstr ""
+msgstr "Serial Presence Detect (SPD)"
 
 msgid "SPD Revision"
 msgstr "Revisi SPD"
@@ -3219,7 +3258,7 @@ msgid "Lifetime exceeded"
 msgstr "Masa pakai telah melebihi batas"
 
 msgid "Normal"
-msgstr ""
+msgstr "Normal"
 
 #, c-format
 msgid "Warning >80%% used"
@@ -3307,6 +3346,8 @@ msgid ""
 "\n"
 "[SCSI Disks]\n"
 msgstr ""
+"\n"
+"[Cakram SCSI]\n"
 
 #, c-format
 msgid ""
@@ -3326,15 +3367,24 @@ msgid ""
 "ID=%d\n"
 "LUN=%d\n"
 msgstr ""
+"Jenis=%s\n"
+"Revisi=%s\n"
+"[Pengontrol SCSI]\n"
+"Pengontrol=scsi%d\n"
+"Saluran=%d\n"
+"ID=%d\n"
+"LUN=%d\n"
 
 msgid ""
 "\n"
 "[IDE Disks]\n"
 msgstr ""
+"\n"
+"[Cakram IDE]\n"
 
 #, c-format
 msgid "Driver=%s\n"
-msgstr ""
+msgstr "Pengemudi=%s\n"
 
 #, c-format
 msgid ""
@@ -3539,11 +3589,11 @@ msgstr "SSE2"
 
 msgctxt "x86-flag"
 msgid "CPU self snoop"
-msgstr ""
+msgstr "Pengintaian diri CPU"
 
 msgctxt "x86-flag"
 msgid "Hyper-Threading"
-msgstr ""
+msgstr "Hyper-Threading"
 
 msgctxt "x86-flag"
 msgid "Automatic clock control (Thermal Monitor)"
@@ -3572,7 +3622,7 @@ msgstr "Dapat multiproses."
 
 msgctxt "x86-flag"
 msgid "Execute Disable"
-msgstr ""
+msgstr "Eksekusi Nonaktifkan"
 
 msgctxt "x86-flag"
 msgid "AMD MMX extensions"
@@ -3646,7 +3696,7 @@ msgstr "Timer Selalu Berjalan"
 
 msgctxt "x86-flag"
 msgid "Intel Architectural PerfMon"
-msgstr ""
+msgstr "Intel Architectural PerfMon"
 
 msgctxt "x86-flag"
 msgid "Precise-Event Based Sampling"
@@ -3654,7 +3704,7 @@ msgstr "Pengambilan Sampel Berbasis Peristiwa Presisi"
 
 msgctxt "x86-flag"
 msgid "Branch Trace Store"
-msgstr ""
+msgstr "Toko Jejak Cabang"
 
 msgctxt "x86-flag"
 msgid "rep microcode works well"
@@ -3734,7 +3784,7 @@ msgstr "Dukungan Monitor/Mwait (suplemen Intel SSE3)"
 
 msgctxt "x86-flag"
 msgid "CPL Qual. Debug Store"
-msgstr ""
+msgstr "Kualifikasi CPL - Toko Debug"
 
 msgctxt "x86-flag"
 msgid "Hardware virtualization, Intel VMX"
@@ -3746,11 +3796,11 @@ msgstr "Mode Lebih Aman TXT (dukungan TPM)"
 
 msgctxt "x86-flag"
 msgid "Enhanced SpeedStep"
-msgstr ""
+msgstr "SpeedStep Ditingkatkan"
 
 msgctxt "x86-flag"
 msgid "Thermal Monitor 2"
-msgstr ""
+msgstr "Pemantau Suhu 2"
 
 msgctxt "x86-flag"
 msgid "Supplemental SSE-3"
@@ -3758,7 +3808,7 @@ msgstr "SSE-3 Tambahan"
 
 msgctxt "x86-flag"
 msgid "Context ID"
-msgstr ""
+msgstr "ID Konteks"
 
 msgctxt "x86-flag"
 msgid "silicon debug"
@@ -3766,7 +3816,7 @@ msgstr "debugging silikon"
 
 msgctxt "x86-flag"
 msgid "Fused multiply-add"
-msgstr ""
+msgstr "Penggabungan perkalian-tambah"
 
 msgctxt "x86-flag"
 msgid "CMPXCHG16B"
@@ -3818,7 +3868,7 @@ msgstr "timer tenggat waktu Tsc"
 
 msgctxt "x86-flag"
 msgid "Advanced Encryption Standard"
-msgstr ""
+msgstr "Standar Enkripsi Lanjutan"
 
 msgctxt "x86-flag"
 msgid "Advanced Encryption Standard (New Instructions)"
@@ -3831,7 +3881,7 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "Advanced Vector Extensions"
-msgstr ""
+msgstr "Ekstensi Vektor Lanjutan"
 
 msgctxt "x86-flag"
 msgid "16-bit fp conversions (CVT16)"
@@ -4016,7 +4066,7 @@ msgstr "HW-PState AMD"
 
 msgctxt "x86-flag"
 msgid "AMD ProcFeedbackInterface"
-msgstr ""
+msgstr "AMD ProcFeedbackInterface"
 
 msgctxt "x86-flag"
 msgid "Intel Processor Tracing"
@@ -4052,23 +4102,23 @@ msgstr "IBRS Ditingkatkan"
 
 msgctxt "x86-flag"
 msgid "Intel TPR Shadow"
-msgstr ""
+msgstr "Intel TPR Shadow"
 
 msgctxt "x86-flag"
 msgid "Intel Virtual NMI"
-msgstr ""
+msgstr "Intel Virtual NMI"
 
 msgctxt "x86-flag"
 msgid "Intel FlexPriority"
-msgstr ""
+msgstr "Intel FlexPriority"
 
 msgctxt "x86-flag"
 msgid "Intel Extended Page Table"
-msgstr ""
+msgstr "Tabel Halaman Lanjutan Intel"
 
 msgctxt "x86-flag"
 msgid "Intel Virtual Processor ID"
-msgstr ""
+msgstr "ID Prosesor Virtual Intel"
 
 msgctxt "x86-flag"
 msgid "prefer VMMCALL to VMCALL"
@@ -4092,7 +4142,7 @@ msgstr "MSR penyesuaian TSC"
 
 msgctxt "x86-flag"
 msgid "Software Guard Extensions"
-msgstr ""
+msgstr "Ekstensi Pengaman Perangkat Lunak"
 
 msgctxt "x86-flag"
 msgid "1st group bit manipulation extensions"
@@ -4100,7 +4150,7 @@ msgstr "ekstensi manipulasi bit kelompok ke-1"
 
 msgctxt "x86-flag"
 msgid "Hardware Lock Elision"
-msgstr ""
+msgstr "Penghapusan Kunci Perangkat Keras"
 
 msgctxt "x86-flag"
 msgid "AVX2 instructions"
@@ -4204,7 +4254,7 @@ msgstr "Flush cache L1D"
 
 msgctxt "x86-flag"
 msgid "IA32_ARCH_CAPABILITIES MSR (Intel)"
-msgstr ""
+msgstr "MSR IA32_ARCH_CAPABILITIES (Intel)"
 
 msgctxt "x86-flag"
 msgid "Optimized XSAVE"
@@ -4264,7 +4314,7 @@ msgstr "sensor termal digital"
 
 msgctxt "x86-flag"
 msgid "Intel Dynamic Acceleration"
-msgstr ""
+msgstr "Akselerasi Dinamis Intel"
 
 msgctxt "x86-flag"
 msgid "Always Running APIC Timer"
@@ -4308,11 +4358,11 @@ msgstr "dukungan virtualisasi AMD LBR"
 
 msgctxt "x86-flag"
 msgid "AMD SVM locking MSR"
-msgstr ""
+msgstr "Penguncian MSR SVM AMD"
 
 msgctxt "x86-flag"
 msgid "AMD SVM next_rip save"
-msgstr ""
+msgstr "Penyimpanan next_rip SVM AMD"
 
 msgctxt "x86-flag"
 msgid "AMD TSC scaling support"
@@ -4340,11 +4390,11 @@ msgstr "Ambang batas filter jeda AMD"
 
 msgctxt "x86-flag"
 msgid "Virtual Interrupt Controller"
-msgstr ""
+msgstr "Kontroler Gangguan Virtual"
 
 msgctxt "x86-flag"
 msgid "Virtual VMSAVE VMLOAD"
-msgstr ""
+msgstr "VMSAVE VMLOAD Virtual"
 
 msgctxt "x86-flag"
 msgid "AVX512 Vector Bit Manipulation instructions"
@@ -4412,7 +4462,7 @@ msgstr "MCA yang dapat diskalakan"
 
 msgctxt "x86-flag"
 msgid "Fast Short Rep Mov"
-msgstr ""
+msgstr "Gerak Singkat Cepat Rep"
 
 msgctxt "x86-flag"
 msgid "Intel F00F bug"
@@ -4428,11 +4478,11 @@ msgstr "coma Cyrix 6x86"
 
 msgctxt "x86-flag"
 msgid "AMD Erratum 383"
-msgstr ""
+msgstr "AMD Erratum 383"
 
 msgctxt "x86-flag"
 msgid "AMD Erratum 400"
-msgstr ""
+msgstr "AMD Erratum 400"
 
 msgctxt "x86-flag"
 msgid "Bad local APIC aka 11AP"
@@ -4597,7 +4647,7 @@ msgstr "peningkatan kinerja inti"
 
 msgctxt "x86-flag"
 msgid "Readonly aperf/mperf"
-msgstr ""
+msgstr "Hanya Baca aperf/mperf"
 
 msgctxt "x86-flag"
 msgid "processor feedback interface"
@@ -4685,7 +4735,7 @@ msgstr "Otomatis"
 
 msgctxt "wi-op-mode"
 msgid "Ad-Hoc"
-msgstr ""
+msgstr "Ad-Hoc"
 
 msgctxt "wi-op-mode"
 msgid "Managed"
@@ -4693,7 +4743,7 @@ msgstr "Terkelola"
 
 msgctxt "wi-op-mode"
 msgid "Master"
-msgstr ""
+msgstr "Master"
 
 msgctxt "wi-op-mode"
 msgid "Repeater"
@@ -4709,15 +4759,15 @@ msgstr "(Tidak diketahui)"
 
 msgctxt "net-if-type"
 msgid "Ethernet"
-msgstr ""
+msgstr "Ethernet"
 
 msgctxt "net-if-type"
 msgid "Loopback"
-msgstr ""
+msgstr "Loopback"
 
 msgctxt "net-if-type"
 msgid "Point-to-Point"
-msgstr ""
+msgstr "Titik ke Titik"
 
 msgctxt "net-if-type"
 msgid "Wireless"
@@ -4729,7 +4779,7 @@ msgstr "Point-to-Point Virtual (TUN)"
 
 msgctxt "net-if-type"
 msgid "Ethernet (TAP)"
-msgstr ""
+msgstr "Ethernet (TAP)"
 
 msgctxt "net-if-type"
 msgid "Parallel Line Internet Protocol"
@@ -4855,7 +4905,7 @@ msgid "Signal / Noise"
 msgstr "Sinyal / Derau"
 
 msgid "Internet Protocol (IPv4)"
-msgstr ""
+msgstr "Protokol Internet (IPv4)"
 
 msgid "(Not set)"
 msgstr "(Belum ditetapkan)"
@@ -4981,7 +5031,7 @@ msgid "Shell Dump"
 msgstr "Dump Shell"
 
 msgid "Format"
-msgstr ""
+msgstr "Format"
 
 msgid "Sections"
 msgstr "Bagian"
@@ -5025,10 +5075,10 @@ msgid "Progress"
 msgstr "Progres"
 
 msgid "Extra1"
-msgstr ""
+msgstr "Extra1"
 
 msgid "Extra2"
-msgstr ""
+msgstr "Ekstra2"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Unavailable"

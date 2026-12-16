@@ -12,16 +12,16 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 msgid "Little Endian"
-msgstr ""
+msgstr "Little Endian"
 
 msgid "Big Endian"
-msgstr ""
+msgstr "Big Endian"
 
 msgid "Frequency Scaling"
 msgstr "Frekvensskalering"
 
 msgid "Minimum"
-msgstr ""
+msgstr "Minimum"
 
 msgid "kHz"
 msgstr "kHz"
@@ -39,10 +39,10 @@ msgid "ns"
 msgstr "ns"
 
 msgid "Governor"
-msgstr ""
+msgstr "Guvernør"
 
 msgid "Driver"
-msgstr ""
+msgstr "Fører"
 
 msgid "(Not Available)"
 msgstr "(Ikke tilgjengelig)"
@@ -75,7 +75,7 @@ msgid "Base Board"
 msgstr "Basebord"
 
 msgid "Chassis"
-msgstr ""
+msgstr "Chassis"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Processor"
@@ -219,7 +219,7 @@ msgid "Portable"
 msgstr "Bærbar"
 
 msgid "Laptop"
-msgstr ""
+msgstr "Laptop"
 
 msgid "Notebook"
 msgstr "Notatbok"
@@ -231,7 +231,7 @@ msgid "Docking Station"
 msgstr "Dockingsstasjon"
 
 msgid "All-in-one"
-msgstr ""
+msgstr "All-in-one-enhet"
 
 msgid "Subnotebook"
 msgstr "Subnotatbok"
@@ -276,7 +276,7 @@ msgid "AdvancedTCA"
 msgstr "AdvancedTCA"
 
 msgid "Blade"
-msgstr ""
+msgstr "Blad"
 
 msgid "Blade Enclosing"
 msgstr "Bladekapsling"
@@ -546,7 +546,7 @@ msgstr "kiB"
 
 #, c-format
 msgid "%d-bit"
-msgstr ""
+msgstr "%d-bit"
 
 msgid "Benchmark Result"
 msgstr "Benchmarkresultat"
@@ -625,7 +625,7 @@ msgid "Handles"
 msgstr "Håndteringer"
 
 msgid "mid"
-msgstr ""
+msgstr "midt"
 
 msgid "cfg_val"
 msgstr "cfg_val"
@@ -640,16 +640,16 @@ msgid "CPU Blowfish (Multi-core)"
 msgstr "CPU Blowfish (Flerkjerne)"
 
 msgid "CPU Zlib"
-msgstr ""
+msgstr "CPU Zlib"
 
 msgid "CPU CryptoHash"
-msgstr ""
+msgstr "CPU CryptoHash"
 
 msgid "CPU Fibonacci"
-msgstr ""
+msgstr "CPU Fibonacci"
 
 msgid "CPU N-Queens"
-msgstr ""
+msgstr "CPU N-dronninger"
 
 msgid "FPU FFT"
 msgstr "FPU FFT"
@@ -676,22 +676,22 @@ msgid "SysBench Memory (Two threads)"
 msgstr "SysBench minne (To tråder)"
 
 msgid "SysBench Memory (Quad threads)"
-msgstr ""
+msgstr "SysBench Minne (Quad tråder)"
 
 msgid "SysBench Memory (Multi-thread)"
-msgstr ""
+msgstr "SysBench Minne (Flertrådet)"
 
 msgid "GPU Drawing"
-msgstr ""
+msgstr "GPU-tegning"
 
 msgid "GPU OpenGL Drawing"
-msgstr ""
+msgstr "GPU OpenGL-tegning"
 
 msgid "GPU OpenGL Drawing2"
-msgstr ""
+msgstr "GPU OpenGL-tegning2"
 
 msgid "GPU Vulkan Drawing"
-msgstr ""
+msgstr "GPU Vulkan-tegning"
 
 msgid "Storage R/W Speed"
 msgstr "Lagrings-R/W-hastighet"
@@ -896,14 +896,14 @@ msgid "ltrace"
 msgstr "ltrace"
 
 msgid "Powershell"
-msgstr ""
+msgstr "PowerShell"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Not found"
 msgstr "Ikke funnet"
 
 msgid "Program"
-msgstr ""
+msgstr "Program"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Version"
@@ -1052,7 +1052,7 @@ msgid "Disabled"
 msgstr "Slått av"
 
 msgid "Logo"
-msgstr ""
+msgstr "Logo"
 
 msgid "belongs to distro and may be reg. trademark"
 msgstr "tilhører distribusjonen og kan være registrert varemerke"
@@ -1574,7 +1574,7 @@ msgid "Update kernel module icon table"
 msgstr "Oppdatere ikontabell for kjernemodul"
 
 msgid "[Parameters]\n"
-msgstr ""
+msgstr "[Parameterer]\n"
 
 msgid "(Not available)"
 msgstr "(Ikke tilgjengelig)"
@@ -1625,7 +1625,7 @@ msgid "diet libc"
 msgstr "diet libc"
 
 msgid "GNOME Shell "
-msgstr ""
+msgstr "GNOME Shell "
 
 msgid "Version: "
 msgstr "Versjon: "
@@ -1709,7 +1709,7 @@ msgid "USB Devices"
 msgstr "USB-enheter"
 
 msgid "Firmware"
-msgstr ""
+msgstr "Firmware"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Battery"
@@ -1719,13 +1719,13 @@ msgid "Sensors"
 msgstr "Sensorer"
 
 msgid "System DMI"
-msgstr ""
+msgstr "System DMI"
 
 msgid "Memory Devices"
 msgstr "Minneenheter"
 
 msgid "Device Tree"
-msgstr ""
+msgstr "Device Tree"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Resources"
@@ -1744,7 +1744,7 @@ msgid "WSL2"
 msgstr "WSL2"
 
 msgid "Sensor"
-msgstr ""
+msgstr "Sensor"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Serial Number"
@@ -2044,7 +2044,7 @@ msgid "ARM"
 msgstr "ARM"
 
 msgid "Implementer"
-msgstr ""
+msgstr "Implementator"
 
 msgid "Part"
 msgstr "Del"
@@ -2053,7 +2053,7 @@ msgid "Architecture"
 msgstr "Arkitektur"
 
 msgid "Variant"
-msgstr ""
+msgstr "Variant"
 
 msgid "Capabilities"
 msgstr "Muligheter"
@@ -2078,6 +2078,14 @@ msgid ""
 "Model Number=%s\n"
 "Serial Number=%s\n"
 msgstr ""
+"\n"
+"[Batteri: %s]\n"
+"Status=%s (belastning: %s)\n"
+"Kapasitet=%s / %s (%.2f%%)\n"
+"Batteriteknologi=%s (%s)\n"
+"Produsent=%s\n"
+"Modellnummer=%s\n"
+"Serienummer=%s\n"
 
 #, c-format
 msgid ""
@@ -2088,6 +2096,12 @@ msgid ""
 "Voltage now=%.3f V\n"
 "Voltage max design=%.3f V\n"
 msgstr ""
+"\n"
+"[Vekselstrømforsyning: %s]\n"
+"Online=%s\n"
+"Vekselstrømstype=%s\n"
+"Spenning nå=%.3f V\n"
+"Maksimal designspenning=%.3f V\n"
 
 #, c-format
 msgid ""
@@ -2120,6 +2134,22 @@ msgid ""
 "Model Number=%s\n"
 "Serial Number=%s\n"
 msgstr ""
+"\n"
+"[Batteri: %s]\n"
+"Status=%s\n"
+"Kapasitet=%s %% / %s\n"
+"Batteribruk=%.0f W\n"
+"Gjenstående tid=%02dt%02dm\n"
+"Batterihelse=%.0f %%\n"
+"Design-full energi=%.3f Wh\n"
+"Nåværende full energi=%.3f Wh\n"
+"Design-full kapasitet=%.3f Ah\n"
+"Nåværende full kapasitet=%.3f Ah\n"
+"Spenning design=%.3f V\n"
+"Batteriteknologi=%s\n"
+"Produsent=%s\n"
+"Modellnummer=%s\n"
+"Serienummer=%s\n"
 
 #, c-format
 msgid ""
@@ -2131,6 +2161,13 @@ msgid ""
 "APM driver version=%s\n"
 "APM BIOS version=%s\n"
 msgstr ""
+"\n"
+"[Batteri (APM)]\n"
+"Ladning=%d%%\n"
+"Gjenstående ladning=%s av %s\n"
+"Bruk=%s\n"
+"APM-driverversjon=%s\n"
+"APM-BIOS-versjon=%s\n"
 
 #, c-format
 msgid ""
@@ -2141,6 +2178,12 @@ msgid ""
 "APM driver version=%s\n"
 "APM BIOS version=%s\n"
 msgstr ""
+"\n"
+"[Batteri (APM)]\n"
+"Ladning=%d%%\n"
+"Bruk=%s\n"
+"APM-driverversjon=%s\n"
+"APM-BIOS-versjon=%s\n"
 
 msgid ""
 "[No batteries]\n"
@@ -2285,7 +2328,7 @@ msgstr ""
 
 msgctxt "cache-type"
 msgid "Data"
-msgstr ""
+msgstr "Data"
 
 msgctxt "cache-type"
 msgid "Instruction"
@@ -2367,37 +2410,37 @@ msgid "Extra metadata can be exposed about this device"
 msgstr "Ekstra metadata kan eksponeres om denne enheten"
 
 msgid "DeviceId"
-msgstr ""
+msgstr "DeviceId"
 
 msgid "Guid"
-msgstr ""
+msgstr "Veiledning"
 
 msgid "Plugin"
-msgstr ""
+msgstr "Plugin"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Flags"
 msgstr "Flagg"
 
 msgid "VendorId"
-msgstr ""
+msgstr "VendorId"
 
 msgid "VersionBootloader"
-msgstr ""
+msgstr "VersjonBootloader"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Icon"
 msgstr "Ikon"
 
 msgid "InstallDuration"
-msgstr ""
+msgstr "Installeringsvarighet"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Created"
 msgstr "Opprettet"
 
 msgid "Checksum"
-msgstr ""
+msgstr "Kontrollsum"
 
 msgid "Protocol"
 msgstr "Protokoll"
@@ -2409,10 +2452,10 @@ msgid "Requires the <i><b>fwupd</b></i> daemon."
 msgstr "Krever den <i><b>fwupd</b></i>-daemonen."
 
 msgid "SVendor"
-msgstr ""
+msgstr "SVendorselger"
 
 msgid "SDevice"
-msgstr ""
+msgstr "SDevice"
 
 msgid "PCI Express"
 msgstr "PCI Express"
@@ -2469,7 +2512,7 @@ msgid "Device Tree Node"
 msgstr "Device Tree-node"
 
 msgid "Status"
-msgstr ""
+msgstr "Status"
 
 msgid "GPUs"
 msgstr "GPU-er"
@@ -2490,7 +2533,7 @@ msgid "Features"
 msgstr "Funksjoner"
 
 msgid "Bus"
-msgstr ""
+msgstr "Buss"
 
 msgid "Connected to"
 msgstr "Koblet til"
@@ -2521,7 +2564,7 @@ msgid "Week %d of %d"
 msgstr "Uke %d av %d"
 
 msgid "Ok"
-msgstr ""
+msgstr "OK"
 
 msgid "Fail"
 msgstr "Feil"
@@ -2533,10 +2576,10 @@ msgid "Signal Type"
 msgstr "Signaltype"
 
 msgid "Digital"
-msgstr ""
+msgstr "Digital"
 
 msgid "Analog"
-msgstr ""
+msgstr "Analog"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Interface"
@@ -2561,7 +2604,7 @@ msgid "Manufacture Date"
 msgstr "Produsert dato"
 
 msgid "EDID Meta"
-msgstr ""
+msgstr "EDID Meta"
 
 msgid "bytes"
 msgstr "byte"
@@ -2606,7 +2649,7 @@ msgid "Hex Dump"
 msgstr "Hex-dump"
 
 msgid "Data"
-msgstr ""
+msgstr "Data"
 
 msgid "Connection"
 msgstr "Forbindelse"
@@ -2618,10 +2661,10 @@ msgid "PA-RISC Processor"
 msgstr "PA-RISC-prosessor"
 
 msgid "HVersion"
-msgstr ""
+msgstr "HVersion"
 
 msgid "SVersion"
-msgstr ""
+msgstr "SVersion"
 
 msgid "Link Width"
 msgstr "Lenkebredde"
@@ -2683,7 +2726,7 @@ msgstr ""
 "Ingen egnet CUPS-bibliotek funnet="
 
 msgid "[Printers (CUPS)]\n"
-msgstr ""
+msgstr "[Skrivere (CUPS)]\n"
 
 msgid ""
 "[Printers]\n"
@@ -2693,7 +2736,7 @@ msgstr ""
 "Ingen skrivere funnet=\n"
 
 msgid "uarch"
-msgstr ""
+msgstr "uarch"
 
 msgctxt "rv-ext"
 msgid "RISC-V 32-bit"
@@ -2893,7 +2936,7 @@ msgid "XMP"
 msgstr "XMP"
 
 msgid "Serial Presence Detect (SPD)"
-msgstr ""
+msgstr "Serial Presence Detect (SPD)"
 
 msgid "SPD Revision"
 msgstr "SPD-revisjon"
@@ -3213,7 +3256,7 @@ msgid "Lifetime exceeded"
 msgstr "Levetid overskredet"
 
 msgid "Normal"
-msgstr ""
+msgstr "Normal"
 
 #, c-format
 msgid "Warning >80%% used"
@@ -3295,12 +3338,14 @@ msgstr ""
 
 #, c-format
 msgid "Partition %s=%s\n"
-msgstr ""
+msgstr "Partisjon %s=%s\n"
 
 msgid ""
 "\n"
 "[SCSI Disks]\n"
 msgstr ""
+"\n"
+"[SCSI-disker]\n"
 
 #, c-format
 msgid ""
@@ -3320,15 +3365,24 @@ msgid ""
 "ID=%d\n"
 "LUN=%d\n"
 msgstr ""
+"Type=%s\n"
+"Revisjon=%s\n"
+"[SCSI-kontroller]\n"
+"Kontroller=scsi%d\n"
+"Kanal=%d\n"
+"ID=%d\n"
+"LUN=%d\n"
 
 msgid ""
 "\n"
 "[IDE Disks]\n"
 msgstr ""
+"\n"
+"[IDE-disker]\n"
 
 #, c-format
 msgid "Driver=%s\n"
-msgstr ""
+msgstr "Driver=%s\n"
 
 #, c-format
 msgid ""
@@ -3457,7 +3511,7 @@ msgstr "Fysisk adresseutvidelser (støtte for mer enn 4 GB RAM)"
 
 msgctxt "x86-flag"
 msgid "Machine Check Exception"
-msgstr ""
+msgstr "Maskinkontrollunntak"
 
 msgctxt "x86-flag"
 msgid "CMPXCHG8 instruction (64-bit compare-and-swap)"
@@ -3465,7 +3519,7 @@ msgstr "CMPXCHG8-instruksjon (64-bit sammenlign-og-bytt)"
 
 msgctxt "x86-flag"
 msgid "Onboard APIC"
-msgstr ""
+msgstr "APIC om bord"
 
 msgctxt "x86-flag"
 msgid "SYSENTER/SYSEXIT"
@@ -3481,7 +3535,7 @@ msgstr "Side-global aktivering (global bit i PDE-er og PTE-er)"
 
 msgctxt "x86-flag"
 msgid "Machine Check Architecture"
-msgstr ""
+msgstr "Maskinkontrollarkitektur"
 
 msgctxt "x86-flag"
 msgid "CMOV instructions (conditional move) (also FCMOV)"
@@ -3533,11 +3587,11 @@ msgstr "SSE2"
 
 msgctxt "x86-flag"
 msgid "CPU self snoop"
-msgstr ""
+msgstr "CPU-selv-snoop"
 
 msgctxt "x86-flag"
 msgid "Hyper-Threading"
-msgstr ""
+msgstr "Hyper-Threading"
 
 msgctxt "x86-flag"
 msgid "Automatic clock control (Thermal Monitor)"
@@ -3566,7 +3620,7 @@ msgstr "Egnet for multiprosessering."
 
 msgctxt "x86-flag"
 msgid "Execute Disable"
-msgstr ""
+msgstr "Utfør forbud"
 
 msgctxt "x86-flag"
 msgid "AMD MMX extensions"
@@ -3639,7 +3693,7 @@ msgstr "Alltid-kjørende timer"
 
 msgctxt "x86-flag"
 msgid "Intel Architectural PerfMon"
-msgstr ""
+msgstr "Intel Architectural PerfMon"
 
 msgctxt "x86-flag"
 msgid "Precise-Event Based Sampling"
@@ -3647,7 +3701,7 @@ msgstr "Præcis hendelsesbasert prøvetaking"
 
 msgctxt "x86-flag"
 msgid "Branch Trace Store"
-msgstr ""
+msgstr "Greinsporlagring"
 
 msgctxt "x86-flag"
 msgid "rep microcode works well"
@@ -3707,7 +3761,7 @@ msgstr "CPU har gjenopprettbare maskinkontroller"
 
 msgctxt "x86-flag"
 msgid "SSE-3 (\"Prescott New Instructions\")"
-msgstr ""
+msgstr "SSE-3 (\"Prescott New Instructions\")"
 
 msgctxt "x86-flag"
 msgid ""
@@ -3719,7 +3773,7 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "64-bit Debug Store"
-msgstr ""
+msgstr "64-bit debug-lagring"
 
 msgctxt "x86-flag"
 msgid "Monitor/Mwait support (Intel SSE3 supplements)"
@@ -3727,7 +3781,7 @@ msgstr "Monitor/Mwait-støtte (Intel SSE3-supplementer)"
 
 msgctxt "x86-flag"
 msgid "CPL Qual. Debug Store"
-msgstr ""
+msgstr "CPL-kvalifiseringsdebug-lagring"
 
 msgctxt "x86-flag"
 msgid "Hardware virtualization, Intel VMX"
@@ -3743,7 +3797,7 @@ msgstr "Forbedret SpeedStep"
 
 msgctxt "x86-flag"
 msgid "Thermal Monitor 2"
-msgstr ""
+msgstr "Termisk monitor 2"
 
 msgctxt "x86-flag"
 msgid "Supplemental SSE-3"
@@ -3957,7 +4011,7 @@ msgstr "utvidelse av oversettelsesbufferen"
 
 msgctxt "x86-flag"
 msgid "NodeId MSR"
-msgstr ""
+msgstr "NodeId MSR"
 
 msgctxt "x86-flag"
 msgid "Trailing Bit Manipulation"
@@ -3993,11 +4047,11 @@ msgstr "MWAIT-utvidelse (MONITORX/MWAITX)"
 
 msgctxt "x86-flag"
 msgid "Intel CPUID Faulting"
-msgstr ""
+msgstr "Intel CPUID-feiling"
 
 msgctxt "x86-flag"
 msgid "AMD Core Performance Boost"
-msgstr ""
+msgstr "AMD Core Performance Boost"
 
 msgctxt "x86-flag"
 msgid "IA32_ENERGY_PERF_BIAS support"
@@ -4005,15 +4059,15 @@ msgstr "IA32_ENERGY_PERF_BIAS-støtte"
 
 msgctxt "x86-flag"
 msgid "AMD HW-PState"
-msgstr ""
+msgstr "AMD HW-PState"
 
 msgctxt "x86-flag"
 msgid "AMD ProcFeedbackInterface"
-msgstr ""
+msgstr "AMD ProcFeedbackInterface"
 
 msgctxt "x86-flag"
 msgid "Intel Processor Tracing"
-msgstr ""
+msgstr "Sporing av Intel-prosessorer"
 
 msgctxt "x86-flag"
 msgid "Kernel PAge Table Isolation Enabled"
@@ -4045,23 +4099,23 @@ msgstr "Forbedret IBRS"
 
 msgctxt "x86-flag"
 msgid "Intel TPR Shadow"
-msgstr ""
+msgstr "Intel TPR Shadow"
 
 msgctxt "x86-flag"
 msgid "Intel Virtual NMI"
-msgstr ""
+msgstr "Intel Virtual NMI"
 
 msgctxt "x86-flag"
 msgid "Intel FlexPriority"
-msgstr ""
+msgstr "Intel FlexPriority"
 
 msgctxt "x86-flag"
 msgid "Intel Extended Page Table"
-msgstr ""
+msgstr "Intel utvidet sideoversikt"
 
 msgctxt "x86-flag"
 msgid "Intel Virtual Processor ID"
-msgstr ""
+msgstr "Intel virtuell prosessor-ID"
 
 msgctxt "x86-flag"
 msgid "prefer VMMCALL to VMCALL"
@@ -4085,7 +4139,7 @@ msgstr "TSC-justerings-MSR"
 
 msgctxt "x86-flag"
 msgid "Software Guard Extensions"
-msgstr ""
+msgstr "Software Guard-utvidelser"
 
 msgctxt "x86-flag"
 msgid "1st group bit manipulation extensions"
@@ -4197,7 +4251,7 @@ msgstr "Tøm L1D-cache"
 
 msgctxt "x86-flag"
 msgid "IA32_ARCH_CAPABILITIES MSR (Intel)"
-msgstr ""
+msgstr "IA32_ARCH_CAPABILITIES MSR (Intel)"
 
 msgctxt "x86-flag"
 msgid "Optimized XSAVE"
@@ -4217,7 +4271,7 @@ msgstr "XSAVES/XRSTORS"
 
 msgctxt "x86-flag"
 msgid "LLC QoS"
-msgstr ""
+msgstr "LLC QoS"
 
 msgctxt "x86-flag"
 msgid "LLC occupancy monitoring"
@@ -4257,7 +4311,7 @@ msgstr "digital termisk sensor"
 
 msgctxt "x86-flag"
 msgid "Intel Dynamic Acceleration"
-msgstr ""
+msgstr "Intel Dynamic Acceleration"
 
 msgctxt "x86-flag"
 msgid "Always Running APIC Timer"
@@ -4265,15 +4319,15 @@ msgstr "Alltid kjørende APIC-timer"
 
 msgctxt "x86-flag"
 msgid "Intel Power Limit Notification"
-msgstr ""
+msgstr "Melding om Intel-strømgrense"
 
 msgctxt "x86-flag"
 msgid "Intel Package Thermal Status"
-msgstr ""
+msgstr "Intel-pakkevarmetilstand"
 
 msgctxt "x86-flag"
 msgid "Intel Hardware P-states"
-msgstr ""
+msgstr "Intel-hardvare-P-tilstander"
 
 msgctxt "x86-flag"
 msgid "HWP notification"
@@ -4417,15 +4471,15 @@ msgstr "FPU FDIV"
 
 msgctxt "x86-flag"
 msgid "Cyrix 6x86 coma"
-msgstr ""
+msgstr "Cyrix 6x86 coma"
 
 msgctxt "x86-flag"
 msgid "AMD Erratum 383"
-msgstr ""
+msgstr "AMD Erratum 383"
 
 msgctxt "x86-flag"
 msgid "AMD Erratum 400"
-msgstr ""
+msgstr "AMD Erratum 400"
 
 msgctxt "x86-flag"
 msgid "Bad local APIC aka 11AP"
@@ -4520,7 +4574,7 @@ msgstr "CPU er påvirket av Gather Data Sampling"
 
 msgctxt "x86-flag"
 msgid "AMD BTB untrain RETs"
-msgstr ""
+msgstr "AMD BTB untrainer RET-er"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by Branch History Injection"
@@ -4677,7 +4731,7 @@ msgstr "Automatisk"
 
 msgctxt "wi-op-mode"
 msgid "Ad-Hoc"
-msgstr ""
+msgstr "Ad-hoc"
 
 msgctxt "wi-op-mode"
 msgid "Managed"
@@ -4685,11 +4739,11 @@ msgstr "Administrert"
 
 msgctxt "wi-op-mode"
 msgid "Master"
-msgstr ""
+msgstr "Mester"
 
 msgctxt "wi-op-mode"
 msgid "Repeater"
-msgstr ""
+msgstr "Gjenkorder"
 
 msgctxt "wi-op-mode"
 msgid "Secondary"
@@ -4701,11 +4755,11 @@ msgstr "(Ukjent)"
 
 msgctxt "net-if-type"
 msgid "Ethernet"
-msgstr ""
+msgstr "Ethernet"
 
 msgctxt "net-if-type"
 msgid "Loopback"
-msgstr ""
+msgstr "Loopback"
 
 msgctxt "net-if-type"
 msgid "Point-to-Point"
@@ -4721,11 +4775,11 @@ msgstr "Virtuelt punkt-til-punkt (TUN)"
 
 msgctxt "net-if-type"
 msgid "Ethernet (TAP)"
-msgstr ""
+msgstr "Ethernet (TAP)"
 
 msgctxt "net-if-type"
 msgid "Parallel Line Internet Protocol"
-msgstr ""
+msgstr "Internetprotokoll for parallelle linjer"
 
 msgctxt "net-if-type"
 msgid "Infrared"
@@ -4745,7 +4799,7 @@ msgstr "IPv6-over-IPv4-tunnel"
 
 msgctxt "net-if-type"
 msgid "VMWare Virtual Network Interface (NAT)"
-msgstr ""
+msgstr "VMware virtuell nettverksgrensesnitt (NAT)"
 
 msgctxt "net-if-type"
 msgid "VMWare Virtual Network Interface"
@@ -5020,10 +5074,10 @@ msgid "Progress"
 msgstr "Fremdrift"
 
 msgid "Extra1"
-msgstr ""
+msgstr "Ekstra1"
 
 msgid "Extra2"
-msgstr ""
+msgstr "Ekstra2"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Unavailable"

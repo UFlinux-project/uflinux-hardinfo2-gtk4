@@ -12,16 +12,16 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 msgid "Little Endian"
-msgstr ""
+msgstr "Endian i vogël"
 
 msgid "Big Endian"
-msgstr ""
+msgstr "Big Endian"
 
 msgid "Frequency Scaling"
 msgstr "Shkallëzimi i frekuencës"
 
 msgid "Minimum"
-msgstr ""
+msgstr "Minimumi"
 
 msgid "kHz"
 msgstr "kHz"
@@ -217,10 +217,10 @@ msgid "Portable"
 msgstr "I transportueshëm"
 
 msgid "Laptop"
-msgstr ""
+msgstr "Laptop"
 
 msgid "Notebook"
-msgstr ""
+msgstr "Dorëshkrim"
 
 msgid "Handheld"
 msgstr "I mbajtur në dorë"
@@ -232,7 +232,7 @@ msgid "All-in-one"
 msgstr "Të gjitha-në-një"
 
 msgid "Subnotebook"
-msgstr ""
+msgstr "Subdorësh"
 
 msgid "Space-saving"
 msgstr "Ruajtës hapeshe"
@@ -274,13 +274,13 @@ msgid "AdvancedTCA"
 msgstr "AdvancedTCA"
 
 msgid "Blade"
-msgstr ""
+msgstr "Teh"
 
 msgid "Blade Enclosing"
 msgstr "Karkasi për Blade"
 
 msgid "Tablet"
-msgstr ""
+msgstr "Tablet"
 
 msgid "Convertible"
 msgstr "I kthimshëm"
@@ -410,6 +410,8 @@ msgstr ""
 
 msgid "run single benchmark eg. -b 'FPU FFT' (Default all Benchmarks runs)"
 msgstr ""
+"Ekzekuto një Benchmark të vetëm exp - b 'FPU FFT' (Në mënyrë parazgjedhjeje "
+"ekzekutohen të gjithë Benchmaket)"
 
 msgid "Deprecated. Benchmark uploads have been removed."
 msgstr "i pashëndetsuar. Upira e benchmark-ave janë hequr."
@@ -539,7 +541,7 @@ msgstr "kiB"
 
 #, c-format
 msgid "%d-bit"
-msgstr ""
+msgstr "%d-bit"
 
 msgid "Benchmark Result"
 msgstr "Rezultati i Testit"
@@ -631,16 +633,16 @@ msgid "CPU Blowfish (Multi-core)"
 msgstr "CPU Blowfish (shumë bërthama)"
 
 msgid "CPU Zlib"
-msgstr ""
+msgstr "CPU Zlib"
 
 msgid "CPU CryptoHash"
-msgstr ""
+msgstr "CPU CryptoHash"
 
 msgid "CPU Fibonacci"
-msgstr ""
+msgstr "CPU Fibonaci"
 
 msgid "CPU N-Queens"
-msgstr ""
+msgstr "CPU N-Queens"
 
 msgid "FPU FFT"
 msgstr "FPU FFT"
@@ -887,7 +889,7 @@ msgid "ltrace"
 msgstr "ltrace"
 
 msgid "Powershell"
-msgstr ""
+msgstr "Powershell"
 
 msgid "Not found"
 msgstr "Nuk u gjet"
@@ -1270,7 +1272,7 @@ msgid "Printers"
 msgstr "Printerët"
 
 msgid "Audio"
-msgstr ""
+msgstr "Audio"
 
 msgid "Gathers high-level computer information"
 msgstr "Mbledh informacione të larta kompjuteri"
@@ -1348,7 +1350,7 @@ msgid "Address"
 msgstr "Adresa"
 
 msgid "E-mail"
-msgstr ""
+msgstr "Email"
 
 msgid "Territory"
 msgstr "Teritori"
@@ -1619,7 +1621,7 @@ msgid "diet libc"
 msgstr "diet libc"
 
 msgid "GNOME Shell "
-msgstr ""
+msgstr "GNOME Shell "
 
 msgid "Version: "
 msgstr "Versioni: "
@@ -1703,7 +1705,7 @@ msgid "USB Devices"
 msgstr "Pajisjet USB"
 
 msgid "Firmware"
-msgstr ""
+msgstr "Firmware"
 
 msgid "Battery"
 msgstr "Bateria"
@@ -2447,10 +2449,10 @@ msgid "Requires the <i><b>fwupd</b></i> daemon."
 msgstr "Kërkon shërbimin <i><b>fwupd</b></i>."
 
 msgid "SVendor"
-msgstr ""
+msgstr "SVenditor"
 
 msgid "SDevice"
-msgstr ""
+msgstr "SDevice"
 
 msgid "PCI Express"
 msgstr "PCI Express"
@@ -2575,7 +2577,7 @@ msgid "Digital"
 msgstr "Dijital"
 
 msgid "Analog"
-msgstr ""
+msgstr "Analog"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Interface"
@@ -2731,19 +2733,19 @@ msgstr ""
 "Nuk u gjet asnjë shtypje=\n"
 
 msgid "uarch"
-msgstr ""
+msgstr "uarch"
 
 msgctxt "rv-ext"
 msgid "RISC-V 32-bit"
-msgstr ""
+msgstr "RISC-V 32-bitësh"
 
 msgctxt "rv-ext"
 msgid "RISC-V 64-bit"
-msgstr ""
+msgstr "RISC-V 64-bit"
 
 msgctxt "rv-ext"
 msgid "RISC-V 128-bit"
-msgstr ""
+msgstr "RISC-V 128-bitësh"
 
 msgctxt "rv-ext"
 msgid "Base embedded integer instructions (15 registers)"
@@ -3213,7 +3215,7 @@ msgid "Lifetime exceeded"
 msgstr "Koha e jetëzgjatësisë u tejkalua"
 
 msgid "Normal"
-msgstr ""
+msgstr "Normal"
 
 #, c-format
 msgid "Warning >80%% used"
@@ -3545,11 +3547,11 @@ msgstr "SSE2"
 
 msgctxt "x86-flag"
 msgid "CPU self snoop"
-msgstr ""
+msgstr "Snoopimi vetjak i CPU-së"
 
 msgctxt "x86-flag"
 msgid "Hyper-Threading"
-msgstr ""
+msgstr "Hiper-ndërthurje"
 
 msgctxt "x86-flag"
 msgid "Automatic clock control (Thermal Monitor)"
@@ -3634,11 +3636,11 @@ msgstr "AMD K6 MTRRs jo-standard"
 
 msgctxt "x86-flag"
 msgid "Cyrix ARRs (= MTRRs)"
-msgstr ""
+msgstr "Cyrix ARRs (= MTRRs)"
 
 msgctxt "x86-flag"
 msgid "Centaur MCRs (= MTRRs)"
-msgstr ""
+msgstr "Centaur MCR-ë (= MTRR)"
 
 msgctxt "x86-flag"
 msgid "TSC ticks at a constant rate"
@@ -3734,7 +3736,7 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "64-bit Debug Store"
-msgstr ""
+msgstr "Cache Debug Store 64-bit"
 
 msgctxt "x86-flag"
 msgid "Monitor/Mwait support (Intel SSE3 supplements)"
@@ -3742,7 +3744,7 @@ msgstr "Mbështetje Monitor/Mwait (Intel SSE3 plotësime)"
 
 msgctxt "x86-flag"
 msgid "CPL Qual. Debug Store"
-msgstr ""
+msgstr "Magazina e Debugimit të CPL Qual."
 
 msgctxt "x86-flag"
 msgid "Hardware virtualization, Intel VMX"
@@ -3976,7 +3978,7 @@ msgstr "zgjerim i keshit të përkthimit"
 
 msgctxt "x86-flag"
 msgid "NodeId MSR"
-msgstr ""
+msgstr "NodeId MSR"
 
 msgctxt "x86-flag"
 msgid "Trailing Bit Manipulation"
@@ -4012,7 +4014,7 @@ msgstr "Zgjatje MWAIT (MONITORX/MWAITX)"
 
 msgctxt "x86-flag"
 msgid "Intel CPUID Faulting"
-msgstr ""
+msgstr "Gabimi i Intel CPUID"
 
 msgctxt "x86-flag"
 msgid "AMD Core Performance Boost"
@@ -4024,11 +4026,11 @@ msgstr "mbështetje IA32_ENERGY_PERF_BIAS"
 
 msgctxt "x86-flag"
 msgid "AMD HW-PState"
-msgstr ""
+msgstr "AMD HW-PState"
 
 msgctxt "x86-flag"
 msgid "AMD ProcFeedbackInterface"
-msgstr ""
+msgstr "AMD ProcFeedbackInterface"
 
 msgctxt "x86-flag"
 msgid "Intel Processor Tracing"
@@ -4068,11 +4070,11 @@ msgstr "Hije Intel TPR"
 
 msgctxt "x86-flag"
 msgid "Intel Virtual NMI"
-msgstr ""
+msgstr "NMI virtual i Intel-it"
 
 msgctxt "x86-flag"
 msgid "Intel FlexPriority"
-msgstr ""
+msgstr "Intel FlexPriority"
 
 msgctxt "x86-flag"
 msgid "Intel Extended Page Table"
@@ -4216,7 +4218,7 @@ msgstr "Pastro keshin L1D"
 
 msgctxt "x86-flag"
 msgid "IA32_ARCH_CAPABILITIES MSR (Intel)"
-msgstr ""
+msgstr "IA32_ARCH_CAPABILITIES MSR (Intel)"
 
 msgctxt "x86-flag"
 msgid "Optimized XSAVE"
@@ -4236,7 +4238,7 @@ msgstr "XSAVES/XRSTORS"
 
 msgctxt "x86-flag"
 msgid "LLC QoS"
-msgstr ""
+msgstr "LLC Cilësi e Shërbimit"
 
 msgctxt "x86-flag"
 msgid "LLC occupancy monitoring"
@@ -4436,7 +4438,7 @@ msgstr "FPU FDIV"
 
 msgctxt "x86-flag"
 msgid "Cyrix 6x86 coma"
-msgstr ""
+msgstr "Cyrix 6x86 coma"
 
 msgctxt "x86-flag"
 msgid "AMD Erratum 383"
@@ -4699,7 +4701,7 @@ msgstr "Automatike"
 
 msgctxt "wi-op-mode"
 msgid "Ad-Hoc"
-msgstr ""
+msgstr "Ad-Hoc"
 
 msgctxt "wi-op-mode"
 msgid "Managed"
@@ -4727,7 +4729,7 @@ msgstr "Ethernet"
 
 msgctxt "net-if-type"
 msgid "Loopback"
-msgstr ""
+msgstr "Loopback"
 
 msgctxt "net-if-type"
 msgid "Point-to-Point"
@@ -4743,7 +4745,7 @@ msgstr "Pikë-pikë virtuale (TUN)"
 
 msgctxt "net-if-type"
 msgid "Ethernet (TAP)"
-msgstr ""
+msgstr "Ethernet (TAP)"
 
 msgctxt "net-if-type"
 msgid "Parallel Line Internet Protocol"
@@ -5040,7 +5042,7 @@ msgid "Extra1"
 msgstr "Shtesë1"
 
 msgid "Extra2"
-msgstr ""
+msgstr "Extra2"
 
 msgid "Unavailable"
 msgstr "I padisponueshëm"

@@ -309,6 +309,8 @@ msgid ""
 "Copyright (C) 2003-2023 L. A. F. Pereira. 2024-%d Hardinfo2 Project.\n"
 "\n"
 msgstr ""
+"কপিরাইট (C) ২০০৩-২০২৩ এল. এ. এফ. পেরেইরা। ২০২৪-%d হার্ডইনফো২ প্রকল্প।\n"
+"\n"
 
 #, c-format
 msgid ""
@@ -323,6 +325,16 @@ msgid ""
 "  Locale         :  %s\n"
 "  Compiled for   :  %s\n"
 msgstr ""
+"কম্পাইল-টাইম অপশন:\n"
+"  রিলিজ সংস্করণ:  %s (%s)\n"
+"  LibSoup সংস্করণ:  %s\n"
+"  OpenGL সংস্করণ :  %s\n"
+"  Vulkan সংস্করণ :  %s\n"
+"  GTK সংস্করণ    :  %s\n"
+"  ডেটা           :  %s\n"
+"  লাইব্রেরি        :  %s\n"
+"  লোকেল         :  %s\n"
+"  যার জন্য কম্পাইল করা হয়েছে:  %s\n"
 
 #, c-format
 msgid "Unknown benchmark ``%s''\n"
@@ -433,6 +445,8 @@ msgid ""
 "Unrecognized arguments.\n"
 "Try ``%s --help'' for more information.\n"
 msgstr ""
+"অস্বীকৃত আর্গুমেন্ট।\n"
+"আরও তথ্যের জন্য ``%s --help'' চেষ্টা করুন।\n"
 
 msgid "The --user-note option is ignored. Benchmark uploads have been removed."
 msgstr ""
@@ -609,7 +623,7 @@ msgid "Handles"
 msgstr "হ্যান্ডেল"
 
 msgid "mid"
-msgstr ""
+msgstr "মিড"
 
 msgid "cfg_val"
 msgstr "cfg_val"
@@ -624,16 +638,16 @@ msgid "CPU Blowfish (Multi-core)"
 msgstr "CPU Blowfish (বহু-কোর)"
 
 msgid "CPU Zlib"
-msgstr ""
+msgstr "সিপিইউ জিলিব"
 
 msgid "CPU CryptoHash"
-msgstr ""
+msgstr "সিপিইউ ক্রিপ্টোহ্যাশ"
 
 msgid "CPU Fibonacci"
-msgstr ""
+msgstr "সিপিইউ ফিবোনাচি"
 
 msgid "CPU N-Queens"
-msgstr ""
+msgstr "সিপিইউ এন-কুইনস"
 
 msgid "FPU FFT"
 msgstr "FPU FFT"
@@ -654,22 +668,22 @@ msgid "SysBench CPU (Four threads)"
 msgstr "SysBench CPU (চারটি থ্রেড)"
 
 msgid "SysBench Memory (Single-thread)"
-msgstr ""
+msgstr "SysBench Memory (একক-থ্রেড)"
 
 msgid "SysBench Memory (Two threads)"
-msgstr ""
+msgstr "SysBench Memory (দুই থ্রেড)"
 
 msgid "SysBench Memory (Quad threads)"
-msgstr ""
+msgstr "SysBench Memory (কোয়াড থ্রেড)"
 
 msgid "SysBench Memory (Multi-thread)"
-msgstr ""
+msgstr "SysBench Memory (মাল্টি-থ্রেড)"
 
 msgid "GPU Drawing"
-msgstr ""
+msgstr "জিপিইউ ড্রয়িং"
 
 msgid "GPU OpenGL Drawing"
-msgstr ""
+msgstr "GPU OpenGL ড্রয়িং"
 
 msgid "GPU OpenGL Drawing2"
 msgstr "GPU OpenGL ড্রয়িং2"
@@ -1078,7 +1092,7 @@ msgid "Health"
 msgstr "হেলথ"
 
 msgid "Available entropy in /dev/random"
-msgstr ""
+msgstr "/dev/random-এ উপলব্ধ এনট্রপি"
 
 msgid "Hardening Features"
 msgstr "হার্ডেনিং ফিচার্স"
@@ -1554,7 +1568,7 @@ msgid "Update kernel module icon table"
 msgstr "কার্নেল মডিউল আইকন টেবিল আপডেট"
 
 msgid "[Parameters]\n"
-msgstr ""
+msgstr "[প্যারামিটার]\n"
 
 msgid "(Not available)"
 msgstr "(উপলব্ধ নয়)"
@@ -1605,7 +1619,7 @@ msgid "diet libc"
 msgstr "diet libc"
 
 msgid "GNOME Shell "
-msgstr ""
+msgstr "জিনোম শেল "
 
 msgid "Version: "
 msgstr "সংস্করণ: "
@@ -1619,7 +1633,7 @@ msgstr "অজানা (উইন্ডো ম্যানেজার: %s)"
 
 #, c-format
 msgid "%s on %s"
-msgstr ""
+msgstr "%s এর উপর %s"
 
 msgid "Terminal"
 msgstr "টার্মিনাল"
@@ -1759,10 +1773,10 @@ msgid "Gathers information about hardware devices"
 msgstr "হার্ডওয়্যার ডিভাইসগুলি সম্পর্কে তথ্য সংগ্রহ করে"
 
 msgid "A copy of <i><b>pci.ids</b></i> is not available on the system."
-msgstr ""
+msgstr "<i><b>pci.ids</b></i>-এর একটি কপি সিস্টেমে উপলব্ধ নেই।"
 
 msgid "A full <i><b>pci.ids</b></i> is not available on the system."
-msgstr ""
+msgstr "সম্পূর্ণ <i><b>pci.ids</b></i> সিস্টেমে উপলব্ধ নেই।"
 
 msgid ""
 "Ensure hardinfo2 service is enabled+started: sudo systemctl enable hardinfo2 "
@@ -1785,7 +1799,7 @@ msgid ""
 "<b><i>udisks2</i></b> is required for NVMe devices."
 msgstr ""
 "উপস্থিত যেকোনো NVMe স্টোরেজ ডিভাইস তালিকাভুক্ত করা হয়নি।\n"
-"<b><i>udisks2</i></b>"
+"<b><i>udisks2</i></b> NVMe ডিভাইসের জন্য প্রয়োজন।"
 
 msgid "Platform String"
 msgstr "প্ল্যাটফর্ম স্ট্রিং"
@@ -1983,14 +1997,14 @@ msgstr "ক্যাশ তথ্য উপলব্ধ নয়=\n"
 
 #, c-format
 msgid "Level %d (%s)=%d-way set-associative, %d sets, %dKB size\n"
-msgstr ""
+msgstr "লেভেল %d (%s)=%d-ওয়ে সেট-অ্যাসোসিয়েটিভ, %d সেট, %dKB আকার\n"
 
 msgid "Caches"
 msgstr "ক্যাশেস"
 
 #, c-format
 msgid "Level %d (%s)#%d=%dx %dKB (%dKB), %d-way set-associative, %d sets\n"
-msgstr ""
+msgstr "লেভেল %d (%s)#%d=%dx %dKB (%dKB), %d-ওয়ে সেট-অ্যাসোসিয়েটিভ, %d সেট\n"
 
 msgid "ARM Processor"
 msgstr "ARM প্রসেসর"
@@ -2052,6 +2066,14 @@ msgid ""
 "Model Number=%s\n"
 "Serial Number=%s\n"
 msgstr ""
+"\n"
+"[ব্যাটারি: %s]\n"
+"অবস্থা=%s (লোড: %s)\n"
+"ধারণক্ষমতা=%s / %s (%.2f%%)\n"
+"ব্যাটারি প্রযুক্তি=%s (%s)\n"
+"নির্মাতা=%s\n"
+"মডেল নম্বর=%s\n"
+"সিরিয়াল নম্বর=%s\n"
 
 #, c-format
 msgid ""
@@ -2062,6 +2084,12 @@ msgid ""
 "Voltage now=%.3f V\n"
 "Voltage max design=%.3f V\n"
 msgstr ""
+"\n"
+"[এসি পাওয়ার সাপ্লাই: %s]\n"
+"অনলাইন=%s\n"
+"এসি পাওয়ার টাইপ=%s\n"
+"বর্তমান ভোল্টেজ=%.3f V\n"
+"সর্বোচ্চ ডিজাইন ভোল্টেজ=%.3f V\n"
 
 #, c-format
 msgid ""
@@ -2070,6 +2098,10 @@ msgid ""
 "Online=%s\n"
 "AC Power Type=%s\n"
 msgstr ""
+"\n"
+"[এসি পাওয়ার সাপ্লাই: %s]\n"
+"অনলাইন=%s\n"
+"এসি পাওয়ার টাইপ=%s\n"
 
 #, c-format
 msgid ""
@@ -2090,6 +2122,22 @@ msgid ""
 "Model Number=%s\n"
 "Serial Number=%s\n"
 msgstr ""
+"\n"
+"[ব্যাটারি: %s]\n"
+"অবস্থা=%s\n"
+"ধারণক্ষমতা=%s %% / %s\n"
+"ব্যাটারি ব্যবহার=%.0f W\n"
+"অবশিষ্ট সময়=%02dঘণ্টা %02dমিনিট\n"
+"ব্যাটারি স্বাস্থ্য=%.0f %%\n"
+"নকশা সম্পূর্ণ শক্তি=%.3f Wh\n"
+"বর্তমান সম্পূর্ণ শক্তি=%.3f Wh\n"
+"নকশা সম্পূর্ণ ধারণক্ষমতা=%.3f Ah\n"
+"বর্তমান সম্পূর্ণ ধারণক্ষমতা=%.3f Ah\n"
+"নকশা ভোল্টেজ=%.3f V\n"
+"ব্যাটারি প্রযুক্তি=%s\n"
+"নির্মাতা=%s\n"
+"মডেল নম্বর=%s\n"
+"সিরিয়াল নম্বর=%s\n"
 
 #, c-format
 msgid ""
@@ -2101,6 +2149,13 @@ msgid ""
 "APM driver version=%s\n"
 "APM BIOS version=%s\n"
 msgstr ""
+"\n"
+"[ব্যাটারি (APM)]\n"
+"চার্জ=%d%%\n"
+"অবশিষ্ট চার্জ=%s এর %s\n"
+"ব্যবহার=%s\n"
+"APM ড্রাইভার সংস্করণ=%s\n"
+"APM BIOS সংস্করণ=%s\n"
 
 #, c-format
 msgid ""
@@ -2111,11 +2166,19 @@ msgid ""
 "APM driver version=%s\n"
 "APM BIOS version=%s\n"
 msgstr ""
+"\n"
+"[ব্যাটারি (APM)]\n"
+"চার্জ=%d%%\n"
+"ব্যবহার=%s\n"
+"APM ড্রাইভার সংস্করণ=%s\n"
+"APM BIOS সংস্করণ=%s\n"
 
 msgid ""
 "[No batteries]\n"
 "No batteries found on this system=\n"
 msgstr ""
+"[কোনো ব্যাটারি নেই]\n"
+"এই সিস্টেমে কোনো ব্যাটারি পাওয়া যায়নি=\n"
 
 msgid "Compatible"
 msgstr "সামঞ্জস্যপূর্ণ"
@@ -2339,39 +2402,39 @@ msgid "Extra metadata can be exposed about this device"
 msgstr "এই ডিভাইস সম্পর্কে অতিরিক্ত মেটাডেটা প্রকাশ করা যেতে পারে"
 
 msgid "DeviceId"
-msgstr ""
+msgstr "ডিভাইসআইডি"
 
 msgid "Guid"
-msgstr ""
+msgstr "গাইড"
 
 msgid "Plugin"
-msgstr ""
+msgstr "প্লাগইন"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Flags"
 msgstr " ফ্ল্যাগ"
 
 msgid "VendorId"
-msgstr ""
+msgstr "ভেন্ডরআইডি"
 
 msgid "VersionBootloader"
-msgstr ""
+msgstr "ভার্সনবুটলোডার"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Icon"
 msgstr "আইকন"
 
 msgid "InstallDuration"
-msgstr ""
+msgstr "ইনস্টল ডিউরেশন"
 
 msgid "Created"
-msgstr ""
+msgstr "তৈরি"
 
 msgid "Checksum"
-msgstr ""
+msgstr "চেকসাম"
 
 msgid "Protocol"
-msgstr ""
+msgstr "প্রোটোকল"
 
 msgid "Firmware List"
 msgstr "ফার্মওয়্যার তালিকা"
@@ -2444,7 +2507,7 @@ msgid "Status"
 msgstr "অবস্থা"
 
 msgid "GPUs"
-msgstr ""
+msgstr "জিপিইউ"
 
 msgid "No GPU devices found"
 msgstr "কোনো GPU ডিভাইস পাওয়া যায়নি"
@@ -2591,10 +2654,10 @@ msgid "PA-RISC Processor"
 msgstr "PA-RISC প্রসেসর"
 
 msgid "HVersion"
-msgstr ""
+msgstr "এইচভার্সন"
 
 msgid "SVersion"
-msgstr ""
+msgstr "এসভার্শন"
 
 msgid "Link Width"
 msgstr "লিঙ্ক প্রস্থ"
@@ -2624,7 +2687,7 @@ msgid "⚬ Can do duplexing=\n"
 msgstr "⚬ ডুপ্লেক্সিং করতে পারে=\n"
 
 msgid "⚬ Can do staple output=\n"
-msgstr ""
+msgstr "⚬ স্টেপল আউটপুট করতে পারে=\n"
 
 msgid "⚬ Can do copies=\n"
 msgstr "⚬ কপি করতে পারে=\n"
@@ -2655,7 +2718,7 @@ msgstr ""
 "উপযুক্ত কোনো CUPS লাইব্রেরি পাওয়া যায়নি="
 
 msgid "[Printers (CUPS)]\n"
-msgstr ""
+msgstr "[প্রিন্টার (CUPS)]\n"
 
 msgid ""
 "[Printers]\n"
@@ -3138,6 +3201,11 @@ msgid ""
 "Size=%s\n"
 "Features=%s\n"
 msgstr ""
+"রিভিশন=%s\n"
+"ব্লক ডিভাইস=%s\n"
+"সিরিয়াল=%s\n"
+"আকার=%s\n"
+"বৈশিষ্ট্য=%s\n"
 
 #, c-format
 msgid "Rotation Rate=%d RPM\n"
@@ -3198,6 +3266,11 @@ msgid ""
 "MLC Flash Status=%s\n"
 "Pre EOL Status=%s\n"
 msgstr ""
+"[সেল্ফ-মনিটরিং ExtCSD]\n"
+"উৎপাদন তারিখ=%s\n"
+"SLC ফ্ল্যাশ অবস্থা=%s\n"
+"MLC ফ্ল্যাশ অবস্থা=%s\n"
+"ই-ও-এল-পূর্ব অবস্থা=%s\n"
 
 #, c-format
 msgid ""
@@ -3207,6 +3280,11 @@ msgid ""
 "Power on time=%lld days %lld hours\n"
 "Temperature=%d°C\n"
 msgstr ""
+"[স্ব-মনিটরিং (S.M.A.R.T.)]\n"
+"অবস্থা=%s\n"
+"খারাপ সেক্টর=%lld\n"
+"চালু থাকার সময়=%lld দিন %lld ঘন্টা\n"
+"তাপমাত্রা=%d°C\n"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Failing"
@@ -3226,6 +3304,8 @@ msgid ""
 "[S.M.A.R.T. Attributes]\n"
 "Attribute=<tt>Value      / Normalized / Worst / Threshold</tt>\n"
 msgstr ""
+"[এস.এম.এ.আর.টি. বৈশিষ্ট্য]\n"
+"বৈশিষ্ট্য=<tt>মান      / স্বাভাবিকীকৃত / সর্বনিম্ন / সীমা</tt>\n"
 
 #, c-format
 msgid "%lld sector"
@@ -3257,6 +3337,8 @@ msgid ""
 "\n"
 "[SCSI Disks]\n"
 msgstr ""
+"\n"
+"[এসসিএসআই ডিস্ক]\n"
 
 #, c-format
 msgid ""
@@ -3276,11 +3358,20 @@ msgid ""
 "ID=%d\n"
 "LUN=%d\n"
 msgstr ""
+"টাইপ=%s\n"
+"রিভিশন=%s\n"
+"[SCSI কন্ট্রোলার]\n"
+"কন্ট্রোলার=scsi%d\n"
+"চ্যানেল=%d\n"
+"আইডি=%d\n"
+"LUN=%d\n"
 
 msgid ""
 "\n"
 "[IDE Disks]\n"
 msgstr ""
+"\n"
+"[IDE ডিস্কসমূহ]\n"
 
 #, c-format
 msgid "Driver=%s\n"
@@ -3574,7 +3665,7 @@ msgstr "AMD K6 অনস্ট্যান্ডার্ড MTRRs"
 
 msgctxt "x86-flag"
 msgid "Cyrix ARRs (= MTRRs)"
-msgstr ""
+msgstr "সাইরিক্স ARRs (= MTRRs)"
 
 msgctxt "x86-flag"
 msgid "Centaur MCRs (= MTRRs)"
@@ -3594,7 +3685,7 @@ msgstr "সর্বদা-চলমান টাইমার"
 
 msgctxt "x86-flag"
 msgid "Intel Architectural PerfMon"
-msgstr ""
+msgstr "ইন্টেল আর্কিটেকচারাল PerfMon"
 
 msgctxt "x86-flag"
 msgid "Precise-Event Based Sampling"
@@ -3662,7 +3753,7 @@ msgstr "CPU-তে রিকভারেবল মেশিন চেক রয�
 
 msgctxt "x86-flag"
 msgid "SSE-3 (\"Prescott New Instructions\")"
-msgstr ""
+msgstr "SSE-3 (\"প্রেসকট নিউ ইনস্ট্রাকশনস\")"
 
 msgctxt "x86-flag"
 msgid ""
@@ -3682,7 +3773,7 @@ msgstr "মনিটর/Mwait সাপোর্ট (Intel SSE3 সাপ্ল�
 
 msgctxt "x86-flag"
 msgid "CPL Qual. Debug Store"
-msgstr ""
+msgstr "CPL কোয়াল. ডিবাগ স্টোর"
 
 msgctxt "x86-flag"
 msgid "Hardware virtualization, Intel VMX"
@@ -3694,27 +3785,27 @@ msgstr "Safer mode TXT (TPM সমর্থন)"
 
 msgctxt "x86-flag"
 msgid "Enhanced SpeedStep"
-msgstr ""
+msgstr "এনহ্যান্সড স্পিডস্টেপ"
 
 msgctxt "x86-flag"
 msgid "Thermal Monitor 2"
-msgstr ""
+msgstr "থার্মাল মনিটর 2"
 
 msgctxt "x86-flag"
 msgid "Supplemental SSE-3"
-msgstr ""
+msgstr "সাপ্লিমেন্টাল SSE-3"
 
 msgctxt "x86-flag"
 msgid "Context ID"
-msgstr ""
+msgstr "কনটেক্সট ID"
 
 msgctxt "x86-flag"
 msgid "silicon debug"
-msgstr ""
+msgstr "সিলিকন ডিবাগ"
 
 msgctxt "x86-flag"
 msgid "Fused multiply-add"
-msgstr ""
+msgstr "ফিউজড মাল্টিপ্লাই-অ্যাড"
 
 msgctxt "x86-flag"
 msgid "CMPXCHG16B"
@@ -3722,7 +3813,7 @@ msgstr "CMPXCHG16B"
 
 msgctxt "x86-flag"
 msgid "Send Task Priority Messages"
-msgstr ""
+msgstr "টাস্ক প্রায়োরিটি বার্তা পাঠানো"
 
 msgctxt "x86-flag"
 msgid "Performance Capabilities"
@@ -3911,7 +4002,7 @@ msgstr "অনুবাদ ক্যাশ এক্সটেনশন"
 
 msgctxt "x86-flag"
 msgid "NodeId MSR"
-msgstr ""
+msgstr "NodeId MSR"
 
 msgctxt "x86-flag"
 msgid "Trailing Bit Manipulation"
@@ -3951,7 +4042,7 @@ msgstr "Intel CPUID ফল্টিং"
 
 msgctxt "x86-flag"
 msgid "AMD Core Performance Boost"
-msgstr ""
+msgstr "AMD কোর পারফরম্যান্স বুস্ট"
 
 msgctxt "x86-flag"
 msgid "IA32_ENERGY_PERF_BIAS support"
@@ -3959,15 +4050,15 @@ msgstr "IA32_ENERGY_PERF_BIAS সমর্থন"
 
 msgctxt "x86-flag"
 msgid "AMD HW-PState"
-msgstr ""
+msgstr "এএমডি এইচডব্লিউ-পিস্টেট"
 
 msgctxt "x86-flag"
 msgid "AMD ProcFeedbackInterface"
-msgstr ""
+msgstr "এএমডি প্রসেফিডব্যাকইন্টারফেস"
 
 msgctxt "x86-flag"
 msgid "Intel Processor Tracing"
-msgstr ""
+msgstr "ইন্টেল প্রসেসর ট্রেসিং"
 
 msgctxt "x86-flag"
 msgid "Kernel PAge Table Isolation Enabled"
@@ -4055,7 +4146,7 @@ msgstr "AVX2 নির্দেশাবলী"
 
 msgctxt "x86-flag"
 msgid "Supervisor Mode Execution Protection"
-msgstr ""
+msgstr "সুপারভাইজর মোড এক্সিকিউশন প্রোটেকশন"
 
 msgctxt "x86-flag"
 msgid "2nd group bit manipulation extensions"
@@ -4067,23 +4158,23 @@ msgstr "উন্নত REP MOVSB/STOSB"
 
 msgctxt "x86-flag"
 msgid "Invalidate Processor Context ID"
-msgstr ""
+msgstr "প্রসেসর কনটেক্সট ID অবৈধ করুন"
 
 msgctxt "x86-flag"
 msgid "Invalidate Processor Context ID (Single)"
-msgstr ""
+msgstr "প্রসেসর কনটেক্সট ID অবৈধ করুন (একক)"
 
 msgctxt "x86-flag"
 msgid "Restricted Transactional Memory"
-msgstr ""
+msgstr "সীমিত ট্রানজ্যাকশনাল মেমরি"
 
 msgctxt "x86-flag"
 msgid "Cache QoS Monitoring"
-msgstr ""
+msgstr "ক্যাশ QoS মনিটরিং"
 
 msgctxt "x86-flag"
 msgid "Memory Protection Extension"
-msgstr ""
+msgstr "মেমরি প্রোটেকশন এক্সটেনশন"
 
 msgctxt "x86-flag"
 msgid "AVX-512 foundation"
@@ -4171,7 +4262,7 @@ msgstr "XSAVES/XRSTORS"
 
 msgctxt "x86-flag"
 msgid "LLC QoS"
-msgstr ""
+msgstr "এলএলসি কিউওএস"
 
 msgctxt "x86-flag"
 msgid "LLC occupancy monitoring"
@@ -4215,7 +4306,7 @@ msgstr "ইন্টেল Dynamic Acceleration"
 
 msgctxt "x86-flag"
 msgid "Always Running APIC Timer"
-msgstr ""
+msgstr "সর্বদা চলমান APIC টাইমার"
 
 msgctxt "x86-flag"
 msgid "Intel Power Limit Notification"
@@ -4549,7 +4640,7 @@ msgstr "কোর পারফরম্যান্স বুস্ট"
 
 msgctxt "x86-flag"
 msgid "Readonly aperf/mperf"
-msgstr ""
+msgstr "রিড-অনলি aperf/mperf"
 
 msgctxt "x86-flag"
 msgid "processor feedback interface"
@@ -4974,10 +5065,10 @@ msgid "Progress"
 msgstr "অগ্রগতি"
 
 msgid "Extra1"
-msgstr ""
+msgstr "এক্সট্রা১"
 
 msgid "Extra2"
-msgstr ""
+msgstr "এক্সট্রা২"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Unavailable"
@@ -5032,4 +5123,6 @@ msgstr "ডাউনলোড"
 msgid ""
 "Download databases from HardInfo2. Hardware details and benchmark results "
 "stay on this computer."
-msgstr "HardInfo2 থেকে ডেটাবেস ডাউনলোড করুন। হার্ডওয়্যারের বিবরণ"
+msgstr ""
+"HardInfo2 থেকে ডেটাবেস ডাউনলোড করুন। হার্ডওয়্যারের বিবরণ এবং বেঞ্চমার্ক "
+"ফলাফল এই কম্পিউটারেই থাকবে।"

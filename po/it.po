@@ -12,10 +12,10 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=(n == 1 ? 0 : n != 0 && n % 1000000 == 0 ? 1 : 2);\n"
 
 msgid "Little Endian"
-msgstr ""
+msgstr "Endiano Minore"
 
 msgid "Big Endian"
-msgstr ""
+msgstr "Big Endian"
 
 msgid "Frequency Scaling"
 msgstr "Scalatura della frequenza"
@@ -42,16 +42,16 @@ msgid "Governor"
 msgstr "Governatore"
 
 msgid "Driver"
-msgstr ""
+msgstr "Guidatore"
 
 msgid "(Not Available)"
 msgstr "(Non disponibile)"
 
 msgid "Socket"
-msgstr ""
+msgstr "Innesto"
 
 msgid "Core"
-msgstr ""
+msgstr "Nucleo"
 
 msgid "Book"
 msgstr "Libro"
@@ -76,7 +76,7 @@ msgid "Base Board"
 msgstr "Scheda madre"
 
 msgid "Chassis"
-msgstr ""
+msgstr "Cassone"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Processor"
@@ -89,7 +89,7 @@ msgid "Memory Module"
 msgstr "Modulo di memoria"
 
 msgid "Cache"
-msgstr ""
+msgstr "Scorta"
 
 msgid "Port Connector"
 msgstr "Connettore port"
@@ -219,10 +219,10 @@ msgid "Portable"
 msgstr "Portatile"
 
 msgid "Laptop"
-msgstr ""
+msgstr "Portatile"
 
 msgid "Notebook"
-msgstr ""
+msgstr "Taccuino"
 
 msgid "Handheld"
 msgstr "Portatile"
@@ -276,13 +276,13 @@ msgid "AdvancedTCA"
 msgstr "AdvancedTCA"
 
 msgid "Blade"
-msgstr ""
+msgstr "Lama"
 
 msgid "Blade Enclosing"
 msgstr "Blocco per Blade"
 
 msgid "Tablet"
-msgstr ""
+msgstr "Tablet"
 
 msgid "Convertible"
 msgstr "Convertibile"
@@ -297,7 +297,7 @@ msgid "Embedded PC"
 msgstr "PC incorporato"
 
 msgid "Mini PC"
-msgstr ""
+msgstr "Mini PC"
 
 msgid "Stick PC"
 msgstr "PC stick"
@@ -557,7 +557,7 @@ msgstr "kiB"
 
 #, c-format
 msgid "%d-bit"
-msgstr ""
+msgstr "%dbit"
 
 msgid "Benchmark Result"
 msgstr "Risultato benchmark"
@@ -618,7 +618,7 @@ msgid "Pointer Size"
 msgstr "Dimensione puntatore"
 
 msgid "Benchmark"
-msgstr ""
+msgstr "Punto di riferimento"
 
 msgid "Result"
 msgstr "Risultato"
@@ -636,7 +636,7 @@ msgid "Handles"
 msgstr "Handle"
 
 msgid "mid"
-msgstr ""
+msgstr "centro"
 
 msgid "cfg_val"
 msgstr "cfg_val"
@@ -651,16 +651,16 @@ msgid "CPU Blowfish (Multi-core)"
 msgstr "CPU Blowfish (Multicore)"
 
 msgid "CPU Zlib"
-msgstr ""
+msgstr "CPU Zlib"
 
 msgid "CPU CryptoHash"
-msgstr ""
+msgstr "CryptoHash CPU"
 
 msgid "CPU Fibonacci"
-msgstr ""
+msgstr "Fibonacci CPU"
 
 msgid "CPU N-Queens"
-msgstr ""
+msgstr "N-donne sulla CPU"
 
 msgid "FPU FFT"
 msgstr "FPU FFT"
@@ -908,7 +908,7 @@ msgid "ltrace"
 msgstr "ltrace"
 
 msgid "Powershell"
-msgstr ""
+msgstr "PowerShell"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Not found"
@@ -955,7 +955,7 @@ msgid "Unknown physical machine type"
 msgstr "Tipo di macchina fisica sconosciuto"
 
 msgid "Computer"
-msgstr ""
+msgstr "Computer"
 
 msgid "User Name"
 msgstr "Nome utente"
@@ -980,7 +980,7 @@ msgid "Input Devices"
 msgstr "Dispositivi di ingresso"
 
 msgid "Kernel"
-msgstr ""
+msgstr "Nucleo"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Command Line"
@@ -1063,7 +1063,7 @@ msgid "Disabled"
 msgstr "Disabilitato"
 
 msgid "Logo"
-msgstr ""
+msgstr "Logo"
 
 msgid "belongs to distro and may be reg. trademark"
 msgstr "appartiene alla distro e può essere marchio registrato"
@@ -1301,7 +1301,7 @@ msgid "Printers"
 msgstr "Stampanti"
 
 msgid "Audio"
-msgstr ""
+msgstr "Audio"
 
 msgid "Gathers high-level computer information"
 msgstr "Raccoglie informazioni computeristiche di alto livello"
@@ -1608,7 +1608,7 @@ msgid "Update kernel module icon table"
 msgstr "Aggiornamento della tabella icone dei moduli del kernel"
 
 msgid "[Parameters]\n"
-msgstr ""
+msgstr "[Parametri]\n"
 
 msgid "(Not available)"
 msgstr "(Non disponibile)"
@@ -1658,7 +1658,7 @@ msgid "diet libc"
 msgstr "diet libc"
 
 msgid "GNOME Shell "
-msgstr ""
+msgstr "GNOME Shell "
 
 msgid "Version: "
 msgstr "Versione: "
@@ -1742,7 +1742,7 @@ msgid "USB Devices"
 msgstr "Dispositivi USB"
 
 msgid "Firmware"
-msgstr ""
+msgstr "Firmware"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Battery"
@@ -1758,7 +1758,7 @@ msgid "Memory Devices"
 msgstr "Dispositivi di memoria"
 
 msgid "Device Tree"
-msgstr ""
+msgstr "Albero dei dispositivi"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Resources"
@@ -2100,7 +2100,7 @@ msgid "Logical CPU Config"
 msgstr "Configurazione logica CPU"
 
 msgid "Socket:Core"
-msgstr ""
+msgstr "Incastro: nucleo"
 
 #, c-format
 msgid ""
@@ -2113,6 +2113,14 @@ msgid ""
 "Model Number=%s\n"
 "Serial Number=%s\n"
 msgstr ""
+"\n"
+"[Batteria: %s]\n"
+"Stato=%s (carico: %s)\n"
+"Capacità=%s / %s (%.2f%%)\n"
+"Tecnologia batteria=%s (%s)\n"
+"Produttore=%s\n"
+"Numero modello=%s\n"
+"Numero di serie=%s\n"
 
 #, c-format
 msgid ""
@@ -2161,6 +2169,22 @@ msgid ""
 "Model Number=%s\n"
 "Serial Number=%s\n"
 msgstr ""
+"\n"
+"[Batteria: %s]\n"
+"Stato=%s\n"
+"Capacità=%s %% / %s\n"
+"Utilizzo batteria=%.0f W\n"
+"Tempo rimanente=%02dh %02dm\n"
+"Salute batteria=%.0f %%\n"
+"Energia nominale progettuale=%.3f Wh\n"
+"Energia attuale nominale=%.3f Wh\n"
+"Capacità nominale progettuale=%.3f Ah\n"
+"Capacità attuale nominale=%.3f Ah\n"
+"Tensione nominale progettuale=%.3f V\n"
+"Tecnologia batteria=%s\n"
+"Produttore=%s\n"
+"Numero modello=%s\n"
+"Numero di serie=%s\n"
 
 #, c-format
 msgid ""
@@ -2172,6 +2196,13 @@ msgid ""
 "APM driver version=%s\n"
 "APM BIOS version=%s\n"
 msgstr ""
+"\n"
+"[Batteria (APM)]\n"
+"Carica=%d%%\n"
+"Carica residua=%s di %s\n"
+"Utilizzo=%s\n"
+"Versione driver APM=%s\n"
+"Versione BIOS APM=%s\n"
 
 #, c-format
 msgid ""
@@ -2182,6 +2213,12 @@ msgid ""
 "APM driver version=%s\n"
 "APM BIOS version=%s\n"
 msgstr ""
+"\n"
+"[Batteria (APM)]\n"
+"Carica=%d%%\n"
+"Utilizzo=%s\n"
+"Versione driver APM=%s\n"
+"Versione BIOS APM=%s\n"
 
 msgid ""
 "[No batteries]\n"
@@ -2266,7 +2303,7 @@ msgid "Bank Locator"
 msgstr "Localizzatore banco"
 
 msgid "Form Factor"
-msgstr ""
+msgstr "Formato"
 
 msgid "Part Number"
 msgstr "Numero parte"
@@ -2413,29 +2450,29 @@ msgid "Extra metadata can be exposed about this device"
 msgstr "È possibile esporre metadati aggiuntivi riguardo a questo dispositivo"
 
 msgid "DeviceId"
-msgstr ""
+msgstr "DeviceId"
 
 msgid "Guid"
-msgstr ""
+msgstr "Guid"
 
 msgid "Plugin"
-msgstr ""
+msgstr "Plugin"
 
 msgid "Flags"
 msgstr "Flag"
 
 msgid "VendorId"
-msgstr ""
+msgstr "VendorId"
 
 msgid "VersionBootloader"
-msgstr ""
+msgstr "VersioneBootloader"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Icon"
 msgstr "Icona"
 
 msgid "InstallDuration"
-msgstr ""
+msgstr "DurataInstallazione"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Created"
@@ -2454,10 +2491,10 @@ msgid "Requires the <i><b>fwupd</b></i> daemon."
 msgstr "Richiede il daemon <i><b>fwupd</b></i>."
 
 msgid "SVendor"
-msgstr ""
+msgstr "SVenditore"
 
 msgid "SDevice"
-msgstr ""
+msgstr "SDevice"
 
 msgid "PCI Express"
 msgstr "PCI Express"
@@ -2537,7 +2574,7 @@ msgid "Features"
 msgstr "Funzionalità"
 
 msgid "Bus"
-msgstr ""
+msgstr "Autobus"
 
 msgid "Connected to"
 msgstr "Collegato a"
@@ -2568,7 +2605,7 @@ msgid "Week %d of %d"
 msgstr "Settimana %d di %d"
 
 msgid "Ok"
-msgstr ""
+msgstr "OK"
 
 msgid "Fail"
 msgstr "Fallimento"
@@ -2731,7 +2768,7 @@ msgstr ""
 "Nessuna libreria CUPS adatta trovata="
 
 msgid "[Printers (CUPS)]\n"
-msgstr ""
+msgstr "[Stampanti (CUPS)]\n"
 
 msgid ""
 "[Printers]\n"
@@ -2741,7 +2778,7 @@ msgstr ""
 "Nessuna stampante trovata=\n"
 
 msgid "uarch"
-msgstr ""
+msgstr "uarch"
 
 msgctxt "rv-ext"
 msgid "RISC-V 32-bit"
@@ -3353,6 +3390,8 @@ msgid ""
 "\n"
 "[SCSI Disks]\n"
 msgstr ""
+"\n"
+"[Dischi SCSI]\n"
 
 #, c-format
 msgid ""
@@ -3372,15 +3411,24 @@ msgid ""
 "ID=%d\n"
 "LUN=%d\n"
 msgstr ""
+"Tipo=%s\n"
+"Revisione=%s\n"
+"[Controller SCSI]\n"
+"Controller=scsi%d\n"
+"Canale=%d\n"
+"ID=%d\n"
+"LUN=%d\n"
 
 msgid ""
 "\n"
 "[IDE Disks]\n"
 msgstr ""
+"\n"
+"[Dischi IDE]\n"
 
 #, c-format
 msgid "Driver=%s\n"
-msgstr ""
+msgstr "Driver=%s\n"
 
 #, c-format
 msgid ""
@@ -3590,7 +3638,7 @@ msgstr "Self snoop della CPU"
 
 msgctxt "x86-flag"
 msgid "Hyper-Threading"
-msgstr ""
+msgstr "Estrazione di thread iper"
 
 msgctxt "x86-flag"
 msgid "Automatic clock control (Thermal Monitor)"
@@ -3621,7 +3669,7 @@ msgstr "Capacità multiprocessore."
 
 msgctxt "x86-flag"
 msgid "Execute Disable"
-msgstr ""
+msgstr "Esegui Disabilita"
 
 msgctxt "x86-flag"
 msgid "AMD MMX extensions"
@@ -3695,7 +3743,7 @@ msgstr "Timer sempre attivo"
 
 msgctxt "x86-flag"
 msgid "Intel Architectural PerfMon"
-msgstr ""
+msgstr "Intel Architectural PerfMon"
 
 msgctxt "x86-flag"
 msgid "Precise-Event Based Sampling"
@@ -3763,7 +3811,7 @@ msgstr "La CPU dispone di controlli macchina recuperabili"
 
 msgctxt "x86-flag"
 msgid "SSE-3 (\"Prescott New Instructions\")"
-msgstr ""
+msgstr "SSE-3 (\"Nuove istruzioni Prescott\")"
 
 msgctxt "x86-flag"
 msgid ""
@@ -3867,7 +3915,7 @@ msgstr "Timer scadenza Tsc"
 
 msgctxt "x86-flag"
 msgid "Advanced Encryption Standard"
-msgstr ""
+msgstr "Standard di crittografia avanzata"
 
 msgctxt "x86-flag"
 msgid "Advanced Encryption Standard (New Instructions)"
@@ -3912,7 +3960,7 @@ msgstr "crittografia on-CPU abilitata"
 
 msgctxt "x86-flag"
 msgid "Advanced Cryptography Engine v2"
-msgstr ""
+msgstr "Motore di crittografia avanzata v2"
 
 msgctxt "x86-flag"
 msgid "ACE v2 enabled"
@@ -3920,7 +3968,7 @@ msgstr "ACE v2 abilitato"
 
 msgctxt "x86-flag"
 msgid "PadLock Hash Engine"
-msgstr ""
+msgstr "Motore hash PadLock"
 
 msgctxt "x86-flag"
 msgid "PHE enabled"
@@ -3928,7 +3976,7 @@ msgstr "PHE abilitato"
 
 msgctxt "x86-flag"
 msgid "PadLock Montgomery Multiplier"
-msgstr ""
+msgstr "Moltiplicatore Montgomery PadLock"
 
 msgctxt "x86-flag"
 msgid "PMM enabled"
@@ -4014,7 +4062,7 @@ msgstr "estensione della cache di traduzione"
 
 msgctxt "x86-flag"
 msgid "NodeId MSR"
-msgstr ""
+msgstr "MSR NodeId"
 
 msgctxt "x86-flag"
 msgid "Trailing Bit Manipulation"
@@ -4062,11 +4110,11 @@ msgstr "supporto IA32_ENERGY_PERF_BIAS"
 
 msgctxt "x86-flag"
 msgid "AMD HW-PState"
-msgstr ""
+msgstr "AMD HW-PState"
 
 msgctxt "x86-flag"
 msgid "AMD ProcFeedbackInterface"
-msgstr ""
+msgstr "AMD ProcFeedbackInterface"
 
 msgctxt "x86-flag"
 msgid "Intel Processor Tracing"
@@ -4742,7 +4790,7 @@ msgstr "Automatico"
 
 msgctxt "wi-op-mode"
 msgid "Ad-Hoc"
-msgstr ""
+msgstr "Ad hoc"
 
 msgctxt "wi-op-mode"
 msgid "Managed"
@@ -4750,7 +4798,7 @@ msgstr "Gestionato"
 
 msgctxt "wi-op-mode"
 msgid "Master"
-msgstr ""
+msgstr "Maestro"
 
 msgctxt "wi-op-mode"
 msgid "Repeater"
@@ -4766,11 +4814,11 @@ msgstr "(Sconosciuto)"
 
 msgctxt "net-if-type"
 msgid "Ethernet"
-msgstr ""
+msgstr "Ethernet"
 
 msgctxt "net-if-type"
 msgid "Loopback"
-msgstr ""
+msgstr "Loopback"
 
 msgctxt "net-if-type"
 msgid "Point-to-Point"
@@ -4778,7 +4826,7 @@ msgstr "Punto a punto"
 
 msgctxt "net-if-type"
 msgid "Wireless"
-msgstr ""
+msgstr "Senza fili"
 
 msgctxt "net-if-type"
 msgid "Virtual Point-to-Point (TUN)"
@@ -4786,7 +4834,7 @@ msgstr "Punto a punto virtuale (TUN)"
 
 msgctxt "net-if-type"
 msgid "Ethernet (TAP)"
-msgstr ""
+msgstr "Ethernet (TAP)"
 
 msgctxt "net-if-type"
 msgid "Parallel Line Internet Protocol"
@@ -4854,7 +4902,7 @@ msgstr "Interfaccia di rete virtuale VirtualBox"
 
 msgctxt "net-if-type"
 msgid "Wireless (WAN)"
-msgstr ""
+msgstr "Wireless (WAN)"
 
 msgctxt "net-if-type"
 msgid "(Unknown)"
@@ -5084,10 +5132,10 @@ msgid "Progress"
 msgstr "Progresso"
 
 msgid "Extra1"
-msgstr ""
+msgstr "Extra1"
 
 msgid "Extra2"
-msgstr ""
+msgstr "Extra2"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Unavailable"

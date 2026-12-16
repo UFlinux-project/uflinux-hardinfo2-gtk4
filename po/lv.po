@@ -649,10 +649,10 @@ msgid "CPU Blowfish (Multi-core)"
 msgstr "CPU Blowfish (daudz kodolu)"
 
 msgid "CPU Zlib"
-msgstr ""
+msgstr "CPU Zlib"
 
 msgid "CPU CryptoHash"
-msgstr ""
+msgstr "CPU CryptoHash"
 
 msgid "CPU Fibonacci"
 msgstr "CPU Fibonaccija"
@@ -906,7 +906,7 @@ msgid "ltrace"
 msgstr "ltrace"
 
 msgid "Powershell"
-msgstr ""
+msgstr "Powershell"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Not found"
@@ -1301,7 +1301,7 @@ msgid "Printers"
 msgstr "Printeri"
 
 msgid "Audio"
-msgstr ""
+msgstr "Audio"
 
 msgid "Gathers high-level computer information"
 msgstr "Vāc augstlīmeņa datora informāciju"
@@ -1590,7 +1590,7 @@ msgid "Update kernel module icon table"
 msgstr "Kodola moduļa ikonu tabulas atjaunināšana"
 
 msgid "[Parameters]\n"
-msgstr ""
+msgstr "[Parametri]\n"
 
 msgid "(Not available)"
 msgstr "(Nav pieejams)"
@@ -1641,7 +1641,7 @@ msgid "diet libc"
 msgstr "diet libc"
 
 msgid "GNOME Shell "
-msgstr ""
+msgstr "GNOME Shell "
 
 msgid "Version: "
 msgstr "Versija: "
@@ -2094,6 +2094,14 @@ msgid ""
 "Model Number=%s\n"
 "Serial Number=%s\n"
 msgstr ""
+"\n"
+"[Akumulators: %s]\n"
+"Stāvoklis=%s (slodze: %s)\n"
+"Jauda=%s / %s (%.2f%%)\n"
+"Akumulatora tehnoloģija=%s (%s)\n"
+"Ražotājs=%s\n"
+"Modeļa numurs=%s\n"
+"Sērijas numurs=%s\n"
 
 #, c-format
 msgid ""
@@ -2104,6 +2112,12 @@ msgid ""
 "Voltage now=%.3f V\n"
 "Voltage max design=%.3f V\n"
 msgstr ""
+"\n"
+"[MAIZSTRĀVAS BAROŠANA: %s]\n"
+"Tīklā=%s\n"
+"MAIZSTRĀVAS TIPOS=%s\n"
+"Spriegums tagad=%.3f V\n"
+"Maksimālais projektētais spriegums=%.3f V\n"
 
 #, c-format
 msgid ""
@@ -2136,6 +2150,22 @@ msgid ""
 "Model Number=%s\n"
 "Serial Number=%s\n"
 msgstr ""
+"\n"
+"[Akumulators: %s]\n"
+"Stāvoklis=%s\n"
+"Jauda=%s %% / %s\n"
+"Akumulatora patēriņš=%.0f W\n"
+"Atlikušais laiks=%02dh %02dm\n"
+"Akumulatora stāvoklis=%.0f %%\n"
+"Projektētā pilnā enerģija=%.3f Wh\n"
+"Pašreizējā pilnā enerģija=%.3f Wh\n"
+"Projektētā pilnā kapacitāte=%.3f Ah\n"
+"Pašreizējā pilnā kapacitāte=%.3f Ah\n"
+"Spriegums projektā=%.3f V\n"
+"Akumulatora tehnoloģija=%s\n"
+"Ražotājs=%s\n"
+"Modeļa numurs=%s\n"
+"Sērijas numurs=%s\n"
 
 #, c-format
 msgid ""
@@ -2147,6 +2177,13 @@ msgid ""
 "APM driver version=%s\n"
 "APM BIOS version=%s\n"
 msgstr ""
+"\n"
+"[Akumulators (APM)]\n"
+"Lādiņš=%d%%\n"
+"Atlikušais lādiņš=%s no %s\n"
+"Izmantošana=%s\n"
+"APM draivera versija=%s\n"
+"APM BIOS versija=%s\n"
 
 #, c-format
 msgid ""
@@ -2157,6 +2194,12 @@ msgid ""
 "APM driver version=%s\n"
 "APM BIOS version=%s\n"
 msgstr ""
+"\n"
+"[Akumulators (APM)]\n"
+"Lādiņš=%d%%\n"
+"Izmantošana=%s\n"
+"APM draivera versija=%s\n"
+"APM BIOS versija=%s\n"
 
 msgid ""
 "[No batteries]\n"
@@ -2382,29 +2425,29 @@ msgid "Extra metadata can be exposed about this device"
 msgstr "Par šo ierīci var atklāt papildu metadatus"
 
 msgid "DeviceId"
-msgstr ""
+msgstr "DeviceId"
 
 msgid "Guid"
-msgstr ""
+msgstr "Gids"
 
 msgid "Plugin"
-msgstr ""
+msgstr "Paplašinājums"
 
 msgid "Flags"
-msgstr ""
+msgstr "Karogi"
 
 msgid "VendorId"
-msgstr ""
+msgstr "Piedāvātāja ID"
 
 msgid "VersionBootloader"
-msgstr ""
+msgstr "VersijaBootloader"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Icon"
 msgstr "Ikona"
 
 msgid "InstallDuration"
-msgstr ""
+msgstr "Instalācijas ilgums"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Created"
@@ -2414,19 +2457,19 @@ msgid "Checksum"
 msgstr "Kontrolsumma"
 
 msgid "Protocol"
-msgstr ""
+msgstr "Protokols"
 
 msgid "Firmware List"
-msgstr ""
+msgstr "Firmvara saraksts"
 
 msgid "Requires the <i><b>fwupd</b></i> daemon."
 msgstr "Prasīts <i><b>fwupd</b></i> demons."
 
 msgid "SVendor"
-msgstr ""
+msgstr "SVendējs"
 
 msgid "SDevice"
-msgstr ""
+msgstr "SDevice"
 
 msgid "PCI Express"
 msgstr "PCI Express"
@@ -2505,7 +2548,7 @@ msgid "Features"
 msgstr "Funkcijas"
 
 msgid "Bus"
-msgstr ""
+msgstr "Autobuss"
 
 msgid "Connected to"
 msgstr "Savienots ar"
@@ -2575,7 +2618,7 @@ msgid "Manufacture Date"
 msgstr "Ražošanas datums"
 
 msgid "EDID Meta"
-msgstr ""
+msgstr "EDID meta"
 
 # Matched against installed GNOME translation catalogs.
 msgid "bytes"
@@ -2618,7 +2661,7 @@ msgid "DisplayID Strings"
 msgstr "DisplayID virknes"
 
 msgid "Hex Dump"
-msgstr ""
+msgstr "Heksadecimālais izvads"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Data"
@@ -2634,10 +2677,10 @@ msgid "PA-RISC Processor"
 msgstr "PA-RISC procesors"
 
 msgid "HVersion"
-msgstr ""
+msgstr "HVersija"
 
 msgid "SVersion"
-msgstr ""
+msgstr "SVersija"
 
 msgid "Link Width"
 msgstr "Saites platums"
@@ -2699,7 +2742,7 @@ msgstr ""
 "Nav atrasta piemērota CUPS bibliotēka="
 
 msgid "[Printers (CUPS)]\n"
-msgstr ""
+msgstr "[Printeri (CUPS)]\n"
 
 msgid ""
 "[Printers]\n"
@@ -2709,7 +2752,7 @@ msgstr ""
 "Drukātāji nav atrasti=\n"
 
 msgid "uarch"
-msgstr ""
+msgstr "uarch"
 
 msgctxt "rv-ext"
 msgid "RISC-V 32-bit"
@@ -3322,6 +3365,8 @@ msgid ""
 "\n"
 "[SCSI Disks]\n"
 msgstr ""
+"\n"
+"[SCSI diski]\n"
 
 #, c-format
 msgid ""
@@ -3341,11 +3386,20 @@ msgid ""
 "ID=%d\n"
 "LUN=%d\n"
 msgstr ""
+"Tips=%s\n"
+"Revidējums=%s\n"
+"[SCSI kontrolieris]\n"
+"Kontrolieris=scsi%d\n"
+"Kanāls=%d\n"
+"ID=%d\n"
+"LUN=%d\n"
 
 msgid ""
 "\n"
 "[IDE Disks]\n"
 msgstr ""
+"\n"
+"[IDE diski]\n"
 
 #, c-format
 msgid "Driver=%s\n"
@@ -3642,11 +3696,11 @@ msgstr "AMD K6 nestandarta MTRRs"
 
 msgctxt "x86-flag"
 msgid "Cyrix ARRs (= MTRRs)"
-msgstr ""
+msgstr "Cyrix ARRs (= MTRRs)"
 
 msgctxt "x86-flag"
 msgid "Centaur MCRs (= MTRRs)"
-msgstr ""
+msgstr "Centaur MCRs (= MTRRs)"
 
 msgctxt "x86-flag"
 msgid "TSC ticks at a constant rate"
@@ -3662,7 +3716,7 @@ msgstr "Pastāvīgi darbojošais taimeris"
 
 msgctxt "x86-flag"
 msgid "Intel Architectural PerfMon"
-msgstr ""
+msgstr "Intel arhitektūras PerfMon"
 
 msgctxt "x86-flag"
 msgid "Precise-Event Based Sampling"
@@ -3730,7 +3784,7 @@ msgstr "CPU ir atjaunojami mašīnas pārbaudes"
 
 msgctxt "x86-flag"
 msgid "SSE-3 (\"Prescott New Instructions\")"
-msgstr ""
+msgstr "SSE-3 (\"Prescott jaunas instrukcijas\")"
 
 msgctxt "x86-flag"
 msgid ""
@@ -3741,7 +3795,7 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "64-bit Debug Store"
-msgstr ""
+msgstr "64 bitu depāžas pārvaldis"
 
 msgctxt "x86-flag"
 msgid "Monitor/Mwait support (Intel SSE3 supplements)"
@@ -3749,7 +3803,7 @@ msgstr "Monitor/Mwait atbalsts (Intel SSE3 papildinājumi)"
 
 msgctxt "x86-flag"
 msgid "CPL Qual. Debug Store"
-msgstr ""
+msgstr "CPL kvalifikācijas atkļūdošanas pārslēgs"
 
 msgctxt "x86-flag"
 msgid "Hardware virtualization, Intel VMX"
@@ -3833,7 +3887,7 @@ msgstr "Tsc termiņa timeris"
 
 msgctxt "x86-flag"
 msgid "Advanced Encryption Standard"
-msgstr ""
+msgstr "Padziļinātais šifrēšanas standarts"
 
 msgctxt "x86-flag"
 msgid "Advanced Encryption Standard (New Instructions)"
@@ -3847,7 +3901,7 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "Advanced Vector Extensions"
-msgstr ""
+msgstr "Padziļinātās vektoru paplašinājumi"
 
 msgctxt "x86-flag"
 msgid "16-bit fp conversions (CVT16)"
@@ -3983,7 +4037,7 @@ msgstr "tulkošanas kešatmiņas paplašinājums"
 
 msgctxt "x86-flag"
 msgid "NodeId MSR"
-msgstr ""
+msgstr "NodeId MSR"
 
 msgctxt "x86-flag"
 msgid "Trailing Bit Manipulation"
@@ -4023,7 +4077,7 @@ msgstr "Intel CPUID kļūdu apstrāde"
 
 msgctxt "x86-flag"
 msgid "AMD Core Performance Boost"
-msgstr ""
+msgstr "AMD Core Performance Boost"
 
 msgctxt "x86-flag"
 msgid "IA32_ENERGY_PERF_BIAS support"
@@ -4031,11 +4085,11 @@ msgstr "IA32_ENERGY_PERF_BIAS atbalsts"
 
 msgctxt "x86-flag"
 msgid "AMD HW-PState"
-msgstr ""
+msgstr "AMD HW-PState"
 
 msgctxt "x86-flag"
 msgid "AMD ProcFeedbackInterface"
-msgstr ""
+msgstr "AMD ProcFeedbackInterface"
 
 msgctxt "x86-flag"
 msgid "Intel Processor Tracing"
@@ -4079,7 +4133,7 @@ msgstr "Intel virtuālais NMI"
 
 msgctxt "x86-flag"
 msgid "Intel FlexPriority"
-msgstr ""
+msgstr "Intel FlexPriority"
 
 msgctxt "x86-flag"
 msgid "Intel Extended Page Table"
@@ -4224,7 +4278,7 @@ msgstr "Iztukšo L1D kešatmiņu"
 
 msgctxt "x86-flag"
 msgid "IA32_ARCH_CAPABILITIES MSR (Intel)"
-msgstr ""
+msgstr "IA32_ARCH_CAPABILITIES MSR (Intel)"
 
 msgctxt "x86-flag"
 msgid "Optimized XSAVE"
@@ -4244,7 +4298,7 @@ msgstr "XSAVES/XRSTORS"
 
 msgctxt "x86-flag"
 msgid "LLC QoS"
-msgstr ""
+msgstr "LLC QoS"
 
 msgctxt "x86-flag"
 msgid "LLC occupancy monitoring"
@@ -4445,15 +4499,15 @@ msgstr "FPU FDIV"
 
 msgctxt "x86-flag"
 msgid "Cyrix 6x86 coma"
-msgstr ""
+msgstr "Cyrix 6x86 coma"
 
 msgctxt "x86-flag"
 msgid "AMD Erratum 383"
-msgstr ""
+msgstr "AMD Erratum 383"
 
 msgctxt "x86-flag"
 msgid "AMD Erratum 400"
-msgstr ""
+msgstr "AMD Erratum 400"
 
 msgctxt "x86-flag"
 msgid "Bad local APIC aka 11AP"
@@ -4550,7 +4604,7 @@ msgstr "CPU ir ietekmēta ar Gather Data Sampling"
 
 msgctxt "x86-flag"
 msgid "AMD BTB untrain RETs"
-msgstr ""
+msgstr "AMD BTB atapmācīti RETs"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by Branch History Injection"
@@ -4708,7 +4762,7 @@ msgstr "Automātisks"
 
 msgctxt "wi-op-mode"
 msgid "Ad-Hoc"
-msgstr ""
+msgstr "Ad hoc"
 
 msgctxt "wi-op-mode"
 msgid "Managed"
@@ -4732,11 +4786,11 @@ msgstr "(Nezināms)"
 
 msgctxt "net-if-type"
 msgid "Ethernet"
-msgstr ""
+msgstr "Ethernet"
 
 msgctxt "net-if-type"
 msgid "Loopback"
-msgstr ""
+msgstr "Loopback"
 
 msgctxt "net-if-type"
 msgid "Point-to-Point"
@@ -4752,7 +4806,7 @@ msgstr "Virtuālais punkts-punkts (TUN)"
 
 msgctxt "net-if-type"
 msgid "Ethernet (TAP)"
-msgstr ""
+msgstr "Ethernet (TAP)"
 
 msgctxt "net-if-type"
 msgid "Parallel Line Internet Protocol"

@@ -12,16 +12,16 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 msgid "Little Endian"
-msgstr ""
+msgstr "Kichik Endian"
 
 msgid "Big Endian"
-msgstr ""
+msgstr "Buyuk Endian"
 
 msgid "Frequency Scaling"
 msgstr "chastota skalirlashuvi"
 
 msgid "Minimum"
-msgstr ""
+msgstr "Minimal"
 
 msgid "kHz"
 msgstr "kHz"
@@ -39,7 +39,7 @@ msgid "ns"
 msgstr "ns"
 
 msgid "Governor"
-msgstr ""
+msgstr "Gubernator"
 
 msgid "Driver"
 msgstr "draiver"
@@ -208,13 +208,13 @@ msgid "Low-profile Desktop"
 msgstr "Past profilli stol kompyuteri"
 
 msgid "Pizza Box"
-msgstr ""
+msgstr "Pitsa qutisi"
 
 msgid "Mini Tower"
-msgstr ""
+msgstr "Mini minor"
 
 msgid "Tower"
-msgstr ""
+msgstr "Minor"
 
 msgid "Portable"
 msgstr "Ko‘chma"
@@ -277,7 +277,7 @@ msgid "AdvancedTCA"
 msgstr "AdvancedTCA"
 
 msgid "Blade"
-msgstr ""
+msgstr "Pichoq"
 
 msgid "Blade Enclosing"
 msgstr "Blade qoplamasi"
@@ -299,10 +299,10 @@ msgid "Embedded PC"
 msgstr "Embedd ed PC"
 
 msgid "Mini PC"
-msgstr ""
+msgstr "Mini kompyuter"
 
 msgid "Stick PC"
-msgstr ""
+msgstr "Stik kompyuter"
 
 #, c-format
 msgid ""
@@ -325,6 +325,16 @@ msgid ""
 "  Locale         :  %s\n"
 "  Compiled for   :  %s\n"
 msgstr ""
+"Kompilyatsiya vaqti opsiyalari:\n"
+"  Chiqarish versiyasi:  %s (%s)\n"
+"  LibSoup versiyasi:  %s\n"
+"  OpenGL versiyasi :  %s\n"
+"  Vulkan versiyasi :  %s\n"
+"  GTK versiyasi    :  %s\n"
+"  Ma'lumotlar           :  %s\n"
+"  Kutubxona        :  %s\n"
+"  Lokal         :  %s\n"
+"  Uchun kompilyatsiya qilingan   :  %s\n"
 
 #, c-format
 msgid "Unknown benchmark ``%s''\n"
@@ -340,26 +350,26 @@ msgstr "(Yoʻq)"
 #, c-format
 msgid "%d day"
 msgid_plural "%d days"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d kun"
+msgstr[1] "%d kunlar"
 
 #, c-format
 msgid "%d hour"
 msgid_plural "%d hours"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d soat"
+msgstr[1] "%d soatlar"
 
 #, c-format
 msgid "%d minute"
 msgid_plural "%d minutes"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d daqiqa"
+msgstr[1] "%d daqiqalar"
 
 #, c-format
 msgid "%d second"
 msgid_plural "%d seconds"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d soniya"
+msgstr[1] "%d soniyalar"
 
 #, c-format
 msgid "%.1f B"
@@ -503,26 +513,26 @@ msgstr "MHz"
 #, c-format
 msgid "%d physical processor"
 msgid_plural "%d physical processors"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d fizik protsessor"
+msgstr[1] "%d fizik protsessorlar"
 
 #, c-format
 msgid "%d core"
 msgid_plural "%d cores"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d yadro"
+msgstr[1] "%d yadrolar"
 
 #, c-format
 msgid "%d thread"
 msgid_plural "%d threads"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d iplar"
+msgstr[1] "%d iplar"
 
 #, c-format
 msgid "%d NUMA node"
 msgid_plural "%d NUMA nodes"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d NUMA tuguni"
+msgstr[1] "%d NUMA tugunlari"
 
 #, c-format
 msgid "%s; %s across %s; %s"
@@ -540,7 +550,7 @@ msgstr "kiB"
 
 #, c-format
 msgid "%d-bit"
-msgstr ""
+msgstr "%d-bit"
 
 msgid "Benchmark Result"
 msgstr "Benchmark natijasi"
@@ -599,7 +609,7 @@ msgid "Pointer Size"
 msgstr "pointer hajmi"
 
 msgid "Benchmark"
-msgstr ""
+msgstr "Benchmark"
 
 msgid "Result"
 msgstr "natija"
@@ -617,7 +627,7 @@ msgid "Handles"
 msgstr "handle'lar"
 
 msgid "mid"
-msgstr ""
+msgstr "orta"
 
 msgid "cfg_val"
 msgstr "cfg_val"
@@ -632,16 +642,16 @@ msgid "CPU Blowfish (Multi-core)"
 msgstr "CPU Blowfish (Ko'p yadroli)"
 
 msgid "CPU Zlib"
-msgstr ""
+msgstr "CPU Zlib"
 
 msgid "CPU CryptoHash"
-msgstr ""
+msgstr "CPU CryptoHash"
 
 msgid "CPU Fibonacci"
-msgstr ""
+msgstr "CPU Fibonachi"
 
 msgid "CPU N-Queens"
-msgstr ""
+msgstr "CPU N-korolicha"
 
 msgid "FPU FFT"
 msgstr "FPU FFT"
@@ -787,7 +797,7 @@ msgid "Gambas3 (gbr3)"
 msgstr "Gambas3 (gbr3)"
 
 msgid "Python (default)"
-msgstr ""
+msgstr "Python (standart)"
 
 msgid "Python2"
 msgstr "Python2"
@@ -889,7 +899,7 @@ msgid "ltrace"
 msgstr "ltrace"
 
 msgid "Powershell"
-msgstr ""
+msgstr "Powershell"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Not found"
@@ -912,19 +922,19 @@ msgid "Value"
 msgstr "Qiymat"
 
 msgid "Virtual (Xen)"
-msgstr ""
+msgstr "Virtuall (Xen)"
 
 msgid "Virtual (VirtualBox)"
-msgstr ""
+msgstr "Virtuall (VirtualBox)"
 
 msgid "Virtual (VMware)"
-msgstr ""
+msgstr "Virtuallashgan (VMware)"
 
 msgid "Virtual (QEMU)"
-msgstr ""
+msgstr "Virtuallashgan (QEMU)"
 
 msgid "Virtual (WSL2)"
-msgstr ""
+msgstr "Virtuallashgan (WSL2)"
 
 msgid "Single-board computer"
 msgstr "Bir plastinali kompyuter"
@@ -958,7 +968,7 @@ msgid "Input Devices"
 msgstr "Kirish qurilmalari"
 
 msgid "Kernel"
-msgstr ""
+msgstr "Yadro"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Command Line"
@@ -1061,7 +1071,7 @@ msgid "HardInfo2 running as"
 msgstr "HardInfo2 quyidagicha ishlayapti:"
 
 msgid "Superuser"
-msgstr ""
+msgstr "Superfoydalanuvchi"
 
 msgid "User"
 msgstr "Foydalanuvchi"
@@ -1158,7 +1168,7 @@ msgid "Current Display Name"
 msgstr "hozirgi displey nomi"
 
 msgid "X Server"
-msgstr ""
+msgstr "X serveri"
 
 msgid "Vendor"
 msgstr "Yetkazib beruvchi"
@@ -1190,7 +1200,7 @@ msgid "OpenGL (GLX)"
 msgstr "OpenGL (GLX)"
 
 msgid "Renderer"
-msgstr ""
+msgstr "Renderlash dasturi"
 
 msgid "Direct Rendering"
 msgstr "Bevosita renderlash"
@@ -1278,7 +1288,7 @@ msgid "Printers"
 msgstr "Printerlar"
 
 msgid "Audio"
-msgstr ""
+msgstr "Audio"
 
 msgid "Gathers high-level computer information"
 msgstr "Kompyuter haqidagi yuqori darajali ma'lumotlarni to'playdi"
@@ -1306,7 +1316,7 @@ msgstr ""
 "talab qilinadi."
 
 msgid "Audio Adapter"
-msgstr ""
+msgstr "Audio adapteri"
 
 msgid "Variable"
 msgstr "Oʻzgaradigan"
@@ -1586,7 +1596,7 @@ msgid "Update kernel module icon table"
 msgstr "Yadro moduli belgi jadvalini yangilash"
 
 msgid "[Parameters]\n"
-msgstr ""
+msgstr "[Parametrlar]\n"
 
 msgid "(Not available)"
 msgstr "(Mavjud emas)"
@@ -1602,7 +1612,7 @@ msgid "Used Memory"
 msgstr "Foydalanilgan xotira"
 
 msgid "Version Magic"
-msgstr ""
+msgstr "Versiya magiyasi"
 
 msgid "In Linus' Tree"
 msgstr "Linus daraxtida"
@@ -1637,7 +1647,7 @@ msgid "diet libc"
 msgstr "diet libc"
 
 msgid "GNOME Shell "
-msgstr ""
+msgstr "GNOME Shell "
 
 msgid "Version: "
 msgstr "Versiya: "
@@ -1722,7 +1732,7 @@ msgid "USB Devices"
 msgstr "USB qurilmalari"
 
 msgid "Firmware"
-msgstr ""
+msgstr "Proshivka"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Battery"
@@ -1756,14 +1766,14 @@ msgid "WSL2"
 msgstr "WSL2"
 
 msgid "Sensor"
-msgstr ""
+msgstr "Sensor"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Serial Number"
 msgstr "Seriya raqami"
 
 msgid "Model"
-msgstr ""
+msgstr "Model"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Devices"
@@ -1794,10 +1804,10 @@ msgid "Gathers information about hardware devices"
 msgstr "Aппарат qurilmalari haqidagi ma’lumotlarni yig‘ish"
 
 msgid "A copy of <i><b>pci.ids</b></i> is not available on the system."
-msgstr ""
+msgstr "<i><b>pci.ids</b></i> nusxasi tizimda mavjud emas."
 
 msgid "A full <i><b>pci.ids</b></i> is not available on the system."
-msgstr ""
+msgstr "Tizimda to‘liq <i><b>pci.ids</b></i> mavjud emas."
 
 msgid ""
 "Ensure hardinfo2 service is enabled+started: sudo systemctl enable hardinfo2 "
@@ -1819,6 +1829,8 @@ msgid ""
 "Any NVMe storage devices present are not listed.\n"
 "<b><i>udisks2</i></b> is required for NVMe devices."
 msgstr ""
+"Mavjud bo‘lgan har qanday NVMe saqlash qurilmalari ro‘yxatga kiritilmagan.\n"
+"<b><i>udisks2</i></b> NVMe qurilmalari uchun zarur."
 
 msgid "Platform String"
 msgstr "Platforma stringi"
@@ -2068,13 +2080,13 @@ msgid "Architecture"
 msgstr "Arxitektura"
 
 msgid "Variant"
-msgstr ""
+msgstr "Variant"
 
 msgid "Capabilities"
 msgstr "Imkoniyatlar"
 
 msgid "SOC/Package"
-msgstr ""
+msgstr "SOC/Paket"
 
 msgid "Logical CPU Config"
 msgstr "Mantiqiy CPU konfiguratsiyasi"
@@ -2093,6 +2105,14 @@ msgid ""
 "Model Number=%s\n"
 "Serial Number=%s\n"
 msgstr ""
+"\n"
+"[Batareya: %s]\n"
+"Holat=%s (yuklama: %s)\n"
+"Sig'im=%s / %s (%.2f%%)\n"
+"Batareya texnologiyasi=%s (%s)\n"
+"Ishlab chiqaruvchi=%s\n"
+"Model raqami=%s\n"
+"Serial raqami=%s\n"
 
 #, c-format
 msgid ""
@@ -2103,6 +2123,12 @@ msgid ""
 "Voltage now=%.3f V\n"
 "Voltage max design=%.3f V\n"
 msgstr ""
+"\n"
+"[AC quvvat manbasi: %s]\n"
+"Onlayn=%s\n"
+"AC quvvat turi=%s\n"
+"Hozirgi kuchlanish=%.3f V\n"
+"Maksimal loyihaviy kuchlanish=%.3f V\n"
 
 #, c-format
 msgid ""
@@ -2135,6 +2161,22 @@ msgid ""
 "Model Number=%s\n"
 "Serial Number=%s\n"
 msgstr ""
+"\n"
+"[Batareya: %s]\n"
+"Holat=%s\n"
+"Sig'im=%s %% / %s\n"
+"Batareyadan foydalanish=%.0f Vt\n"
+"Qolgan vaqt=%02dh %02dm\n"
+"Batareya salomatligi=%.0f %%\n"
+"Dizayn bo‘yicha to‘liq energiya=%.3f Vt·soat\n"
+"Hozirgi to‘liq energiya=%.3f Vt·soat\n"
+"Dizayn bo‘yicha to‘liq sig'im=%.3f Ah\n"
+"Hozirgi to‘liq sig'im=%.3f Ah\n"
+"Kuchlanish dizayni=%.3f V\n"
+"Batareya texnologiyasi=%s\n"
+"Ishlab chiqaruvchi=%s\n"
+"Model raqami=%s\n"
+"Seriya raqami=%s\n"
 
 #, c-format
 msgid ""
@@ -2146,6 +2188,13 @@ msgid ""
 "APM driver version=%s\n"
 "APM BIOS version=%s\n"
 msgstr ""
+"\n"
+"[Batareya (APM)]\n"
+"Zaryad=%d%%\n"
+"Qolgan zaryad=%s %s dan\n"
+"Ishlatilmoqda=%s\n"
+"APM draiveri versiyasi=%s\n"
+"APM BIOS versiyasi=%s\n"
 
 #, c-format
 msgid ""
@@ -2156,6 +2205,12 @@ msgid ""
 "APM driver version=%s\n"
 "APM BIOS version=%s\n"
 msgstr ""
+"\n"
+"[Batareya (APM)]\n"
+"Zaryad=%d%%\n"
+"Ishlatilmoqda=%s\n"
+"APM draiveri versiyasi=%s\n"
+"APM BIOS versiyasi=%s\n"
 
 msgid ""
 "[No batteries]\n"
@@ -2207,10 +2262,10 @@ msgid "Memory Array"
 msgstr "Xotira massivi"
 
 msgid "DMI Handle"
-msgstr ""
+msgstr "DMI tutqichi"
 
 msgid "Locator"
-msgstr ""
+msgstr "Lokator"
 
 msgid "Use"
 msgstr "Foydalanish"
@@ -2237,10 +2292,10 @@ msgid "DMI Handles (Array, Socket)"
 msgstr "DMI Handle'lar (massiv, soket)"
 
 msgid "Bank Locator"
-msgstr ""
+msgstr "Bank lokatori"
 
 msgid "Form Factor"
-msgstr ""
+msgstr "Form-faktor"
 
 msgid "Part Number"
 msgstr "Qism raqami"
@@ -2388,51 +2443,51 @@ msgstr ""
 "Ushbu qurilma haqida qo‘shimcha meta-ma’lumotlar ochib berilishi mumkin"
 
 msgid "DeviceId"
-msgstr ""
+msgstr "DeviceId"
 
 msgid "Guid"
-msgstr ""
+msgstr "Gvid"
 
 msgid "Plugin"
-msgstr ""
+msgstr "Plugin"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Flags"
 msgstr "Bayroqlar"
 
 msgid "VendorId"
-msgstr ""
+msgstr "VendorId"
 
 msgid "VersionBootloader"
-msgstr ""
+msgstr "VersiyaBootloader"
 
 msgid "Icon"
 msgstr "Nishoncha"
 
 msgid "InstallDuration"
-msgstr ""
+msgstr "O‘rnatish davomiyligi"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Created"
 msgstr "Yaratildi"
 
 msgid "Checksum"
-msgstr ""
+msgstr "Kontrol summasi"
 
 msgid "Protocol"
-msgstr ""
+msgstr "Protokol"
 
 msgid "Firmware List"
-msgstr ""
+msgstr "Firmware ro'yxati"
 
 msgid "Requires the <i><b>fwupd</b></i> daemon."
 msgstr "<i><b>fwupd</b></i> daemon talab qilinadi."
 
 msgid "SVendor"
-msgstr ""
+msgstr "S-sotuvchi"
 
 msgid "SDevice"
-msgstr ""
+msgstr "SDevice"
 
 msgid "PCI Express"
 msgstr "PCI Express"
@@ -2542,10 +2597,10 @@ msgid "Week %d of %d"
 msgstr "%dning %d-haftasi"
 
 msgid "Ok"
-msgstr ""
+msgstr "Xo‘p"
 
 msgid "Fail"
-msgstr ""
+msgstr "Muvaffaqiyatsizlik"
 
 msgid "(Empty List)"
 msgstr "(Bo'sh ro'yxat)"
@@ -2557,7 +2612,7 @@ msgid "Digital"
 msgstr "Raqamli"
 
 msgid "Analog"
-msgstr ""
+msgstr "Analog"
 
 msgid "Interface"
 msgstr "Interfeys"
@@ -2575,13 +2630,13 @@ msgid "EDID Device"
 msgstr "EDID qurilmasi"
 
 msgid "Serial"
-msgstr ""
+msgstr "Seriyali"
 
 msgid "Manufacture Date"
 msgstr "Ishlab chiqarilgan sana"
 
 msgid "EDID Meta"
-msgstr ""
+msgstr "EDID meta ma'lumotlari"
 
 # Matched against installed GNOME translation catalogs.
 msgid "bytes"
@@ -2624,7 +2679,7 @@ msgid "DisplayID Strings"
 msgstr "DisplayID string'lari"
 
 msgid "Hex Dump"
-msgstr ""
+msgstr "Hex dump"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Data"
@@ -2640,10 +2695,10 @@ msgid "PA-RISC Processor"
 msgstr "PA-RISC protsessori"
 
 msgid "HVersion"
-msgstr ""
+msgstr "HVersion"
 
 msgid "SVersion"
-msgstr ""
+msgstr "SVersion"
 
 msgid "Link Width"
 msgstr "Link kengligi"
@@ -2705,7 +2760,7 @@ msgstr ""
 "Mos CUPS kutubxonasi topilmadi="
 
 msgid "[Printers (CUPS)]\n"
-msgstr ""
+msgstr "[Printerlar (CUPS)]\n"
 
 msgid ""
 "[Printers]\n"
@@ -2715,19 +2770,19 @@ msgstr ""
 "Printerlar topilmadi=\n"
 
 msgid "uarch"
-msgstr ""
+msgstr "uarch"
 
 msgctxt "rv-ext"
 msgid "RISC-V 32-bit"
-msgstr ""
+msgstr "RISC-V 32 bit"
 
 msgctxt "rv-ext"
 msgid "RISC-V 64-bit"
-msgstr ""
+msgstr "RISC-V 64 bit"
 
 msgctxt "rv-ext"
 msgid "RISC-V 128-bit"
-msgstr ""
+msgstr "RISC-V 128 bit"
 
 msgctxt "rv-ext"
 msgid "Base embedded integer instructions (15 registers)"
@@ -2914,7 +2969,7 @@ msgid "XMP"
 msgstr "XMP"
 
 msgid "Serial Presence Detect (SPD)"
-msgstr ""
+msgstr "Serial Presence Detect (SPD)"
 
 msgid "SPD Revision"
 msgstr "SPD versiyasi"
@@ -3034,7 +3089,7 @@ msgid "Offline Seek Performance"
 msgstr "Oflayn izlash samaradorligi"
 
 msgid "Disk Shift"
-msgstr ""
+msgstr "Disk Shift"
 
 msgid "G-Sense Error Rate"
 msgstr "G-Sense xato darajasi"
@@ -3152,6 +3207,11 @@ msgid ""
 "Size=%s\n"
 "Features=%s\n"
 msgstr ""
+"Qayta ko‘rib chiqish=%s\n"
+"Blok qurilma=%s\n"
+"Serial=%s\n"
+"Hajm=%s\n"
+"Xususiyatlar=%s\n"
 
 #, c-format
 msgid "Rotation Rate=%d RPM\n"
@@ -3197,11 +3257,11 @@ msgstr "Oʻrtacha"
 
 #, c-format
 msgid "Warning >80%% used"
-msgstr ""
+msgstr "Ogohlantirish >80%% ishlatilgan"
 
 #, c-format
 msgid "Failing >90%% used"
-msgstr ""
+msgstr "Muvaffaqiyatsizlik >90%% ishlatilgan"
 
 #, c-format
 msgid ""
@@ -3254,8 +3314,8 @@ msgstr ""
 #, c-format
 msgid "%lld sector"
 msgid_plural "%lld sectors"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%lld sektor"
+msgstr[1] "%lld sektorlar"
 
 #, c-format
 msgid "%s=<tt>%s</tt>\n"
@@ -3281,6 +3341,8 @@ msgid ""
 "\n"
 "[SCSI Disks]\n"
 msgstr ""
+"\n"
+"[SCSI disklar]\n"
 
 #, c-format
 msgid ""
@@ -3300,15 +3362,24 @@ msgid ""
 "ID=%d\n"
 "LUN=%d\n"
 msgstr ""
+"Tur=%s\n"
+"Revidsiya=%s\n"
+"[SCSI kontrolleri]\n"
+"Kontroller=scsi%d\n"
+"Kanal=%d\n"
+"ID=%d\n"
+"LUN=%d\n"
 
 msgid ""
 "\n"
 "[IDE Disks]\n"
 msgstr ""
+"\n"
+"[IDE disklar]\n"
 
 #, c-format
 msgid "Driver=%s\n"
-msgstr ""
+msgstr "Drajver=%s\n"
 
 #, c-format
 msgid ""
@@ -3396,56 +3467,56 @@ msgid "Socket Information"
 msgstr "Soket ma'lumotlari"
 
 msgid "CPU Socket"
-msgstr ""
+msgstr "CPU soketi"
 
 msgid "External Clock"
-msgstr ""
+msgstr "Tashqi takt"
 
 msgid "Max Frequency"
-msgstr ""
+msgstr "Maksimal chastota"
 
 msgid "Package Information"
-msgstr ""
+msgstr "Paket ma'lumotlari"
 
 msgctxt "x86-flag"
 msgid "Onboard FPU (floating point support)"
-msgstr ""
+msgstr "Plata ichidagi FPU (shamolli nuqtalarni qo'llab-quvvatlash)"
 
 msgctxt "x86-flag"
 msgid "Virtual 8086 mode enhancements"
-msgstr ""
+msgstr "Virtual 8086 rejimini takomillashtirishlar"
 
 msgctxt "x86-flag"
 msgid "Debugging Extensions (CR4.DE)"
-msgstr ""
+msgstr "Debug'lash kengaytmalari (CR4.DE)"
 
 msgctxt "x86-flag"
 msgid "Page Size Extensions (4MB memory pages)"
-msgstr ""
+msgstr "Sahifa hajmi kengaytmalari (4MB xotira sahifalari)"
 
 msgctxt "x86-flag"
 msgid "Time Stamp Counter (RDTSC)"
-msgstr ""
+msgstr "Vaqt bosqichi hisoblagichi (RDTSC)"
 
 msgctxt "x86-flag"
 msgid "Model-Specific Registers (RDMSR, WRMSR)"
-msgstr ""
+msgstr "Modelga xos registrlar (RDMSR, WRMSR)"
 
 msgctxt "x86-flag"
 msgid "Physical Address Extensions (support for more than 4GB of RAM)"
-msgstr ""
+msgstr "Fizikiy manzil kengaytmalari (4GB dan ortiq RAMni qo'llab-quvvatlash)"
 
 msgctxt "x86-flag"
 msgid "Machine Check Exception"
-msgstr ""
+msgstr "Mashina tekshiruvi istisno"
 
 msgctxt "x86-flag"
 msgid "CMPXCHG8 instruction (64-bit compare-and-swap)"
-msgstr ""
+msgstr "CMPXCHG8 ko'rsatmasi (64-bitli taqqoslash va almashish)"
 
 msgctxt "x86-flag"
 msgid "Onboard APIC"
-msgstr ""
+msgstr "Borddagi APIC"
 
 msgctxt "x86-flag"
 msgid "SYSENTER/SYSEXIT"
@@ -3453,49 +3524,52 @@ msgstr "SYSENTER/SYSEXIT"
 
 msgctxt "x86-flag"
 msgid "Memory Type Range Registers"
-msgstr ""
+msgstr "Xotira turi diapazon registrlari"
 
 msgctxt "x86-flag"
 msgid "Page Global Enable (global bit in PDEs and PTEs)"
-msgstr ""
+msgstr "Sahifa global faollashtiruvi (PDElar va PTElardagi global bit)"
 
 msgctxt "x86-flag"
 msgid "Machine Check Architecture"
-msgstr ""
+msgstr "Mashina tekshiruv arxitekturasi"
 
 msgctxt "x86-flag"
 msgid "CMOV instructions (conditional move) (also FCMOV)"
-msgstr ""
+msgstr "CMOV ko'rsatmalari (shartli ko'chirish) (shuningdek FCMOV)"
 
 msgctxt "x86-flag"
 msgid "Page Attribute Table"
-msgstr ""
+msgstr "Sahifa atributlari jadvali"
 
 msgctxt "x86-flag"
 msgid "36-bit PSEs (huge pages)"
-msgstr ""
+msgstr "36-bitli PSElar (ulkan sahifalar)"
 
 msgctxt "x86-flag"
 msgid "Processor serial number"
-msgstr ""
+msgstr "Protsessor seriya raqami"
 
 msgctxt "x86-flag"
 msgid "Cache Line Flush instruction"
-msgstr ""
+msgstr "Kesh satrini tozalash ko'rsatmasi"
 
 msgctxt "x86-flag"
 msgid ""
 "Debug Store (buffer for debugging and profiling instructions), or "
 "alternately: digital thermal sensor"
 msgstr ""
+"Debug Store (debuglash va profiling ko'rsatmalari uchun bufer), yoki muqobil"
+" ravishda: raqamli termal sensor"
 
 msgctxt "x86-flag"
 msgid "ACPI via MSR (temperature monitoring and clock speed modulation)"
 msgstr ""
+"ACPI MSR orqali (harorat monitoringi va takt tezligini modulyatsiya qilish)"
 
 msgctxt "x86-flag"
 msgid "Multimedia Extensions"
-msgstr ""
+msgstr "Multimedia kengaytmalari"
 
 msgctxt "x86-flag"
 msgid "FXSAVE/FXRSTOR, CR4.OSFXSR"
@@ -3503,7 +3577,7 @@ msgstr "FXSAVE/FXRSTOR, CR4.OSFXSR"
 
 msgctxt "x86-flag"
 msgid "Intel SSE vector instructions"
-msgstr ""
+msgstr "Intel SSE vektor ko'rsatmalari"
 
 msgctxt "x86-flag"
 msgid "SSE2"
@@ -3511,153 +3585,159 @@ msgstr "SSE2"
 
 msgctxt "x86-flag"
 msgid "CPU self snoop"
-msgstr ""
+msgstr "CPU o'z-o'zini snoop qilish"
 
 msgctxt "x86-flag"
 msgid "Hyper-Threading"
-msgstr ""
+msgstr "Giper-temirleme"
 
 msgctxt "x86-flag"
 msgid "Automatic clock control (Thermal Monitor)"
-msgstr ""
+msgstr "Avtomatik takt boshqaruvi (Thermal Monitor)"
 
 msgctxt "x86-flag"
 msgid ""
 "Intel Itanium Architecture 64-bit (not to be confused with Intel's 64-bit x86"
 " architecture with flag x86-64 or \"AMD64\" bit indicated by flag lm)"
 msgstr ""
+"Intel Itanium Architecture 64-bit (Intelning x86-64 bayroqi yoki lm bayrog'i"
+" bilan ko'rsatiladigan \"AMD64\" bitga ega 64-bit x86 arxitekturasi bilan "
+"chalkashtirilmasligi kerak)"
 
 msgctxt "x86-flag"
 msgid "Pending Break Enable (PBE# pin) wakeup support"
-msgstr ""
+msgstr "Pending Break Enable (PBE# pin) uyg'otishni qo'llab-quvvatlash"
 
 msgctxt "x86-flag"
 msgid "SYSCALL (Fast System Call) and SYSRET (Return From Fast System Call)"
-msgstr ""
+msgstr "SYSCALL (Fast System Call) va SYSRET (Return From Fast System Call)"
 
 msgctxt "x86-flag"
 msgid "Multiprocessing Capable."
-msgstr ""
+msgstr "Multiprocessing qobiliyatiga ega."
 
 msgctxt "x86-flag"
 msgid "Execute Disable"
-msgstr ""
+msgstr "Ijroni bloklash"
 
 msgctxt "x86-flag"
 msgid "AMD MMX extensions"
-msgstr ""
+msgstr "AMD MMX kengaytmalari"
 
 msgctxt "x86-flag"
 msgid "FXSAVE/FXRSTOR optimizations"
-msgstr ""
+msgstr "FXSAVE/FXRSTOR optimallashtirishlari"
 
 msgctxt "x86-flag"
 msgid "One GB pages (allows hugepagesz=1G)"
-msgstr ""
+msgstr "One GB sahifalari (hugepagesz=1G imkonini beradi)"
 
 msgctxt "x86-flag"
 msgid "Read Time-Stamp Counter and Processor ID"
-msgstr ""
+msgstr "O‘qish vaqt-belgi hisoblagichi va protsessor ID"
 
 msgctxt "x86-flag"
 msgid "Long Mode (x86-64: amd64, also known as Intel 64, i.e. 64-bit capable)"
 msgstr ""
+"Uzoq rejim (x86-64: amd64, Intel 64 deb ham ataladi, ya’ni 64-bitli "
+"qobiliyatga ega)"
 
 msgctxt "x86-flag"
 msgid "3DNow! (AMD vector instructions, competing with Intel's SSE1)"
 msgstr ""
+"3DNow! (AMD vektor ko‘rsatmalari, Intelning SSE1 bilan raqobatlashadi)"
 
 msgctxt "x86-flag"
 msgid "AMD 3DNow! extensions"
-msgstr ""
+msgstr "AMD 3DNow! kengaytmalari"
 
 msgctxt "x86-flag"
 msgid "CPU in recovery mode"
-msgstr ""
+msgstr "CPU tiklanish rejimida"
 
 msgctxt "x86-flag"
 msgid "Longrun power control"
-msgstr ""
+msgstr "Uzoq muddatli quvvat boshqaruvi"
 
 msgctxt "x86-flag"
 msgid "LongRun table interface"
-msgstr ""
+msgstr "LongRun jadval interfeysi"
 
 msgctxt "x86-flag"
 msgid "Cyrix MMX extensions"
-msgstr ""
+msgstr "Cyrix MMX kengaytmalari"
 
 msgctxt "x86-flag"
 msgid "AMD K6 nonstandard MTRRs"
-msgstr ""
+msgstr "AMD K6 standart bo‘lmagan MTRRlari"
 
 msgctxt "x86-flag"
 msgid "Cyrix ARRs (= MTRRs)"
-msgstr ""
+msgstr "Cyrix ARRlar (= MTRRlar)"
 
 msgctxt "x86-flag"
 msgid "Centaur MCRs (= MTRRs)"
-msgstr ""
+msgstr "Centaur MCRlari (= MTRRlar)"
 
 msgctxt "x86-flag"
 msgid "TSC ticks at a constant rate"
-msgstr ""
+msgstr "TSC doimiy tezlikda tiklanadi"
 
 msgctxt "x86-flag"
 msgid "SMP kernel running on UP"
-msgstr ""
+msgstr "UPda ishlayotgan SMP yadrosi"
 
 msgctxt "x86-flag"
 msgid "Always-Running Timer"
-msgstr ""
+msgstr "Doimiy ishlaydigan taymer"
 
 msgctxt "x86-flag"
 msgid "Intel Architectural PerfMon"
-msgstr ""
+msgstr "Intel arxitektura PerfMon"
 
 msgctxt "x86-flag"
 msgid "Precise-Event Based Sampling"
-msgstr ""
+msgstr "Aniq hodisalarga asoslangan namuna olish"
 
 msgctxt "x86-flag"
 msgid "Branch Trace Store"
-msgstr ""
+msgstr "Shox izlari xotirasi"
 
 msgctxt "x86-flag"
 msgid "rep microcode works well"
-msgstr ""
+msgstr "rep mikrokodi yaxshi ishlaydi"
 
 msgctxt "x86-flag"
 msgid "AMD accumulated power mechanism"
-msgstr ""
+msgstr "AMD to‘plangan quvvat mexanizmi"
 
 msgctxt "x86-flag"
 msgid "The NOPL (0F 1F) instructions"
-msgstr ""
+msgstr "NOPL (0F 1F) ko‘rsatmalari"
 
 msgctxt "x86-flag"
 msgid "cpu topology enum extensions"
-msgstr ""
+msgstr "cpu topologiyasi enum kengaytmalari"
 
 msgctxt "x86-flag"
 msgid "TSC is known to be reliable"
-msgstr ""
+msgstr "TSC ishonchli ekanligi ma’lum"
 
 msgctxt "x86-flag"
 msgid "TSC does not stop in C states"
-msgstr ""
+msgstr "TSC C holatlarida to‘xtamaydi"
 
 msgctxt "x86-flag"
 msgid "CPU has CPUID instruction itself"
-msgstr ""
+msgstr "CPUning o‘zi CPUID ko‘rsatmasiga ega"
 
 msgctxt "x86-flag"
 msgid "has extended APICID (8 bits)"
-msgstr ""
+msgstr "kengaytirilgan APICIDga ega (8 bit)"
 
 msgctxt "x86-flag"
 msgid "multi-node processor"
-msgstr ""
+msgstr "ko‘p tugunli protsessor"
 
 msgctxt "x86-flag"
 msgid "APERFMPERF"
@@ -3665,73 +3745,75 @@ msgstr "APERFMPERF"
 
 msgctxt "x86-flag"
 msgid "Non lazy FPU restore"
-msgstr ""
+msgstr "Sezgir bo‘lmagan FPU tiklash"
 
 msgctxt "x86-flag"
 msgid "TSC doesn't stop in S3 state"
-msgstr ""
+msgstr "TSC S3 holatida to‘xtamaydi"
 
 msgctxt "x86-flag"
 msgid "TSC has known frequency"
-msgstr ""
+msgstr "TSC ma’lum chastotaga ega"
 
 msgctxt "x86-flag"
 msgid "CPU has recoverable machine checks"
-msgstr ""
+msgstr "CPU tiklanadigan mashina tekshiruvlariga ega"
 
 msgctxt "x86-flag"
 msgid "SSE-3 (\"Prescott New Instructions\")"
-msgstr ""
+msgstr "SSE-3 (\"Prescott yangi ko‘rsatmalari\")"
 
 msgctxt "x86-flag"
 msgid ""
 "Perform a Carry-Less Multiplication of Quadword instruction - accelerator for"
 " GCM)"
 msgstr ""
+"Quadword ko‘rsatmasi uchun Carry-Less ko‘paytirishni bajarish - GCM uchun "
+"akselerator)"
 
 msgctxt "x86-flag"
 msgid "64-bit Debug Store"
-msgstr ""
+msgstr "64-bitli Debug saqlash"
 
 msgctxt "x86-flag"
 msgid "Monitor/Mwait support (Intel SSE3 supplements)"
-msgstr ""
+msgstr "Monitor/Mwait qo‘llab-quvvatlashi (Intel SSE3 qo‘shimchalari)"
 
 msgctxt "x86-flag"
 msgid "CPL Qual. Debug Store"
-msgstr ""
+msgstr "CPL sifatlash Debug saqlash"
 
 msgctxt "x86-flag"
 msgid "Hardware virtualization, Intel VMX"
-msgstr ""
+msgstr "Aппarat virtualizatsiyasi, Intel VMX"
 
 msgctxt "x86-flag"
 msgid "Safer mode TXT (TPM support)"
-msgstr ""
+msgstr "Xavfsizroq rejim TXT (TPM qo‘llab-quvvatlashi)"
 
 msgctxt "x86-flag"
 msgid "Enhanced SpeedStep"
-msgstr ""
+msgstr "Kengaytirilgan SpeedStep"
 
 msgctxt "x86-flag"
 msgid "Thermal Monitor 2"
-msgstr ""
+msgstr "Termal monitor 2"
 
 msgctxt "x86-flag"
 msgid "Supplemental SSE-3"
-msgstr ""
+msgstr "Qo‘shimcha SSE-3"
 
 msgctxt "x86-flag"
 msgid "Context ID"
-msgstr ""
+msgstr "Kontekst ID"
 
 msgctxt "x86-flag"
 msgid "silicon debug"
-msgstr ""
+msgstr "kremniy debug"
 
 msgctxt "x86-flag"
 msgid "Fused multiply-add"
-msgstr ""
+msgstr "Birlashtirilgan ko‘paytirish-qo‘shish"
 
 msgctxt "x86-flag"
 msgid "CMPXCHG16B"
@@ -3739,19 +3821,19 @@ msgstr "CMPXCHG16B"
 
 msgctxt "x86-flag"
 msgid "Send Task Priority Messages"
-msgstr ""
+msgstr "Vazifa ustuvorligi xabarlarini yuborish"
 
 msgctxt "x86-flag"
 msgid "Performance Capabilities"
-msgstr ""
+msgstr "Ishlash imkoniyatlari"
 
 msgctxt "x86-flag"
 msgid "Process Context Identifiers"
-msgstr ""
+msgstr "Jarayon konteksti identifikatorlari"
 
 msgctxt "x86-flag"
 msgid "Direct Cache Access"
-msgstr ""
+msgstr "Bevosita keshga kirish"
 
 msgctxt "x86-flag"
 msgid "SSE-4.1"
@@ -3767,109 +3849,116 @@ msgstr "x2APIC"
 
 msgctxt "x86-flag"
 msgid "Move Data After Swapping Bytes instruction"
-msgstr ""
+msgstr "Baytlarni almashgandan keyin ma'lumotlarni ko'chirish ko'rsatmasi"
 
 msgctxt "x86-flag"
 msgid ""
 "Return the Count of Number of Bits Set to 1 instruction (Hamming weight, i.e."
 " bit count)"
 msgstr ""
+"1 ga o'rnatilgan bitlar sonini qaytarish ko'rsatmasi (Hamming og'irligi, "
+"ya'ni bitlar soni)"
 
 msgctxt "x86-flag"
 msgid "Tsc deadline timer"
-msgstr ""
+msgstr "Tsc muddati tugash timeri"
 
 msgctxt "x86-flag"
 msgid "Advanced Encryption Standard"
-msgstr ""
+msgstr "Ilg'or shifrlash standarti"
 
 msgctxt "x86-flag"
 msgid "Advanced Encryption Standard (New Instructions)"
-msgstr ""
+msgstr "Ilg'or shifrlash standarti (Yangi ko'rsatmalar)"
 
 msgctxt "x86-flag"
 msgid "Save Processor Extended States: also provides XGETBY,XRSTOR,XSETBY"
 msgstr ""
+"Protsessorning kengaytirilgan holatlarini saqlash: shuningdek XGETBY, "
+"XRSTOR, XSETBYni taqdim etadi"
 
 msgctxt "x86-flag"
 msgid "Advanced Vector Extensions"
-msgstr ""
+msgstr "Ilg'or vektor kengaytmalari"
 
 msgctxt "x86-flag"
 msgid "16-bit fp conversions (CVT16)"
-msgstr ""
+msgstr "16-bitli sonli matematika konversiyalari (CVT16)"
 
 msgctxt "x86-flag"
 msgid "Read Random Number from hardware random number generator instruction"
 msgstr ""
+"Aппаратli tasodifiy raqam generatoridan tasodifiy raqam o'qish ko'rsatmasi"
 
 msgctxt "x86-flag"
 msgid "Running on a hypervisor"
-msgstr ""
+msgstr "Gipervizor ustida ishlash"
 
 msgctxt "x86-flag"
 msgid "Random Number Generator present (xstore)"
-msgstr ""
+msgstr "Tasodifiy raqam generatori mavjud (xstore)"
 
 msgctxt "x86-flag"
 msgid "Random Number Generator enabled"
-msgstr ""
+msgstr "Tasodifiy raqam generatori faollashtirilgan"
 
 msgctxt "x86-flag"
 msgid "on-CPU crypto (xcrypt)"
-msgstr ""
+msgstr "CPU ichidagi kriptografiya (xcrypt)"
 
 msgctxt "x86-flag"
 msgid "on-CPU crypto enabled"
-msgstr ""
+msgstr "CPU ichidagi kriptografiya faollashtirilgan"
 
 msgctxt "x86-flag"
 msgid "Advanced Cryptography Engine v2"
-msgstr ""
+msgstr "Ilg'or kriptografiya dvigati v2"
 
 msgctxt "x86-flag"
 msgid "ACE v2 enabled"
-msgstr ""
+msgstr "ACE v2 faollashtirilgan"
 
 msgctxt "x86-flag"
 msgid "PadLock Hash Engine"
-msgstr ""
+msgstr "PadLock hash dvigati"
 
 msgctxt "x86-flag"
 msgid "PHE enabled"
-msgstr ""
+msgstr "PHE faollashtirilgan"
 
 msgctxt "x86-flag"
 msgid "PadLock Montgomery Multiplier"
-msgstr ""
+msgstr "PadLock Montgomery ko'paytirgichi"
 
 msgctxt "x86-flag"
 msgid "PMM enabled"
-msgstr ""
+msgstr "PMM faollashtirilgan"
 
 msgctxt "x86-flag"
 msgid "Load AH from Flags (LAHF) and Store AH into Flags (SAHF) in long mode"
 msgstr ""
+"Uzoq rejimda AH ni belgilarga yuklash (LAHF) va AH ni belgilarga saqlash "
+"(SAHF)"
 
 msgctxt "x86-flag"
 msgid "If yes HyperThreading not valid"
-msgstr ""
+msgstr "Agar ha bo'lsa, HyperThreading amal qilmaydi"
 
 msgctxt "x86-flag"
 msgid "\"Secure virtual machine\": AMD-V"
-msgstr ""
+msgstr "\"Xavfsiz virtual mashina\": AMD-V"
 
 msgctxt "x86-flag"
 msgid "Extended APIC space"
-msgstr ""
+msgstr "Kengaytirilgan APIC makoni"
 
 msgctxt "x86-flag"
 msgid "CR8 in 32-bit mode"
-msgstr ""
+msgstr "CR8 32-bit rejimda"
 
 msgctxt "x86-flag"
 msgid "Advanced Bit Manipulation"
-msgstr ""
+msgstr "Ilg'or bitlarni boshqarish"
 
 msgctxt "x86-flag"
 msgid "SSE-4A"
@@ -3880,292 +3969,298 @@ msgid ""
 "indicates if a GP exception is generated when some legacy SSE instructions "
 "operate on unaligned data"
 msgstr ""
+"ba'zi eski SSE ko'rsatmalari tekislanmagan ma'lumotlar ustida ishlaganda GP "
+"istisnosining yaratilishini ko'rsatadi"
 
 msgctxt "x86-flag"
 msgid "3DNow prefetch instructions"
-msgstr ""
+msgstr "3DNow oldindan olish ko'rsatmalari"
 
 msgctxt "x86-flag"
 msgid ""
 "indicates OS Visible Workaround, which allows the OS to work around processor"
 " errata."
 msgstr ""
+"OS Visible Workaround ni ko'rsatadi, bu OS ga protsessor xatolarini aylanib "
+"o'tish imkonini beradi."
 
 msgctxt "x86-flag"
 msgid "Instruction Based Sampling"
-msgstr ""
+msgstr "Ko'rsatmaga asoslangan namuna olish"
 
 msgctxt "x86-flag"
 msgid "extended AVX instructions"
-msgstr ""
+msgstr "kengaytirilgan AVX ko'rsatmalari"
 
 msgctxt "x86-flag"
 msgid "SKINIT/STGI instructions"
-msgstr ""
+msgstr "SKINIT/STGI ko'rsatmalari"
 
 msgctxt "x86-flag"
 msgid "Watchdog timer"
-msgstr ""
+msgstr "Watchdog taymeri"
 
 msgctxt "x86-flag"
 msgid "Light Weight Profiling"
-msgstr ""
+msgstr "Yengil profillash"
 
 msgctxt "x86-flag"
 msgid "4 operands MAC instructions"
-msgstr ""
+msgstr "4 operandli MAC ko'rsatmalari"
 
 msgctxt "x86-flag"
 msgid "translation cache extension"
-msgstr ""
+msgstr "tarjima xotirasi kengaytmasi"
 
 msgctxt "x86-flag"
 msgid "NodeId MSR"
-msgstr ""
+msgstr "NodeId MSR"
 
 msgctxt "x86-flag"
 msgid "Trailing Bit Manipulation"
-msgstr ""
+msgstr "Orqa bitlarni manipulyatsiya qilish"
 
 msgctxt "x86-flag"
 msgid "Topology Extensions CPUID leafs"
-msgstr ""
+msgstr "Topologik kengaytmalar CPUID leafs"
 
 msgctxt "x86-flag"
 msgid "Core Performance Counter Extensions"
-msgstr ""
+msgstr "Yadro samaradorligi hisoblagichi kengaytmalari"
 
 msgctxt "x86-flag"
 msgid "NB Performance Counter Extensions"
-msgstr ""
+msgstr "NB samaradorligi hisoblagichi kengaytmalari"
 
 msgctxt "x86-flag"
 msgid "data breakpoint extension"
-msgstr ""
+msgstr "ma'lumotlar breakpoint kengaytmasi"
 
 msgctxt "x86-flag"
 msgid "performance time-stamp counter"
-msgstr ""
+msgstr "samaradorlik vaqt-belgi hisoblagichi"
 
 msgctxt "x86-flag"
 msgid "L2 Performance Counter Extensions"
-msgstr ""
+msgstr "L2 samaradorligi hisoblagichi kengaytmalari"
 
 msgctxt "x86-flag"
 msgid "MWAIT extension (MONITORX/MWAITX)"
-msgstr ""
+msgstr "MWAIT kengaytmasi (MONITORX/MWAITX)"
 
 msgctxt "x86-flag"
 msgid "Intel CPUID Faulting"
-msgstr ""
+msgstr "Intel CPUID xatoliklari"
 
 msgctxt "x86-flag"
 msgid "AMD Core Performance Boost"
-msgstr ""
+msgstr "AMD Core Performance Boost"
 
 msgctxt "x86-flag"
 msgid "IA32_ENERGY_PERF_BIAS support"
-msgstr ""
+msgstr "IA32_ENERGY_PERF_BIAS qo'llab-quvvatlashi"
 
 msgctxt "x86-flag"
 msgid "AMD HW-PState"
-msgstr ""
+msgstr "AMD HW-PState"
 
 msgctxt "x86-flag"
 msgid "AMD ProcFeedbackInterface"
-msgstr ""
+msgstr "AMD ProcFeedbackInterface"
 
 msgctxt "x86-flag"
 msgid "Intel Processor Tracing"
-msgstr ""
+msgstr "Intel protsessorini kuzatish"
 
 msgctxt "x86-flag"
 msgid "Kernel PAge Table Isolation Enabled"
-msgstr ""
+msgstr "Kernel PAge Table izolyatsiyasi yoqilgan"
 
 msgctxt "x86-flag"
 msgid "Set/clear IBRS on kernel entry/exit"
-msgstr ""
+msgstr "Kernel kirish/chiqishida IBRSni o'rnatish/ozod qilish"
 
 msgctxt "x86-flag"
 msgid "Speculative Store Bypass Disable"
-msgstr ""
+msgstr "Spekulativ saqlashni chetlab o‘tish o‘chirilgan"
 
 msgctxt "x86-flag"
 msgid "Indirect Branch Restricted Speculation"
-msgstr ""
+msgstr "Bilvosita tarmoq bilan cheklangan spekulatsiya"
 
 msgctxt "x86-flag"
 msgid "Indirect Branch Prediction Barrier without guaranteed RSB flush"
-msgstr ""
+msgstr "Kafolatlangan RSB flushsiz Indirect Branch Prediction Barrier"
 
 msgctxt "x86-flag"
 msgid "Single Thread Indirect Branch Predictors"
-msgstr ""
+msgstr "Yagona iplikdagi bilvosita tarmoq prognozlagichlari"
 
 msgctxt "x86-flag"
 msgid "Enhanced IBRS"
-msgstr ""
+msgstr "Kengaytirilgan IBRS"
 
 msgctxt "x86-flag"
 msgid "Intel TPR Shadow"
-msgstr ""
+msgstr "Intel TPR Shadow"
 
 msgctxt "x86-flag"
 msgid "Intel Virtual NMI"
-msgstr ""
+msgstr "Intel virtual NMI"
 
 msgctxt "x86-flag"
 msgid "Intel FlexPriority"
-msgstr ""
+msgstr "Intel FlexPriority"
 
 msgctxt "x86-flag"
 msgid "Intel Extended Page Table"
-msgstr ""
+msgstr "Intel Kengaytirilgan sahifa jadvali"
 
 msgctxt "x86-flag"
 msgid "Intel Virtual Processor ID"
-msgstr ""
+msgstr "Intel Virtual protsessor ID"
 
 msgctxt "x86-flag"
 msgid "prefer VMMCALL to VMCALL"
-msgstr ""
+msgstr "VMCALL o'rniga VMMCALLni afzal ko'rish"
 
 msgctxt "x86-flag"
 msgid "Intel Extended Page Table access-dirty bit"
-msgstr ""
+msgstr "Intel Extended Page Table access-dirty biti"
 
 msgctxt "x86-flag"
 msgid "AVX512 BFLOAT16 instructions"
-msgstr ""
+msgstr "AVX512 BFLOAT16 ko'rsatmalari"
 
 msgctxt "x86-flag"
 msgid "{RD/WR}{FS/GS}BASE instructions"
-msgstr ""
+msgstr "{RD/WR}{FS/GS}BASE ko'rsatmalari"
 
 msgctxt "x86-flag"
 msgid "TSC adjustment MSR"
-msgstr ""
+msgstr "TSC sozlash MSR"
 
 msgctxt "x86-flag"
 msgid "Software Guard Extensions"
-msgstr ""
+msgstr "Dasturiy ta’minot himoya kengaytmalari"
 
 msgctxt "x86-flag"
 msgid "1st group bit manipulation extensions"
-msgstr ""
+msgstr "1-guruh bit manipulyatsiyasi kengaytmalari"
 
 msgctxt "x86-flag"
 msgid "Hardware Lock Elision"
-msgstr ""
+msgstr "Aппаратli qulflashni yo‘q qilish"
 
 msgctxt "x86-flag"
 msgid "AVX2 instructions"
-msgstr ""
+msgstr "AVX2 ko'rsatmalari"
 
 msgctxt "x86-flag"
 msgid "Supervisor Mode Execution Protection"
-msgstr ""
+msgstr "Nazoratchi rejimida bajarishni himoya qilish"
 
 msgctxt "x86-flag"
 msgid "2nd group bit manipulation extensions"
-msgstr ""
+msgstr "2-guruh bitlarni manipulyatsiya qilish kengaytmalari"
 
 msgctxt "x86-flag"
 msgid "Enhanced REP MOVSB/STOSB"
-msgstr ""
+msgstr "Kengaytirilgan REP MOVSB/STOSB"
 
 msgctxt "x86-flag"
 msgid "Invalidate Processor Context ID"
-msgstr ""
+msgstr "Protsessor konteksti ID-ni bekor qilish"
 
 msgctxt "x86-flag"
 msgid "Invalidate Processor Context ID (Single)"
-msgstr ""
+msgstr "Protsessor konteksti ID-ni bekor qilish (Yagona)"
 
 msgctxt "x86-flag"
 msgid "Restricted Transactional Memory"
-msgstr ""
+msgstr "Cheklangan transaksion xotira"
 
 msgctxt "x86-flag"
 msgid "Cache QoS Monitoring"
-msgstr ""
+msgstr "Kesh QoS monitoringi"
 
 msgctxt "x86-flag"
 msgid "Memory Protection Extension"
-msgstr ""
+msgstr "Xotirani himoya qilish kengaytmasi"
 
 msgctxt "x86-flag"
 msgid "AVX-512 foundation"
-msgstr ""
+msgstr "AVX-512 asosi"
 
 msgctxt "x86-flag"
 msgid "AVX-512 Double/Quad instructions"
-msgstr ""
+msgstr "AVX-512 Double/Quad ko'rsatmalari"
 
 msgctxt "x86-flag"
 msgid "The RDSEED instruction"
-msgstr ""
+msgstr "RDSEED ko'rsatmasi"
 
 msgctxt "x86-flag"
 msgid "The ADCX and ADOX instructions"
-msgstr ""
+msgstr "ADCX va ADOX ko'rsatmalari"
 
 msgctxt "x86-flag"
 msgid "Supervisor Mode Access Prevention"
-msgstr ""
+msgstr "Nazoratchi rejimiga kirishni oldini olish"
 
 msgctxt "x86-flag"
 msgid "AVX-512 Integer Fused Multiply-Add instructions"
 msgstr ""
+"AVX-512 butun sonlar uchun birlashtirilgan ko‘paytirish-qo‘shish "
+"ko‘rsatmalari"
 
 msgctxt "x86-flag"
 msgid "CLFLUSHOPT instruction"
-msgstr ""
+msgstr "CLFLUSHOPT ko‘rsatmasi"
 
 msgctxt "x86-flag"
 msgid "CLWB instruction"
-msgstr ""
+msgstr "CLWB ko‘rsatmasi"
 
 msgctxt "x86-flag"
 msgid "AVX-512 Prefetch"
-msgstr ""
+msgstr "AVX-512 oldindan olish"
 
 msgctxt "x86-flag"
 msgid "AVX-512 Exponential and Reciprocal"
-msgstr ""
+msgstr "AVX-512 eksponensial va teskari qiymatlar"
 
 msgctxt "x86-flag"
 msgid "AVX-512 Conflict Detection"
-msgstr ""
+msgstr "AVX-512 ziddiyatlarni aniqlash"
 
 msgctxt "x86-flag"
 msgid "SHA1/SHA256 Instruction Extensions"
-msgstr ""
+msgstr "SHA1/SHA256 ko‘rsatma kengaytmalari"
 
 msgctxt "x86-flag"
 msgid "AVX-512 Byte/Word instructions"
-msgstr ""
+msgstr "AVX-512 bayt/so‘z ko‘rsatmalari"
 
 msgctxt "x86-flag"
 msgid "AVX-512 128/256 Vector Length extensions"
-msgstr ""
+msgstr "AVX-512 128/256 vektor uzunligi kengaytmalari"
 
 msgctxt "x86-flag"
 msgid "VERW clears CPU buffers"
-msgstr ""
+msgstr "VERW CPU buferlarini tozalaydi"
 
 msgctxt "x86-flag"
 msgid "Flush L1D cache"
-msgstr ""
+msgstr "L1D keshini tozalash"
 
 msgctxt "x86-flag"
 msgid "IA32_ARCH_CAPABILITIES MSR (Intel)"
-msgstr ""
+msgstr "IA32_ARCH_CAPABILITIES MSR (Intel)"
 
 msgctxt "x86-flag"
 msgid "Optimized XSAVE"
-msgstr ""
+msgstr "Optimizatsiya qilingan XSAVE"
 
 msgctxt "x86-flag"
 msgid "XSAVEC"
@@ -4173,7 +4268,7 @@ msgstr "XSAVEC"
 
 msgctxt "x86-flag"
 msgid "XGETBV with ECX = 1"
-msgstr ""
+msgstr "ECX = 1 bo‘lganda XGETBV"
 
 msgctxt "x86-flag"
 msgid "XSAVES/XRSTORS"
@@ -4181,199 +4276,199 @@ msgstr "XSAVES/XRSTORS"
 
 msgctxt "x86-flag"
 msgid "LLC QoS"
-msgstr ""
+msgstr "LLC QoS"
 
 msgctxt "x86-flag"
 msgid "LLC occupancy monitoring"
-msgstr ""
+msgstr "LLC bandlik monitoringi"
 
 msgctxt "x86-flag"
 msgid "LLC total MBM monitoring"
-msgstr ""
+msgstr "LLC umumiy MBM monitoringi"
 
 msgctxt "x86-flag"
 msgid "LLC local MBM monitoring"
-msgstr ""
+msgstr "LLC lokal MBM monitoringi"
 
 msgctxt "x86-flag"
 msgid "AC for split lock"
-msgstr ""
+msgstr "Split lock uchun AC"
 
 msgctxt "x86-flag"
 msgid "CLZERO instruction"
-msgstr ""
+msgstr "CLZERO ko‘rsatmasi"
 
 msgctxt "x86-flag"
 msgid "instructions retired performance counter"
-msgstr ""
+msgstr "ko‘rsatmalar retired performance counter"
 
 msgctxt "x86-flag"
 msgid "Always save/restore FP error pointers"
-msgstr ""
+msgstr "FP xato ko‘rsatkichlarini doimo saqlash/qaytarish"
 
 msgctxt "x86-flag"
 msgid "WBNOINVD instruction"
-msgstr ""
+msgstr "WBNOINVD ko‘rsatmasi"
 
 msgctxt "x86-flag"
 msgid "digital thermal sensor"
-msgstr ""
+msgstr "raqamli termal sensor"
 
 msgctxt "x86-flag"
 msgid "Intel Dynamic Acceleration"
-msgstr ""
+msgstr "Intel Dinamik tezlashtirish"
 
 msgctxt "x86-flag"
 msgid "Always Running APIC Timer"
-msgstr ""
+msgstr "Doim ishlaydigan APIC taymeri"
 
 msgctxt "x86-flag"
 msgid "Intel Power Limit Notification"
-msgstr ""
+msgstr "Intel quvvat chegarasi haqidagi xabar"
 
 msgctxt "x86-flag"
 msgid "Intel Package Thermal Status"
-msgstr ""
+msgstr "Intel paket termal holati"
 
 msgctxt "x86-flag"
 msgid "Intel Hardware P-states"
-msgstr ""
+msgstr "Intel apparat P-holatlari"
 
 msgctxt "x86-flag"
 msgid "HWP notification"
-msgstr ""
+msgstr "HWP xabari"
 
 msgctxt "x86-flag"
 msgid "HWP Activity Window"
-msgstr ""
+msgstr "HWP faoliyat oynasi"
 
 msgctxt "x86-flag"
 msgid "HWP Energy Performance Preference"
-msgstr ""
+msgstr "HWP energiya samaradorligi afzalligi"
 
 msgctxt "x86-flag"
 msgid "HWP package-level request"
-msgstr ""
+msgstr "HWP paket darajasidagi so'rov"
 
 msgctxt "x86-flag"
 msgid "AMD Nested Page Table support"
-msgstr ""
+msgstr "AMD Nested Page Table qo'llab-quvvatlashi"
 
 msgctxt "x86-flag"
 msgid "AMD LBR Virtualization support"
-msgstr ""
+msgstr "AMD LBR virtualizatsiyasi qo'llab-quvvatlashi"
 
 msgctxt "x86-flag"
 msgid "AMD SVM locking MSR"
-msgstr ""
+msgstr "AMD SVM MSR qulflashi"
 
 msgctxt "x86-flag"
 msgid "AMD SVM next_rip save"
-msgstr ""
+msgstr "AMD SVM next_rip saqlash"
 
 msgctxt "x86-flag"
 msgid "AMD TSC scaling support"
-msgstr ""
+msgstr "AMD TSC skalirlashini qo‘llab-quvvatlash"
 
 msgctxt "x86-flag"
 msgid "AMD VMCB clean bits support"
-msgstr ""
+msgstr "AMD VMCB bitlarini tozalashni qo‘llab-quvvatlash"
 
 msgctxt "x86-flag"
 msgid "AMD flush-by-ASID support"
-msgstr ""
+msgstr "AMD flush-by-ASIDni qo‘llab-quvvatlash"
 
 msgctxt "x86-flag"
 msgid "AMD Decode Assists support"
-msgstr ""
+msgstr "AMD Decode Assistsni qo‘llab-quvvatlash"
 
 msgctxt "x86-flag"
 msgid "AMD filtered pause intercept"
-msgstr ""
+msgstr "AMD filtrlangan pauza intersepti"
 
 msgctxt "x86-flag"
 msgid "AMD pause filter threshold"
-msgstr ""
+msgstr "AMD pauza filtri chegarasi"
 
 msgctxt "x86-flag"
 msgid "Virtual Interrupt Controller"
-msgstr ""
+msgstr "Virtual uzilish kontrolleri"
 
 msgctxt "x86-flag"
 msgid "Virtual VMSAVE VMLOAD"
-msgstr ""
+msgstr "Virtual VMSAVE VMLOAD"
 
 msgctxt "x86-flag"
 msgid "AVX512 Vector Bit Manipulation instructions"
-msgstr ""
+msgstr "AVX512 vektorli bitlarni boshqarish ko‘rsatmalari"
 
 msgctxt "x86-flag"
 msgid "User Mode Instruction Protection"
-msgstr ""
+msgstr "Foydalanuvchi rejimi ko‘rsatmalarini himoya qilish"
 
 msgctxt "x86-flag"
 msgid "Protection Keys for Userspace"
-msgstr ""
+msgstr "Foydalanuvchi makoni uchun himoya kalitlari"
 
 msgctxt "x86-flag"
 msgid "OS Protection Keys Enable"
-msgstr ""
+msgstr "OS himoya kalitlarini faollashtirish"
 
 msgctxt "x86-flag"
 msgid "Additional AVX512 Vector Bit Manipulation instructions"
-msgstr ""
+msgstr "Qo‘shimcha AVX512 vektorli bit manipulyatsiyasi ko‘rsatmalari"
 
 msgctxt "x86-flag"
 msgid "Galois Field New instructions"
-msgstr ""
+msgstr "Galois maydoni uchun yangi ko‘rsatmalar"
 
 msgctxt "x86-flag"
 msgid "Vector AES"
-msgstr ""
+msgstr "Vektorli AES"
 
 msgctxt "x86-flag"
 msgid "Carry-Less Multiplication Double QuadWord"
-msgstr ""
+msgstr "Carry-siz ko‘paytirish, Double QuadWord"
 
 msgctxt "x86-flag"
 msgid "Vector Neural Network Instructions"
-msgstr ""
+msgstr "Vektorli neyron tarmoqlari ko‘rsatmalari"
 
 msgctxt "x86-flag"
 msgid "Support for VPOPCNT[B,W] and VPSHUF-BITQMB instructions"
-msgstr ""
+msgstr "VPOPCNT[B,W] va VPSHUF-BITQMB ko‘rsatmalarini qo‘llab-quvvatlash"
 
 msgctxt "x86-flag"
 msgid "POPCNT for vectors of DW/DQ"
-msgstr ""
+msgstr "DW/DQ vektorlari uchun POPCNT"
 
 msgctxt "x86-flag"
 msgid "RDPID instruction"
-msgstr ""
+msgstr "RDPID ko‘rsatmasi"
 
 msgctxt "x86-flag"
 msgid "Software Guard Extensions Launch Control"
-msgstr ""
+msgstr "Software Guard Extensions ishga tushirishni boshqarish"
 
 msgctxt "x86-flag"
 msgid "MCA overflow recovery support"
-msgstr ""
+msgstr "MCA toshib ketishini tiklashni qo‘llab-quvvatlash"
 
 msgctxt "x86-flag"
 msgid "uncorrectable error containment and recovery"
-msgstr ""
+msgstr "Tuzatib bo‘lmaydigan xatolarni cheklash va tiklash"
 
 msgctxt "x86-flag"
 msgid "Scalable MCA"
-msgstr ""
+msgstr "Masshtablanadigan MCA"
 
 msgctxt "x86-flag"
 msgid "Fast Short Rep Mov"
-msgstr ""
+msgstr "Tez Short Rep Mov"
 
 msgctxt "x86-flag"
 msgid "Intel F00F bug"
-msgstr ""
+msgstr "Intel F00F xati"
 
 msgctxt "x86-flag"
 msgid "FPU FDIV"
@@ -4381,213 +4476,218 @@ msgstr "FPU FDIV"
 
 msgctxt "x86-flag"
 msgid "Cyrix 6x86 coma"
-msgstr ""
+msgstr "Cyrix 6x86 komasi"
 
 msgctxt "x86-flag"
 msgid "AMD Erratum 383"
-msgstr ""
+msgstr "AMD Erratum 383"
 
 msgctxt "x86-flag"
 msgid "AMD Erratum 400"
-msgstr ""
+msgstr "AMD Erratum 400"
 
 msgctxt "x86-flag"
 msgid "Bad local APIC aka 11AP"
-msgstr ""
+msgstr "Nosoz lokal APIC, aka 11AP"
 
 msgctxt "x86-flag"
 msgid "FXSAVE leaks FOP/FIP/FOP"
-msgstr ""
+msgstr "FXSAVE FOP/FIP/FOP ni oqizib yuboradi"
 
 msgctxt "x86-flag"
 msgid "AAI65, CLFLUSH required before MONITOR"
-msgstr ""
+msgstr "AAI65, MONITOR dan oldin CLFLUSH talab qilinadi"
 
 msgctxt "x86-flag"
 msgid "SYSRET doesn't fix up SS attrs"
-msgstr ""
+msgstr "SYSRET SS atributlarini tuzatmaydi"
 
 msgctxt "x86-flag"
 msgid "IRET to 16-bit SS corrupts ESP/RSP high bits"
-msgstr ""
+msgstr "IRET 16-bitli SS ga ESP/RSP ning yuqori bitlarini buzadi"
 
 msgctxt "x86-flag"
 msgid "Nulling a selector preserves the base"
-msgstr ""
+msgstr "Selektorni nolga o‘rnatish asosni saqlab qoladi"
 
 msgctxt "x86-flag"
 msgid "SWAPGS without input dep on GS"
-msgstr ""
+msgstr "Kirishsiz SWAPGS GSga bog‘liq"
 
 msgctxt "x86-flag"
 msgid "IPI required to wake up remote CPU"
-msgstr ""
+msgstr "Uzoq masofadagi CPUni uyg‘otish uchun IPI talab qilinadi"
 
 msgctxt "x86-flag"
 msgid ""
 "CPU is affected by meltdown attack and needs kernel page table isolation"
 msgstr ""
+"CPU meltdown hujumiga uchraydi va kernel sahifa jadvali izolyatsiyasini "
+"talab qiladi"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by Spectre variant 1 attack with conditional branches"
-msgstr ""
+msgstr "CPU shartli tarmoqlar bilan Spectre 1-variant hujumiga uchraydi"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by Spectre variant 2 attack with indirect branches"
-msgstr ""
+msgstr "CPU bilvosita tarmoqlar bilan Spectre 2-variant hujumiga uchraydi"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by speculative store bypass attack"
-msgstr ""
+msgstr "CPU spekulyativ saqlashni chetlab o‘tish hujumiga uchraydi"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by L1 Terminal Fault"
-msgstr ""
+msgstr "CPU L1 Terminal Faultga uchraydi"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by Microarchitectual data sampling"
-msgstr ""
+msgstr "CPU mikroarxitektura ma’lumotlarini namunalashga uchraydi"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by speculation through SWAPGS"
-msgstr ""
+msgstr "CPU SWAPGS orqali spekulyatsiyaga uchraydi"
 
 msgctxt "x86-flag"
 msgid "CPU may incur MCE during certain page attribute changes"
 msgstr ""
+"CPU muayyan sahifa atributlari o‘zgarishlari davomida MCEga uchrashi mumkin"
 
 msgctxt "x86-flag"
 msgid "CPU may leak RNG bits if not mitigated"
-msgstr ""
+msgstr "Agar yumshatilmasa, CPU RNG bitlarini oqizib yuborishi mumkin"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by Proccesor MMIO Stale Data vulnerbilities"
-msgstr ""
+msgstr "CPU Proccesor MMIO Stale Data zaifliklariga moyil."
 
 msgctxt "x86-flag"
 msgid "MMIO State Data status is unknown"
-msgstr ""
+msgstr "MMIO State Data holati noma'lum."
 
 msgctxt "x86-flag"
 msgid "CPU is affected by RETBleed"
-msgstr ""
+msgstr "CPU RETBleed ga moyil."
 
 msgctxt "x86-flag"
 msgid "EIBRS is vulnerable to Post Barrier Address Predictions"
-msgstr ""
+msgstr "EIBRS Post Barrier Address Predictions ga moyil."
 
 msgctxt "x86-flag"
 msgid "CPU is affected by Gather Data Sampling"
-msgstr ""
+msgstr "CPU Gather Data Sampling ga moyil."
 
 msgctxt "x86-flag"
 msgid "AMD BTB untrain RETs"
-msgstr ""
+msgstr "AMD BTB untrain RETs."
 
 msgctxt "x86-flag"
 msgid "CPU is affected by Branch History Injection"
-msgstr ""
+msgstr "CPU Branch History Injection ga moyil."
 
 msgctxt "x86-flag"
 msgid "IBPB omits return target predictions"
-msgstr ""
+msgstr "IBPB return target bashoratlarini tashlab qo'yadi."
 
 msgctxt "x86-flag"
 msgid "CPU is affected by Spectre variant 2 attack between user processes"
 msgstr ""
+"CPU foydalanuvchi jarayonlari o'rtasidagi Spectre variant 2 hujumiga moyil."
 
 msgctxt "x86-flag"
 msgid "CPU is affected by Indirect Target Selection"
-msgstr ""
+msgstr "CPU Indirect Target Selection ga moyil."
 
 msgctxt "x86-flag"
 msgid "CPU is affected by ITS, VMX is not affected"
-msgstr ""
+msgstr "CPU ITS ga moyil, VMX ta'sirlanmaydi."
 
 msgctxt "x86-flag"
 msgid "CPU is affected by Transient Scheduler Attacks"
-msgstr ""
+msgstr "CPU Transient Scheduler Attacks ga moyil."
 
 msgctxt "x86-flag"
 msgid "CPU is affected by VMSCAPE attacks from guests"
 msgstr ""
+"CPU mehmonlar tomonidan amalga oshiriladigan VMSCAPE hujumlariga uchraydi"
 
 msgctxt "x86-flag"
 msgid "temperature sensor"
-msgstr ""
+msgstr "harorat sensori"
 
 msgctxt "x86-flag"
 msgid "frequency id control"
-msgstr ""
+msgstr "chastota ID boshqaruvi"
 
 msgctxt "x86-flag"
 msgid "voltage id control"
-msgstr ""
+msgstr "kuchlanish ID boshqaruvi"
 
 msgctxt "x86-flag"
 msgid "thermal trip"
-msgstr ""
+msgstr "termik o‘chirish"
 
 msgctxt "x86-flag"
 msgid "hardware thermal control"
-msgstr ""
+msgstr "apparat termik boshqaruvi"
 
 msgctxt "x86-flag"
 msgid "software thermal control"
-msgstr ""
+msgstr "dasturiy ta’minot termik boshqaruvi"
 
 msgctxt "x86-flag"
 msgid "100 MHz multiplier control"
-msgstr ""
+msgstr "100 MHz ko‘paytirgich boshqaruvi"
 
 msgctxt "x86-flag"
 msgid "hardware P-state control"
-msgstr ""
+msgstr "apparat P-holati boshqaruvi"
 
 msgctxt "x86-flag"
 msgid "core performance boost"
-msgstr ""
+msgstr "yadro samaradorligini oshirish"
 
 msgctxt "x86-flag"
 msgid "Readonly aperf/mperf"
-msgstr ""
+msgstr "Faqat o‘qish uchun aperf/mperf"
 
 msgctxt "x86-flag"
 msgid "processor feedback interface"
-msgstr ""
+msgstr "protsessor aksessuar interfeysi"
 
 msgctxt "x86-flag"
 msgid "accumulated power mechanism"
-msgstr ""
+msgstr "jamlangan quvvat mexanizmi"
 
 msgid "Interfaces"
-msgstr ""
+msgstr "Interfeyslar"
 
 msgid "IP Connections"
-msgstr ""
+msgstr "IP ulanishlari"
 
 msgid "Routing Table"
-msgstr ""
+msgstr "Marshrutlash jadvali"
 
 msgid "ARP Table"
-msgstr ""
+msgstr "ARP jadvali"
 
 msgid "DNS Servers"
-msgstr ""
+msgstr "DNS serverlari"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Statistics"
 msgstr "Statistika"
 
 msgid "Shared Directories"
-msgstr ""
+msgstr "Umumiy kataloglar"
 
 # Matched against installed GNOME translation catalogs.
 msgid "IP Address"
 msgstr "IP-manzil"
 
 msgid "MAC Address"
-msgstr ""
+msgstr "MAC manzili"
 
 msgid "SAMBA"
 msgstr "SAMBA"
@@ -4596,42 +4696,42 @@ msgid "NFS"
 msgstr "NFS"
 
 msgid "Name Servers"
-msgstr ""
+msgstr "Nom serverlari"
 
 msgid "Connections"
 msgstr "Ulanishlar"
 
 msgid "Local Address"
-msgstr ""
+msgstr "Lokal manzil"
 
 msgid "Foreign Address"
-msgstr ""
+msgstr "Tashqi manzil"
 
 # Matched against installed GNOME translation catalogs.
 msgid "State"
 msgstr "Holat"
 
 msgid "Sent"
-msgstr ""
+msgstr "Yuborilgan"
 
 msgid "Received"
-msgstr ""
+msgstr "Qabul qilindi"
 
 msgid "IP routing table"
-msgstr ""
+msgstr "IP marshrutlash jadvali"
 
 msgid "Destination/Gateway"
-msgstr ""
+msgstr "Manzil/Sharh"
 
 msgid "Mask"
-msgstr ""
+msgstr "Maska"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Network"
 msgstr "Tarmoq"
 
 msgid "Gathers information about this computer's network connection"
-msgstr ""
+msgstr "Ushbu kompyuterning tarmoq ulanishi haqidagi ma'lumotlarni yig'adi"
 
 msgctxt "wi-op-mode"
 msgid "Auto"
@@ -4639,23 +4739,23 @@ msgstr "Avtomatik"
 
 msgctxt "wi-op-mode"
 msgid "Ad-Hoc"
-msgstr ""
+msgstr "Maxsus maqsadli"
 
 msgctxt "wi-op-mode"
 msgid "Managed"
-msgstr ""
+msgstr "Boshqariladigan"
 
 msgctxt "wi-op-mode"
 msgid "Master"
-msgstr ""
+msgstr "Ustoz"
 
 msgctxt "wi-op-mode"
 msgid "Repeater"
-msgstr ""
+msgstr "Qayta uzatgich"
 
 msgctxt "wi-op-mode"
 msgid "Secondary"
-msgstr ""
+msgstr "Ikkilamchi"
 
 msgctxt "wi-op-mode"
 msgid "(Unknown)"
@@ -4663,59 +4763,59 @@ msgstr "(Noma'lum)"
 
 msgctxt "net-if-type"
 msgid "Ethernet"
-msgstr ""
+msgstr "Ethernet"
 
 msgctxt "net-if-type"
 msgid "Loopback"
-msgstr ""
+msgstr "Loopback"
 
 msgctxt "net-if-type"
 msgid "Point-to-Point"
-msgstr ""
+msgstr "Nuqtadan-nuqtaga"
 
 msgctxt "net-if-type"
 msgid "Wireless"
-msgstr ""
+msgstr "Simsiz"
 
 msgctxt "net-if-type"
 msgid "Virtual Point-to-Point (TUN)"
-msgstr ""
+msgstr "Virtual nuqtadan-nuqtaga (TUN)"
 
 msgctxt "net-if-type"
 msgid "Ethernet (TAP)"
-msgstr ""
+msgstr "Ethernet (TAP)"
 
 msgctxt "net-if-type"
 msgid "Parallel Line Internet Protocol"
-msgstr ""
+msgstr "Parallel liniya internet protokoli"
 
 msgctxt "net-if-type"
 msgid "Infrared"
-msgstr ""
+msgstr "Infraqizil"
 
 msgctxt "net-if-type"
 msgid "Serial Line Internet Protocol"
-msgstr ""
+msgstr "Serial liniya internet protokoli"
 
 msgctxt "net-if-type"
 msgid "Integrated Services Digital Network"
-msgstr ""
+msgstr "Integratsiyalashgan xizmatlar raqamli tarmog'i"
 
 msgctxt "net-if-type"
 msgid "IPv6-over-IPv4 Tunnel"
-msgstr ""
+msgstr "IPv6-over-IPv4 tunneli"
 
 msgctxt "net-if-type"
 msgid "VMWare Virtual Network Interface (NAT)"
-msgstr ""
+msgstr "VMWare virtual tarmoq interfeysi (NAT)"
 
 msgctxt "net-if-type"
 msgid "VMWare Virtual Network Interface"
-msgstr ""
+msgstr "VMWare virtual tarmoq interfeysi"
 
 msgctxt "net-if-type"
 msgid "Personal Area Network (PAN)"
-msgstr ""
+msgstr "Shaxsiy hudud tarmog'i (PAN)"
 
 msgctxt "net-if-type"
 msgid "Bluetooth"
@@ -4723,66 +4823,66 @@ msgstr "Bluetooth"
 
 msgctxt "net-if-type"
 msgid "Bridge Interface"
-msgstr ""
+msgstr "Krossover interfeysi"
 
 msgctxt "net-if-type"
 msgid "Hamachi Virtual Personal Network"
-msgstr ""
+msgstr "Hamachi virtual shaxsiy tarmog'i"
 
 msgctxt "net-if-type"
 msgid "Intermediate Functional Block"
-msgstr ""
+msgstr "Oraliq funksional blok"
 
 msgctxt "net-if-type"
 msgid "GRE Network Tunnel"
-msgstr ""
+msgstr "GRE tarmoq tunneli"
 
 msgctxt "net-if-type"
 msgid "Mesh Network"
-msgstr ""
+msgstr "Mesh tarmog'i"
 
 msgctxt "net-if-type"
 msgid "Wireless Master Interface"
-msgstr ""
+msgstr "Simsiz master interfeysi"
 
 msgctxt "net-if-type"
 msgid "VirtualBox Virtual Network Interface"
-msgstr ""
+msgstr "VirtualBox virtual tarmoq interfeysi"
 
 msgctxt "net-if-type"
 msgid "Wireless (WAN)"
-msgstr ""
+msgstr "Simsiz (WAN)"
 
 msgctxt "net-if-type"
 msgid "(Unknown)"
 msgstr "(Noma'lum)"
 
 msgid "Network Interfaces"
-msgstr ""
+msgstr "Tarmoq interfeyslari"
 
 msgid "None Found"
-msgstr ""
+msgstr "Hech narsa topilmadi"
 
 msgid "Network Adapter Properties"
-msgstr ""
+msgstr "Tarmoq adapteri xususiyatlari"
 
 msgid "Interface Type"
-msgstr ""
+msgstr "Interfeys turi"
 
 msgid "Hardware Address (MAC)"
-msgstr ""
+msgstr "Aппарat manzili (MAC)"
 
 msgid "MTU"
 msgstr "MTU"
 
 msgid "Transfer Details"
-msgstr ""
+msgstr "Transfer ma'lumotlari"
 
 msgid "Bytes Received"
-msgstr ""
+msgstr "Qabul qilingan baytlar"
 
 msgid "Bytes Sent"
-msgstr ""
+msgstr "Yuborilgan baytlar"
 
 msgid "dBm"
 msgstr "dBm"
@@ -4791,86 +4891,88 @@ msgid "mW"
 msgstr "mW"
 
 msgid "Wireless Properties"
-msgstr ""
+msgstr "Simsiz xususiyatlar"
 
 msgid "Network Name (SSID)"
-msgstr ""
+msgstr "Tarmoq nomi (SSID)"
 
 msgid "Bit Rate"
-msgstr ""
+msgstr "Bit tezligi"
 
 msgid "Transmission Power"
-msgstr ""
+msgstr "Uzatish quvvati"
 
 msgid "Link Quality"
-msgstr ""
+msgstr "Aloqa sifati"
 
 msgid "Signal / Noise"
-msgstr ""
+msgstr "Signal / Shovqin"
 
 msgid "Internet Protocol (IPv4)"
-msgstr ""
+msgstr "Internet protokoli (IPv4)"
 
 msgid "(Not set)"
-msgstr ""
+msgstr "(Belgilanmagan)"
 
 msgid "Broadcast Address"
-msgstr ""
+msgstr "Translyatsiya manzili"
 
 msgid "Benchmark stopped"
-msgstr ""
+msgstr "Benchmark to‘xtatildi"
 
 msgid "Benchmark failed. Check that the required tools are installed."
 msgstr ""
+"Benchmark muvaffaqiyatsiz bo‘ldi. Kerakli vositalar o‘rnatilganligini "
+"tekshiring."
 
 msgid "Running benchmark…"
-msgstr ""
+msgstr "Benchmark ishlayapti…"
 
 msgid "_Stop"
 msgstr "_Toʻxtatish"
 
 msgid "System information and benchmarks for UFlinux, based on HardInfo2."
-msgstr ""
+msgstr "UFlinux uchun tizim ma’lumotlari va benchmarklar, HardInfo2 asosida."
 
 msgid "_Generate Report"
-msgstr ""
+msgstr "_Hisobot yaratish"
 
 msgid "_Download Data…"
-msgstr ""
+msgstr "_Ma’lumotlarni yuklab olish…"
 
 msgid "_Copy to Clipboard"
-msgstr ""
+msgstr "_Bloknotga nusxalash"
 
 msgid "Search _Pages"
-msgstr ""
+msgstr "_Sahifalarni qidirish"
 
 msgid "_Refresh"
-msgstr ""
+msgstr "_Yangilash"
 
 msgid "Show _Side Pane"
-msgstr ""
+msgstr "_Yon panelni ko‘rsatish"
 
 # Matched against installed GNOME translation catalogs.
 msgid "_Search"
 msgstr "Qidirish"
 
 msgid "Download Data on _Startup"
-msgstr ""
+msgstr "_Ishga tushganda ma’lumotlarni yuklab olish"
 
 msgid "Project _Website"
-msgstr ""
+msgstr "_Website loyihasi"
 
 msgid "HardInfo2 User _Guide"
-msgstr ""
+msgstr "HardInfo2 foydalanuvchi _qo‘llanmasi"
 
 msgid "Open in _Store"
-msgstr ""
+msgstr "_Do‘konda ochish"
 
 msgid "_Report bug"
-msgstr ""
+msgstr "_Xatoni xabar qilish"
 
 msgid "_About System Information"
-msgstr ""
+msgstr "_Tizim ma’lumotlari haqida"
 
 msgid "_Quit"
 msgstr "_Chiqish"
@@ -4888,61 +4990,63 @@ msgid "Main Menu"
 msgstr "Asosiy menyu"
 
 msgid "Find in Table"
-msgstr ""
+msgstr "Jadvaldan topish"
 
 msgid "Find in table"
-msgstr ""
+msgstr "jadvaldan topish"
 
 msgid "Search pages"
-msgstr ""
+msgstr "Sahifalarni qidirish"
 
 msgid "No matching pages"
-msgstr ""
+msgstr "Mos keladigan sahifalar yo‘q"
 
 msgid "Could not generate the report"
-msgstr ""
+msgstr "Hisobotni yaratib bo‘lmadi"
 
 msgid "Could not save report"
-msgstr ""
+msgstr "Hisobotni saqlab bo‘lmadi"
 
 msgid "_Close"
 msgstr "_Yopish"
 
 msgid "Report saved"
-msgstr ""
+msgstr "Hisobot saqlandi"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Open"
 msgstr "Oching"
 
 msgid "Generating report…"
-msgstr ""
+msgstr "Hisobot yaratilmoqda…"
 
 msgid "Save Report"
-msgstr ""
+msgstr "Hisobotni saqlash"
 
 msgid "Generate Report"
-msgstr ""
+msgstr "Hisobot yaratish"
 
 msgid "_Save…"
-msgstr ""
+msgstr "_Saqlash…"
 
 msgid "Plain Text"
-msgstr ""
+msgstr "Oddiy matn"
 
 msgid "Shell Dump"
-msgstr ""
+msgstr "Shell dumpi"
 
 msgid "Format"
-msgstr ""
+msgstr "Format"
 
 msgid "Sections"
-msgstr ""
+msgstr "Bo‘limlar"
 
 msgid ""
 "Reports may contain personal data. Only existing benchmark results are "
 "included."
 msgstr ""
+"Hisobotlar shaxsiy ma’lumotlarni o‘z ichiga olishi mumkin. Faqat mavjud "
+"benchmark natijalari kiritiladi."
 
 msgid "All"
 msgstr "Barcha"
@@ -4955,41 +5059,41 @@ msgid "Copied to clipboard"
 msgstr "Buferga nusxa olindi"
 
 msgid "Copy All Text"
-msgstr ""
+msgstr "Barcha matnni nusxalash"
 
 msgid "Copy Selected Row"
-msgstr ""
+msgstr "Tanlangan qatorni nusxalash"
 
 msgid "Copy All Rows"
-msgstr ""
+msgstr "Barcha qatorlarni nusxalash"
 
 msgid "URL"
 msgstr "URL"
 
 msgid "Support URL"
-msgstr ""
+msgstr "Qo‘llab-quvvatlash URL"
 
 msgid "Wikipedia"
 msgstr "Wikipedia"
 
 msgid "Progress"
-msgstr ""
+msgstr "Jarayon"
 
 msgid "Extra1"
-msgstr ""
+msgstr "Extra1"
 
 msgid "Extra2"
-msgstr ""
+msgstr "Extra2"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Unavailable"
 msgstr "DBus mavjud emas"
 
 msgid "No information available"
-msgstr ""
+msgstr "Ma’lumot mavjud emas"
 
 msgid "System Overview"
-msgstr ""
+msgstr "Tizim umumiy ko‘rinishi"
 
 msgid "Hardware"
 msgstr "Apparat taʼminoti"
@@ -4999,34 +5103,36 @@ msgid "Software"
 msgstr "Dasturiy ta'minot"
 
 msgid "Information unavailable"
-msgstr ""
+msgstr "Ma’lumot mavjud emas"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Dismiss"
 msgstr "Oʻtkaz"
 
 msgid "Run Benchmark"
-msgstr ""
+msgstr "Benchmarkni ishga tushir"
 
 msgid "No data available"
-msgstr ""
+msgstr "Ma’lumotlar mavjud emas"
 
 msgid "No entries were found for this section. Refresh to check again."
 msgstr ""
+"Ushbu bo‘lim uchun hech qanday yozuv topilmadi. Yana tekshirish uchun "
+"yangilang."
 
 #, c-format
 msgid "Invalid download for %s"
-msgstr ""
+msgstr "%s uchun nojo‘ya yuklash"
 
 msgid "Data downloaded"
-msgstr ""
+msgstr "Ma’lumotlar yuklandi"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Cancel"
 msgstr "Bekor qilish"
 
 msgid "Download Data"
-msgstr ""
+msgstr "Ma’lumotlarni yuklash"
 
 msgid "Download"
 msgstr "Yuklash"
@@ -5035,3 +5141,5 @@ msgid ""
 "Download databases from HardInfo2. Hardware details and benchmark results "
 "stay on this computer."
 msgstr ""
+"HardInfo2 dan ma’lumotlar bazalarini yuklab oling. Qurilma tafsilotlari va "
+"benchmark natijalari shu kompyuterdan saqlanib qoladi."

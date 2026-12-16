@@ -18,7 +18,7 @@ msgid "Big Endian"
 msgstr "Velký Endian"
 
 msgid "Frequency Scaling"
-msgstr "Frekvence škálování"
+msgstr "Změna frekvence procesoru"
 
 msgid "Minimum"
 msgstr "Minimální"
@@ -66,7 +66,7 @@ msgid "ID"
 msgstr "Identifikátor"
 
 msgid "BIOS Information"
-msgstr "BIOS Informace"
+msgstr "Informace o systému BIOS"
 
 msgid "System"
 msgstr "Systém"
@@ -81,7 +81,7 @@ msgid "Processor"
 msgstr "Procesor"
 
 msgid "Memory Controller"
-msgstr "Ovládač paměti"
+msgstr "Řadič paměti"
 
 msgid "Memory Module"
 msgstr "Paměťový modul"
@@ -90,22 +90,22 @@ msgid "Cache"
 msgstr "Mezipaměť"
 
 msgid "Port Connector"
-msgstr "Port konektor"
+msgstr "Konektor portu"
 
 msgid "System Slots"
 msgstr "Systémové sloty"
 
 msgid "On Board Devices"
-msgstr "Palubní zařízení"
+msgstr "Zařízení na základní desce"
 
 msgid "OEM Strings"
-msgstr "OEM Řetězy"
+msgstr "Textové údaje výrobce"
 
 msgid "System Configuration Options"
 msgstr "Nastavení systému"
 
 msgid "BIOS Language"
-msgstr "BIOS Jazyk"
+msgstr "Jazyk systému BIOS"
 
 msgid "Group Associations"
 msgstr "Sdružení skupin"
@@ -114,19 +114,19 @@ msgid "System Event Log"
 msgstr "Záznamy událostí systému"
 
 msgid "Physical Memory Array"
-msgstr "Fyzická paměťová pole"
+msgstr "Pole fyzické paměti"
 
 msgid "Memory Device"
 msgstr "Paměťové zařízení"
 
 msgid "32-bit Memory Error"
-msgstr "32Chyba paměti -bit"
+msgstr "32bitová chyba paměti"
 
 msgid "Memory Array Mapped Address"
-msgstr "Adresa mapované paměti"
+msgstr "Mapovaná adresa paměťového pole"
 
 msgid "Memory Device Mapped Address"
-msgstr "Adresa mapovaného paměťového zařízení"
+msgstr "Mapovaná adresa paměťového zařízení"
 
 msgid "Built-in Pointing Device"
 msgstr "Vestavěné ukazovací zařízení"
@@ -135,10 +135,10 @@ msgid "Portable Battery"
 msgstr "Přenosná baterie"
 
 msgid "System Reset"
-msgstr "Obnovit systém"
+msgstr "Reset systému"
 
 msgid "Hardware Security"
-msgstr "Hardware Security"
+msgstr "Zabezpečení hardwaru"
 
 msgid "System Power Controls"
 msgstr "Ovládání napájení systému"
@@ -150,22 +150,22 @@ msgid "Cooling Device"
 msgstr "Chladicí zařízení"
 
 msgid "Temperature Probe"
-msgstr "Probe teploty"
+msgstr "Teplotní sonda"
 
 msgid "Electrical Current Probe"
-msgstr "Proud elektrického proudu"
+msgstr "Sonda elektrického proudu"
 
 msgid "Out-of-band Remote Access"
-msgstr "Out-of-band Vzdálený přístup"
+msgstr "Vzdálený přístup mimo hlavní komunikační kanál"
 
 msgid "Boot Integrity Services"
-msgstr "Služby související s integritou obuvi"
+msgstr "Služby pro ověření integrity při spouštění"
 
 msgid "System Boot"
-msgstr "Systémová bota"
+msgstr "Spuštění systému"
 
 msgid "64-bit Memory Error"
-msgstr "64Chyba paměti -bit"
+msgstr "64bitová chyba paměti"
 
 msgid "Management Device"
 msgstr "Řídící zařízení"
@@ -174,16 +174,16 @@ msgid "Management Device Component"
 msgstr "Komponenta řídicího zařízení"
 
 msgid "Management Device Threshold Data"
-msgstr "Management Device Threshold Data"
+msgstr "Mezní hodnoty zařízení pro správu systému"
 
 msgid "Memory Channel"
 msgstr "Kanál paměti"
 
 msgid "IPMI Device"
-msgstr "IPMI Zařízení"
+msgstr "Zařízení IPMI"
 
 msgid "Power Supply"
-msgstr "Napájení"
+msgstr "Napájecí zdroj"
 
 msgid "Additional Information"
 msgstr "Doplňující informace"
@@ -333,7 +333,7 @@ msgstr ""
 
 #, c-format
 msgid "Unknown benchmark ``%s''\n"
-msgstr "Neznámá referenční hodnota%s''\n"
+msgstr "Neznámý test výkonu „%s“.\n"
 
 msgid "Don't know what to do. Exiting."
 msgstr "Nevím, co mám dělat."
@@ -394,61 +394,55 @@ msgid "%.1f PiB"
 msgstr "%.1f PiB"
 
 msgid "do not print status messages to standard output"
-msgstr "netisknout stavové zprávy na standardní výstup"
+msgstr "nevypisovat stavové zprávy na standardní výstup"
 
 msgid "creates a report and prints to standard output"
-msgstr "vytvoří zprávu a potiskne standardní výstup"
+msgstr "vytvořit zprávu a vypsat ji na standardní výstup"
 
 msgid "chooses a report format ([text], html)"
 msgstr "vybere formát zprávy ([text], html)"
 
 msgid "search for a topic in CLI report (-t getlist shows available)"
-msgstr "hledání tématu v CLI report (-t getlist ukazuje k dispozici)"
+msgstr "vyhledat téma ve zprávě z příkazového řádku (seznam témat vypíše -t getlist)"
 
 msgid "search for a topic in Cached CLI report (-t getlist shows available)"
-msgstr "hledat téma v Cacheově CLI report (-t getlist ukazuje k dispozici)"
+msgstr "vyhledat téma v uložené zprávě z příkazového řádku (seznam témat vypíše -t getlist)"
 
 msgid "run single benchmark eg. -b 'FPU FFT' (Default all Benchmarks runs)"
-msgstr ""
-"Spustit jedinou referenční hodnotu např. -b 'FPU FFT'(Výchozí všechny "
-"referenční hodnoty běží)"
+msgstr "spustit jeden test výkonu, např. -b 'FPU FFT' (výchozí volba spustí všechny testy)"
 
 msgid "Deprecated. Benchmark uploads have been removed."
-msgstr "Snížená zátěž. Úlomky benchmarků byly odstraněny."
+msgstr "Zastaralá volba. Odesílání výsledků testů výkonu bylo zrušeno."
 
 msgid "benchmark result format ([short], conf, shell)"
-msgstr "Referenční formát výsledků ([krátké], conf, shell)"
+msgstr "formát výsledků testů výkonu ([short], conf, shell)"
 
 msgid ""
 "maximum number of benchmark results to include (-1 for no limit, default is "
 "250)"
-msgstr ""
-"maximální počet výsledků referenční hodnoty, které je třeba zahrnout (-1 pro"
-" žádný limit, výchozí hodnota je 250)"
+msgstr "nejvyšší počet zobrazených výsledků testů výkonu (-1 bez omezení, výchozí hodnota 250)"
 
 msgid "shows program version and quit"
-msgstr "zobrazuje verzi programu a končí"
+msgstr "vypsat verzi programu a skončit"
 
 msgid "do not run benchmarks"
-msgstr "neprovozují referenční hodnoty"
+msgstr "nespouštět testy výkonu"
 
 msgid "show all details"
 msgstr "zobrazit všechny podrobnosti"
 
 msgid "- System Information and Benchmark"
-msgstr "- Systémová informace a referenční hodnota"
+msgstr "– informace o systému a testy výkonu"
 
 #, c-format
 msgid ""
 "Unrecognized arguments.\n"
 "Try ``%s --help'' for more information.\n"
-msgstr ""
-"Nerozeznatelné argumenty.\n"
-"Zkus to.%s --help '' pro více informací.\n"
+msgstr "Neznámé argumenty.\nDalší informace zobrazí příkaz „%s --help“.\n"
 
 msgid ""
 "The --user-note option is ignored. Benchmark uploads have been removed."
-msgstr "Volba --user-note je ignorována. Nahrávky benchmark byly odstraněny."
+msgstr "Volba --user-note se ignoruje. Odesílání výsledků testů výkonu bylo zrušeno."
 
 #, c-format
 msgid "Scanning: %s..."
@@ -467,7 +461,7 @@ msgid "(Unknown)"
 msgstr "(neznámý)"
 
 msgid "UFlinux System Information"
-msgstr "UFlinux Informace o systému"
+msgstr "Informace o systému UFlinuxu"
 
 msgid "RAM"
 msgstr "RAM"
@@ -485,7 +479,7 @@ msgid "Storage"
 msgstr "Úložiště"
 
 msgid "CPU Config"
-msgstr "CPU Konfigurace"
+msgstr "Konfigurace procesoru"
 
 msgid "CPU"
 msgstr "CPU"
@@ -494,7 +488,7 @@ msgid "Benchmarks"
 msgstr "Testy výkonu"
 
 msgid "Perform tasks and compare with other systems"
-msgstr "Provést úkoly a porovnat s ostatními systémy"
+msgstr "Spustit testy výkonu a porovnat výsledky s jinými systémy"
 
 msgid "Benchmark comparisons"
 msgstr "Porovnání výkonu"
@@ -595,7 +589,7 @@ msgid "Threads Available"
 msgstr "Dostupné závity"
 
 msgid "OpenGL Renderer"
-msgstr "OpenGL Renderer"
+msgstr "Vykreslovací modul OpenGL"
 
 msgid "Memory"
 msgstr "Paměť"
@@ -610,10 +604,10 @@ msgid "Result"
 msgstr "Výsledek"
 
 msgid "Linux Kernel"
-msgstr "Linux Kernel"
+msgstr "Jádro Linuxu"
 
 msgid "Linux OS"
-msgstr "Linux OS"
+msgstr "Operační systém Linux"
 
 msgid "Physical Memory"
 msgstr "Fyzická paměť"
@@ -700,10 +694,10 @@ msgid "Results in events/second. Higher is better."
 msgstr "Výsledky v událostech / sekunda. Vyšší je lepší."
 
 msgid "Results in MiB/second. Higher is better."
-msgstr "Výsledky v MiB / second. Vyšší je lepší."
+msgstr "Výsledky v MiB/s. Vyšší hodnota je lepší."
 
 msgid "Results in Gbits/s. Higher is better."
-msgstr "Výsledky v Gbits / s. Vyšší je lepší."
+msgstr "Výsledky v Gbit/s. Vyšší hodnota je lepší."
 
 msgid "Results in HIMarks. Higher is better."
 msgstr "Výsledky HIMarks, vyšší je lepší."
@@ -711,18 +705,16 @@ msgstr "Výsledky HIMarks, vyšší je lepší."
 msgid ""
 "Results in HIMarks. Higher is better.\n"
 "Many Desktop Environments only uses software."
-msgstr ""
-"Výsledky HIMarks, vyšší je lepší.\n"
-"Mnoho Desktop Environments používá pouze software."
+msgstr "Výsledky v jednotkách HIMarks. Vyšší hodnota je lepší.\nV řadě pracovních prostředí probíhá vykreslování pouze softwarově."
 
 msgid "Results in MB/s. Higher is better."
-msgstr "Výsledky MBVyšší je lepší."
+msgstr "Výsledky v MB/s. Vyšší hodnota je lepší."
 
 msgid "Results in FPS. Higher is better."
-msgstr "Výsledky FPSVyšší je lepší."
+msgstr "Výsledky ve snímcích za sekundu. Vyšší hodnota je lepší."
 
 msgid "GPU Benchmarking..."
-msgstr "GPU Benchmarking..."
+msgstr "Probíhá test výkonu grafického procesoru…"
 
 msgid "Summary"
 msgstr "Souhrn"
@@ -925,7 +917,7 @@ msgid "Virtual (WSL2)"
 msgstr "Virtuální (WSL2)"
 
 msgid "Single-board computer"
-msgstr "Jednopalubní počítač"
+msgstr "Jednodeskový počítač"
 
 msgid "Unknown physical machine type"
 msgstr "Neznámý fyzický typ stroje"
@@ -1067,7 +1059,7 @@ msgid "Hardinfo2 Service not enabled/started"
 msgstr "Hardinfo2 Service není povolena / spuštěna"
 
 msgid "Linux Boot"
-msgstr "Linux Boot"
+msgstr "Spouštění Linuxu"
 
 msgid "Secure Boot State"
 msgstr "Zabezpečený stát Boot"
@@ -1091,7 +1083,7 @@ msgid "dmesg"
 msgstr "dmesg"
 
 msgid "Linux Security Modules"
-msgstr "Linux Security Modules"
+msgstr "Bezpečnostní moduly Linuxu"
 
 msgid "Modules available"
 msgstr "Dostupné moduly"
@@ -1227,10 +1219,10 @@ msgid "Driver Name"
 msgstr "Jméno řidiče"
 
 msgid "Driver Info"
-msgstr "Informace pro řidiče"
+msgstr "Informace o ovladači"
 
 msgid "Conformance Version"
-msgstr "Verze conformance"
+msgstr "Verze specifikace ověřená testy shody"
 
 msgid "Login"
 msgstr "Přihlášení do systému"
@@ -1461,7 +1453,7 @@ msgid "Previous counted pages which had been written to the server"
 msgstr "Předchozí započítané stránky, které byly napsány na server"
 
 msgid "Memory used for block device bounce buffers"
-msgstr "Paměť používaná pro odrazivé nárazníky blokového zařízení"
+msgstr "Paměť využitá dočasnými vyrovnávacími paměťmi blokových zařízení"
 
 msgid "Memory used by FUSE for temporary writeback buffers"
 msgstr "Paměť použitá FUSE pro dočasné zálohovače pro zpětný záznam"
@@ -2489,7 +2481,7 @@ msgid "Architecture Revision"
 msgstr "Revize architektury"
 
 msgid "CPU regs"
-msgstr "CPU regs"
+msgstr "Registry procesoru"
 
 msgid "Features"
 msgstr "Vlastnosti"
@@ -2565,7 +2557,7 @@ msgid "Manufacture Date"
 msgstr "Datum výroby"
 
 msgid "EDID Meta"
-msgstr "EDID Meta"
+msgstr "Metadata EDID"
 
 msgid "bytes"
 msgstr "B"
@@ -2604,7 +2596,7 @@ msgid "DisplayID Timings"
 msgstr "Časování pro DisplayID"
 
 msgid "DisplayID Strings"
-msgstr "DisplayID Strings"
+msgstr "Textové položky DisplayID"
 
 msgid "Hex Dump"
 msgstr "Šestnáctkový výpis"
@@ -2756,7 +2748,7 @@ msgstr "Scarar Cryptography"
 
 msgctxt "rv-ext"
 msgid "Base Counters and Timers"
-msgstr "Base Counters and Timers"
+msgstr "Základní čítače a časovače"
 
 msgctxt "rv-ext"
 msgid "Control and Status Register"
@@ -2816,7 +2808,7 @@ msgid "SuperH Processor"
 msgstr "SuperH Processor"
 
 msgid "Bus Frequency"
-msgstr "Frekvence autobusů"
+msgstr "Frekvence sběrnice"
 
 msgid "Module Frequency"
 msgstr "Četnost modulu"
@@ -2909,7 +2901,7 @@ msgid "Manufacturing Date (Year / Week)"
 msgstr "Datum výroby (rok / týden)"
 
 msgid "NVMe Controller"
-msgstr "NVMe Controller"
+msgstr "Řadič NVMe"
 
 msgid "Read Error Rate"
 msgstr "Přečíst chybovost"
@@ -2981,28 +2973,28 @@ msgid "Temperature"
 msgstr "Teplota"
 
 msgid "Hardware ECC Recovered"
-msgstr "Hardware ECC Získané zpět"
+msgstr "Chyby opravené hardwarovou korekcí ECC"
 
 msgid "Reallocation Event Count"
-msgstr "Počet událostí přerozdělení"
+msgstr "Počet přemapování sektorů"
 
 msgid "Current Pending Sector Count"
-msgstr "Současný počet nevyřízených sektorů"
+msgstr "Počet sektorů čekajících na přemapování"
 
 msgid "Uncorrectable Sector Count"
-msgstr "Neopravný počet sektorů"
+msgstr "Počet neopravitelných sektorů"
 
 msgid "UltraDMA CRC Error Count"
-msgstr "UltraDMA CRC Počet chyb"
+msgstr "Počet chyb CRC při přenosu UltraDMA"
 
 msgid "Multi-Zone Error Rate"
-msgstr "Multizónová chybová rychlost"
+msgstr "Četnost chyb ve více zónách"
 
 msgid "Run Out Cancel"
 msgstr "Run Out Zrušit"
 
 msgid "Flying Height"
-msgstr "Létající výška"
+msgstr "Výška letu čtecí hlavy"
 
 msgid "Spin High Current"
 msgstr "Spin vysoký proud"
@@ -3011,7 +3003,7 @@ msgid "Spin Buzz"
 msgstr "Spin Buzz"
 
 msgid "Offline Seek Performance"
-msgstr "Offline vyhledávání výkon"
+msgstr "Výkon polohování hlavy při testu mimo provoz"
 
 msgid "Disk Shift"
 msgstr "Posun disků"
@@ -3392,7 +3384,7 @@ msgid "Socket Information"
 msgstr "Informace o zástrčce"
 
 msgid "CPU Socket"
-msgstr "CPU Socket"
+msgstr "Patice procesoru"
 
 msgid "External Clock"
 msgstr "Externí hodiny"
@@ -3405,7 +3397,7 @@ msgstr "Informace o balení"
 
 msgctxt "x86-flag"
 msgid "Onboard FPU (floating point support)"
-msgstr "Palubní FPU (podpora plovoucího bodu)"
+msgstr "Vestavěná jednotka FPU (výpočty s plovoucí řádovou čárkou)"
 
 msgctxt "x86-flag"
 msgid "Virtual 8086 mode enhancements"
@@ -3429,19 +3421,19 @@ msgstr "Registry specifické pro daný vzor (RDMSR, WRMSR)"
 
 msgctxt "x86-flag"
 msgid "Physical Address Extensions (support for more than 4GB of RAM)"
-msgstr "Rozšíření fyzických adres (podpora pro více než 4GB z RAM)"
+msgstr "Rozšíření fyzických adres (podpora více než 4 GB RAM)"
 
 msgctxt "x86-flag"
 msgid "Machine Check Exception"
-msgstr "Výjimka pro kontrolu stroje"
+msgstr "Výjimka při zjištění hardwarové chyby"
 
 msgctxt "x86-flag"
 msgid "CMPXCHG8 instruction (64-bit compare-and-swap)"
-msgstr "CMPXCHG8 instruktáž (64-bit compare-and-swap)"
+msgstr "Instrukce CMPXCHG8 (64bitové porovnání a výměna)"
 
 msgctxt "x86-flag"
 msgid "Onboard APIC"
-msgstr "Palubní APIC"
+msgstr "Vestavěný řadič APIC"
 
 msgctxt "x86-flag"
 msgid "SYSENTER/SYSEXIT"
@@ -3449,7 +3441,7 @@ msgstr "SYSENTER/SYSEXIT"
 
 msgctxt "x86-flag"
 msgid "Memory Type Range Registers"
-msgstr "Rejstříky dosahu typu paměti"
+msgstr "Registry typů paměti pro rozsahy adres"
 
 msgctxt "x86-flag"
 msgid "Page Global Enable (global bit in PDEs and PTEs)"
@@ -3457,7 +3449,7 @@ msgstr "Page Global Enable (globální bit v PDE a PTE)"
 
 msgctxt "x86-flag"
 msgid "Machine Check Architecture"
-msgstr "Architektura kontroly stroje"
+msgstr "Architektura detekce hardwarových chyb"
 
 msgctxt "x86-flag"
 msgid "CMOV instructions (conditional move) (also FCMOV)"
@@ -3771,7 +3763,7 @@ msgstr "x2APIC"
 
 msgctxt "x86-flag"
 msgid "Move Data After Swapping Bytes instruction"
-msgstr "Přesunout data po výměně pokynů Bytes"
+msgstr "Instrukce pro přesun dat se změnou pořadí bajtů"
 
 msgctxt "x86-flag"
 msgid ""
@@ -4150,7 +4142,7 @@ msgstr "AVX-512 Zjišťování konfliktů"
 
 msgctxt "x86-flag"
 msgid "SHA1/SHA256 Instruction Extensions"
-msgstr "SHA1/SHA256 Pokyny pro rozšíření"
+msgstr "Rozšíření instrukční sady pro SHA-1 a SHA-256"
 
 msgctxt "x86-flag"
 msgid "AVX-512 Byte/Word instructions"
@@ -4162,15 +4154,15 @@ msgstr "AVX-512 128/256 Rozšíření délky vektoru"
 
 msgctxt "x86-flag"
 msgid "VERW clears CPU buffers"
-msgstr "VERW Vyčistit CPU nárazníky"
+msgstr "Instrukce VERW vyprázdní vyrovnávací paměti procesoru"
 
 msgctxt "x86-flag"
 msgid "Flush L1D cache"
-msgstr "Flush L1D cache"
+msgstr "Vyprázdnění datové mezipaměti L1"
 
 msgctxt "x86-flag"
 msgid "IA32_ARCH_CAPABILITIES MSR (Intel)"
-msgstr "IA32 _ ARCH _ KAPABILITY MSR (Intel)"
+msgstr "Registr MSR IA32_ARCH_CAPABILITIES (Intel)"
 
 msgctxt "x86-flag"
 msgid "Optimized XSAVE"
@@ -4266,7 +4258,7 @@ msgstr "HWP žádost na úrovni balíčku"
 
 msgctxt "x86-flag"
 msgid "AMD Nested Page Table support"
-msgstr "AMD Nested Page Table support"
+msgstr "AMD: podpora vnořených tabulek stránek"
 
 msgctxt "x86-flag"
 msgid "AMD LBR Virtualization support"
@@ -4286,11 +4278,11 @@ msgstr "AMD TSC Podpora škálování"
 
 msgctxt "x86-flag"
 msgid "AMD VMCB clean bits support"
-msgstr "AMD VMCB Podpora čistých bitů"
+msgstr "AMD: podpora příznaků nezměněných polí VMCB"
 
 msgctxt "x86-flag"
 msgid "AMD flush-by-ASID support"
-msgstr "AMD Spláchnutí...ASID podpora"
+msgstr "AMD: podpora vyprázdnění TLB podle ASID"
 
 msgctxt "x86-flag"
 msgid "AMD Decode Assists support"
@@ -4346,7 +4338,7 @@ msgstr "Nosit méně násobení Double QuadWord"
 
 msgctxt "x86-flag"
 msgid "Vector Neural Network Instructions"
-msgstr "Vector Neural Network Instructions"
+msgstr "Vektorové instrukce pro neuronové sítě"
 
 msgctxt "x86-flag"
 msgid "Support for VPOPCNT[B,W] and VPSHUF-BITQMB instructions"
@@ -4753,7 +4745,7 @@ msgstr "Bezdrátové master rozhraní"
 
 msgctxt "net-if-type"
 msgid "VirtualBox Virtual Network Interface"
-msgstr "VirtualBox Virtual Network Interface"
+msgstr "Virtuální síťové rozhraní VirtualBox"
 
 msgctxt "net-if-type"
 msgid "Wireless (WAN)"
@@ -4815,7 +4807,7 @@ msgid "Signal / Noise"
 msgstr "Signál / hluk"
 
 msgid "Internet Protocol (IPv4)"
-msgstr "Internet Protocol (IPv4)"
+msgstr "Internetový protokol (IPv4)"
 
 msgid "(Not set)"
 msgstr "(Nestanoveno)"

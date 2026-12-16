@@ -326,6 +326,16 @@ msgid ""
 "  Locale         :  %s\n"
 "  Compiled for   :  %s\n"
 msgstr ""
+"Valkostir við þýðingu:\n"
+"  Útgáfa fyrir útgáfu:  %s (%s)\n"
+"  LibSoup-útgáfa:  %s\n"
+"  OpenGL-útgáfa :  %s\n"
+"  Vulkan-útgáfa :  %s\n"
+"  GTK-útgáfa    :  %s\n"
+"  Gögn           :  %s\n"
+"  Bókasafn        :  %s\n"
+"  Staðsetning         :  %s\n"
+"  Þýtt fyrir   :  %s\n"
 
 #, c-format
 msgid "Unknown benchmark ``%s''\n"
@@ -631,16 +641,16 @@ msgid "CPU Blowfish (Multi-core)"
 msgstr "CPU Blowfish (Fjölkjarna)"
 
 msgid "CPU Zlib"
-msgstr ""
+msgstr "Örgjörva Zlib"
 
 msgid "CPU CryptoHash"
-msgstr ""
+msgstr "Örgjörva CryptoHash"
 
 msgid "CPU Fibonacci"
-msgstr ""
+msgstr "Örgjörvi Fibonacci"
 
 msgid "CPU N-Queens"
-msgstr ""
+msgstr "CPU N-drottningar"
 
 msgid "FPU FFT"
 msgstr "FPU FFT"
@@ -887,7 +897,7 @@ msgid "ltrace"
 msgstr "ltrace"
 
 msgid "Powershell"
-msgstr ""
+msgstr "Powershell"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Not found"
@@ -1575,7 +1585,7 @@ msgid "Update kernel module icon table"
 msgstr "Uppfæra táknatöflu kjarnamóðuls"
 
 msgid "[Parameters]\n"
-msgstr ""
+msgstr "[Þættir]\n"
 
 msgid "(Not available)"
 msgstr "(Ekki í boði)"
@@ -1626,7 +1636,7 @@ msgid "diet libc"
 msgstr "diet libc"
 
 msgid "GNOME Shell "
-msgstr ""
+msgstr "GNOME-skel "
 
 msgid "Version: "
 msgstr "Útgáfa: "
@@ -1711,7 +1721,7 @@ msgid "USB Devices"
 msgstr "USB-tæki"
 
 msgid "Firmware"
-msgstr ""
+msgstr "Vélbúnaður"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Battery"
@@ -2078,6 +2088,14 @@ msgid ""
 "Model Number=%s\n"
 "Serial Number=%s\n"
 msgstr ""
+"\n"
+"[Rafhlaða: %s]\n"
+"Ástand=%s (álag: %s)\n"
+"Geta=%s / %s (%.2f%%)\n"
+"Rafhlaðatækni=%s (%s)\n"
+"Framleiðandi=%s\n"
+"Líkanúmer=%s\n"
+"Raðnúmer=%s\n"
 
 #, c-format
 msgid ""
@@ -2088,6 +2106,12 @@ msgid ""
 "Voltage now=%.3f V\n"
 "Voltage max design=%.3f V\n"
 msgstr ""
+"\n"
+"[Rafmagnsveita: %s]\n"
+"Á netinu=%s\n"
+"Tegund riðstraumsrafmagns=%s\n"
+"Spenna núna=%.3f V\n"
+"Hámarkshönnunarspenna=%.3f V\n"
 
 #, c-format
 msgid ""
@@ -2120,6 +2144,22 @@ msgid ""
 "Model Number=%s\n"
 "Serial Number=%s\n"
 msgstr ""
+"\n"
+"[Rafhlaða: %s]\n"
+"Ástand=%s\n"
+"Rými=%s %% / %s\n"
+"Notkun rafhlaðar=%.0f W\n"
+"Tími eftir=%02dh %02dm\n"
+"Heilsa rafhlaðar=%.0f %%\n"
+"Hönnunarfull orka=%.3f Wh\n"
+"Núverandi full orka=%.3f Wh\n"
+"Hönnunarfull rými=%.3f Ah\n"
+"Núverandi full rými=%.3f Ah\n"
+"Spenna hönnunar=%.3f V\n"
+"Tækni rafhlaðar=%s\n"
+"Framleiðandi=%s\n"
+"Líkanúmer=%s\n"
+"Raðnúmer=%s\n"
 
 #, c-format
 msgid ""
@@ -2131,6 +2171,13 @@ msgid ""
 "APM driver version=%s\n"
 "APM BIOS version=%s\n"
 msgstr ""
+"\n"
+"[Rafhlaða (APM)]\n"
+"Hleðsla=%d%%\n"
+"Eftirstandandi hleðsla=%s af %s\n"
+"Notkun=%s\n"
+"Útgáfa APM-rekillarins=%s\n"
+"Útgáfa APM-BIOS=%s\n"
 
 #, c-format
 msgid ""
@@ -2141,6 +2188,12 @@ msgid ""
 "APM driver version=%s\n"
 "APM BIOS version=%s\n"
 msgstr ""
+"\n"
+"[Rafhlaða (APM)]\n"
+"Hleðsla=%d%%\n"
+"Notkun=%s\n"
+"Útgáfa APM-rekillarins=%s\n"
+"Útgáfa APM-BIOS=%s\n"
 
 msgid ""
 "[No batteries]\n"
@@ -2366,51 +2419,51 @@ msgid "Extra metadata can be exposed about this device"
 msgstr "Hægt er að birta viðbótarlýsigögn um þetta tæki"
 
 msgid "DeviceId"
-msgstr ""
+msgstr "Tækjauðkenni"
 
 msgid "Guid"
-msgstr ""
+msgstr "Leiðarvísir"
 
 msgid "Plugin"
-msgstr ""
+msgstr "Viðbót"
 
 msgid "Flags"
-msgstr ""
+msgstr "Fánar"
 
 msgid "VendorId"
-msgstr ""
+msgstr "SalaId"
 
 msgid "VersionBootloader"
-msgstr ""
+msgstr "Útgáfa-Bootloader"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Icon"
 msgstr "Táknmynd"
 
 msgid "InstallDuration"
-msgstr ""
+msgstr "Uppsetningartími"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Created"
 msgstr "Búið til"
 
 msgid "Checksum"
-msgstr ""
+msgstr "Samstæðusuma"
 
 msgid "Protocol"
-msgstr ""
+msgstr "Samskiptareglur"
 
 msgid "Firmware List"
-msgstr ""
+msgstr "Firmware-listi"
 
 msgid "Requires the <i><b>fwupd</b></i> daemon."
 msgstr "Krefst <i><b>fwupd</b></i> þjónsins."
 
 msgid "SVendor"
-msgstr ""
+msgstr "SVendill"
 
 msgid "SDevice"
-msgstr ""
+msgstr "SDevice"
 
 msgid "PCI Express"
 msgstr "PCI Express"
@@ -2684,7 +2737,7 @@ msgstr ""
 "Engin hentug CUPS-bókasafn fundist="
 
 msgid "[Printers (CUPS)]\n"
-msgstr ""
+msgstr "[Prentarar (CUPS)]\n"
 
 msgid ""
 "[Printers]\n"
@@ -2694,7 +2747,7 @@ msgstr ""
 "Engir prentarar fundnir=\n"
 
 msgid "uarch"
-msgstr ""
+msgstr "uarch"
 
 msgctxt "rv-ext"
 msgid "RISC-V 32-bit"
@@ -2895,7 +2948,7 @@ msgid "XMP"
 msgstr "XMP"
 
 msgid "Serial Presence Detect (SPD)"
-msgstr ""
+msgstr "Raðbundin nærveruauðkennsla (SPD)"
 
 msgid "SPD Revision"
 msgstr "SPD-útgáfa"
@@ -2968,7 +3021,7 @@ msgid "Command Timeout"
 msgstr "Tímaútrun skilaboðs"
 
 msgid "High Fly Writes"
-msgstr ""
+msgstr "High Fly skrifar"
 
 msgid "Airflow Temperature"
 msgstr "Loftflæðishiti"
@@ -3012,35 +3065,35 @@ msgid "Flying Height"
 msgstr "Svifhæð"
 
 msgid "Spin High Current"
-msgstr ""
+msgstr "Snúningur hástraums"
 
 msgid "Spin Buzz"
-msgstr ""
+msgstr "Snúningshvelli"
 
 msgid "Offline Seek Performance"
-msgstr ""
+msgstr "Afkastageta leitar utan nets"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Disk Shift"
 msgstr "Hnikun disks"
 
 msgid "G-Sense Error Rate"
-msgstr ""
+msgstr "Villuhlutfall G-Sense"
 
 msgid "Loaded Hours"
-msgstr ""
+msgstr "Hlaðslutímar"
 
 msgid "Load/Unload Retry Count"
-msgstr ""
+msgstr "Fjöldi endurtilrauna við hleðslu/aflögun"
 
 msgid "Load Friction"
-msgstr ""
+msgstr "Núningsmótstöð við hleðslu"
 
 msgid "Load/Unload Cycle Count"
-msgstr ""
+msgstr "Fjöldi hleðslu/aflögunarlotna"
 
 msgid "Load-in time"
-msgstr ""
+msgstr "Hleðslutími"
 
 msgid "Torque Amplification Count"
 msgstr "Tölur um tognstyrkingu"
@@ -3275,6 +3328,8 @@ msgid ""
 "\n"
 "[SCSI Disks]\n"
 msgstr ""
+"\n"
+"[SCSI-diskar]\n"
 
 #, c-format
 msgid ""
@@ -3294,11 +3349,20 @@ msgid ""
 "ID=%d\n"
 "LUN=%d\n"
 msgstr ""
+"Tegund=%s\n"
+"Útgáfa=%s\n"
+"[SCSI-stýrikerfi]\n"
+"Stýrikerfi=scsi%d\n"
+"Rás=%d\n"
+"ID=%d\n"
+"LUN=%d\n"
 
 msgid ""
 "\n"
 "[IDE Disks]\n"
 msgstr ""
+"\n"
+"[IDE-diskar]\n"
 
 #, c-format
 msgid "Driver=%s\n"
@@ -3513,7 +3577,7 @@ msgstr "Sjálfskoðun örgjörva"
 
 msgctxt "x86-flag"
 msgid "Hyper-Threading"
-msgstr ""
+msgstr "Ofþráðun"
 
 msgctxt "x86-flag"
 msgid "Automatic clock control (Thermal Monitor)"
@@ -3542,7 +3606,7 @@ msgstr "Fær um margferlisvinnslu."
 
 msgctxt "x86-flag"
 msgid "Execute Disable"
-msgstr ""
+msgstr "Keyrsluöflun"
 
 msgctxt "x86-flag"
 msgid "AMD MMX extensions"
@@ -3615,7 +3679,7 @@ msgstr "Alltaf-keyrandi tímari"
 
 msgctxt "x86-flag"
 msgid "Intel Architectural PerfMon"
-msgstr ""
+msgstr "Intel Architectural PerfMon"
 
 msgctxt "x86-flag"
 msgid "Precise-Event Based Sampling"
@@ -3623,7 +3687,7 @@ msgstr "Nákvæm-atburða-byggð sýniöflun"
 
 msgctxt "x86-flag"
 msgid "Branch Trace Store"
-msgstr ""
+msgstr "Greinslóðageymsla"
 
 msgctxt "x86-flag"
 msgid "rep microcode works well"
@@ -3683,7 +3747,7 @@ msgstr "Örgjörvinn hefur endurheimtanlega vélarprófanir"
 
 msgctxt "x86-flag"
 msgid "SSE-3 (\"Prescott New Instructions\")"
-msgstr ""
+msgstr "SSE-3 („Prescott New Instructions“)"
 
 msgctxt "x86-flag"
 msgid ""
@@ -3787,7 +3851,7 @@ msgstr "Tsc-frestatími"
 
 msgctxt "x86-flag"
 msgid "Advanced Encryption Standard"
-msgstr ""
+msgstr "Ítarlegur dulkóðunarstaðall"
 
 msgctxt "x86-flag"
 msgid "Advanced Encryption Standard (New Instructions)"
@@ -3800,7 +3864,7 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "Advanced Vector Extensions"
-msgstr ""
+msgstr "Ítarlegar vísivíxtúlkanir"
 
 msgctxt "x86-flag"
 msgid "16-bit fp conversions (CVT16)"
@@ -3932,7 +3996,7 @@ msgstr "útvíkkun þýðingarskamms"
 
 msgctxt "x86-flag"
 msgid "NodeId MSR"
-msgstr ""
+msgstr "NodeId MSR"
 
 msgctxt "x86-flag"
 msgid "Trailing Bit Manipulation"
@@ -3972,7 +4036,7 @@ msgstr "Intel CPUID bilun"
 
 msgctxt "x86-flag"
 msgid "AMD Core Performance Boost"
-msgstr ""
+msgstr "AMD Core Performance Boost"
 
 msgctxt "x86-flag"
 msgid "IA32_ENERGY_PERF_BIAS support"
@@ -3980,15 +4044,15 @@ msgstr "stuðningur við IA32_ENERGY_PERF_BIAS"
 
 msgctxt "x86-flag"
 msgid "AMD HW-PState"
-msgstr ""
+msgstr "AMD HW-PState"
 
 msgctxt "x86-flag"
 msgid "AMD ProcFeedbackInterface"
-msgstr ""
+msgstr "AMD ProcFeedbackInterface"
 
 msgctxt "x86-flag"
 msgid "Intel Processor Tracing"
-msgstr ""
+msgstr "Rakning á Intel örgjörva"
 
 msgctxt "x86-flag"
 msgid "Kernel PAge Table Isolation Enabled"
@@ -4028,7 +4092,7 @@ msgstr "Sýndar-NMI frá Intel"
 
 msgctxt "x86-flag"
 msgid "Intel FlexPriority"
-msgstr ""
+msgstr "Intel FlexPriority"
 
 msgctxt "x86-flag"
 msgid "Intel Extended Page Table"
@@ -4060,7 +4124,7 @@ msgstr "TSC-aðlögun MSR"
 
 msgctxt "x86-flag"
 msgid "Software Guard Extensions"
-msgstr ""
+msgstr "Viðbætur við hugbúnaðarvörn"
 
 msgctxt "x86-flag"
 msgid "1st group bit manipulation extensions"
@@ -4068,7 +4132,7 @@ msgstr "1. hópur bitaáðgerðaútvíkkana"
 
 msgctxt "x86-flag"
 msgid "Hardware Lock Elision"
-msgstr ""
+msgstr "Hvatafelling vélbúnaðarlæsingar"
 
 msgctxt "x86-flag"
 msgid "AVX2 instructions"
@@ -4076,7 +4140,7 @@ msgstr "AVX2 skipanir"
 
 msgctxt "x86-flag"
 msgid "Supervisor Mode Execution Protection"
-msgstr ""
+msgstr "Verndun gegn keyrslu í yfirsýsluham"
 
 msgctxt "x86-flag"
 msgid "2nd group bit manipulation extensions"
@@ -4172,7 +4236,7 @@ msgstr "Hreinsa L1D skyndiminni"
 
 msgctxt "x86-flag"
 msgid "IA32_ARCH_CAPABILITIES MSR (Intel)"
-msgstr ""
+msgstr "IA32_ARCH_CAPABILITIES MSR (Intel)"
 
 msgctxt "x86-flag"
 msgid "Optimized XSAVE"
@@ -4192,7 +4256,7 @@ msgstr "XSAVES/XRSTORS"
 
 msgctxt "x86-flag"
 msgid "LLC QoS"
-msgstr ""
+msgstr "LLC gæðiþjónusta"
 
 msgctxt "x86-flag"
 msgid "LLC occupancy monitoring"
@@ -4232,31 +4296,31 @@ msgstr "stafrænn hitaskynjari"
 
 msgctxt "x86-flag"
 msgid "Intel Dynamic Acceleration"
-msgstr ""
+msgstr "Intel Dynamic Acceleration"
 
 msgctxt "x86-flag"
 msgid "Always Running APIC Timer"
-msgstr ""
+msgstr "Always Running APIC-tímari"
 
 msgctxt "x86-flag"
 msgid "Intel Power Limit Notification"
-msgstr ""
+msgstr "Tilkynning um aflmörk Intel"
 
 msgctxt "x86-flag"
 msgid "Intel Package Thermal Status"
-msgstr ""
+msgstr "Hitastöða pakka Intel"
 
 msgctxt "x86-flag"
 msgid "Intel Hardware P-states"
-msgstr ""
+msgstr "P-stöður vélbúnaðar Intel"
 
 msgctxt "x86-flag"
 msgid "HWP notification"
-msgstr ""
+msgstr "HWP-tilkynning"
 
 msgctxt "x86-flag"
 msgid "HWP Activity Window"
-msgstr ""
+msgstr "HWP-virknigluggi"
 
 msgctxt "x86-flag"
 msgid "HWP Energy Performance Preference"
@@ -4392,15 +4456,15 @@ msgstr "FPU FDIV"
 
 msgctxt "x86-flag"
 msgid "Cyrix 6x86 coma"
-msgstr ""
+msgstr "Cyrix 6x86 coma"
 
 msgctxt "x86-flag"
 msgid "AMD Erratum 383"
-msgstr ""
+msgstr "AMD Erratum 383"
 
 msgctxt "x86-flag"
 msgid "AMD Erratum 400"
-msgstr ""
+msgstr "AMD Erratum 400"
 
 msgctxt "x86-flag"
 msgid "Bad local APIC aka 11AP"
@@ -4499,7 +4563,7 @@ msgstr "Örgjörvinn verður fyrir áhrifum Gather Data Sampling"
 
 msgctxt "x86-flag"
 msgid "AMD BTB untrain RETs"
-msgstr ""
+msgstr "AMD BTB þjálfar ekki RET-frumur aftur"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by Branch History Injection"
@@ -4569,7 +4633,7 @@ msgstr "afköstakostun kjarna"
 
 msgctxt "x86-flag"
 msgid "Readonly aperf/mperf"
-msgstr ""
+msgstr "Aðeins lesa: aperf/mperf"
 
 msgctxt "x86-flag"
 msgid "processor feedback interface"
@@ -4631,7 +4695,7 @@ msgid "State"
 msgstr "Staða"
 
 msgid "Sent"
-msgstr ""
+msgstr "Sent"
 
 msgid "Received"
 msgstr "Móttekið"
@@ -4658,7 +4722,7 @@ msgstr "Sjálfvirkt"
 
 msgctxt "wi-op-mode"
 msgid "Ad-Hoc"
-msgstr ""
+msgstr "Sérstakt"
 
 msgctxt "wi-op-mode"
 msgid "Managed"
@@ -4682,11 +4746,11 @@ msgstr "(Óþekkt)"
 
 msgctxt "net-if-type"
 msgid "Ethernet"
-msgstr ""
+msgstr "Ethernet"
 
 msgctxt "net-if-type"
 msgid "Loopback"
-msgstr ""
+msgstr "Lykkjubakslag"
 
 msgctxt "net-if-type"
 msgid "Point-to-Point"
@@ -4702,7 +4766,7 @@ msgstr "Sýndar-punkt-til-punkt (TUN)"
 
 msgctxt "net-if-type"
 msgid "Ethernet (TAP)"
-msgstr ""
+msgstr "Ethernet (TAP)"
 
 msgctxt "net-if-type"
 msgid "Parallel Line Internet Protocol"
@@ -4998,10 +5062,10 @@ msgid "Progress"
 msgstr "Framvinda"
 
 msgid "Extra1"
-msgstr ""
+msgstr "Extra1"
 
 msgid "Extra2"
-msgstr ""
+msgstr "Extra2"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Unavailable"

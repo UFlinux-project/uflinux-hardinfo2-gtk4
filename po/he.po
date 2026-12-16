@@ -304,7 +304,7 @@ msgid "Mini PC"
 msgstr "מחשב קטן"
 
 msgid "Stick PC"
-msgstr ""
+msgstr "PC סטיק"
 
 #, c-format
 msgid ""
@@ -647,16 +647,16 @@ msgid "CPU Blowfish (Multi-core)"
 msgstr "CPU Blowfish (רב-ליבה)"
 
 msgid "CPU Zlib"
-msgstr ""
+msgstr "CPU Zlib"
 
 msgid "CPU CryptoHash"
-msgstr ""
+msgstr "CPU CryptoHash"
 
 msgid "CPU Fibonacci"
-msgstr ""
+msgstr "CPU פיבונאצ'י"
 
 msgid "CPU N-Queens"
-msgstr ""
+msgstr "CPU N-מלכות"
 
 msgid "FPU FFT"
 msgstr "FPU FFT"
@@ -904,7 +904,7 @@ msgid "ltrace"
 msgstr "ltrace"
 
 msgid "Powershell"
-msgstr ""
+msgstr "פאוורשל"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Not found"
@@ -1082,7 +1082,7 @@ msgid "HardInfo2 running as"
 msgstr "HardInfo2 פועל כ-"
 
 msgid "Superuser"
-msgstr ""
+msgstr "משתמש-על"
 
 msgid "User"
 msgstr "משתמש"
@@ -1106,7 +1106,7 @@ msgid "Health"
 msgstr "בריאות"
 
 msgid "Available entropy in /dev/random"
-msgstr ""
+msgstr "אנטרופיה זמינה ב-/dev/random"
 
 msgid "Hardening Features"
 msgstr "תכונות חיזוק"
@@ -1577,7 +1577,7 @@ msgid "Update kernel module icon table"
 msgstr "עדכון טבלת סמלי מודול הליבת"
 
 msgid "[Parameters]\n"
-msgstr ""
+msgstr "[פרמטרים]\n"
 
 msgid "(Not available)"
 msgstr "(לא זמין)"
@@ -1628,7 +1628,7 @@ msgid "diet libc"
 msgstr "diet libc"
 
 msgid "GNOME Shell "
-msgstr ""
+msgstr "קליפת GNOME "
 
 msgid "Version: "
 msgstr "גרסה: "
@@ -1920,15 +1920,15 @@ msgstr "כפל F2m 64x64->128-ביט (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Crypto:AES (arch>=8)"
-msgstr ""
+msgstr "קריפטו:AES (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Crypto:SHA1 (arch>=8)"
-msgstr ""
+msgstr "קריפטו:SHA1 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Crypto:SHA2 (arch>=8)"
-msgstr ""
+msgstr "קריפטו:SHA2 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "CRC32 checksum instructions (arch>=8)"
@@ -2064,7 +2064,7 @@ msgid "Logical CPU Config"
 msgstr "הגדרת CPU לוגית"
 
 msgid "Socket:Core"
-msgstr ""
+msgstr "שקע:ליבה"
 
 #, c-format
 msgid ""
@@ -2077,6 +2077,14 @@ msgid ""
 "Model Number=%s\n"
 "Serial Number=%s\n"
 msgstr ""
+"\n"
+"[סוללה: %s]\n"
+"מצב=%s (עומס: %s)\n"
+"קיבולת=%s / %s (%.2f%%)\n"
+"טכנולוגיית סוללה=%s (%s)\n"
+"יצרן=%s\n"
+"מספר דגם=%s\n"
+"מספר סידורי=%s\n"
 
 #, c-format
 msgid ""
@@ -2087,6 +2095,12 @@ msgid ""
 "Voltage now=%.3f V\n"
 "Voltage max design=%.3f V\n"
 msgstr ""
+"\n"
+"[אספקת חשמל חילופין: %s]\n"
+"מקוון=%s\n"
+"סוג אספקת חשמל חילופין=%s\n"
+"מתח נוכחי=%.3f V\n"
+"מתח מרבי לתכנון=%.3f V\n"
 
 #, c-format
 msgid ""
@@ -2119,6 +2133,22 @@ msgid ""
 "Model Number=%s\n"
 "Serial Number=%s\n"
 msgstr ""
+"\n"
+"[סוללה: %s]\n"
+"מצב=%s\n"
+"קיבולת=%s %% / %s\n"
+"שימוש בסוללה=%.0f W\n"
+"זמן נותר=%02dשע' %02dדק'\n"
+"בריאות הסוללה=%.0f %%\n"
+"אנרגיה מלאה לפי עיצוב=%.3f Wh\n"
+"אנרגיה מלאה נוכחית=%.3f Wh\n"
+"קיבולת מלאה לפי עיצוב=%.3f Ah\n"
+"קיבולת מלאה נוכחית=%.3f Ah\n"
+"מתח לפי עיצוב=%.3f V\n"
+"טכנולוגיית סוללה=%s\n"
+"יצרן=%s\n"
+"מספר דגם=%s\n"
+"מספר סיריאלי=%s\n"
 
 #, c-format
 msgid ""
@@ -2130,6 +2160,13 @@ msgid ""
 "APM driver version=%s\n"
 "APM BIOS version=%s\n"
 msgstr ""
+"\n"
+"[סוללה (APM)]\n"
+"טעינה=%d%%\n"
+"טעינה נותרת=%s מתוך %s\n"
+"שימוש=%s\n"
+"גרסת דרייבר APM=%s\n"
+"APM BIOS גרסה=%s\n"
 
 #, c-format
 msgid ""
@@ -2140,6 +2177,12 @@ msgid ""
 "APM driver version=%s\n"
 "APM BIOS version=%s\n"
 msgstr ""
+"\n"
+"[סוללה (APM)]\n"
+"טעינה=%d%%\n"
+"שימוש=%s\n"
+"גרסת דרייבר APM=%s\n"
+"APM BIOS גרסה=%s\n"
 
 msgid ""
 "[No batteries]\n"
@@ -2363,10 +2406,10 @@ msgid "Extra metadata can be exposed about this device"
 msgstr "ניתן לחשוף מטא-נתונים נוספים על המכשיר הזה"
 
 msgid "DeviceId"
-msgstr ""
+msgstr "מזהה מכשיר"
 
 msgid "Guid"
-msgstr ""
+msgstr "גייד"
 
 msgid "Plugin"
 msgstr "תוסף"
@@ -2375,17 +2418,17 @@ msgid "Flags"
 msgstr "דגלים"
 
 msgid "VendorId"
-msgstr ""
+msgstr "מזהה ספק"
 
 msgid "VersionBootloader"
-msgstr ""
+msgstr "גרסה-בוטלודר"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Icon"
 msgstr "צלמית"
 
 msgid "InstallDuration"
-msgstr ""
+msgstr "משך_התקנה"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Created"
@@ -2404,10 +2447,10 @@ msgid "Requires the <i><b>fwupd</b></i> daemon."
 msgstr "דרוש הדיון <i><b>fwupd</b></i>."
 
 msgid "SVendor"
-msgstr ""
+msgstr "סוחר"
 
 msgid "SDevice"
-msgstr ""
+msgstr "SDevice"
 
 msgid "PCI Express"
 msgstr "PCI Express"
@@ -2469,7 +2512,7 @@ msgid "Status"
 msgstr "מצב"
 
 msgid "GPUs"
-msgstr ""
+msgstr "מעבדי גרפיקה"
 
 msgid "No GPU devices found"
 msgstr "לא נמצאו מכשירי GPU"
@@ -2518,7 +2561,7 @@ msgid "Week %d of %d"
 msgstr "שבוע %d מתוך %d"
 
 msgid "Ok"
-msgstr ""
+msgstr "אוקיי"
 
 msgid "Fail"
 msgstr "כישלון"
@@ -2617,10 +2660,10 @@ msgid "PA-RISC Processor"
 msgstr "מעבד PA-RISC"
 
 msgid "HVersion"
-msgstr ""
+msgstr "Hגרסה"
 
 msgid "SVersion"
-msgstr ""
+msgstr "גרסת S"
 
 msgid "Link Width"
 msgstr "רוחב קישור"
@@ -2682,7 +2725,7 @@ msgstr ""
 "לא נמצאה ספרייה CUPS מתאימה="
 
 msgid "[Printers (CUPS)]\n"
-msgstr ""
+msgstr "[מדפסות (CUPS)]\n"
 
 msgid ""
 "[Printers]\n"
@@ -2692,7 +2735,7 @@ msgstr ""
 "לא נמצאו מדפסות=\n"
 
 msgid "uarch"
-msgstr ""
+msgstr "uarch"
 
 msgctxt "rv-ext"
 msgid "RISC-V 32-bit"
@@ -3305,6 +3348,8 @@ msgid ""
 "\n"
 "[SCSI Disks]\n"
 msgstr ""
+"\n"
+"[דיסקי SCSI]\n"
 
 #, c-format
 msgid ""
@@ -3324,11 +3369,20 @@ msgid ""
 "ID=%d\n"
 "LUN=%d\n"
 msgstr ""
+"סוג=%s\n"
+"תיקון=%s\n"
+"[בקר SCSI]\n"
+"בקר=scsi%d\n"
+"ערוץ=%d\n"
+"מזהה=%d\n"
+"LUN=%d\n"
 
 msgid ""
 "\n"
 "[IDE Disks]\n"
 msgstr ""
+"\n"
+"[כונני IDE]\n"
 
 #, c-format
 msgid "Driver=%s\n"
@@ -3569,7 +3623,7 @@ msgstr "יכולת מוליכרסיסטיקה."
 
 msgctxt "x86-flag"
 msgid "Execute Disable"
-msgstr ""
+msgstr "ביצוע השבתה"
 
 msgctxt "x86-flag"
 msgid "AMD MMX extensions"
@@ -3641,7 +3695,7 @@ msgstr "טיימר תמיד-פעיל"
 
 msgctxt "x86-flag"
 msgid "Intel Architectural PerfMon"
-msgstr ""
+msgstr "Intel Architectural PerfMon"
 
 msgctxt "x86-flag"
 msgid "Precise-Event Based Sampling"
@@ -3709,7 +3763,7 @@ msgstr "ל-CPU יש בדיקות מכונה שניתן להחזירן"
 
 msgctxt "x86-flag"
 msgid "SSE-3 (\"Prescott New Instructions\")"
-msgstr ""
+msgstr "SSE-3 (\"הוראות חדשות של פרסקוט\")"
 
 msgctxt "x86-flag"
 msgid ""
@@ -3743,7 +3797,7 @@ msgstr "SpeedStep משופר"
 
 msgctxt "x86-flag"
 msgid "Thermal Monitor 2"
-msgstr ""
+msgstr "מוניטור תרמי 2"
 
 msgctxt "x86-flag"
 msgid "Supplemental SSE-3"
@@ -3751,7 +3805,7 @@ msgstr "SSE-3 נוספת"
 
 msgctxt "x86-flag"
 msgid "Context ID"
-msgstr ""
+msgstr "מזהה הקשר"
 
 msgctxt "x86-flag"
 msgid "silicon debug"
@@ -3951,7 +4005,7 @@ msgstr "הרחבת מזומן תרגום"
 
 msgctxt "x86-flag"
 msgid "NodeId MSR"
-msgstr ""
+msgstr "NodeId MSR"
 
 msgctxt "x86-flag"
 msgid "Trailing Bit Manipulation"
@@ -3999,19 +4053,19 @@ msgstr "תמיכה IA32_ENERGY_PERF_BIAS"
 
 msgctxt "x86-flag"
 msgid "AMD HW-PState"
-msgstr ""
+msgstr "AMD HW-PState"
 
 msgctxt "x86-flag"
 msgid "AMD ProcFeedbackInterface"
-msgstr ""
+msgstr "ממשק AMD ProcFeedback"
 
 msgctxt "x86-flag"
 msgid "Intel Processor Tracing"
-msgstr ""
+msgstr "מעקב אחר מעבד אינטל"
 
 msgctxt "x86-flag"
 msgid "Kernel PAge Table Isolation Enabled"
-msgstr ""
+msgstr "הבידוד של טבלת PAge של הקרנל מופעל"
 
 msgctxt "x86-flag"
 msgid "Set/clear IBRS on kernel entry/exit"
@@ -4039,23 +4093,23 @@ msgstr "IBRS משופר"
 
 msgctxt "x86-flag"
 msgid "Intel TPR Shadow"
-msgstr ""
+msgstr "אינטל TPR Shadow"
 
 msgctxt "x86-flag"
 msgid "Intel Virtual NMI"
-msgstr ""
+msgstr "NMI וירטואלי של אינטל"
 
 msgctxt "x86-flag"
 msgid "Intel FlexPriority"
-msgstr ""
+msgstr "אינטל פלקספריוריטי"
 
 msgctxt "x86-flag"
 msgid "Intel Extended Page Table"
-msgstr ""
+msgstr "טבלת עמודים מורחבת של אינטל"
 
 msgctxt "x86-flag"
 msgid "Intel Virtual Processor ID"
-msgstr ""
+msgstr "מזהה מעבד וירטואלי של אינטל"
 
 msgctxt "x86-flag"
 msgid "prefer VMMCALL to VMCALL"
@@ -4079,7 +4133,7 @@ msgstr "MSR להתאמת TSC"
 
 msgctxt "x86-flag"
 msgid "Software Guard Extensions"
-msgstr ""
+msgstr "הרחבות אבטחת תוכנה"
 
 msgctxt "x86-flag"
 msgid "1st group bit manipulation extensions"
@@ -4191,7 +4245,7 @@ msgstr "שטיפת מזינק L1D"
 
 msgctxt "x86-flag"
 msgid "IA32_ARCH_CAPABILITIES MSR (Intel)"
-msgstr ""
+msgstr "MSR IA32_ARCH_CAPABILITIES (אינטל)"
 
 msgctxt "x86-flag"
 msgid "Optimized XSAVE"
@@ -4211,7 +4265,7 @@ msgstr "XSAVES/XRSTORS"
 
 msgctxt "x86-flag"
 msgid "LLC QoS"
-msgstr ""
+msgstr "איכות שירות LLC"
 
 msgctxt "x86-flag"
 msgid "LLC occupancy monitoring"
@@ -4251,27 +4305,27 @@ msgstr "חיישן תרמי דיגיטלי"
 
 msgctxt "x86-flag"
 msgid "Intel Dynamic Acceleration"
-msgstr ""
+msgstr "האצה דינמית של אינטל"
 
 msgctxt "x86-flag"
 msgid "Always Running APIC Timer"
-msgstr ""
+msgstr "מד זמן APIC הפועל תמיד"
 
 msgctxt "x86-flag"
 msgid "Intel Power Limit Notification"
-msgstr ""
+msgstr "הודעת מגבלת ההספק של אינטל"
 
 msgctxt "x86-flag"
 msgid "Intel Package Thermal Status"
-msgstr ""
+msgstr "מצב תרמי של חבילת אינטל"
 
 msgctxt "x86-flag"
 msgid "Intel Hardware P-states"
-msgstr ""
+msgstr "מצבי P של חומרת אינטל"
 
 msgctxt "x86-flag"
 msgid "HWP notification"
-msgstr ""
+msgstr "הודעת HWP"
 
 msgctxt "x86-flag"
 msgid "HWP Activity Window"
@@ -4331,7 +4385,7 @@ msgstr "וירטואלי Controller של Interruption"
 
 msgctxt "x86-flag"
 msgid "Virtual VMSAVE VMLOAD"
-msgstr ""
+msgstr "VMSAVE וירטואלי VMLOAD וירטואלי"
 
 msgctxt "x86-flag"
 msgid "AVX512 Vector Bit Manipulation instructions"
@@ -5007,7 +5061,7 @@ msgid "Progress"
 msgstr "התקדמות"
 
 msgid "Extra1"
-msgstr ""
+msgstr "נוסף1"
 
 msgid "Extra2"
 msgstr "נוסף2"
