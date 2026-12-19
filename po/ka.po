@@ -12,10 +12,10 @@ msgstr ""
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <(nothing)>\n"
 "Language: ka\n"
-"X-Poedit-Basepath: ../\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"X-Poedit-Basepath: ../\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Generator: Poedit 3.8\n"
 
@@ -307,7 +307,6 @@ msgstr "მინი PC"
 msgid "Stick PC"
 msgstr "კომპიუტერი ჩიპზე"
 
-#. !/ %d will be latest year of copyright
 #, c-format
 msgid ""
 "Copyright (C) 2003-2023 L. A. F. Pereira. 2024-%d Hardinfo2 Project.\n"
@@ -399,15 +398,6 @@ msgstr "%.1f ტიბ"
 msgid "%.1f PiB"
 msgstr "%.1f Pპიბ"
 
-msgid "Error"
-msgstr "შეცდომა"
-
-msgid "Warning"
-msgstr "გაფრთხილება"
-
-msgid "Fatal Error"
-msgstr "ფატალური შეცდომა"
-
 msgid "do not print status messages to standard output"
 msgstr "სტატუსის შეტყობინებების სტანდარტულ გამოტანაზე არჩვენება"
 
@@ -431,10 +421,8 @@ msgstr ""
 "გაუშვით ცალკეული ტესტი, მაგალითად: -b 'FPU FFT' (ნაგულისხმევია ყველა ტესტის "
 "გაშვება)"
 
-msgid "user note attached to benchmark results. Group-MachineName-ServerReq"
-msgstr ""
-"მომხმარებლის შენიშვნა, რომელიც დართულია შეფასების შედეგებს. ჯგუფი-მექანიზმის "
-"სახელი-სერვერის მოთხოვნა"
+msgid "Deprecated. Benchmark uploads have been removed."
+msgstr "მოძველებული. ბენჩმარკის ატვირთვა წაიშალა."
 
 msgid "benchmark result format ([short], conf, shell)"
 msgstr "საბაზისო შედეგის ფორმატი ([მოკლე], კონფიგურაცია, გარსერი)"
@@ -466,18 +454,8 @@ msgstr ""
 "არასწორი არგუმენტები.\n"
 "დამატებითი ინფორმაციისთვის სცადეთ ``%s --help''\n"
 
-msgid ""
-"User Note invalid (letters+numbers Group-MachineName-ServerReq)\n"
-"User Note params are optional and usernote can be left blank.\n"
-"Have only a group, group-MachineName and also a special request to server "
-"for the return benchmark data from server\n"
-msgstr ""
-"მომხმარებლის შენიშვნა არასწორია (ასოები + ციფრები, ჯგუფი-მექანიზმის სახელი-"
-"სერვერის მოთხოვნა).\n"
-"მომხმარებლის შენიშვნის პარამეტრები არასავალდებულოა და მომხმარებლის შენიშვნა "
-"შეიძლება არ შეივსოს.\n"
-"უნდა იყოს მხოლოდ ჯგუფი, ჯგუფი-მექანიზმის სახელი და ასევე სპეციალური მოთხოვნა "
-"სერვერთან, რათა სერვერიდან მიღებული იყოს შეფასების მონაცემები\n"
+msgid "The --user-note option is ignored. Benchmark uploads have been removed."
+msgstr "--user-note ვარიანტი იგნორირდება. ბენჩმარკის ატვირთვა წაიშალა."
 
 #, c-format
 msgid "Scanning: %s..."
@@ -489,267 +467,17 @@ msgstr "მზადაა."
 msgid "Update vendor list"
 msgstr "მომწოდებლების სიის განახლება"
 
-msgid "Check Update Version"
-msgstr "განახლების ვერსიის შემოწმება"
-
 msgid "Unknown"
 msgstr "უცნობი"
 
-msgid "System Information and Benchmark"
-msgstr "ინფორმაცის სისტემის შესახებ და წარმადობის შემოწმება"
+msgid "(Unknown)"
+msgstr "(უცნობი)"
 
-msgid ""
-"HardInfo2 is free software; you can redistribute it and/or modify it under "
-"the terms of the GNU General Public License as published by the Free "
-"Software Foundation, version 2 or later.\n"
-"\n"
-"This program is distributed in the hope that it will be useful, but WITHOUT "
-"ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or "
-"FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for "
-"more details.\n"
-"\n"
-"You should have received a copy of the GNU General Public License along with "
-"this program; if not, write to the Free Software Foundation, Inc., 51 "
-"Franklin St, Fifth Floor, Boston, MA  02110-1301 USA"
-msgstr ""
-"HardInfo2 უფასო პროგრამაა; თქვენ შეგიძლიათ განაახლოთ და/ან შეცვალოთ იგი GNU "
-"General Public License-ის პირობების შესაბამისად, რომელიც გამოქვეყნდა Free "
-"Software Foundation-ის მიერ, ვერსია 2 ან უფრო ახალი.\n"
-"\n"
-"ეს პროგრამა გავრცელებულია იმ იმედით, რომ ის სასარგებლო იქნება, მაგრამ "
-"ყოველგვარი გარანტიის გარეშე; მათ შორის, გარკვეული მიზნისთვის "
-"გამოსაყენებლობის ან კომერციული ღირებულების გარანტიის გარეშე. დამატებითი "
-"ინფორმაციისთვის იხილეთ GNU General Public License.\n"
-"\n"
-"თქვენ უნდა მიიღოთ GNU General Public License-ის ასლი ამ პროგრამასთან ერთად; "
-"თუ ეს არ მოხდა, დაუკავშირდით Free Software Foundation, Inc., 51 Franklin St, "
-"Fifth Floor, Boston, MA 02110-1301 USA"
+msgid "UFlinux System Information"
+msgstr "UFlinux სისტემის ინფორმაცია"
 
-msgid "_Generate Report"
-msgstr "_რეპორტის გენერაცია"
-
-msgid "_Synchronize"
-msgstr "_სინქრონიზაცია"
-
-msgid "_Copy to Clipboard"
-msgstr "_კოპირება ბუფერში"
-
-msgid "_Quit"
-msgstr "გასვ_ლა"
-
-msgid "_Refresh"
-msgstr "_განახლება"
-
-msgid "Show _Side Pane"
-msgstr "_გვერდითი პანელის ჩვენება"
-
-msgid "_Search"
-msgstr "_ძებნა"
-
-msgid "Synchronize On _Startup"
-msgstr ""
-
-msgid "HardInfo2 _Web Site"
-msgstr "HardInfo2-ის _ვებსაიტი"
-
-msgid "_Help - User Guide"
-msgstr "_დახმარება - მომხმარებლის სახელმძღვანელო"
-
-msgid "_Update HardInfo2"
-msgstr "_HardInfo2-ის განახლება"
-
-msgid "_Report bug"
-msgstr "შეცდომის ანგა_რიში"
-
-msgid "_About HardInfo2"
-msgstr "HardInfo2-ის შეს_ახებ"
-
-msgid "Refresh"
-msgstr "განახლება"
-
-msgid "Generate Report"
-msgstr "ანგარიშის გენერაცია"
-
-msgid "Synchronize"
-msgstr "სინქრონიზაცია"
-
-msgid "Update available"
-msgstr ""
-
-msgid "Search"
-msgstr "ძიება"
-
-msgid "Main Menu"
-msgstr "მთავარი მენიუ"
-
-msgid "Save File"
-msgstr "ფაილის შენახვა"
-
-msgid "Cannot create ReportContext. Programming bug?"
-msgstr "ანგარიშის კონტექსტის შექმნა შეუძლებელია. შეცდომა პროგრამირებისას?"
-
-msgid "_No"
-msgstr "_არა"
-
-msgid "_Open"
-msgstr "_გახსნა"
-
-msgid "Open the report with your web browser?"
-msgstr "გავხსნა ანგარიში თქვენი ბრაუზერით?"
-
-msgid "Generating report..."
-msgstr "ანგარიშის გენერაცია..."
-
-msgid "Report saved."
-msgstr "ანგარიში შენახულია."
-
-msgid "Error while creating the report."
-msgstr "შეცდომა ანგარიშის შექმნისას."
-
-msgid ""
-"<big><b>Generate Report</b></big>\n"
-"Please choose the information that you wish to view in your report:"
-msgstr ""
-"<big><b>გამოაქვენეთ ანგარიში</b></big>\n"
-"აირჩიეთ ინფორმაცია, რომლის ნახვაც გსურთ თქვენს ანგარიშში:"
-
-msgid "Select _None"
-msgstr "მონიშვნის _მოხსნა"
-
-msgid "Select _All"
-msgstr "ყველაფრის მონიშვნა"
-
-msgid "_Cancel"
-msgstr "გაუ_ქმება"
-
-msgid "_Generate"
-msgstr "_გენერაცია"
-
-msgid "Enter text to search, double-click to select all"
-msgstr ""
-"ჩაწერეთ ტექსტი, რომლითაც ძიებას დაიწყებთ, ორჯერ დააკლიკეთ, რომ ყველაფერი "
-"აირჩიოთ"
-
-msgid "Search not available"
-msgstr "ძიება არ არის ხელმისაწვდომი"
-
-msgid "Benchmark"
-msgstr "ტესტირება"
-
-msgid "Dismiss"
-msgstr "დახურვა"
-
-#, c-format
-msgid "%s - System Information and Benchmark"
-msgstr "%s - სისტემის ინფორმაცია და ტესტირება"
-
-msgid "Starting..."
-msgstr ""
-
-#, c-format
-msgid ""
-"<b>Hardinfo2 not packaged correctly</b>\n"
-"\n"
-"Missing packages:\n"
-"\n"
-"%s\n"
-"\n"
-"Please fix by installing manually"
-msgstr ""
-"<b>Hardinfo2 სწორად არ არის შეფუთული</b>\n"
-"\n"
-"დაკარგული პაკეტები:\n"
-"\n"
-"%s\n"
-"\n"
-"გთხოვთ, შეასწორეთ, ხელით დააინსტალიროთ"
-
-msgid "Copy selected row"
-msgstr "შერჩეული რიგის კოპირება"
-
-msgid "Copy all rows"
-msgstr "ყველა რიგის კოპირება"
-
-msgid "Copy all text"
-msgstr "ყველა ტექსტის კოპირება"
-
-msgid "Network"
-msgstr "ქსელი"
-
-msgid "URL"
-msgstr "URL"
-
-msgid "Support URL"
-msgstr "მხარდაჭერის URL"
-
-msgid "Wikipedia"
-msgstr "Wikipedia"
-
-#, c-format
-msgid "<b>%s → Summary</b>"
-msgstr "<b>%s → შეჯამება</b>"
-
-msgid "Updating..."
-msgstr "განახლება..."
-
-msgid "Progress"
-msgstr "პროგრესი"
-
-msgid "Name"
-msgstr "სახელი"
-
-msgid "Extra1"
-msgstr "დამატებითი 1"
-
-msgid "Extra2"
-msgstr "დამატებითი 2"
-
-msgid "Value"
-msgstr "მნიშვნელობა"
-
-msgid "_Close"
-msgstr "_დახურვა"
-
-msgid ""
-"<big><b>Synchronize with Central Database</b></big>\n"
-"The following information may be synchronized\n"
-"with the HardInfo2 central database."
-msgstr ""
-"<big><b>ცენტრალურ ბაზასთან სინქრონიზაცია</b></big>\n"
-"შემდეგი ინფორმაცია შეიძლება სინქრონიზებული იყოს HardInfo2-ის ცენტრალურ "
-"ბაზასთან."
-
-msgid ""
-"<big><b>Synchronizing</b></big>\n"
-"This may take some time."
-msgstr ""
-"<big><b>სინქრონიზება</b></big>\n"
-"ეს გარკვეულ დროს მოითხოვს."
-
-msgid "(canceled)"
-msgstr "(გაუქმებულია)"
-
-msgid "(failed)"
-msgstr "(ჩავარდა)"
-
-msgid "Send benchmark results"
-msgstr "წარმადობის ტესტის შედეგების გაგზავნა"
-
-msgid "User Note "
-msgstr "მომხმარებლის შენიშვნა "
-
-msgid "Leave it default/blank or see "
-msgstr "დატოვეთ ნაგულისხმევი/ცარიელი, ან იხილეთ "
-
-msgid "User Guide"
-msgstr "მომხმარებლის სახელმძღვანელო"
-
-msgid "Privacy Policy"
-msgstr "კონფიდენციალობის პოლიტიკა"
-
-#, c-format
-msgid "Synchronizing: %s"
-msgstr "სინქრონიზაცია: %s"
+msgid "RAM"
+msgstr "RAM"
 
 msgid "This Machine"
 msgstr "ეს მანქანა"
@@ -769,35 +497,14 @@ msgstr "პროცესორის კონფიგურაცია"
 msgid "CPU"
 msgstr "პროცესორი"
 
-#, c-format
-msgid "Benchmarking: <b>%s</b>."
-msgstr "წარმადობის შემოწმება: <b>%s</b>."
-
-#, c-format
-msgid "Benchmarking: %s"
-msgstr "წარმადობის შემოწმება: %s"
-
-msgid ""
-"Please do not move your mouse\n"
-"or press any keys."
-msgstr "გთხოვთ, არ გადაადგილოთ თქვენი თაგვი და არ დააწკაპუნოთ არც ერთ ღილაზე."
-
-msgid "_Stop"
-msgstr "_გაჩერება"
-
 msgid "Benchmarks"
 msgstr "წარმადობის შემოწმებები"
 
 msgid "Perform tasks and compare with other systems"
 msgstr "შეასრულეთ ამოცანები და შეადარეთ სხვა სისტემებს"
 
-msgid "Receive benchmark results"
-msgstr "წარმადობის ტესტის შედეგების მიღება"
-
-#. !/ Used for an unknown value. Having it in only one place cleans up the .po
-#. * line references
-msgid "(Unknown)"
-msgstr "(უცნობი)"
+msgid "Benchmark comparisons"
+msgstr "ბენჩმარკის შედარებები"
 
 msgid "MHz"
 msgstr "მჰც"
@@ -826,12 +533,10 @@ msgid_plural "%d NUMA nodes"
 msgstr[0] "%d NUMA კვანძი"
 msgstr[1] "%d NUMA კვანძი"
 
-#. !/NP procs; NC cores across NN nodes; NT threads
 #, c-format
 msgid "%s; %s across %s; %s"
 msgstr "%s; %s %s-ის გასწვრივ; %s"
 
-#. !/NP procs; NC cores; NT threads
 #, c-format
 msgid "%s; %s; %s"
 msgstr "%s; %s; %s"
@@ -900,6 +605,9 @@ msgstr "მეხსიერება"
 
 msgid "Pointer Size"
 msgstr "კურსორის ზომა"
+
+msgid "Benchmark"
+msgstr "ტესტირება"
 
 msgid "Result"
 msgstr "შედეგი"
@@ -1201,6 +909,9 @@ msgstr "ველი"
 msgid "Description"
 msgstr "აღწერა"
 
+msgid "Value"
+msgstr "მნიშვნელობა"
+
 msgid "Virtual (Xen)"
 msgstr "ვირტუალური (Xen)"
 
@@ -1399,6 +1110,9 @@ msgstr "პროცესორის მოწყვლადობები"
 
 msgid "Loaded Modules"
 msgstr "დატვირთული მოდულები"
+
+msgid "Name"
+msgstr "სახელი"
 
 msgid "Date & Time"
 msgstr "დრო და თარიღი"
@@ -1932,14 +1646,10 @@ msgstr "ვერსია: "
 msgid "MATE Desktop Environment "
 msgstr "სამუშაო გარემო MATE "
 
-msgid "Not X11"
-msgstr ""
-
 #, c-format
 msgid "Unknown (Window Manager: %s)"
 msgstr "უცნობი (ფანჯრების მმართველი: %s)"
 
-#. !/{desktop environment} on {session type}
 #, c-format
 msgid "%s on %s"
 msgstr "%s %s-ზე"
@@ -1965,21 +1675,17 @@ msgstr "ნაწილობრივ ჩართულია (mmap ბაზ�
 msgid "Fully enabled (mmap base+stack+VDSO base+heap)"
 msgstr "სრულად ჩართულია (mmap ბაზა + სტეკი + VDSO ბაზა + ჰიპი)"
 
-#. !/bits of entropy for rng (0)
 msgid "(None or not available)"
 msgstr "(არცერთი ან არ არის ხელმისაწვდომი)"
 
-#. !/bits of entropy for rng (low/poor value)
 #, c-format
 msgid "%d bits (low)"
 msgstr "%d ბიტი (დაბალი)"
 
-#. !/bits of entropy for rng (medium value)
 #, c-format
 msgid "%d bits (medium)"
 msgstr "%d ბიტი (საშუალო)"
 
-#. !/bits of entropy for rng (high/good value)
 #, c-format
 msgid "%d bits (healthy)"
 msgstr "%d ბიტი (ჯანსაღი)"
@@ -2125,228 +1831,184 @@ msgstr "BogoMips"
 msgid "Byte Order"
 msgstr "ბაიტების მიმდევრობა"
 
-#. !/flag:swp
 msgctxt "arm-flag"
 msgid "SWP instruction (atomic read-modify-write)"
 msgstr "SWP ინსტრუქცია (ატომური წაკითხვა-შეცვლა-ჩაწერა)"
 
-#. !/flag:half
 msgctxt "arm-flag"
 msgid "Half-word loads and stores"
 msgstr "ნახევარი სიტყვის ჩატვირთვა და დამახსოვრება"
 
-#. !/flag:thumb
 msgctxt "arm-flag"
 msgid "Thumb (16-bit instruction set)"
 msgstr "Thumb (16-ბიტიანი ინსტრუქციის ნაკრები)"
 
-#. !/flag:26bit
 msgctxt "arm-flag"
 msgid "26-Bit Model (Processor status register folded into program counter)"
 msgstr ""
 "26-ბიტიანი მოდელი (პროცესორის სტატუსის რეგისტრი დაკეცილია პროგრამის "
 "მრიცხველში)"
 
-#. !/flag:fastmult
 msgctxt "arm-flag"
 msgid "32x32->64-bit multiplication"
 msgstr "32x32->64-ბიტიანი გამრავლება"
 
-#. !/flag:fpa
 msgctxt "arm-flag"
 msgid "Floating point accelerator"
 msgstr "მცურავწერტილიანი ინსტრუქციების ამაჩქარებელი"
 
-#. !/flag:vfp
 msgctxt "arm-flag"
 msgid "VFP (early SIMD vector floating point instructions)"
 msgstr "VFP (ადრეული SIMD ვექტორული მცურავწერტილიანი ინსტრუქციები)"
 
-#. !/flag:edsp
 msgctxt "arm-flag"
 msgid "DSP extensions (the 'e' variant of the ARM9 CPUs, and all others above)"
 msgstr "DSP გაფართოებები (ARM9 CPU-ების 'e' ვარიანტი და ყველა სხვა ზემოთ)"
 
-#. !/flag:java
 msgctxt "arm-flag"
 msgid "Jazelle (Java bytecode accelerator)"
 msgstr "Jazelle (Java ბაიტკოდის ამაჩქარებელი)"
 
-#. !/flag:iwmmxt
 msgctxt "arm-flag"
 msgid "SIMD instructions similar to Intel MMX"
 msgstr "Intel MMX-ის მსგავსი SIMD ინსტრუქციები"
 
-#. !/flag:crunch
 msgctxt "arm-flag"
 msgid "MaverickCrunch coprocessor (if kernel support enabled)"
 msgstr "MaverickCrunch თანაპროცესორი (თუ ბირთვის მხარდაჭერა ჩართულია)"
 
-#. !/flag:thumbee
 msgctxt "arm-flag"
 msgid "ThumbEE"
 msgstr "ThumbEE"
 
-#. !/flag:neon
 msgctxt "arm-flag"
 msgid "Advanced SIMD/NEON on AArch32"
 msgstr "გაფართოებული SIMD/NEON AArch32-ზე"
 
-#. !/flag:evtstrm
 msgctxt "arm-flag"
 msgid "Kernel event stream using generic architected timer"
 msgstr "ბირთვის მოვლენიების ნაკადი ზოგადი არქიტექტურული ტაიმერის გამოყენებით"
 
-#. !/flag:vfpv3
 msgctxt "arm-flag"
 msgid "VFP version 3"
 msgstr "VFP ვერსია 3"
 
-#. !/flag:vfpv3d16
 msgctxt "arm-flag"
 msgid "VFP version 3 with 16 D-registers"
 msgstr "VFP ვერსია 3 16 D-რეგისტრით"
 
-#. !/flag:vfpv4
 msgctxt "arm-flag"
 msgid "VFP version 4 with fast context switching"
 msgstr "VFP ვერსია 4 სწრაფი კონტექსტის გადართვით"
 
-#. !/flag:vfpd32
 msgctxt "arm-flag"
 msgid "VFP with 32 D-registers"
 msgstr "VFP 32 D-რეგისტრით"
 
-#. !/flag:tls
 msgctxt "arm-flag"
 msgid "TLS register"
 msgstr "TLS რეგისტრი"
 
-#. !/flag:idiva
 msgctxt "arm-flag"
 msgid "SDIV and UDIV hardware division in ARM mode"
 msgstr "SDIV და UDIV აპარატურის განყოფილება ARM რეჟიმში"
 
-#. !/flag:idivt
 msgctxt "arm-flag"
 msgid "SDIV and UDIV hardware division in Thumb mode"
 msgstr "SDIV და UDIV აპარატურის განყოფილება რეჟიმში Thumb"
 
-#. !/flag:lpae
 msgctxt "arm-flag"
 msgid "40-bit Large Physical Address Extension"
 msgstr "40-ბიტიანი დიდი ფიზიკური მისამართის გაფართოება"
 
-#. !/flag:pmull
 msgctxt "arm-flag"
 msgid "64x64->128-bit F2m multiplication (arch>=8)"
 msgstr "64x64->128-ბიტიანი F2m გამრავლება (arch>=8)"
 
-#. !/flag:aes
 msgctxt "arm-flag"
 msgid "Crypto:AES (arch>=8)"
 msgstr "Crypto:AES (arch>=8)"
 
-#. !/flag:sha1
 msgctxt "arm-flag"
 msgid "Crypto:SHA1 (arch>=8)"
 msgstr "Crypto:SHA1 (arch>=8)"
 
-#. !/flag:sha2
 msgctxt "arm-flag"
 msgid "Crypto:SHA2 (arch>=8)"
 msgstr "Crypto:SHA2 (arch>=8)"
 
-#. !/flag:crc32
 msgctxt "arm-flag"
 msgid "CRC32 checksum instructions (arch>=8)"
 msgstr "CRC32 საკონტროლო ჯამის ინსტრუქციები (arch>=8)"
 
-#. !/flag:fp
 msgctxt "arm-flag"
 msgid "Floating-point on AArch64 (arch>=8)"
 msgstr "მცურავმძიმიანი ინსტრუქციები AArch64-ზე (arch>=8)"
 
-#. !/flag:asimd
 msgctxt "arm-flag"
 msgid "Advanced SIMD/NEON on AArch64 (arch>=8)"
 msgstr "გაფართოებული SIMD/NEON AArch64-ზე (arch>=8)"
 
-#. !/flag:atomics
 msgctxt "arm-flag"
 msgid "Atomic instructions on AArch64 (arch>=8)"
 msgstr "ატომური ინსტრუქციები AArch64-ზე (arch>=8)"
 
-#. !/flag:fphp
 msgctxt "arm-flag"
 msgid "Half precision floating point on AArch64 (arch>=8)"
 msgstr "ნახევარსიზუსტიანი მცურავმძიმიანი ინსტრუქციები AArch64-ზე (arch>=8)"
 
-#. !/flag:asimdhp
 msgctxt "arm-flag"
 msgid "Advanced SIMD with BFloat16 on AArch64 (arch>=8)"
 msgstr "დამატებითი SIMD BFloat16-ით AArch64-ზე (arch>=8)"
 
-#. !/flag:cpuid
 msgctxt "arm-flag"
 msgid "CPU features can be read on AArch64 (arch>=8)"
 msgstr "CPU-ის ფუნქციები შეიძლება, წაიკითხოთ AArch64-ზე (arch>=8)"
 
-#. !/flag:asimdrdm
 msgctxt "arm-flag"
 msgid "Advanced SIMD rounding Double MulAcc on AArch64 (arch>=8)"
 msgstr "დამატებითი SIMD დამრგვალება MulAcc AArch64-ზე (arch>=8)"
 
-#. !/flag:jscvt
 msgctxt "arm-flag"
 msgid "JacaScript conversion on AArch64 (arch>=8)"
 msgstr "JavaScript-ის გადაყვანა AArch64-ზე (arch>=8)"
 
-#. !/flag:fcma
 msgctxt "arm-flag"
 msgid "Complex number SIMD on AArch64 (arch>=8)"
 msgstr "კომპლექსური რიცხვების SIMD AArch64-ზე (arch>=8)"
 
-#. !/flag:lrcpc
 msgctxt "arm-flag"
 msgid "Weak release consistency on AArch64 (arch>=8)"
 msgstr "სუსტი რელიზების შეთანხმება AArch64-ზე (arch>=8)"
 
-#. !/flag:dcpop
 msgctxt "arm-flag"
 msgid "Data cache clean to Point of Persistence on AArch64 (arch>=8)"
 msgstr ""
 "AArch64-ზე (arch>=8) მონაცემების კეშის წმენდა, სანამ ინფორმაცია მუდმივად არ "
 "ინახებოდა"
 
-#. !/flag:sha3
 msgctxt "arm-flag"
 msgid "SHA-3 instructions on AArch64 (arch>=8)"
 msgstr "SHA-3 ინსტრუქციები AArch64-ზე (arch>=8)"
 
-#. !/flag:sm3
 msgctxt "arm-flag"
 msgid "SM3 instructions on AArch64 (arch>=8)"
 msgstr "SM3 ინსტრუქციები AArch64-ზე (arch>=8)"
 
-#. !/flag:sm4
 msgctxt "arm-flag"
 msgid "SM4 instructions on AArch64 (arch>=8)"
 msgstr "SM4 ინსტრუქციები AArch64-ზე (arch>=8)"
 
-#. !/flag:asimddp
 msgctxt "arm-flag"
 msgid "SIMD Dot Product on AArch64 (arch>=8)"
 msgstr ""
 "AArch64-ზე SIMD-ს გამოყენებით ვექტორული პროდუქტის გამოთვლა (არქიტექტურის "
 "ვერსია 8 ან მეტი)"
 
-#. !/flag:sha512
 msgctxt "arm-flag"
 msgid "SHA512 instructions on AArch64 (arch>=8)"
 msgstr "SHA512 ინსტრუქციები AArch64-ზე (arch>=8)"
 
-#. !/flag:sve
 msgctxt "arm-flag"
 msgid "Scalable Vector Extension on AArch64 (arch>=8)"
 msgstr "მასშტაბირებადი ვექტორული გაფართოება AArch64-ზე (arch>=8)"
@@ -3237,6 +2899,9 @@ msgstr "ინტერფეისის სიგნალის დონე�
 msgid "Configuration type"
 msgstr "კონფიგურაციის ტიპი"
 
+msgid "Refresh"
+msgstr "განახლება"
+
 msgid "Timings"
 msgstr "დრო"
 
@@ -3791,104 +3456,84 @@ msgstr "მაქს. სიხშირე"
 msgid "Package Information"
 msgstr "პაკეტის ინფორმაცია"
 
-#. !/flag:fpu
 msgctxt "x86-flag"
 msgid "Onboard FPU (floating point support)"
 msgstr "ჩაშენებული FPU (მცურავმძიმიანი ინსტრუქციების მხარდაჭერა)"
 
-#. !/flag:vme
 msgctxt "x86-flag"
 msgid "Virtual 8086 mode enhancements"
 msgstr "ვირტუალური 8086 რეჟიმის გაუმჯობესებები"
 
-#. !/flag:de
 msgctxt "x86-flag"
 msgid "Debugging Extensions (CR4.DE)"
 msgstr "გამართვის გაფართოებები (CR4.DE)"
 
-#. !/flag:pse
 msgctxt "x86-flag"
 msgid "Page Size Extensions (4MB memory pages)"
 msgstr "გვერდის ზომის გაფართოებები (4 მბ მეხსიერების გვერდები)"
 
-#. !/flag:tsc
 msgctxt "x86-flag"
 msgid "Time Stamp Counter (RDTSC)"
 msgstr "დროის შტამპის მთვლელი (RDTSC)"
 
-#. !/flag:msr
 msgctxt "x86-flag"
 msgid "Model-Specific Registers (RDMSR, WRMSR)"
 msgstr "მოდელის სპეციფიკური რეგისტრები (RDMSR, WRMSR)"
 
-#. !/flag:pae
 msgctxt "x86-flag"
 msgid "Physical Address Extensions (support for more than 4GB of RAM)"
 msgstr ""
 "ფიზიკური მისამართის გაფართოებები (4 გბ-ზე მეტი ოპერატიული მეხსიერების "
 "მხარდაჭერა)"
 
-#. !/flag:mce
 msgctxt "x86-flag"
 msgid "Machine Check Exception"
 msgstr "მანქანის შემოწმების გამონაკლისი"
 
-#. !/flag:cx8
 msgctxt "x86-flag"
 msgid "CMPXCHG8 instruction (64-bit compare-and-swap)"
 msgstr "ინსტრუქცია CMPXCHG8 (64-ბიტიანი შეადრება და მიმოცვლა)"
 
-#. !/flag:apic
 msgctxt "x86-flag"
 msgid "Onboard APIC"
 msgstr "ჩაშენებული APIC"
 
-#. !/flag:sep
 msgctxt "x86-flag"
 msgid "SYSENTER/SYSEXIT"
 msgstr "SYSENTER/SYSEXIT"
 
-#. !/flag:mtrr
 msgctxt "x86-flag"
 msgid "Memory Type Range Registers"
 msgstr "მეხსიერების ტიპის დიაპაზონის რეგისტრები"
 
-#. !/flag:pge
 msgctxt "x86-flag"
 msgid "Page Global Enable (global bit in PDEs and PTEs)"
 msgstr "გვერდის გლობალური ჩართვა (გლობალური ბიტი PDE-ებსა და PTE-ებში)"
 
-#. !/flag:mca
 msgctxt "x86-flag"
 msgid "Machine Check Architecture"
 msgstr "მანქანის შემოწმების არქიტექტურა"
 
-#. !/flag:cmov
 msgctxt "x86-flag"
 msgid "CMOV instructions (conditional move) (also FCMOV)"
 msgstr "CMOV ინსტრუქციები (პირობითი გადატანა) (ასევე FCMOV)"
 
-#. !/flag:pat
 msgctxt "x86-flag"
 msgid "Page Attribute Table"
 msgstr "გვერდის ატრიბუტების ცხრილი"
 
-#. !/flag:pse36
 msgctxt "x86-flag"
 msgid "36-bit PSEs (huge pages)"
 msgstr "36-ბიტიანი PSE-ები (უზარმაზარი გვერდები)"
 
-#. !/flag:pn
 msgctxt "x86-flag"
 msgid "Processor serial number"
 msgstr "პროცესორის სერიული ნომერი"
 
-#. !/flag:clflush
 msgctxt "x86-flag"
 msgid "Cache Line Flush instruction"
 msgstr "კეშის ხაზის ჩაწერის ინსტრუქცია"
 
-#. !/flag:dts
 msgctxt "x86-flag"
 msgid ""
 "Debug Store (buffer for debugging and profiling instructions), or "
@@ -3897,49 +3542,40 @@ msgstr ""
 "გამართვის დამახსოვრება (ბუფერი გამართვისა და პროფილირების "
 "ინსტრუქციებისთვის), ან: ციფრული თერმული სენსორი"
 
-#. !/flag:acpi
 msgctxt "x86-flag"
 msgid "ACPI via MSR (temperature monitoring and clock speed modulation)"
 msgstr ""
 "ACPI MSR-ის საშუალებით (ტემპერატურის მონიტორინგი და საათის სიჩქარის "
 "მოდულაცია)"
 
-#. !/flag:mmx
 msgctxt "x86-flag"
 msgid "Multimedia Extensions"
 msgstr "მულტიმედიური გაფართოებები"
 
-#. !/flag:fxsr
 msgctxt "x86-flag"
 msgid "FXSAVE/FXRSTOR, CR4.OSFXSR"
 msgstr "FXSAVE/FXRSTOR, CR4.OSFXSR"
 
-#. !/flag:sse
 msgctxt "x86-flag"
 msgid "Intel SSE vector instructions"
 msgstr "Intel-ის ვექტორული ინსტრუქციები SSE"
 
-#. !/flag:sse2
 msgctxt "x86-flag"
 msgid "SSE2"
 msgstr "SSE2"
 
-#. !/flag:ss
 msgctxt "x86-flag"
 msgid "CPU self snoop"
 msgstr "CPU-ის თვითშემოწმება"
 
-#. !/flag:ht
 msgctxt "x86-flag"
 msgid "Hyper-Threading"
 msgstr "მრავალნაკადიანობა"
 
-#. !/flag:tm
 msgctxt "x86-flag"
 msgid "Automatic clock control (Thermal Monitor)"
 msgstr "საათის ავტომატური კონტროლი (თერმული მონიტორი)"
 
-#. !/flag:ia64
 msgctxt "x86-flag"
 msgid ""
 "Intel Itanium Architecture 64-bit (not to be confused with Intel's 64-bit "
@@ -3949,206 +3585,166 @@ msgstr ""
 "x86 არქიტექტურაში ალმით x86-64 ან \"AMD64\" ბიტით, რომელიც მითითებულია ალმით "
 "lm)"
 
-#. !/flag:pbe
 msgctxt "x86-flag"
 msgid "Pending Break Enable (PBE# pin) wakeup support"
 msgstr "გაღვიძების Pending Break Enable (საკონტაქტო ღერო PBE#) მხარდაჭერა"
 
-#. !/flag:syscall
 msgctxt "x86-flag"
 msgid "SYSCALL (Fast System Call) and SYSRET (Return From Fast System Call)"
 msgstr ""
 "SYSCALL (სწრაფი სისტემური გამოძახება) და SYSRET (სწრაფი სისტემური "
 "გამოძახებიდან დაბრუნება)"
 
-#. !/flag:mp
 msgctxt "x86-flag"
 msgid "Multiprocessing Capable."
 msgstr "მრავალპროცესორიანი კონფიგურაციაში მუშაობის უნარი."
 
-#. !/flag:nx
 msgctxt "x86-flag"
 msgid "Execute Disable"
 msgstr "შესრულების გამორთვა"
 
-#. !/flag:mmxext
 msgctxt "x86-flag"
 msgid "AMD MMX extensions"
 msgstr "გაფართოებები AMD MMX"
 
-#. !/flag:fxsr_opt
 msgctxt "x86-flag"
 msgid "FXSAVE/FXRSTOR optimizations"
 msgstr "FXSAVE/FXRSTOR ოპტიმიზაციები"
 
-#. !/flag:pdpe1gb
 msgctxt "x86-flag"
 msgid "One GB pages (allows hugepagesz=1G)"
 msgstr "ერთგიგაბაიტიანი გვერდები (საშუალებას იძლევა hugepagesz=1G)"
 
-#. !/flag:rdtscp
 msgctxt "x86-flag"
 msgid "Read Time-Stamp Counter and Processor ID"
 msgstr "დროის შტამპის მთვლელისა და პროცესორის ID-ის წაკთხვა"
 
-#. !/flag:lm
 msgctxt "x86-flag"
 msgid "Long Mode (x86-64: amd64, also known as Intel 64, i.e. 64-bit capable)"
 msgstr ""
 "გრძელი რეჟიმი (x86-64: amd64, ასევე ცნობილი, როგორც Intel 64, ანუ შეუძლია 64-"
 "ბიტიანი ოპერაციები)"
 
-#. !/flag:3dnow
 msgctxt "x86-flag"
 msgid "3DNow! (AMD vector instructions, competing with Intel's SSE1)"
 msgstr "3DNow! (AMD ვექტორული ინსტრუქციები, კონკურენცია Intel-ის SSE1-თან)"
 
-#. !/flag:3dnowext
 msgctxt "x86-flag"
 msgid "AMD 3DNow! extensions"
 msgstr "AMD 3DNow! გაფართოებები"
 
-#. !/flag:recovery
 msgctxt "x86-flag"
 msgid "CPU in recovery mode"
 msgstr "CPU აღდგენის რეჟიმშია"
 
-#. !/flag:longrun
 msgctxt "x86-flag"
 msgid "Longrun power control"
 msgstr "Longrun კვების მართვა"
 
-#. !/flag:lrti
 msgctxt "x86-flag"
 msgid "LongRun table interface"
 msgstr "LongRun ცხრილის ინტერფეისი"
 
-#. !/flag:cxmmx
 msgctxt "x86-flag"
 msgid "Cyrix MMX extensions"
 msgstr "გაფართოებები Cyrix MMX"
 
-#. !/flag:k6_mtrr
 msgctxt "x86-flag"
 msgid "AMD K6 nonstandard MTRRs"
 msgstr "AMD K6-ის არასტანდარტული MTRR-ები"
 
-#. !/flag:cyrix_arr
 msgctxt "x86-flag"
 msgid "Cyrix ARRs (= MTRRs)"
 msgstr "Cyrix ARR-ები (= MTRR-ები)"
 
-#. !/flag:centaur_mcr
 msgctxt "x86-flag"
 msgid "Centaur MCRs (= MTRRs)"
 msgstr "Centaur MCR-ის (= MTRR-ები)"
 
-#. !/flag:constant_tsc
 msgctxt "x86-flag"
 msgid "TSC ticks at a constant rate"
 msgstr "TSC მუდმივი სიხშირით წიკწიკებს"
 
-#. !/flag:up
 msgctxt "x86-flag"
 msgid "SMP kernel running on UP"
 msgstr "SMP ბირთვი გაშვებულია UP-ზე"
 
-#. !/flag:art
 msgctxt "x86-flag"
 msgid "Always-Running Timer"
 msgstr "ყოველთვის გაშვებული ტაიმერი"
 
-#. !/flag:arch_perfmon
 msgctxt "x86-flag"
 msgid "Intel Architectural PerfMon"
 msgstr "Intel-ის არქიტექტურული PerfMon"
 
-#. !/flag:pebs
 msgctxt "x86-flag"
 msgid "Precise-Event Based Sampling"
 msgstr "ზუსტი მოვლენაზე დაფუძნებული სემპლინგი"
 
-#. !/flag:bts
 msgctxt "x86-flag"
 msgid "Branch Trace Store"
 msgstr "განტოტვის თვალყურის დევნების საცავი"
 
-#. !/flag:rep_good
 msgctxt "x86-flag"
 msgid "rep microcode works well"
 msgstr "rep მიკროკოდი კარგად მუშაობს"
 
-#. !/flag:acc_power
 msgctxt "x86-flag"
 msgid "AMD accumulated power mechanism"
 msgstr "AMD დაგროვილი სიმძლავრის მექანიზმი"
 
-#. !/flag:nopl
 msgctxt "x86-flag"
 msgid "The NOPL (0F 1F) instructions"
 msgstr "NOPL (0F 1F) ინსტრუქციები"
 
-#. !/flag:xtopology
 msgctxt "x86-flag"
 msgid "cpu topology enum extensions"
 msgstr "პროცესორის ტოპოლოგიის ჩამონათვლის გაფართოებები"
 
-#. !/flag:tsc_reliable
 msgctxt "x86-flag"
 msgid "TSC is known to be reliable"
 msgstr "ცნობილია, რომ TSC საიმედოა"
 
-#. !/flag:nonstop_tsc
 msgctxt "x86-flag"
 msgid "TSC does not stop in C states"
 msgstr "TSC არ ჩერდება C მდგომარეობებში"
 
-#. !/flag:cpuid
 msgctxt "x86-flag"
 msgid "CPU has CPUID instruction itself"
 msgstr "ცენტრალურ პროცესორს აქვს საკუთარი CPUID ინსტრუქცია"
 
-#. !/flag:extd_apicid
 msgctxt "x86-flag"
 msgid "has extended APICID (8 bits)"
 msgstr "აქვს გაფართოებული APICID (8 ბიტი)"
 
-#. !/flag:amd_dcm
 msgctxt "x86-flag"
 msgid "multi-node processor"
 msgstr "მრავალკვანძიანი პროცესორი"
 
-#. !/flag:aperfmperf
 msgctxt "x86-flag"
 msgid "APERFMPERF"
 msgstr "APERFMPERF"
 
-#. !/flag:eagerfpu
 msgctxt "x86-flag"
 msgid "Non lazy FPU restore"
 msgstr "არაზარმაცი FPU-ის აღდგენა"
 
-#. !/flag:nonstop_tsc_s3
 msgctxt "x86-flag"
 msgid "TSC doesn't stop in S3 state"
 msgstr "TSC არ ჩერდება S3 მდგომარეობაში"
 
-#. !/flag:tsc_known_freq
 msgctxt "x86-flag"
 msgid "TSC has known frequency"
 msgstr "TSC-ს აქვს ცნობილი სიხშირე"
 
-#. !/flag:mce_recovery
 msgctxt "x86-flag"
 msgid "CPU has recoverable machine checks"
 msgstr "CPU-ს აქვს აღდგენადი მანქანის შემოწმებები"
 
-#. !/flag:pni
 msgctxt "x86-flag"
 msgid "SSE-3 (\"Prescott New Instructions\")"
 msgstr "SSE-3 (\"Prescott ახალი ინსტრუქციები\")"
 
-#. !/flag:pclmulqdq
 msgctxt "x86-flag"
 msgid ""
 "Perform a Carry-Less Multiplication of Quadword instruction - accelerator "
@@ -4157,107 +3753,86 @@ msgstr ""
 "შესრულდეს კვადვორდის გამრავლების ინსტრუქცია, რომელსაც არ სჭირდება გადატანა - "
 "GCM-ისთვის განკუთვნილი დაჩქარებელი"
 
-#. !/flag:dtes64
 msgctxt "x86-flag"
 msgid "64-bit Debug Store"
 msgstr "64-ბიტიანი გამართვის საცავი"
 
-#. !/flag:monitor
 msgctxt "x86-flag"
 msgid "Monitor/Mwait support (Intel SSE3 supplements)"
 msgstr "მონიტორინგის/მოლოდინის ფუნქციის მხარდაჭერა (Intel SSE3 დანამატები)"
 
-#. !/flag:ds_cpl
 msgctxt "x86-flag"
 msgid "CPL Qual. Debug Store"
 msgstr "CPL კვალიფიკაცია. შეცდომების გამოსწორების მაღაზია"
 
-#. !/flag:vmx
 msgctxt "x86-flag"
 msgid "Hardware virtualization, Intel VMX"
 msgstr "აპარატული ვირტუალიზაცია, Intel VMX"
 
-#. !/flag:smx
 msgctxt "x86-flag"
 msgid "Safer mode TXT (TPM support)"
 msgstr "უსაფრთხო რეჟიმი TXT (TPM მხარდაჭერა)"
 
-#. !/flag:est
 msgctxt "x86-flag"
 msgid "Enhanced SpeedStep"
 msgstr "გაფართოებული SpeedStep"
 
-#. !/flag:tm2
 msgctxt "x86-flag"
 msgid "Thermal Monitor 2"
 msgstr "თერმული მონიტორი 2"
 
-#. !/flag:ssse3
 msgctxt "x86-flag"
 msgid "Supplemental SSE-3"
 msgstr "დამატებითი SSE-3"
 
-#. !/flag:cid
 msgctxt "x86-flag"
 msgid "Context ID"
 msgstr "კონტექსტის ID"
 
-#. !/flag:sdbg
 msgctxt "x86-flag"
 msgid "silicon debug"
 msgstr "სილიციუმის გამართვა"
 
-#. !/flag:fma
 msgctxt "x86-flag"
 msgid "Fused multiply-add"
 msgstr "შერწყმული გამრავლება-მიმატება"
 
-#. !/flag:cx16
 msgctxt "x86-flag"
 msgid "CMPXCHG16B"
 msgstr "CMPXCHG16B"
 
-#. !/flag:xtpr
 msgctxt "x86-flag"
 msgid "Send Task Priority Messages"
 msgstr "შეტყობინების გაგზავნა ამოცანის პრიორიტეტის შესახებ"
 
-#. !/flag:pdcm
 msgctxt "x86-flag"
 msgid "Performance Capabilities"
 msgstr "წარმადობის შესაძლებლობები"
 
-#. !/flag:pcid
 msgctxt "x86-flag"
 msgid "Process Context Identifiers"
 msgstr "პროცესის კონტექსტის იდენტიფიკატორები"
 
-#. !/flag:dca
 msgctxt "x86-flag"
 msgid "Direct Cache Access"
 msgstr "პირდაპირი წვდომა კეშზე"
 
-#. !/flag:sse4_1
 msgctxt "x86-flag"
 msgid "SSE-4.1"
 msgstr "SSE-4.1"
 
-#. !/flag:sse4_2
 msgctxt "x86-flag"
 msgid "SSE-4.2"
 msgstr "SSE-4.2"
 
-#. !/flag:x2apic
 msgctxt "x86-flag"
 msgid "x2APIC"
 msgstr "x2APIC"
 
-#. !/flag:movbe
 msgctxt "x86-flag"
 msgid "Move Data After Swapping Bytes instruction"
 msgstr "ბაიტების გადაადგილების შემდეგ, გადაიტანეთ მონაცემები"
 
-#. !/flag:popcnt
 msgctxt "x86-flag"
 msgid ""
 "Return the Count of Number of Bits Set to 1 instruction (Hamming weight, "
@@ -4270,132 +3845,107 @@ msgctxt "x86-flag"
 msgid "Tsc deadline timer"
 msgstr "Tsc-ის საბოლოო ვადის დროისმრიცხველი"
 
-#. !/flag:aes
 msgctxt "x86-flag"
 msgid "Advanced Encryption Standard"
 msgstr "წინასწარი დაშიფრვის სტანდარტი"
 
-#. !/flag:aes-ni
 msgctxt "x86-flag"
 msgid "Advanced Encryption Standard (New Instructions)"
 msgstr "წინასწარი დაშიფრვის სტანდარტი (ახალი ინსტრუქციები)"
 
-#. !/flag:xsave
 msgctxt "x86-flag"
 msgid "Save Processor Extended States: also provides XGETBY,XRSTOR,XSETBY"
 msgstr ""
 "პროცესორის გაფართოებული მდგომარეობების შენახვა: ასევე უზრუნველყოფს XGETBY, "
 "XRSTOR, XSETBY ფუნქციებს"
 
-#. !/flag:avx
 msgctxt "x86-flag"
 msgid "Advanced Vector Extensions"
 msgstr "წინასწარი ვექტორული გაფართოებები"
 
-#. !/flag:f16c
 msgctxt "x86-flag"
 msgid "16-bit fp conversions (CVT16)"
 msgstr "16-ბიტიანი ტიპის გარდაქმნა (CVT16)"
 
-#. !/flag:rdrand
 msgctxt "x86-flag"
 msgid "Read Random Number from hardware random number generator instruction"
 msgstr ""
 "კითხეთ შემთხვევითი რიცხვი აპარატული შემთხვევითი რიცხვების გენერატორიდან"
 
-#. !/flag:hypervisor
 msgctxt "x86-flag"
 msgid "Running on a hypervisor"
 msgstr "გაშვებულია ჰიპერვიზორზე"
 
-#. !/flag:rng
 msgctxt "x86-flag"
 msgid "Random Number Generator present (xstore)"
 msgstr "რანდომური რიცხვების გენერატორი აქტიურია (xstore)"
 
-#. !/flag:rng_en
 msgctxt "x86-flag"
 msgid "Random Number Generator enabled"
 msgstr "რანდომური რიცხვების გენერატორი ჩართულია"
 
-#. !/flag:ace
 msgctxt "x86-flag"
 msgid "on-CPU crypto (xcrypt)"
 msgstr "ცენტრალურ პროცესორზე დაფუძნებული კრიპტოგრაფიული ოპერაციები (xcrypt)"
 
-#. !/flag:ace_en
 msgctxt "x86-flag"
 msgid "on-CPU crypto enabled"
 msgstr "ცენტრალურ პროცესორზე დაფუძნებული კრიპტოგრაფიული ფუნქცია ჩართულია"
 
-#. !/flag:ace2
 msgctxt "x86-flag"
 msgid "Advanced Cryptography Engine v2"
 msgstr "წინასწარი კრიპტოგრაფიული სისტემა, ვერსია 2"
 
-#. !/flag:ace2_en
 msgctxt "x86-flag"
 msgid "ACE v2 enabled"
 msgstr "ACE v2 ჩართულია"
 
-#. !/flag:phe
 msgctxt "x86-flag"
 msgid "PadLock Hash Engine"
 msgstr "პადლოკის ჰეშ-ძრავა"
 
-#. !/flag:phe_en
 msgctxt "x86-flag"
 msgid "PHE enabled"
 msgstr "PHE ჩართულია"
 
-#. !/flag:pmm
 msgctxt "x86-flag"
 msgid "PadLock Montgomery Multiplier"
 msgstr "პადლოკი, მონტგომერის მრავლებელი"
 
-#. !/flag:pmm_en
 msgctxt "x86-flag"
 msgid "PMM enabled"
 msgstr "PMM ჩართულია"
 
-#. !/flag:lahf_lm
 msgctxt "x86-flag"
 msgid "Load AH from Flags (LAHF) and Store AH into Flags (SAHF) in long mode"
 msgstr ""
 "დატვირთეთ AH რეგისტრში სტატუსის ბიტებიდან (LAHF) და შეინახეთ AH რეგისტრის "
 "მნიშვნელობა სტატუსის ბიტებში (SAHF) ხანგრძლივ რეჟიმში"
 
-#. !/flag:cmp_legacy
 msgctxt "x86-flag"
 msgid "If yes HyperThreading not valid"
 msgstr "დიახ, თუ პასუხია, ჰიპერთრედინგი არ არის აქტიური"
 
-#. !/flag:svm
 msgctxt "x86-flag"
 msgid "\"Secure virtual machine\": AMD-V"
 msgstr "„თქვენი ვირტუალური მანქანა“ MD-V"
 
-#. !/flag:extapic
 msgctxt "x86-flag"
 msgid "Extended APIC space"
 msgstr "გაფართოებული APIC სივრცე"
 
-#. !/flag:cr8_legacy
 msgctxt "x86-flag"
 msgid "CR8 in 32-bit mode"
 msgstr "CR8, 32-ბიტიან რეჟიმში"
 
-#. !/flag:abm
 msgctxt "x86-flag"
 msgid "Advanced Bit Manipulation"
 msgstr "წინასწარი ბიტური ოპერაციები"
 
-#. !/flag:sse4a
 msgctxt "x86-flag"
 msgid "SSE-4A"
 msgstr "SSE-4A"
 
-#. !/flag:misalignsse
 msgctxt "x86-flag"
 msgid ""
 "indicates if a GP exception is generated when some legacy SSE instructions "
@@ -4404,12 +3954,10 @@ msgstr ""
 "აღნიშნავს, წარმოიქმნება თუ არა GP გამონაკლისი, როდესაც ზოგიერთი ძველი SSE "
 "ინსტრუქცია არასწორად ფორმატირებული მონაცემებზე მუშაობს"
 
-#. !/flag:3dnowprefetch
 msgctxt "x86-flag"
 msgid "3DNow prefetch instructions"
 msgstr "3DNow-ის წინასწარი მითითებები"
 
-#. !/flag:osvw
 msgctxt "x86-flag"
 msgid ""
 "indicates OS Visible Workaround, which allows the OS to work around "
@@ -4418,676 +3966,541 @@ msgstr ""
 "ეს მიუთითებს OS-ის მიერ გამოყენებულ გამოსავალზე, რომელიც OS-ს საშუალებას "
 "აძლევს, თავიდან აიცილოს პროცესორის შეცდომები."
 
-#. !/flag:ibs
 msgctxt "x86-flag"
 msgid "Instruction Based Sampling"
 msgstr "ინსტრუქციებზე დაფუძნებული შერჩევა"
 
-#. !/flag:xop
 msgctxt "x86-flag"
 msgid "extended AVX instructions"
 msgstr "გაფართოებული AVX ინსტრუქციები"
 
-#. !/flag:skinit
 msgctxt "x86-flag"
 msgid "SKINIT/STGI instructions"
 msgstr "ინსტრუქციები SKINIT/STGI"
 
-#. !/flag:wdt
 msgctxt "x86-flag"
 msgid "Watchdog timer"
 msgstr "მეთვალყურე ტაიმერი"
 
-#. !/flag:lwp
 msgctxt "x86-flag"
 msgid "Light Weight Profiling"
 msgstr "მცირე წონის პროფილირება"
 
-#. !/flag:fma4
 msgctxt "x86-flag"
 msgid "4 operands MAC instructions"
 msgstr "4 ოპერანდის MAC ინსტრუქციები"
 
-#. !/flag:tce
 msgctxt "x86-flag"
 msgid "translation cache extension"
 msgstr "თარგმანის კეშის დანამატი"
 
-#. !/flag:nodeid_msr
 msgctxt "x86-flag"
 msgid "NodeId MSR"
 msgstr "ვუზლის იდენტიფიკატორი, MSR"
 
-#. !/flag:tbm
 msgctxt "x86-flag"
 msgid "Trailing Bit Manipulation"
 msgstr "მწვეტი ბიტების მანიპულირება"
 
-#. !/flag:topoext
 msgctxt "x86-flag"
 msgid "Topology Extensions CPUID leafs"
 msgstr "ტოპოლოგიის გაფართოებები, CPUID-ის ფილიალები"
 
-#. !/flag:perfctr_core
 msgctxt "x86-flag"
 msgid "Core Performance Counter Extensions"
 msgstr "ძირითადი მუშაობის მონიტორინგის დანამატები"
 
-#. !/flag:perfctr_nb
 msgctxt "x86-flag"
 msgid "NB Performance Counter Extensions"
 msgstr "შენიშვნა: მუშაობის მონიტორინგის გაფართოებები"
 
-#. !/flag:bpext
 msgctxt "x86-flag"
 msgid "data breakpoint extension"
 msgstr "მონაცემების შეწყვეტის დამატება"
 
-#. !/flag:ptsc
 msgctxt "x86-flag"
 msgid "performance time-stamp counter"
 msgstr "შესრულების დროის მარკირების გამომთვლელი"
 
-#. !/flag:perfctr_l2
 msgctxt "x86-flag"
 msgid "L2 Performance Counter Extensions"
 msgstr "L2-ის მუშაობის მონიტორინგის დანამატები"
 
-#. !/flag:mwaitx
 msgctxt "x86-flag"
 msgid "MWAIT extension (MONITORX/MWAITX)"
 msgstr "MWAIT დანამატი (MONITORX/MWAITX)"
 
-#. !/flag:cpb
 msgctxt "x86-flag"
 msgid "Intel CPUID Faulting"
 msgstr "Intel CPUID-ში ხარვეზი აღმოჩნდა"
 
-#. !/flag:cpb
 msgctxt "x86-flag"
 msgid "AMD Core Performance Boost"
 msgstr "AMD-ს პროცესორის მუშაობის გაუმჯობესება"
 
-#. !/flag:epb
 msgctxt "x86-flag"
 msgid "IA32_ENERGY_PERF_BIAS support"
 msgstr "IA32_ENERGY_PERF_BIAS-ის მხარდაჭერა"
 
-#. !/flag:hw_pstate
 msgctxt "x86-flag"
 msgid "AMD HW-PState"
 msgstr "AMD-ს აპარატული სიმძლავრის მართვის მდგომარეობა"
 
-#. !/flag:proc_feedback
 msgctxt "x86-flag"
 msgid "AMD ProcFeedbackInterface"
 msgstr "AMD-ს პროცესორის უკეთებების ინტერფეისი"
 
-#. !/flag:intel_pt
 msgctxt "x86-flag"
 msgid "Intel Processor Tracing"
 msgstr "ინტელის პროცესორის ტრასირების ფუნქცია"
 
-#. !/flag:pti
 msgctxt "x86-flag"
 msgid "Kernel PAge Table Isolation Enabled"
 msgstr "ბირთვის გვერდის ცხრილის იზოლაცია ჩართულია"
 
-#. !/flag:ibrs
 msgctxt "x86-flag"
 msgid "Set/clear IBRS on kernel entry/exit"
 msgstr "დააყენე/გააუქმე IBRS, როდესაც სისტემა შედის/გამოდის კერნელიდან"
 
-#. !/flag:ssbd
 msgctxt "x86-flag"
 msgid "Speculative Store Bypass Disable"
 msgstr "სპეკულაციური კვეთის გვერდის ავლითობის გამორთვა"
 
-#. !/flag:ibrs
 msgctxt "x86-flag"
 msgid "Indirect Branch Restricted Speculation"
 msgstr "უშუალო ფილიალის შეზღუდული სპეკულაცია"
 
-#. !/flag:ibpb
 msgctxt "x86-flag"
 msgid "Indirect Branch Prediction Barrier without guaranteed RSB flush"
 msgstr ""
 "უშუალო ფილიალის პროგნოზირების ბარიერი, რომელსაც არ აქვს გარანტირებული RSB-ის "
 "გაწმენდა"
 
-#. !/flag:stibp
 msgctxt "x86-flag"
 msgid "Single Thread Indirect Branch Predictors"
 msgstr "ერთხაზიანი პროცესორის არაპირდაპირი გადახრის პროგნოზირების მექანიზმები"
 
-#. !/flag:ibrs_enhanced
 msgctxt "x86-flag"
 msgid "Enhanced IBRS"
 msgstr "გაუმჯობესებული IBRS"
 
-#. !/flag:tpr_shadow
 msgctxt "x86-flag"
 msgid "Intel TPR Shadow"
 msgstr "ინტელის TPR ჩრდილოვანი რეჟიმი"
 
-#. !/flag:vnmi
 msgctxt "x86-flag"
 msgid "Intel Virtual NMI"
 msgstr "Intel ვირტუალური NMI"
 
-#. !/flag:flexpriority
 msgctxt "x86-flag"
 msgid "Intel FlexPriority"
 msgstr "Intel FlexPriority"
 
-#. !/flag:ept
 msgctxt "x86-flag"
 msgid "Intel Extended Page Table"
 msgstr "Intel გაფართოებული გვერდის ცხრილი"
 
-#. !/flag:vpid
 msgctxt "x86-flag"
 msgid "Intel Virtual Processor ID"
 msgstr "Intel ვირტუალური პროცესორის ID"
 
-#. !/flag:vmmcall
 msgctxt "x86-flag"
 msgid "prefer VMMCALL to VMCALL"
 msgstr "VMMCALL-ს VMCALL-ზე ვანიჭებ უპირატესობას"
 
-#. !/flag:ept_ad
 msgctxt "x86-flag"
 msgid "Intel Extended Page Table access-dirty bit"
 msgstr "ინტელის გაფართოებული გვერდის ცხრილის წვდომა - „მტევადი“ ბიტი"
 
-#. !/flag:avx512_bf16
 msgctxt "x86-flag"
 msgid "AVX512 BFLOAT16 instructions"
 msgstr "AVX512 BFLOAT16 ინსტრუქციები"
 
-#. !/flag:fsgsbase
 msgctxt "x86-flag"
 msgid "{RD/WR}{FS/GS}BASE instructions"
 msgstr "{RD/WR}{FS/GS} ბაზის ინსტრუქციები"
 
-#. !/flag:tsc_adjust
 msgctxt "x86-flag"
 msgid "TSC adjustment MSR"
 msgstr "TSC-ის კორექტირება, MSR"
 
-#. !/flag:sgx
 msgctxt "x86-flag"
 msgid "Software Guard Extensions"
 msgstr "პროგრამული უსაფრთხოების დანამატები"
 
-#. !/flag:bmi1
 msgctxt "x86-flag"
 msgid "1st group bit manipulation extensions"
 msgstr "პირველი ჯგუფის ბიტური ოპერაციების დამატებები"
 
-#. !/flag:hle
 msgctxt "x86-flag"
 msgid "Hardware Lock Elision"
 msgstr "აპარატული ჩანაწერის მოცილება"
 
-#. !/flag:avx2
 msgctxt "x86-flag"
 msgid "AVX2 instructions"
 msgstr "ინსტრუქციები AVX2"
 
-#. !/flag:smep
 msgctxt "x86-flag"
 msgid "Supervisor Mode Execution Protection"
 msgstr "მეთვალყურე რეჟიმში შესრულების დაცვა"
 
-#. !/flag:bmi2
 msgctxt "x86-flag"
 msgid "2nd group bit manipulation extensions"
 msgstr "მეორე ჯგუფის ბიტური ოპერაციების დამატებები"
 
-#. !/flag:erms
 msgctxt "x86-flag"
 msgid "Enhanced REP MOVSB/STOSB"
 msgstr "გაუმჯობესებული REP MOVSB/STOSB"
 
-#. !/flag:invpcid
 msgctxt "x86-flag"
 msgid "Invalidate Processor Context ID"
 msgstr "პროცესორის კონტექსტის იდენტიფიკატორის გაუქმება"
 
-#. !/flag:invpcid_single
 msgctxt "x86-flag"
 msgid "Invalidate Processor Context ID (Single)"
 msgstr "პროცესორის კონტექსტის იდენტიფიკატორის გაუქმება (ერთჯერადი)"
 
-#. !/flag:rtm
 msgctxt "x86-flag"
 msgid "Restricted Transactional Memory"
 msgstr "შეზღუდული ტრანზაქციული მეხსიერება"
 
-#. !/flag:cqm
 msgctxt "x86-flag"
 msgid "Cache QoS Monitoring"
 msgstr "ქეშის QoS მონიტორინგი"
 
-#. !/flag:mpx
 msgctxt "x86-flag"
 msgid "Memory Protection Extension"
 msgstr "მეხსიერების დაცვის დანამატი"
 
-#. !/flag:avx512f
 msgctxt "x86-flag"
 msgid "AVX-512 foundation"
 msgstr "AVX-512 ძირიტადი"
 
-#. !/flag:avx512dq
 msgctxt "x86-flag"
 msgid "AVX-512 Double/Quad instructions"
 msgstr "AVX-512 ორმაგი/ოთხმაგი ინსტრუქციები"
 
-#. !/flag:rdseed
 msgctxt "x86-flag"
 msgid "The RDSEED instruction"
 msgstr "RDSEED ინსტრუქცია"
 
-#. !/flag:adx
 msgctxt "x86-flag"
 msgid "The ADCX and ADOX instructions"
 msgstr "ADCX და ADOX ინსტრუქციები"
 
-#. !/flag:smap
 msgctxt "x86-flag"
 msgid "Supervisor Mode Access Prevention"
 msgstr "მეთვალყურე რეჟიმში წვდომის შეზღუდვა"
 
-#. !/flag:avx512ifma
 msgctxt "x86-flag"
 msgid "AVX-512 Integer Fused Multiply-Add instructions"
 msgstr "AVX-512 მთელი რიცხვების გამრავლების და შეკრების ინსტრუქციები"
 
-#. !/flag:clflushopt
 msgctxt "x86-flag"
 msgid "CLFLUSHOPT instruction"
 msgstr "ინსტრუქცია CLFLUSHOPT"
 
-#. !/flag:clwb
 msgctxt "x86-flag"
 msgid "CLWB instruction"
 msgstr "ინსტრუქცია CLWB"
 
-#. !/flag:avx512pf
 msgctxt "x86-flag"
 msgid "AVX-512 Prefetch"
 msgstr "AVX-512 წინასწარი გამოთხოვა"
 
-#. !/flag:avx512er
 msgctxt "x86-flag"
 msgid "AVX-512 Exponential and Reciprocal"
 msgstr "AVX-512 ექსპონენციალური და ორმხრივი"
 
-#. !/flag:avx512cd
 msgctxt "x86-flag"
 msgid "AVX-512 Conflict Detection"
 msgstr "AVX-512 კონფლიქტის გამოვლენა"
 
-#. !/flag:sha_ni
 msgctxt "x86-flag"
 msgid "SHA1/SHA256 Instruction Extensions"
 msgstr "SHA1/SHA256 ინსტრუქციების დამატებები"
 
-#. !/flag:avx512bw
 msgctxt "x86-flag"
 msgid "AVX-512 Byte/Word instructions"
 msgstr "AVX-512 ბაიტი/სიტყვის ინსტრუქციები"
 
-#. !/flag:avx512vl
 msgctxt "x86-flag"
 msgid "AVX-512 128/256 Vector Length extensions"
 msgstr "AVX-512 128/256 ვექტორული სიგრძის გაფართოებები"
 
-#. !/flag:md_clear
 msgctxt "x86-flag"
 msgid "VERW clears CPU buffers"
 msgstr "VERW ცენტრალური პროცესორის ბუფერებს წმენდს"
 
-#. !/flag:flush_l1d
 msgctxt "x86-flag"
 msgid "Flush L1D cache"
 msgstr "L1D კეშის გაწმენდა"
 
-#. !/flag:arch_capabilities
 msgctxt "x86-flag"
 msgid "IA32_ARCH_CAPABILITIES MSR (Intel)"
 msgstr "IA32_ARCH_CAPABILITIES MSR (ინტელი)"
 
-#. !/flag:xsaveopt
 msgctxt "x86-flag"
 msgid "Optimized XSAVE"
 msgstr "ოპტიმიზებული XSAVE"
 
-#. !/flag:xsavec
 msgctxt "x86-flag"
 msgid "XSAVEC"
 msgstr "XSAVEC"
 
-#. !/flag:xgetbv1
 msgctxt "x86-flag"
 msgid "XGETBV with ECX = 1"
 msgstr "XGETBV with ECX = 1"
 
-#. !/flag:xsaves
 msgctxt "x86-flag"
 msgid "XSAVES/XRSTORS"
 msgstr "XSAVES/XRSTORS"
 
-#. !/flag:cqm_llc
 msgctxt "x86-flag"
 msgid "LLC QoS"
 msgstr "LLC QoS"
 
-#. !/flag:cqm_occup_llc
 msgctxt "x86-flag"
 msgid "LLC occupancy monitoring"
 msgstr "სსკ-ს მიერ შენობის გამოყენების მონიტორინგი"
 
-#. !/flag:cqm_mbm_total
 msgctxt "x86-flag"
 msgid "LLC total MBM monitoring"
 msgstr "სსკ-ს მთლიანი MBM მონიტორინგი"
 
-#. !/flag:cqm_mbm_local
 msgctxt "x86-flag"
 msgid "LLC local MBM monitoring"
 msgstr "შპს, ადგილობრივი MBM მონიტორინგი"
 
-#. !/flag:split_lock_detect
 msgctxt "x86-flag"
 msgid "AC for split lock"
 msgstr "გაყოფილი საკეტისთვის AC"
 
-#. !/flag:clzero
 msgctxt "x86-flag"
 msgid "CLZERO instruction"
 msgstr "CLZERO ინსტრუქცია"
 
-#. !/flag:irperf
 msgctxt "x86-flag"
 msgid "instructions retired performance counter"
 msgstr "ინსტრუქცია, რომელიც აღარ გამოიყენება, შესრულების მრიცხველი"
 
-#. !/flag:xsaveerptr
 msgctxt "x86-flag"
 msgid "Always save/restore FP error pointers"
 msgstr "ყოველთვის შეინახეთ/восტანოვეთ FP შეცდომების მაჩვენებლები"
 
-#. !/flag:wbnoinvd
 msgctxt "x86-flag"
 msgid "WBNOINVD instruction"
 msgstr "WBNOINVD ინსტრუქცია"
 
-#. !/flag:dtherm
 msgctxt "x86-flag"
 msgid "digital thermal sensor"
 msgstr "ციფრული თერმული სენსორი"
 
-#. !/flag:ida
 msgctxt "x86-flag"
 msgid "Intel Dynamic Acceleration"
 msgstr "Intel-ის დინამიკური აჩქარება"
 
-#. !/flag:arat
 msgctxt "x86-flag"
 msgid "Always Running APIC Timer"
 msgstr "APIC-ის ტაიმერი მუდმივად აქტიურია"
 
-#. !/flag:pln
 msgctxt "x86-flag"
 msgid "Intel Power Limit Notification"
 msgstr "ინტელის სიმძლავრის ლიმიტის შესახებ შეტყობინება"
 
-#. !/flag:pts
 msgctxt "x86-flag"
 msgid "Intel Package Thermal Status"
 msgstr "ინტელის პროცესორის თერმული მდგომარეობა"
 
-#. !/flag:hwp
 msgctxt "x86-flag"
 msgid "Intel Hardware P-states"
 msgstr "ინტელის პროცესორების ენერგოეფექტურობის რეჟიმები (P-სტატუსები)"
 
-#. !/flag:hwp_notify
 msgctxt "x86-flag"
 msgid "HWP notification"
 msgstr "HWP შეტყობინება"
 
-#. !/flag:hwp_act_window
 msgctxt "x86-flag"
 msgid "HWP Activity Window"
 msgstr "HWP აქტივობის ფანჯარა"
 
-#. !/flag:hwp_epp
 msgctxt "x86-flag"
 msgid "HWP Energy Performance Preference"
 msgstr "HWP ენერგოეფექტურობის უპირატესობა"
 
-#. !/flag:hwp_pkg_req
 msgctxt "x86-flag"
 msgid "HWP package-level request"
 msgstr "HWP პაკეტის დონეზე მოთხოვნა"
 
-#. !/flag:npt
 msgctxt "x86-flag"
 msgid "AMD Nested Page Table support"
 msgstr "AMD-ის მხარდაჭერა ჩანერგებული გვერდის ცხრილებისთვის"
 
-#. !/flag:lbrv
 msgctxt "x86-flag"
 msgid "AMD LBR Virtualization support"
 msgstr "AMD LBR ვირტუალიზაციის მხარდაჭერა"
 
-#. !/flag:svm_lock
 msgctxt "x86-flag"
 msgid "AMD SVM locking MSR"
 msgstr "AMD SVM-ის დაბლოკვა MSR-ში"
 
-#. !/flag:nrip_save
 msgctxt "x86-flag"
 msgid "AMD SVM next_rip save"
 msgstr "AMD SVM, შემდეგი RIP, შენახვა"
 
-#. !/flag:tsc_scale
 msgctxt "x86-flag"
 msgid "AMD TSC scaling support"
 msgstr "AMD TSC-ის მასშტაბირების მხარდაჭერა"
 
-#. !/flag:vmcb_clean
 msgctxt "x86-flag"
 msgid "AMD VMCB clean bits support"
 msgstr "AMD VMCB-ის სისუფთავის ბიტების მხარდაჭერა"
 
-#. !/flag:flushbyasid
 msgctxt "x86-flag"
 msgid "AMD flush-by-ASID support"
 msgstr "AMD-ის მხარდაჭერა ASID-ზე დაფუძნებული კეშის განახლების მექანიზმისთვის"
 
-#. !/flag:decodeassists
 msgctxt "x86-flag"
 msgid "AMD Decode Assists support"
 msgstr "AMD-ის დეკოდირების დახმარების ფუნქცია მხარდაჭერილია"
 
-#. !/flag:pausefilter
 msgctxt "x86-flag"
 msgid "AMD filtered pause intercept"
 msgstr "AMD-მ შეაჩერა და გადასცა ინფორმაცია"
 
-#. !/flag:pfthreshold
 msgctxt "x86-flag"
 msgid "AMD pause filter threshold"
 msgstr "AMD-ის დენოისინგის ფილტრის მინიმალური მნიშვნელობა"
 
-#. !/flag:avic
 msgctxt "x86-flag"
 msgid "Virtual Interrupt Controller"
 msgstr "ვირტუალური წყვეტების კონტროლერი"
 
-#. !/flag:v_vmsave_vmload
 msgctxt "x86-flag"
 msgid "Virtual VMSAVE VMLOAD"
 msgstr "ვირტუალური VMSAVE VMLOAD"
 
-#. !/flag:avx512vbmi
 msgctxt "x86-flag"
 msgid "AVX512 Vector Bit Manipulation instructions"
 msgstr "AVX512 ვექტორული ბიტური ოპერაციების ინსტრუქციები"
 
-#. !/flag:umip
 msgctxt "x86-flag"
 msgid "User Mode Instruction Protection"
 msgstr "მომხმარებლის რეჟიმში ინსტრუქციების დაცვა"
 
-#. !/flag:pku
 msgctxt "x86-flag"
 msgid "Protection Keys for Userspace"
 msgstr "მომხმარებლის სივრცისთვის დაცვის გასაღებები"
 
-#. !/flag:ospke
 msgctxt "x86-flag"
 msgid "OS Protection Keys Enable"
 msgstr "ოპერაციული სისტემის დაცვის გასაღები ჩართულია"
 
-#. !/flag:avx512_vbmi2
 msgctxt "x86-flag"
 msgid "Additional AVX512 Vector Bit Manipulation instructions"
 msgstr "დამატებითი AVX512 ვექტორული ბიტური ოპერაციების ინსტრუქციები"
 
-#. !/flag:gfni
 msgctxt "x86-flag"
 msgid "Galois Field New instructions"
 msgstr "გალუას ველის ახალი ინსტრუქციები"
 
-#. !/flag:vaes
 msgctxt "x86-flag"
 msgid "Vector AES"
 msgstr "ვექტორული AES"
 
-#. !/flag:vpclmulqdq
 msgctxt "x86-flag"
 msgid "Carry-Less Multiplication Double QuadWord"
 msgstr "გადატანის გარეშე გამრავლების ორმაგი კვადსიტყვა"
 
-#. !/flag:avx512_vnni
 msgctxt "x86-flag"
 msgid "Vector Neural Network Instructions"
 msgstr "ვექტორული ნერვული ქსელის ინსტრუქციები"
 
-#. !/flag:avx512_bitalg
 msgctxt "x86-flag"
 msgid "Support for VPOPCNT[B,W] and VPSHUF-BITQMB instructions"
 msgstr "VPOPCNT[B,W] და VPSHUF-BITQMB ინსტრუქციების მხარდაჭერა"
 
-#. !/flag:avx512_vpopcntdq
 msgctxt "x86-flag"
 msgid "POPCNT for vectors of DW/DQ"
 msgstr "DW/DQ ვექტორებისთვის POPCNT"
 
-#. !/flag:rdpid
 msgctxt "x86-flag"
 msgid "RDPID instruction"
 msgstr "RDPID ინსტრუქცია"
 
-#. !/flag:sgx_lc
 msgctxt "x86-flag"
 msgid "Software Guard Extensions Launch Control"
 msgstr "პროგრამული უსაფრთხოების დანამატების გაშვების კონტროლი"
 
-#. !/flag:overflow_recov
 msgctxt "x86-flag"
 msgid "MCA overflow recovery support"
 msgstr "MCA-ს გადატვირთვის ფუნქციის მხარდაჭერა"
 
-#. !/flag:succor
 msgctxt "x86-flag"
 msgid "uncorrectable error containment and recovery"
 msgstr "უუარებელი შეცდომების აღმოფხვრა და აღდგენა"
 
-#. !/flag:smca
 msgctxt "x86-flag"
 msgid "Scalable MCA"
 msgstr "მასშტაბირებადი MCA"
 
-#. !/flag:fsrm
 msgctxt "x86-flag"
 msgid "Fast Short Rep Mov"
 msgstr "სწრაფი, მოკლე, განმეორებადი მოძრაობა"
 
-#. !/bug:f00f
 msgctxt "x86-flag"
 msgid "Intel F00F bug"
 msgstr "Intel F00F შეცდომა"
 
-#. !/bug:fdiv
 msgctxt "x86-flag"
 msgid "FPU FDIV"
 msgstr "FPU FDIV"
 
-#. !/bug:coma
 msgctxt "x86-flag"
 msgid "Cyrix 6x86 coma"
 msgstr "Cyrix 6x86 მძიმე"
 
-#. !/bug:tlb_mmatch
 msgctxt "x86-flag"
 msgid "AMD Erratum 383"
 msgstr "AMD ერატა 383"
 
-#. !/bug:apic_c1e
-#. !/bug:amd_e400
 msgctxt "x86-flag"
 msgid "AMD Erratum 400"
 msgstr "AMD ერატა 400"
 
-#. !/bug:11ap
 msgctxt "x86-flag"
 msgid "Bad local APIC aka 11AP"
 msgstr "ხარაბებული ადგილობრივი APIC, იგივე 11AP"
 
-#. !/bug:fxsave_leak
 msgctxt "x86-flag"
 msgid "FXSAVE leaks FOP/FIP/FOP"
 msgstr "FXSAVE-ის გამო, FOP/FIP/FOP-ის მონაცემები შესაძლოა გაჟონოს"
 
-#. !/bug:clflush_monitor
 msgctxt "x86-flag"
 msgid "AAI65, CLFLUSH required before MONITOR"
 msgstr "AAI65, მონიტორის გამოყენებამდე აუცილებელია CLFLUSH-ის გააქტიურება"
 
-#. !/bug:sysret_ss_attrs
 msgctxt "x86-flag"
 msgid "SYSRET doesn't fix up SS attrs"
 msgstr "SYSRET არ ცვლის SS ატრიბუტებს"
 
-#. !/bug:espfix
 msgctxt "x86-flag"
 msgid "IRET to 16-bit SS corrupts ESP/RSP high bits"
 msgstr ""
 "IRET-ის გამოყენება 16-ბიტიან SS-ში ზიანს აყენებს ESP/RSP-ის მაღალ ბიტებს"
 
-#. !/bug:null_seg
 msgctxt "x86-flag"
 msgid "Nulling a selector preserves the base"
 msgstr "სელექტორის გაუქმება არ ცვლის ძირის მნიშვნელობას"
 
-#. !/bug:swapgs_fence
 msgctxt "x86-flag"
 msgid "SWAPGS without input dep on GS"
 msgstr "SWAPGS, GS-ზე დამოკიდებულების გარეშე"
 
-#. !/bug:monitor
 msgctxt "x86-flag"
 msgid "IPI required to wake up remote CPU"
 msgstr "IPI-ის გამოყენება დისტანციური პროცესორის გააქტიურებისთვის აუცილებელია"
 
-#. !/bug:cpu_insecure & bug:cpu_meltdown
 msgctxt "x86-flag"
 msgid ""
 "CPU is affected by meltdown attack and needs kernel page table isolation"
@@ -5095,189 +4508,156 @@ msgstr ""
 "CPU-ზე მოქმედებს „Meltdown“-ის თავდასხმა და საჭიროა ბირთვის გვერდის ცხრილის "
 "იზოლაცია"
 
-#. !/bug:spectre_v1
 msgctxt "x86-flag"
 msgid "CPU is affected by Spectre variant 1 attack with conditional branches"
 msgstr ""
 "ცენტრალურ პროცესორზე მოქმედებს Spectre-ის პირველი ვარიანტის შეტევა, რომელიც "
 "პირობითი გადახრებზეა დაფუძნებული"
 
-#. !/bug:spectre_v2
 msgctxt "x86-flag"
 msgid "CPU is affected by Spectre variant 2 attack with indirect branches"
 msgstr ""
 "ცენტრალურ პროცესორზე (CPU) მოქმედებს Spectre-ის მეორე ვარიანტის თავდასხმა, "
 "რომელიც იყენებს არაპირდაპირი გადახრებს"
 
-#. !/bug:spec_store_bypass
 msgctxt "x86-flag"
 msgid "CPU is affected by speculative store bypass attack"
 msgstr ""
 "ცენტრალურ პროცესორზე შესაძლოა განხორციელდეს შეტევა, რომელიც დაკავშირებულია "
 "წინასწარ განსაზღვრული მონაცემების შეცვლასთან"
 
-#. !/bug:l1tf
 msgctxt "x86-flag"
 msgid "CPU is affected by L1 Terminal Fault"
 msgstr "პროცესორი იტანჯება L1 ტერმინალური ხარვეზით"
 
-#. !/bug:mds
 msgctxt "x86-flag"
 msgid "CPU is affected by Microarchitectual data sampling"
 msgstr ""
 "ცენტრალურ პროცესორზე (CPU) გავლენას ახდენს მიკროარქიტექტურული მონაცემების "
 "შერჩევა"
 
-#. !/bug:swapgs
 msgctxt "x86-flag"
 msgid "CPU is affected by speculation through SWAPGS"
 msgstr ""
 "SWAPGS-ის გამოყენებით, ცენტრალურ პროცესორზე (CPU) შესაძლებელია გარკვეული "
 "სახის შეტევის განხორციელება"
 
-#. !/bug:itlb_multihit
 msgctxt "x86-flag"
 msgid "CPU may incur MCE during certain page attribute changes"
 msgstr ""
 "ცენტრალურ პროცესორს გარკვეულ გვერდის პარამეტრების შეცვლის დროს MCE "
 "(მრავალბიტიანი შეცდომა) შეიძლება დაემართოს"
 
-#. !/bug:srbds
 msgctxt "x86-flag"
 msgid "CPU may leak RNG bits if not mitigated"
 msgstr ""
 "ცენტრალურ პროცესორში შემთხვევითი რიცხვების გენერატორის ბიტები შესაძლოა "
 "გაჟონოს, თუ არ იქნება მიღებული შესაბამისი ზომები"
 
-#. !/bug:mmio_stale_data
 msgctxt "x86-flag"
 msgid "CPU is affected by Proccesor MMIO Stale Data vulnerbilities"
 msgstr ""
 "ცენტრალურ პროცესორზე ვრცელდება პროცესორის MMIO-ს არასწორი მონაცემების "
 "პრობლემის რისკი"
 
-#. !/bug:mmio_unknown
 msgctxt "x86-flag"
 msgid "MMIO State Data status is unknown"
 msgstr "MMIO მდგომარეობის მონაცემების სტატუსი უცნობია"
 
-#. !/bug:retbleed
 msgctxt "x86-flag"
 msgid "CPU is affected by RETBleed"
 msgstr "CPU-ზე მოქმედებს RETBleed"
 
-#. !/bug:eibrs_pbrsb
 msgctxt "x86-flag"
 msgid "EIBRS is vulnerable to Post Barrier Address Predictions"
 msgstr ""
 "EIBRS არის მიდრეკილი მისამართების წინასწარ განსაზღვრისადმი, რაც ხდება "
 "ბარიერის შემდეგ"
 
-#. !/bug:gds
 msgctxt "x86-flag"
 msgid "CPU is affected by Gather Data Sampling"
 msgstr "ცენტრალურ პროცესორზე გავლენას ახდენს მონაცემების შერჩევის პროცესი"
 
-#. !/bug:srso
 msgctxt "x86-flag"
 msgid "AMD BTB untrain RETs"
 msgstr "AMD BTB-ში RET-ების გაუქმება"
 
-#. !/bug:bhi
 msgctxt "x86-flag"
 msgid "CPU is affected by Branch History Injection"
 msgstr "ცენტრალურ პროცესორზე მოქმედებს განშტოების ისტორიის ინექცია"
 
-#. !/bug:ibpb_no_ret
 msgctxt "x86-flag"
 msgid "IBPB omits return target predictions"
 msgstr "IBPB-მ არ მოიხსენია პროგნოზები, რომლებიც დაბრუნების მიზანს ეხება"
 
-#. !/bug:spectre_v2_user
 msgctxt "x86-flag"
 msgid "CPU is affected by Spectre variant 2 attack between user processes"
 msgstr ""
 "ცენტრალური პროცესორი (CPU) არის მიდრეკილი Spectre-ის მეორე ვარიანტის შეტევის "
 "მიმართ, რომელიც ხორციელდება მომხმარებლის პროცესებს შორის"
 
-#. !/bug:its
 msgctxt "x86-flag"
 msgid "CPU is affected by Indirect Target Selection"
 msgstr "ცენტრალურ პროცესორზე მოქმედებს არაპირდაპირი მიზნის არჩევის მეთოდი"
 
-#. !/bug:its_native_only
 msgctxt "x86-flag"
 msgid "CPU is affected by ITS, VMX is not affected"
 msgstr "CPU-ზე მოქმედებს ITS, VMX-ზე არ მოქმედებს"
 
-#. !/bug:tsa
 msgctxt "x86-flag"
 msgid "CPU is affected by Transient Scheduler Attacks"
 msgstr "ცენტრალურ პროცესორზე ხდება დროებითი განმსაზღვრელის ტიპის თავდასხმები"
 
-#. !/bug:vmscape
 msgctxt "x86-flag"
 msgid "CPU is affected by VMSCAPE attacks from guests"
 msgstr ""
 "ცენტრალური პროცესორი (CPU) იყენებს VMSCAPE-ის ტიპის თავდასხმების "
 "ზემოქმედებას ვირტუალური მანქანებიდან"
 
-#. !/flag:pm:ts
 msgctxt "x86-flag"
 msgid "temperature sensor"
 msgstr "ტემპერატურის სენსორი"
 
-#. !/flag:pm:fid
 msgctxt "x86-flag"
 msgid "frequency id control"
 msgstr "სიხშირის იდენტიფიკაციის კონტროლი"
 
-#. !/flag:pm:vid
 msgctxt "x86-flag"
 msgid "voltage id control"
 msgstr "ძაბვის იდენტიფიკაციის კონტროლი"
 
-#. !/flag:pm:ttp
 msgctxt "x86-flag"
 msgid "thermal trip"
 msgstr "თბილისის მოგზაურობა"
 
-#. !/flag:pm:tm
 msgctxt "x86-flag"
 msgid "hardware thermal control"
 msgstr "აპარატურული თერმული კონტროლი"
 
-#. !/flag:pm:stc
 msgctxt "x86-flag"
 msgid "software thermal control"
 msgstr "სოფტუერის თერმული კონტროლი"
 
-#. !/flag:pm:100mhzsteps
 msgctxt "x86-flag"
 msgid "100 MHz multiplier control"
 msgstr "100 მჰც-ის გამამრავლებელი კონტროლი"
 
-#. !/flag:pm:hwpstate
 msgctxt "x86-flag"
 msgid "hardware P-state control"
 msgstr "აპარატული P-მდგომარეობის კონტროლი"
 
-#. !/flag:pm:cpb
 msgctxt "x86-flag"
 msgid "core performance boost"
 msgstr "ბირთვის წარმადობის აჩქარება"
 
-#. !/flag:pm:eff_freq_ro
 msgctxt "x86-flag"
 msgid "Readonly aperf/mperf"
 msgstr "მხოლოდ კითხვის რეჟიმში: aperf/mperf"
 
-#. !/flag:pm:proc_feedback
 msgctxt "x86-flag"
 msgid "processor feedback interface"
 msgstr "პროცესორის უკუკავშირის ინტერფეისი"
 
-#. !/flag:pm:acc_power
 msgctxt "x86-flag"
 msgid "accumulated power mechanism"
 msgstr "დაგროვებული ენერგიის მექანიზმი"
@@ -5344,6 +4724,9 @@ msgstr "დანიშნულება/ნაგულისხმევი �
 
 msgid "Mask"
 msgstr "ნიღაბი"
+
+msgid "Network"
+msgstr "ქსელი"
 
 msgid "Gathers information about this computer's network connection"
 msgstr "ამ კომპიუტერის ქსელურ კავშირზე ინფორმაციის შეგროვება"
@@ -5532,8 +4915,454 @@ msgstr "(დაყენებული არაა)"
 msgid "Broadcast Address"
 msgstr "ტრანსლირების მისამართი"
 
-msgid "RAM"
-msgstr "RAM"
+msgid "Benchmark stopped"
+msgstr "ბენჩმარკი შეწყდა"
+
+msgid "Benchmark failed. Check that the required tools are installed."
+msgstr ""
+"ბენჩმარკი ვერ შესრულდა. შეამოწმეთ, რომ საჭირო ინსტრუმენტები დაყენებულია."
+
+msgid "Running benchmark…"
+msgstr "ბენჩმარკი მიმდინარეობს…"
+
+msgid "_Stop"
+msgstr "_გაჩერება"
+
+msgid "System information and benchmarks for UFlinux, based on HardInfo2."
+msgstr ""
+"სისტემის ინფორმაცია და ბენჩმარკები UFlinux-ისთვის, HardInfo2-ზე დაფუძნებული."
+
+msgid "Packaging by:"
+msgstr "შეფუთვის ავტორები:"
+
+msgid "Upstream project"
+msgstr "საწყისი პროექტი"
+
+msgid "_Generate Report"
+msgstr "_რეპორტის გენერაცია"
+
+msgid "_Download Data…"
+msgstr "_მონაცემების ჩამოტვირთვა…"
+
+msgid "_Copy to Clipboard"
+msgstr "_კოპირება ბუფერში"
+
+msgid "Search _Pages"
+msgstr "_გვერდების ძებნა"
+
+msgid "_Refresh"
+msgstr "_განახლება"
+
+msgid "Show _Side Pane"
+msgstr "_გვერდითი პანელის ჩვენება"
+
+msgid "_Search"
+msgstr "_ძებნა"
+
+msgid "Download Data on _Startup"
+msgstr "მონაცემების ჩამოტვირთვა _შეწყობისას"
+
+msgid "Project _Website"
+msgstr "პროექტის _ვებგვერდი"
+
+msgid "HardInfo2 User _Guide"
+msgstr "HardInfo2 მომხმარებლის _მძღვანელი"
+
+msgid "Open in _Store"
+msgstr "_მაღაზიაში გახსნა"
+
+msgid "_Report bug"
+msgstr "შეცდომის ანგა_რიში"
+
+msgid "_About System Information"
+msgstr "სისტემის _ინფორმაცია შესახებ"
+
+msgid "_Quit"
+msgstr "გასვ_ლა"
+
+msgid "Overview"
+msgstr "მიმოხილვა"
+
+msgid "Toggle Sidebar"
+msgstr "გვერდითი პანელის ჩართვა/გამორთვა"
+
+msgid "Main Menu"
+msgstr "მთავარი მენიუ"
+
+msgid "Find in Table"
+msgstr "ძებნა ცხრილში"
+
+msgid "Find in table"
+msgstr "ძებნა ცხრილში"
+
+msgid "Search pages"
+msgstr "გვერდების ძებნა"
+
+msgid "No matching pages"
+msgstr "მთხვევა გვერდები არ მოიძებნა"
+
+msgid "Could not generate the report"
+msgstr "რეპორტის გენერირება ვერ მოხერხდა"
+
+msgid "Could not save report"
+msgstr "რეპორტის შენახვა ვერ მოხერხდა"
+
+msgid "_Close"
+msgstr "_დახურვა"
+
+msgid "Report saved"
+msgstr "რეპორტი შენახულია"
+
+msgid "Open"
+msgstr "გახსნა"
+
+msgid "Generating report…"
+msgstr "რეპორტის გენერირება…"
+
+msgid "Save Report"
+msgstr "რეპორტის შენახვა"
+
+msgid "Generate Report"
+msgstr "ანგარიშის გენერაცია"
+
+msgid "_Save…"
+msgstr "_შენახვა…"
+
+msgid "Plain Text"
+msgstr "მარტივი ტექსტი"
+
+msgid "Shell Dump"
+msgstr "Shell-ის გადმოტანა"
+
+msgid "Format"
+msgstr "ფორმატი"
+
+msgid "Sections"
+msgstr "სექციები"
+
+msgid ""
+"Reports may contain personal data. Only existing benchmark results are "
+"included."
+msgstr ""
+"რეპორტები შეიძლება შეიცავდეს პირად მონაცემებს. ჩართულია მხოლოდ არსებული "
+"ბენჩმარკის შედეგები."
+
+msgid "All"
+msgstr "ყველა"
+
+msgid "No matches"
+msgstr "მთხვევები არ მოიძებნა"
+
+msgid "Copied to clipboard"
+msgstr "დაკოპირდა ბუფერში"
+
+msgid "Copy All Text"
+msgstr "ყველა ტექსტის კოპირება"
+
+msgid "Copy Selected Row"
+msgstr "არჩეული სტრიქონის კოპირება"
+
+msgid "Copy All Rows"
+msgstr "ყველა სტრიქონის კოპირება"
+
+msgid "URL"
+msgstr "URL"
+
+msgid "Support URL"
+msgstr "მხარდაჭერის URL"
+
+msgid "Wikipedia"
+msgstr "Wikipedia"
+
+msgid "Progress"
+msgstr "პროგრესი"
+
+msgid "Extra1"
+msgstr "დამატებითი 1"
+
+msgid "Extra2"
+msgstr "დამატებითი 2"
+
+msgid "Unavailable"
+msgstr "ხელმისაწვდომი არაა"
+
+msgid "No information available"
+msgstr "ინფორმაცია ხელმისაწვდომი არაა"
+
+msgid "System Overview"
+msgstr "სისტემის მიმოხილვა"
+
+msgid "Hardware"
+msgstr "აპარატული უზრუნველყოფა"
+
+msgid "Software"
+msgstr "პროგრამები"
+
+msgid "Information unavailable"
+msgstr "ინფორმაცია ხელმისაწვდომი არაა"
+
+msgid "Dismiss"
+msgstr "დახურვა"
+
+msgid "Run Benchmark"
+msgstr "ბენჩმარკის გაშვება"
+
+msgid "No data available"
+msgstr "მონაცემები ხელმისაწვდომი არაა"
+
+msgid "No entries were found for this section. Refresh to check again."
+msgstr "ამ სექციაში ჩანაწერები არ მოიძებნა. განაახლეთ, რომ თავიდან შეამოწმოთ."
+
+#, c-format
+msgid "Invalid download for %s"
+msgstr "%s-ის არასწორი ჩამოტვირთვა"
+
+msgid "Data downloaded"
+msgstr "მონაცემები ჩამოტვირთულია"
+
+msgid "Cancel"
+msgstr "გაუქმება"
+
+msgid "Download Data"
+msgstr "მონაცემების ჩამოტვირთვა"
+
+msgid "Download"
+msgstr "ჩამოტვირთვა"
+
+msgid ""
+"Download databases from HardInfo2. Hardware details and benchmark results "
+"stay on this computer."
+msgstr ""
+"HardInfo2-დან მონაცემთა ბაზების ჩამოტვირთვა. ჰარდვერის დეტალები და "
+"ბენჩმარკის შედეგები ამ კომპიუტერზე რჩება."
+
+#~ msgid "Error"
+#~ msgstr "შეცდომა"
+
+#~ msgid "Warning"
+#~ msgstr "გაფრთხილება"
+
+#~ msgid "Fatal Error"
+#~ msgstr "ფატალური შეცდომა"
+
+#~ msgid "user note attached to benchmark results. Group-MachineName-ServerReq"
+#~ msgstr ""
+#~ "მომხმარებლის შენიშვნა, რომელიც დართულია შეფასების შედეგებს. ჯგუფი-"
+#~ "მექანიზმის სახელი-სერვერის მოთხოვნა"
+
+#~ msgid ""
+#~ "User Note invalid (letters+numbers Group-MachineName-ServerReq)\n"
+#~ "User Note params are optional and usernote can be left blank.\n"
+#~ "Have only a group, group-MachineName and also a special request to server "
+#~ "for the return benchmark data from server\n"
+#~ msgstr ""
+#~ "მომხმარებლის შენიშვნა არასწორია (ასოები + ციფრები, ჯგუფი-მექანიზმის "
+#~ "სახელი-სერვერის მოთხოვნა).\n"
+#~ "მომხმარებლის შენიშვნის პარამეტრები არასავალდებულოა და მომხმარებლის "
+#~ "შენიშვნა შეიძლება არ შეივსოს.\n"
+#~ "უნდა იყოს მხოლოდ ჯგუფი, ჯგუფი-მექანიზმის სახელი და ასევე სპეციალური "
+#~ "მოთხოვნა სერვერთან, რათა სერვერიდან მიღებული იყოს შეფასების მონაცემები\n"
+
+#~ msgid "Check Update Version"
+#~ msgstr "განახლების ვერსიის შემოწმება"
+
+#~ msgid "System Information and Benchmark"
+#~ msgstr "ინფორმაცის სისტემის შესახებ და წარმადობის შემოწმება"
+
+#~ msgid ""
+#~ "HardInfo2 is free software; you can redistribute it and/or modify it "
+#~ "under the terms of the GNU General Public License as published by the "
+#~ "Free Software Foundation, version 2 or later.\n"
+#~ "\n"
+#~ "This program is distributed in the hope that it will be useful, but "
+#~ "WITHOUT ANY WARRANTY; without even the implied warranty of "
+#~ "MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General "
+#~ "Public License for more details.\n"
+#~ "\n"
+#~ "You should have received a copy of the GNU General Public License along "
+#~ "with this program; if not, write to the Free Software Foundation, Inc., "
+#~ "51 Franklin St, Fifth Floor, Boston, MA  02110-1301 USA"
+#~ msgstr ""
+#~ "HardInfo2 უფასო პროგრამაა; თქვენ შეგიძლიათ განაახლოთ და/ან შეცვალოთ იგი "
+#~ "GNU General Public License-ის პირობების შესაბამისად, რომელიც გამოქვეყნდა "
+#~ "Free Software Foundation-ის მიერ, ვერსია 2 ან უფრო ახალი.\n"
+#~ "\n"
+#~ "ეს პროგრამა გავრცელებულია იმ იმედით, რომ ის სასარგებლო იქნება, მაგრამ "
+#~ "ყოველგვარი გარანტიის გარეშე; მათ შორის, გარკვეული მიზნისთვის "
+#~ "გამოსაყენებლობის ან კომერციული ღირებულების გარანტიის გარეშე. დამატებითი "
+#~ "ინფორმაციისთვის იხილეთ GNU General Public License.\n"
+#~ "\n"
+#~ "თქვენ უნდა მიიღოთ GNU General Public License-ის ასლი ამ პროგრამასთან "
+#~ "ერთად; თუ ეს არ მოხდა, დაუკავშირდით Free Software Foundation, Inc., 51 "
+#~ "Franklin St, Fifth Floor, Boston, MA 02110-1301 USA"
+
+#~ msgid "_Synchronize"
+#~ msgstr "_სინქრონიზაცია"
+
+#~ msgid "HardInfo2 _Web Site"
+#~ msgstr "HardInfo2-ის _ვებსაიტი"
+
+#~ msgid "_Help - User Guide"
+#~ msgstr "_დახმარება - მომხმარებლის სახელმძღვანელო"
+
+#~ msgid "_Update HardInfo2"
+#~ msgstr "_HardInfo2-ის განახლება"
+
+#~ msgid "_About HardInfo2"
+#~ msgstr "HardInfo2-ის შეს_ახებ"
+
+#~ msgid "Synchronize"
+#~ msgstr "სინქრონიზაცია"
+
+#~ msgid "Search"
+#~ msgstr "ძიება"
+
+#~ msgid "Save File"
+#~ msgstr "ფაილის შენახვა"
+
+#~ msgid "Cannot create ReportContext. Programming bug?"
+#~ msgstr "ანგარიშის კონტექსტის შექმნა შეუძლებელია. შეცდომა პროგრამირებისას?"
+
+#~ msgid "_No"
+#~ msgstr "_არა"
+
+#~ msgid "_Open"
+#~ msgstr "_გახსნა"
+
+#~ msgid "Open the report with your web browser?"
+#~ msgstr "გავხსნა ანგარიში თქვენი ბრაუზერით?"
+
+#~ msgid "Generating report..."
+#~ msgstr "ანგარიშის გენერაცია..."
+
+#~ msgid "Report saved."
+#~ msgstr "ანგარიში შენახულია."
+
+#~ msgid "Error while creating the report."
+#~ msgstr "შეცდომა ანგარიშის შექმნისას."
+
+#~ msgid ""
+#~ "<big><b>Generate Report</b></big>\n"
+#~ "Please choose the information that you wish to view in your report:"
+#~ msgstr ""
+#~ "<big><b>გამოაქვენეთ ანგარიში</b></big>\n"
+#~ "აირჩიეთ ინფორმაცია, რომლის ნახვაც გსურთ თქვენს ანგარიშში:"
+
+#~ msgid "Select _None"
+#~ msgstr "მონიშვნის _მოხსნა"
+
+#~ msgid "Select _All"
+#~ msgstr "ყველაფრის მონიშვნა"
+
+#~ msgid "_Cancel"
+#~ msgstr "გაუ_ქმება"
+
+#~ msgid "_Generate"
+#~ msgstr "_გენერაცია"
+
+#~ msgid "Enter text to search, double-click to select all"
+#~ msgstr ""
+#~ "ჩაწერეთ ტექსტი, რომლითაც ძიებას დაიწყებთ, ორჯერ დააკლიკეთ, რომ ყველაფერი "
+#~ "აირჩიოთ"
+
+#~ msgid "Search not available"
+#~ msgstr "ძიება არ არის ხელმისაწვდომი"
+
+#, c-format
+#~ msgid "%s - System Information and Benchmark"
+#~ msgstr "%s - სისტემის ინფორმაცია და ტესტირება"
+
+#, c-format
+#~ msgid ""
+#~ "<b>Hardinfo2 not packaged correctly</b>\n"
+#~ "\n"
+#~ "Missing packages:\n"
+#~ "\n"
+#~ "%s\n"
+#~ "\n"
+#~ "Please fix by installing manually"
+#~ msgstr ""
+#~ "<b>Hardinfo2 სწორად არ არის შეფუთული</b>\n"
+#~ "\n"
+#~ "დაკარგული პაკეტები:\n"
+#~ "\n"
+#~ "%s\n"
+#~ "\n"
+#~ "გთხოვთ, შეასწორეთ, ხელით დააინსტალიროთ"
+
+#~ msgid "Copy selected row"
+#~ msgstr "შერჩეული რიგის კოპირება"
+
+#~ msgid "Copy all rows"
+#~ msgstr "ყველა რიგის კოპირება"
+
+#~ msgid "Copy all text"
+#~ msgstr "ყველა ტექსტის კოპირება"
+
+#, c-format
+#~ msgid "<b>%s → Summary</b>"
+#~ msgstr "<b>%s → შეჯამება</b>"
+
+#~ msgid "Updating..."
+#~ msgstr "განახლება..."
+
+#~ msgid ""
+#~ "<big><b>Synchronize with Central Database</b></big>\n"
+#~ "The following information may be synchronized\n"
+#~ "with the HardInfo2 central database."
+#~ msgstr ""
+#~ "<big><b>ცენტრალურ ბაზასთან სინქრონიზაცია</b></big>\n"
+#~ "შემდეგი ინფორმაცია შეიძლება სინქრონიზებული იყოს HardInfo2-ის ცენტრალურ "
+#~ "ბაზასთან."
+
+#~ msgid ""
+#~ "<big><b>Synchronizing</b></big>\n"
+#~ "This may take some time."
+#~ msgstr ""
+#~ "<big><b>სინქრონიზება</b></big>\n"
+#~ "ეს გარკვეულ დროს მოითხოვს."
+
+#~ msgid "(canceled)"
+#~ msgstr "(გაუქმებულია)"
+
+#~ msgid "(failed)"
+#~ msgstr "(ჩავარდა)"
+
+#~ msgid "Send benchmark results"
+#~ msgstr "წარმადობის ტესტის შედეგების გაგზავნა"
+
+#~ msgid "User Note "
+#~ msgstr "მომხმარებლის შენიშვნა "
+
+#~ msgid "Leave it default/blank or see "
+#~ msgstr "დატოვეთ ნაგულისხმევი/ცარიელი, ან იხილეთ "
+
+#~ msgid "User Guide"
+#~ msgstr "მომხმარებლის სახელმძღვანელო"
+
+#~ msgid "Privacy Policy"
+#~ msgstr "კონფიდენციალობის პოლიტიკა"
+
+#, c-format
+#~ msgid "Synchronizing: %s"
+#~ msgstr "სინქრონიზაცია: %s"
+
+#, c-format
+#~ msgid "Benchmarking: <b>%s</b>."
+#~ msgstr "წარმადობის შემოწმება: <b>%s</b>."
+
+#, c-format
+#~ msgid "Benchmarking: %s"
+#~ msgstr "წარმადობის შემოწმება: %s"
+
+#~ msgid ""
+#~ "Please do not move your mouse\n"
+#~ "or press any keys."
+#~ msgstr ""
+#~ "გთხოვთ, არ გადაადგილოთ თქვენი თაგვი და არ დააწკაპუნოთ არც ერთ ღილაზე."
+
+#~ msgid "Receive benchmark results"
+#~ msgstr "წარმადობის ტესტის შედეგების მიღება"
 
 #~ msgid "Generate _Report"
 #~ msgstr "ანგარიშის გენე_რაცია"
@@ -5600,177 +5429,3 @@ msgstr "RAM"
 
 #~ msgid "Stop"
 #~ msgstr "გაჩერება"
-
-msgid "Cancel"
-msgstr "გაუქმება"
-
-msgid "Overview"
-msgstr "მიმოხილვა"
-
-msgid "Software"
-msgstr "პროგრამები"
-
-msgid "Deprecated. Benchmark uploads have been removed."
-msgstr "მოძველებული. ბენჩმარკის ატვირთვა წაიშალა."
-
-msgid ""
-"The --user-note option is ignored. Benchmark uploads have been removed."
-msgstr "--user-note ვარიანტი იგნორირდება. ბენჩმარკის ატვირთვა წაიშალა."
-
-msgid "UFlinux System Information"
-msgstr "UFlinux სისტემის ინფორმაცია"
-
-msgid "Benchmark comparisons"
-msgstr "ბენჩმარკის შედარებები"
-
-msgid "Benchmark stopped"
-msgstr "ბენჩმარკი შეწყდა"
-
-msgid "Benchmark failed. Check that the required tools are installed."
-msgstr ""
-"ბენჩმარკი ვერ შესრულდა. შეამოწმეთ, რომ საჭირო ინსტრუმენტები დაყენებულია."
-
-msgid "Running benchmark…"
-msgstr "ბენჩმარკი მიმდინარეობს…"
-
-msgid "System information and benchmarks for UFlinux, based on HardInfo2."
-msgstr ""
-"სისტემის ინფორმაცია და ბენჩმარკები UFlinux-ისთვის, HardInfo2-ზე დაფუძნებული."
-
-msgid "_Download Data…"
-msgstr "_მონაცემების ჩამოტვირთვა…"
-
-msgid "Search _Pages"
-msgstr "_გვერდების ძებნა"
-
-msgid "Download Data on _Startup"
-msgstr "მონაცემების ჩამოტვირთვა _შეწყობისას"
-
-msgid "Project _Website"
-msgstr "პროექტის _ვებგვერდი"
-
-msgid "HardInfo2 User _Guide"
-msgstr "HardInfo2 მომხმარებლის _მძღვანელი"
-
-msgid "Open in _Store"
-msgstr "_მაღაზიაში გახსნა"
-
-msgid "_About System Information"
-msgstr "სისტემის _ინფორმაცია შესახებ"
-
-msgid "Toggle Sidebar"
-msgstr "გვერდითი პანელის ჩართვა/გამორთვა"
-
-msgid "Find in Table"
-msgstr "ძებნა ცხრილში"
-
-msgid "Find in table"
-msgstr "ძებნა ცხრილში"
-
-msgid "Search pages"
-msgstr "გვერდების ძებნა"
-
-msgid "No matching pages"
-msgstr "მთხვევა გვერდები არ მოიძებნა"
-
-msgid "Could not generate the report"
-msgstr "რეპორტის გენერირება ვერ მოხერხდა"
-
-msgid "Could not save report"
-msgstr "რეპორტის შენახვა ვერ მოხერხდა"
-
-msgid "Report saved"
-msgstr "რეპორტი შენახულია"
-
-msgid "Open"
-msgstr "გახსნა"
-
-msgid "Generating report…"
-msgstr "რეპორტის გენერირება…"
-
-msgid "Save Report"
-msgstr "რეპორტის შენახვა"
-
-msgid "_Save…"
-msgstr "_შენახვა…"
-
-msgid "Plain Text"
-msgstr "მარტივი ტექსტი"
-
-msgid "Shell Dump"
-msgstr "Shell-ის გადმოტანა"
-
-msgid "Format"
-msgstr "ფორმატი"
-
-msgid "Sections"
-msgstr "სექციები"
-
-msgid ""
-"Reports may contain personal data. Only existing benchmark results are "
-"included."
-msgstr ""
-"რეპორტები შეიძლება შეიცავდეს პირად მონაცემებს. ჩართულია მხოლოდ არსებული "
-"ბენჩმარკის შედეგები."
-
-msgid "All"
-msgstr "ყველა"
-
-msgid "No matches"
-msgstr "მთხვევები არ მოიძებნა"
-
-msgid "Copied to clipboard"
-msgstr "დაკოპირდა ბუფერში"
-
-msgid "Copy All Text"
-msgstr "ყველა ტექსტის კოპირება"
-
-msgid "Copy Selected Row"
-msgstr "არჩეული სტრიქონის კოპირება"
-
-msgid "Copy All Rows"
-msgstr "ყველა სტრიქონის კოპირება"
-
-msgid "Unavailable"
-msgstr "ხელმისაწვდომი არაა"
-
-msgid "No information available"
-msgstr "ინფორმაცია ხელმისაწვდომი არაა"
-
-msgid "System Overview"
-msgstr "სისტემის მიმოხილვა"
-
-msgid "Hardware"
-msgstr "აპარატული უზრუნველყოფა"
-
-msgid "Information unavailable"
-msgstr "ინფორმაცია ხელმისაწვდომი არაა"
-
-msgid "Run Benchmark"
-msgstr "ბენჩმარკის გაშვება"
-
-msgid "No data available"
-msgstr "მონაცემები ხელმისაწვდომი არაა"
-
-msgid "No entries were found for this section. Refresh to check again."
-msgstr "ამ სექციაში ჩანაწერები არ მოიძებნა. განაახლეთ, რომ თავიდან შეამოწმოთ."
-
-#, c-format
-msgid "Invalid download for %s"
-msgstr "%s-ის არასწორი ჩამოტვირთვა"
-
-msgid "Data downloaded"
-msgstr "მონაცემები ჩამოტვირთულია"
-
-msgid "Download Data"
-msgstr "მონაცემების ჩამოტვირთვა"
-
-msgid "Download"
-msgstr "ჩამოტვირთვა"
-
-msgid ""
-"Download databases from HardInfo2. Hardware details and benchmark results "
-"stay on this computer."
-msgstr ""
-"HardInfo2-დან მონაცემთა ბაზების ჩამოტვირთვა. ჰარდვერის დეტალები და "
-"ბენჩმარკის შედეგები ამ კომპიუტერზე რჩება."

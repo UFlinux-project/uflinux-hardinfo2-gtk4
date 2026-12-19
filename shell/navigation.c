@@ -78,6 +78,15 @@ void shell_navigation_init(Shell *shell)
     GtkWidget *bar = adw_header_bar_new();
     shell->filter = gtk_search_entry_new();
     gtk_search_entry_set_placeholder_text(GTK_SEARCH_ENTRY(shell->filter), _("Search pages"));
+    /* A placeholder is not read by a screen reader and vanishes on input, so the
+     * field needs a real accessible name. The tooltip names the shortcut too:
+     * win.pages (Ctrl+K, see shell/menu.c) opens the pane and focuses this entry,
+     * which is the only way to reach a page once the pane collapses. */
+    gtk_accessible_update_property(GTK_ACCESSIBLE(shell->filter),
+                                   GTK_ACCESSIBLE_PROPERTY_LABEL, _("Search pages"), -1);
+    g_autofree char *tip = g_markup_printf_escaped("%s\n<small>%s</small>",
+                                                   _("Search pages"), "Ctrl+K");
+    gtk_widget_set_tooltip_markup(shell->filter, tip);
     gtk_editable_set_width_chars(GTK_EDITABLE(shell->filter), 10);
     gtk_widget_set_hexpand(shell->filter, TRUE);
     adw_header_bar_set_title_widget(ADW_HEADER_BAR(bar), shell->filter);

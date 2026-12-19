@@ -12,10 +12,10 @@ msgstr ""
 "Last-Translator: Daniel Nylander <github@danielnylander.se>\n"
 "Language-Team: \n"
 "Language: sv\n"
-"X-Poedit-Basepath: ../\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"X-Poedit-Basepath: ../\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Generator: Poedit 3.7\n"
 
@@ -307,7 +307,6 @@ msgstr "Mini-PC"
 msgid "Stick PC"
 msgstr "Stick PC"
 
-#. !/ %d will be latest year of copyright
 #, c-format
 msgid ""
 "Copyright (C) 2003-2023 L. A. F. Pereira. 2024-%d Hardinfo2 Project.\n"
@@ -398,15 +397,6 @@ msgstr "%.1f TiB"
 msgid "%.1f PiB"
 msgstr "%.1f PiB"
 
-msgid "Error"
-msgstr "Fel"
-
-msgid "Warning"
-msgstr "Varning"
-
-msgid "Fatal Error"
-msgstr "Allvarligt fel"
-
 msgid "do not print status messages to standard output"
 msgstr "skriv inte ut statusmeddelanden till standardutmatningen"
 
@@ -428,10 +418,8 @@ msgstr ""
 "kör ett enskilt riktmärke, t.ex. -b \"FPU FFT\" (standard: alla riktmärken "
 "körs)"
 
-msgid "user note attached to benchmark results. Group-MachineName-ServerReq"
-msgstr ""
-"användaranteckning bifogad till benchmarkresultat. Group-MachineName-"
-"ServerReq"
+msgid "Deprecated. Benchmark uploads have been removed."
+msgstr "Föråldrat. Uppladdning av benchmarkar har tagits bort."
 
 msgid "benchmark result format ([short], conf, shell)"
 msgstr "format för benchmarkresultat ([short], conf, shell)"
@@ -463,16 +451,10 @@ msgstr ""
 "Oigenkända argument.\n"
 "Prova med ``%s --help'' för mer information.\n"
 
-msgid ""
-"User Note invalid (letters+numbers Group-MachineName-ServerReq)\n"
-"User Note params are optional and usernote can be left blank.\n"
-"Have only a group, group-MachineName and also a special request to server "
-"for the return benchmark data from server\n"
+msgid "The --user-note option is ignored. Benchmark uploads have been removed."
 msgstr ""
-"Användaranteckning ogiltig (bokstäver+siffror Grupp-Maskinnamn-ServerReq)\n"
-"Parametrarna för User Note är valfria och usernote kan lämnas tomt.\n"
-"Har endast en grupp, group-MachineName och även en särskild begäran till "
-"servern om returnering av benchmarkdata från servern\n"
+"Alternativet --user-note ignoreras. Uppladdning av benchmarkar har tagits "
+"bort."
 
 #, c-format
 msgid "Scanning: %s..."
@@ -484,265 +466,17 @@ msgstr "Klar."
 msgid "Update vendor list"
 msgstr "Uppdatera tillverkarlistan"
 
-msgid "Check Update Version"
-msgstr "Leta efter uppdateringsversion"
-
 msgid "Unknown"
 msgstr "Okänd"
 
-msgid "System Information and Benchmark"
-msgstr "Systeminformation och benchmark"
+msgid "(Unknown)"
+msgstr "(Okänd)"
 
-msgid ""
-"HardInfo2 is free software; you can redistribute it and/or modify it under "
-"the terms of the GNU General Public License as published by the Free "
-"Software Foundation, version 2 or later.\n"
-"\n"
-"This program is distributed in the hope that it will be useful, but WITHOUT "
-"ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or "
-"FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for "
-"more details.\n"
-"\n"
-"You should have received a copy of the GNU General Public License along with "
-"this program; if not, write to the Free Software Foundation, Inc., 51 "
-"Franklin St, Fifth Floor, Boston, MA  02110-1301 USA"
-msgstr ""
-"HardInfo2 är fri programvara; du kan vidaredistribuera den och/eller "
-"modifiera den enligt villkoren i GNU General Public License som publiceras "
-"av Free Software Foundation, version 2 eller senare.\n"
-"\n"
-"Detta program distribueras i hopp om att det ska vara användbart, men UTAN "
-"NÅGON GARANTI; inte ens den underförstådda garantin om SÄLJBARHET eller "
-"LÄMPLIGHET FÖR ETT SÄRSKILT SYFTE.  Se GNU General Public License för mer "
-"information.\n"
-"\n"
-"Du bör ha fått en kopia av GNU General Public License tillsammans med det "
-"här programmet; om inte, skriv till Free Software Foundation, Inc, 51 "
-"Franklin St, Fifth Floor, Boston, MA 02110-1301 USA"
+msgid "UFlinux System Information"
+msgstr "Systeminformation för UFlinux"
 
-msgid "_Generate Report"
-msgstr "_Generera rapport"
-
-msgid "_Synchronize"
-msgstr "_Synkronisera"
-
-msgid "_Copy to Clipboard"
-msgstr "_Kopiera till urklipp"
-
-msgid "_Quit"
-msgstr "A_vsluta"
-
-msgid "_Refresh"
-msgstr "_Uppdatera"
-
-msgid "Show _Side Pane"
-msgstr "Visa _sidopanel"
-
-msgid "_Search"
-msgstr "_Sök"
-
-msgid "Synchronize On _Startup"
-msgstr ""
-
-msgid "HardInfo2 _Web Site"
-msgstr "_Webbplats för HardInfo2"
-
-msgid "_Help - User Guide"
-msgstr "_Hjälp - Användarhandbok"
-
-msgid "_Update HardInfo2"
-msgstr "_Uppdatera HardInfo2"
-
-msgid "_Report bug"
-msgstr "_Rapportera fel"
-
-msgid "_About HardInfo2"
-msgstr "_Om HardInfo2"
-
-msgid "Refresh"
-msgstr "Uppdatera"
-
-msgid "Generate Report"
-msgstr "Generera rapport"
-
-msgid "Synchronize"
-msgstr "Synkronisera"
-
-msgid "Update available"
-msgstr ""
-
-msgid "Search"
-msgstr "Sök"
-
-msgid "Main Menu"
-msgstr "Huvudmeny"
-
-msgid "Save File"
-msgstr "Spara fil"
-
-msgid "Cannot create ReportContext. Programming bug?"
-msgstr "Det går inte att skapa ReportContext. Programmeringsbugg?"
-
-msgid "_No"
-msgstr "_Nej"
-
-msgid "_Open"
-msgstr "Ö_ppna"
-
-msgid "Open the report with your web browser?"
-msgstr "Öppna rapporten med din webbläsare?"
-
-msgid "Generating report..."
-msgstr "Genererar rapport..."
-
-msgid "Report saved."
-msgstr "Rapporten har sparats."
-
-msgid "Error while creating the report."
-msgstr "Fel vid skapandet av rapporten."
-
-msgid ""
-"<big><b>Generate Report</b></big>\n"
-"Please choose the information that you wish to view in your report:"
-msgstr ""
-"<big><b>Generera rapport</b></big>\n"
-"Välj den information som du vill visa i din rapport:"
-
-msgid "Select _None"
-msgstr "Välj _inga"
-
-msgid "Select _All"
-msgstr "Välj _alla"
-
-msgid "_Cancel"
-msgstr "_Avbryt"
-
-msgid "_Generate"
-msgstr "_Generera"
-
-msgid "Enter text to search, double-click to select all"
-msgstr "Ange text för sökning, dubbelklicka för att markera allt"
-
-msgid "Search not available"
-msgstr "Sökfunktionen är inte tillgänglig"
-
-msgid "Benchmark"
-msgstr "Benchmark"
-
-msgid "Dismiss"
-msgstr "Avvisa"
-
-#, c-format
-msgid "%s - System Information and Benchmark"
-msgstr "%s - Systeminformation och benchmark"
-
-msgid "Starting..."
-msgstr ""
-
-#, c-format
-msgid ""
-"<b>Hardinfo2 not packaged correctly</b>\n"
-"\n"
-"Missing packages:\n"
-"\n"
-"%s\n"
-"\n"
-"Please fix by installing manually"
-msgstr ""
-"<b>Hardinfo2 inte korrekt paketerad</b>\n"
-"\n"
-"Saknade paket:\n"
-"\n"
-"%s\n"
-"\n"
-"Åtgärda genom att installera manuellt"
-
-msgid "Copy selected row"
-msgstr "Kopiera den valda raden"
-
-msgid "Copy all rows"
-msgstr "Kopiera alla rader"
-
-msgid "Copy all text"
-msgstr "Kopiera all text"
-
-msgid "Network"
-msgstr "Nätverk"
-
-msgid "URL"
-msgstr "URL"
-
-msgid "Support URL"
-msgstr "URL för support"
-
-msgid "Wikipedia"
-msgstr "Wikipedia"
-
-#, c-format
-msgid "<b>%s → Summary</b>"
-msgstr "<b>%s → Sammanfattning</b>"
-
-msgid "Updating..."
-msgstr "Uppdaterar..."
-
-msgid "Progress"
-msgstr "Förlopp"
-
-msgid "Name"
-msgstr "Namn"
-
-msgid "Extra1"
-msgstr "Extra kolumn 1"
-
-msgid "Extra2"
-msgstr "Extra kolumn 2"
-
-msgid "Value"
-msgstr "Värde"
-
-msgid "_Close"
-msgstr "_Stäng"
-
-msgid ""
-"<big><b>Synchronize with Central Database</b></big>\n"
-"The following information may be synchronized\n"
-"with the HardInfo2 central database."
-msgstr ""
-"<big><b>Synkronisera med central databas</b></big>\n"
-"Följande information kan synkroniseras\n"
-"med den centrala databasen HardInfo2."
-
-msgid ""
-"<big><b>Synchronizing</b></big>\n"
-"This may take some time."
-msgstr ""
-"<big><b>Synkronisering</b></big>\n"
-"Detta kan ta lite tid."
-
-msgid "(canceled)"
-msgstr "(avbruten)"
-
-msgid "(failed)"
-msgstr "(misslyckades)"
-
-msgid "Send benchmark results"
-msgstr "Skicka benchmark-resultat"
-
-msgid "User Note "
-msgstr "Användaranteckning "
-
-msgid "Leave it default/blank or see "
-msgstr "Lämna den som standard/blank eller se "
-
-msgid "User Guide"
-msgstr "Användarhandbok"
-
-msgid "Privacy Policy"
-msgstr "Integritetspolicy"
-
-#, c-format
-msgid "Synchronizing: %s"
-msgstr "Synkroniserar: %s"
+msgid "RAM"
+msgstr "RAM"
 
 msgid "This Machine"
 msgstr "Denna maskin"
@@ -762,37 +496,14 @@ msgstr "CPU-konfiguration"
 msgid "CPU"
 msgstr "CPU"
 
-#, c-format
-msgid "Benchmarking: <b>%s</b>."
-msgstr "Benchmarking: <b>%s</b>."
-
-#, c-format
-msgid "Benchmarking: %s"
-msgstr "Benchmarking: %s"
-
-msgid ""
-"Please do not move your mouse\n"
-"or press any keys."
-msgstr ""
-"Vänligen flytta inte musen\n"
-"eller tryck på några tangenter."
-
-msgid "_Stop"
-msgstr "_Stoppa"
-
 msgid "Benchmarks"
 msgstr "Benchmarks"
 
 msgid "Perform tasks and compare with other systems"
 msgstr "Utföra uppgifter och jämföra med andra system"
 
-msgid "Receive benchmark results"
-msgstr "Ta emot benchmarkresultat"
-
-#. !/ Used for an unknown value. Having it in only one place cleans up the .po
-#. * line references
-msgid "(Unknown)"
-msgstr "(Okänd)"
+msgid "Benchmark comparisons"
+msgstr "Jämförelser av prestandatester"
 
 msgid "MHz"
 msgstr "MHz"
@@ -821,12 +532,10 @@ msgid_plural "%d NUMA nodes"
 msgstr[0] "%d NUMA-nod"
 msgstr[1] "%d NUMA-noder"
 
-#. !/NP procs; NC cores across NN nodes; NT threads
 #, c-format
 msgid "%s; %s across %s; %s"
 msgstr "%s; %s över %s; %s"
 
-#. !/NP procs; NC cores; NT threads
 #, c-format
 msgid "%s; %s; %s"
 msgstr "%s; %s; %s"
@@ -895,6 +604,9 @@ msgstr "Minne"
 
 msgid "Pointer Size"
 msgstr "Storlek på pekare"
+
+msgid "Benchmark"
+msgstr "Benchmark"
 
 msgid "Result"
 msgstr "Resultat"
@@ -1196,6 +908,9 @@ msgstr "Fält"
 msgid "Description"
 msgstr "Beskrivning"
 
+msgid "Value"
+msgstr "Värde"
+
 msgid "Virtual (Xen)"
 msgstr "Virtuell (Xen)"
 
@@ -1394,6 +1109,9 @@ msgstr "CPU-sårbarheter"
 
 msgid "Loaded Modules"
 msgstr "Laddade moduler"
+
+msgid "Name"
+msgstr "Namn"
 
 msgid "Date & Time"
 msgstr "Datum och tid"
@@ -1881,14 +1599,10 @@ msgstr "Version: "
 msgid "MATE Desktop Environment "
 msgstr "Skrivbordsmiljön MATE "
 
-msgid "Not X11"
-msgstr ""
-
 #, c-format
 msgid "Unknown (Window Manager: %s)"
 msgstr "Okänd (fönsterhanterare: %s)"
 
-#. !/{desktop environment} on {session type}
 #, c-format
 msgid "%s on %s"
 msgstr "%s på %s"
@@ -1914,21 +1628,17 @@ msgstr "Delvis aktiverad (mmap bas+stapel+VDSO bas)"
 msgid "Fully enabled (mmap base+stack+VDSO base+heap)"
 msgstr "Fullt aktiverad (mmap bas+stapel+VDSO bas+heap)"
 
-#. !/bits of entropy for rng (0)
 msgid "(None or not available)"
 msgstr "(Ingen eller inte tillgänglig)"
 
-#. !/bits of entropy for rng (low/poor value)
 #, c-format
 msgid "%d bits (low)"
 msgstr "%d bitar (låg)"
 
-#. !/bits of entropy for rng (medium value)
 #, c-format
 msgid "%d bits (medium)"
 msgstr "%d bitar (medium)"
 
-#. !/bits of entropy for rng (high/good value)
 #, c-format
 msgid "%d bits (healthy)"
 msgstr "%d bits (frisk)"
@@ -2075,224 +1785,180 @@ msgstr "BogoMips"
 msgid "Byte Order"
 msgstr "Byteordning"
 
-#. !/flag:swp
 msgctxt "arm-flag"
 msgid "SWP instruction (atomic read-modify-write)"
 msgstr "SWP-instruktion (atomär läsning-ändring-skrivning)"
 
-#. !/flag:half
 msgctxt "arm-flag"
 msgid "Half-word loads and stores"
 msgstr "Halvordsladdning och -lagring"
 
-#. !/flag:thumb
 msgctxt "arm-flag"
 msgid "Thumb (16-bit instruction set)"
 msgstr "Thumb (16-bitars instruktionsuppsättning)"
 
-#. !/flag:26bit
 msgctxt "arm-flag"
 msgid "26-Bit Model (Processor status register folded into program counter)"
 msgstr ""
 "26-bitars modell (processorns statusregister viks in i programräknaren)"
 
-#. !/flag:fastmult
 msgctxt "arm-flag"
 msgid "32x32->64-bit multiplication"
 msgstr "32x32->64-bitars multiplikation"
 
-#. !/flag:fpa
 msgctxt "arm-flag"
 msgid "Floating point accelerator"
 msgstr "Accelerator för flyttal"
 
-#. !/flag:vfp
 msgctxt "arm-flag"
 msgid "VFP (early SIMD vector floating point instructions)"
 msgstr "VFP (tidiga SIMD-vektorinstruktioner för flyttal)"
 
-#. !/flag:edsp
 msgctxt "arm-flag"
 msgid "DSP extensions (the 'e' variant of the ARM9 CPUs, and all others above)"
 msgstr ""
 "DSP-utökningar (varianten \"e\" av ARM9-processorerna och alla andra ovan)"
 
-#. !/flag:java
 msgctxt "arm-flag"
 msgid "Jazelle (Java bytecode accelerator)"
 msgstr "Jazelle (accelerator för Java-bytekoder)"
 
-#. !/flag:iwmmxt
 msgctxt "arm-flag"
 msgid "SIMD instructions similar to Intel MMX"
 msgstr "SIMD-instruktioner liknande Intel MMX"
 
-#. !/flag:crunch
 msgctxt "arm-flag"
 msgid "MaverickCrunch coprocessor (if kernel support enabled)"
 msgstr "MaverickCrunch-koprocessor (om kärnstöd är aktiverat)"
 
-#. !/flag:thumbee
 msgctxt "arm-flag"
 msgid "ThumbEE"
 msgstr "ThumbEE"
 
-#. !/flag:neon
 msgctxt "arm-flag"
 msgid "Advanced SIMD/NEON on AArch32"
 msgstr "Avancerad SIMD/NEON på AArch32"
 
-#. !/flag:evtstrm
 msgctxt "arm-flag"
 msgid "Kernel event stream using generic architected timer"
 msgstr "Kärnans händelseström med hjälp av generisk timer"
 
-#. !/flag:vfpv3
 msgctxt "arm-flag"
 msgid "VFP version 3"
 msgstr "VFP version 3"
 
-#. !/flag:vfpv3d16
 msgctxt "arm-flag"
 msgid "VFP version 3 with 16 D-registers"
 msgstr "VFP version 3 med 16 D-register"
 
-#. !/flag:vfpv4
 msgctxt "arm-flag"
 msgid "VFP version 4 with fast context switching"
 msgstr "VFP version 4 med snabb kontextväxling"
 
-#. !/flag:vfpd32
 msgctxt "arm-flag"
 msgid "VFP with 32 D-registers"
 msgstr "VFP med 32 D-register"
 
-#. !/flag:tls
 msgctxt "arm-flag"
 msgid "TLS register"
 msgstr "TLS-register"
 
-#. !/flag:idiva
 msgctxt "arm-flag"
 msgid "SDIV and UDIV hardware division in ARM mode"
 msgstr "SDIV- och UDIV-hårdvarudelning i ARM-läge"
 
-#. !/flag:idivt
 msgctxt "arm-flag"
 msgid "SDIV and UDIV hardware division in Thumb mode"
 msgstr "SDIV och UDIV hårdvarudivision i Thumb-läge"
 
-#. !/flag:lpae
 msgctxt "arm-flag"
 msgid "40-bit Large Physical Address Extension"
 msgstr "40-bitars stor fysisk adressutökning"
 
-#. !/flag:pmull
 msgctxt "arm-flag"
 msgid "64x64->128-bit F2m multiplication (arch>=8)"
 msgstr "64x64->128-bitars F2m-multiplikation (arch>=8)"
 
-#. !/flag:aes
 msgctxt "arm-flag"
 msgid "Crypto:AES (arch>=8)"
 msgstr "Krypto:AES (arch>=8)"
 
-#. !/flag:sha1
 msgctxt "arm-flag"
 msgid "Crypto:SHA1 (arch>=8)"
 msgstr "Krypto:SHA1 (arch>=8)"
 
-#. !/flag:sha2
 msgctxt "arm-flag"
 msgid "Crypto:SHA2 (arch>=8)"
 msgstr "Krypto:SHA2 (arch>=8)"
 
-#. !/flag:crc32
 msgctxt "arm-flag"
 msgid "CRC32 checksum instructions (arch>=8)"
 msgstr "CRC32-kontrollsummeinstruktioner (arch>=8)"
 
-#. !/flag:fp
 msgctxt "arm-flag"
 msgid "Floating-point on AArch64 (arch>=8)"
 msgstr "Flyttal på AArch64 (arch>=8)"
 
-#. !/flag:asimd
 msgctxt "arm-flag"
 msgid "Advanced SIMD/NEON on AArch64 (arch>=8)"
 msgstr "Avancerad SIMD/NEON på AArch64 (arch>=8)"
 
-#. !/flag:atomics
 msgctxt "arm-flag"
 msgid "Atomic instructions on AArch64 (arch>=8)"
 msgstr "Atomiska instruktioner på AArch64 (arch>=8)"
 
-#. !/flag:fphp
 msgctxt "arm-flag"
 msgid "Half precision floating point on AArch64 (arch>=8)"
 msgstr "Flyttal med halv precision på AArch64 (arch>=8)"
 
-#. !/flag:asimdhp
 msgctxt "arm-flag"
 msgid "Advanced SIMD with BFloat16 on AArch64 (arch>=8)"
 msgstr "Avancerad SIMD med BFloat16 på AArch64 (arch>=8)"
 
-#. !/flag:cpuid
 msgctxt "arm-flag"
 msgid "CPU features can be read on AArch64 (arch>=8)"
 msgstr "CPU-funktioner kan läsas på AArch64 (arch>=8)"
 
-#. !/flag:asimdrdm
 msgctxt "arm-flag"
 msgid "Advanced SIMD rounding Double MulAcc on AArch64 (arch>=8)"
 msgstr "Avancerad SIMD-avrundning Double MulAcc på AArch64 (arch>=8)"
 
-#. !/flag:jscvt
 msgctxt "arm-flag"
 msgid "JacaScript conversion on AArch64 (arch>=8)"
 msgstr "JacaScript-konvertering på AArch64 (arch>=8)"
 
-#. !/flag:fcma
 msgctxt "arm-flag"
 msgid "Complex number SIMD on AArch64 (arch>=8)"
 msgstr "SIMD för komplexa tal på AArch64 (arch>=8)"
 
-#. !/flag:lrcpc
 msgctxt "arm-flag"
 msgid "Weak release consistency on AArch64 (arch>=8)"
 msgstr "Svag utgivningskonsistens på AArch64 (arch>=8)"
 
-#. !/flag:dcpop
 msgctxt "arm-flag"
 msgid "Data cache clean to Point of Persistence on AArch64 (arch>=8)"
 msgstr "Datacache rensad till Point of Persistence på AArch64 (arch>=8)"
 
-#. !/flag:sha3
 msgctxt "arm-flag"
 msgid "SHA-3 instructions on AArch64 (arch>=8)"
 msgstr "SHA-3 instruktioner på AArch64 (arch>=8)"
 
-#. !/flag:sm3
 msgctxt "arm-flag"
 msgid "SM3 instructions on AArch64 (arch>=8)"
 msgstr "SM3 instruktioner på AArch64 (arch>=8)"
 
-#. !/flag:sm4
 msgctxt "arm-flag"
 msgid "SM4 instructions on AArch64 (arch>=8)"
 msgstr "SM4 instruktioner på AArch64 (arch>=8)"
 
-#. !/flag:asimddp
 msgctxt "arm-flag"
 msgid "SIMD Dot Product on AArch64 (arch>=8)"
 msgstr "SIMD-punktprodukt på AArch64 (arch>=8)"
 
-#. !/flag:sha512
 msgctxt "arm-flag"
 msgid "SHA512 instructions on AArch64 (arch>=8)"
 msgstr "SHA512-instruktioner på AArch64 (arch>=8)"
 
-#. !/flag:sve
 msgctxt "arm-flag"
 msgid "Scalable Vector Extension on AArch64 (arch>=8)"
 msgstr "Scalable Vector Extension på AArch64 (arch>=8)"
@@ -3179,6 +2845,9 @@ msgstr "Signalnivåer för gränssnitt"
 msgid "Configuration type"
 msgstr "Konfigurationstyp"
 
+msgid "Refresh"
+msgstr "Uppdatera"
+
 msgid "Timings"
 msgstr "Tider"
 
@@ -3733,102 +3402,82 @@ msgstr "Max frekvens"
 msgid "Package Information"
 msgstr "Paketinformation"
 
-#. !/flag:fpu
 msgctxt "x86-flag"
 msgid "Onboard FPU (floating point support)"
 msgstr "Inbyggd FPU (stöd för flytande kommatecken)"
 
-#. !/flag:vme
 msgctxt "x86-flag"
 msgid "Virtual 8086 mode enhancements"
 msgstr "Förbättringar av virtuellt 8086-läge"
 
-#. !/flag:de
 msgctxt "x86-flag"
 msgid "Debugging Extensions (CR4.DE)"
 msgstr "Felsökningsutökningar (CR4.DE)"
 
-#. !/flag:pse
 msgctxt "x86-flag"
 msgid "Page Size Extensions (4MB memory pages)"
 msgstr "Page Size Extensions (4 MB minnessidor)"
 
-#. !/flag:tsc
 msgctxt "x86-flag"
 msgid "Time Stamp Counter (RDTSC)"
 msgstr "Räknare för tidsstämpel (RDTSC)"
 
-#. !/flag:msr
 msgctxt "x86-flag"
 msgid "Model-Specific Registers (RDMSR, WRMSR)"
 msgstr "Modellspecifika register (RDMSR, WRMSR)"
 
-#. !/flag:pae
 msgctxt "x86-flag"
 msgid "Physical Address Extensions (support for more than 4GB of RAM)"
 msgstr "Physical Address Extensions (stöd för mer än 4 GB RAM)"
 
-#. !/flag:mce
 msgctxt "x86-flag"
 msgid "Machine Check Exception"
 msgstr "Undantag för maskinkontroll"
 
-#. !/flag:cx8
 msgctxt "x86-flag"
 msgid "CMPXCHG8 instruction (64-bit compare-and-swap)"
 msgstr "CMPXCHG8-instruktion (64-bitars jämförelse och byte)"
 
-#. !/flag:apic
 msgctxt "x86-flag"
 msgid "Onboard APIC"
 msgstr "Inbyggd APIC"
 
-#. !/flag:sep
 msgctxt "x86-flag"
 msgid "SYSENTER/SYSEXIT"
 msgstr "SYSENTER/SYSEXIT"
 
-#. !/flag:mtrr
 msgctxt "x86-flag"
 msgid "Memory Type Range Registers"
 msgstr "Register för minnesomfångstyp"
 
-#. !/flag:pge
 msgctxt "x86-flag"
 msgid "Page Global Enable (global bit in PDEs and PTEs)"
 msgstr "Page Global Enable (global bit i PDE:er och PTE:er)"
 
-#. !/flag:mca
 msgctxt "x86-flag"
 msgid "Machine Check Architecture"
 msgstr "Arkitektur för maskinkontroll"
 
-#. !/flag:cmov
 msgctxt "x86-flag"
 msgid "CMOV instructions (conditional move) (also FCMOV)"
 msgstr "CMOV-instruktioner (conditional move) (även FCMOV)"
 
-#. !/flag:pat
 msgctxt "x86-flag"
 msgid "Page Attribute Table"
 msgstr "Tabell över sidattribut"
 
-#. !/flag:pse36
 msgctxt "x86-flag"
 msgid "36-bit PSEs (huge pages)"
 msgstr "36-bitars PSE (enorma pages)"
 
-#. !/flag:pn
 msgctxt "x86-flag"
 msgid "Processor serial number"
 msgstr "Processorns serienummer"
 
-#. !/flag:clflush
 msgctxt "x86-flag"
 msgid "Cache Line Flush instruction"
 msgstr "Cache Line Flush-instruktion"
 
-#. !/flag:dts
 msgctxt "x86-flag"
 msgid ""
 "Debug Store (buffer for debugging and profiling instructions), or "
@@ -3837,47 +3486,38 @@ msgstr ""
 "Debug Store (buffert för instruktioner för felsökning och profilering), "
 "eller alternativt: digital värmesensor"
 
-#. !/flag:acpi
 msgctxt "x86-flag"
 msgid "ACPI via MSR (temperature monitoring and clock speed modulation)"
 msgstr "ACPI via MSR (temperaturövervakning och modulering av klockhastighet)"
 
-#. !/flag:mmx
 msgctxt "x86-flag"
 msgid "Multimedia Extensions"
 msgstr "Multimedia-tillägg"
 
-#. !/flag:fxsr
 msgctxt "x86-flag"
 msgid "FXSAVE/FXRSTOR, CR4.OSFXSR"
 msgstr "FXSAVE/FXRSTOR, CR4.OSFXSR"
 
-#. !/flag:sse
 msgctxt "x86-flag"
 msgid "Intel SSE vector instructions"
 msgstr "Intel SSE vektorinstruktioner"
 
-#. !/flag:sse2
 msgctxt "x86-flag"
 msgid "SSE2"
 msgstr "SSE2"
 
-#. !/flag:ss
 msgctxt "x86-flag"
 msgid "CPU self snoop"
 msgstr "CPU self snoop"
 
-#. !/flag:ht
 msgctxt "x86-flag"
 msgid "Hyper-Threading"
 msgstr "Hyper-Threading"
 
-#. !/flag:tm
 msgctxt "x86-flag"
 msgid "Automatic clock control (Thermal Monitor)"
 msgstr "Automatisk klockstyrning (Termisk monitorering)"
 
-#. !/flag:ia64
 msgctxt "x86-flag"
 msgid ""
 "Intel Itanium Architecture 64-bit (not to be confused with Intel's 64-bit "
@@ -3886,204 +3526,164 @@ msgstr ""
 "Intel Itanium Architecture 64-bit (ej att förväxla med Intels 64-bitars x86-"
 "arkitektur med flaggan x86-64 eller \"AMD64\"-biten som anges med flaggan lm)"
 
-#. !/flag:pbe
 msgctxt "x86-flag"
 msgid "Pending Break Enable (PBE# pin) wakeup support"
 msgstr "Stöd för väckning med PBE#-stift (Pending Break Enable)"
 
-#. !/flag:syscall
 msgctxt "x86-flag"
 msgid "SYSCALL (Fast System Call) and SYSRET (Return From Fast System Call)"
 msgstr ""
 "SYSCALL (snabbt systemanrop) och SYSRET (återgång från snabbt systemanrop)"
 
-#. !/flag:mp
 msgctxt "x86-flag"
 msgid "Multiprocessing Capable."
 msgstr "Kapabel till multiprocessing."
 
-#. !/flag:nx
 msgctxt "x86-flag"
 msgid "Execute Disable"
 msgstr "Exekvering inaktiverad"
 
-#. !/flag:mmxext
 msgctxt "x86-flag"
 msgid "AMD MMX extensions"
 msgstr "AMD MMX-utökningar"
 
-#. !/flag:fxsr_opt
 msgctxt "x86-flag"
 msgid "FXSAVE/FXRSTOR optimizations"
 msgstr "FXSAVE/FXRSTOR-optimeringar"
 
-#. !/flag:pdpe1gb
 msgctxt "x86-flag"
 msgid "One GB pages (allows hugepagesz=1G)"
 msgstr "Sidor på en GB (tillåter hugepagesz=1G)"
 
-#. !/flag:rdtscp
 msgctxt "x86-flag"
 msgid "Read Time-Stamp Counter and Processor ID"
 msgstr "Läsa tidsstämpelräknare och processor-ID"
 
-#. !/flag:lm
 msgctxt "x86-flag"
 msgid "Long Mode (x86-64: amd64, also known as Intel 64, i.e. 64-bit capable)"
 msgstr ""
 "Long Mode (x86-64: amd64, även känd som Intel 64, dvs. 64-bitars-kompatibel)"
 
-#. !/flag:3dnow
 msgctxt "x86-flag"
 msgid "3DNow! (AMD vector instructions, competing with Intel's SSE1)"
 msgstr "3DNow! (AMD:s vektorinstruktioner, konkurrerar med Intels SSE1)"
 
-#. !/flag:3dnowext
 msgctxt "x86-flag"
 msgid "AMD 3DNow! extensions"
 msgstr "AMD 3DNow!-utökningar"
 
-#. !/flag:recovery
 msgctxt "x86-flag"
 msgid "CPU in recovery mode"
 msgstr "CPU i återställningsläge"
 
-#. !/flag:longrun
 msgctxt "x86-flag"
 msgid "Longrun power control"
 msgstr "Styrning av Longrun-kraften"
 
-#. !/flag:lrti
 msgctxt "x86-flag"
 msgid "LongRun table interface"
 msgstr "LongRun bord gränssnitt"
 
-#. !/flag:cxmmx
 msgctxt "x86-flag"
 msgid "Cyrix MMX extensions"
 msgstr "Cyrix MMX-utökningar"
 
-#. !/flag:k6_mtrr
 msgctxt "x86-flag"
 msgid "AMD K6 nonstandard MTRRs"
 msgstr "AMD K6 icke-standardiserade MTRR"
 
-#. !/flag:cyrix_arr
 msgctxt "x86-flag"
 msgid "Cyrix ARRs (= MTRRs)"
 msgstr "Cyrix ARRs (= MTRRs)"
 
-#. !/flag:centaur_mcr
 msgctxt "x86-flag"
 msgid "Centaur MCRs (= MTRRs)"
 msgstr "Centaur MCR (= MTRR)"
 
-#. !/flag:constant_tsc
 msgctxt "x86-flag"
 msgid "TSC ticks at a constant rate"
 msgstr "TSC-ticks med en konstant hastighet"
 
-#. !/flag:up
 msgctxt "x86-flag"
 msgid "SMP kernel running on UP"
 msgstr "SMP-kärnan körs på UP"
 
-#. !/flag:art
 msgctxt "x86-flag"
 msgid "Always-Running Timer"
 msgstr "Timer som alltid körs"
 
-#. !/flag:arch_perfmon
 msgctxt "x86-flag"
 msgid "Intel Architectural PerfMon"
 msgstr "Intel Arkitektur PerfMon"
 
-#. !/flag:pebs
 msgctxt "x86-flag"
 msgid "Precise-Event Based Sampling"
 msgstr "Provtagning baserad på exakta händelser"
 
-#. !/flag:bts
 msgctxt "x86-flag"
 msgid "Branch Trace Store"
 msgstr "Branch Trace Store"
 
-#. !/flag:rep_good
 msgctxt "x86-flag"
 msgid "rep microcode works well"
 msgstr "rep mikrokod fungerar bra"
 
-#. !/flag:acc_power
 msgctxt "x86-flag"
 msgid "AMD accumulated power mechanism"
 msgstr "AMD ackumulerad strömmekanism"
 
-#. !/flag:nopl
 msgctxt "x86-flag"
 msgid "The NOPL (0F 1F) instructions"
 msgstr "NOPL-instruktionerna (0F 1F)"
 
-#. !/flag:xtopology
 msgctxt "x86-flag"
 msgid "cpu topology enum extensions"
 msgstr "cpu topology enum-utökningar"
 
-#. !/flag:tsc_reliable
 msgctxt "x86-flag"
 msgid "TSC is known to be reliable"
 msgstr "TSC är känt för att vara pålitligt"
 
-#. !/flag:nonstop_tsc
 msgctxt "x86-flag"
 msgid "TSC does not stop in C states"
 msgstr "TSC stannar inte i C-lägen"
 
-#. !/flag:cpuid
 msgctxt "x86-flag"
 msgid "CPU has CPUID instruction itself"
 msgstr "Processorn har en inbyggd CPUID-instruktion"
 
-#. !/flag:extd_apicid
 msgctxt "x86-flag"
 msgid "has extended APICID (8 bits)"
 msgstr "har utökat APICID (8 bitar)"
 
-#. !/flag:amd_dcm
 msgctxt "x86-flag"
 msgid "multi-node processor"
 msgstr "processor med flera noder"
 
-#. !/flag:aperfmperf
 msgctxt "x86-flag"
 msgid "APERFMPERF"
 msgstr "APERFMPERF"
 
-#. !/flag:eagerfpu
 msgctxt "x86-flag"
 msgid "Non lazy FPU restore"
 msgstr "Återställning av FPU utan lathet"
 
-#. !/flag:nonstop_tsc_s3
 msgctxt "x86-flag"
 msgid "TSC doesn't stop in S3 state"
 msgstr "TSC stannar inte i S3-läge"
 
-#. !/flag:tsc_known_freq
 msgctxt "x86-flag"
 msgid "TSC has known frequency"
 msgstr "TSC har en känd frekvens"
 
-#. !/flag:mce_recovery
 msgctxt "x86-flag"
 msgid "CPU has recoverable machine checks"
 msgstr "CPU har återställbara maskinkontroller"
 
-#. !/flag:pni
 msgctxt "x86-flag"
 msgid "SSE-3 (\"Prescott New Instructions\")"
 msgstr "SSE-3 (\"Prescott New Instructions\")"
 
-#. !/flag:pclmulqdq
 msgctxt "x86-flag"
 msgid ""
 "Perform a Carry-Less Multiplication of Quadword instruction - accelerator "
@@ -4092,107 +3692,86 @@ msgstr ""
 "Utför en Carry-Less Multiplikation av Quadword-instruktion - accelerator för "
 "GCM)"
 
-#. !/flag:dtes64
 msgctxt "x86-flag"
 msgid "64-bit Debug Store"
 msgstr "64-bitars debug-lagring"
 
-#. !/flag:monitor
 msgctxt "x86-flag"
 msgid "Monitor/Mwait support (Intel SSE3 supplements)"
 msgstr "Stöd för Monitor/Mwait (Intel SSE3-tillägg)"
 
-#. !/flag:ds_cpl
 msgctxt "x86-flag"
 msgid "CPL Qual. Debug Store"
 msgstr "CPL Qual. Debug Store"
 
-#. !/flag:vmx
 msgctxt "x86-flag"
 msgid "Hardware virtualization, Intel VMX"
 msgstr "Virtualisering av hårdvara, Intel VMX"
 
-#. !/flag:smx
 msgctxt "x86-flag"
 msgid "Safer mode TXT (TPM support)"
 msgstr "Säkrare läge TXT (TPM-stöd)"
 
-#. !/flag:est
 msgctxt "x86-flag"
 msgid "Enhanced SpeedStep"
 msgstr "Förbättrad SpeedStep"
 
-#. !/flag:tm2
 msgctxt "x86-flag"
 msgid "Thermal Monitor 2"
 msgstr "Thermal Monitor 2"
 
-#. !/flag:ssse3
 msgctxt "x86-flag"
 msgid "Supplemental SSE-3"
 msgstr "Kompletterande SSE-3"
 
-#. !/flag:cid
 msgctxt "x86-flag"
 msgid "Context ID"
 msgstr "Kontext-id"
 
-#. !/flag:sdbg
 msgctxt "x86-flag"
 msgid "silicon debug"
 msgstr "felsökning av kisel"
 
-#. !/flag:fma
 msgctxt "x86-flag"
 msgid "Fused multiply-add"
 msgstr "Fused multiply-add"
 
-#. !/flag:cx16
 msgctxt "x86-flag"
 msgid "CMPXCHG16B"
 msgstr "CMPXCHG16B"
 
-#. !/flag:xtpr
 msgctxt "x86-flag"
 msgid "Send Task Priority Messages"
 msgstr "Skicka meddelanden om uppgiftsprioritet"
 
-#. !/flag:pdcm
 msgctxt "x86-flag"
 msgid "Performance Capabilities"
 msgstr "Prestationsförmåga"
 
-#. !/flag:pcid
 msgctxt "x86-flag"
 msgid "Process Context Identifiers"
 msgstr "Identifierare för processkontext"
 
-#. !/flag:dca
 msgctxt "x86-flag"
 msgid "Direct Cache Access"
 msgstr "Direct Cache Access"
 
-#. !/flag:sse4_1
 msgctxt "x86-flag"
 msgid "SSE-4.1"
 msgstr "SSE-4.1"
 
-#. !/flag:sse4_2
 msgctxt "x86-flag"
 msgid "SSE-4.2"
 msgstr "SSE-4.2"
 
-#. !/flag:x2apic
 msgctxt "x86-flag"
 msgid "x2APIC"
 msgstr "x2APIC"
 
-#. !/flag:movbe
 msgctxt "x86-flag"
 msgid "Move Data After Swapping Bytes instruction"
 msgstr "Flytta data efter swapping bytes-instruktion"
 
-#. !/flag:popcnt
 msgctxt "x86-flag"
 msgid ""
 "Return the Count of Number of Bits Set to 1 instruction (Hamming weight, "
@@ -4205,129 +3784,104 @@ msgctxt "x86-flag"
 msgid "Tsc deadline timer"
 msgstr "Tsc tidsgräns timer"
 
-#. !/flag:aes
 msgctxt "x86-flag"
 msgid "Advanced Encryption Standard"
 msgstr "Avancerad krypteringsstandard"
 
-#. !/flag:aes-ni
 msgctxt "x86-flag"
 msgid "Advanced Encryption Standard (New Instructions)"
 msgstr "Advanced Encryption Standard (nya instruktioner)"
 
-#. !/flag:xsave
 msgctxt "x86-flag"
 msgid "Save Processor Extended States: also provides XGETBY,XRSTOR,XSETBY"
 msgstr "Spara processorutvidgade tillstånd: ger även XGETBY,XRSTOR,XSETBY"
 
-#. !/flag:avx
 msgctxt "x86-flag"
 msgid "Advanced Vector Extensions"
 msgstr "Avancerade vektortillägg"
 
-#. !/flag:f16c
 msgctxt "x86-flag"
 msgid "16-bit fp conversions (CVT16)"
 msgstr "16-bitars fp-konverteringar (CVT16)"
 
-#. !/flag:rdrand
 msgctxt "x86-flag"
 msgid "Read Random Number from hardware random number generator instruction"
 msgstr ""
 "Läs slumpmässigt nummer från instruktion för slumptalsgenerator för hårdvara"
 
-#. !/flag:hypervisor
 msgctxt "x86-flag"
 msgid "Running on a hypervisor"
 msgstr "Körs på en hypervisor"
 
-#. !/flag:rng
 msgctxt "x86-flag"
 msgid "Random Number Generator present (xstore)"
 msgstr "Slumptalsgenerator närvarande (xstore)"
 
-#. !/flag:rng_en
 msgctxt "x86-flag"
 msgid "Random Number Generator enabled"
 msgstr "Slumptalsgenerator aktiverad"
 
-#. !/flag:ace
 msgctxt "x86-flag"
 msgid "on-CPU crypto (xcrypt)"
 msgstr "krypto på CPU (xcrypt)"
 
-#. !/flag:ace_en
 msgctxt "x86-flag"
 msgid "on-CPU crypto enabled"
 msgstr "on-CPU-krypto aktiverat"
 
-#. !/flag:ace2
 msgctxt "x86-flag"
 msgid "Advanced Cryptography Engine v2"
 msgstr "Advanced Cryptography Engine v2"
 
-#. !/flag:ace2_en
 msgctxt "x86-flag"
 msgid "ACE v2 enabled"
 msgstr "ACE v2 aktiverad"
 
-#. !/flag:phe
 msgctxt "x86-flag"
 msgid "PadLock Hash Engine"
 msgstr "PadLock Hash-motor"
 
-#. !/flag:phe_en
 msgctxt "x86-flag"
 msgid "PHE enabled"
 msgstr "PHE aktiverad"
 
-#. !/flag:pmm
 msgctxt "x86-flag"
 msgid "PadLock Montgomery Multiplier"
 msgstr "PadLock Montgomery Multiplier"
 
-#. !/flag:pmm_en
 msgctxt "x86-flag"
 msgid "PMM enabled"
 msgstr "PMM aktiverad"
 
-#. !/flag:lahf_lm
 msgctxt "x86-flag"
 msgid "Load AH from Flags (LAHF) and Store AH into Flags (SAHF) in long mode"
 msgstr ""
 "Ladda AH från flaggor (LAHF) och lagra AH i flaggor (SAHF) i långt läge"
 
-#. !/flag:cmp_legacy
 msgctxt "x86-flag"
 msgid "If yes HyperThreading not valid"
 msgstr "Om ja HyperThreading inte giltig"
 
-#. !/flag:svm
 msgctxt "x86-flag"
 msgid "\"Secure virtual machine\": AMD-V"
 msgstr "\"Säker virtuell maskin\": AMD-V"
 
-#. !/flag:extapic
 msgctxt "x86-flag"
 msgid "Extended APIC space"
 msgstr "Utökat APIC-utrymme"
 
-#. !/flag:cr8_legacy
 msgctxt "x86-flag"
 msgid "CR8 in 32-bit mode"
 msgstr "CR8 i 32-bitarsläge"
 
-#. !/flag:abm
 msgctxt "x86-flag"
 msgid "Advanced Bit Manipulation"
 msgstr "Avancerad bitmanipulation"
 
-#. !/flag:sse4a
 msgctxt "x86-flag"
 msgid "SSE-4A"
 msgstr "SSE-4A"
 
-#. !/flag:misalignsse
 msgctxt "x86-flag"
 msgid ""
 "indicates if a GP exception is generated when some legacy SSE instructions "
@@ -4336,12 +3890,10 @@ msgstr ""
 "Anger om ett general protection-undantag (GP) genereras när vissa äldre SSE-"
 "instruktioner bearbetar icke-justerad data"
 
-#. !/flag:3dnowprefetch
 msgctxt "x86-flag"
 msgid "3DNow prefetch instructions"
 msgstr "3DNow instruktioner för prefetch"
 
-#. !/flag:osvw
 msgctxt "x86-flag"
 msgid ""
 "indicates OS Visible Workaround, which allows the OS to work around "
@@ -4350,843 +3902,675 @@ msgstr ""
 "indikerar OS Visible Workaround, som gör det möjligt för operativsystemet "
 "att arbeta runt processor errata."
 
-#. !/flag:ibs
 msgctxt "x86-flag"
 msgid "Instruction Based Sampling"
 msgstr "Instruktionsbaserad provtagning"
 
-#. !/flag:xop
 msgctxt "x86-flag"
 msgid "extended AVX instructions"
 msgstr "utökade AVX-instruktioner"
 
-#. !/flag:skinit
 msgctxt "x86-flag"
 msgid "SKINIT/STGI instructions"
 msgstr "SKINIT/STGI instruktioner"
 
-#. !/flag:wdt
 msgctxt "x86-flag"
 msgid "Watchdog timer"
 msgstr "Watchdog-timer"
 
-#. !/flag:lwp
 msgctxt "x86-flag"
 msgid "Light Weight Profiling"
 msgstr "Lättviktsprofilering"
 
-#. !/flag:fma4
 msgctxt "x86-flag"
 msgid "4 operands MAC instructions"
 msgstr "4 operander MAC-instruktioner"
 
-#. !/flag:tce
 msgctxt "x86-flag"
 msgid "translation cache extension"
 msgstr "utökning av translationscache"
 
-#. !/flag:nodeid_msr
 msgctxt "x86-flag"
 msgid "NodeId MSR"
 msgstr "NodeId MSR"
 
-#. !/flag:tbm
 msgctxt "x86-flag"
 msgid "Trailing Bit Manipulation"
 msgstr "Manipulering av efterföljande bit"
 
-#. !/flag:topoext
 msgctxt "x86-flag"
 msgid "Topology Extensions CPUID leafs"
 msgstr "Topologiförlängningar CPUID-blad"
 
-#. !/flag:perfctr_core
 msgctxt "x86-flag"
 msgid "Core Performance Counter Extensions"
 msgstr "Core Performance Counter Extensions"
 
-#. !/flag:perfctr_nb
 msgctxt "x86-flag"
 msgid "NB Performance Counter Extensions"
 msgstr "NB Performance Counter Extensions"
 
-#. !/flag:bpext
 msgctxt "x86-flag"
 msgid "data breakpoint extension"
 msgstr "utökning av databrytpunkt"
 
-#. !/flag:ptsc
 msgctxt "x86-flag"
 msgid "performance time-stamp counter"
 msgstr "räknare för prestandatidsstämpel"
 
-#. !/flag:perfctr_l2
 msgctxt "x86-flag"
 msgid "L2 Performance Counter Extensions"
 msgstr "L2 Performance Counter Extensions"
 
-#. !/flag:mwaitx
 msgctxt "x86-flag"
 msgid "MWAIT extension (MONITORX/MWAITX)"
 msgstr "MWAIT-tillägg (MONITORX/MWAITX)"
 
-#. !/flag:cpb
 msgctxt "x86-flag"
 msgid "Intel CPUID Faulting"
 msgstr "Intel CPUID Faulting"
 
-#. !/flag:cpb
 msgctxt "x86-flag"
 msgid "AMD Core Performance Boost"
 msgstr "AMD Core Performance Boost"
 
-#. !/flag:epb
 msgctxt "x86-flag"
 msgid "IA32_ENERGY_PERF_BIAS support"
 msgstr "IA32_ENERGY_PERF_BIAS stöd"
 
-#. !/flag:hw_pstate
 msgctxt "x86-flag"
 msgid "AMD HW-PState"
 msgstr "AMD HW-PState"
 
-#. !/flag:proc_feedback
 msgctxt "x86-flag"
 msgid "AMD ProcFeedbackInterface"
 msgstr "AMD ProcFeedbackInterface"
 
-#. !/flag:intel_pt
 msgctxt "x86-flag"
 msgid "Intel Processor Tracing"
 msgstr "Spårning av Intel-processorer"
 
-#. !/flag:pti
 msgctxt "x86-flag"
 msgid "Kernel PAge Table Isolation Enabled"
 msgstr "Kärnans sidtabellsisolering är aktiverad"
 
-#. !/flag:ibrs
 msgctxt "x86-flag"
 msgid "Set/clear IBRS on kernel entry/exit"
 msgstr "Aktivera/inaktivera IBRS vid in- och utgång från kärnan"
 
-#. !/flag:ssbd
 msgctxt "x86-flag"
 msgid "Speculative Store Bypass Disable"
 msgstr "Inaktivera spekulativ minnesåtkomstförbikoppling"
 
-#. !/flag:ibrs
 msgctxt "x86-flag"
 msgid "Indirect Branch Restricted Speculation"
 msgstr "Begränsad spekulation för indirekta grenar"
 
-#. !/flag:ibpb
 msgctxt "x86-flag"
 msgid "Indirect Branch Prediction Barrier without guaranteed RSB flush"
 msgstr "Barriär för indirekt grenprediktion utan garanterad RSB-tömning"
 
-#. !/flag:stibp
 msgctxt "x86-flag"
 msgid "Single Thread Indirect Branch Predictors"
 msgstr "Enkeltrådiga indirekta grenförutsägare"
 
-#. !/flag:ibrs_enhanced
 msgctxt "x86-flag"
 msgid "Enhanced IBRS"
 msgstr "Förbättrad IBRS"
 
-#. !/flag:tpr_shadow
 msgctxt "x86-flag"
 msgid "Intel TPR Shadow"
 msgstr "Intel TPR Skugga"
 
-#. !/flag:vnmi
 msgctxt "x86-flag"
 msgid "Intel Virtual NMI"
 msgstr "Intel virtuell NMI"
 
-#. !/flag:flexpriority
 msgctxt "x86-flag"
 msgid "Intel FlexPriority"
 msgstr "Intel FlexPriority"
 
-#. !/flag:ept
 msgctxt "x86-flag"
 msgid "Intel Extended Page Table"
 msgstr "Intel utökad sidtabell"
 
-#. !/flag:vpid
 msgctxt "x86-flag"
 msgid "Intel Virtual Processor ID"
 msgstr "Intel virtuell processor-ID"
 
-#. !/flag:vmmcall
 msgctxt "x86-flag"
 msgid "prefer VMMCALL to VMCALL"
 msgstr "föredrar VMMCALL till VMCALL"
 
-#. !/flag:ept_ad
 msgctxt "x86-flag"
 msgid "Intel Extended Page Table access-dirty bit"
 msgstr "Intel Extended Page Table accessed/dirty-bit"
 
-#. !/flag:avx512_bf16
 msgctxt "x86-flag"
 msgid "AVX512 BFLOAT16 instructions"
 msgstr "AVX512 BFLOAT16-instruktioner"
 
-#. !/flag:fsgsbase
 msgctxt "x86-flag"
 msgid "{RD/WR}{FS/GS}BASE instructions"
 msgstr "{RD/WR}{FS/GS}BASE-instruktioner"
 
-#. !/flag:tsc_adjust
 msgctxt "x86-flag"
 msgid "TSC adjustment MSR"
 msgstr "TSC-justering MSR"
 
-#. !/flag:sgx
 msgctxt "x86-flag"
 msgid "Software Guard Extensions"
 msgstr "Programvaruskyddstillägg"
 
-#. !/flag:bmi1
 msgctxt "x86-flag"
 msgid "1st group bit manipulation extensions"
 msgstr "1:a gruppens bitmanipuleringsutökningar"
 
-#. !/flag:hle
 msgctxt "x86-flag"
 msgid "Hardware Lock Elision"
 msgstr "Hårdvarulås Elision"
 
-#. !/flag:avx2
 msgctxt "x86-flag"
 msgid "AVX2 instructions"
 msgstr "AVX2-instruktioner"
 
-#. !/flag:smep
 msgctxt "x86-flag"
 msgid "Supervisor Mode Execution Protection"
 msgstr "Exekveringsskydd i Supervisor-läge"
 
-#. !/flag:bmi2
 msgctxt "x86-flag"
 msgid "2nd group bit manipulation extensions"
 msgstr "2:a gruppens bitmanipuleringsutökningar"
 
-#. !/flag:erms
 msgctxt "x86-flag"
 msgid "Enhanced REP MOVSB/STOSB"
 msgstr "Förbättrad REP MOVSB/STOSB"
 
-#. !/flag:invpcid
 msgctxt "x86-flag"
 msgid "Invalidate Processor Context ID"
 msgstr "Invalidera processorns kontext-ID"
 
-#. !/flag:invpcid_single
 msgctxt "x86-flag"
 msgid "Invalidate Processor Context ID (Single)"
 msgstr "Ogiltigförklara processorkontext-ID (enkel)"
 
-#. !/flag:rtm
 msgctxt "x86-flag"
 msgid "Restricted Transactional Memory"
 msgstr "Begränsat transaktionsminne"
 
-#. !/flag:cqm
 msgctxt "x86-flag"
 msgid "Cache QoS Monitoring"
 msgstr "Cache QoS-övervakning"
 
-#. !/flag:mpx
 msgctxt "x86-flag"
 msgid "Memory Protection Extension"
 msgstr "Tillägg för minnesskydd"
 
-#. !/flag:avx512f
 msgctxt "x86-flag"
 msgid "AVX-512 foundation"
 msgstr "AVX-512 foundation"
 
-#. !/flag:avx512dq
 msgctxt "x86-flag"
 msgid "AVX-512 Double/Quad instructions"
 msgstr "AVX-512 Dubbel/Quad-instruktioner"
 
-#. !/flag:rdseed
 msgctxt "x86-flag"
 msgid "The RDSEED instruction"
 msgstr "RDSEED-instruktionen"
 
-#. !/flag:adx
 msgctxt "x86-flag"
 msgid "The ADCX and ADOX instructions"
 msgstr "Instruktionerna ADCX och ADOX"
 
-#. !/flag:smap
 msgctxt "x86-flag"
 msgid "Supervisor Mode Access Prevention"
 msgstr "Åtkomstskydd i Supervisor-läge"
 
-#. !/flag:avx512ifma
 msgctxt "x86-flag"
 msgid "AVX-512 Integer Fused Multiply-Add instructions"
 msgstr ""
 "AVX-512-instruktioner för heltalsmultiplikation och addition i ett steg"
 
-#. !/flag:clflushopt
 msgctxt "x86-flag"
 msgid "CLFLUSHOPT instruction"
 msgstr "CLFLUSHOPT-instruktion"
 
-#. !/flag:clwb
 msgctxt "x86-flag"
 msgid "CLWB instruction"
 msgstr "CLWB-instruktion"
 
-#. !/flag:avx512pf
 msgctxt "x86-flag"
 msgid "AVX-512 Prefetch"
 msgstr "AVX-512 Prefetch"
 
-#. !/flag:avx512er
 msgctxt "x86-flag"
 msgid "AVX-512 Exponential and Reciprocal"
 msgstr "AVX-512 Exponentiell och reciprok"
 
-#. !/flag:avx512cd
 msgctxt "x86-flag"
 msgid "AVX-512 Conflict Detection"
 msgstr "AVX-512 konfliktdetektering"
 
-#. !/flag:sha_ni
 msgctxt "x86-flag"
 msgid "SHA1/SHA256 Instruction Extensions"
 msgstr "SHA1/SHA256-instruktionstillägg"
 
-#. !/flag:avx512bw
 msgctxt "x86-flag"
 msgid "AVX-512 Byte/Word instructions"
 msgstr "AVX-512 Byte/Word-instruktioner"
 
-#. !/flag:avx512vl
 msgctxt "x86-flag"
 msgid "AVX-512 128/256 Vector Length extensions"
 msgstr "AVX-512 128/256 vektorlängdsutökningar"
 
-#. !/flag:md_clear
 msgctxt "x86-flag"
 msgid "VERW clears CPU buffers"
 msgstr "VERW rensar CPU-buffertarna"
 
-#. !/flag:flush_l1d
 msgctxt "x86-flag"
 msgid "Flush L1D cache"
 msgstr "Rensa L1D-cachen"
 
-#. !/flag:arch_capabilities
 msgctxt "x86-flag"
 msgid "IA32_ARCH_CAPABILITIES MSR (Intel)"
 msgstr "IA32_ARCH_CAPABILITIES MSR (Intel)"
 
-#. !/flag:xsaveopt
 msgctxt "x86-flag"
 msgid "Optimized XSAVE"
 msgstr "Optimerad XSAVE"
 
-#. !/flag:xsavec
 msgctxt "x86-flag"
 msgid "XSAVEC"
 msgstr "XSAVEC"
 
-#. !/flag:xgetbv1
 msgctxt "x86-flag"
 msgid "XGETBV with ECX = 1"
 msgstr "XGETBV med ECX = 1"
 
-#. !/flag:xsaves
 msgctxt "x86-flag"
 msgid "XSAVES/XRSTORS"
 msgstr "XSAVES/XRSTORS"
 
-#. !/flag:cqm_llc
 msgctxt "x86-flag"
 msgid "LLC QoS"
 msgstr "LLC QoS"
 
-#. !/flag:cqm_occup_llc
 msgctxt "x86-flag"
 msgid "LLC occupancy monitoring"
 msgstr "LLC övervakning av beläggning"
 
-#. !/flag:cqm_mbm_total
 msgctxt "x86-flag"
 msgid "LLC total MBM monitoring"
 msgstr "LLC total MBM övervakning"
 
-#. !/flag:cqm_mbm_local
 msgctxt "x86-flag"
 msgid "LLC local MBM monitoring"
 msgstr "LLC lokal MBM-övervakning"
 
-#. !/flag:split_lock_detect
 msgctxt "x86-flag"
 msgid "AC for split lock"
 msgstr "AC för split lock"
 
-#. !/flag:clzero
 msgctxt "x86-flag"
 msgid "CLZERO instruction"
 msgstr "CLZERO-instruktion"
 
-#. !/flag:irperf
 msgctxt "x86-flag"
 msgid "instructions retired performance counter"
 msgstr "instruktioner pensionerade prestationsräknare"
 
-#. !/flag:xsaveerptr
 msgctxt "x86-flag"
 msgid "Always save/restore FP error pointers"
 msgstr "Spara/återställ alltid FP-felpekarna"
 
-#. !/flag:wbnoinvd
 msgctxt "x86-flag"
 msgid "WBNOINVD instruction"
 msgstr "WBNOINVD-instruktion"
 
-#. !/flag:dtherm
 msgctxt "x86-flag"
 msgid "digital thermal sensor"
 msgstr "digital värmesensor"
 
-#. !/flag:ida
 msgctxt "x86-flag"
 msgid "Intel Dynamic Acceleration"
 msgstr "Intel Dynamic Acceleration"
 
-#. !/flag:arat
 msgctxt "x86-flag"
 msgid "Always Running APIC Timer"
 msgstr "Alltid pågående APIC-timer"
 
-#. !/flag:pln
 msgctxt "x86-flag"
 msgid "Intel Power Limit Notification"
 msgstr "Meddelande om Intel Power Limit"
 
-#. !/flag:pts
 msgctxt "x86-flag"
 msgid "Intel Package Thermal Status"
 msgstr "Termisk status för Intel-paket"
 
-#. !/flag:hwp
 msgctxt "x86-flag"
 msgid "Intel Hardware P-states"
 msgstr "P-lägen för Intel-hårdvara"
 
-#. !/flag:hwp_notify
 msgctxt "x86-flag"
 msgid "HWP notification"
 msgstr "HWP anmälan"
 
-#. !/flag:hwp_act_window
 msgctxt "x86-flag"
 msgid "HWP Activity Window"
 msgstr "HWP aktivitetsfönster"
 
-#. !/flag:hwp_epp
 msgctxt "x86-flag"
 msgid "HWP Energy Performance Preference"
 msgstr "HWP Företräde för energiprestanda"
 
-#. !/flag:hwp_pkg_req
 msgctxt "x86-flag"
 msgid "HWP package-level request"
 msgstr "HWP begäran på paketnivå"
 
-#. !/flag:npt
 msgctxt "x86-flag"
 msgid "AMD Nested Page Table support"
 msgstr "AMD Nested Page Table-stöd"
 
-#. !/flag:lbrv
 msgctxt "x86-flag"
 msgid "AMD LBR Virtualization support"
 msgstr "AMD LBR-virtualiseringsstöd"
 
-#. !/flag:svm_lock
 msgctxt "x86-flag"
 msgid "AMD SVM locking MSR"
 msgstr "AMD SVM-låsning MSR"
 
-#. !/flag:nrip_save
 msgctxt "x86-flag"
 msgid "AMD SVM next_rip save"
 msgstr "AMD SVM next_rip save"
 
-#. !/flag:tsc_scale
 msgctxt "x86-flag"
 msgid "AMD TSC scaling support"
 msgstr "AMD TSC-skalningsstöd"
 
-#. !/flag:vmcb_clean
 msgctxt "x86-flag"
 msgid "AMD VMCB clean bits support"
 msgstr "AMD VMCB clean bits-stöd"
 
-#. !/flag:flushbyasid
 msgctxt "x86-flag"
 msgid "AMD flush-by-ASID support"
 msgstr "AMD flush-by-ASID-stöd"
 
-#. !/flag:decodeassists
 msgctxt "x86-flag"
 msgid "AMD Decode Assists support"
 msgstr "AMD Decode Assists-stöd"
 
-#. !/flag:pausefilter
 msgctxt "x86-flag"
 msgid "AMD filtered pause intercept"
 msgstr "AMD filtered pause intercept"
 
-#. !/flag:pfthreshold
 msgctxt "x86-flag"
 msgid "AMD pause filter threshold"
 msgstr "AMD pause filter threshold"
 
-#. !/flag:avic
 msgctxt "x86-flag"
 msgid "Virtual Interrupt Controller"
 msgstr "Virtuell avbrottsstyrenhet"
 
-#. !/flag:v_vmsave_vmload
 msgctxt "x86-flag"
 msgid "Virtual VMSAVE VMLOAD"
 msgstr "Virtuell VMSAVE VMLOAD"
 
-#. !/flag:avx512vbmi
 msgctxt "x86-flag"
 msgid "AVX512 Vector Bit Manipulation instructions"
 msgstr "AVX512-vektorinstruktioner för bitmanipulation"
 
-#. !/flag:umip
 msgctxt "x86-flag"
 msgid "User Mode Instruction Protection"
 msgstr "Instruktionsskydd för användarläge"
 
-#. !/flag:pku
 msgctxt "x86-flag"
 msgid "Protection Keys for Userspace"
 msgstr "Skyddsnycklar för användarutrymme"
 
-#. !/flag:ospke
 msgctxt "x86-flag"
 msgid "OS Protection Keys Enable"
 msgstr "Nycklar för OS-skydd aktiverade"
 
-#. !/flag:avx512_vbmi2
 msgctxt "x86-flag"
 msgid "Additional AVX512 Vector Bit Manipulation instructions"
 msgstr "Ytterligare AVX512-instruktioner för bitmanipulation av vektorer"
 
-#. !/flag:gfni
 msgctxt "x86-flag"
 msgid "Galois Field New instructions"
 msgstr "Nya Galoisfält-instruktioner"
 
-#. !/flag:vaes
 msgctxt "x86-flag"
 msgid "Vector AES"
 msgstr "Vektor-AES"
 
-#. !/flag:vpclmulqdq
 msgctxt "x86-flag"
 msgid "Carry-Less Multiplication Double QuadWord"
 msgstr "Carry-less multiplikation av dubbla quadword"
 
-#. !/flag:avx512_vnni
 msgctxt "x86-flag"
 msgid "Vector Neural Network Instructions"
 msgstr "Instruktioner för vektorbaserade neurala nätverk"
 
-#. !/flag:avx512_bitalg
 msgctxt "x86-flag"
 msgid "Support for VPOPCNT[B,W] and VPSHUF-BITQMB instructions"
 msgstr "Stöd för VPOPCNT[B,W] och VPSHUF-BITQMB-instruktionerna"
 
-#. !/flag:avx512_vpopcntdq
 msgctxt "x86-flag"
 msgid "POPCNT for vectors of DW/DQ"
 msgstr "POPCNT för vektorer av DW/DQ"
 
-#. !/flag:rdpid
 msgctxt "x86-flag"
 msgid "RDPID instruction"
 msgstr "RDPID-instruktion"
 
-#. !/flag:sgx_lc
 msgctxt "x86-flag"
 msgid "Software Guard Extensions Launch Control"
 msgstr "Programvaruskyddstillägg – startkontroll"
 
-#. !/flag:overflow_recov
 msgctxt "x86-flag"
 msgid "MCA overflow recovery support"
 msgstr "Stöd för återvinning av MCA-överflöde"
 
-#. !/flag:succor
 msgctxt "x86-flag"
 msgid "uncorrectable error containment and recovery"
 msgstr "inneslutning och återställning av fel som inte går att korrigera"
 
-#. !/flag:smca
 msgctxt "x86-flag"
 msgid "Scalable MCA"
 msgstr "Skalbar MCA"
 
-#. !/flag:fsrm
 msgctxt "x86-flag"
 msgid "Fast Short Rep Mov"
 msgstr "Fast Short REP MOV"
 
-#. !/bug:f00f
 msgctxt "x86-flag"
 msgid "Intel F00F bug"
 msgstr "Intel F00F-bugg"
 
-#. !/bug:fdiv
 msgctxt "x86-flag"
 msgid "FPU FDIV"
 msgstr "FPU FDIV"
 
-#. !/bug:coma
 msgctxt "x86-flag"
 msgid "Cyrix 6x86 coma"
 msgstr "Cyrix 6x86 coma"
 
-#. !/bug:tlb_mmatch
 msgctxt "x86-flag"
 msgid "AMD Erratum 383"
 msgstr "AMD Erratum 383"
 
-#. !/bug:apic_c1e
-#. !/bug:amd_e400
 msgctxt "x86-flag"
 msgid "AMD Erratum 400"
 msgstr "AMD Erratum 400"
 
-#. !/bug:11ap
 msgctxt "x86-flag"
 msgid "Bad local APIC aka 11AP"
 msgstr "Felaktig lokal APIC aka 11AP"
 
-#. !/bug:fxsave_leak
 msgctxt "x86-flag"
 msgid "FXSAVE leaks FOP/FIP/FOP"
 msgstr "FXSAVE läcker FOP/FIP/FOP"
 
-#. !/bug:clflush_monitor
 msgctxt "x86-flag"
 msgid "AAI65, CLFLUSH required before MONITOR"
 msgstr "AAI65, CLFLUSH krävs före MONITOR"
 
-#. !/bug:sysret_ss_attrs
 msgctxt "x86-flag"
 msgid "SYSRET doesn't fix up SS attrs"
 msgstr "SYSRET fixar inte upp SS attrs"
 
-#. !/bug:espfix
 msgctxt "x86-flag"
 msgid "IRET to 16-bit SS corrupts ESP/RSP high bits"
 msgstr "IRET till 16-bitars SS korrumperar ESP/RSP-högbitar"
 
-#. !/bug:null_seg
 msgctxt "x86-flag"
 msgid "Nulling a selector preserves the base"
 msgstr "Nulling av en väljare bevarar basen"
 
-#. !/bug:swapgs_fence
 msgctxt "x86-flag"
 msgid "SWAPGS without input dep on GS"
 msgstr "SWAPGS utan input dep på GS"
 
-#. !/bug:monitor
 msgctxt "x86-flag"
 msgid "IPI required to wake up remote CPU"
 msgstr "IPI krävs för att väcka fjärrprocessorn"
 
-#. !/bug:cpu_insecure & bug:cpu_meltdown
 msgctxt "x86-flag"
 msgid ""
 "CPU is affected by meltdown attack and needs kernel page table isolation"
 msgstr ""
 "CPU påverkas av meltdown-attack och behöver isolering av kärnans sidtabell"
 
-#. !/bug:spectre_v1
 msgctxt "x86-flag"
 msgid "CPU is affected by Spectre variant 1 attack with conditional branches"
 msgstr "CPU påverkas av Spectre variant 1-attack med villkorliga grenar"
 
-#. !/bug:spectre_v2
 msgctxt "x86-flag"
 msgid "CPU is affected by Spectre variant 2 attack with indirect branches"
 msgstr "CPU påverkas av Spectre variant 2-attack med indirekta grenar"
 
-#. !/bug:spec_store_bypass
 msgctxt "x86-flag"
 msgid "CPU is affected by speculative store bypass attack"
 msgstr "CPU påverkas av attack mot förbikoppling av spekulativ lagring"
 
-#. !/bug:l1tf
 msgctxt "x86-flag"
 msgid "CPU is affected by L1 Terminal Fault"
 msgstr "CPU påverkas av L1 Terminal Fault"
 
-#. !/bug:mds
 msgctxt "x86-flag"
 msgid "CPU is affected by Microarchitectual data sampling"
 msgstr "CPU påverkas av mikroarkitekturell datainsamling"
 
-#. !/bug:swapgs
 msgctxt "x86-flag"
 msgid "CPU is affected by speculation through SWAPGS"
 msgstr "CPU påverkas av spekulativ exekvering genom SWAPGS"
 
-#. !/bug:itlb_multihit
 msgctxt "x86-flag"
 msgid "CPU may incur MCE during certain page attribute changes"
 msgstr "CPU:n kan uppleva MCE-händelser vid vissa ändringar av sidattribut"
 
-#. !/bug:srbds
 msgctxt "x86-flag"
 msgid "CPU may leak RNG bits if not mitigated"
 msgstr "CPU:n kan läcka slumpmässiga bitar om problemet inte åtgärdas"
 
-#. !/bug:mmio_stale_data
 msgctxt "x86-flag"
 msgid "CPU is affected by Proccesor MMIO Stale Data vulnerbilities"
 msgstr ""
 "CPU påverkas av sårbarheter relaterade till inaktuell data i processorns "
 "MMIO-minne"
 
-#. !/bug:mmio_unknown
 msgctxt "x86-flag"
 msgid "MMIO State Data status is unknown"
 msgstr "Status för MMIO-tillståndsdata är okänt"
 
-#. !/bug:retbleed
 msgctxt "x86-flag"
 msgid "CPU is affected by RETBleed"
 msgstr "CPU påverkas av RETBleed"
 
-#. !/bug:eibrs_pbrsb
 msgctxt "x86-flag"
 msgid "EIBRS is vulnerable to Post Barrier Address Predictions"
 msgstr "EIBRS är känsligt för förutsägelser av adresser efter barriären"
 
-#. !/bug:gds
 msgctxt "x86-flag"
 msgid "CPU is affected by Gather Data Sampling"
 msgstr "CPU påverkas av Gather Data Sampling"
 
-#. !/bug:srso
 msgctxt "x86-flag"
 msgid "AMD BTB untrain RETs"
 msgstr "AMD BTB untrain RETs"
 
-#. !/bug:bhi
 msgctxt "x86-flag"
 msgid "CPU is affected by Branch History Injection"
 msgstr "CPU:n påverkas av Branch History Injection"
 
-#. !/bug:ibpb_no_ret
 msgctxt "x86-flag"
 msgid "IBPB omits return target predictions"
 msgstr "IBPB utelämnar prediktioner av returmål"
 
-#. !/bug:spectre_v2_user
 msgctxt "x86-flag"
 msgid "CPU is affected by Spectre variant 2 attack between user processes"
 msgstr "CPU påverkas av Spectre-variant 2-attacken mellan användarprocesser"
 
-#. !/bug:its
 msgctxt "x86-flag"
 msgid "CPU is affected by Indirect Target Selection"
 msgstr "CPU påverkas av indirekt målval"
 
-#. !/bug:its_native_only
 msgctxt "x86-flag"
 msgid "CPU is affected by ITS, VMX is not affected"
 msgstr "CPU påverkas av ITS, VMX påverkas inte"
 
-#. !/bug:tsa
 msgctxt "x86-flag"
 msgid "CPU is affected by Transient Scheduler Attacks"
 msgstr "CPU påverkas av Transient Scheduler Attacks"
 
-#. !/bug:vmscape
 msgctxt "x86-flag"
 msgid "CPU is affected by VMSCAPE attacks from guests"
 msgstr "CPU påverkas av VMSCAPE-attacker från virtuella maskiner"
 
-#. !/flag:pm:ts
 msgctxt "x86-flag"
 msgid "temperature sensor"
 msgstr "temperaturgivare"
 
-#. !/flag:pm:fid
 msgctxt "x86-flag"
 msgid "frequency id control"
 msgstr "frekvens id-kontroll"
 
-#. !/flag:pm:vid
 msgctxt "x86-flag"
 msgid "voltage id control"
 msgstr "voltage id control"
 
-#. !/flag:pm:ttp
 msgctxt "x86-flag"
 msgid "thermal trip"
 msgstr "termisk resa"
 
-#. !/flag:pm:tm
 msgctxt "x86-flag"
 msgid "hardware thermal control"
 msgstr "hårdvara termisk kontroll"
 
-#. !/flag:pm:stc
 msgctxt "x86-flag"
 msgid "software thermal control"
 msgstr "programvara för termisk kontroll"
 
-#. !/flag:pm:100mhzsteps
 msgctxt "x86-flag"
 msgid "100 MHz multiplier control"
 msgstr "100 MHz multiplikatorkontroll"
 
-#. !/flag:pm:hwpstate
 msgctxt "x86-flag"
 msgid "hardware P-state control"
 msgstr "p-statuskontroll för hårdvara"
 
-#. !/flag:pm:cpb
 msgctxt "x86-flag"
 msgid "core performance boost"
 msgstr "kärnprestandaboost"
 
-#. !/flag:pm:eff_freq_ro
 msgctxt "x86-flag"
 msgid "Readonly aperf/mperf"
 msgstr "Skrivskyddad aperf/mperf"
 
-#. !/flag:pm:proc_feedback
 msgctxt "x86-flag"
 msgid "processor feedback interface"
 msgstr "gränssnitt för processoråterkoppling"
 
-#. !/flag:pm:acc_power
 msgctxt "x86-flag"
 msgid "accumulated power mechanism"
 msgstr "ackumulerad strömmekanism"
@@ -5253,6 +4637,9 @@ msgstr "Destination/Gateway"
 
 msgid "Mask"
 msgstr "Maskera"
+
+msgid "Network"
+msgstr "Nätverk"
 
 msgid "Gathers information about this computer's network connection"
 msgstr "Samlar information om den här datorns nätverksanslutning"
@@ -5441,8 +4828,454 @@ msgstr "(Inte inställd)"
 msgid "Broadcast Address"
 msgstr "Broadcastadress"
 
-msgid "RAM"
-msgstr "RAM"
+msgid "Benchmark stopped"
+msgstr "Prestandatest stoppat"
+
+msgid "Benchmark failed. Check that the required tools are installed."
+msgstr ""
+"Prestandatestet misslyckades. Kontrollera att de nödvändiga verktygen är "
+"installerade."
+
+msgid "Running benchmark…"
+msgstr "Kör prestandatest…"
+
+msgid "_Stop"
+msgstr "_Stoppa"
+
+msgid "System information and benchmarks for UFlinux, based on HardInfo2."
+msgstr ""
+"Systeminformation och prestandatester för UFlinux, baserat på HardInfo2."
+
+msgid "Packaging by:"
+msgstr "Paketering av:"
+
+msgid "Upstream project"
+msgstr "Ursprungligt projekt"
+
+msgid "_Generate Report"
+msgstr "_Generera rapport"
+
+msgid "_Download Data…"
+msgstr "_Hämta data…"
+
+msgid "_Copy to Clipboard"
+msgstr "_Kopiera till urklipp"
+
+msgid "Search _Pages"
+msgstr "Sök _sidor"
+
+msgid "_Refresh"
+msgstr "_Uppdatera"
+
+msgid "Show _Side Pane"
+msgstr "Visa _sidopanel"
+
+msgid "_Search"
+msgstr "_Sök"
+
+msgid "Download Data on _Startup"
+msgstr "Hämta data vid _start"
+
+msgid "Project _Website"
+msgstr "Projektets _webbplats"
+
+msgid "HardInfo2 User _Guide"
+msgstr "Användar_guide för HardInfo2"
+
+msgid "Open in _Store"
+msgstr "Öppna i _butiken"
+
+msgid "_Report bug"
+msgstr "_Rapportera fel"
+
+msgid "_About System Information"
+msgstr "_Om systeminformation"
+
+msgid "_Quit"
+msgstr "A_vsluta"
+
+msgid "Overview"
+msgstr "Översikt"
+
+msgid "Toggle Sidebar"
+msgstr "Visa/dölj sidopanel"
+
+msgid "Main Menu"
+msgstr "Huvudmeny"
+
+msgid "Find in Table"
+msgstr "Hitta i tabell"
+
+msgid "Find in table"
+msgstr "Hitta i tabell"
+
+msgid "Search pages"
+msgstr "Sök sidor"
+
+msgid "No matching pages"
+msgstr "Inga matchande sidor"
+
+msgid "Could not generate the report"
+msgstr "Kunde inte generera rapporten"
+
+msgid "Could not save report"
+msgstr "Kunde inte spara rapporten"
+
+msgid "_Close"
+msgstr "_Stäng"
+
+msgid "Report saved"
+msgstr "Rapporten sparad"
+
+msgid "Open"
+msgstr "Öppna"
+
+msgid "Generating report…"
+msgstr "Genererar rapport…"
+
+msgid "Save Report"
+msgstr "Spara rapport"
+
+msgid "Generate Report"
+msgstr "Generera rapport"
+
+msgid "_Save…"
+msgstr "_Spara…"
+
+msgid "Plain Text"
+msgstr "Ren text"
+
+msgid "Shell Dump"
+msgstr "Skalsdump"
+
+msgid "Format"
+msgstr "Format"
+
+msgid "Sections"
+msgstr "Avsnitt"
+
+msgid ""
+"Reports may contain personal data. Only existing benchmark results are "
+"included."
+msgstr ""
+"Rapporter kan innehålla personuppgifter. Endast befintliga benchmarkresultat "
+"ingår."
+
+msgid "All"
+msgstr "Alla"
+
+msgid "No matches"
+msgstr "Inga träffar"
+
+msgid "Copied to clipboard"
+msgstr "Kopierat till urklipp"
+
+msgid "Copy All Text"
+msgstr "Kopiera all text"
+
+msgid "Copy Selected Row"
+msgstr "Kopiera markerad rad"
+
+msgid "Copy All Rows"
+msgstr "Kopiera alla rader"
+
+msgid "URL"
+msgstr "URL"
+
+msgid "Support URL"
+msgstr "URL för support"
+
+msgid "Wikipedia"
+msgstr "Wikipedia"
+
+msgid "Progress"
+msgstr "Förlopp"
+
+msgid "Extra1"
+msgstr "Extra kolumn 1"
+
+msgid "Extra2"
+msgstr "Extra kolumn 2"
+
+msgid "Unavailable"
+msgstr "Inte tillgänglig"
+
+msgid "No information available"
+msgstr "Ingen information tillgänglig"
+
+msgid "System Overview"
+msgstr "Systemöversikt"
+
+msgid "Hardware"
+msgstr "Hårdvara"
+
+msgid "Software"
+msgstr "Programvara"
+
+msgid "Information unavailable"
+msgstr "Information inte tillgänglig"
+
+msgid "Dismiss"
+msgstr "Avvisa"
+
+msgid "Run Benchmark"
+msgstr "Kör benchmark"
+
+msgid "No data available"
+msgstr "Inga data tillgängliga"
+
+msgid "No entries were found for this section. Refresh to check again."
+msgstr ""
+"Inga poster hittades för detta avsnitt. Uppdatera för att kontrollera igen."
+
+#, c-format
+msgid "Invalid download for %s"
+msgstr "Ogiltig nedladdning för %s"
+
+msgid "Data downloaded"
+msgstr "Data har laddats ner"
+
+msgid "Cancel"
+msgstr "Avbryt"
+
+msgid "Download Data"
+msgstr "Ladda ner data"
+
+msgid "Download"
+msgstr "Ladda ner"
+
+msgid ""
+"Download databases from HardInfo2. Hardware details and benchmark results "
+"stay on this computer."
+msgstr ""
+"Ladda ner databaser från HardInfo2. Hardwaredetaljer och benchmarkresultat "
+"förblir på denna dator."
+
+#~ msgid "Error"
+#~ msgstr "Fel"
+
+#~ msgid "Warning"
+#~ msgstr "Varning"
+
+#~ msgid "Fatal Error"
+#~ msgstr "Allvarligt fel"
+
+#~ msgid "user note attached to benchmark results. Group-MachineName-ServerReq"
+#~ msgstr ""
+#~ "användaranteckning bifogad till benchmarkresultat. Group-MachineName-"
+#~ "ServerReq"
+
+#~ msgid ""
+#~ "User Note invalid (letters+numbers Group-MachineName-ServerReq)\n"
+#~ "User Note params are optional and usernote can be left blank.\n"
+#~ "Have only a group, group-MachineName and also a special request to server "
+#~ "for the return benchmark data from server\n"
+#~ msgstr ""
+#~ "Användaranteckning ogiltig (bokstäver+siffror Grupp-Maskinnamn-"
+#~ "ServerReq)\n"
+#~ "Parametrarna för User Note är valfria och usernote kan lämnas tomt.\n"
+#~ "Har endast en grupp, group-MachineName och även en särskild begäran till "
+#~ "servern om returnering av benchmarkdata från servern\n"
+
+#~ msgid "Check Update Version"
+#~ msgstr "Leta efter uppdateringsversion"
+
+#~ msgid "System Information and Benchmark"
+#~ msgstr "Systeminformation och benchmark"
+
+#~ msgid ""
+#~ "HardInfo2 is free software; you can redistribute it and/or modify it "
+#~ "under the terms of the GNU General Public License as published by the "
+#~ "Free Software Foundation, version 2 or later.\n"
+#~ "\n"
+#~ "This program is distributed in the hope that it will be useful, but "
+#~ "WITHOUT ANY WARRANTY; without even the implied warranty of "
+#~ "MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General "
+#~ "Public License for more details.\n"
+#~ "\n"
+#~ "You should have received a copy of the GNU General Public License along "
+#~ "with this program; if not, write to the Free Software Foundation, Inc., "
+#~ "51 Franklin St, Fifth Floor, Boston, MA  02110-1301 USA"
+#~ msgstr ""
+#~ "HardInfo2 är fri programvara; du kan vidaredistribuera den och/eller "
+#~ "modifiera den enligt villkoren i GNU General Public License som "
+#~ "publiceras av Free Software Foundation, version 2 eller senare.\n"
+#~ "\n"
+#~ "Detta program distribueras i hopp om att det ska vara användbart, men "
+#~ "UTAN NÅGON GARANTI; inte ens den underförstådda garantin om SÄLJBARHET "
+#~ "eller LÄMPLIGHET FÖR ETT SÄRSKILT SYFTE.  Se GNU General Public License "
+#~ "för mer information.\n"
+#~ "\n"
+#~ "Du bör ha fått en kopia av GNU General Public License tillsammans med det "
+#~ "här programmet; om inte, skriv till Free Software Foundation, Inc, 51 "
+#~ "Franklin St, Fifth Floor, Boston, MA 02110-1301 USA"
+
+#~ msgid "_Synchronize"
+#~ msgstr "_Synkronisera"
+
+#~ msgid "HardInfo2 _Web Site"
+#~ msgstr "_Webbplats för HardInfo2"
+
+#~ msgid "_Help - User Guide"
+#~ msgstr "_Hjälp - Användarhandbok"
+
+#~ msgid "_Update HardInfo2"
+#~ msgstr "_Uppdatera HardInfo2"
+
+#~ msgid "_About HardInfo2"
+#~ msgstr "_Om HardInfo2"
+
+#~ msgid "Synchronize"
+#~ msgstr "Synkronisera"
+
+#~ msgid "Search"
+#~ msgstr "Sök"
+
+#~ msgid "Save File"
+#~ msgstr "Spara fil"
+
+#~ msgid "Cannot create ReportContext. Programming bug?"
+#~ msgstr "Det går inte att skapa ReportContext. Programmeringsbugg?"
+
+#~ msgid "_No"
+#~ msgstr "_Nej"
+
+#~ msgid "_Open"
+#~ msgstr "Ö_ppna"
+
+#~ msgid "Open the report with your web browser?"
+#~ msgstr "Öppna rapporten med din webbläsare?"
+
+#~ msgid "Generating report..."
+#~ msgstr "Genererar rapport..."
+
+#~ msgid "Report saved."
+#~ msgstr "Rapporten har sparats."
+
+#~ msgid "Error while creating the report."
+#~ msgstr "Fel vid skapandet av rapporten."
+
+#~ msgid ""
+#~ "<big><b>Generate Report</b></big>\n"
+#~ "Please choose the information that you wish to view in your report:"
+#~ msgstr ""
+#~ "<big><b>Generera rapport</b></big>\n"
+#~ "Välj den information som du vill visa i din rapport:"
+
+#~ msgid "Select _None"
+#~ msgstr "Välj _inga"
+
+#~ msgid "Select _All"
+#~ msgstr "Välj _alla"
+
+#~ msgid "_Cancel"
+#~ msgstr "_Avbryt"
+
+#~ msgid "_Generate"
+#~ msgstr "_Generera"
+
+#~ msgid "Enter text to search, double-click to select all"
+#~ msgstr "Ange text för sökning, dubbelklicka för att markera allt"
+
+#~ msgid "Search not available"
+#~ msgstr "Sökfunktionen är inte tillgänglig"
+
+#, c-format
+#~ msgid "%s - System Information and Benchmark"
+#~ msgstr "%s - Systeminformation och benchmark"
+
+#, c-format
+#~ msgid ""
+#~ "<b>Hardinfo2 not packaged correctly</b>\n"
+#~ "\n"
+#~ "Missing packages:\n"
+#~ "\n"
+#~ "%s\n"
+#~ "\n"
+#~ "Please fix by installing manually"
+#~ msgstr ""
+#~ "<b>Hardinfo2 inte korrekt paketerad</b>\n"
+#~ "\n"
+#~ "Saknade paket:\n"
+#~ "\n"
+#~ "%s\n"
+#~ "\n"
+#~ "Åtgärda genom att installera manuellt"
+
+#~ msgid "Copy selected row"
+#~ msgstr "Kopiera den valda raden"
+
+#~ msgid "Copy all rows"
+#~ msgstr "Kopiera alla rader"
+
+#~ msgid "Copy all text"
+#~ msgstr "Kopiera all text"
+
+#, c-format
+#~ msgid "<b>%s → Summary</b>"
+#~ msgstr "<b>%s → Sammanfattning</b>"
+
+#~ msgid "Updating..."
+#~ msgstr "Uppdaterar..."
+
+#~ msgid ""
+#~ "<big><b>Synchronize with Central Database</b></big>\n"
+#~ "The following information may be synchronized\n"
+#~ "with the HardInfo2 central database."
+#~ msgstr ""
+#~ "<big><b>Synkronisera med central databas</b></big>\n"
+#~ "Följande information kan synkroniseras\n"
+#~ "med den centrala databasen HardInfo2."
+
+#~ msgid ""
+#~ "<big><b>Synchronizing</b></big>\n"
+#~ "This may take some time."
+#~ msgstr ""
+#~ "<big><b>Synkronisering</b></big>\n"
+#~ "Detta kan ta lite tid."
+
+#~ msgid "(canceled)"
+#~ msgstr "(avbruten)"
+
+#~ msgid "(failed)"
+#~ msgstr "(misslyckades)"
+
+#~ msgid "Send benchmark results"
+#~ msgstr "Skicka benchmark-resultat"
+
+#~ msgid "User Note "
+#~ msgstr "Användaranteckning "
+
+#~ msgid "Leave it default/blank or see "
+#~ msgstr "Lämna den som standard/blank eller se "
+
+#~ msgid "User Guide"
+#~ msgstr "Användarhandbok"
+
+#~ msgid "Privacy Policy"
+#~ msgstr "Integritetspolicy"
+
+#, c-format
+#~ msgid "Synchronizing: %s"
+#~ msgstr "Synkroniserar: %s"
+
+#, c-format
+#~ msgid "Benchmarking: <b>%s</b>."
+#~ msgstr "Benchmarking: <b>%s</b>."
+
+#, c-format
+#~ msgid "Benchmarking: %s"
+#~ msgstr "Benchmarking: %s"
+
+#~ msgid ""
+#~ "Please do not move your mouse\n"
+#~ "or press any keys."
+#~ msgstr ""
+#~ "Vänligen flytta inte musen\n"
+#~ "eller tryck på några tangenter."
+
+#~ msgid "Receive benchmark results"
+#~ msgstr "Ta emot benchmarkresultat"
 
 #~ msgid "Generate _Report"
 #~ msgstr "Generera _rapport"
@@ -5509,181 +5342,3 @@ msgstr "RAM"
 
 #~ msgid "Stop"
 #~ msgstr "Stoppa"
-
-msgid "Cancel"
-msgstr "Avbryt"
-
-msgid "Overview"
-msgstr "Översikt"
-
-msgid "Software"
-msgstr "Programvara"
-
-msgid "Deprecated. Benchmark uploads have been removed."
-msgstr "Föråldrat. Uppladdning av benchmarkar har tagits bort."
-
-msgid ""
-"The --user-note option is ignored. Benchmark uploads have been removed."
-msgstr ""
-"Alternativet --user-note ignoreras. Uppladdning av benchmarkar har tagits "
-"bort."
-
-msgid "UFlinux System Information"
-msgstr "Systeminformation för UFlinux"
-
-msgid "Benchmark comparisons"
-msgstr "Jämförelser av prestandatester"
-
-msgid "Benchmark stopped"
-msgstr "Prestandatest stoppat"
-
-msgid "Benchmark failed. Check that the required tools are installed."
-msgstr ""
-"Prestandatestet misslyckades. Kontrollera att de nödvändiga verktygen är "
-"installerade."
-
-msgid "Running benchmark…"
-msgstr "Kör prestandatest…"
-
-msgid "System information and benchmarks for UFlinux, based on HardInfo2."
-msgstr ""
-"Systeminformation och prestandatester för UFlinux, baserat på HardInfo2."
-
-msgid "_Download Data…"
-msgstr "_Hämta data…"
-
-msgid "Search _Pages"
-msgstr "Sök _sidor"
-
-msgid "Download Data on _Startup"
-msgstr "Hämta data vid _start"
-
-msgid "Project _Website"
-msgstr "Projektets _webbplats"
-
-msgid "HardInfo2 User _Guide"
-msgstr "Användar_guide för HardInfo2"
-
-msgid "Open in _Store"
-msgstr "Öppna i _butiken"
-
-msgid "_About System Information"
-msgstr "_Om systeminformation"
-
-msgid "Toggle Sidebar"
-msgstr "Visa/dölj sidopanel"
-
-msgid "Find in Table"
-msgstr "Hitta i tabell"
-
-msgid "Find in table"
-msgstr "Hitta i tabell"
-
-msgid "Search pages"
-msgstr "Sök sidor"
-
-msgid "No matching pages"
-msgstr "Inga matchande sidor"
-
-msgid "Could not generate the report"
-msgstr "Kunde inte generera rapporten"
-
-msgid "Could not save report"
-msgstr "Kunde inte spara rapporten"
-
-msgid "Report saved"
-msgstr "Rapporten sparad"
-
-msgid "Open"
-msgstr "Öppna"
-
-msgid "Generating report…"
-msgstr "Genererar rapport…"
-
-msgid "Save Report"
-msgstr "Spara rapport"
-
-msgid "_Save…"
-msgstr "_Spara…"
-
-msgid "Plain Text"
-msgstr "Ren text"
-
-msgid "Shell Dump"
-msgstr "Skalsdump"
-
-msgid "Format"
-msgstr "Format"
-
-msgid "Sections"
-msgstr "Avsnitt"
-
-msgid ""
-"Reports may contain personal data. Only existing benchmark results are "
-"included."
-msgstr ""
-"Rapporter kan innehålla personuppgifter. Endast befintliga benchmarkresultat"
-" ingår."
-
-msgid "All"
-msgstr "Alla"
-
-msgid "No matches"
-msgstr "Inga träffar"
-
-msgid "Copied to clipboard"
-msgstr "Kopierat till urklipp"
-
-msgid "Copy All Text"
-msgstr "Kopiera all text"
-
-msgid "Copy Selected Row"
-msgstr "Kopiera markerad rad"
-
-msgid "Copy All Rows"
-msgstr "Kopiera alla rader"
-
-msgid "Unavailable"
-msgstr "Inte tillgänglig"
-
-msgid "No information available"
-msgstr "Ingen information tillgänglig"
-
-msgid "System Overview"
-msgstr "Systemöversikt"
-
-msgid "Hardware"
-msgstr "Hårdvara"
-
-msgid "Information unavailable"
-msgstr "Information inte tillgänglig"
-
-msgid "Run Benchmark"
-msgstr "Kör benchmark"
-
-msgid "No data available"
-msgstr "Inga data tillgängliga"
-
-msgid "No entries were found for this section. Refresh to check again."
-msgstr ""
-"Inga poster hittades för detta avsnitt. Uppdatera för att kontrollera igen."
-
-#, c-format
-msgid "Invalid download for %s"
-msgstr "Ogiltig nedladdning för %s"
-
-msgid "Data downloaded"
-msgstr "Data har laddats ner"
-
-msgid "Download Data"
-msgstr "Ladda ner data"
-
-msgid "Download"
-msgstr "Ladda ner"
-
-msgid ""
-"Download databases from HardInfo2. Hardware details and benchmark results "
-"stay on this computer."
-msgstr ""
-"Ladda ner databaser från HardInfo2. Hardwaredetaljer och benchmarkresultat "
-"förblir på denna dator."

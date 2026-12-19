@@ -1706,6 +1706,9 @@ static gboolean tick_cb(gpointer data)
         !gtk_widget_get_mapped(shell->pages) || shell->benchmark)
         return G_SOURCE_CONTINUE;
     if (tick->reload) {
+        /* load_page() drops every tick through clear_updates(); clear first so a
+         * tick that survives a closing shell does not reload on its next tick. */
+        tick->reload = FALSE;
         load_page(TRUE, TRUE);
         return G_SOURCE_REMOVE;
     }
@@ -1717,6 +1720,10 @@ static gboolean tick_cb(gpointer data)
     batch->keys = g_ptr_array_ref(tick->keys);
     batch->values = g_ptr_array_new_with_free_func(g_free);
     shell_queue(shell->page_cancel, read_fields, apply_fields, batch, batch_free);
+    /* One-shot: the batch just dispatched is the one that owes the rescan, so a
+     * later tick of this interval reads fields again until a module asks for a
+     * rescan. A request made while the batch is in flight stays pending. */
+    tick->rescan = FALSE;
     return G_SOURCE_CONTINUE;
 }
 
@@ -1739,8 +1746,15 @@ static void schedule_update(guint ms, const char *key, gboolean reload, gboolean
     }
     tick->rescan |= rescan;
     tick->reload |= reload;
-    if (key)
-        g_ptr_array_add(tick->keys, g_strdup(key));
+    if (key) {
+        /* A page that registers the same field twice must not read it twice per
+         * tick, so keep the key list of an interval free of duplicates. */
+        gboolean known = FALSE;
+        for (guint i = 0; i < tick->keys->len && !known; i++)
+            known = !g_strcmp0(g_ptr_array_index(tick->keys, i), key);
+        if (!known)
+            g_ptr_array_add(tick->keys, g_strdup(key));
+    }
 }
 
 typedef struct {

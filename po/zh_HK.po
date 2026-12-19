@@ -2,6 +2,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: hardinfo2\n"
+"Report-Msgid-Bugs-To: \n"
 "PO-Revision-Date: 2026-12-15 00:00+0000\n"
 "Last-Translator: UFLinux contributors\n"
 "Language-Team: Chinese (Hong Kong)\n"
@@ -309,7 +310,7 @@ msgstr ""
 msgid ""
 "Copyright (C) 2003-2023 L. A. F. Pereira. 2024-%d Hardinfo2 Project.\n"
 "\n"
-msgstr ""
+msgstr "版權所有 (C) 2003-2023 L. A. F. Pereira。 2024-%d Hardinfo2 專案。\n\n"
 
 #, c-format
 msgid ""
@@ -323,11 +324,11 @@ msgid ""
 "  Library        :  %s\n"
 "  Locale         :  %s\n"
 "  Compiled for   :  %s\n"
-msgstr ""
+msgstr "編譯時選項：\n  釋出版本：%s （%s）\n  LibSoup 版本：%s\n  OpenGL 版本：%s\n  Vulkan 版本：%s\n  GTK 版本：%s\n  資料目錄：%s\n  庫目錄：%s\n  語言環境：%s\n  編譯平臺：%s\n"
 
 #, c-format
 msgid "Unknown benchmark ``%s''\n"
-msgstr ""
+msgstr "未知基準測試 ``%s''\n"
 
 msgid "Don't know what to do. Exiting."
 msgstr ""
@@ -424,10 +425,9 @@ msgstr ""
 msgid ""
 "Unrecognized arguments.\n"
 "Try ``%s --help'' for more information.\n"
-msgstr ""
+msgstr "無法識別的引數。\n嘗試「%s --help」獲取更多資訊。\n"
 
-msgid ""
-"The --user-note option is ignored. Benchmark uploads have been removed."
+msgid "The --user-note option is ignored. Benchmark uploads have been removed."
 msgstr ""
 
 #, c-format
@@ -1276,8 +1276,7 @@ msgid ""
 msgstr ""
 
 msgid ""
-"Vulkan's <i><b>vulkaninfo</b></i> utility is required for Vulkan "
-"information."
+"Vulkan's <i><b>vulkaninfo</b></i> utility is required for Vulkan information."
 msgstr ""
 
 msgid "Audio Adapter"
@@ -1533,7 +1532,7 @@ msgid "Update kernel module icon table"
 msgstr ""
 
 msgid "[Parameters]\n"
-msgstr ""
+msgstr "[引數]\n"
 
 msgid "(Not available)"
 msgstr ""
@@ -1750,8 +1749,8 @@ msgid "A full <i><b>pci.ids</b></i> is not available on the system."
 msgstr ""
 
 msgid ""
-"Ensure hardinfo2 service is enabled+started: sudo systemctl enable hardinfo2"
-" --now (systemd distro)"
+"Ensure hardinfo2 service is enabled+started: sudo systemctl enable hardinfo2 "
+"--now (systemd distro)"
 msgstr ""
 
 msgid ""
@@ -1806,8 +1805,7 @@ msgid "VFP (early SIMD vector floating point instructions)"
 msgstr ""
 
 msgctxt "arm-flag"
-msgid ""
-"DSP extensions (the 'e' variant of the ARM9 CPUs, and all others above)"
+msgid "DSP extensions (the 'e' variant of the ARM9 CPUs, and all others above)"
 msgstr ""
 
 msgctxt "arm-flag"
@@ -1955,18 +1953,18 @@ msgid "Scalable Vector Extension on AArch64 (arch>=8)"
 msgstr ""
 
 msgid "Cache information not available=\n"
-msgstr ""
+msgstr "快取資訊不可用=\n"
 
 #, c-format
 msgid "Level %d (%s)=%d-way set-associative, %d sets, %dKB size\n"
-msgstr ""
+msgstr "L%d（%s）=%d 路組相聯，%d 組，%dKB 大小\n"
 
 msgid "Caches"
 msgstr ""
 
 #, c-format
 msgid "Level %d (%s)#%d=%dx %dKB (%dKB), %d-way set-associative, %d sets\n"
-msgstr ""
+msgstr "L%d（%s）#%d=%dx %dKB（%dKB），%d 路組相聯，%d 組\n"
 
 msgid "ARM Processor"
 msgstr ""
@@ -1979,7 +1977,7 @@ msgstr ""
 
 #, c-format
 msgid "%.2f-%.2f %s=%dx\n"
-msgstr ""
+msgstr "%.2f-%.2f %s=%dx\n"
 
 msgid "Linux Name"
 msgstr ""
@@ -2028,7 +2026,7 @@ msgid ""
 "Manufacturer=%s\n"
 "Model Number=%s\n"
 "Serial Number=%s\n"
-msgstr ""
+msgstr "\n[電池：%s]\n狀態=%s（負載：%s）\n容量=%s / %s （%.2f%%）\n電池技術=%s （%s）\n製造商=%s\n型號=%s\n序號=%s\n"
 
 #, c-format
 msgid ""
@@ -2038,7 +2036,7 @@ msgid ""
 "AC Power Type=%s\n"
 "Voltage now=%.3f V\n"
 "Voltage max design=%.3f V\n"
-msgstr ""
+msgstr "\n[交流電源：%s]\n連線中=%s\n交流電源類型=%s\n目前電壓=%.3f V\n設計最大電壓=%.3f V\n"
 
 #, c-format
 msgid ""
@@ -2046,7 +2044,7 @@ msgid ""
 "[AC Power Supply: %s]\n"
 "Online=%s\n"
 "AC Power Type=%s\n"
-msgstr ""
+msgstr "\n[交流電源：%s]\n連線中=%s\n交流電源類型=%s\n"
 
 #, c-format
 msgid ""
@@ -2066,7 +2064,7 @@ msgid ""
 "Manufacturer=%s\n"
 "Model Number=%s\n"
 "Serial Number=%s\n"
-msgstr ""
+msgstr "\n[電池：%s]\n狀態=%s\n容量=%s %% / %s\n電池消耗=%.0f W\n剩餘時間=%02dh %02dm\n電池健康度=%.0f %%\n設計總能量=%.3f Wh\n目前總能量=%.3f Wh\n設計總容量=%.3f Ah\n目前總容量=%.3f Ah\n設計電壓=%.3f V\n電池技術=%s\n製造商=%s\n型號=%s\n序號=%s\n"
 
 #, c-format
 msgid ""
@@ -2077,7 +2075,7 @@ msgid ""
 "Using=%s\n"
 "APM driver version=%s\n"
 "APM BIOS version=%s\n"
-msgstr ""
+msgstr "\n[電池 （APM）]\n電量=%d%%\n剩餘電量=%s / %s\n供電方式=%s\nAPM 驅動版本=%s\nAPM BIOS 版本=%s\n"
 
 #, c-format
 msgid ""
@@ -2087,12 +2085,12 @@ msgid ""
 "Using=%s\n"
 "APM driver version=%s\n"
 "APM BIOS version=%s\n"
-msgstr ""
+msgstr "\n[電池 （APM）]\n電量=%d%%\n供電方式=%s\nAPM 驅動版本=%s\nAPM BIOS 版本=%s\n"
 
 msgid ""
 "[No batteries]\n"
 "No batteries found on this system=\n"
-msgstr ""
+msgstr "[無電池]\n未在此係統上找到電池=\n"
 
 msgid "Compatible"
 msgstr ""
@@ -2221,7 +2219,8 @@ msgid "Memory Information requires more Setup:"
 msgstr ""
 
 msgid ""
-"\"More often than not, information contained in the DMI tables is inaccurate,\n"
+"\"More often than not, information contained in the DMI tables is "
+"inaccurate,\n"
 "incomplete or simply wrong.\" -<i><b>dmidecode</b></i> manual page"
 msgstr ""
 
@@ -2583,28 +2582,28 @@ msgid "POWER Processor"
 msgstr ""
 
 msgid "⚬ Can do black and white printing=\n"
-msgstr ""
+msgstr "⚬ 支援黑白列印=\n"
 
 msgid "⚬ Can do color printing=\n"
-msgstr ""
+msgstr "⚬ 支援彩色列印=\n"
 
 msgid "⚬ Can do duplexing=\n"
-msgstr ""
+msgstr "⚬ 支援雙面列印=\n"
 
 msgid "⚬ Can do staple output=\n"
-msgstr ""
+msgstr "⚬ 支援裝訂輸出=\n"
 
 msgid "⚬ Can do copies=\n"
-msgstr ""
+msgstr "⚬ 支援影印=\n"
 
 msgid "⚬ Can collate copies=\n"
-msgstr ""
+msgstr "⚬ 支援分頁影印=\n"
 
 msgid "⚬ Printer is rejecting jobs=\n"
-msgstr ""
+msgstr "⚬ 印表機拒絕任務=\n"
 
 msgid "⚬ Printer was automatically discovered and added=\n"
-msgstr ""
+msgstr "⚬ 印表機自動發現並新增=\n"
 
 msgid "Idle"
 msgstr ""
@@ -2621,12 +2620,12 @@ msgid ""
 msgstr ""
 
 msgid "[Printers (CUPS)]\n"
-msgstr ""
+msgstr "[印表機（CUPS）]\n"
 
 msgid ""
 "[Printers]\n"
 "No printers found=\n"
-msgstr ""
+msgstr "[印表機]\n找不到印表機=\n"
 
 msgid "uarch"
 msgstr "uarch"
@@ -3060,7 +3059,7 @@ msgstr ""
 msgid ""
 "\n"
 "[UDisks2]\n"
-msgstr ""
+msgstr "\n[UDisks2]\n"
 
 msgid "Removable"
 msgstr ""
@@ -3087,7 +3086,7 @@ msgstr ""
 msgid ""
 "[Drive Information]\n"
 "Model=%s\n"
-msgstr ""
+msgstr "[驅動器資訊]\n型號=%s\n"
 
 #, c-format
 msgid ""
@@ -3096,25 +3095,25 @@ msgid ""
 "Serial=%s\n"
 "Size=%s\n"
 "Features=%s\n"
-msgstr ""
+msgstr "修訂版本=%s\n塊裝置=%s\n序號=%s\n大小=%s\n功能=%s\n"
 
 #, c-format
 msgid "Rotation Rate=%d RPM\n"
-msgstr ""
+msgstr "轉速=%d RPM\n"
 
 #, c-format
 msgid ""
 "Media=%s\n"
 "Media compatibility=%s\n"
-msgstr ""
+msgstr "介質=%s\n介質相容性=%s\n"
 
 #, c-format
 msgid "I/F Speed=%s, %s (%llu MHz)\n"
-msgstr ""
+msgstr "介面速度：%s，%s（%llu MHz）\n"
 
 #, c-format
 msgid "Connection bus=%s\n"
-msgstr ""
+msgstr "連線匯流排=%s\n"
 
 msgid "WWN"
 msgstr "WWN"
@@ -3127,7 +3126,7 @@ msgstr "WWN / EUI"
 
 #, c-format
 msgid "$^$%s=[%s] %s\n"
-msgstr ""
+msgstr "$^$%s=[%s] %s\n"
 
 msgid "IEEE OUI"
 msgstr "IEEE OUI"
@@ -3153,7 +3152,7 @@ msgid ""
 "SLC Flash Status=%s\n"
 "MLC Flash Status=%s\n"
 "Pre EOL Status=%s\n"
-msgstr ""
+msgstr "[自我監測 ExtCSD]\n生產日期=%s\nSLC Flash 狀態=%s\nMLC Flash 狀態=%s\n壽命終止前狀態=%s\n"
 
 #, c-format
 msgid ""
@@ -3162,7 +3161,7 @@ msgid ""
 "Bad Sectors=%lld\n"
 "Power on time=%lld days %lld hours\n"
 "Temperature=%d°C\n"
-msgstr ""
+msgstr "[自我監測（S.M.A.R.T.）]\n狀態：%s\n壞磁區：%lld\n開機時間：%lld 天 %lld 小時\n溫度：%d°C\n"
 
 msgid "Failing"
 msgstr ""
@@ -3174,12 +3173,12 @@ msgstr "確定"
 msgid ""
 "[S.M.A.R.T. Attributes]\n"
 "Attribute=<tt>Value</tt>\n"
-msgstr ""
+msgstr "[S.M.A.R.T. 屬性]\n屬性=<tt>值</tt>\n"
 
 msgid ""
 "[S.M.A.R.T. Attributes]\n"
 "Attribute=<tt>Value      / Normalized / Worst / Threshold</tt>\n"
-msgstr ""
+msgstr "[S.M.A.R.T. 屬性]\n屬性=<tt>值 / 標準值 / 最差值 / 閾值</tt>\n"
 
 #, c-format
 msgid "%lld sector"
@@ -3188,32 +3187,32 @@ msgstr[0] ""
 
 #, c-format
 msgid "%s=<tt>%s</tt>\n"
-msgstr ""
+msgstr "%s=<tt>%s</tt>\n"
 
 #, c-format
 msgid "(%d) %s=<tt>%s</tt>\n"
-msgstr ""
+msgstr "（%d） %s=<tt>%s</tt>\n"
 
 #, c-format
 msgid ""
 "[Partition table]\n"
 "Type=%s\n"
-msgstr ""
+msgstr "[分割槽表]\n類型=%s\n"
 
 #, c-format
 msgid "Partition %s=%s\n"
-msgstr ""
+msgstr "分割槽 %s=%s\n"
 
 msgid ""
 "\n"
 "[SCSI Disks]\n"
-msgstr ""
+msgstr "\n[SCSI 磁碟]\n"
 
 #, c-format
 msgid ""
 "[Device Information]\n"
 "Model=%s\n"
-msgstr ""
+msgstr "[裝置資訊]\n型號=%s\n"
 
 #, c-format
 msgid ""
@@ -3224,30 +3223,30 @@ msgid ""
 "Channel=%d\n"
 "ID=%d\n"
 "LUN=%d\n"
-msgstr ""
+msgstr "類型=%s\n修訂版本=%s\n[SCSI 控制器]\n控制器=scsi%d\n通道=%d\nID=%d\nLUN=%d\n"
 
 msgid ""
 "\n"
 "[IDE Disks]\n"
-msgstr ""
+msgstr "\n[IDE 磁碟]\n"
 
 #, c-format
 msgid "Driver=%s\n"
-msgstr ""
+msgstr "驅動=%s\n"
 
 #, c-format
 msgid ""
 "Device Name=hd%c\n"
 "Media=%s\n"
 "Cache=%dkb\n"
-msgstr ""
+msgstr "裝置名稱=hd%c\n介質=%s\n快取=%dkb\n"
 
 #, c-format
 msgid ""
 "[Geometry]\n"
 "Physical=%s\n"
 "Logical=%s\n"
-msgstr ""
+msgstr "[幾何結構]\n物理=%s\n邏輯=%s\n"
 
 #, c-format
 msgid ""
@@ -4745,6 +4744,12 @@ msgstr ""
 
 msgid "System information and benchmarks for UFlinux, based on HardInfo2."
 msgstr ""
+
+msgid "Packaging by:"
+msgstr "打包人員："
+
+msgid "Upstream project"
+msgstr "上游專案"
 
 msgid "_Generate Report"
 msgstr ""

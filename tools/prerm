@@ -1,4 +1,4 @@
-#/bin/sh
+#!/bin/sh
 REINSTALL=0
 if [ $# -eq 1 ] ; then
   #Fedora runs prerm after postinst - reinstall(1), remove(0)

@@ -13,10 +13,10 @@ msgstr ""
 "Last-Translator: hwspeedy\n"
 "Language-Team: \n"
 "Language: da\n"
-"X-Poedit-Basepath: ../\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"X-Poedit-Basepath: ../\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Generator: Poedit 3.4.2\n"
 
@@ -308,7 +308,6 @@ msgstr "Mini PC"
 msgid "Stick PC"
 msgstr "Stick PC"
 
-#. !/ %d will be latest year of copyright
 #, c-format
 msgid ""
 "Copyright (C) 2003-2023 L. A. F. Pereira. 2024-%d Hardinfo2 Project.\n"
@@ -399,15 +398,6 @@ msgstr "%.1f TiB"
 msgid "%.1f PiB"
 msgstr "%.1f PiB"
 
-msgid "Error"
-msgstr "Fejl"
-
-msgid "Warning"
-msgstr "Advarsel"
-
-msgid "Fatal Error"
-msgstr "Fatal fejl"
-
 msgid "do not print status messages to standard output"
 msgstr "udskriv ikke statusmeddelelser til standardoutput"
 
@@ -428,8 +418,8 @@ msgstr ""
 msgid "run single benchmark eg. -b 'FPU FFT' (Default all Benchmarks runs)"
 msgstr "kør een benchmark f.eks. -b 'FPU FFT' (normalt kører alle benchmarks)"
 
-msgid "user note attached to benchmark results. Group-MachineName-ServerReq"
-msgstr "bruger note vedhæftet benchmark resultat. Group-MachineName-ServerReq"
+msgid "Deprecated. Benchmark uploads have been removed."
+msgstr "Forældet. Benchmark-upload er blevet fjernet."
 
 msgid "benchmark result format ([short], conf, shell)"
 msgstr "benchmark resultatformat ([short], conf, shell)"
@@ -461,16 +451,8 @@ msgstr ""
 "Ugenkendte argumenter.\n"
 "Prøv ``%s --help'' for at få flere oplysninger.\n"
 
-msgid ""
-"User Note invalid (letters+numbers Group-MachineName-ServerReq)\n"
-"User Note params are optional and usernote can be left blank.\n"
-"Have only a group, group-MachineName and also a special request to server "
-"for the return benchmark data from server\n"
-msgstr ""
-"Bruger Note ugyldig (bogstaver+tal Group-MachineName-ServerReq)\n"
-"Bruger Note parametre er valgfri og bruger note kan være tom.\n"
-"Få kun 1 gruppe, gruppe-MachineName og lav en special forespørgelse til "
-"server om hvad der returneres af benchmark data fra server\n"
+msgid "The --user-note option is ignored. Benchmark uploads have been removed."
+msgstr "Muligheden --user-note ignoreres. Benchmark-upload er blevet fjernet."
 
 #, c-format
 msgid "Scanning: %s..."
@@ -482,264 +464,17 @@ msgstr "Færdig."
 msgid "Update vendor list"
 msgstr "Opdater leverandørliste"
 
-msgid "Check Update Version"
-msgstr "Tjek opdateringsversion"
-
 msgid "Unknown"
 msgstr "Ukendt"
 
-msgid "System Information and Benchmark"
-msgstr "Systemoplysninger og benchmark"
+msgid "(Unknown)"
+msgstr "(Ukendt)"
 
-msgid ""
-"HardInfo2 is free software; you can redistribute it and/or modify it under "
-"the terms of the GNU General Public License as published by the Free "
-"Software Foundation, version 2 or later.\n"
-"\n"
-"This program is distributed in the hope that it will be useful, but WITHOUT "
-"ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or "
-"FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for "
-"more details.\n"
-"\n"
-"You should have received a copy of the GNU General Public License along with "
-"this program; if not, write to the Free Software Foundation, Inc., 51 "
-"Franklin St, Fifth Floor, Boston, MA  02110-1301 USA"
-msgstr ""
-"HardInfo2 er gratis software; du kan videredistribuere det og/eller ændre "
-"det i henhold til betingelserne i GNU General Public License som udgivet af "
-"Free Software Foundation, version 2 eller nyere.\n"
-"\n"
-"Dette program distribueres i håb om, at det vil være nyttigt, men UDEN NOGEN "
-"GARANTI; uden selv den underforståede garanti for SALGBARHED eller EGNETHED "
-"TIL ET BESTEMT FORMÅL.  Se GNU General Public License for flere detaljer.\n"
-"\n"
-"Du skulle have modtaget en kopi af GNU General Public License sammen med "
-"dette program; hvis ikke, skriv til Free Software Foundation, Inc., 51 "
-"Franklin St, Fifth Floor, Boston, MA 02110-1301 USA"
+msgid "UFlinux System Information"
+msgstr "UFlinux Systeminformation"
 
-msgid "_Generate Report"
-msgstr "_Generér rapport"
-
-msgid "_Synchronize"
-msgstr "_Synkroniser"
-
-msgid "_Copy to Clipboard"
-msgstr "_Kopiér til udklipsholder"
-
-msgid "_Quit"
-msgstr "_Afslut"
-
-msgid "_Refresh"
-msgstr "_Opdater"
-
-msgid "Show _Side Pane"
-msgstr "Vis _sidepanel"
-
-msgid "_Search"
-msgstr "_Søg"
-
-msgid "Synchronize On _Startup"
-msgstr ""
-
-msgid "HardInfo2 _Web Site"
-msgstr "HardInfo2 _Web side"
-
-msgid "_Help - User Guide"
-msgstr "_Hjælp - Bruger Manual"
-
-msgid "_Update HardInfo2"
-msgstr "Op_dater HardInfo2"
-
-msgid "_Report bug"
-msgstr "_Rapportér fejl"
-
-msgid "_About HardInfo2"
-msgstr "_Om HardInfo2"
-
-msgid "Refresh"
-msgstr "Opdater"
-
-msgid "Generate Report"
-msgstr "Generer rapport"
-
-msgid "Synchronize"
-msgstr "Synkroniser"
-
-msgid "Update available"
-msgstr ""
-
-msgid "Search"
-msgstr "Søg"
-
-msgid "Main Menu"
-msgstr "Hovedmenu"
-
-msgid "Save File"
-msgstr "Gem fil"
-
-msgid "Cannot create ReportContext. Programming bug?"
-msgstr "Kan ikke oprette Rapport indhold. Programmeringfejl?"
-
-msgid "_No"
-msgstr "_Nej"
-
-msgid "_Open"
-msgstr "_Åben"
-
-msgid "Open the report with your web browser?"
-msgstr "Åbne rapporten med din webbrowser?"
-
-msgid "Generating report..."
-msgstr "Generer rapport..."
-
-msgid "Report saved."
-msgstr "Rapport gemt."
-
-msgid "Error while creating the report."
-msgstr "Fejl under oprettelse af rapporten."
-
-msgid ""
-"<big><b>Generate Report</b></big>\n"
-"Please choose the information that you wish to view in your report:"
-msgstr ""
-"<big><b>Generer rapport</b></big>\n"
-"Vælg de oplysninger, du ønsker at se i din rapport:"
-
-msgid "Select _None"
-msgstr "Vælg _Ingen"
-
-msgid "Select _All"
-msgstr "Vælg _Alle"
-
-msgid "_Cancel"
-msgstr "_Annuller"
-
-msgid "_Generate"
-msgstr "_Generer"
-
-msgid "Enter text to search, double-click to select all"
-msgstr "Indtast tekst, du vil søge efter, og dobbeltklik for at markere alt"
-
-msgid "Search not available"
-msgstr "Søgning ikke tilgængelig"
-
-msgid "Benchmark"
-msgstr "Benchmark"
-
-msgid "Dismiss"
-msgstr "Afvise"
-
-#, c-format
-msgid "%s - System Information and Benchmark"
-msgstr "%s - Systemoplysninger og benchmark"
-
-msgid "Starting..."
-msgstr ""
-
-#, c-format
-msgid ""
-"<b>Hardinfo2 not packaged correctly</b>\n"
-"\n"
-"Missing packages:\n"
-"\n"
-"%s\n"
-"\n"
-"Please fix by installing manually"
-msgstr ""
-"<b>Hardinfo2 er ikke pakket korrekt</b>\n"
-"\n"
-"Manglende pakker:\n"
-"\n"
-"%s\n"
-"\n"
-"Venligst fix ved at installere manuelt"
-
-msgid "Copy selected row"
-msgstr "Kopiér den markerede række"
-
-msgid "Copy all rows"
-msgstr "Kopiér alle rækker"
-
-msgid "Copy all text"
-msgstr "Kopiér al tekst"
-
-msgid "Network"
-msgstr "Netværk"
-
-msgid "URL"
-msgstr "URL"
-
-msgid "Support URL"
-msgstr "Support URL"
-
-msgid "Wikipedia"
-msgstr "Wikipedia"
-
-#, c-format
-msgid "<b>%s → Summary</b>"
-msgstr "<b>%s → Resume</b>"
-
-msgid "Updating..."
-msgstr "Opdaterer..."
-
-msgid "Progress"
-msgstr "Fremdrift"
-
-msgid "Name"
-msgstr "Navn"
-
-msgid "Extra1"
-msgstr "Ekstra1"
-
-msgid "Extra2"
-msgstr "Ekstra2"
-
-msgid "Value"
-msgstr "Værdi"
-
-msgid "_Close"
-msgstr "_Luk"
-
-msgid ""
-"<big><b>Synchronize with Central Database</b></big>\n"
-"The following information may be synchronized\n"
-"with the HardInfo2 central database."
-msgstr ""
-"<big><b>Synkroniser med central database</b></big>\n"
-"Følgende information kan synkroniseres\n"
-"med den centrale HardInfo-database."
-
-msgid ""
-"<big><b>Synchronizing</b></big>\n"
-"This may take some time."
-msgstr ""
-"<big><b>Synkroniserer</b></big>\n"
-"Dette kan tage noget tid."
-
-msgid "(canceled)"
-msgstr "(annulleret)"
-
-msgid "(failed)"
-msgstr "(mislykkedes)"
-
-msgid "Send benchmark results"
-msgstr "Send benchmarkresultater"
-
-msgid "User Note "
-msgstr "Bruger Note "
-
-msgid "Leave it default/blank or see "
-msgstr "Lad den være standard/blank eller se "
-
-msgid "User Guide"
-msgstr "Bruger Manual"
-
-msgid "Privacy Policy"
-msgstr "Privatlivspolitik"
-
-#, c-format
-msgid "Synchronizing: %s"
-msgstr "Synkroniserer: %s"
+msgid "RAM"
+msgstr "RAM"
 
 msgid "This Machine"
 msgstr "Denne maskine"
@@ -759,37 +494,14 @@ msgstr "CPU Konfig"
 msgid "CPU"
 msgstr "CPU"
 
-#, c-format
-msgid "Benchmarking: <b>%s</b>."
-msgstr "Benchmarker: <b>%s</b>."
-
-#, c-format
-msgid "Benchmarking: %s"
-msgstr "Benchmarker: %s"
-
-msgid ""
-"Please do not move your mouse\n"
-"or press any keys."
-msgstr ""
-"Venligst ikke flytte musen\n"
-"eller trykke på taster."
-
-msgid "_Stop"
-msgstr "_Stop"
-
 msgid "Benchmarks"
 msgstr "Benchmarks"
 
 msgid "Perform tasks and compare with other systems"
 msgstr "Udfør opgaver og sammenlign med andre systemer"
 
-msgid "Receive benchmark results"
-msgstr "Modtag benchmarkresultater"
-
-#. !/ Used for an unknown value. Having it in only one place cleans up the .po
-#. * line references
-msgid "(Unknown)"
-msgstr "(Ukendt)"
+msgid "Benchmark comparisons"
+msgstr "Benchmark-sammenligninger"
 
 msgid "MHz"
 msgstr "MHz"
@@ -818,12 +530,10 @@ msgid_plural "%d NUMA nodes"
 msgstr[0] "%d NUMA node"
 msgstr[1] "%d NUMA noder"
 
-#. !/NP procs; NC cores across NN nodes; NT threads
 #, c-format
 msgid "%s; %s across %s; %s"
 msgstr "%s; %s over %s; %s"
 
-#. !/NP procs; NC cores; NT threads
 #, c-format
 msgid "%s; %s; %s"
 msgstr "%s; %s; %s"
@@ -892,6 +602,9 @@ msgstr "Hukommelse"
 
 msgid "Pointer Size"
 msgstr "Pointer Størrelse"
+
+msgid "Benchmark"
+msgstr "Benchmark"
 
 msgid "Result"
 msgstr "Resultat"
@@ -1193,6 +906,9 @@ msgstr "Mark"
 msgid "Description"
 msgstr "Beskrivelse"
 
+msgid "Value"
+msgstr "Værdi"
+
 msgid "Virtual (Xen)"
 msgstr "Virtuel (Xen)"
 
@@ -1391,6 +1107,9 @@ msgstr "CPU-sårbarheder"
 
 msgid "Loaded Modules"
 msgstr "Indlæste moduler"
+
+msgid "Name"
+msgstr "Navn"
 
 msgid "Date & Time"
 msgstr "Dato"
@@ -1879,14 +1598,10 @@ msgstr "Version: "
 msgid "MATE Desktop Environment "
 msgstr "MATE Skrivebord Miljø "
 
-msgid "Not X11"
-msgstr ""
-
 #, c-format
 msgid "Unknown (Window Manager: %s)"
 msgstr "Ukendt (Window Manager: %s)"
 
-#. !/{desktop environment} on {session type}
 #, c-format
 msgid "%s on %s"
 msgstr "%s på %s"
@@ -1912,21 +1627,17 @@ msgstr "Delvist aktiveret (mmap base stack VDSO base)"
 msgid "Fully enabled (mmap base+stack+VDSO base+heap)"
 msgstr "Fuldt aktiveret (mmap base stack VDSO base heap)"
 
-#. !/bits of entropy for rng (0)
 msgid "(None or not available)"
 msgstr "(Ingen eller ikke tilgængelig)"
 
-#. !/bits of entropy for rng (low/poor value)
 #, c-format
 msgid "%d bits (low)"
 msgstr "%d bit (lav)"
 
-#. !/bits of entropy for rng (medium value)
 #, c-format
 msgid "%d bits (medium)"
 msgstr "%d bit (medium)"
 
-#. !/bits of entropy for rng (high/good value)
 #, c-format
 msgid "%d bits (healthy)"
 msgstr "%d bits (sundt)"
@@ -2072,222 +1783,178 @@ msgstr "BogoMips"
 msgid "Byte Order"
 msgstr "Byteordre"
 
-#. !/flag:swp
 msgctxt "arm-flag"
 msgid "SWP instruction (atomic read-modify-write)"
 msgstr "SWP instruktion (atomic read-modify-write)"
 
-#. !/flag:half
 msgctxt "arm-flag"
 msgid "Half-word loads and stores"
 msgstr "Halvords læs og lagre"
 
-#. !/flag:thumb
 msgctxt "arm-flag"
 msgid "Thumb (16-bit instruction set)"
 msgstr "Thumb (16-bit instruktionssæt)"
 
-#. !/flag:26bit
 msgctxt "arm-flag"
 msgid "26-Bit Model (Processor status register folded into program counter)"
 msgstr "26-Bit Model (Processorstatusregister foldet ind i programtæller)"
 
-#. !/flag:fastmult
 msgctxt "arm-flag"
 msgid "32x32->64-bit multiplication"
 msgstr "32x32->64-bit multiplikation"
 
-#. !/flag:fpa
 msgctxt "arm-flag"
 msgid "Floating point accelerator"
 msgstr "Flydepunktsaccelerator"
 
-#. !/flag:vfp
 msgctxt "arm-flag"
 msgid "VFP (early SIMD vector floating point instructions)"
 msgstr "VFP (tidlige SIMD vektor flydende komma instruktioner)"
 
-#. !/flag:edsp
 msgctxt "arm-flag"
 msgid "DSP extensions (the 'e' variant of the ARM9 CPUs, and all others above)"
 msgstr "DSP-udvidelser ('e'-varianten af ​​ARM9 CPU'erne og alle andre ovenfor)"
 
-#. !/flag:java
 msgctxt "arm-flag"
 msgid "Jazelle (Java bytecode accelerator)"
 msgstr "Jazelle (Java bytecode accelerator)"
 
-#. !/flag:iwmmxt
 msgctxt "arm-flag"
 msgid "SIMD instructions similar to Intel MMX"
 msgstr "SIMD-instruktioner, der ligner Intel MMX"
 
-#. !/flag:crunch
 msgctxt "arm-flag"
 msgid "MaverickCrunch coprocessor (if kernel support enabled)"
 msgstr "MaverickCrunch coprocessor (hvis kerneunderstøttelse er aktiveret)"
 
-#. !/flag:thumbee
 msgctxt "arm-flag"
 msgid "ThumbEE"
 msgstr "ThumbEE"
 
-#. !/flag:neon
 msgctxt "arm-flag"
 msgid "Advanced SIMD/NEON on AArch32"
 msgstr "Avanceret SIMD/NEON på AArch32"
 
-#. !/flag:evtstrm
 msgctxt "arm-flag"
 msgid "Kernel event stream using generic architected timer"
 msgstr "Kernehændelsesstream ved hjælp af generisk arkitektoneret timer"
 
-#. !/flag:vfpv3
 msgctxt "arm-flag"
 msgid "VFP version 3"
 msgstr "VFP version 3"
 
-#. !/flag:vfpv3d16
 msgctxt "arm-flag"
 msgid "VFP version 3 with 16 D-registers"
 msgstr "VFP version 3 med 16 D-registre"
 
-#. !/flag:vfpv4
 msgctxt "arm-flag"
 msgid "VFP version 4 with fast context switching"
 msgstr "VFP version 4 med hurtig kontekstskift"
 
-#. !/flag:vfpd32
 msgctxt "arm-flag"
 msgid "VFP with 32 D-registers"
 msgstr "VFP med 32 D-registre"
 
-#. !/flag:tls
 msgctxt "arm-flag"
 msgid "TLS register"
 msgstr "TLS register"
 
-#. !/flag:idiva
 msgctxt "arm-flag"
 msgid "SDIV and UDIV hardware division in ARM mode"
 msgstr "SDIV og UDIV hardwareopdeling i ARM-tilstand"
 
-#. !/flag:idivt
 msgctxt "arm-flag"
 msgid "SDIV and UDIV hardware division in Thumb mode"
 msgstr "SDIV og UDIV hardware division i Thumb mode"
 
-#. !/flag:lpae
 msgctxt "arm-flag"
 msgid "40-bit Large Physical Address Extension"
 msgstr "40-bit stor fysisk adresseudvidelse"
 
-#. !/flag:pmull
 msgctxt "arm-flag"
 msgid "64x64->128-bit F2m multiplication (arch>=8)"
 msgstr "64x64->128-bit F2m multiplikation (arch>=8)"
 
-#. !/flag:aes
 msgctxt "arm-flag"
 msgid "Crypto:AES (arch>=8)"
 msgstr "Crypto:AES (arch>=8)"
 
-#. !/flag:sha1
 msgctxt "arm-flag"
 msgid "Crypto:SHA1 (arch>=8)"
 msgstr "Crypto:SHA1 (arch>=8)"
 
-#. !/flag:sha2
 msgctxt "arm-flag"
 msgid "Crypto:SHA2 (arch>=8)"
 msgstr "Crypto:SHA2 (arch>=8)"
 
-#. !/flag:crc32
 msgctxt "arm-flag"
 msgid "CRC32 checksum instructions (arch>=8)"
 msgstr "CRC32 kontrolsum instruktioner (arch>=8)"
 
-#. !/flag:fp
 msgctxt "arm-flag"
 msgid "Floating-point on AArch64 (arch>=8)"
 msgstr "Flydende-komma på AArch64 (arch>=8)"
 
-#. !/flag:asimd
 msgctxt "arm-flag"
 msgid "Advanced SIMD/NEON on AArch64 (arch>=8)"
 msgstr "Avanceret SIMD/NEON på AArch64 (arch>=8)"
 
-#. !/flag:atomics
 msgctxt "arm-flag"
 msgid "Atomic instructions on AArch64 (arch>=8)"
 msgstr "Atomic instructioner på AArch64 (arch>=8)"
 
-#. !/flag:fphp
 msgctxt "arm-flag"
 msgid "Half precision floating point on AArch64 (arch>=8)"
 msgstr "Halv præsision flydende komma på AArch64 (arch>=8)"
 
-#. !/flag:asimdhp
 msgctxt "arm-flag"
 msgid "Advanced SIMD with BFloat16 on AArch64 (arch>=8)"
 msgstr "Advanceret SIMD med BFloat16 på AArch64 (arch>=8)"
 
-#. !/flag:cpuid
 msgctxt "arm-flag"
 msgid "CPU features can be read on AArch64 (arch>=8)"
 msgstr "CPU funktioner kan læses på AArch64 (arch>=8)"
 
-#. !/flag:asimdrdm
 msgctxt "arm-flag"
 msgid "Advanced SIMD rounding Double MulAcc on AArch64 (arch>=8)"
 msgstr "Advanceret SIMD afrunding dobbel MulAcc på AArch64 (arch>=8)"
 
-#. !/flag:jscvt
 msgctxt "arm-flag"
 msgid "JacaScript conversion on AArch64 (arch>=8)"
 msgstr "JavaScript oversættelse på AArch64 (arch>=8)"
 
-#. !/flag:fcma
 msgctxt "arm-flag"
 msgid "Complex number SIMD on AArch64 (arch>=8)"
 msgstr "Komplex nummer SIMD på AArch64 (arch>=8)"
 
-#. !/flag:lrcpc
 msgctxt "arm-flag"
 msgid "Weak release consistency on AArch64 (arch>=8)"
 msgstr "Svage udgivelse konsistens på AArch64 (arch>=8)"
 
-#. !/flag:dcpop
 msgctxt "arm-flag"
 msgid "Data cache clean to Point of Persistence on AArch64 (arch>=8)"
 msgstr "Data Cache rens til Punkt  vedholdenhed på AArch64 (arch>=8)"
 
-#. !/flag:sha3
 msgctxt "arm-flag"
 msgid "SHA-3 instructions on AArch64 (arch>=8)"
 msgstr "SHA-3 instruktioner på AArch64 (arch>=8)"
 
-#. !/flag:sm3
 msgctxt "arm-flag"
 msgid "SM3 instructions on AArch64 (arch>=8)"
 msgstr "SM3 instruktioner på AArch64 (arch>=8)"
 
-#. !/flag:sm4
 msgctxt "arm-flag"
 msgid "SM4 instructions on AArch64 (arch>=8)"
 msgstr "SM4 instruktioner på AArch64 (arch>=8)"
 
-#. !/flag:asimddp
 msgctxt "arm-flag"
 msgid "SIMD Dot Product on AArch64 (arch>=8)"
 msgstr "SIMD Punkt Produkt  på AArch64 (arch>=8)"
 
-#. !/flag:sha512
 msgctxt "arm-flag"
 msgid "SHA512 instructions on AArch64 (arch>=8)"
 msgstr "SHA512 instruktioner på AArch64 (arch>=8)"
 
-#. !/flag:sve
 msgctxt "arm-flag"
 msgid "Scalable Vector Extension on AArch64 (arch>=8)"
 msgstr "Scalerbare Vektor udvidelser på AArch64 (arch>=8)"
@@ -3171,6 +2838,9 @@ msgstr "Grænsefladesignalniveauer"
 msgid "Configuration type"
 msgstr "Konfigurationstype"
 
+msgid "Refresh"
+msgstr "Opdater"
+
 msgid "Timings"
 msgstr "Tidspunkter"
 
@@ -3725,102 +3395,82 @@ msgstr "Max Frekvens"
 msgid "Package Information"
 msgstr "Pakke Information"
 
-#. !/flag:fpu
 msgctxt "x86-flag"
 msgid "Onboard FPU (floating point support)"
 msgstr "Indbygget FPU (Flydende komma support)"
 
-#. !/flag:vme
 msgctxt "x86-flag"
 msgid "Virtual 8086 mode enhancements"
 msgstr "Virtuel 8086 mode udvidelser"
 
-#. !/flag:de
 msgctxt "x86-flag"
 msgid "Debugging Extensions (CR4.DE)"
 msgstr "Debug udvidelse (CR4.DE)"
 
-#. !/flag:pse
 msgctxt "x86-flag"
 msgid "Page Size Extensions (4MB memory pages)"
 msgstr "Side Størrelses udvidelse (4MB hukommelses sider)"
 
-#. !/flag:tsc
 msgctxt "x86-flag"
 msgid "Time Stamp Counter (RDTSC)"
 msgstr "Tidsstempel tæller (RDTSC)"
 
-#. !/flag:msr
 msgctxt "x86-flag"
 msgid "Model-Specific Registers (RDMSR, WRMSR)"
 msgstr "Modelspecifikke registre (RDMSR, WRMSR)"
 
-#. !/flag:pae
 msgctxt "x86-flag"
 msgid "Physical Address Extensions (support for more than 4GB of RAM)"
 msgstr "Physical Address Extensions (understøttelse af mere end 4 GB RAM)"
 
-#. !/flag:mce
 msgctxt "x86-flag"
 msgid "Machine Check Exception"
 msgstr "Udtagelse af maskinkontrol"
 
-#. !/flag:cx8
 msgctxt "x86-flag"
 msgid "CMPXCHG8 instruction (64-bit compare-and-swap)"
 msgstr "CMPXCHG8 instruktion (64-bit sammenligne-og-bytte)"
 
-#. !/flag:apic
 msgctxt "x86-flag"
 msgid "Onboard APIC"
 msgstr "På Printet APIC"
 
-#. !/flag:sep
 msgctxt "x86-flag"
 msgid "SYSENTER/SYSEXIT"
 msgstr "SYSENTER/SYSEXIT"
 
-#. !/flag:mtrr
 msgctxt "x86-flag"
 msgid "Memory Type Range Registers"
 msgstr "Memory Type Range Registre"
 
-#. !/flag:pge
 msgctxt "x86-flag"
 msgid "Page Global Enable (global bit in PDEs and PTEs)"
 msgstr "Page Global Enable (global bit i PDE'er og PTE'er)"
 
-#. !/flag:mca
 msgctxt "x86-flag"
 msgid "Machine Check Architecture"
 msgstr "Maskintjek arkitektur"
 
-#. !/flag:cmov
 msgctxt "x86-flag"
 msgid "CMOV instructions (conditional move) (also FCMOV)"
 msgstr "CMOV instruktioner (betinget træk) (også FCMOV)"
 
-#. !/flag:pat
 msgctxt "x86-flag"
 msgid "Page Attribute Table"
 msgstr "Sideattributtabel"
 
-#. !/flag:pse36
 msgctxt "x86-flag"
 msgid "36-bit PSEs (huge pages)"
 msgstr "36-bit PSE'er (store sider)"
 
-#. !/flag:pn
 msgctxt "x86-flag"
 msgid "Processor serial number"
 msgstr "Processorens serienummer"
 
-#. !/flag:clflush
 msgctxt "x86-flag"
 msgid "Cache Line Flush instruction"
 msgstr "Cache Line Flush instruktion"
 
-#. !/flag:dts
 msgctxt "x86-flag"
 msgid ""
 "Debug Store (buffer for debugging and profiling instructions), or "
@@ -3829,47 +3479,38 @@ msgstr ""
 "Debug Store (buffer til debugging og profileringsinstruktioner), eller "
 "alternativt: digital termisk sensor"
 
-#. !/flag:acpi
 msgctxt "x86-flag"
 msgid "ACPI via MSR (temperature monitoring and clock speed modulation)"
 msgstr "ACPI via MSR (temperaturovervågning og clockhastighedsmodulation)"
 
-#. !/flag:mmx
 msgctxt "x86-flag"
 msgid "Multimedia Extensions"
 msgstr "Multimedieudvidelser"
 
-#. !/flag:fxsr
 msgctxt "x86-flag"
 msgid "FXSAVE/FXRSTOR, CR4.OSFXSR"
 msgstr "FXSAVE/FXRSTOR, CR4.OSFXSR"
 
-#. !/flag:sse
 msgctxt "x86-flag"
 msgid "Intel SSE vector instructions"
 msgstr "Intel SSE vektor instruktioner"
 
-#. !/flag:sse2
 msgctxt "x86-flag"
 msgid "SSE2"
 msgstr "SSE2"
 
-#. !/flag:ss
 msgctxt "x86-flag"
 msgid "CPU self snoop"
 msgstr "CPU selv snoop"
 
-#. !/flag:ht
 msgctxt "x86-flag"
 msgid "Hyper-Threading"
 msgstr "Hyper-Trådning"
 
-#. !/flag:tm
 msgctxt "x86-flag"
 msgid "Automatic clock control (Thermal Monitor)"
 msgstr "Automatisk urkontrol (Thermal Monitor)"
 
-#. !/flag:ia64
 msgctxt "x86-flag"
 msgid ""
 "Intel Itanium Architecture 64-bit (not to be confused with Intel's 64-bit "
@@ -3878,203 +3519,163 @@ msgstr ""
 "Intel Itanium Architecture 64-bit (ikke at forveksle med Intels 64-bit x86-"
 "arkitektur med flag x86-64 eller \"AMD64\" bit angivet med flag lm)"
 
-#. !/flag:pbe
 msgctxt "x86-flag"
 msgid "Pending Break Enable (PBE# pin) wakeup support"
 msgstr "Pending Break Enable (PBE"
 
-#. !/flag:syscall
 msgctxt "x86-flag"
 msgid "SYSCALL (Fast System Call) and SYSRET (Return From Fast System Call)"
 msgstr ""
 "SYSCALL (hurtig systemkald) og SYSRET (returnering fra hurtig systemkald)"
 
-#. !/flag:mp
 msgctxt "x86-flag"
 msgid "Multiprocessing Capable."
 msgstr "Multiproceessering egenskaber."
 
-#. !/flag:nx
 msgctxt "x86-flag"
 msgid "Execute Disable"
 msgstr "Eksekvering Forbudt"
 
-#. !/flag:mmxext
 msgctxt "x86-flag"
 msgid "AMD MMX extensions"
 msgstr "AMD MMX udvidelser"
 
-#. !/flag:fxsr_opt
 msgctxt "x86-flag"
 msgid "FXSAVE/FXRSTOR optimizations"
 msgstr "FXSAVE/FXRSTOR optimeringer"
 
-#. !/flag:pdpe1gb
 msgctxt "x86-flag"
 msgid "One GB pages (allows hugepagesz=1G)"
 msgstr "1 GB sider (tillader hugepagesz=1G)"
 
-#. !/flag:rdtscp
 msgctxt "x86-flag"
 msgid "Read Time-Stamp Counter and Processor ID"
 msgstr "Læs Tidspunkt tæller og Processor ID"
 
-#. !/flag:lm
 msgctxt "x86-flag"
 msgid "Long Mode (x86-64: amd64, also known as Intel 64, i.e. 64-bit capable)"
 msgstr "Long Mode (x86-64: amd64, også kendt som Intel 64, f.eks. 64-bit)"
 
-#. !/flag:3dnow
 msgctxt "x86-flag"
 msgid "3DNow! (AMD vector instructions, competing with Intel's SSE1)"
 msgstr "3DNow! (AMD vector instruktioner, konkurrer med Intel's SSE1)"
 
-#. !/flag:3dnowext
 msgctxt "x86-flag"
 msgid "AMD 3DNow! extensions"
 msgstr "AMD 3DNow! udvidelser"
 
-#. !/flag:recovery
 msgctxt "x86-flag"
 msgid "CPU in recovery mode"
 msgstr "CPU i gendannelsestilstand"
 
-#. !/flag:longrun
 msgctxt "x86-flag"
 msgid "Longrun power control"
 msgstr "Longrun power kontrol"
 
-#. !/flag:lrti
 msgctxt "x86-flag"
 msgid "LongRun table interface"
 msgstr "LongRun tabelgrænseflade"
 
-#. !/flag:cxmmx
 msgctxt "x86-flag"
 msgid "Cyrix MMX extensions"
 msgstr "Cyrix MMX udvidelser"
 
-#. !/flag:k6_mtrr
 msgctxt "x86-flag"
 msgid "AMD K6 nonstandard MTRRs"
 msgstr "AMD K6 ikke-standard MTRR'er"
 
-#. !/flag:cyrix_arr
 msgctxt "x86-flag"
 msgid "Cyrix ARRs (= MTRRs)"
 msgstr "Cyrix ARR'er (= MTRR'er)"
 
-#. !/flag:centaur_mcr
 msgctxt "x86-flag"
 msgid "Centaur MCRs (= MTRRs)"
 msgstr "Centaur MCR'er (= MTRR'er)"
 
-#. !/flag:constant_tsc
 msgctxt "x86-flag"
 msgid "TSC ticks at a constant rate"
 msgstr "TSC tikker med konstant hastighed"
 
-#. !/flag:up
 msgctxt "x86-flag"
 msgid "SMP kernel running on UP"
 msgstr "SMP-kerne kører på UP"
 
-#. !/flag:art
 msgctxt "x86-flag"
 msgid "Always-Running Timer"
 msgstr "Always-running timer"
 
-#. !/flag:arch_perfmon
 msgctxt "x86-flag"
 msgid "Intel Architectural PerfMon"
 msgstr "Intel Architectural PerfMon"
 
-#. !/flag:pebs
 msgctxt "x86-flag"
 msgid "Precise-Event Based Sampling"
 msgstr "Præcis-hændelsesbaseret prøveudtagning"
 
-#. !/flag:bts
 msgctxt "x86-flag"
 msgid "Branch Trace Store"
 msgstr "Hop sportings Enhed"
 
-#. !/flag:rep_good
 msgctxt "x86-flag"
 msgid "rep microcode works well"
 msgstr "rep mikrokode fungerer godt"
 
-#. !/flag:acc_power
 msgctxt "x86-flag"
 msgid "AMD accumulated power mechanism"
 msgstr "AMD akkumuleret kraftmekanisme"
 
-#. !/flag:nopl
 msgctxt "x86-flag"
 msgid "The NOPL (0F 1F) instructions"
 msgstr "NOPL (0F 1F) instruktionerne"
 
-#. !/flag:xtopology
 msgctxt "x86-flag"
 msgid "cpu topology enum extensions"
 msgstr "cpu topologi enum extensions"
 
-#. !/flag:tsc_reliable
 msgctxt "x86-flag"
 msgid "TSC is known to be reliable"
 msgstr "TSC er kendt for at være pålidelig"
 
-#. !/flag:nonstop_tsc
 msgctxt "x86-flag"
 msgid "TSC does not stop in C states"
 msgstr "TSC stopper ikke i C-tilstande"
 
-#. !/flag:cpuid
 msgctxt "x86-flag"
 msgid "CPU has CPUID instruction itself"
 msgstr "CPU’en har sin egen CPUID-instruktion"
 
-#. !/flag:extd_apicid
 msgctxt "x86-flag"
 msgid "has extended APICID (8 bits)"
 msgstr "har udvidet APICID (8 bit)"
 
-#. !/flag:amd_dcm
 msgctxt "x86-flag"
 msgid "multi-node processor"
 msgstr "multi-node processor"
 
-#. !/flag:aperfmperf
 msgctxt "x86-flag"
 msgid "APERFMPERF"
 msgstr "APERFMPERF"
 
-#. !/flag:eagerfpu
 msgctxt "x86-flag"
 msgid "Non lazy FPU restore"
 msgstr "Ikke doven FPU-gendannelse"
 
-#. !/flag:nonstop_tsc_s3
 msgctxt "x86-flag"
 msgid "TSC doesn't stop in S3 state"
 msgstr "TSC stopper ikke i S3-tilstand"
 
-#. !/flag:tsc_known_freq
 msgctxt "x86-flag"
 msgid "TSC has known frequency"
 msgstr "TSC har en kendt frekvens"
 
-#. !/flag:mce_recovery
 msgctxt "x86-flag"
 msgid "CPU has recoverable machine checks"
 msgstr "CPU har gendannes maskintjek"
 
-#. !/flag:pni
 msgctxt "x86-flag"
 msgid "SSE-3 (\"Prescott New Instructions\")"
 msgstr "SSE-3 (\"Prescott Nye Instruktioner\")"
 
-#. !/flag:pclmulqdq
 msgctxt "x86-flag"
 msgid ""
 "Perform a Carry-Less Multiplication of Quadword instruction - accelerator "
@@ -4083,107 +3684,86 @@ msgstr ""
 "Udfør en Carry-Less Multiplikation af Quadword-instruktion - accelerator for "
 "GCM)"
 
-#. !/flag:dtes64
 msgctxt "x86-flag"
 msgid "64-bit Debug Store"
 msgstr "64-bit Debug Enhed"
 
-#. !/flag:monitor
 msgctxt "x86-flag"
 msgid "Monitor/Mwait support (Intel SSE3 supplements)"
 msgstr "Monitor/Mwait-understøttelse (Intel SSE3-tillæg)"
 
-#. !/flag:ds_cpl
 msgctxt "x86-flag"
 msgid "CPL Qual. Debug Store"
 msgstr "CPL Qual. Debug Store"
 
-#. !/flag:vmx
 msgctxt "x86-flag"
 msgid "Hardware virtualization, Intel VMX"
 msgstr "Hardwarevirtualisering, Intel VMX"
 
-#. !/flag:smx
 msgctxt "x86-flag"
 msgid "Safer mode TXT (TPM support)"
 msgstr "Safer mode TXT (TPM-understøttelse)"
 
-#. !/flag:est
 msgctxt "x86-flag"
 msgid "Enhanced SpeedStep"
 msgstr "Udvidet HurtigStep"
 
-#. !/flag:tm2
 msgctxt "x86-flag"
 msgid "Thermal Monitor 2"
 msgstr "Termisk skærm 2"
 
-#. !/flag:ssse3
 msgctxt "x86-flag"
 msgid "Supplemental SSE-3"
 msgstr "Supplerende SSE-3"
 
-#. !/flag:cid
 msgctxt "x86-flag"
 msgid "Context ID"
 msgstr "Kontekst-id"
 
-#. !/flag:sdbg
 msgctxt "x86-flag"
 msgid "silicon debug"
 msgstr "silicium debug"
 
-#. !/flag:fma
 msgctxt "x86-flag"
 msgid "Fused multiply-add"
 msgstr "Smeltet multiplicer-add"
 
-#. !/flag:cx16
 msgctxt "x86-flag"
 msgid "CMPXCHG16B"
 msgstr "CMPXCHG16B"
 
-#. !/flag:xtpr
 msgctxt "x86-flag"
 msgid "Send Task Priority Messages"
 msgstr "Send meddelelser om opgaveprioritet"
 
-#. !/flag:pdcm
 msgctxt "x86-flag"
 msgid "Performance Capabilities"
 msgstr "Ydeevne"
 
-#. !/flag:pcid
 msgctxt "x86-flag"
 msgid "Process Context Identifiers"
 msgstr "Proceskontekstidentifikatorer"
 
-#. !/flag:dca
 msgctxt "x86-flag"
 msgid "Direct Cache Access"
 msgstr "Direkte Cache-adgang"
 
-#. !/flag:sse4_1
 msgctxt "x86-flag"
 msgid "SSE-4.1"
 msgstr "SSE-4.1"
 
-#. !/flag:sse4_2
 msgctxt "x86-flag"
 msgid "SSE-4.2"
 msgstr "SSE-4.2"
 
-#. !/flag:x2apic
 msgctxt "x86-flag"
 msgid "x2APIC"
 msgstr "x2APIC"
 
-#. !/flag:movbe
 msgctxt "x86-flag"
 msgid "Move Data After Swapping Bytes instruction"
 msgstr "Flyt data efter at have byttet bytes instruktion"
 
-#. !/flag:popcnt
 msgctxt "x86-flag"
 msgid ""
 "Return the Count of Number of Bits Set to 1 instruction (Hamming weight, "
@@ -4196,129 +3776,104 @@ msgctxt "x86-flag"
 msgid "Tsc deadline timer"
 msgstr "Tsc deadline klokke"
 
-#. !/flag:aes
 msgctxt "x86-flag"
 msgid "Advanced Encryption Standard"
 msgstr "Avanceret krypteringsstandard"
 
-#. !/flag:aes-ni
 msgctxt "x86-flag"
 msgid "Advanced Encryption Standard (New Instructions)"
 msgstr "Advanced Encryption Standard (Nye instruktioner)"
 
-#. !/flag:xsave
 msgctxt "x86-flag"
 msgid "Save Processor Extended States: also provides XGETBY,XRSTOR,XSETBY"
 msgstr "Save Processor Extended States: giver også XGETBY,XRSTOR,XSETBY"
 
-#. !/flag:avx
 msgctxt "x86-flag"
 msgid "Advanced Vector Extensions"
 msgstr "Avancerede vektorudvidelser"
 
-#. !/flag:f16c
 msgctxt "x86-flag"
 msgid "16-bit fp conversions (CVT16)"
 msgstr "16-bit fp-konverteringer (CVT16)"
 
-#. !/flag:rdrand
 msgctxt "x86-flag"
 msgid "Read Random Number from hardware random number generator instruction"
 msgstr ""
 "Læs tilfældigt nummer fra hardware-instruktion til generator af tilfældige "
 "tal"
 
-#. !/flag:hypervisor
 msgctxt "x86-flag"
 msgid "Running on a hypervisor"
 msgstr "Kører på en hypervisor"
 
-#. !/flag:rng
 msgctxt "x86-flag"
 msgid "Random Number Generator present (xstore)"
 msgstr "Rendom Number Generator til stede (xstore)"
 
-#. !/flag:rng_en
 msgctxt "x86-flag"
 msgid "Random Number Generator enabled"
 msgstr "Random Number Generator aktiveret"
 
-#. !/flag:ace
 msgctxt "x86-flag"
 msgid "on-CPU crypto (xcrypt)"
 msgstr "on-CPU krypto (xcrypt)"
 
-#. !/flag:ace_en
 msgctxt "x86-flag"
 msgid "on-CPU crypto enabled"
 msgstr "on-CPU crypto aktiveret"
 
-#. !/flag:ace2
 msgctxt "x86-flag"
 msgid "Advanced Cryptography Engine v2"
 msgstr "Advanceret Kryptografi Motor v2"
 
-#. !/flag:ace2_en
 msgctxt "x86-flag"
 msgid "ACE v2 enabled"
 msgstr "ACE v2 aktiveret"
 
-#. !/flag:phe
 msgctxt "x86-flag"
 msgid "PadLock Hash Engine"
 msgstr "PadLock Hash Motor"
 
-#. !/flag:phe_en
 msgctxt "x86-flag"
 msgid "PHE enabled"
 msgstr "PHE aktiveret"
 
-#. !/flag:pmm
 msgctxt "x86-flag"
 msgid "PadLock Montgomery Multiplier"
 msgstr "PadLock Montgomery Multiplikator"
 
-#. !/flag:pmm_en
 msgctxt "x86-flag"
 msgid "PMM enabled"
 msgstr "PMM aktiveret"
 
-#. !/flag:lahf_lm
 msgctxt "x86-flag"
 msgid "Load AH from Flags (LAHF) and Store AH into Flags (SAHF) in long mode"
 msgstr "Indlæs AH fra flag (LAHF) og gem AH i flag (SAHF) i lang tilstand"
 
-#. !/flag:cmp_legacy
 msgctxt "x86-flag"
 msgid "If yes HyperThreading not valid"
 msgstr "Hvis ja HyperThreading ikke gyldig"
 
-#. !/flag:svm
 msgctxt "x86-flag"
 msgid "\"Secure virtual machine\": AMD-V"
 msgstr "\"Sikker virtuel maskine\": AMD-V"
 
-#. !/flag:extapic
 msgctxt "x86-flag"
 msgid "Extended APIC space"
 msgstr "Udvidet APIC-plads"
 
-#. !/flag:cr8_legacy
 msgctxt "x86-flag"
 msgid "CR8 in 32-bit mode"
 msgstr "CR8 i 32-bit tilstand"
 
-#. !/flag:abm
 msgctxt "x86-flag"
 msgid "Advanced Bit Manipulation"
 msgstr "Avanceret bitmanipulation"
 
-#. !/flag:sse4a
 msgctxt "x86-flag"
 msgid "SSE-4A"
 msgstr "SSE-4A"
 
-#. !/flag:misalignsse
 msgctxt "x86-flag"
 msgid ""
 "indicates if a GP exception is generated when some legacy SSE instructions "
@@ -4327,12 +3882,10 @@ msgstr ""
 "angiver om en GP undtagelse bliver genereret når ældre SSE instruktioner "
 "opererer på ujusteret data"
 
-#. !/flag:3dnowprefetch
 msgctxt "x86-flag"
 msgid "3DNow prefetch instructions"
 msgstr "3DNow prefetch instructioner"
 
-#. !/flag:osvw
 msgctxt "x86-flag"
 msgid ""
 "indicates OS Visible Workaround, which allows the OS to work around "
@@ -4340,677 +3893,542 @@ msgid ""
 msgstr ""
 "indikerer OS Synlig Fejl Rettelse, som tillader OS at fikse processor fejl."
 
-#. !/flag:ibs
 msgctxt "x86-flag"
 msgid "Instruction Based Sampling"
 msgstr "Instruktions Baseret Prøvetagning"
 
-#. !/flag:xop
 msgctxt "x86-flag"
 msgid "extended AVX instructions"
 msgstr "udvidet AVX instruktioner"
 
-#. !/flag:skinit
 msgctxt "x86-flag"
 msgid "SKINIT/STGI instructions"
 msgstr "SKINIT/STGI instruktioner"
 
-#. !/flag:wdt
 msgctxt "x86-flag"
 msgid "Watchdog timer"
 msgstr "VagtHund Tidsregistrering"
 
-#. !/flag:lwp
 msgctxt "x86-flag"
 msgid "Light Weight Profiling"
 msgstr "Let Vægts profilering"
 
-#. !/flag:fma4
 msgctxt "x86-flag"
 msgid "4 operands MAC instructions"
 msgstr "4 operatorer MAC instruktioner"
 
-#. !/flag:tce
 msgctxt "x86-flag"
 msgid "translation cache extension"
 msgstr "translation cache udvidelser"
 
-#. !/flag:nodeid_msr
 msgctxt "x86-flag"
 msgid "NodeId MSR"
 msgstr "NodeId MSR"
 
-#. !/flag:tbm
 msgctxt "x86-flag"
 msgid "Trailing Bit Manipulation"
 msgstr "Trailing Bit Manipulation"
 
-#. !/flag:topoext
 msgctxt "x86-flag"
 msgid "Topology Extensions CPUID leafs"
 msgstr "Topology Extensions CPUID blade"
 
-#. !/flag:perfctr_core
 msgctxt "x86-flag"
 msgid "Core Performance Counter Extensions"
 msgstr "Kerne Performance Tæller Udvidelser"
 
-#. !/flag:perfctr_nb
 msgctxt "x86-flag"
 msgid "NB Performance Counter Extensions"
 msgstr "NB Performance Tæller Udvidelser"
 
-#. !/flag:bpext
 msgctxt "x86-flag"
 msgid "data breakpoint extension"
 msgstr "udvidelse af databrudpunkt"
 
-#. !/flag:ptsc
 msgctxt "x86-flag"
 msgid "performance time-stamp counter"
 msgstr "tidsstempeltæller for ydeevne"
 
-#. !/flag:perfctr_l2
 msgctxt "x86-flag"
 msgid "L2 Performance Counter Extensions"
 msgstr "L2 Performance Tæller Udvidelser"
 
-#. !/flag:mwaitx
 msgctxt "x86-flag"
 msgid "MWAIT extension (MONITORX/MWAITX)"
 msgstr "MWAIT udvidelse (MONITORX/MWAITX)"
 
-#. !/flag:cpb
 msgctxt "x86-flag"
 msgid "Intel CPUID Faulting"
 msgstr "Intel CPUID-fejl"
 
-#. !/flag:cpb
 msgctxt "x86-flag"
 msgid "AMD Core Performance Boost"
 msgstr "AMD Core Performance Boost"
 
-#. !/flag:epb
 msgctxt "x86-flag"
 msgid "IA32_ENERGY_PERF_BIAS support"
 msgstr "IA32_ENERGY_PERF_BIAS understøttelse"
 
-#. !/flag:hw_pstate
 msgctxt "x86-flag"
 msgid "AMD HW-PState"
 msgstr "AMD HW-PSstate"
 
-#. !/flag:proc_feedback
 msgctxt "x86-flag"
 msgid "AMD ProcFeedbackInterface"
 msgstr "AMD ProcFeedback Interface"
 
-#. !/flag:intel_pt
 msgctxt "x86-flag"
 msgid "Intel Processor Tracing"
 msgstr "Intel-processorsporing"
 
-#. !/flag:pti
 msgctxt "x86-flag"
 msgid "Kernel PAge Table Isolation Enabled"
 msgstr "Isolering af kernel-sidetabeller aktiveret"
 
-#. !/flag:ibrs
 msgctxt "x86-flag"
 msgid "Set/clear IBRS on kernel entry/exit"
 msgstr "Indstil/nulstil IBRS ved ind- og udgang af kernen"
 
-#. !/flag:ssbd
 msgctxt "x86-flag"
 msgid "Speculative Store Bypass Disable"
 msgstr "Deaktiver spekulativ hukommelsesadgangs-omgåelse"
 
-#. !/flag:ibrs
 msgctxt "x86-flag"
 msgid "Indirect Branch Restricted Speculation"
 msgstr "Indirekte filial – begrænset spekulation"
 
-#. !/flag:ibpb
 msgctxt "x86-flag"
 msgid "Indirect Branch Prediction Barrier without guaranteed RSB flush"
 msgstr ""
 "Indirekte forudsigelsesbarriere for forgreninger uden garanteret tømning af "
 "RSB-bufferen"
 
-#. !/flag:stibp
 msgctxt "x86-flag"
 msgid "Single Thread Indirect Branch Predictors"
 msgstr "Enkelttråds-baserede indirekte forudsigere af betingede spring"
 
-#. !/flag:ibrs_enhanced
 msgctxt "x86-flag"
 msgid "Enhanced IBRS"
 msgstr "Forbedret IBRS"
 
-#. !/flag:tpr_shadow
 msgctxt "x86-flag"
 msgid "Intel TPR Shadow"
 msgstr "Intel TPR Skygge"
 
-#. !/flag:vnmi
 msgctxt "x86-flag"
 msgid "Intel Virtual NMI"
 msgstr "Intel Virtuel NMI"
 
-#. !/flag:flexpriority
 msgctxt "x86-flag"
 msgid "Intel FlexPriority"
 msgstr "Intel FlexPrioritet"
 
-#. !/flag:ept
 msgctxt "x86-flag"
 msgid "Intel Extended Page Table"
 msgstr "Intel udvidet sidetabel"
 
-#. !/flag:vpid
 msgctxt "x86-flag"
 msgid "Intel Virtual Processor ID"
 msgstr "Intel Virtuel Processor ID"
 
-#. !/flag:vmmcall
 msgctxt "x86-flag"
 msgid "prefer VMMCALL to VMCALL"
 msgstr "foretrækker VMMCALL frem for VMCALL"
 
-#. !/flag:ept_ad
 msgctxt "x86-flag"
 msgid "Intel Extended Page Table access-dirty bit"
 msgstr "Intel Extended Page Table – adgangsbit for ændrede sider"
 
-#. !/flag:avx512_bf16
 msgctxt "x86-flag"
 msgid "AVX512 BFLOAT16 instructions"
 msgstr "AVX512 BFLOAT16-instruktioner"
 
-#. !/flag:fsgsbase
 msgctxt "x86-flag"
 msgid "{RD/WR}{FS/GS}BASE instructions"
 msgstr "{RD/WR}{FS/GS}BASE-instruktioner"
 
-#. !/flag:tsc_adjust
 msgctxt "x86-flag"
 msgid "TSC adjustment MSR"
 msgstr "TSC justering MSR"
 
-#. !/flag:sgx
 msgctxt "x86-flag"
 msgid "Software Guard Extensions"
 msgstr "Softwarebeskyttelsesudvidelser"
 
-#. !/flag:bmi1
 msgctxt "x86-flag"
 msgid "1st group bit manipulation extensions"
 msgstr "1. gruppe bitmanipulationsudvidelser"
 
-#. !/flag:hle
 msgctxt "x86-flag"
 msgid "Hardware Lock Elision"
 msgstr "Hardware Lås Elision"
 
-#. !/flag:avx2
 msgctxt "x86-flag"
 msgid "AVX2 instructions"
 msgstr "AVX2 instruktioner"
 
-#. !/flag:smep
 msgctxt "x86-flag"
 msgid "Supervisor Mode Execution Protection"
 msgstr "Supervisor Mode Eksekverings Beskyttelse"
 
-#. !/flag:bmi2
 msgctxt "x86-flag"
 msgid "2nd group bit manipulation extensions"
 msgstr "2. gruppe bitmanipulationsudvidelser"
 
-#. !/flag:erms
 msgctxt "x86-flag"
 msgid "Enhanced REP MOVSB/STOSB"
 msgstr "Forbedret REP MOVSB/STOSB"
 
-#. !/flag:invpcid
 msgctxt "x86-flag"
 msgid "Invalidate Processor Context ID"
 msgstr "Ugyldiggør processorkontekst-id"
 
-#. !/flag:invpcid_single
 msgctxt "x86-flag"
 msgid "Invalidate Processor Context ID (Single)"
 msgstr "Annullér processor-kontekst-ID (enkelt)"
 
-#. !/flag:rtm
 msgctxt "x86-flag"
 msgid "Restricted Transactional Memory"
 msgstr "Begrænset transaktionshukommelse"
 
-#. !/flag:cqm
 msgctxt "x86-flag"
 msgid "Cache QoS Monitoring"
 msgstr "Cache QoS-overvågning"
 
-#. !/flag:mpx
 msgctxt "x86-flag"
 msgid "Memory Protection Extension"
 msgstr "Udvidelse til hukommelsesbeskyttelse"
 
-#. !/flag:avx512f
 msgctxt "x86-flag"
 msgid "AVX-512 foundation"
 msgstr "AVX-512 fundament"
 
-#. !/flag:avx512dq
 msgctxt "x86-flag"
 msgid "AVX-512 Double/Quad instructions"
 msgstr "AVX-512 Dobbelt/Quad instruktioner"
 
-#. !/flag:rdseed
 msgctxt "x86-flag"
 msgid "The RDSEED instruction"
 msgstr "RDSEED-instruktionen"
 
-#. !/flag:adx
 msgctxt "x86-flag"
 msgid "The ADCX and ADOX instructions"
 msgstr "ADCX- og ADOX-instruktionerne"
 
-#. !/flag:smap
 msgctxt "x86-flag"
 msgid "Supervisor Mode Access Prevention"
 msgstr "Forebyggelse af adgang til supervisortilstand"
 
-#. !/flag:avx512ifma
 msgctxt "x86-flag"
 msgid "AVX-512 Integer Fused Multiply-Add instructions"
 msgstr ""
 "AVX-512-instruktioner til heltal, der kombinerer multiplikations- og "
 "additionsoperationer"
 
-#. !/flag:clflushopt
 msgctxt "x86-flag"
 msgid "CLFLUSHOPT instruction"
 msgstr "CLFLUSHOPT instruktion"
 
-#. !/flag:clwb
 msgctxt "x86-flag"
 msgid "CLWB instruction"
 msgstr "CLWB instruktion"
 
-#. !/flag:avx512pf
 msgctxt "x86-flag"
 msgid "AVX-512 Prefetch"
 msgstr "AVX-512 forhåndslæsning"
 
-#. !/flag:avx512er
 msgctxt "x86-flag"
 msgid "AVX-512 Exponential and Reciprocal"
 msgstr "AVX-512 Eksponentiel og gensidig"
 
-#. !/flag:avx512cd
 msgctxt "x86-flag"
 msgid "AVX-512 Conflict Detection"
 msgstr "AVX-512 Konfliktdetektion"
 
-#. !/flag:sha_ni
 msgctxt "x86-flag"
 msgid "SHA1/SHA256 Instruction Extensions"
 msgstr "SHA1/SHA256 Instruktionsudvidelser"
 
-#. !/flag:avx512bw
 msgctxt "x86-flag"
 msgid "AVX-512 Byte/Word instructions"
 msgstr "AVX-512 Byte/Word instruktioner"
 
-#. !/flag:avx512vl
 msgctxt "x86-flag"
 msgid "AVX-512 128/256 Vector Length extensions"
 msgstr "AVX-512 128/256 Vector Længde forlængere"
 
-#. !/flag:md_clear
 msgctxt "x86-flag"
 msgid "VERW clears CPU buffers"
 msgstr "VERW tømmer CPU-bufferne"
 
-#. !/flag:flush_l1d
 msgctxt "x86-flag"
 msgid "Flush L1D cache"
 msgstr "Tøm L1D-cachen"
 
-#. !/flag:arch_capabilities
 msgctxt "x86-flag"
 msgid "IA32_ARCH_CAPABILITIES MSR (Intel)"
 msgstr "IA32_ARCH_CAPABILITIES MSR (Intel)"
 
-#. !/flag:xsaveopt
 msgctxt "x86-flag"
 msgid "Optimized XSAVE"
 msgstr "Optimeret XSAVE"
 
-#. !/flag:xsavec
 msgctxt "x86-flag"
 msgid "XSAVEC"
 msgstr "XSAVEC"
 
-#. !/flag:xgetbv1
 msgctxt "x86-flag"
 msgid "XGETBV with ECX = 1"
 msgstr "XGETBV med ECX = 1"
 
-#. !/flag:xsaves
 msgctxt "x86-flag"
 msgid "XSAVES/XRSTORS"
 msgstr "XSAVES/XRSTORS"
 
-#. !/flag:cqm_llc
 msgctxt "x86-flag"
 msgid "LLC QoS"
 msgstr "LLC QoS"
 
-#. !/flag:cqm_occup_llc
 msgctxt "x86-flag"
 msgid "LLC occupancy monitoring"
 msgstr "LLC belægningsovervågning"
 
-#. !/flag:cqm_mbm_total
 msgctxt "x86-flag"
 msgid "LLC total MBM monitoring"
 msgstr "LLC total MBM-overvågning"
 
-#. !/flag:cqm_mbm_local
 msgctxt "x86-flag"
 msgid "LLC local MBM monitoring"
 msgstr "LLC lokal MBM-overvågning"
 
-#. !/flag:split_lock_detect
 msgctxt "x86-flag"
 msgid "AC for split lock"
 msgstr "AC til delt lås"
 
-#. !/flag:clzero
 msgctxt "x86-flag"
 msgid "CLZERO instruction"
 msgstr "CLZERO instruktion"
 
-#. !/flag:irperf
 msgctxt "x86-flag"
 msgid "instructions retired performance counter"
 msgstr "instruktioner pensioneret præstationstæller"
 
-#. !/flag:xsaveerptr
 msgctxt "x86-flag"
 msgid "Always save/restore FP error pointers"
 msgstr "Gem/gendan altid FP-fejlpegerne"
 
-#. !/flag:wbnoinvd
 msgctxt "x86-flag"
 msgid "WBNOINVD instruction"
 msgstr "WBNOINVD-instruktion"
 
-#. !/flag:dtherm
 msgctxt "x86-flag"
 msgid "digital thermal sensor"
 msgstr "digital termisk sensor"
 
-#. !/flag:ida
 msgctxt "x86-flag"
 msgid "Intel Dynamic Acceleration"
 msgstr "Intel Dynamisk Acceleration"
 
-#. !/flag:arat
 msgctxt "x86-flag"
 msgid "Always Running APIC Timer"
 msgstr "Always running APIC Timer"
 
-#. !/flag:pln
 msgctxt "x86-flag"
 msgid "Intel Power Limit Notification"
 msgstr "Intel Effekt Begrænsnings Besked"
 
-#. !/flag:pts
 msgctxt "x86-flag"
 msgid "Intel Package Thermal Status"
 msgstr "Intel-pakke termisk status"
 
-#. !/flag:hwp
 msgctxt "x86-flag"
 msgid "Intel Hardware P-states"
 msgstr "Intel Hardware P-tilstande"
 
-#. !/flag:hwp_notify
 msgctxt "x86-flag"
 msgid "HWP notification"
 msgstr "HWP-meddelelse"
 
-#. !/flag:hwp_act_window
 msgctxt "x86-flag"
 msgid "HWP Activity Window"
 msgstr "HWP aktivitetsvindue"
 
-#. !/flag:hwp_epp
 msgctxt "x86-flag"
 msgid "HWP Energy Performance Preference"
 msgstr "HWP Energi Performance indstillinger"
 
-#. !/flag:hwp_pkg_req
 msgctxt "x86-flag"
 msgid "HWP package-level request"
 msgstr "HWP anmodning på pakkeniveau"
 
-#. !/flag:npt
 msgctxt "x86-flag"
 msgid "AMD Nested Page Table support"
 msgstr "AMD Nested Side Tabel support"
 
-#. !/flag:lbrv
 msgctxt "x86-flag"
 msgid "AMD LBR Virtualization support"
 msgstr "AMD LBR Virtualiseringsunderstøttelse"
 
-#. !/flag:svm_lock
 msgctxt "x86-flag"
 msgid "AMD SVM locking MSR"
 msgstr "AMD SVM låsende MSR"
 
-#. !/flag:nrip_save
 msgctxt "x86-flag"
 msgid "AMD SVM next_rip save"
 msgstr "AMD SVM next_rip gem"
 
-#. !/flag:tsc_scale
 msgctxt "x86-flag"
 msgid "AMD TSC scaling support"
 msgstr "AMD TSC-skaleringsunderstøttelse"
 
-#. !/flag:vmcb_clean
 msgctxt "x86-flag"
 msgid "AMD VMCB clean bits support"
 msgstr "AMD VMCB clean bits understøtter"
 
-#. !/flag:flushbyasid
 msgctxt "x86-flag"
 msgid "AMD flush-by-ASID support"
 msgstr "AMD flush-by-ASID-understøttelse"
 
-#. !/flag:decodeassists
 msgctxt "x86-flag"
 msgid "AMD Decode Assists support"
 msgstr "AMD Decode Assisteret support"
 
-#. !/flag:pausefilter
 msgctxt "x86-flag"
 msgid "AMD filtered pause intercept"
 msgstr "AMD-filtreret pauseaflytning"
 
-#. !/flag:pfthreshold
 msgctxt "x86-flag"
 msgid "AMD pause filter threshold"
 msgstr "AMD pausefiltertærskel"
 
-#. !/flag:avic
 msgctxt "x86-flag"
 msgid "Virtual Interrupt Controller"
 msgstr "Virtuel Interrupt Kontroller"
 
-#. !/flag:v_vmsave_vmload
 msgctxt "x86-flag"
 msgid "Virtual VMSAVE VMLOAD"
 msgstr "Virtuel VMSAVE VMLOAD"
 
-#. !/flag:avx512vbmi
 msgctxt "x86-flag"
 msgid "AVX512 Vector Bit Manipulation instructions"
 msgstr "AVX512-vektorinstruktioner til bitmanipulation"
 
-#. !/flag:umip
 msgctxt "x86-flag"
 msgid "User Mode Instruction Protection"
 msgstr "Beskyttelse af brugerindstillinger"
 
-#. !/flag:pku
 msgctxt "x86-flag"
 msgid "Protection Keys for Userspace"
 msgstr "Beskyttelsesnøgler til brugerrum"
 
-#. !/flag:ospke
 msgctxt "x86-flag"
 msgid "OS Protection Keys Enable"
 msgstr "OS beskyttelsesnøgler aktiveret"
 
-#. !/flag:avx512_vbmi2
 msgctxt "x86-flag"
 msgid "Additional AVX512 Vector Bit Manipulation instructions"
 msgstr "Yderligere AVX512-vektorinstruktioner til bitmanipulation"
 
-#. !/flag:gfni
 msgctxt "x86-flag"
 msgid "Galois Field New instructions"
 msgstr "Galois-felt: Nye instruktioner"
 
-#. !/flag:vaes
 msgctxt "x86-flag"
 msgid "Vector AES"
 msgstr "Vektor-AES"
 
-#. !/flag:vpclmulqdq
 msgctxt "x86-flag"
 msgid "Carry-Less Multiplication Double QuadWord"
 msgstr "Multiplikation uden carry-over, dobbelt quadword"
 
-#. !/flag:avx512_vnni
 msgctxt "x86-flag"
 msgid "Vector Neural Network Instructions"
 msgstr "Instruktioner til vektorbaserede neurale netværk"
 
-#. !/flag:avx512_bitalg
 msgctxt "x86-flag"
 msgid "Support for VPOPCNT[B,W] and VPSHUF-BITQMB instructions"
 msgstr "Understøttelse af VPOPCNT[B,W]- og VPSHUF-BITQMB-instruktioner"
 
-#. !/flag:avx512_vpopcntdq
 msgctxt "x86-flag"
 msgid "POPCNT for vectors of DW/DQ"
 msgstr "POPCNT for vektorer af DW/DQ"
 
-#. !/flag:rdpid
 msgctxt "x86-flag"
 msgid "RDPID instruction"
 msgstr "RDPID-instruktion"
 
-#. !/flag:sgx_lc
 msgctxt "x86-flag"
 msgid "Software Guard Extensions Launch Control"
 msgstr "Software Guard Extensions – startkontrol"
 
-#. !/flag:overflow_recov
 msgctxt "x86-flag"
 msgid "MCA overflow recovery support"
 msgstr "MCA overløbsgendannelsesstøtte"
 
-#. !/flag:succor
 msgctxt "x86-flag"
 msgid "uncorrectable error containment and recovery"
 msgstr "ukorrigerbar fejlindeholdelse og gendannelse"
 
-#. !/flag:smca
 msgctxt "x86-flag"
 msgid "Scalable MCA"
 msgstr "Skalerbar MCA"
 
-#. !/flag:fsrm
 msgctxt "x86-flag"
 msgid "Fast Short Rep Mov"
 msgstr "Hurtige, korte, gentagne bevægelser"
 
-#. !/bug:f00f
 msgctxt "x86-flag"
 msgid "Intel F00F bug"
 msgstr "Intel F00F fejl"
 
-#. !/bug:fdiv
 msgctxt "x86-flag"
 msgid "FPU FDIV"
 msgstr "FPU DIV"
 
-#. !/bug:coma
 msgctxt "x86-flag"
 msgid "Cyrix 6x86 coma"
 msgstr "Cyrix 6x86 koma"
 
-#. !/bug:tlb_mmatch
 msgctxt "x86-flag"
 msgid "AMD Erratum 383"
 msgstr "AMD Erratum 383"
 
-#. !/bug:apic_c1e
-#. !/bug:amd_e400
 msgctxt "x86-flag"
 msgid "AMD Erratum 400"
 msgstr "AMD Erratum 400"
 
-#. !/bug:11ap
 msgctxt "x86-flag"
 msgid "Bad local APIC aka 11AP"
 msgstr "Dårlig lokal APIC aka 11AP"
 
-#. !/bug:fxsave_leak
 msgctxt "x86-flag"
 msgid "FXSAVE leaks FOP/FIP/FOP"
 msgstr "FXSAVE lækker FOP/FIP/FOP"
 
-#. !/bug:clflush_monitor
 msgctxt "x86-flag"
 msgid "AAI65, CLFLUSH required before MONITOR"
 msgstr "AAI65, CLFLUSH påkrævet før MONITOR"
 
-#. !/bug:sysret_ss_attrs
 msgctxt "x86-flag"
 msgid "SYSRET doesn't fix up SS attrs"
 msgstr "SYSRET retter ikke SS-attr"
 
-#. !/bug:espfix
 msgctxt "x86-flag"
 msgid "IRET to 16-bit SS corrupts ESP/RSP high bits"
 msgstr "IRET til 16-bit SS korrumperer ESP/RSP høje bits"
 
-#. !/bug:null_seg
 msgctxt "x86-flag"
 msgid "Nulling a selector preserves the base"
 msgstr "Nulering af en vælger bevarer basen"
 
-#. !/bug:swapgs_fence
 msgctxt "x86-flag"
 msgid "SWAPGS without input dep on GS"
 msgstr "SWAPGS uden input dep på GS"
 
-#. !/bug:monitor
 msgctxt "x86-flag"
 msgid "IPI required to wake up remote CPU"
 msgstr "IPI påkrævet for at vække fjern-CPU"
 
-#. !/bug:cpu_insecure & bug:cpu_meltdown
 msgctxt "x86-flag"
 msgid ""
 "CPU is affected by meltdown attack and needs kernel page table isolation"
@@ -5018,173 +4436,140 @@ msgstr ""
 "CPU er påvirket af nedsmeltningsangreb og har brug for isolering af "
 "kernesidetabel"
 
-#. !/bug:spectre_v1
 msgctxt "x86-flag"
 msgid "CPU is affected by Spectre variant 1 attack with conditional branches"
 msgstr "CPU er påvirket af Spectre variant 1-angreb med betingede forgreninger"
 
-#. !/bug:spectre_v2
 msgctxt "x86-flag"
 msgid "CPU is affected by Spectre variant 2 attack with indirect branches"
 msgstr "CPU er påvirket af Spectre variant 2-angreb med indirekte grene"
 
-#. !/bug:spec_store_bypass
 msgctxt "x86-flag"
 msgid "CPU is affected by speculative store bypass attack"
 msgstr "CPU er påvirket af spekulativt butiksbypass-angreb"
 
-#. !/bug:l1tf
 msgctxt "x86-flag"
 msgid "CPU is affected by L1 Terminal Fault"
 msgstr "CPU er påvirket af L1 Terminal Fault"
 
-#. !/bug:mds
 msgctxt "x86-flag"
 msgid "CPU is affected by Microarchitectual data sampling"
 msgstr "CPU’en påvirkes af mikroarkitekturbaseret dataindsamling"
 
-#. !/bug:swapgs
 msgctxt "x86-flag"
 msgid "CPU is affected by speculation through SWAPGS"
 msgstr "CPU'en påvirkes af spekulativ eksekvering via SWAPGS"
 
-#. !/bug:itlb_multihit
 msgctxt "x86-flag"
 msgid "CPU may incur MCE during certain page attribute changes"
 msgstr "CPU’en kan opleve MCE-fejl under visse ændringer af sideattributter"
 
-#. !/bug:srbds
 msgctxt "x86-flag"
 msgid "CPU may leak RNG bits if not mitigated"
 msgstr ""
 "CPU’en kan potentielt lække tilfældige bits, hvis der ikke træffes "
 "foranstaltninger for at forhindre det"
 
-#. !/bug:mmio_stale_data
 msgctxt "x86-flag"
 msgid "CPU is affected by Proccesor MMIO Stale Data vulnerbilities"
 msgstr ""
 "CPU’en er sårbar over for sikkerhedshuller relateret til forældede data i "
 "processorens MMIO (Memory-Mapped Input/Output)"
 
-#. !/bug:mmio_unknown
 msgctxt "x86-flag"
 msgid "MMIO State Data status is unknown"
 msgstr "Status for MMIO-statussen er ukendt"
 
-#. !/bug:retbleed
 msgctxt "x86-flag"
 msgid "CPU is affected by RETBleed"
 msgstr "CPU’en er sårbar over for RETBleed"
 
-#. !/bug:eibrs_pbrsb
 msgctxt "x86-flag"
 msgid "EIBRS is vulnerable to Post Barrier Address Predictions"
 msgstr "EIBRS er sårbar over for forudsigelser om adresser efter barrieren"
 
-#. !/bug:gds
 msgctxt "x86-flag"
 msgid "CPU is affected by Gather Data Sampling"
 msgstr "CPU-en påvirkes af dataindsamlingssampling"
 
-#. !/bug:srso
 msgctxt "x86-flag"
 msgid "AMD BTB untrain RETs"
 msgstr "AMD BTB-enheden er ikke trænet til at genkende RET-instruktioner"
 
-#. !/bug:bhi
 msgctxt "x86-flag"
 msgid "CPU is affected by Branch History Injection"
 msgstr "CPU'en er sårbar over for Branch History Injection-angreb"
 
-#. !/bug:ibpb_no_ret
 msgctxt "x86-flag"
 msgid "IBPB omits return target predictions"
 msgstr "IBPB udelader forudsigelser om fremtidige afkast"
 
-#. !/bug:spectre_v2_user
 msgctxt "x86-flag"
 msgid "CPU is affected by Spectre variant 2 attack between user processes"
 msgstr ""
 "CPU'en er sårbar over for Spectre-variant 2-angrebet, når der er tale om "
 "kommunikation mellem brugerprocesser"
 
-#. !/bug:its
 msgctxt "x86-flag"
 msgid "CPU is affected by Indirect Target Selection"
 msgstr "CPU'en påvirkes af indirekte målvalg"
 
-#. !/bug:its_native_only
 msgctxt "x86-flag"
 msgid "CPU is affected by ITS, VMX is not affected"
 msgstr "CPU er påvirket af ITS, VMX er ikke påvirket"
 
-#. !/bug:tsa
 msgctxt "x86-flag"
 msgid "CPU is affected by Transient Scheduler Attacks"
 msgstr "CPU'en er sårbar over for midlertidige scheduler-angreb"
 
-#. !/bug:vmscape
 msgctxt "x86-flag"
 msgid "CPU is affected by VMSCAPE attacks from guests"
 msgstr "CPU'en er sårbar over for VMSCAPE-angreb fra virtuelle maskiner"
 
-#. !/flag:pm:ts
 msgctxt "x86-flag"
 msgid "temperature sensor"
 msgstr "temperaturføler"
 
-#. !/flag:pm:fid
 msgctxt "x86-flag"
 msgid "frequency id control"
 msgstr "frekvens id kontrol"
 
-#. !/flag:pm:vid
 msgctxt "x86-flag"
 msgid "voltage id control"
 msgstr "spændings-id kontrol"
 
-#. !/flag:pm:ttp
 msgctxt "x86-flag"
 msgid "thermal trip"
 msgstr "termisk tur"
 
-#. !/flag:pm:tm
 msgctxt "x86-flag"
 msgid "hardware thermal control"
 msgstr "termisk hardwarestyring"
 
-#. !/flag:pm:stc
 msgctxt "x86-flag"
 msgid "software thermal control"
 msgstr "software termisk kontrol"
 
-#. !/flag:pm:100mhzsteps
 msgctxt "x86-flag"
 msgid "100 MHz multiplier control"
 msgstr "100 MHz multiplikatorstyring"
 
-#. !/flag:pm:hwpstate
 msgctxt "x86-flag"
 msgid "hardware P-state control"
 msgstr "hardware P-tilstand kontrol"
 
-#. !/flag:pm:cpb
 msgctxt "x86-flag"
 msgid "core performance boost"
 msgstr "kerneydelsesforøgelse"
 
-#. !/flag:pm:eff_freq_ro
 msgctxt "x86-flag"
 msgid "Readonly aperf/mperf"
 msgstr "Læsebeskyttet aperf/perf"
 
-#. !/flag:pm:proc_feedback
 msgctxt "x86-flag"
 msgid "processor feedback interface"
 msgstr "processor feedback interface"
 
-#. !/flag:pm:acc_power
 msgctxt "x86-flag"
 msgid "accumulated power mechanism"
 msgstr "akkumuleret kraftmekanisme"
@@ -5251,6 +4636,9 @@ msgstr "Destination/Gateway"
 
 msgid "Mask"
 msgstr "Maske"
+
+msgid "Network"
+msgstr "Netværk"
 
 msgid "Gathers information about this computer's network connection"
 msgstr "Indsamler oplysninger om denne computers netværksforbindelse"
@@ -5439,8 +4827,450 @@ msgstr "(Ikke indstillet)"
 msgid "Broadcast Address"
 msgstr "Udsendelsesadresse"
 
-msgid "RAM"
-msgstr "RAM"
+msgid "Benchmark stopped"
+msgstr "Benchmark stoppet"
+
+msgid "Benchmark failed. Check that the required tools are installed."
+msgstr "Benchmark fejlede. Tjek, at de nødvendige værktøjer er installeret."
+
+msgid "Running benchmark…"
+msgstr "Kører benchmark…"
+
+msgid "_Stop"
+msgstr "_Stop"
+
+msgid "System information and benchmarks for UFlinux, based on HardInfo2."
+msgstr "Systeminformation og benchmarks til UFlinux, baseret på HardInfo2."
+
+msgid "Packaging by:"
+msgstr "Pakket af:"
+
+msgid "Upstream project"
+msgstr "Oprindeligt projekt"
+
+msgid "_Generate Report"
+msgstr "_Generér rapport"
+
+msgid "_Download Data…"
+msgstr "_Hent data…"
+
+msgid "_Copy to Clipboard"
+msgstr "_Kopiér til udklipsholder"
+
+msgid "Search _Pages"
+msgstr "Søg _sider"
+
+msgid "_Refresh"
+msgstr "_Opdater"
+
+msgid "Show _Side Pane"
+msgstr "Vis _sidepanel"
+
+msgid "_Search"
+msgstr "_Søg"
+
+msgid "Download Data on _Startup"
+msgstr "Hent data ved _start"
+
+msgid "Project _Website"
+msgstr "Projektets _webside"
+
+msgid "HardInfo2 User _Guide"
+msgstr "HardInfo2-brugervejledning"
+
+msgid "Open in _Store"
+msgstr "Åbn i _butik"
+
+msgid "_Report bug"
+msgstr "_Rapportér fejl"
+
+msgid "_About System Information"
+msgstr "Om _systeminformation"
+
+msgid "_Quit"
+msgstr "_Afslut"
+
+msgid "Overview"
+msgstr "Oversigt"
+
+msgid "Toggle Sidebar"
+msgstr "Skift sidepanel"
+
+msgid "Main Menu"
+msgstr "Hovedmenu"
+
+msgid "Find in Table"
+msgstr "Find i tabel"
+
+msgid "Find in table"
+msgstr "Find i tabel"
+
+msgid "Search pages"
+msgstr "Søg sider"
+
+msgid "No matching pages"
+msgstr "Ingen matchende sider"
+
+msgid "Could not generate the report"
+msgstr "Kunne ikke generere rapporten"
+
+msgid "Could not save report"
+msgstr "Kunne ikke gemme rapporten"
+
+msgid "_Close"
+msgstr "_Luk"
+
+msgid "Report saved"
+msgstr "Rapport gemt"
+
+msgid "Open"
+msgstr "Åbn"
+
+msgid "Generating report…"
+msgstr "Genererer rapport…"
+
+msgid "Save Report"
+msgstr "Gem rapport"
+
+msgid "Generate Report"
+msgstr "Generer rapport"
+
+msgid "_Save…"
+msgstr "_Gem…"
+
+msgid "Plain Text"
+msgstr "Rentekst"
+
+msgid "Shell Dump"
+msgstr "Skaldump"
+
+msgid "Format"
+msgstr "Format"
+
+msgid "Sections"
+msgstr "Sektioner"
+
+msgid ""
+"Reports may contain personal data. Only existing benchmark results are "
+"included."
+msgstr ""
+"Rapporter kan indeholde personlige data. Kun eksisterende "
+"benchmarkresultater er inkluderet."
+
+msgid "All"
+msgstr "Alle"
+
+msgid "No matches"
+msgstr "Ingen overensstemmelser"
+
+msgid "Copied to clipboard"
+msgstr "Kopieret til udklipsholder"
+
+msgid "Copy All Text"
+msgstr "Kopiér al tekst"
+
+msgid "Copy Selected Row"
+msgstr "Kopiér valgt række"
+
+msgid "Copy All Rows"
+msgstr "Kopiér alle rækker"
+
+msgid "URL"
+msgstr "URL"
+
+msgid "Support URL"
+msgstr "Support URL"
+
+msgid "Wikipedia"
+msgstr "Wikipedia"
+
+msgid "Progress"
+msgstr "Fremdrift"
+
+msgid "Extra1"
+msgstr "Ekstra1"
+
+msgid "Extra2"
+msgstr "Ekstra2"
+
+msgid "Unavailable"
+msgstr "Ikke tilgængelig"
+
+msgid "No information available"
+msgstr "Ingen information tilgængelig"
+
+msgid "System Overview"
+msgstr "Systemoversigt"
+
+msgid "Hardware"
+msgstr "Hardware"
+
+msgid "Software"
+msgstr "Programmel"
+
+msgid "Information unavailable"
+msgstr "Information ikke tilgængelig"
+
+msgid "Dismiss"
+msgstr "Afvise"
+
+msgid "Run Benchmark"
+msgstr "Kør benchmark"
+
+msgid "No data available"
+msgstr "Ingen data tilgængelige"
+
+msgid "No entries were found for this section. Refresh to check again."
+msgstr ""
+"Der blev ikke fundet nogen poster i denne sektion. Opdater for at tjekke "
+"igen."
+
+#, c-format
+msgid "Invalid download for %s"
+msgstr "Ugyldig download af %s"
+
+msgid "Data downloaded"
+msgstr "Data downloadet"
+
+msgid "Cancel"
+msgstr "Annuller"
+
+msgid "Download Data"
+msgstr "Download data"
+
+msgid "Download"
+msgstr "Hent"
+
+msgid ""
+"Download databases from HardInfo2. Hardware details and benchmark results "
+"stay on this computer."
+msgstr ""
+"Download databaser fra HardInfo2. Hardwaredetaljer og benchmark-resultater "
+"forbliver på denne computer."
+
+#~ msgid "Error"
+#~ msgstr "Fejl"
+
+#~ msgid "Warning"
+#~ msgstr "Advarsel"
+
+#~ msgid "Fatal Error"
+#~ msgstr "Fatal fejl"
+
+#~ msgid "user note attached to benchmark results. Group-MachineName-ServerReq"
+#~ msgstr ""
+#~ "bruger note vedhæftet benchmark resultat. Group-MachineName-ServerReq"
+
+#~ msgid ""
+#~ "User Note invalid (letters+numbers Group-MachineName-ServerReq)\n"
+#~ "User Note params are optional and usernote can be left blank.\n"
+#~ "Have only a group, group-MachineName and also a special request to server "
+#~ "for the return benchmark data from server\n"
+#~ msgstr ""
+#~ "Bruger Note ugyldig (bogstaver+tal Group-MachineName-ServerReq)\n"
+#~ "Bruger Note parametre er valgfri og bruger note kan være tom.\n"
+#~ "Få kun 1 gruppe, gruppe-MachineName og lav en special forespørgelse til "
+#~ "server om hvad der returneres af benchmark data fra server\n"
+
+#~ msgid "Check Update Version"
+#~ msgstr "Tjek opdateringsversion"
+
+#~ msgid "System Information and Benchmark"
+#~ msgstr "Systemoplysninger og benchmark"
+
+#~ msgid ""
+#~ "HardInfo2 is free software; you can redistribute it and/or modify it "
+#~ "under the terms of the GNU General Public License as published by the "
+#~ "Free Software Foundation, version 2 or later.\n"
+#~ "\n"
+#~ "This program is distributed in the hope that it will be useful, but "
+#~ "WITHOUT ANY WARRANTY; without even the implied warranty of "
+#~ "MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General "
+#~ "Public License for more details.\n"
+#~ "\n"
+#~ "You should have received a copy of the GNU General Public License along "
+#~ "with this program; if not, write to the Free Software Foundation, Inc., "
+#~ "51 Franklin St, Fifth Floor, Boston, MA  02110-1301 USA"
+#~ msgstr ""
+#~ "HardInfo2 er gratis software; du kan videredistribuere det og/eller ændre "
+#~ "det i henhold til betingelserne i GNU General Public License som udgivet "
+#~ "af Free Software Foundation, version 2 eller nyere.\n"
+#~ "\n"
+#~ "Dette program distribueres i håb om, at det vil være nyttigt, men UDEN "
+#~ "NOGEN GARANTI; uden selv den underforståede garanti for SALGBARHED eller "
+#~ "EGNETHED TIL ET BESTEMT FORMÅL.  Se GNU General Public License for flere "
+#~ "detaljer.\n"
+#~ "\n"
+#~ "Du skulle have modtaget en kopi af GNU General Public License sammen med "
+#~ "dette program; hvis ikke, skriv til Free Software Foundation, Inc., 51 "
+#~ "Franklin St, Fifth Floor, Boston, MA 02110-1301 USA"
+
+#~ msgid "_Synchronize"
+#~ msgstr "_Synkroniser"
+
+#~ msgid "HardInfo2 _Web Site"
+#~ msgstr "HardInfo2 _Web side"
+
+#~ msgid "_Help - User Guide"
+#~ msgstr "_Hjælp - Bruger Manual"
+
+#~ msgid "_Update HardInfo2"
+#~ msgstr "Op_dater HardInfo2"
+
+#~ msgid "_About HardInfo2"
+#~ msgstr "_Om HardInfo2"
+
+#~ msgid "Synchronize"
+#~ msgstr "Synkroniser"
+
+#~ msgid "Search"
+#~ msgstr "Søg"
+
+#~ msgid "Save File"
+#~ msgstr "Gem fil"
+
+#~ msgid "Cannot create ReportContext. Programming bug?"
+#~ msgstr "Kan ikke oprette Rapport indhold. Programmeringfejl?"
+
+#~ msgid "_No"
+#~ msgstr "_Nej"
+
+#~ msgid "_Open"
+#~ msgstr "_Åben"
+
+#~ msgid "Open the report with your web browser?"
+#~ msgstr "Åbne rapporten med din webbrowser?"
+
+#~ msgid "Generating report..."
+#~ msgstr "Generer rapport..."
+
+#~ msgid "Report saved."
+#~ msgstr "Rapport gemt."
+
+#~ msgid "Error while creating the report."
+#~ msgstr "Fejl under oprettelse af rapporten."
+
+#~ msgid ""
+#~ "<big><b>Generate Report</b></big>\n"
+#~ "Please choose the information that you wish to view in your report:"
+#~ msgstr ""
+#~ "<big><b>Generer rapport</b></big>\n"
+#~ "Vælg de oplysninger, du ønsker at se i din rapport:"
+
+#~ msgid "Select _None"
+#~ msgstr "Vælg _Ingen"
+
+#~ msgid "Select _All"
+#~ msgstr "Vælg _Alle"
+
+#~ msgid "_Cancel"
+#~ msgstr "_Annuller"
+
+#~ msgid "_Generate"
+#~ msgstr "_Generer"
+
+#~ msgid "Enter text to search, double-click to select all"
+#~ msgstr "Indtast tekst, du vil søge efter, og dobbeltklik for at markere alt"
+
+#~ msgid "Search not available"
+#~ msgstr "Søgning ikke tilgængelig"
+
+#, c-format
+#~ msgid "%s - System Information and Benchmark"
+#~ msgstr "%s - Systemoplysninger og benchmark"
+
+#, c-format
+#~ msgid ""
+#~ "<b>Hardinfo2 not packaged correctly</b>\n"
+#~ "\n"
+#~ "Missing packages:\n"
+#~ "\n"
+#~ "%s\n"
+#~ "\n"
+#~ "Please fix by installing manually"
+#~ msgstr ""
+#~ "<b>Hardinfo2 er ikke pakket korrekt</b>\n"
+#~ "\n"
+#~ "Manglende pakker:\n"
+#~ "\n"
+#~ "%s\n"
+#~ "\n"
+#~ "Venligst fix ved at installere manuelt"
+
+#~ msgid "Copy selected row"
+#~ msgstr "Kopiér den markerede række"
+
+#~ msgid "Copy all rows"
+#~ msgstr "Kopiér alle rækker"
+
+#~ msgid "Copy all text"
+#~ msgstr "Kopiér al tekst"
+
+#, c-format
+#~ msgid "<b>%s → Summary</b>"
+#~ msgstr "<b>%s → Resume</b>"
+
+#~ msgid "Updating..."
+#~ msgstr "Opdaterer..."
+
+#~ msgid ""
+#~ "<big><b>Synchronize with Central Database</b></big>\n"
+#~ "The following information may be synchronized\n"
+#~ "with the HardInfo2 central database."
+#~ msgstr ""
+#~ "<big><b>Synkroniser med central database</b></big>\n"
+#~ "Følgende information kan synkroniseres\n"
+#~ "med den centrale HardInfo-database."
+
+#~ msgid ""
+#~ "<big><b>Synchronizing</b></big>\n"
+#~ "This may take some time."
+#~ msgstr ""
+#~ "<big><b>Synkroniserer</b></big>\n"
+#~ "Dette kan tage noget tid."
+
+#~ msgid "(canceled)"
+#~ msgstr "(annulleret)"
+
+#~ msgid "(failed)"
+#~ msgstr "(mislykkedes)"
+
+#~ msgid "Send benchmark results"
+#~ msgstr "Send benchmarkresultater"
+
+#~ msgid "User Note "
+#~ msgstr "Bruger Note "
+
+#~ msgid "Leave it default/blank or see "
+#~ msgstr "Lad den være standard/blank eller se "
+
+#~ msgid "User Guide"
+#~ msgstr "Bruger Manual"
+
+#~ msgid "Privacy Policy"
+#~ msgstr "Privatlivspolitik"
+
+#, c-format
+#~ msgid "Synchronizing: %s"
+#~ msgstr "Synkroniserer: %s"
+
+#, c-format
+#~ msgid "Benchmarking: <b>%s</b>."
+#~ msgstr "Benchmarker: <b>%s</b>."
+
+#, c-format
+#~ msgid "Benchmarking: %s"
+#~ msgstr "Benchmarker: %s"
+
+#~ msgid ""
+#~ "Please do not move your mouse\n"
+#~ "or press any keys."
+#~ msgstr ""
+#~ "Venligst ikke flytte musen\n"
+#~ "eller trykke på taster."
+
+#~ msgid "Receive benchmark results"
+#~ msgstr "Modtag benchmarkresultater"
 
 #~ msgid "Generate _Report"
 #~ msgstr "Generer _Rapport"
@@ -5507,177 +5337,3 @@ msgstr "RAM"
 
 #~ msgid "Stop"
 #~ msgstr "Stop"
-
-msgid "Cancel"
-msgstr "Annuller"
-
-msgid "Overview"
-msgstr "Oversigt"
-
-msgid "Software"
-msgstr "Programmel"
-
-msgid "Deprecated. Benchmark uploads have been removed."
-msgstr "Forældet. Benchmark-upload er blevet fjernet."
-
-msgid ""
-"The --user-note option is ignored. Benchmark uploads have been removed."
-msgstr "Muligheden --user-note ignoreres. Benchmark-upload er blevet fjernet."
-
-msgid "UFlinux System Information"
-msgstr "UFlinux Systeminformation"
-
-msgid "Benchmark comparisons"
-msgstr "Benchmark-sammenligninger"
-
-msgid "Benchmark stopped"
-msgstr "Benchmark stoppet"
-
-msgid "Benchmark failed. Check that the required tools are installed."
-msgstr "Benchmark fejlede. Tjek, at de nødvendige værktøjer er installeret."
-
-msgid "Running benchmark…"
-msgstr "Kører benchmark…"
-
-msgid "System information and benchmarks for UFlinux, based on HardInfo2."
-msgstr "Systeminformation og benchmarks til UFlinux, baseret på HardInfo2."
-
-msgid "_Download Data…"
-msgstr "_Hent data…"
-
-msgid "Search _Pages"
-msgstr "Søg _sider"
-
-msgid "Download Data on _Startup"
-msgstr "Hent data ved _start"
-
-msgid "Project _Website"
-msgstr "Projektets _webside"
-
-msgid "HardInfo2 User _Guide"
-msgstr "HardInfo2-brugervejledning"
-
-msgid "Open in _Store"
-msgstr "Åbn i _butik"
-
-msgid "_About System Information"
-msgstr "Om _systeminformation"
-
-msgid "Toggle Sidebar"
-msgstr "Skift sidepanel"
-
-msgid "Find in Table"
-msgstr "Find i tabel"
-
-msgid "Find in table"
-msgstr "Find i tabel"
-
-msgid "Search pages"
-msgstr "Søg sider"
-
-msgid "No matching pages"
-msgstr "Ingen matchende sider"
-
-msgid "Could not generate the report"
-msgstr "Kunne ikke generere rapporten"
-
-msgid "Could not save report"
-msgstr "Kunne ikke gemme rapporten"
-
-msgid "Report saved"
-msgstr "Rapport gemt"
-
-msgid "Open"
-msgstr "Åbn"
-
-msgid "Generating report…"
-msgstr "Genererer rapport…"
-
-msgid "Save Report"
-msgstr "Gem rapport"
-
-msgid "_Save…"
-msgstr "_Gem…"
-
-msgid "Plain Text"
-msgstr "Rentekst"
-
-msgid "Shell Dump"
-msgstr "Skaldump"
-
-msgid "Format"
-msgstr "Format"
-
-msgid "Sections"
-msgstr "Sektioner"
-
-msgid ""
-"Reports may contain personal data. Only existing benchmark results are "
-"included."
-msgstr ""
-"Rapporter kan indeholde personlige data. Kun eksisterende "
-"benchmarkresultater er inkluderet."
-
-msgid "All"
-msgstr "Alle"
-
-msgid "No matches"
-msgstr "Ingen overensstemmelser"
-
-msgid "Copied to clipboard"
-msgstr "Kopieret til udklipsholder"
-
-msgid "Copy All Text"
-msgstr "Kopiér al tekst"
-
-msgid "Copy Selected Row"
-msgstr "Kopiér valgt række"
-
-msgid "Copy All Rows"
-msgstr "Kopiér alle rækker"
-
-msgid "Unavailable"
-msgstr "Ikke tilgængelig"
-
-msgid "No information available"
-msgstr "Ingen information tilgængelig"
-
-msgid "System Overview"
-msgstr "Systemoversigt"
-
-msgid "Hardware"
-msgstr "Hardware"
-
-msgid "Information unavailable"
-msgstr "Information ikke tilgængelig"
-
-msgid "Run Benchmark"
-msgstr "Kør benchmark"
-
-msgid "No data available"
-msgstr "Ingen data tilgængelige"
-
-msgid "No entries were found for this section. Refresh to check again."
-msgstr ""
-"Der blev ikke fundet nogen poster i denne sektion. Opdater for at tjekke "
-"igen."
-
-#, c-format
-msgid "Invalid download for %s"
-msgstr "Ugyldig download af %s"
-
-msgid "Data downloaded"
-msgstr "Data downloadet"
-
-msgid "Download Data"
-msgstr "Download data"
-
-msgid "Download"
-msgstr "Hent"
-
-msgid ""
-"Download databases from HardInfo2. Hardware details and benchmark results "
-"stay on this computer."
-msgstr ""
-"Download databaser fra HardInfo2. Hardwaredetaljer og benchmark-resultater "
-"forbliver på denne computer."

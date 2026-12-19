@@ -1,9 +1,23 @@
-#/bin/sh
+#!/bin/sh
+# UFlinux: the package installs the root helper unit but leaves it disabled. The
+# desktop viewer reads what it can without root, the unit only adds the data that
+# needs it, so starting it at boot is opt-in:
+#     systemctl enable --now hardinfo2
+#
+# $1 is "configure <version>" on Debian and the pass number (1 = install,
+# 2 = upgrade) on RPM; anything else is an aborted transaction, nothing to do.
+# The /run/systemd/system test is what keeps offline, chroot and container
+# installs working: systemctl is present there but systemd is not running.
+case "$1" in
+    configure | 1 | 2) ;;
+    *) exit 0 ;;
+esac
+
 if [ -e /bin/systemctl ] && [ ! -e /etc/mx-version ] ; then
-    systemctl daemon-reload
-    systemctl enable hardinfo2
-    systemctl restart hardinfo2
-    echo "Service Installed... (systemd)"
+    if [ -d /run/systemd/system ] ; then
+        systemctl daemon-reload || true
+    fi
+    echo "Service Installed... (systemd) - left disabled, enable with 'systemctl enable --now hardinfo2'"
 elif [ -e /sbin/chkconfig ] ; then
     chkconfig --add hardinfo2
     chkconfig hardinfo2 on
@@ -11,7 +25,6 @@ elif [ -e /sbin/chkconfig ] ; then
     echo "Service Installed... (SystemV)"
 elif [ -e /sbin/sv ] ; then
     ln -s /etc/sv/hardinfo2 /etc/runit/runsvdir/default/
-    /etc/sv/hardinfo2/run
     echo "Service Installed... (Runit)"
 elif [ -e /sbin/rc-update ] ; then
     rc-update add hardinfo2 default

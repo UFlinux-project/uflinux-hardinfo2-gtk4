@@ -13,10 +13,10 @@ msgstr ""
 "Last-Translator: Alexander Münch <git@thehacker.biz>\n"
 "Language-Team: German\n"
 "Language: de\n"
-"X-Poedit-Basepath: ../\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"X-Poedit-Basepath: ../\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Generator: Poedit 3.4.2\n"
 
@@ -308,7 +308,6 @@ msgstr "Mini-PC"
 msgid "Stick PC"
 msgstr "Mini-PC"
 
-#. !/ %d will be latest year of copyright
 #, c-format
 msgid ""
 "Copyright (C) 2003-2023 L. A. F. Pereira. 2024-%d Hardinfo2 Project.\n"
@@ -397,15 +396,6 @@ msgstr "%.1f TiB"
 msgid "%.1f PiB"
 msgstr "%.1f PiB"
 
-msgid "Error"
-msgstr "Fehler"
-
-msgid "Warning"
-msgstr "Warnung"
-
-msgid "Fatal Error"
-msgstr "Kritischer Fehler"
-
 msgid "do not print status messages to standard output"
 msgstr "Geben Sie keine Statusmeldungen auf der Standardausgabe aus"
 
@@ -430,10 +420,8 @@ msgstr ""
 "Führen Sie einen einzelnen Benchmark aus, z. B. -b 'FPU FFT' (Standardmäßig "
 "werden alle Benchmarks ausgeführt)"
 
-msgid "user note attached to benchmark results. Group-MachineName-ServerReq"
-msgstr ""
-"Benutzerhinweis zu den Benchmark-Ergebnissen. Gruppe-Maschinenname-"
-"Serveranforderung"
+msgid "Deprecated. Benchmark uploads have been removed."
+msgstr "Veraltet. Benchmark-Uploads wurden entfernt."
 
 msgid "benchmark result format ([short], conf, shell)"
 msgstr "Benchmarkergebnisformat ([short], conf, shell)"
@@ -465,19 +453,9 @@ msgstr ""
 "Argumente nicht erkannt.\n"
 "Versuche ``%s --help'' für mehr Informationen.\n"
 
-msgid ""
-"User Note invalid (letters+numbers Group-MachineName-ServerReq)\n"
-"User Note params are optional and usernote can be left blank.\n"
-"Have only a group, group-MachineName and also a special request to server "
-"for the return benchmark data from server\n"
+msgid "The --user-note option is ignored. Benchmark uploads have been removed."
 msgstr ""
-"Benutzernotiz: Ungültig (Buchstaben + Zahlen, Format: Gruppenname-"
-"Maschinenname-Serveranforderung)\n"
-"Die Parameter für die Benutzernotiz sind optional, und das Feld für die "
-"Benutzernotiz kann leer gelassen werden.\n"
-"Es kann entweder nur eine Gruppe, eine Kombination aus Gruppenname und "
-"Maschinenname oder eine spezielle Anforderung an den Server für die Rückgabe "
-"der Benchmark-Daten vom Server angegeben werden\n"
+"Die Option --user-note wird ignoriert. Benchmark-Uploads wurden entfernt."
 
 #, c-format
 msgid "Scanning: %s..."
@@ -489,265 +467,17 @@ msgstr "Fertig."
 msgid "Update vendor list"
 msgstr "Aktualisieren Sie die Liste der Lieferanten"
 
-msgid "Check Update Version"
-msgstr "Aktuelle Versionsnummer prüfen"
-
 msgid "Unknown"
 msgstr "Unbekannt"
 
-msgid "System Information and Benchmark"
-msgstr "Systeminformationen und Benchmark"
+msgid "(Unknown)"
+msgstr "(Unbekannt)"
 
-msgid ""
-"HardInfo2 is free software; you can redistribute it and/or modify it under "
-"the terms of the GNU General Public License as published by the Free "
-"Software Foundation, version 2 or later.\n"
-"\n"
-"This program is distributed in the hope that it will be useful, but WITHOUT "
-"ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or "
-"FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for "
-"more details.\n"
-"\n"
-"You should have received a copy of the GNU General Public License along with "
-"this program; if not, write to the Free Software Foundation, Inc., 51 "
-"Franklin St, Fifth Floor, Boston, MA  02110-1301 USA"
-msgstr ""
-"HardInfo2 ist eine freie Software; Sie können sie unter den Bedingungen der "
-"GNU General Public License, veröffentlicht von der Free Software Foundation, "
-"Version 2 oder höher, weiterverbreiten und/oder verändern.\n"
-"\n"
-"Dieses Programm wird in der Hoffnung verbreitet, dass es nützlich ist, "
-"jedoch OHNE JEGLICHE GARANTIE; selbst nicht mit der impliziten Garantie der "
-"Marktgängigkeit oder der Eignung für einen bestimmten Zweck. Weitere "
-"Einzelheiten finden Sie in der GNU General Public License.\n"
-"\n"
-"Sie sollten zusammen mit diesem Programm eine Kopie der GNU General Public "
-"License erhalten haben; falls nicht, wenden Sie sich an die Free Software "
-"Foundation, Inc., 51 Franklin St, Fifth Floor, Boston, MA 02110-1301 USA"
+msgid "UFlinux System Information"
+msgstr "UFlinux Systeminformationen"
 
-msgid "_Generate Report"
-msgstr "_Bericht erstellen"
-
-msgid "_Synchronize"
-msgstr "_Synchronisieren"
-
-msgid "_Copy to Clipboard"
-msgstr "_In Zwischenablage kopieren"
-
-msgid "_Quit"
-msgstr "_Beenden"
-
-msgid "_Refresh"
-msgstr "_Aktualisieren"
-
-msgid "Show _Side Pane"
-msgstr "_Seitenleiste anzeigen"
-
-msgid "_Search"
-msgstr "_Suchen"
-
-msgid "Synchronize On _Startup"
-msgstr ""
-
-msgid "HardInfo2 _Web Site"
-msgstr "HardInfo2 – Webseite"
-
-msgid "_Help - User Guide"
-msgstr "Hilfe – Benutzerhandbuch"
-
-msgid "_Update HardInfo2"
-msgstr "_HardInfo2 aktualisieren"
-
-msgid "_Report bug"
-msgstr "Fehler _melden"
-
-msgid "_About HardInfo2"
-msgstr "_Über HardInfo2"
-
-msgid "Refresh"
-msgstr "Aktualisieren"
-
-msgid "Generate Report"
-msgstr "Bericht generieren"
-
-msgid "Synchronize"
-msgstr "Synchronisieren"
-
-msgid "Update available"
-msgstr ""
-
-msgid "Search"
-msgstr "Suchen"
-
-msgid "Main Menu"
-msgstr "Hauptmenü"
-
-msgid "Save File"
-msgstr "Datei speichern"
-
-msgid "Cannot create ReportContext. Programming bug?"
-msgstr "Kann 'ReportContext' nicht erstellen. Programmierbug?"
-
-msgid "_No"
-msgstr "_Nein"
-
-msgid "_Open"
-msgstr "_Öffnen"
-
-msgid "Open the report with your web browser?"
-msgstr "Den Bericht in deinem Webbrowser öffnen?"
-
-msgid "Generating report..."
-msgstr "Generiere Bericht…."
-
-msgid "Report saved."
-msgstr "Bericht gespeichert."
-
-msgid "Error while creating the report."
-msgstr "Fehler beim Erzeugen des Berichts."
-
-msgid ""
-"<big><b>Generate Report</b></big>\n"
-"Please choose the information that you wish to view in your report:"
-msgstr ""
-"<big><b>Bericht generieren</b></big>\n"
-"Bitte wähle die Informationen, die du in deinen Bereich einbeziehen möchtest:"
-
-msgid "Select _None"
-msgstr "_Nichts auswählen"
-
-msgid "Select _All"
-msgstr "_Alles auswählen"
-
-msgid "_Cancel"
-msgstr "_Abbrechen"
-
-msgid "_Generate"
-msgstr "_Generieren"
-
-msgid "Enter text to search, double-click to select all"
-msgstr "Geben Sie den Suchtext ein, doppelklicken Sie, um alles auszuwählen"
-
-msgid "Search not available"
-msgstr "Suche nicht verfügbar"
-
-msgid "Benchmark"
-msgstr "Referenzwert"
-
-msgid "Dismiss"
-msgstr "Schließen"
-
-#, c-format
-msgid "%s - System Information and Benchmark"
-msgstr "%s – Systeminformationen und Benchmark"
-
-msgid "Starting..."
-msgstr ""
-
-#, c-format
-msgid ""
-"<b>Hardinfo2 not packaged correctly</b>\n"
-"\n"
-"Missing packages:\n"
-"\n"
-"%s\n"
-"\n"
-"Please fix by installing manually"
-msgstr ""
-"<b>Hardinfo2 wurde nicht korrekt verpackt</b>\n"
-"\n"
-"Fehlende Pakete:\n"
-"\n"
-"%s\n"
-"\n"
-"Bitte beheben Sie dies, indem Sie die Pakete manuell installieren"
-
-msgid "Copy selected row"
-msgstr "Ausgewählte Zeile kopieren"
-
-msgid "Copy all rows"
-msgstr "Alle Zeilen kopieren"
-
-msgid "Copy all text"
-msgstr "Text: Kopieren Sie den gesamten Text"
-
-msgid "Network"
-msgstr "Netzwerk"
-
-msgid "URL"
-msgstr "URL"
-
-msgid "Support URL"
-msgstr "URL für Support"
-
-msgid "Wikipedia"
-msgstr "Wikipedia"
-
-#, c-format
-msgid "<b>%s → Summary</b>"
-msgstr "<b>%s → Zusammenfassung</b>"
-
-msgid "Updating..."
-msgstr "Aktualisiere…."
-
-msgid "Progress"
-msgstr "Fortschritt"
-
-msgid "Name"
-msgstr "Name"
-
-msgid "Extra1"
-msgstr "Zusatz 1"
-
-msgid "Extra2"
-msgstr "Zusatz 2"
-
-msgid "Value"
-msgstr "Wert"
-
-msgid "_Close"
-msgstr "_Schließen"
-
-msgid ""
-"<big><b>Synchronize with Central Database</b></big>\n"
-"The following information may be synchronized\n"
-"with the HardInfo2 central database."
-msgstr ""
-"<big><b>Synchronisieren mit zentraler Datenbank</b></big>\n"
-"Die folgenden Informationen können mit der\n"
-"zentralen HardInfo2-Datenbank synchronisiert werden."
-
-msgid ""
-"<big><b>Synchronizing</b></big>\n"
-"This may take some time."
-msgstr ""
-"<big><b>Synchronisiere</b></big>\n"
-"Dies kann kurz dauern."
-
-msgid "(canceled)"
-msgstr "(abgebrochen)"
-
-msgid "(failed)"
-msgstr "(gescheitert)"
-
-msgid "Send benchmark results"
-msgstr "Übermittle Benchmark-Ergebnisse"
-
-msgid "User Note "
-msgstr "Hinweis für den Benutzer "
-
-msgid "Leave it default/blank or see "
-msgstr "Lassen Sie es auf den Standardwert/leer oder siehe "
-
-msgid "User Guide"
-msgstr "Benutzerhandbuch"
-
-msgid "Privacy Policy"
-msgstr "Datenschutzrichtlinie"
-
-#, c-format
-msgid "Synchronizing: %s"
-msgstr "Synchronisiere: %s"
+msgid "RAM"
+msgstr "RAM"
 
 msgid "This Machine"
 msgstr "Diese Maschine"
@@ -767,35 +497,14 @@ msgstr "CPU Konfiguration"
 msgid "CPU"
 msgstr "CPU"
 
-#, c-format
-msgid "Benchmarking: <b>%s</b>."
-msgstr "Benchmarke: <b>%s</b>."
-
-#, c-format
-msgid "Benchmarking: %s"
-msgstr "Benchmarking: %s"
-
-msgid ""
-"Please do not move your mouse\n"
-"or press any keys."
-msgstr "Bitte bewegen Sie Ihre Maus nicht und drücken Sie keine Tasten."
-
-msgid "_Stop"
-msgstr "_Stopp"
-
 msgid "Benchmarks"
 msgstr "Benchmarks"
 
 msgid "Perform tasks and compare with other systems"
 msgstr "Erledigt Aufgaben und vergleicht die Ergebnisse mit anderen Systemen"
 
-msgid "Receive benchmark results"
-msgstr "Lade Benchmark-Ergebnisse"
-
-#. !/ Used for an unknown value. Having it in only one place cleans up the .po
-#. * line references
-msgid "(Unknown)"
-msgstr "(Unbekannt)"
+msgid "Benchmark comparisons"
+msgstr "Benchmark-Vergleiche"
 
 msgid "MHz"
 msgstr "MHz"
@@ -824,12 +533,10 @@ msgid_plural "%d NUMA nodes"
 msgstr[0] "%d NUMA-Knoten"
 msgstr[1] "%d NUMA-Knoten"
 
-#. !/NP procs; NC cores across NN nodes; NT threads
 #, c-format
 msgid "%s; %s across %s; %s"
 msgstr "%s; %s über %s; %s"
 
-#. !/NP procs; NC cores; NT threads
 #, c-format
 msgid "%s; %s; %s"
 msgstr "%s; %s; %s"
@@ -899,6 +606,9 @@ msgstr "Hauptspeicher"
 
 msgid "Pointer Size"
 msgstr "Zeigergröße"
+
+msgid "Benchmark"
+msgstr "Referenzwert"
 
 msgid "Result"
 msgstr "Ergebnis"
@@ -1202,6 +912,9 @@ msgstr "Feld"
 msgid "Description"
 msgstr "Beschreibung"
 
+msgid "Value"
+msgstr "Wert"
+
 msgid "Virtual (Xen)"
 msgstr "Virtuell (Xen)"
 
@@ -1400,6 +1113,9 @@ msgstr "CPU Schwachstellen"
 
 msgid "Loaded Modules"
 msgstr "Geladene Module"
+
+msgid "Name"
+msgstr "Name"
 
 msgid "Date & Time"
 msgstr "Datum & Uhrzeit"
@@ -1941,14 +1657,10 @@ msgstr "Version: "
 msgid "MATE Desktop Environment "
 msgstr "MATE-Desktopumgebung "
 
-msgid "Not X11"
-msgstr ""
-
 #, c-format
 msgid "Unknown (Window Manager: %s)"
 msgstr "Unbekannt (Fenstermanager: %s)"
 
-#. !/{desktop environment} on {session type}
 #, c-format
 msgid "%s on %s"
 msgstr "%s auf %s"
@@ -1974,21 +1686,17 @@ msgstr "Teilweise aktiviert (mmap base+stack+VDSO Basis)"
 msgid "Fully enabled (mmap base+stack+VDSO base+heap)"
 msgstr "Voll aktiviert (mmap base+stack+VDSO base+heap)"
 
-#. !/bits of entropy for rng (0)
 msgid "(None or not available)"
 msgstr "(Keiner oder keiner verfügbar)"
 
-#. !/bits of entropy for rng (low/poor value)
 #, c-format
 msgid "%d bits (low)"
 msgstr "%d bits (klein)"
 
-#. !/bits of entropy for rng (medium value)
 #, c-format
 msgid "%d bits (medium)"
 msgstr "%d Bits (mittel)"
 
-#. !/bits of entropy for rng (high/good value)
 #, c-format
 msgid "%d bits (healthy)"
 msgstr "%d bits (gesund)"
@@ -2138,232 +1846,188 @@ msgstr "BogoMips"
 msgid "Byte Order"
 msgstr "Byte-Reihenfolge"
 
-#. !/flag:swp
 msgctxt "arm-flag"
 msgid "SWP instruction (atomic read-modify-write)"
 msgstr "SWP-Befehl (atomisches Lesen-Ändern-Schreiben)"
 
-#. !/flag:half
 msgctxt "arm-flag"
 msgid "Half-word loads and stores"
 msgstr "Halbwörter-Ladung und Lagerung"
 
-#. !/flag:thumb
 msgctxt "arm-flag"
 msgid "Thumb (16-bit instruction set)"
 msgstr "Thumb (16-Bit-Befehlssatz)"
 
-#. !/flag:26bit
 msgctxt "arm-flag"
 msgid "26-Bit Model (Processor status register folded into program counter)"
 msgstr ""
 "26-Bit Modell (Prozessor-Status register zusammengeklappt im Programmzähler)"
 
-#. !/flag:fastmult
 msgctxt "arm-flag"
 msgid "32x32->64-bit multiplication"
 msgstr "32x32->64-bit Multiplikation"
 
-#. !/flag:fpa
 msgctxt "arm-flag"
 msgid "Floating point accelerator"
 msgstr "Floating point Beschleuniger"
 
-#. !/flag:vfp
 msgctxt "arm-flag"
 msgid "VFP (early SIMD vector floating point instructions)"
 msgstr "VFP (frühe SIMD-Befehle für Vektor-Gleitkommaoperationen)"
 
-#. !/flag:edsp
 msgctxt "arm-flag"
 msgid "DSP extensions (the 'e' variant of the ARM9 CPUs, and all others above)"
 msgstr ""
 "DSP-Erweiterungen (die „e“-Variante der ARM9-Prozessoren und alle neueren "
 "Modelle)"
 
-#. !/flag:java
 msgctxt "arm-flag"
 msgid "Jazelle (Java bytecode accelerator)"
 msgstr "Jazelle (Java bytecode Beschleuniger)"
 
-#. !/flag:iwmmxt
 msgctxt "arm-flag"
 msgid "SIMD instructions similar to Intel MMX"
 msgstr "SIMD Anweisung ähnlich zu Intel MMX"
 
-#. !/flag:crunch
 msgctxt "arm-flag"
 msgid "MaverickCrunch coprocessor (if kernel support enabled)"
 msgstr "MaverickCrunch coprocessor (falls kernel Unterstützung aktiviert)"
 
-#. !/flag:thumbee
 msgctxt "arm-flag"
 msgid "ThumbEE"
 msgstr "ThumbEE"
 
-#. !/flag:neon
 msgctxt "arm-flag"
 msgid "Advanced SIMD/NEON on AArch32"
 msgstr "Erweitertes SIMD/NEON auf AArch32"
 
-#. !/flag:evtstrm
 msgctxt "arm-flag"
 msgid "Kernel event stream using generic architected timer"
 msgstr "Kernel event stream benutzt generischen architektonischen timer"
 
-#. !/flag:vfpv3
 msgctxt "arm-flag"
 msgid "VFP version 3"
 msgstr "VFP-Version 3"
 
-#. !/flag:vfpv3d16
 msgctxt "arm-flag"
 msgid "VFP version 3 with 16 D-registers"
 msgstr "VFP Version 3 mit 16 D-Registern"
 
-#. !/flag:vfpv4
 msgctxt "arm-flag"
 msgid "VFP version 4 with fast context switching"
 msgstr "VFP version 4 mit schnellen Kontextwechsel"
 
-#. !/flag:vfpd32
 msgctxt "arm-flag"
 msgid "VFP with 32 D-registers"
 msgstr "VFP mit 32 D-Registern"
 
-#. !/flag:tls
 msgctxt "arm-flag"
 msgid "TLS register"
 msgstr "TLS Register"
 
-#. !/flag:idiva
 msgctxt "arm-flag"
 msgid "SDIV and UDIV hardware division in ARM mode"
 msgstr "SDIV und UDIV hardware Teilung in ARM mode"
 
-#. !/flag:idivt
 msgctxt "arm-flag"
 msgid "SDIV and UDIV hardware division in Thumb mode"
 msgstr "SDIV und UDIV hardware Teilung in Thumb mode"
 
-#. !/flag:lpae
 msgctxt "arm-flag"
 msgid "40-bit Large Physical Address Extension"
 msgstr "40-Bit-Erweiterung des physischen Adressraums"
 
-#. !/flag:pmull
 msgctxt "arm-flag"
 msgid "64x64->128-bit F2m multiplication (arch>=8)"
 msgstr "64x64 -> 128-Bit-F2m-Multiplikation (Architektur >= 8)"
 
-#. !/flag:aes
 msgctxt "arm-flag"
 msgid "Crypto:AES (arch>=8)"
 msgstr "Kryptografie: AES (Architektur >= 8)"
 
-#. !/flag:sha1
 msgctxt "arm-flag"
 msgid "Crypto:SHA1 (arch>=8)"
 msgstr "Kryptografie: SHA1 (Architektur >= 8)"
 
-#. !/flag:sha2
 msgctxt "arm-flag"
 msgid "Crypto:SHA2 (arch>=8)"
 msgstr "Kryptografie: SHA2 (Architektur >= 8)"
 
-#. !/flag:crc32
 msgctxt "arm-flag"
 msgid "CRC32 checksum instructions (arch>=8)"
 msgstr "CRC32 checksum Anweisungen (arch>=8)"
 
-#. !/flag:fp
 msgctxt "arm-flag"
 msgid "Floating-point on AArch64 (arch>=8)"
 msgstr "Gleitkommaarithmetik auf AArch64 (Architekturversion >= 8)"
 
-#. !/flag:asimd
 msgctxt "arm-flag"
 msgid "Advanced SIMD/NEON on AArch64 (arch>=8)"
 msgstr "Erweitertes SIMD/NEON auf AArch64 (arch>=8)"
 
-#. !/flag:atomics
 msgctxt "arm-flag"
 msgid "Atomic instructions on AArch64 (arch>=8)"
 msgstr "Atomare Befehle auf AArch64 (Architekturversion >= 8)"
 
-#. !/flag:fphp
 msgctxt "arm-flag"
 msgid "Half precision floating point on AArch64 (arch>=8)"
 msgstr "Halbgenaue Gleitkommazahlen auf AArch64 (Architekturversion >= 8)"
 
-#. !/flag:asimdhp
 msgctxt "arm-flag"
 msgid "Advanced SIMD with BFloat16 on AArch64 (arch>=8)"
 msgstr ""
 "Erweiterte SIMD-Funktionen mit BFloat16 auf AArch64 (Architekturversion >= 8)"
 
-#. !/flag:cpuid
 msgctxt "arm-flag"
 msgid "CPU features can be read on AArch64 (arch>=8)"
 msgstr ""
 "Die CPU-Funktionen können auf AArch64 (Architekturversion >= 8) ausgelesen "
 "werden"
 
-#. !/flag:asimdrdm
 msgctxt "arm-flag"
 msgid "Advanced SIMD rounding Double MulAcc on AArch64 (arch>=8)"
 msgstr ""
 "Erweiterte SIMD-Rundung für doppelte Multiplikations- und "
 "Akkumulationsoperationen auf AArch64 (Architekturversion >= 8)"
 
-#. !/flag:jscvt
 msgctxt "arm-flag"
 msgid "JacaScript conversion on AArch64 (arch>=8)"
 msgstr "Konvertierung von JacaScript für AArch64 (Architekturversion >= 8)"
 
-#. !/flag:fcma
 msgctxt "arm-flag"
 msgid "Complex number SIMD on AArch64 (arch>=8)"
 msgstr "Komplexe Zahlen und SIMD auf AArch64 (Architekturversion >= 8)"
 
-#. !/flag:lrcpc
 msgctxt "arm-flag"
 msgid "Weak release consistency on AArch64 (arch>=8)"
 msgstr "Schwache Speicherreihenfolge bei AArch64 (Architekturversion >= 8)"
 
-#. !/flag:dcpop
 msgctxt "arm-flag"
 msgid "Data cache clean to Point of Persistence on AArch64 (arch>=8)"
 msgstr ""
 "Daten-Cache bereinigen, um die Datenkonsistenz auf AArch64 "
 "(Architekturversion >= 8) sicherzustellen"
 
-#. !/flag:sha3
 msgctxt "arm-flag"
 msgid "SHA-3 instructions on AArch64 (arch>=8)"
 msgstr "SHA-3-Befehle auf AArch64 (Architekturversion >= 8)"
 
-#. !/flag:sm3
 msgctxt "arm-flag"
 msgid "SM3 instructions on AArch64 (arch>=8)"
 msgstr "SM3-Befehle auf AArch64 (Architekturversion >= 8)"
 
-#. !/flag:sm4
 msgctxt "arm-flag"
 msgid "SM4 instructions on AArch64 (arch>=8)"
 msgstr "SM4-Befehle auf AArch64 (Architekturversion >= 8)"
 
-#. !/flag:asimddp
 msgctxt "arm-flag"
 msgid "SIMD Dot Product on AArch64 (arch>=8)"
 msgstr "SIMD-Punktprodukt auf AArch64 (Architekturversion >= 8)"
 
-#. !/flag:sha512
 msgctxt "arm-flag"
 msgid "SHA512 instructions on AArch64 (arch>=8)"
 msgstr "SHA512-Befehle auf AArch64 (Architekturversion >= 8)"
 
-#. !/flag:sve
 msgctxt "arm-flag"
 msgid "Scalable Vector Extension on AArch64 (arch>=8)"
 msgstr "Skalierbare Vektor-Erweiterung für AArch64 (Architekturversion >= 8)"
@@ -3252,6 +2916,9 @@ msgstr "Schnittstellensignalpegel"
 msgid "Configuration type"
 msgstr "Konfigurationstyp"
 
+msgid "Refresh"
+msgstr "Aktualisieren"
+
 msgid "Timings"
 msgstr "Zeitangaben"
 
@@ -3806,106 +3473,86 @@ msgstr "Maximale Frequenz"
 msgid "Package Information"
 msgstr "Paketinformationen"
 
-#. !/flag:fpu
 msgctxt "x86-flag"
 msgid "Onboard FPU (floating point support)"
 msgstr "Integrierte FPU (Unterstützung für Gleitkommaoperationen)"
 
-#. !/flag:vme
 msgctxt "x86-flag"
 msgid "Virtual 8086 mode enhancements"
 msgstr "Verbesserungen des virtuellen 8086-Modus"
 
-#. !/flag:de
 msgctxt "x86-flag"
 msgid "Debugging Extensions (CR4.DE)"
 msgstr "Erweiterungen zum Debuggen (CR4.DE)"
 
-#. !/flag:pse
 msgctxt "x86-flag"
 msgid "Page Size Extensions (4MB memory pages)"
 msgstr "Seitengrößen-Erweiterungen (4-MB-Speicherseiten)"
 
-#. !/flag:tsc
 msgctxt "x86-flag"
 msgid "Time Stamp Counter (RDTSC)"
 msgstr "Zeitstempelzähler (RDTSC)"
 
-#. !/flag:msr
 msgctxt "x86-flag"
 msgid "Model-Specific Registers (RDMSR, WRMSR)"
 msgstr "Modellspezifische Register (RDMSR, WRMSR)"
 
-#. !/flag:pae
 msgctxt "x86-flag"
 msgid "Physical Address Extensions (support for more than 4GB of RAM)"
 msgstr ""
 "Erweiterungen für die physische Speicheradresse (Unterstützung für mehr als "
 "4 GB RAM)"
 
-#. !/flag:mce
 msgctxt "x86-flag"
 msgid "Machine Check Exception"
 msgstr "Maschinenfehler-Ausnahme"
 
-#. !/flag:cx8
 msgctxt "x86-flag"
 msgid "CMPXCHG8 instruction (64-bit compare-and-swap)"
 msgstr "CMPXCHG8-Befehl (64-Bit-Vergleich-und-Austausch)"
 
-#. !/flag:apic
 msgctxt "x86-flag"
 msgid "Onboard APIC"
 msgstr "Integrierter APIC"
 
-#. !/flag:sep
 msgctxt "x86-flag"
 msgid "SYSENTER/SYSEXIT"
 msgstr "SYSENTER/SYSEXIT"
 
-#. !/flag:mtrr
 msgctxt "x86-flag"
 msgid "Memory Type Range Registers"
 msgstr "Speichertyp, Bereich, Register"
 
-#. !/flag:pge
 msgctxt "x86-flag"
 msgid "Page Global Enable (global bit in PDEs and PTEs)"
 msgstr ""
 "Globale Seitenzuordnung aktivieren (globales Bit in den Seitentabellen-"
 "Einträgen)"
 
-#. !/flag:mca
 msgctxt "x86-flag"
 msgid "Machine Check Architecture"
 msgstr "Maschinenprüfungsarchitektur"
 
-#. !/flag:cmov
 msgctxt "x86-flag"
 msgid "CMOV instructions (conditional move) (also FCMOV)"
 msgstr "CMOV-Befehle (bedingte Verschiebung) (auch FCMOV)"
 
-#. !/flag:pat
 msgctxt "x86-flag"
 msgid "Page Attribute Table"
 msgstr "Seiteneigenschaftentabelle"
 
-#. !/flag:pse36
 msgctxt "x86-flag"
 msgid "36-bit PSEs (huge pages)"
 msgstr "36-Bit-PSEs (riesige Seiten)"
 
-#. !/flag:pn
 msgctxt "x86-flag"
 msgid "Processor serial number"
 msgstr "Prozessorseriennummer"
 
-#. !/flag:clflush
 msgctxt "x86-flag"
 msgid "Cache Line Flush instruction"
 msgstr "Anweisung zum Löschen der Cache-Zeile"
 
-#. !/flag:dts
 msgctxt "x86-flag"
 msgid ""
 "Debug Store (buffer for debugging and profiling instructions), or "
@@ -3914,47 +3561,38 @@ msgstr ""
 "Debug-Speicher (Puffer für Debugging- und Profiling-Anweisungen) oder "
 "alternativ: digitaler Temperatursensor"
 
-#. !/flag:acpi
 msgctxt "x86-flag"
 msgid "ACPI via MSR (temperature monitoring and clock speed modulation)"
 msgstr "ACPI über MSR (Temperaturüberwachung und Taktfrequenzregelung)"
 
-#. !/flag:mmx
 msgctxt "x86-flag"
 msgid "Multimedia Extensions"
 msgstr "Multimedia-Erweiterungen"
 
-#. !/flag:fxsr
 msgctxt "x86-flag"
 msgid "FXSAVE/FXRSTOR, CR4.OSFXSR"
 msgstr "FXSAVE/FXRSTOR, CR4.OSFXSR"
 
-#. !/flag:sse
 msgctxt "x86-flag"
 msgid "Intel SSE vector instructions"
 msgstr "Intel SSE-Vektorinstruktionen"
 
-#. !/flag:sse2
 msgctxt "x86-flag"
 msgid "SSE2"
 msgstr "SSE2"
 
-#. !/flag:ss
 msgctxt "x86-flag"
 msgid "CPU self snoop"
 msgstr "CPU führt selbst eine Speicherabfrage durch"
 
-#. !/flag:ht
 msgctxt "x86-flag"
 msgid "Hyper-Threading"
 msgstr "Hyper-Threading"
 
-#. !/flag:tm
 msgctxt "x86-flag"
 msgid "Automatic clock control (Thermal Monitor)"
 msgstr "Automatische Zeitschaltuhr (Temperaturüberwachung)"
 
-#. !/flag:ia64
 msgctxt "x86-flag"
 msgid ""
 "Intel Itanium Architecture 64-bit (not to be confused with Intel's 64-bit "
@@ -3964,206 +3602,166 @@ msgstr ""
 "x86-Architektur mit dem Flag x86-64 oder „64“, das durch das Flag lm "
 "gekennzeichnet ist)"
 
-#. !/flag:pbe
 msgctxt "x86-flag"
 msgid "Pending Break Enable (PBE# pin) wakeup support"
 msgstr ""
 "Unterstützung für das Aufwecken durch das Pending Break Enable (PBE#-Signal)"
 
-#. !/flag:syscall
 msgctxt "x86-flag"
 msgid "SYSCALL (Fast System Call) and SYSRET (Return From Fast System Call)"
 msgstr ""
 "SYSCALL (schneller Systemaufruf) und SYSRET (Rückkehr von einem schnellen "
 "Systemaufruf)"
 
-#. !/flag:mp
 msgctxt "x86-flag"
 msgid "Multiprocessing Capable."
 msgstr "Für Multiprocessing geeignet."
 
-#. !/flag:nx
 msgctxt "x86-flag"
 msgid "Execute Disable"
 msgstr "Ausführungsschutz aktivieren"
 
-#. !/flag:mmxext
 msgctxt "x86-flag"
 msgid "AMD MMX extensions"
 msgstr "AMD MMX-Erweiterungen"
 
-#. !/flag:fxsr_opt
 msgctxt "x86-flag"
 msgid "FXSAVE/FXRSTOR optimizations"
 msgstr "Optimierungen für FXSAVE/FXRSTOR"
 
-#. !/flag:pdpe1gb
 msgctxt "x86-flag"
 msgid "One GB pages (allows hugepagesz=1G)"
 msgstr "Ein-Gigabyte-Seiten (ermöglicht hugepagesz=1G)"
 
-#. !/flag:rdtscp
 msgctxt "x86-flag"
 msgid "Read Time-Stamp Counter and Processor ID"
 msgstr "Lesen Sie den Zeitstempelzähler und die Prozessor-ID aus"
 
-#. !/flag:lm
 msgctxt "x86-flag"
 msgid "Long Mode (x86-64: amd64, also known as Intel 64, i.e. 64-bit capable)"
 msgstr ""
 "Langer Modus (x86-64: amd64, auch bekannt als Intel 64, d. h. 64-Bit-fähig)"
 
-#. !/flag:3dnow
 msgctxt "x86-flag"
 msgid "3DNow! (AMD vector instructions, competing with Intel's SSE1)"
 msgstr "3DNow! (AMD-Vektor-Befehle, Konkurrenz zu Intels SSE1)"
 
-#. !/flag:3dnowext
 msgctxt "x86-flag"
 msgid "AMD 3DNow! extensions"
 msgstr "AMD 3DNow!-Erweiterungen"
 
-#. !/flag:recovery
 msgctxt "x86-flag"
 msgid "CPU in recovery mode"
 msgstr "CPU im Wiederherstellungsmodus"
 
-#. !/flag:longrun
 msgctxt "x86-flag"
 msgid "Longrun power control"
 msgstr "Langfristige Leistungsregelung"
 
-#. !/flag:lrti
 msgctxt "x86-flag"
 msgid "LongRun table interface"
 msgstr "LongRun-Tabellenschnittstelle"
 
-#. !/flag:cxmmx
 msgctxt "x86-flag"
 msgid "Cyrix MMX extensions"
 msgstr "Cyrix MMX-Erweiterungen"
 
-#. !/flag:k6_mtrr
 msgctxt "x86-flag"
 msgid "AMD K6 nonstandard MTRRs"
 msgstr "AMD K6: Nicht standardmäßige MTRRs"
 
-#. !/flag:cyrix_arr
 msgctxt "x86-flag"
 msgid "Cyrix ARRs (= MTRRs)"
 msgstr "Cyrix ARRs (= MTRRs)"
 
-#. !/flag:centaur_mcr
 msgctxt "x86-flag"
 msgid "Centaur MCRs (= MTRRs)"
 msgstr "Centaur-Speicherbereiche für die Speicherverwaltung (= MTRRs)"
 
-#. !/flag:constant_tsc
 msgctxt "x86-flag"
 msgid "TSC ticks at a constant rate"
 msgstr "Der TSC läuft mit einer konstanten Frequenz"
 
-#. !/flag:up
 msgctxt "x86-flag"
 msgid "SMP kernel running on UP"
 msgstr "SMP-Kernel läuft auf einem UP-System"
 
-#. !/flag:art
 msgctxt "x86-flag"
 msgid "Always-Running Timer"
 msgstr "Immer aktiver Timer"
 
-#. !/flag:arch_perfmon
 msgctxt "x86-flag"
 msgid "Intel Architectural PerfMon"
 msgstr "Intel Architektur-Performance-Monitor"
 
-#. !/flag:pebs
 msgctxt "x86-flag"
 msgid "Precise-Event Based Sampling"
 msgstr "Präzise, ereignisbasierte Stichprobenentnahme"
 
-#. !/flag:bts
 msgctxt "x86-flag"
 msgid "Branch Trace Store"
 msgstr "Zweig-Trace-Speicher"
 
-#. !/flag:rep_good
 msgctxt "x86-flag"
 msgid "rep microcode works well"
 msgstr "Die rep-Mikrocode-Funktion funktioniert einwandfrei"
 
-#. !/flag:acc_power
 msgctxt "x86-flag"
 msgid "AMD accumulated power mechanism"
 msgstr "AMD-Leistungssteigerungsmechanismus"
 
-#. !/flag:nopl
 msgctxt "x86-flag"
 msgid "The NOPL (0F 1F) instructions"
 msgstr "Die NOPL-Befehle (0F 1F)"
 
-#. !/flag:xtopology
 msgctxt "x86-flag"
 msgid "cpu topology enum extensions"
 msgstr "CPU-Topologie-Enumerationserweiterungen"
 
-#. !/flag:tsc_reliable
 msgctxt "x86-flag"
 msgid "TSC is known to be reliable"
 msgstr "TSC ist für seine Zuverlässigkeit bekannt"
 
-#. !/flag:nonstop_tsc
 msgctxt "x86-flag"
 msgid "TSC does not stop in C states"
 msgstr "Der TSC hält nicht in den C-Zuständen an"
 
-#. !/flag:cpuid
 msgctxt "x86-flag"
 msgid "CPU has CPUID instruction itself"
 msgstr "Die CPU verfügt über die eigene CPUID-Instruktion"
 
-#. !/flag:extd_apicid
 msgctxt "x86-flag"
 msgid "has extended APICID (8 bits)"
 msgstr "hat APICID (8 Bit) erweitert"
 
-#. !/flag:amd_dcm
 msgctxt "x86-flag"
 msgid "multi-node processor"
 msgstr "Mehrknoten-Prozessor"
 
-#. !/flag:aperfmperf
 msgctxt "x86-flag"
 msgid "APERFMPERF"
 msgstr "APERFMPERF"
 
-#. !/flag:eagerfpu
 msgctxt "x86-flag"
 msgid "Non lazy FPU restore"
 msgstr "Nicht-lazy FPU-Wiederherstellung"
 
-#. !/flag:nonstop_tsc_s3
 msgctxt "x86-flag"
 msgid "TSC doesn't stop in S3 state"
 msgstr "Der TSC wird auch im S3-Zustand nicht deaktiviert"
 
-#. !/flag:tsc_known_freq
 msgctxt "x86-flag"
 msgid "TSC has known frequency"
 msgstr "TSC hat eine bekannte Frequenz"
 
-#. !/flag:mce_recovery
 msgctxt "x86-flag"
 msgid "CPU has recoverable machine checks"
 msgstr "Die CPU hat wiederherstellbare Maschinenfehler"
 
-#. !/flag:pni
 msgctxt "x86-flag"
 msgid "SSE-3 (\"Prescott New Instructions\")"
 msgstr "SSE-3 („Scott New Instructions“, eine Erweiterung von Intels SSE1)"
 
-#. !/flag:pclmulqdq
 msgctxt "x86-flag"
 msgid ""
 "Perform a Carry-Less Multiplication of Quadword instruction - accelerator "
@@ -4172,107 +3770,86 @@ msgstr ""
 "Führen Sie eine Carry-Less-Multiplikation einer Quadword-Instruktion aus – "
 "Beschleuniger für GCM"
 
-#. !/flag:dtes64
 msgctxt "x86-flag"
 msgid "64-bit Debug Store"
 msgstr "64-Bit-Debug-Speicher"
 
-#. !/flag:monitor
 msgctxt "x86-flag"
 msgid "Monitor/Mwait support (Intel SSE3 supplements)"
 msgstr "Unterstützung für Monitor/Mwait (Erweiterungen von Intel SSE3)"
 
-#. !/flag:ds_cpl
 msgctxt "x86-flag"
 msgid "CPL Qual. Debug Store"
 msgstr "CPL-Qualifikation. Debug-Shop"
 
-#. !/flag:vmx
 msgctxt "x86-flag"
 msgid "Hardware virtualization, Intel VMX"
 msgstr "Hardware-Virtualisierung, Intel VMX"
 
-#. !/flag:smx
 msgctxt "x86-flag"
 msgid "Safer mode TXT (TPM support)"
 msgstr "Sicherer Modus TXT (TPM-Unterstützung)"
 
-#. !/flag:est
 msgctxt "x86-flag"
 msgid "Enhanced SpeedStep"
 msgstr "Verbesserte SpeedStep-Technologie"
 
-#. !/flag:tm2
 msgctxt "x86-flag"
 msgid "Thermal Monitor 2"
 msgstr "Thermischer Monitor 2"
 
-#. !/flag:ssse3
 msgctxt "x86-flag"
 msgid "Supplemental SSE-3"
 msgstr "Ergänzende SSE-3-Anweisungen"
 
-#. !/flag:cid
 msgctxt "x86-flag"
 msgid "Context ID"
 msgstr "Kontext-ID"
 
-#. !/flag:sdbg
 msgctxt "x86-flag"
 msgid "silicon debug"
 msgstr "Silizium-Debugging"
 
-#. !/flag:fma
 msgctxt "x86-flag"
 msgid "Fused multiply-add"
 msgstr "Multiplizieren und Addieren in einem Schritt"
 
-#. !/flag:cx16
 msgctxt "x86-flag"
 msgid "CMPXCHG16B"
 msgstr "CMPXCHG16B"
 
-#. !/flag:xtpr
 msgctxt "x86-flag"
 msgid "Send Task Priority Messages"
 msgstr "Senden Sie Nachrichten zur Priorisierung von Aufgaben"
 
-#. !/flag:pdcm
 msgctxt "x86-flag"
 msgid "Performance Capabilities"
 msgstr "Leistungsmerkmale"
 
-#. !/flag:pcid
 msgctxt "x86-flag"
 msgid "Process Context Identifiers"
 msgstr "Prozesskontext-Identifikatoren"
 
-#. !/flag:dca
 msgctxt "x86-flag"
 msgid "Direct Cache Access"
 msgstr "Direkter Cache-Zugriff"
 
-#. !/flag:sse4_1
 msgctxt "x86-flag"
 msgid "SSE-4.1"
 msgstr "SSE-4.1"
 
-#. !/flag:sse4_2
 msgctxt "x86-flag"
 msgid "SSE-4.2"
 msgstr "SSE-4.2"
 
-#. !/flag:x2apic
 msgctxt "x86-flag"
 msgid "x2APIC"
 msgstr "x2APIC"
 
-#. !/flag:movbe
 msgctxt "x86-flag"
 msgid "Move Data After Swapping Bytes instruction"
 msgstr "Daten nach dem Byte-Austausch-Befehl verschieben"
 
-#. !/flag:popcnt
 msgctxt "x86-flag"
 msgid ""
 "Return the Count of Number of Bits Set to 1 instruction (Hamming weight, "
@@ -4285,132 +3862,107 @@ msgctxt "x86-flag"
 msgid "Tsc deadline timer"
 msgstr "Frist für die Einreichung von Tsc-Dokumenten"
 
-#. !/flag:aes
 msgctxt "x86-flag"
 msgid "Advanced Encryption Standard"
 msgstr "Advanced Encryption Standard"
 
-#. !/flag:aes-ni
 msgctxt "x86-flag"
 msgid "Advanced Encryption Standard (New Instructions)"
 msgstr "Erweiterter Verschlüsselungsstandard (neue Befehle)"
 
-#. !/flag:xsave
 msgctxt "x86-flag"
 msgid "Save Processor Extended States: also provides XGETBY,XRSTOR,XSETBY"
 msgstr ""
 "Speichern von erweiterten Prozessorzuständen: bietet außerdem XGETBY, XRSTOR "
 "und XSETBY"
 
-#. !/flag:avx
 msgctxt "x86-flag"
 msgid "Advanced Vector Extensions"
 msgstr "Erweiterte Vektorfunktionen"
 
-#. !/flag:f16c
 msgctxt "x86-flag"
 msgid "16-bit fp conversions (CVT16)"
 msgstr "16-Bit-Gleitkomma-Konvertierungen (CVT16)"
 
-#. !/flag:rdrand
 msgctxt "x86-flag"
 msgid "Read Random Number from hardware random number generator instruction"
 msgstr ""
 "Lese eine Zufallszahl aus der Hardware-Zufallszahlengenerator-Anweisung aus"
 
-#. !/flag:hypervisor
 msgctxt "x86-flag"
 msgid "Running on a hypervisor"
 msgstr "Läuft auf einem Hypervisor"
 
-#. !/flag:rng
 msgctxt "x86-flag"
 msgid "Random Number Generator present (xstore)"
 msgstr "Zufallszahlengenerator vorhanden (xstore)"
 
-#. !/flag:rng_en
 msgctxt "x86-flag"
 msgid "Random Number Generator enabled"
 msgstr "Zufallszahlengenerator aktiviert"
 
-#. !/flag:ace
 msgctxt "x86-flag"
 msgid "on-CPU crypto (xcrypt)"
 msgstr "CPU-basierte Verschlüsselung (xcrypt)"
 
-#. !/flag:ace_en
 msgctxt "x86-flag"
 msgid "on-CPU crypto enabled"
 msgstr "CPU-basierte Verschlüsselung aktiviert"
 
-#. !/flag:ace2
 msgctxt "x86-flag"
 msgid "Advanced Cryptography Engine v2"
 msgstr "Erweiterte Verschlüsselungs-Engine v2"
 
-#. !/flag:ace2_en
 msgctxt "x86-flag"
 msgid "ACE v2 enabled"
 msgstr "ACE v2 aktiviert"
 
-#. !/flag:phe
 msgctxt "x86-flag"
 msgid "PadLock Hash Engine"
 msgstr "PadLock Hash-Engine"
 
-#. !/flag:phe_en
 msgctxt "x86-flag"
 msgid "PHE enabled"
 msgstr "PHE aktiviert"
 
-#. !/flag:pmm
 msgctxt "x86-flag"
 msgid "PadLock Montgomery Multiplier"
 msgstr "PadLock Montgomery Multiplikator"
 
-#. !/flag:pmm_en
 msgctxt "x86-flag"
 msgid "PMM enabled"
 msgstr "PMM aktiviert"
 
-#. !/flag:lahf_lm
 msgctxt "x86-flag"
 msgid "Load AH from Flags (LAHF) and Store AH into Flags (SAHF) in long mode"
 msgstr ""
 "Im langen Modus: Lade AH aus den Flags (LAHF) und speichere AH in den Flags "
 "(SAHF)"
 
-#. !/flag:cmp_legacy
 msgctxt "x86-flag"
 msgid "If yes HyperThreading not valid"
 msgstr "Wenn ja, ist HyperThreading nicht aktiv"
 
-#. !/flag:svm
 msgctxt "x86-flag"
 msgid "\"Secure virtual machine\": AMD-V"
 msgstr "„Ihre virtuelle Maschine“ MD-V"
 
-#. !/flag:extapic
 msgctxt "x86-flag"
 msgid "Extended APIC space"
 msgstr "Erweiterter APIC-Bereich"
 
-#. !/flag:cr8_legacy
 msgctxt "x86-flag"
 msgid "CR8 in 32-bit mode"
 msgstr "CR8 im 32-Bit-Modus"
 
-#. !/flag:abm
 msgctxt "x86-flag"
 msgid "Advanced Bit Manipulation"
 msgstr "Erweiterte Bitmanipulation"
 
-#. !/flag:sse4a
 msgctxt "x86-flag"
 msgid "SSE-4A"
 msgstr "SSE-4A"
 
-#. !/flag:misalignsse
 msgctxt "x86-flag"
 msgid ""
 "indicates if a GP exception is generated when some legacy SSE instructions "
@@ -4419,12 +3971,10 @@ msgstr ""
 "Gibt an, ob eine Ausnahme für den allgemeinen Prozessor (GP) ausgelöst wird, "
 "wenn bestimmte ältere SSE-Befehle auf nicht ausgerichtete Daten zugreifen"
 
-#. !/flag:3dnowprefetch
 msgctxt "x86-flag"
 msgid "3DNow prefetch instructions"
 msgstr "3DNow-Vorabruf-Befehle"
 
-#. !/flag:osvw
 msgctxt "x86-flag"
 msgid ""
 "indicates OS Visible Workaround, which allows the OS to work around "
@@ -4433,677 +3983,542 @@ msgstr ""
 "Zeigt an, dass eine Betriebssystem-basierte Problemumgehung vorhanden ist, "
 "die es dem Betriebssystem ermöglicht, Fehler im Prozessor zu beheben."
 
-#. !/flag:ibs
 msgctxt "x86-flag"
 msgid "Instruction Based Sampling"
 msgstr "Anweisungsbasierte Stichprobenziehung"
 
-#. !/flag:xop
 msgctxt "x86-flag"
 msgid "extended AVX instructions"
 msgstr "erweiterte AVX-Befehle"
 
-#. !/flag:skinit
 msgctxt "x86-flag"
 msgid "SKINIT/STGI instructions"
 msgstr "SKINIT/STGI-Anleitung"
 
-#. !/flag:wdt
 msgctxt "x86-flag"
 msgid "Watchdog timer"
 msgstr "Überwachungs-Timer"
 
-#. !/flag:lwp
 msgctxt "x86-flag"
 msgid "Light Weight Profiling"
 msgstr "Leichtgewichtige Profilerstellung"
 
-#. !/flag:fma4
 msgctxt "x86-flag"
 msgid "4 operands MAC instructions"
 msgstr "4-Operanden-MAC-Befehle"
 
-#. !/flag:tce
 msgctxt "x86-flag"
 msgid "translation cache extension"
 msgstr "Übersetzungscache-Erweiterung"
 
-#. !/flag:nodeid_msr
 msgctxt "x86-flag"
 msgid "NodeId MSR"
 msgstr "Knoten-ID MSR"
 
-#. !/flag:tbm
 msgctxt "x86-flag"
 msgid "Trailing Bit Manipulation"
 msgstr "Nachlaufende Bitmanipulation"
 
-#. !/flag:topoext
 msgctxt "x86-flag"
 msgid "Topology Extensions CPUID leafs"
 msgstr "Topologie-Erweiterungen, CPUID-Blätter"
 
-#. !/flag:perfctr_core
 msgctxt "x86-flag"
 msgid "Core Performance Counter Extensions"
 msgstr "Erweiterungen für die Kernleistungszähler"
 
-#. !/flag:perfctr_nb
 msgctxt "x86-flag"
 msgid "NB Performance Counter Extensions"
 msgstr "Hinweis: Erweiterungen für Leistungszähler"
 
-#. !/flag:bpext
 msgctxt "x86-flag"
 msgid "data breakpoint extension"
 msgstr "Daten-Haltepunkt-Erweiterung"
 
-#. !/flag:ptsc
 msgctxt "x86-flag"
 msgid "performance time-stamp counter"
 msgstr "Leistungszeitstempelzähler"
 
-#. !/flag:perfctr_l2
 msgctxt "x86-flag"
 msgid "L2 Performance Counter Extensions"
 msgstr "L2-Leistungszählererweiterungen"
 
-#. !/flag:mwaitx
 msgctxt "x86-flag"
 msgid "MWAIT extension (MONITORX/MWAITX)"
 msgstr "MWAIT-Erweiterung (MONITORX/MWAITX)"
 
-#. !/flag:cpb
 msgctxt "x86-flag"
 msgid "Intel CPUID Faulting"
 msgstr "Intel CPUID-Fehler"
 
-#. !/flag:cpb
 msgctxt "x86-flag"
 msgid "AMD Core Performance Boost"
 msgstr "AMD Core Performance Boost"
 
-#. !/flag:epb
 msgctxt "x86-flag"
 msgid "IA32_ENERGY_PERF_BIAS support"
 msgstr "Unterstützung für IA32_ENERGY_PERF_BIAS"
 
-#. !/flag:hw_pstate
 msgctxt "x86-flag"
 msgid "AMD HW-PState"
 msgstr "AMD Hardware-P-Zustand"
 
-#. !/flag:proc_feedback
 msgctxt "x86-flag"
 msgid "AMD ProcFeedbackInterface"
 msgstr "AMD-Prozessor-Feedback-Schnittstelle"
 
-#. !/flag:intel_pt
 msgctxt "x86-flag"
 msgid "Intel Processor Tracing"
 msgstr "Intel-Prozessor-Tracing"
 
-#. !/flag:pti
 msgctxt "x86-flag"
 msgid "Kernel PAge Table Isolation Enabled"
 msgstr "Kernel-Seitentabellen-Isolation aktiviert"
 
-#. !/flag:ibrs
 msgctxt "x86-flag"
 msgid "Set/clear IBRS on kernel entry/exit"
 msgstr "IBRS beim Eintritt/Austritt des Kernels aktivieren/deaktivieren"
 
-#. !/flag:ssbd
 msgctxt "x86-flag"
 msgid "Speculative Store Bypass Disable"
 msgstr "Deaktivierung der spekulativen Speicherumleitung"
 
-#. !/flag:ibrs
 msgctxt "x86-flag"
 msgid "Indirect Branch Restricted Speculation"
 msgstr "Indirekte Zweigstelle – eingeschränkte Spekulation"
 
-#. !/flag:ibpb
 msgctxt "x86-flag"
 msgid "Indirect Branch Prediction Barrier without guaranteed RSB flush"
 msgstr "Indirekte Verzweigungsprädiktionsbarriere ohne garantierte RSB-Leerung"
 
-#. !/flag:stibp
 msgctxt "x86-flag"
 msgid "Single Thread Indirect Branch Predictors"
 msgstr "Einfädige, indirekte Branch-Vorhersagealgorithmen"
 
-#. !/flag:ibrs_enhanced
 msgctxt "x86-flag"
 msgid "Enhanced IBRS"
 msgstr "Verbessertes IBRS"
 
-#. !/flag:tpr_shadow
 msgctxt "x86-flag"
 msgid "Intel TPR Shadow"
 msgstr "Intel TPR-Schatten"
 
-#. !/flag:vnmi
 msgctxt "x86-flag"
 msgid "Intel Virtual NMI"
 msgstr "Intel Virtual NMI"
 
-#. !/flag:flexpriority
 msgctxt "x86-flag"
 msgid "Intel FlexPriority"
 msgstr "Intel FlexPriority"
 
-#. !/flag:ept
 msgctxt "x86-flag"
 msgid "Intel Extended Page Table"
 msgstr "Intel erweiterte Seitentabelle"
 
-#. !/flag:vpid
 msgctxt "x86-flag"
 msgid "Intel Virtual Processor ID"
 msgstr "Intel Virtualisierungs-Prozessor-ID"
 
-#. !/flag:vmmcall
 msgctxt "x86-flag"
 msgid "prefer VMMCALL to VMCALL"
 msgstr "Bevorzugen Sie VMMCALL gegenüber VMCALL"
 
-#. !/flag:ept_ad
 msgctxt "x86-flag"
 msgid "Intel Extended Page Table access-dirty bit"
 msgstr "Intel: Zugriff auf die erweiterte Seitentabelle – Dirty-Bit"
 
-#. !/flag:avx512_bf16
 msgctxt "x86-flag"
 msgid "AVX512 BFLOAT16 instructions"
 msgstr "AVX512-BFLOAT16-Befehle"
 
-#. !/flag:fsgsbase
 msgctxt "x86-flag"
 msgid "{RD/WR}{FS/GS}BASE instructions"
 msgstr "{RD/WR}{FS/GS}-Basisbefehle"
 
-#. !/flag:tsc_adjust
 msgctxt "x86-flag"
 msgid "TSC adjustment MSR"
 msgstr "TSC-Anpassung, MSR"
 
-#. !/flag:sgx
 msgctxt "x86-flag"
 msgid "Software Guard Extensions"
 msgstr "Software Guard Extensions"
 
-#. !/flag:bmi1
 msgctxt "x86-flag"
 msgid "1st group bit manipulation extensions"
 msgstr "Erweiterungen für die Bitmanipulation der ersten Gruppe"
 
-#. !/flag:hle
 msgctxt "x86-flag"
 msgid "Hardware Lock Elision"
 msgstr "Hardware-Lock-Eliminierung"
 
-#. !/flag:avx2
 msgctxt "x86-flag"
 msgid "AVX2 instructions"
 msgstr "AVX2-Befehle"
 
-#. !/flag:smep
 msgctxt "x86-flag"
 msgid "Supervisor Mode Execution Protection"
 msgstr "Ausführungsschutz im Supervisor-Modus"
 
-#. !/flag:bmi2
 msgctxt "x86-flag"
 msgid "2nd group bit manipulation extensions"
 msgstr "Erweiterungen für die Bitmanipulation in der zweiten Gruppe"
 
-#. !/flag:erms
 msgctxt "x86-flag"
 msgid "Enhanced REP MOVSB/STOSB"
 msgstr "Verbesserte REP MOVSB/STOSB-Befehle"
 
-#. !/flag:invpcid
 msgctxt "x86-flag"
 msgid "Invalidate Processor Context ID"
 msgstr "Prozessor-Kontext-ID ungültig machen"
 
-#. !/flag:invpcid_single
 msgctxt "x86-flag"
 msgid "Invalidate Processor Context ID (Single)"
 msgstr "Ungültige Prozessorkontext-ID (einzeln)"
 
-#. !/flag:rtm
 msgctxt "x86-flag"
 msgid "Restricted Transactional Memory"
 msgstr "Eingeschränktes Transaktionales Speicherverfahren"
 
-#. !/flag:cqm
 msgctxt "x86-flag"
 msgid "Cache QoS Monitoring"
 msgstr "Cache-QoS-Überwachung"
 
-#. !/flag:mpx
 msgctxt "x86-flag"
 msgid "Memory Protection Extension"
 msgstr "Speicherschutz-Erweiterung"
 
-#. !/flag:avx512f
 msgctxt "x86-flag"
 msgid "AVX-512 foundation"
 msgstr "AVX-512-Grundlage"
 
-#. !/flag:avx512dq
 msgctxt "x86-flag"
 msgid "AVX-512 Double/Quad instructions"
 msgstr "AVX-512-Befehle für doppelte/vierfache Präzision"
 
-#. !/flag:rdseed
 msgctxt "x86-flag"
 msgid "The RDSEED instruction"
 msgstr "Die RDSEED-Instruktion"
 
-#. !/flag:adx
 msgctxt "x86-flag"
 msgid "The ADCX and ADOX instructions"
 msgstr "Die ADCX- und ADOX-Befehle"
 
-#. !/flag:smap
 msgctxt "x86-flag"
 msgid "Supervisor Mode Access Prevention"
 msgstr "Verhinderung des Zugriffs auf den Supervisor-Modus"
 
-#. !/flag:avx512ifma
 msgctxt "x86-flag"
 msgid "AVX-512 Integer Fused Multiply-Add instructions"
 msgstr ""
 "AVX-512-Befehle für ganzzahlige, kombinierte Multiplikations- und "
 "Additionsoperationen"
 
-#. !/flag:clflushopt
 msgctxt "x86-flag"
 msgid "CLFLUSHOPT instruction"
 msgstr "CLFLUSHOPT-Befehl"
 
-#. !/flag:clwb
 msgctxt "x86-flag"
 msgid "CLWB instruction"
 msgstr "CLWB-Anleitung"
 
-#. !/flag:avx512pf
 msgctxt "x86-flag"
 msgid "AVX-512 Prefetch"
 msgstr "AVX-512-Vorabruf"
 
-#. !/flag:avx512er
 msgctxt "x86-flag"
 msgid "AVX-512 Exponential and Reciprocal"
 msgstr "AVX-512: Exponential- und Reziprokwertfunktionen"
 
-#. !/flag:avx512cd
 msgctxt "x86-flag"
 msgid "AVX-512 Conflict Detection"
 msgstr "AVX-512-Konflikterkennung"
 
-#. !/flag:sha_ni
 msgctxt "x86-flag"
 msgid "SHA1/SHA256 Instruction Extensions"
 msgstr "SHA1-/SHA256-Befehlserweiterungen"
 
-#. !/flag:avx512bw
 msgctxt "x86-flag"
 msgid "AVX-512 Byte/Word instructions"
 msgstr "AVX-512-Befehle für Byte- und Wortoperationen"
 
-#. !/flag:avx512vl
 msgctxt "x86-flag"
 msgid "AVX-512 128/256 Vector Length extensions"
 msgstr "AVX-512-Erweiterungen mit Vektorlängen von 128/256"
 
-#. !/flag:md_clear
 msgctxt "x86-flag"
 msgid "VERW clears CPU buffers"
 msgstr "VERW leert CPU-Puffer aus"
 
-#. !/flag:flush_l1d
 msgctxt "x86-flag"
 msgid "Flush L1D cache"
 msgstr "L1D-Cache leeren"
 
-#. !/flag:arch_capabilities
 msgctxt "x86-flag"
 msgid "IA32_ARCH_CAPABILITIES MSR (Intel)"
 msgstr "IA32_ARCH_CAPABILITIES MSR (Intel)"
 
-#. !/flag:xsaveopt
 msgctxt "x86-flag"
 msgid "Optimized XSAVE"
 msgstr "Optimiertes XSAVE"
 
-#. !/flag:xsavec
 msgctxt "x86-flag"
 msgid "XSAVEC"
 msgstr "XSAVEC"
 
-#. !/flag:xgetbv1
 msgctxt "x86-flag"
 msgid "XGETBV with ECX = 1"
 msgstr "XGETBV mit ECX = 1"
 
-#. !/flag:xsaves
 msgctxt "x86-flag"
 msgid "XSAVES/XRSTORS"
 msgstr "XSAVES/XRSTORS"
 
-#. !/flag:cqm_llc
 msgctxt "x86-flag"
 msgid "LLC QoS"
 msgstr "LLC-Qualitätsrichtlinien"
 
-#. !/flag:cqm_occup_llc
 msgctxt "x86-flag"
 msgid "LLC occupancy monitoring"
 msgstr "Belegungserfassung für LLC"
 
-#. !/flag:cqm_mbm_total
 msgctxt "x86-flag"
 msgid "LLC total MBM monitoring"
 msgstr "Gesamtüberwachung der MBM-Werte für LLC"
 
-#. !/flag:cqm_mbm_local
 msgctxt "x86-flag"
 msgid "LLC local MBM monitoring"
 msgstr "Lokale MBM-Überwachung durch die LLC"
 
-#. !/flag:split_lock_detect
 msgctxt "x86-flag"
 msgid "AC for split lock"
 msgstr "AC für Split-Lock"
 
-#. !/flag:clzero
 msgctxt "x86-flag"
 msgid "CLZERO instruction"
 msgstr "CLZERO-Befehl"
 
-#. !/flag:irperf
 msgctxt "x86-flag"
 msgid "instructions retired performance counter"
 msgstr "Anweisungen für den deaktivierten Leistungszähler"
 
-#. !/flag:xsaveerptr
 msgctxt "x86-flag"
 msgid "Always save/restore FP error pointers"
 msgstr ""
 "Speichern und wiederherstellen Sie immer die Fehlerzeiger für "
 "Gleitkommazahlen"
 
-#. !/flag:wbnoinvd
 msgctxt "x86-flag"
 msgid "WBNOINVD instruction"
 msgstr "WBNOINVD-Anweisung"
 
-#. !/flag:dtherm
 msgctxt "x86-flag"
 msgid "digital thermal sensor"
 msgstr "digitaler Temperatursensor"
 
-#. !/flag:ida
 msgctxt "x86-flag"
 msgid "Intel Dynamic Acceleration"
 msgstr "Intel Dynamic Acceleration"
 
-#. !/flag:arat
 msgctxt "x86-flag"
 msgid "Always Running APIC Timer"
 msgstr "APIC-Timer läuft ständig"
 
-#. !/flag:pln
 msgctxt "x86-flag"
 msgid "Intel Power Limit Notification"
 msgstr "Intel-Benachrichtigung zur Leistungsbegrenzung"
 
-#. !/flag:pts
 msgctxt "x86-flag"
 msgid "Intel Package Thermal Status"
 msgstr "Intel-Paket-Temperaturstatus"
 
-#. !/flag:hwp
 msgctxt "x86-flag"
 msgid "Intel Hardware P-states"
 msgstr "Intel-Hardware-P-Zustände"
 
-#. !/flag:hwp_notify
 msgctxt "x86-flag"
 msgid "HWP notification"
 msgstr "HWP-Benachrichtigung"
 
-#. !/flag:hwp_act_window
 msgctxt "x86-flag"
 msgid "HWP Activity Window"
 msgstr "HWP-Aktivitätsfenster"
 
-#. !/flag:hwp_epp
 msgctxt "x86-flag"
 msgid "HWP Energy Performance Preference"
 msgstr "HWP-Energieeffizienz-Präferenz"
 
-#. !/flag:hwp_pkg_req
 msgctxt "x86-flag"
 msgid "HWP package-level request"
 msgstr "HWP-Anfrage auf Paketebene"
 
-#. !/flag:npt
 msgctxt "x86-flag"
 msgid "AMD Nested Page Table support"
 msgstr "AMD-Unterstützung für verschachtelte Seitentabellen"
 
-#. !/flag:lbrv
 msgctxt "x86-flag"
 msgid "AMD LBR Virtualization support"
 msgstr "AMD LBR-Virtualisierung unterstützt"
 
-#. !/flag:svm_lock
 msgctxt "x86-flag"
 msgid "AMD SVM locking MSR"
 msgstr "AMD SVM-Sperrregister (MSR)"
 
-#. !/flag:nrip_save
 msgctxt "x86-flag"
 msgid "AMD SVM next_rip save"
 msgstr "AMD SVM, nächste Rücksprungadresse speichern"
 
-#. !/flag:tsc_scale
 msgctxt "x86-flag"
 msgid "AMD TSC scaling support"
 msgstr "AMD TSC-Skalierungsunterstützung"
 
-#. !/flag:vmcb_clean
 msgctxt "x86-flag"
 msgid "AMD VMCB clean bits support"
 msgstr "AMD VMCB: Unterstützung für das Löschen von Bits"
 
-#. !/flag:flushbyasid
 msgctxt "x86-flag"
 msgid "AMD flush-by-ASID support"
 msgstr "AMD-Unterstützung für das Ausleeren des TLB-Eintrags anhand der ASID"
 
-#. !/flag:decodeassists
 msgctxt "x86-flag"
 msgid "AMD Decode Assists support"
 msgstr "AMD unterstützt Dekodierungsfunktionen"
 
-#. !/flag:pausefilter
 msgctxt "x86-flag"
 msgid "AMD filtered pause intercept"
 msgstr "AMD: Unterbrechung der gefilterten Pause"
 
-#. !/flag:pfthreshold
 msgctxt "x86-flag"
 msgid "AMD pause filter threshold"
 msgstr "AMD-Rauschunterdrückungsschwellenwert"
 
-#. !/flag:avic
 msgctxt "x86-flag"
 msgid "Virtual Interrupt Controller"
 msgstr "Virtueller Interrupt-Controller"
 
-#. !/flag:v_vmsave_vmload
 msgctxt "x86-flag"
 msgid "Virtual VMSAVE VMLOAD"
 msgstr "Virtuelle VMSAVE- und VMLOAD-Funktionen"
 
-#. !/flag:avx512vbmi
 msgctxt "x86-flag"
 msgid "AVX512 Vector Bit Manipulation instructions"
 msgstr "AVX512-Vektor-Bitmanipulationsbefehle"
 
-#. !/flag:umip
 msgctxt "x86-flag"
 msgid "User Mode Instruction Protection"
 msgstr "Benutzermodus-Befehlsschutz"
 
-#. !/flag:pku
 msgctxt "x86-flag"
 msgid "Protection Keys for Userspace"
 msgstr "Schutzschlüssel für den Benutzermodus"
 
-#. !/flag:ospke
 msgctxt "x86-flag"
 msgid "OS Protection Keys Enable"
 msgstr "Betriebssystem-Schutzschlüssel aktivieren"
 
-#. !/flag:avx512_vbmi2
 msgctxt "x86-flag"
 msgid "Additional AVX512 Vector Bit Manipulation instructions"
 msgstr "Zusätzliche AVX512-Vektor-Bitmanipulationsbefehle"
 
-#. !/flag:gfni
 msgctxt "x86-flag"
 msgid "Galois Field New instructions"
 msgstr "Galois-Feld: Neue Befehle"
 
-#. !/flag:vaes
 msgctxt "x86-flag"
 msgid "Vector AES"
 msgstr "Vektor-AES"
 
-#. !/flag:vpclmulqdq
 msgctxt "x86-flag"
 msgid "Carry-Less Multiplication Double QuadWord"
 msgstr "Multiplikation mit reduziertem Übertrag für doppelte Quad-Wörter"
 
-#. !/flag:avx512_vnni
 msgctxt "x86-flag"
 msgid "Vector Neural Network Instructions"
 msgstr "Anweisungen für das Vektor-Neuronale Netzwerk"
 
-#. !/flag:avx512_bitalg
 msgctxt "x86-flag"
 msgid "Support for VPOPCNT[B,W] and VPSHUF-BITQMB instructions"
 msgstr "Unterstützung für die Befehle VPOPCNT[B,W] und VPSHUF-BITQMB"
 
-#. !/flag:avx512_vpopcntdq
 msgctxt "x86-flag"
 msgid "POPCNT for vectors of DW/DQ"
 msgstr "POPCNT für Vektoren vom Typ DW/DQ"
 
-#. !/flag:rdpid
 msgctxt "x86-flag"
 msgid "RDPID instruction"
 msgstr "RDPID-Anweisung"
 
-#. !/flag:sgx_lc
 msgctxt "x86-flag"
 msgid "Software Guard Extensions Launch Control"
 msgstr "Software Guard Extensions – Startsteuerung"
 
-#. !/flag:overflow_recov
 msgctxt "x86-flag"
 msgid "MCA overflow recovery support"
 msgstr "Unterstützung für die Wiederherstellung nach einem MCA-Überlauf"
 
-#. !/flag:succor
 msgctxt "x86-flag"
 msgid "uncorrectable error containment and recovery"
 msgstr "Behebung und Wiederherstellung bei nicht behebbarer Fehlerbehebung"
 
-#. !/flag:smca
 msgctxt "x86-flag"
 msgid "Scalable MCA"
 msgstr "Skalierbares MCA"
 
-#. !/flag:fsrm
 msgctxt "x86-flag"
 msgid "Fast Short Rep Mov"
 msgstr "Schnelle, kurze Wiederholungen"
 
-#. !/bug:f00f
 msgctxt "x86-flag"
 msgid "Intel F00F bug"
 msgstr "Intel F00F-Fehler"
 
-#. !/bug:fdiv
 msgctxt "x86-flag"
 msgid "FPU FDIV"
 msgstr "FPU-FDIV"
 
-#. !/bug:coma
 msgctxt "x86-flag"
 msgid "Cyrix 6x86 coma"
 msgstr "Cyrix 6x86 Koma"
 
-#. !/bug:tlb_mmatch
 msgctxt "x86-flag"
 msgid "AMD Erratum 383"
 msgstr "AMD-Fehlerbericht 383"
 
-#. !/bug:apic_c1e
-#. !/bug:amd_e400
 msgctxt "x86-flag"
 msgid "AMD Erratum 400"
 msgstr "AMD-Fehlerbericht 400"
 
-#. !/bug:11ap
 msgctxt "x86-flag"
 msgid "Bad local APIC aka 11AP"
 msgstr "Defekter lokaler APIC, auch bekannt als 11AP"
 
-#. !/bug:fxsave_leak
 msgctxt "x86-flag"
 msgid "FXSAVE leaks FOP/FIP/FOP"
 msgstr "FXSAVE führt zu Datenlecks bei FOP/FIP/FOP"
 
-#. !/bug:clflush_monitor
 msgctxt "x86-flag"
 msgid "AAI65, CLFLUSH required before MONITOR"
 msgstr "AAI65, CLFLUSH muss vor MONITOR ausgeführt werden"
 
-#. !/bug:sysret_ss_attrs
 msgctxt "x86-flag"
 msgid "SYSRET doesn't fix up SS attrs"
 msgstr "SYSRET korrigiert die SS-Attribute nicht"
 
-#. !/bug:espfix
 msgctxt "x86-flag"
 msgid "IRET to 16-bit SS corrupts ESP/RSP high bits"
 msgstr "IRET auf 16-Bit-SS korrumpiert die oberen Bits von ESP/RSP"
 
-#. !/bug:null_seg
 msgctxt "x86-flag"
 msgid "Nulling a selector preserves the base"
 msgstr "Das Aufheben einer Auswahl behält die Grundeinstellung bei"
 
-#. !/bug:swapgs_fence
 msgctxt "x86-flag"
 msgid "SWAPGS without input dep on GS"
 msgstr "SWAPGS ohne Eingabe, die von GS abhängt"
 
-#. !/bug:monitor
 msgctxt "x86-flag"
 msgid "IPI required to wake up remote CPU"
 msgstr "IPI erforderlich, um die entfernte CPU aufzuwecken"
 
-#. !/bug:cpu_insecure & bug:cpu_meltdown
 msgctxt "x86-flag"
 msgid ""
 "CPU is affected by meltdown attack and needs kernel page table isolation"
@@ -5111,181 +4526,148 @@ msgstr ""
 "Die CPU ist von der Meltdown-Attacke betroffen und benötigt eine Kernel-"
 "Seitentabellen-Isolation"
 
-#. !/bug:spectre_v1
 msgctxt "x86-flag"
 msgid "CPU is affected by Spectre variant 1 attack with conditional branches"
 msgstr ""
 "Die CPU ist von der Variante 1 des Spectre-Angriffs mit bedingten "
 "Verzweigungen betroffen"
 
-#. !/bug:spectre_v2
 msgctxt "x86-flag"
 msgid "CPU is affected by Spectre variant 2 attack with indirect branches"
 msgstr ""
 "Die CPU ist von der Spectre-Schwachstelle (Variante 2) betroffen, die "
 "indirekte Sprünge ausnutzt"
 
-#. !/bug:spec_store_bypass
 msgctxt "x86-flag"
 msgid "CPU is affected by speculative store bypass attack"
 msgstr ""
 "Die CPU ist von einem Angriff betroffen, bei dem spekulative "
 "Speicherumgehungen ausgenutzt werden"
 
-#. !/bug:l1tf
 msgctxt "x86-flag"
 msgid "CPU is affected by L1 Terminal Fault"
 msgstr "Die CPU ist von einem L1-Terminalfehler betroffen"
 
-#. !/bug:mds
 msgctxt "x86-flag"
 msgid "CPU is affected by Microarchitectual data sampling"
 msgstr "Die CPU ist von der Mikroarchitektur-Datenerfassung betroffen"
 
-#. !/bug:swapgs
 msgctxt "x86-flag"
 msgid "CPU is affected by speculation through SWAPGS"
 msgstr "Die CPU ist durch Spekulationen über SWAPGS betroffen"
 
-#. !/bug:itlb_multihit
 msgctxt "x86-flag"
 msgid "CPU may incur MCE during certain page attribute changes"
 msgstr ""
 "Die CPU kann bei bestimmten Änderungen der Seitenattribute einen MCE-Fehler "
 "verursachen"
 
-#. !/bug:srbds
 msgctxt "x86-flag"
 msgid "CPU may leak RNG bits if not mitigated"
 msgstr ""
 "Die CPU könnte Zufallszahlengenerator-Bits preisgeben, wenn keine "
 "Gegenmaßnahmen ergriffen werden"
 
-#. !/bug:mmio_stale_data
 msgctxt "x86-flag"
 msgid "CPU is affected by Proccesor MMIO Stale Data vulnerbilities"
 msgstr ""
 "Die CPU ist von den Sicherheitslücken „Prozessor-MMIO-Stale-Data“ betroffen"
 
-#. !/bug:mmio_unknown
 msgctxt "x86-flag"
 msgid "MMIO State Data status is unknown"
 msgstr "Der Status der MMIO-Zustandsdaten ist unbekannt"
 
-#. !/bug:retbleed
 msgctxt "x86-flag"
 msgid "CPU is affected by RETBleed"
 msgstr "Die CPU ist von RETBleed betroffen"
 
-#. !/bug:eibrs_pbrsb
 msgctxt "x86-flag"
 msgid "EIBRS is vulnerable to Post Barrier Address Predictions"
 msgstr "EIBRS ist anfällig für Vorhersagen von Adressen nach der Barriere"
 
-#. !/bug:gds
 msgctxt "x86-flag"
 msgid "CPU is affected by Gather Data Sampling"
 msgstr "Die CPU wird durch die Datenerfassung beeinflusst"
 
-#. !/bug:srso
 msgctxt "x86-flag"
 msgid "AMD BTB untrain RETs"
 msgstr "AMD: BTB-Trainingsdaten für RETs entfernen"
 
-#. !/bug:bhi
 msgctxt "x86-flag"
 msgid "CPU is affected by Branch History Injection"
 msgstr "Die CPU ist von der Branch History Injection betroffen"
 
-#. !/bug:ibpb_no_ret
 msgctxt "x86-flag"
 msgid "IBPB omits return target predictions"
 msgstr ""
 "IBPB verzichtet auf die Angabe von Zielwerten für die erwartete Rendite"
 
-#. !/bug:spectre_v2_user
 msgctxt "x86-flag"
 msgid "CPU is affected by Spectre variant 2 attack between user processes"
 msgstr ""
 "Die CPU ist von der Spectre-Schwachstelle (Variante 2) betroffen, die "
 "zwischen Benutzerprozessen ausgenutzt werden kann"
 
-#. !/bug:its
 msgctxt "x86-flag"
 msgid "CPU is affected by Indirect Target Selection"
 msgstr "Die CPU ist von der indirekten Zielauswahl betroffen"
 
-#. !/bug:its_native_only
 msgctxt "x86-flag"
 msgid "CPU is affected by ITS, VMX is not affected"
 msgstr "Die CPU ist von ITS betroffen, VMX ist nicht betroffen"
 
-#. !/bug:tsa
 msgctxt "x86-flag"
 msgid "CPU is affected by Transient Scheduler Attacks"
 msgstr "Die CPU ist von vorübergehenden Scheduler-Angriffen betroffen"
 
-#. !/bug:vmscape
 msgctxt "x86-flag"
 msgid "CPU is affected by VMSCAPE attacks from guests"
 msgstr "Die CPU ist von VMSCAPE-Angriffen aus Gastsystemen betroffen"
 
-#. !/flag:pm:ts
 msgctxt "x86-flag"
 msgid "temperature sensor"
 msgstr "Temperatursensor"
 
-#. !/flag:pm:fid
 msgctxt "x86-flag"
 msgid "frequency id control"
 msgstr "Frequenz-ID-Steuerung"
 
-#. !/flag:pm:vid
 msgctxt "x86-flag"
 msgid "voltage id control"
 msgstr "Spannungs-ID-Regelung"
 
-#. !/flag:pm:ttp
 msgctxt "x86-flag"
 msgid "thermal trip"
 msgstr "thermischer Auslöser"
 
-#. !/flag:pm:tm
 msgctxt "x86-flag"
 msgid "hardware thermal control"
 msgstr "Hardware-basierte Temperaturregelung"
 
-#. !/flag:pm:stc
 msgctxt "x86-flag"
 msgid "software thermal control"
 msgstr "Softwaregesteuerte Temperaturregelung"
 
-#. !/flag:pm:100mhzsteps
 msgctxt "x86-flag"
 msgid "100 MHz multiplier control"
 msgstr "100-MHz-Frequenzmultiplikatorsteuerung"
 
-#. !/flag:pm:hwpstate
 msgctxt "x86-flag"
 msgid "hardware P-state control"
 msgstr "Hardware-basierte P-Zustandssteuerung"
 
-#. !/flag:pm:cpb
 msgctxt "x86-flag"
 msgid "core performance boost"
 msgstr "Kernleistung verbessert"
 
-#. !/flag:pm:eff_freq_ro
 msgctxt "x86-flag"
 msgid "Readonly aperf/mperf"
 msgstr "Nur-Lese-Zugriff auf aperf/mperf"
 
-#. !/flag:pm:proc_feedback
 msgctxt "x86-flag"
 msgid "processor feedback interface"
 msgstr "Prozessor-Feedback-Schnittstelle"
 
-#. !/flag:pm:acc_power
 msgctxt "x86-flag"
 msgid "accumulated power mechanism"
 msgstr "gespeichertes Leistungssystem"
@@ -5352,6 +4734,9 @@ msgstr "Ziel/Vorgaberoute"
 
 msgid "Mask"
 msgstr "Netz-Maske"
+
+msgid "Network"
+msgstr "Netzwerk"
 
 msgid "Gathers information about this computer's network connection"
 msgstr "Sammelt Informationen über die Netzwerk-Verbindung dieses Computers"
@@ -5540,8 +4925,457 @@ msgstr "(Nicht festgelegt)"
 msgid "Broadcast Address"
 msgstr "Broadcast-Adresse"
 
-msgid "RAM"
-msgstr "RAM"
+msgid "Benchmark stopped"
+msgstr "Benchmark gestoppt"
+
+msgid "Benchmark failed. Check that the required tools are installed."
+msgstr ""
+"Benchmark fehlgeschlagen. Prüfen Sie, ob die erforderlichen Tools "
+"installiert sind."
+
+msgid "Running benchmark…"
+msgstr "Benchmark wird ausgeführt…"
+
+msgid "_Stop"
+msgstr "_Stopp"
+
+msgid "System information and benchmarks for UFlinux, based on HardInfo2."
+msgstr ""
+"Systeminformationen und Benchmarks für UFlinux, basierend auf HardInfo2."
+
+msgid "Packaging by:"
+msgstr "Paketiert von:"
+
+msgid "Upstream project"
+msgstr "Upstream-Projekt"
+
+msgid "_Generate Report"
+msgstr "_Bericht erstellen"
+
+msgid "_Download Data…"
+msgstr "_Daten herunterladen…"
+
+msgid "_Copy to Clipboard"
+msgstr "_In Zwischenablage kopieren"
+
+msgid "Search _Pages"
+msgstr "_Seiten durchsuchen"
+
+msgid "_Refresh"
+msgstr "_Aktualisieren"
+
+msgid "Show _Side Pane"
+msgstr "_Seitenleiste anzeigen"
+
+msgid "_Search"
+msgstr "_Suchen"
+
+msgid "Download Data on _Startup"
+msgstr "Daten beim _Start herunterladen"
+
+msgid "Project _Website"
+msgstr "Projekt-_Website"
+
+msgid "HardInfo2 User _Guide"
+msgstr "HardInfo2-Benutzer-_Handbuch"
+
+msgid "Open in _Store"
+msgstr "Im _Store öffnen"
+
+msgid "_Report bug"
+msgstr "Fehler _melden"
+
+msgid "_About System Information"
+msgstr "_Über Systeminformationen"
+
+msgid "_Quit"
+msgstr "_Beenden"
+
+msgid "Overview"
+msgstr "Übersicht"
+
+msgid "Toggle Sidebar"
+msgstr "Seitenleiste umschalten"
+
+msgid "Main Menu"
+msgstr "Hauptmenü"
+
+msgid "Find in Table"
+msgstr "In Tabelle suchen"
+
+msgid "Find in table"
+msgstr "In Tabelle suchen"
+
+msgid "Search pages"
+msgstr "Seiten durchsuchen"
+
+msgid "No matching pages"
+msgstr "Keine passenden Seiten"
+
+msgid "Could not generate the report"
+msgstr "Der Bericht konnte nicht erstellt werden"
+
+msgid "Could not save report"
+msgstr "Bericht konnte nicht gespeichert werden"
+
+msgid "_Close"
+msgstr "_Schließen"
+
+msgid "Report saved"
+msgstr "Bericht gespeichert"
+
+msgid "Open"
+msgstr "Öffnen"
+
+msgid "Generating report…"
+msgstr "Bericht wird erstellt…"
+
+msgid "Save Report"
+msgstr "Bericht speichern"
+
+msgid "Generate Report"
+msgstr "Bericht generieren"
+
+msgid "_Save…"
+msgstr "_Speichern…"
+
+msgid "Plain Text"
+msgstr "Einfacher Text"
+
+msgid "Shell Dump"
+msgstr "Shell-Dump"
+
+msgid "Format"
+msgstr "Format"
+
+msgid "Sections"
+msgstr "Abschnitte"
+
+msgid ""
+"Reports may contain personal data. Only existing benchmark results are "
+"included."
+msgstr ""
+"Berichte können personenbezogene Daten enthalten. Es werden nur vorhandene "
+"Benchmark-Ergebnisse aufgenommen."
+
+msgid "All"
+msgstr "Alle"
+
+msgid "No matches"
+msgstr "Keine Treffer"
+
+msgid "Copied to clipboard"
+msgstr "In die Zwischenablage kopiert"
+
+msgid "Copy All Text"
+msgstr "Gesamten Text kopieren"
+
+msgid "Copy Selected Row"
+msgstr "Ausgewählte Zeile kopieren"
+
+msgid "Copy All Rows"
+msgstr "Alle Zeilen kopieren"
+
+msgid "URL"
+msgstr "URL"
+
+msgid "Support URL"
+msgstr "URL für Support"
+
+msgid "Wikipedia"
+msgstr "Wikipedia"
+
+msgid "Progress"
+msgstr "Fortschritt"
+
+msgid "Extra1"
+msgstr "Zusatz 1"
+
+msgid "Extra2"
+msgstr "Zusatz 2"
+
+msgid "Unavailable"
+msgstr "Nicht verfügbar"
+
+msgid "No information available"
+msgstr "Keine Informationen verfügbar"
+
+msgid "System Overview"
+msgstr "Systemübersicht"
+
+msgid "Hardware"
+msgstr "Hardware"
+
+msgid "Software"
+msgstr "Software"
+
+msgid "Information unavailable"
+msgstr "Informationen nicht verfügbar"
+
+msgid "Dismiss"
+msgstr "Schließen"
+
+msgid "Run Benchmark"
+msgstr "Benchmark ausführen"
+
+msgid "No data available"
+msgstr "Keine Daten verfügbar"
+
+msgid "No entries were found for this section. Refresh to check again."
+msgstr ""
+"Für diesen Abschnitt wurden keine Einträge gefunden. Aktualisieren Sie die "
+"Ansicht, um erneut zu prüfen."
+
+#, c-format
+msgid "Invalid download for %s"
+msgstr "Ungültiger Download für %s"
+
+msgid "Data downloaded"
+msgstr "Daten heruntergeladen"
+
+msgid "Cancel"
+msgstr "Abbrechen"
+
+msgid "Download Data"
+msgstr "Daten herunterladen"
+
+msgid "Download"
+msgstr "Herunterladen"
+
+msgid ""
+"Download databases from HardInfo2. Hardware details and benchmark results "
+"stay on this computer."
+msgstr ""
+"Datenbanken von HardInfo2 herunterladen. Hardwaredetails und Benchmark-"
+"Ergebnisse bleiben auf diesem Computer."
+
+#~ msgid "Error"
+#~ msgstr "Fehler"
+
+#~ msgid "Warning"
+#~ msgstr "Warnung"
+
+#~ msgid "Fatal Error"
+#~ msgstr "Kritischer Fehler"
+
+#~ msgid "user note attached to benchmark results. Group-MachineName-ServerReq"
+#~ msgstr ""
+#~ "Benutzerhinweis zu den Benchmark-Ergebnissen. Gruppe-Maschinenname-"
+#~ "Serveranforderung"
+
+#~ msgid ""
+#~ "User Note invalid (letters+numbers Group-MachineName-ServerReq)\n"
+#~ "User Note params are optional and usernote can be left blank.\n"
+#~ "Have only a group, group-MachineName and also a special request to server "
+#~ "for the return benchmark data from server\n"
+#~ msgstr ""
+#~ "Benutzernotiz: Ungültig (Buchstaben + Zahlen, Format: Gruppenname-"
+#~ "Maschinenname-Serveranforderung)\n"
+#~ "Die Parameter für die Benutzernotiz sind optional, und das Feld für die "
+#~ "Benutzernotiz kann leer gelassen werden.\n"
+#~ "Es kann entweder nur eine Gruppe, eine Kombination aus Gruppenname und "
+#~ "Maschinenname oder eine spezielle Anforderung an den Server für die "
+#~ "Rückgabe der Benchmark-Daten vom Server angegeben werden\n"
+
+#~ msgid "Check Update Version"
+#~ msgstr "Aktuelle Versionsnummer prüfen"
+
+#~ msgid "System Information and Benchmark"
+#~ msgstr "Systeminformationen und Benchmark"
+
+#~ msgid ""
+#~ "HardInfo2 is free software; you can redistribute it and/or modify it "
+#~ "under the terms of the GNU General Public License as published by the "
+#~ "Free Software Foundation, version 2 or later.\n"
+#~ "\n"
+#~ "This program is distributed in the hope that it will be useful, but "
+#~ "WITHOUT ANY WARRANTY; without even the implied warranty of "
+#~ "MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General "
+#~ "Public License for more details.\n"
+#~ "\n"
+#~ "You should have received a copy of the GNU General Public License along "
+#~ "with this program; if not, write to the Free Software Foundation, Inc., "
+#~ "51 Franklin St, Fifth Floor, Boston, MA  02110-1301 USA"
+#~ msgstr ""
+#~ "HardInfo2 ist eine freie Software; Sie können sie unter den Bedingungen "
+#~ "der GNU General Public License, veröffentlicht von der Free Software "
+#~ "Foundation, Version 2 oder höher, weiterverbreiten und/oder verändern.\n"
+#~ "\n"
+#~ "Dieses Programm wird in der Hoffnung verbreitet, dass es nützlich ist, "
+#~ "jedoch OHNE JEGLICHE GARANTIE; selbst nicht mit der impliziten Garantie "
+#~ "der Marktgängigkeit oder der Eignung für einen bestimmten Zweck. Weitere "
+#~ "Einzelheiten finden Sie in der GNU General Public License.\n"
+#~ "\n"
+#~ "Sie sollten zusammen mit diesem Programm eine Kopie der GNU General "
+#~ "Public License erhalten haben; falls nicht, wenden Sie sich an die Free "
+#~ "Software Foundation, Inc., 51 Franklin St, Fifth Floor, Boston, MA "
+#~ "02110-1301 USA"
+
+#~ msgid "_Synchronize"
+#~ msgstr "_Synchronisieren"
+
+#~ msgid "HardInfo2 _Web Site"
+#~ msgstr "HardInfo2 – Webseite"
+
+#~ msgid "_Help - User Guide"
+#~ msgstr "Hilfe – Benutzerhandbuch"
+
+#~ msgid "_Update HardInfo2"
+#~ msgstr "_HardInfo2 aktualisieren"
+
+#~ msgid "_About HardInfo2"
+#~ msgstr "_Über HardInfo2"
+
+#~ msgid "Synchronize"
+#~ msgstr "Synchronisieren"
+
+#~ msgid "Search"
+#~ msgstr "Suchen"
+
+#~ msgid "Save File"
+#~ msgstr "Datei speichern"
+
+#~ msgid "Cannot create ReportContext. Programming bug?"
+#~ msgstr "Kann 'ReportContext' nicht erstellen. Programmierbug?"
+
+#~ msgid "_No"
+#~ msgstr "_Nein"
+
+#~ msgid "_Open"
+#~ msgstr "_Öffnen"
+
+#~ msgid "Open the report with your web browser?"
+#~ msgstr "Den Bericht in deinem Webbrowser öffnen?"
+
+#~ msgid "Generating report..."
+#~ msgstr "Generiere Bericht…."
+
+#~ msgid "Report saved."
+#~ msgstr "Bericht gespeichert."
+
+#~ msgid "Error while creating the report."
+#~ msgstr "Fehler beim Erzeugen des Berichts."
+
+#~ msgid ""
+#~ "<big><b>Generate Report</b></big>\n"
+#~ "Please choose the information that you wish to view in your report:"
+#~ msgstr ""
+#~ "<big><b>Bericht generieren</b></big>\n"
+#~ "Bitte wähle die Informationen, die du in deinen Bereich einbeziehen "
+#~ "möchtest:"
+
+#~ msgid "Select _None"
+#~ msgstr "_Nichts auswählen"
+
+#~ msgid "Select _All"
+#~ msgstr "_Alles auswählen"
+
+#~ msgid "_Cancel"
+#~ msgstr "_Abbrechen"
+
+#~ msgid "_Generate"
+#~ msgstr "_Generieren"
+
+#~ msgid "Enter text to search, double-click to select all"
+#~ msgstr "Geben Sie den Suchtext ein, doppelklicken Sie, um alles auszuwählen"
+
+#~ msgid "Search not available"
+#~ msgstr "Suche nicht verfügbar"
+
+#, c-format
+#~ msgid "%s - System Information and Benchmark"
+#~ msgstr "%s – Systeminformationen und Benchmark"
+
+#, c-format
+#~ msgid ""
+#~ "<b>Hardinfo2 not packaged correctly</b>\n"
+#~ "\n"
+#~ "Missing packages:\n"
+#~ "\n"
+#~ "%s\n"
+#~ "\n"
+#~ "Please fix by installing manually"
+#~ msgstr ""
+#~ "<b>Hardinfo2 wurde nicht korrekt verpackt</b>\n"
+#~ "\n"
+#~ "Fehlende Pakete:\n"
+#~ "\n"
+#~ "%s\n"
+#~ "\n"
+#~ "Bitte beheben Sie dies, indem Sie die Pakete manuell installieren"
+
+#~ msgid "Copy selected row"
+#~ msgstr "Ausgewählte Zeile kopieren"
+
+#~ msgid "Copy all rows"
+#~ msgstr "Alle Zeilen kopieren"
+
+#~ msgid "Copy all text"
+#~ msgstr "Text: Kopieren Sie den gesamten Text"
+
+#, c-format
+#~ msgid "<b>%s → Summary</b>"
+#~ msgstr "<b>%s → Zusammenfassung</b>"
+
+#~ msgid "Updating..."
+#~ msgstr "Aktualisiere…."
+
+#~ msgid ""
+#~ "<big><b>Synchronize with Central Database</b></big>\n"
+#~ "The following information may be synchronized\n"
+#~ "with the HardInfo2 central database."
+#~ msgstr ""
+#~ "<big><b>Synchronisieren mit zentraler Datenbank</b></big>\n"
+#~ "Die folgenden Informationen können mit der\n"
+#~ "zentralen HardInfo2-Datenbank synchronisiert werden."
+
+#~ msgid ""
+#~ "<big><b>Synchronizing</b></big>\n"
+#~ "This may take some time."
+#~ msgstr ""
+#~ "<big><b>Synchronisiere</b></big>\n"
+#~ "Dies kann kurz dauern."
+
+#~ msgid "(canceled)"
+#~ msgstr "(abgebrochen)"
+
+#~ msgid "(failed)"
+#~ msgstr "(gescheitert)"
+
+#~ msgid "Send benchmark results"
+#~ msgstr "Übermittle Benchmark-Ergebnisse"
+
+#~ msgid "User Note "
+#~ msgstr "Hinweis für den Benutzer "
+
+#~ msgid "Leave it default/blank or see "
+#~ msgstr "Lassen Sie es auf den Standardwert/leer oder siehe "
+
+#~ msgid "User Guide"
+#~ msgstr "Benutzerhandbuch"
+
+#~ msgid "Privacy Policy"
+#~ msgstr "Datenschutzrichtlinie"
+
+#, c-format
+#~ msgid "Synchronizing: %s"
+#~ msgstr "Synchronisiere: %s"
+
+#, c-format
+#~ msgid "Benchmarking: <b>%s</b>."
+#~ msgstr "Benchmarke: <b>%s</b>."
+
+#, c-format
+#~ msgid "Benchmarking: %s"
+#~ msgstr "Benchmarking: %s"
+
+#~ msgid ""
+#~ "Please do not move your mouse\n"
+#~ "or press any keys."
+#~ msgstr "Bitte bewegen Sie Ihre Maus nicht und drücken Sie keine Tasten."
+
+#~ msgid "Receive benchmark results"
+#~ msgstr "Lade Benchmark-Ergebnisse"
 
 #~ msgid "Generate _Report"
 #~ msgstr "_Bericht generieren"
@@ -5608,181 +5442,3 @@ msgstr "RAM"
 
 #~ msgid "Stop"
 #~ msgstr "Stopp"
-
-msgid "Cancel"
-msgstr "Abbrechen"
-
-msgid "Hardware"
-msgstr "Hardware"
-
-msgid "No matches"
-msgstr "Keine Treffer"
-
-msgid "Overview"
-msgstr "Übersicht"
-
-msgid "Software"
-msgstr "Software"
-
-msgid "Deprecated. Benchmark uploads have been removed."
-msgstr "Veraltet. Benchmark-Uploads wurden entfernt."
-
-msgid ""
-"The --user-note option is ignored. Benchmark uploads have been removed."
-msgstr ""
-"Die Option --user-note wird ignoriert. Benchmark-Uploads wurden entfernt."
-
-msgid "UFlinux System Information"
-msgstr "UFlinux Systeminformationen"
-
-msgid "Benchmark comparisons"
-msgstr "Benchmark-Vergleiche"
-
-msgid "Benchmark stopped"
-msgstr "Benchmark gestoppt"
-
-msgid "Benchmark failed. Check that the required tools are installed."
-msgstr ""
-"Benchmark fehlgeschlagen. Prüfen Sie, ob die erforderlichen Tools "
-"installiert sind."
-
-msgid "Running benchmark…"
-msgstr "Benchmark wird ausgeführt…"
-
-msgid "System information and benchmarks for UFlinux, based on HardInfo2."
-msgstr ""
-"Systeminformationen und Benchmarks für UFlinux, basierend auf HardInfo2."
-
-msgid "_Download Data…"
-msgstr "_Daten herunterladen…"
-
-msgid "Search _Pages"
-msgstr "_Seiten durchsuchen"
-
-msgid "Download Data on _Startup"
-msgstr "Daten beim _Start herunterladen"
-
-msgid "Project _Website"
-msgstr "Projekt-_Website"
-
-msgid "HardInfo2 User _Guide"
-msgstr "HardInfo2-Benutzer-_Handbuch"
-
-msgid "Open in _Store"
-msgstr "Im _Store öffnen"
-
-msgid "_About System Information"
-msgstr "_Über Systeminformationen"
-
-msgid "Toggle Sidebar"
-msgstr "Seitenleiste umschalten"
-
-msgid "Find in Table"
-msgstr "In Tabelle suchen"
-
-msgid "Find in table"
-msgstr "In Tabelle suchen"
-
-msgid "Search pages"
-msgstr "Seiten durchsuchen"
-
-msgid "No matching pages"
-msgstr "Keine passenden Seiten"
-
-msgid "Could not generate the report"
-msgstr "Der Bericht konnte nicht erstellt werden"
-
-msgid "Could not save report"
-msgstr "Bericht konnte nicht gespeichert werden"
-
-msgid "Report saved"
-msgstr "Bericht gespeichert"
-
-msgid "Open"
-msgstr "Öffnen"
-
-msgid "Generating report…"
-msgstr "Bericht wird erstellt…"
-
-msgid "Save Report"
-msgstr "Bericht speichern"
-
-msgid "_Save…"
-msgstr "_Speichern…"
-
-msgid "Plain Text"
-msgstr "Einfacher Text"
-
-msgid "Shell Dump"
-msgstr "Shell-Dump"
-
-msgid "Format"
-msgstr "Format"
-
-msgid "Sections"
-msgstr "Abschnitte"
-
-msgid ""
-"Reports may contain personal data. Only existing benchmark results are "
-"included."
-msgstr ""
-"Berichte können personenbezogene Daten enthalten. Es werden nur vorhandene "
-"Benchmark-Ergebnisse aufgenommen."
-
-msgid "All"
-msgstr "Alle"
-
-msgid "Copied to clipboard"
-msgstr "In die Zwischenablage kopiert"
-
-msgid "Copy All Text"
-msgstr "Gesamten Text kopieren"
-
-msgid "Copy Selected Row"
-msgstr "Ausgewählte Zeile kopieren"
-
-msgid "Copy All Rows"
-msgstr "Alle Zeilen kopieren"
-
-msgid "Unavailable"
-msgstr "Nicht verfügbar"
-
-msgid "No information available"
-msgstr "Keine Informationen verfügbar"
-
-msgid "System Overview"
-msgstr "Systemübersicht"
-
-msgid "Information unavailable"
-msgstr "Informationen nicht verfügbar"
-
-msgid "Run Benchmark"
-msgstr "Benchmark ausführen"
-
-msgid "No data available"
-msgstr "Keine Daten verfügbar"
-
-msgid "No entries were found for this section. Refresh to check again."
-msgstr ""
-"Für diesen Abschnitt wurden keine Einträge gefunden. Aktualisieren Sie die "
-"Ansicht, um erneut zu prüfen."
-
-#, c-format
-msgid "Invalid download for %s"
-msgstr "Ungültiger Download für %s"
-
-msgid "Data downloaded"
-msgstr "Daten heruntergeladen"
-
-msgid "Download Data"
-msgstr "Daten herunterladen"
-
-msgid "Download"
-msgstr "Herunterladen"
-
-msgid ""
-"Download databases from HardInfo2. Hardware details and benchmark results "
-"stay on this computer."
-msgstr ""
-"Datenbanken von HardInfo2 herunterladen. Hardwaredetails und Benchmark-"
-"Ergebnisse bleiben auf diesem Computer."

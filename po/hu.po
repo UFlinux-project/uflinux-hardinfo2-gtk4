@@ -12,10 +12,10 @@ msgstr ""
 "Last-Translator: ViBE <vibe@protonmail.com>\n"
 "Language-Team: Hungarian <vibe@protonmail.com>\n"
 "Language: hu\n"
-"X-Poedit-Basepath: ../\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"X-Poedit-Basepath: ../\n"
 "Plural-Forms: nplurals=2; plural=(n != 1)\n"
 
 msgid "Little Endian"
@@ -306,7 +306,6 @@ msgstr "Mini PC"
 msgid "Stick PC"
 msgstr "Mini számítógép"
 
-#. !/ %d will be latest year of copyright
 #, c-format
 msgid ""
 "Copyright (C) 2003-2023 L. A. F. Pereira. 2024-%d Hardinfo2 Project.\n"
@@ -397,15 +396,6 @@ msgstr "%.1f TiB"
 msgid "%.1f PiB"
 msgstr "%.1f petabájt"
 
-msgid "Error"
-msgstr "Hiba"
-
-msgid "Warning"
-msgstr "Figyelem!"
-
-msgid "Fatal Error"
-msgstr "Végzetes hiba"
-
 msgid "do not print status messages to standard output"
 msgstr "Ne nyomtass állapotüzeneteket a szabványos kimenetre"
 
@@ -430,10 +420,8 @@ msgstr ""
 "Futtasson egyetlen tesztet, például: -b 'FPU FFT' (Alapértelmezés szerint "
 "minden teszt fut)"
 
-msgid "user note attached to benchmark results. Group-MachineName-ServerReq"
-msgstr ""
-"Felhasználói megjegyzés a teljesítményteszt eredményeihez csatolva. Csoport-"
-"Gépenv-Szerverigény"
+msgid "Deprecated. Benchmark uploads have been removed."
+msgstr "Elavult. A benchmark-feltöltések eltávolításra kerültek."
 
 msgid "benchmark result format ([short], conf, shell)"
 msgstr "a teljesítményteszt eredményének formátuma ([rövid], conf, shell)"
@@ -465,18 +453,10 @@ msgstr ""
 "Ismeretlen argumentumok.\n"
 "További információkért próbálja a ``%s --help'' parancsot\n"
 
-msgid ""
-"User Note invalid (letters+numbers Group-MachineName-ServerReq)\n"
-"User Note params are optional and usernote can be left blank.\n"
-"Have only a group, group-MachineName and also a special request to server "
-"for the return benchmark data from server\n"
+msgid "The --user-note option is ignored. Benchmark uploads have been removed."
 msgstr ""
-"Felhasználói megjegyzés: érvénytelen (betűk+számok, csoport-gépenv-"
-"szerverigény)\n"
-"A felhasználói megjegyzés paraméterei opcionálisak, és a felhasználói "
-"megjegyzés mező üresen is hagyható.\n"
-"Csak egy csoport, egy csoport-gépenv, valamint egy különleges kérés a "
-"szerver felé, hogy a szerver adja vissza a teljesítményadatokat\n"
+"A(z) --user-note opció figyelmen kívül hagyva. A benchmark-feltöltések "
+"eltávolításra kerültek."
 
 #, c-format
 msgid "Scanning: %s..."
@@ -488,265 +468,17 @@ msgstr "Kész."
 msgid "Update vendor list"
 msgstr "Frissítse a beszállítói listát"
 
-msgid "Check Update Version"
-msgstr "Ellenőrizze a frissítés verzióját"
-
 msgid "Unknown"
 msgstr "Ismeretlen"
 
-msgid "System Information and Benchmark"
-msgstr "Rendszer-információ és teljesítménymérés"
+msgid "(Unknown)"
+msgstr "(ismeretlen)"
 
-msgid ""
-"HardInfo2 is free software; you can redistribute it and/or modify it under "
-"the terms of the GNU General Public License as published by the Free "
-"Software Foundation, version 2 or later.\n"
-"\n"
-"This program is distributed in the hope that it will be useful, but WITHOUT "
-"ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or "
-"FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for "
-"more details.\n"
-"\n"
-"You should have received a copy of the GNU General Public License along with "
-"this program; if not, write to the Free Software Foundation, Inc., 51 "
-"Franklin St, Fifth Floor, Boston, MA  02110-1301 USA"
-msgstr ""
-"A HardInfo2 ingyenes szoftver; terjesztheti és/vagy módosíthatja a GNU "
-"általános nyilvános licenc feltételei szerint, amelyet a Free Software "
-"Foundation tett közzé, 2. vagy újabb verzióban.\n"
-"\n"
-"Ez a program azzal a reménnyel kerül terjesztésre, hogy hasznos lesz, de "
-"BÁRMILYEN GARANCIA NÉLKÜL; még a kereskedelmi forgalomra alkalmasságra vagy "
-"egy adott célra való alkalmasságra vonatkozó hallgatólagos garancia nélkül "
-"is. További részletekért tekintse meg a GNU általános nyilvános licencet.\n"
-"\n"
-"A GNU általános nyilvános licenc egy példányát a programmal együtt kellett "
-"volna kapnia; ha ez nem történt meg, írjon a Free Software Foundation, Inc.-"
-"nek, 51 Franklin St, Fifth Floor, Boston, MA 02110-1301 USA címre"
+msgid "UFlinux System Information"
+msgstr "UFlinux Rendszerinformáció"
 
-msgid "_Generate Report"
-msgstr "_Jelentés készítése"
-
-msgid "_Synchronize"
-msgstr "Fel_töltés"
-
-msgid "_Copy to Clipboard"
-msgstr "_Másolás a vágólapra"
-
-msgid "_Quit"
-msgstr "_Kilépés"
-
-msgid "_Refresh"
-msgstr "_Frissítés"
-
-msgid "Show _Side Pane"
-msgstr "Oldalsáv megjelenítése"
-
-msgid "_Search"
-msgstr "Keresés"
-
-msgid "Synchronize On _Startup"
-msgstr ""
-
-msgid "HardInfo2 _Web Site"
-msgstr "HardInfo2 – weboldal"
-
-msgid "_Help - User Guide"
-msgstr "Súgó – Felhasználói kézikönyv"
-
-msgid "_Update HardInfo2"
-msgstr "_Frissítse a HardInfo2-t_"
-
-msgid "_Report bug"
-msgstr "_Hibabejelentés"
-
-msgid "_About HardInfo2"
-msgstr "_Névjegy"
-
-msgid "Refresh"
-msgstr "Frissít"
-
-msgid "Generate Report"
-msgstr "Jelentés"
-
-msgid "Synchronize"
-msgstr "Feltöltés"
-
-msgid "Update available"
-msgstr ""
-
-msgid "Search"
-msgstr "Keresés"
-
-msgid "Main Menu"
-msgstr "Főmenü"
-
-msgid "Save File"
-msgstr "Fájl mentése"
-
-msgid "Cannot create ReportContext. Programming bug?"
-msgstr "Nem lehet létrehozni a ReportContext objektumot. Programozási hiba?"
-
-msgid "_No"
-msgstr "_Nem"
-
-msgid "_Open"
-msgstr "_Megnyitás"
-
-msgid "Open the report with your web browser?"
-msgstr "Megnyitja a jelentést böngészőben?"
-
-msgid "Generating report..."
-msgstr "Jelentés létrehozása..."
-
-msgid "Report saved."
-msgstr "A jelentés mentve."
-
-msgid "Error while creating the report."
-msgstr "Hiba történt a jelentés létrehozása közben."
-
-msgid ""
-"<big><b>Generate Report</b></big>\n"
-"Please choose the information that you wish to view in your report:"
-msgstr ""
-"<big><b>Jelentés készítése a rendszerről</b></big>\n"
-"Kérem, válassza ki mely elemek szerepeljenek a jelentésben:"
-
-msgid "Select _None"
-msgstr "Egyik _sem"
-
-msgid "Select _All"
-msgstr "_Összes"
-
-msgid "_Cancel"
-msgstr "_Mégse"
-
-msgid "_Generate"
-msgstr "_Létrehozás"
-
-msgid "Enter text to search, double-click to select all"
-msgstr ""
-"Írja be a keresni kívánt szöveget, duplakattintással jelölheti ki az összeset"
-
-msgid "Search not available"
-msgstr "A keresés jelenleg nem elérhető"
-
-msgid "Benchmark"
-msgstr "Mérce, összehasonlítási alap"
-
-msgid "Dismiss"
-msgstr "Elvetés"
-
-#, c-format
-msgid "%s - System Information and Benchmark"
-msgstr "%s – Rendszerinformációk és teljesítményteszt"
-
-msgid "Starting..."
-msgstr ""
-
-#, c-format
-msgid ""
-"<b>Hardinfo2 not packaged correctly</b>\n"
-"\n"
-"Missing packages:\n"
-"\n"
-"%s\n"
-"\n"
-"Please fix by installing manually"
-msgstr ""
-"<b>A Hardinfo2 csomag nem lett megfelelően csomagolva</b>\n"
-"\n"
-"Hiányzó csomagok:\n"
-"\n"
-"%s\n"
-"\n"
-"Kérjük, javítsa a problémát manuális telepítéssel"
-
-msgid "Copy selected row"
-msgstr "Másold a kiválasztott sort"
-
-msgid "Copy all rows"
-msgstr "Másold ki az összes sort"
-
-msgid "Copy all text"
-msgstr "Másold ki az összes szöveget"
-
-msgid "Network"
-msgstr "Hálózat"
-
-msgid "URL"
-msgstr "URL"
-
-msgid "Support URL"
-msgstr "Támogatási URL"
-
-msgid "Wikipedia"
-msgstr "Wikipedia"
-
-#, c-format
-msgid "<b>%s → Summary</b>"
-msgstr "<b>%s → Összegzés</b>"
-
-msgid "Updating..."
-msgstr "Frissítés..."
-
-msgid "Progress"
-msgstr "Folyamat"
-
-msgid "Name"
-msgstr "Név"
-
-msgid "Extra1"
-msgstr "Kiegészítő oszlop 1"
-
-msgid "Extra2"
-msgstr "Kiegészítő oszlop 2"
-
-msgid "Value"
-msgstr "Érték"
-
-msgid "_Close"
-msgstr "Bezárás"
-
-msgid ""
-"<big><b>Synchronize with Central Database</b></big>\n"
-"The following information may be synchronized\n"
-"with the HardInfo2 central database."
-msgstr ""
-"<big><b>Hardveradatok feltöltése központi adatbázisba</b></big>\n"
-"Az alábbi adatok kerülnek feltöltésre a HardInfo2 adatbázisába."
-
-msgid ""
-"<big><b>Synchronizing</b></big>\n"
-"This may take some time."
-msgstr ""
-"<big><b>Feltöltés</b></big>\n"
-"Ez eltarthat egy ideig."
-
-msgid "(canceled)"
-msgstr "(megszakítva)"
-
-msgid "(failed)"
-msgstr "(sikertelen)"
-
-msgid "Send benchmark results"
-msgstr "Küldje el a teszteredményeket!"
-
-msgid "User Note "
-msgstr "Felhasználói megjegyzés"
-
-msgid "Leave it default/blank or see "
-msgstr "Hagyd az alapértelmezett/üres értéket, vagy nézd meg"
-
-msgid "User Guide"
-msgstr "Felhasználói kézikönyv"
-
-msgid "Privacy Policy"
-msgstr "Adatvédelmi irányelv"
-
-#, c-format
-msgid "Synchronizing: %s"
-msgstr "Szinkronizálás: %s"
+msgid "RAM"
+msgstr "RAM"
 
 msgid "This Machine"
 msgstr "Ez a gép"
@@ -766,22 +498,6 @@ msgstr "Konfiguráció"
 msgid "CPU"
 msgstr "Processzor"
 
-#, c-format
-msgid "Benchmarking: <b>%s</b>."
-msgstr "Összehasonlító elemzés: <b>%s</b>."
-
-#, c-format
-msgid "Benchmarking: %s"
-msgstr "Összehasonlító teszt: %s"
-
-msgid ""
-"Please do not move your mouse\n"
-"or press any keys."
-msgstr "Kérjük, ne mozgassa az egeret, és ne nyomjon le semmilyen billentyűt."
-
-msgid "_Stop"
-msgstr "Leállítás"
-
 msgid "Benchmarks"
 msgstr "Mérföldkövek"
 
@@ -789,13 +505,8 @@ msgid "Perform tasks and compare with other systems"
 msgstr ""
 "Végezz el feladatokat, és hasonlítsd össze az eredményeket más rendszerekkel"
 
-msgid "Receive benchmark results"
-msgstr "Érkeznek a teszteredmények"
-
-#. !/ Used for an unknown value. Having it in only one place cleans up the .po
-#. * line references
-msgid "(Unknown)"
-msgstr "(ismeretlen)"
+msgid "Benchmark comparisons"
+msgstr "Benchmark-összehasonlítások"
 
 msgid "MHz"
 msgstr "MHz"
@@ -824,12 +535,10 @@ msgid_plural "%d NUMA nodes"
 msgstr[0] "%d NUMA csomópont"
 msgstr[1] "%d NUMA csomópont"
 
-#. !/NP procs; NC cores across NN nodes; NT threads
 #, c-format
 msgid "%s; %s across %s; %s"
 msgstr "%s; %s átlagosan %s; %s"
 
-#. !/NP procs; NC cores; NT threads
 #, c-format
 msgid "%s; %s; %s"
 msgstr "%s; %s; %s"
@@ -899,6 +608,9 @@ msgstr "Memória"
 
 msgid "Pointer Size"
 msgstr "Mutató mérete"
+
+msgid "Benchmark"
+msgstr "Mérce, összehasonlítási alap"
 
 msgid "Result"
 msgstr "Eredmény"
@@ -1203,6 +915,9 @@ msgstr "Mező"
 msgid "Description"
 msgstr "Leírás"
 
+msgid "Value"
+msgstr "Érték"
+
 msgid "Virtual (Xen)"
 msgstr "Virtuális (Xen)"
 
@@ -1401,6 +1116,9 @@ msgstr "Processzor-sebezhetőségek"
 
 msgid "Loaded Modules"
 msgstr "Betöltött modulok"
+
+msgid "Name"
+msgstr "Név"
 
 msgid "Date & Time"
 msgstr "Dátum és idő"
@@ -1928,14 +1646,10 @@ msgstr "Verzió:"
 msgid "MATE Desktop Environment "
 msgstr "MATE asztali környezet"
 
-msgid "Not X11"
-msgstr ""
-
 #, c-format
 msgid "Unknown (Window Manager: %s)"
 msgstr "Ismeretlen (Ablakkezelő: %s)"
 
-#. !/{desktop environment} on {session type}
 #, c-format
 msgid "%s on %s"
 msgstr "%s a(z) %s-en"
@@ -1962,21 +1676,17 @@ msgstr "Részben engedélyezve (mmap alap + verem + VDSO alap)"
 msgid "Fully enabled (mmap base+stack+VDSO base+heap)"
 msgstr "Teljesen engedélyezve (mmap alap + verem + VDSO alap + halmaz)"
 
-#. !/bits of entropy for rng (0)
 msgid "(None or not available)"
 msgstr "(Nincs vagy nem elérhető)"
 
-#. !/bits of entropy for rng (low/poor value)
 #, c-format
 msgid "%d bits (low)"
 msgstr "%d bit (alacsony)"
 
-#. !/bits of entropy for rng (medium value)
 #, c-format
 msgid "%d bits (medium)"
 msgstr "%d bit (közepes)"
 
-#. !/bits of entropy for rng (high/good value)
 #, c-format
 msgid "%d bits (healthy)"
 msgstr "%d bit (hibátlan)"
@@ -2123,233 +1833,189 @@ msgstr "BogoMips"
 msgid "Byte Order"
 msgstr "Bájtsorrend"
 
-#. !/flag:swp
 msgctxt "arm-flag"
 msgid "SWP instruction (atomic read-modify-write)"
 msgstr "SWP utasítás (atomikus olvasás-módosítás-írás)"
 
-#. !/flag:half
 msgctxt "arm-flag"
 msgid "Half-word loads and stores"
 msgstr "Fél szó hosszúságú adatok betöltése és tárolása"
 
-#. !/flag:thumb
 msgctxt "arm-flag"
 msgid "Thumb (16-bit instruction set)"
 msgstr "Thumb (16 bites instrukciókészlet)"
 
-#. !/flag:26bit
 msgctxt "arm-flag"
 msgid "26-Bit Model (Processor status register folded into program counter)"
 msgstr ""
 "26 bites modell (a processzor állapotregisztere a programszámlálóba van "
 "integrálva)"
 
-#. !/flag:fastmult
 msgctxt "arm-flag"
 msgid "32x32->64-bit multiplication"
 msgstr "32x32 -> 64 bites szorzás"
 
-#. !/flag:fpa
 msgctxt "arm-flag"
 msgid "Floating point accelerator"
 msgstr "Lebegőpontos számításokat gyorsító hardver"
 
-#. !/flag:vfp
 msgctxt "arm-flag"
 msgid "VFP (early SIMD vector floating point instructions)"
 msgstr "VFP (a korai SIMD vektoros lebegőpontos utasítások)"
 
-#. !/flag:edsp
 msgctxt "arm-flag"
 msgid "DSP extensions (the 'e' variant of the ARM9 CPUs, and all others above)"
 msgstr ""
 "DSP-kiterjesztések (az ARM9 processzorok „e” változata, valamint az összes "
 "többi, annál fejlettebb típus)"
 
-#. !/flag:java
 msgctxt "arm-flag"
 msgid "Jazelle (Java bytecode accelerator)"
 msgstr "Jazelle (Java bájtkód-gyorsító)"
 
-#. !/flag:iwmmxt
 msgctxt "arm-flag"
 msgid "SIMD instructions similar to Intel MMX"
 msgstr "SIMD-utasok, amelyek az Intel MMX-hez hasonlóak"
 
-#. !/flag:crunch
 msgctxt "arm-flag"
 msgid "MaverickCrunch coprocessor (if kernel support enabled)"
 msgstr "MaverickCrunch ko-processzor (ha a kernel támogatása engedélyezve van)"
 
-#. !/flag:thumbee
 msgctxt "arm-flag"
 msgid "ThumbEE"
 msgstr "ThumbEE"
 
-#. !/flag:neon
 msgctxt "arm-flag"
 msgid "Advanced SIMD/NEON on AArch32"
 msgstr "Fejlett SIMD/NEON az AArch32 architektúrán"
 
-#. !/flag:evtstrm
 msgctxt "arm-flag"
 msgid "Kernel event stream using generic architected timer"
 msgstr "Kernel-eseményfolyam általános architektúrájú időzítő használatával"
 
-#. !/flag:vfpv3
 msgctxt "arm-flag"
 msgid "VFP version 3"
 msgstr "VFP 3. verzió"
 
-#. !/flag:vfpv3d16
 msgctxt "arm-flag"
 msgid "VFP version 3 with 16 D-registers"
 msgstr "A VFP 3-as verzió, 16 D-regiszterrel"
 
-#. !/flag:vfpv4
 msgctxt "arm-flag"
 msgid "VFP version 4 with fast context switching"
 msgstr "A VFP 4-es verzió gyors kontextusváltással"
 
-#. !/flag:vfpd32
 msgctxt "arm-flag"
 msgid "VFP with 32 D-registers"
 msgstr "VFP 32 D-regiszterrel"
 
-#. !/flag:tls
 msgctxt "arm-flag"
 msgid "TLS register"
 msgstr "TLS-nyilvántartás"
 
-#. !/flag:idiva
 msgctxt "arm-flag"
 msgid "SDIV and UDIV hardware division in ARM mode"
 msgstr "SDIV és UDIV hardveres osztás az ARM üzemmódban"
 
-#. !/flag:idivt
 msgctxt "arm-flag"
 msgid "SDIV and UDIV hardware division in Thumb mode"
 msgstr "SDIV és UDIV hardveres osztásművelet a Thumb módban"
 
-#. !/flag:lpae
 msgctxt "arm-flag"
 msgid "40-bit Large Physical Address Extension"
 msgstr "40 bites fizikai címterület-bővítés"
 
-#. !/flag:pmull
 msgctxt "arm-flag"
 msgid "64x64->128-bit F2m multiplication (arch>=8)"
 msgstr "64x64 -> 128 bites F2m szorzás (arch>=8)"
 
-#. !/flag:aes
 msgctxt "arm-flag"
 msgid "Crypto:AES (arch>=8)"
 msgstr "Kriptográfia: AES (processzor architektúra >= 8)"
 
-#. !/flag:sha1
 msgctxt "arm-flag"
 msgid "Crypto:SHA1 (arch>=8)"
 msgstr "Kriptográfia: SHA1 (arch>=8)"
 
-#. !/flag:sha2
 msgctxt "arm-flag"
 msgid "Crypto:SHA2 (arch>=8)"
 msgstr "Kriptográfia: SHA2 (arch>=8)"
 
-#. !/flag:crc32
 msgctxt "arm-flag"
 msgid "CRC32 checksum instructions (arch>=8)"
 msgstr "CRC32 ellenőrzőösszeg-számítási utasítások (arch>=8)"
 
-#. !/flag:fp
 msgctxt "arm-flag"
 msgid "Floating-point on AArch64 (arch>=8)"
 msgstr "Lebegőpontos számok az AArch64 architektúrán (arch>=8)"
 
-#. !/flag:asimd
 msgctxt "arm-flag"
 msgid "Advanced SIMD/NEON on AArch64 (arch>=8)"
 msgstr "Fejlett SIMD/NEON az AArch64 architektúrán (arch>=8)"
 
-#. !/flag:atomics
 msgctxt "arm-flag"
 msgid "Atomic instructions on AArch64 (arch>=8)"
 msgstr "Atomikus utasítások az AArch64 architektúrában (arch>=8)"
 
-#. !/flag:fphp
 msgctxt "arm-flag"
 msgid "Half precision floating point on AArch64 (arch>=8)"
 msgstr "Félpontos lebegőpontos számok az AArch64 architektúrán (arch>=8)"
 
-#. !/flag:asimdhp
 msgctxt "arm-flag"
 msgid "Advanced SIMD with BFloat16 on AArch64 (arch>=8)"
 msgstr ""
 "Fejlett SIMD-funkciók BFloat16-os támogatással az AArch64 architektúrán "
 "(arch>=8)"
 
-#. !/flag:cpuid
 msgctxt "arm-flag"
 msgid "CPU features can be read on AArch64 (arch>=8)"
 msgstr ""
 "Az AArch64 architektúrán (arch>=8) a processzor jellemzői lekérdezhetők"
 
-#. !/flag:asimdrdm
 msgctxt "arm-flag"
 msgid "Advanced SIMD rounding Double MulAcc on AArch64 (arch>=8)"
 msgstr ""
 "Fejlett SIMD kerekítési művelet, dupla szorzás és összeadás AArch64 "
 "architektúrán (arch>=8)"
 
-#. !/flag:jscvt
 msgctxt "arm-flag"
 msgid "JacaScript conversion on AArch64 (arch>=8)"
 msgstr "JacaScript fordítása AArch64 architektúrára (arch>=8)"
 
-#. !/flag:fcma
 msgctxt "arm-flag"
 msgid "Complex number SIMD on AArch64 (arch>=8)"
 msgstr "Komplex számok SIMD-vel az AArch64 architektúrán (arch>=8)"
 
-#. !/flag:lrcpc
 msgctxt "arm-flag"
 msgid "Weak release consistency on AArch64 (arch>=8)"
 msgstr "Gyenge memóriakoherencia az AArch64 architektúrán (arch>=8)"
 
-#. !/flag:dcpop
 msgctxt "arm-flag"
 msgid "Data cache clean to Point of Persistence on AArch64 (arch>=8)"
 msgstr ""
 "AArch64 architektúrán (arch>=8) a gyorsítótár tartalmának törlése a tartós "
 "tárolási pontig"
 
-#. !/flag:sha3
 msgctxt "arm-flag"
 msgid "SHA-3 instructions on AArch64 (arch>=8)"
 msgstr "SHA-3 utasítások az AArch64 architektúrán (arch>=8)"
 
-#. !/flag:sm3
 msgctxt "arm-flag"
 msgid "SM3 instructions on AArch64 (arch>=8)"
 msgstr "SM3 utasítások az AArch64 architektúrában (arch>=8)"
 
-#. !/flag:sm4
 msgctxt "arm-flag"
 msgid "SM4 instructions on AArch64 (arch>=8)"
 msgstr "SM4-utasítások az AArch64 architektúrában (arch>=8)"
 
-#. !/flag:asimddp
 msgctxt "arm-flag"
 msgid "SIMD Dot Product on AArch64 (arch>=8)"
 msgstr "SIMD skaláris szorzat AArch64 architektúrán (arch>=8)"
 
-#. !/flag:sha512
 msgctxt "arm-flag"
 msgid "SHA512 instructions on AArch64 (arch>=8)"
 msgstr "SHA512-es utasítások az AArch64 architektúrában (arch>=8)"
 
-#. !/flag:sve
 msgctxt "arm-flag"
 msgid "Scalable Vector Extension on AArch64 (arch>=8)"
 msgstr ""
@@ -2530,7 +2196,13 @@ msgid ""
 "Using=%s\n"
 "APM driver version=%s\n"
 "APM BIOS version=%s\n"
-msgstr "\n[Akkumulátor (APM)]\nFeltöltöttség=%d%%\nHasználat=%s\nAPM illesztőprogram verzió=%s\nAPM BIOS verzió=%s\n"
+msgstr ""
+"\n"
+"[Akkumulátor (APM)]\n"
+"Feltöltöttség=%d%%\n"
+"Használat=%s\n"
+"APM illesztőprogram verzió=%s\n"
+"APM BIOS verzió=%s\n"
 
 msgid ""
 "[No batteries]\n"
@@ -3235,6 +2907,9 @@ msgstr "Interfész jelek szintjei"
 msgid "Configuration type"
 msgstr "Konfigurációs típus"
 
+msgid "Refresh"
+msgstr "Frissít"
+
 msgid "Timings"
 msgstr "Időpontok"
 
@@ -3478,7 +3153,9 @@ msgstr "A teljes, fel nem használt, lefoglalt blokkok száma"
 msgid ""
 "\n"
 "[UDisks2]\n"
-msgstr "\n[UDisks2]\n"
+msgstr ""
+"\n"
+"[UDisks2]\n"
 
 msgid "Removable"
 msgstr "Kivehető"
@@ -3650,7 +3327,9 @@ msgstr "Partíció: %s=%s\n"
 msgid ""
 "\n"
 "[SCSI Disks]\n"
-msgstr "\n[SCSI merevlemezek]\n"
+msgstr ""
+"\n"
+"[SCSI merevlemezek]\n"
 
 #, c-format
 msgid ""
@@ -3681,7 +3360,9 @@ msgstr ""
 msgid ""
 "\n"
 "[IDE Disks]\n"
-msgstr "\n[IDE lemezek]\n"
+msgstr ""
+"\n"
+"[IDE lemezek]\n"
 
 #, c-format
 msgid "Driver=%s\n"
@@ -3783,102 +3464,82 @@ msgstr "Maximális frekvencia"
 msgid "Package Information"
 msgstr "Csomag információi"
 
-#. !/flag:fpu
 msgctxt "x86-flag"
 msgid "Onboard FPU (floating point support)"
 msgstr "A fedélzeti FPU (lebegőpontos számítási egység)"
 
-#. !/flag:vme
 msgctxt "x86-flag"
 msgid "Virtual 8086 mode enhancements"
 msgstr "A virtuális 8086 mód fejlesztései"
 
-#. !/flag:de
 msgctxt "x86-flag"
 msgid "Debugging Extensions (CR4.DE)"
 msgstr "Hibaelhárító bővítmények (CR4.DE)"
 
-#. !/flag:pse
 msgctxt "x86-flag"
 msgid "Page Size Extensions (4MB memory pages)"
 msgstr "Oldalméret-bővítmények (4 MB-os memóriablokkok)"
 
-#. !/flag:tsc
 msgctxt "x86-flag"
 msgid "Time Stamp Counter (RDTSC)"
 msgstr "Időbélyeg-számláló (RDTSC)"
 
-#. !/flag:msr
 msgctxt "x86-flag"
 msgid "Model-Specific Registers (RDMSR, WRMSR)"
 msgstr "Modellspezifische Register (RDMSR, WRMSR)"
 
-#. !/flag:pae
 msgctxt "x86-flag"
 msgid "Physical Address Extensions (support for more than 4GB of RAM)"
 msgstr "Fizikai címkiterjesztések (több mint 4 GB RAM támogatása)"
 
-#. !/flag:mce
 msgctxt "x86-flag"
 msgid "Machine Check Exception"
 msgstr "Gép-ellenőrzési hiba"
 
-#. !/flag:cx8
 msgctxt "x86-flag"
 msgid "CMPXCHG8 instruction (64-bit compare-and-swap)"
 msgstr "CMPXCHG8 utasítás (64 bites összehasonlítás és csere)"
 
-#. !/flag:apic
 msgctxt "x86-flag"
 msgid "Onboard APIC"
 msgstr "A fedélzeti APIC"
 
-#. !/flag:sep
 msgctxt "x86-flag"
 msgid "SYSENTER/SYSEXIT"
 msgstr "SYSENTER/SYSEXIT"
 
-#. !/flag:mtrr
 msgctxt "x86-flag"
 msgid "Memory Type Range Registers"
 msgstr "Memóriatípus-tartomány regiszterek"
 
-#. !/flag:pge
 msgctxt "x86-flag"
 msgid "Page Global Enable (global bit in PDEs and PTEs)"
 msgstr "Oldal-globális engedély (globális bit a PDE-kben és PTE-kben)"
 
-#. !/flag:mca
 msgctxt "x86-flag"
 msgid "Machine Check Architecture"
 msgstr "Gépi hibavédelmi architektúra"
 
-#. !/flag:cmov
 msgctxt "x86-flag"
 msgid "CMOV instructions (conditional move) (also FCMOV)"
 msgstr "CMOV utasítások (feltételes értékmozgatás) (más néven FCMOV)"
 
-#. !/flag:pat
 msgctxt "x86-flag"
 msgid "Page Attribute Table"
 msgstr "Oldalattribútum-tábla"
 
-#. !/flag:pse36
 msgctxt "x86-flag"
 msgid "36-bit PSEs (huge pages)"
 msgstr "36 bites nagyságú PSE-k (óriás oldalak)"
 
-#. !/flag:pn
 msgctxt "x86-flag"
 msgid "Processor serial number"
 msgstr "Processzor sorozatszáma"
 
-#. !/flag:clflush
 msgctxt "x86-flag"
 msgid "Cache Line Flush instruction"
 msgstr "A gyorsítótár-sor ürítésére szolgáló utasítás"
 
-#. !/flag:dts
 msgctxt "x86-flag"
 msgid ""
 "Debug Store (buffer for debugging and profiling instructions), or "
@@ -3887,49 +3548,40 @@ msgstr ""
 "Hibakeresztár (tároló a hibakeresési és profilozási utasításokhoz), vagy más "
 "lehetőségként: digitális hőmérséklet-érzékelő"
 
-#. !/flag:acpi
 msgctxt "x86-flag"
 msgid "ACPI via MSR (temperature monitoring and clock speed modulation)"
 msgstr ""
 "ACPI a modellspecifik regiszter (MSR) segítségével (hőmérséklet-figyelés és "
 "órajel-szabályozás)"
 
-#. !/flag:mmx
 msgctxt "x86-flag"
 msgid "Multimedia Extensions"
 msgstr "Multimédiás bővítmények"
 
-#. !/flag:fxsr
 msgctxt "x86-flag"
 msgid "FXSAVE/FXRSTOR, CR4.OSFXSR"
 msgstr "FXSAVE/FXRSTOR, CR4.OSFXSR"
 
-#. !/flag:sse
 msgctxt "x86-flag"
 msgid "Intel SSE vector instructions"
 msgstr "Intel SSE vektoros utasítások"
 
-#. !/flag:sse2
 msgctxt "x86-flag"
 msgid "SSE2"
 msgstr "SSE2"
 
-#. !/flag:ss
 msgctxt "x86-flag"
 msgid "CPU self snoop"
 msgstr "CPU önellenőrzés"
 
-#. !/flag:ht
 msgctxt "x86-flag"
 msgid "Hyper-Threading"
 msgstr "Hyper-Threading"
 
-#. !/flag:tm
 msgctxt "x86-flag"
 msgid "Automatic clock control (Thermal Monitor)"
 msgstr "Automatikus óravezérlés (hőmérséklet-figyelő)"
 
-#. !/flag:ia64
 msgctxt "x86-flag"
 msgid ""
 "Intel Itanium Architecture 64-bit (not to be confused with Intel's 64-bit "
@@ -3939,210 +3591,170 @@ msgstr ""
 "bites x86 architektúrájával, melyet az x86-64 vagy „64” jelöl, és melyet az "
 "lm jelzővel is azonosítanak)"
 
-#. !/flag:pbe
 msgctxt "x86-flag"
 msgid "Pending Break Enable (PBE# pin) wakeup support"
 msgstr ""
 "A függőben lévő szünet aktiválási (PBE# jel) funkcióval ellátott ébresztési "
 "támogatás"
 
-#. !/flag:syscall
 msgctxt "x86-flag"
 msgid "SYSCALL (Fast System Call) and SYSRET (Return From Fast System Call)"
 msgstr ""
 "SYSKÉRELM (gyors rendszerhívás) és SYSVISSZATÉRÉS (visszatérés a gyors "
 "rendszerhívásból)"
 
-#. !/flag:mp
 msgctxt "x86-flag"
 msgid "Multiprocessing Capable."
 msgstr "Többprocesszoros működést támogat."
 
-#. !/flag:nx
 msgctxt "x86-flag"
 msgid "Execute Disable"
 msgstr "A végrehajtás letiltása"
 
-#. !/flag:mmxext
 msgctxt "x86-flag"
 msgid "AMD MMX extensions"
 msgstr "AMD MMX-kiterjesztések"
 
-#. !/flag:fxsr_opt
 msgctxt "x86-flag"
 msgid "FXSAVE/FXRSTOR optimizations"
 msgstr "FXSAVE/FXRSTOR optimalizálások"
 
-#. !/flag:pdpe1gb
 msgctxt "x86-flag"
 msgid "One GB pages (allows hugepagesz=1G)"
 msgstr "1 GB-os oldalak (a hugepagesz=1G beállítás lehetővé teszi)"
 
-#. !/flag:rdtscp
 msgctxt "x86-flag"
 msgid "Read Time-Stamp Counter and Processor ID"
 msgstr "Olvassa be az időbélyeg-számlálót és a processzorazonosítót"
 
-#. !/flag:lm
 msgctxt "x86-flag"
 msgid "Long Mode (x86-64: amd64, also known as Intel 64, i.e. 64-bit capable)"
 msgstr ""
 "Hosszú mód (x86-64: amd64, amelyet Intel 64-nek is neveznek, azaz 64 bites "
 "architektúrát támogató mód)"
 
-#. !/flag:3dnow
 msgctxt "x86-flag"
 msgid "3DNow! (AMD vector instructions, competing with Intel's SSE1)"
 msgstr ""
 "3DNow! (AMD vektoros utasításkészlet, az Intel SSE1-es utasításkészletének "
 "konkurense)"
 
-#. !/flag:3dnowext
 msgctxt "x86-flag"
 msgid "AMD 3DNow! extensions"
 msgstr "AMD 3DNow! kiterjesztések"
 
-#. !/flag:recovery
 msgctxt "x86-flag"
 msgid "CPU in recovery mode"
 msgstr "A processzor helyreállítási módban van"
 
-#. !/flag:longrun
 msgctxt "x86-flag"
 msgid "Longrun power control"
 msgstr "Hosszú távú teljesítményszabályozás"
 
-#. !/flag:lrti
 msgctxt "x86-flag"
 msgid "LongRun table interface"
 msgstr "LongRun táblázati felület"
 
-#. !/flag:cxmmx
 msgctxt "x86-flag"
 msgid "Cyrix MMX extensions"
 msgstr "Cyrix MMX kiterjesztések"
 
-#. !/flag:k6_mtrr
 msgctxt "x86-flag"
 msgid "AMD K6 nonstandard MTRRs"
 msgstr "AMD K6: nem szabványos MTRR-ek"
 
-#. !/flag:cyrix_arr
 msgctxt "x86-flag"
 msgid "Cyrix ARRs (= MTRRs)"
 msgstr "Cyrix ARR-ek (= MTRR-ek)"
 
-#. !/flag:centaur_mcr
 msgctxt "x86-flag"
 msgid "Centaur MCRs (= MTRRs)"
 msgstr "Centaur memóriatervezési régiók (= memóriatervezési tartományok)"
 
-#. !/flag:constant_tsc
 msgctxt "x86-flag"
 msgid "TSC ticks at a constant rate"
 msgstr "A TSC állandó ütemben működik"
 
-#. !/flag:up
 msgctxt "x86-flag"
 msgid "SMP kernel running on UP"
 msgstr "Az SMP kernel egyprocesszoros rendszeren fut"
 
-#. !/flag:art
 msgctxt "x86-flag"
 msgid "Always-Running Timer"
 msgstr "Folyamatosan futó időzítő"
 
-#. !/flag:arch_perfmon
 msgctxt "x86-flag"
 msgid "Intel Architectural PerfMon"
 msgstr "Intel architektúrára szabott teljesítményfigyelő"
 
-#. !/flag:pebs
 msgctxt "x86-flag"
 msgid "Precise-Event Based Sampling"
 msgstr "Pontos, eseményalapú mintavétel"
 
-#. !/flag:bts
 msgctxt "x86-flag"
 msgid "Branch Trace Store"
 msgstr "Ágkövető tároló"
 
-#. !/flag:rep_good
 msgctxt "x86-flag"
 msgid "rep microcode works well"
 msgstr "A REP mikrokód megfelelően működik"
 
-#. !/flag:acc_power
 msgctxt "x86-flag"
 msgid "AMD accumulated power mechanism"
 msgstr "AMD által felhalmozott energiamechanizmus"
 
-#. !/flag:nopl
 msgctxt "x86-flag"
 msgid "The NOPL (0F 1F) instructions"
 msgstr "A NOPL (0F 1F) utasítás"
 
-#. !/flag:xtopology
 msgctxt "x86-flag"
 msgid "cpu topology enum extensions"
 msgstr "CPU topológia enumerációs kiterjesztések"
 
-#. !/flag:tsc_reliable
 msgctxt "x86-flag"
 msgid "TSC is known to be reliable"
 msgstr "A TSC megbízhatóságáról ismert"
 
-#. !/flag:nonstop_tsc
 msgctxt "x86-flag"
 msgid "TSC does not stop in C states"
 msgstr "A TSC nem áll le a C állapotokban"
 
-#. !/flag:cpuid
 msgctxt "x86-flag"
 msgid "CPU has CPUID instruction itself"
 msgstr "A CPU rendelkezik a CPUID utasítással"
 
-#. !/flag:extd_apicid
 msgctxt "x86-flag"
 msgid "has extended APICID (8 bits)"
 msgstr "megnövelte az APICID méretét (8 bitre)"
 
-#. !/flag:amd_dcm
 msgctxt "x86-flag"
 msgid "multi-node processor"
 msgstr "többcsomópontos processzor"
 
-#. !/flag:aperfmperf
 msgctxt "x86-flag"
 msgid "APERFMPERF"
 msgstr "APERFMPERF"
 
-#. !/flag:eagerfpu
 msgctxt "x86-flag"
 msgid "Non lazy FPU restore"
 msgstr "A „lusta” FPU (lebegőpontos egység) helyreállítása nem történik"
 
-#. !/flag:nonstop_tsc_s3
 msgctxt "x86-flag"
 msgid "TSC doesn't stop in S3 state"
 msgstr "A TSC nem áll le az S3 állapotban"
 
-#. !/flag:tsc_known_freq
 msgctxt "x86-flag"
 msgid "TSC has known frequency"
 msgstr "A TSC-nek ismert a frekvenciája"
 
-#. !/flag:mce_recovery
 msgctxt "x86-flag"
 msgid "CPU has recoverable machine checks"
 msgstr "A CPU-ban javítható gépi hibák fordulnak elő"
 
-#. !/flag:pni
 msgctxt "x86-flag"
 msgid "SSE-3 (\"Prescott New Instructions\")"
 msgstr "SSE-3 („az Intel SSE1-es utaszkészletének kiterjesztése”)"
 
-#. !/flag:pclmulqdq
 msgctxt "x86-flag"
 msgid ""
 "Perform a Carry-Less Multiplication of Quadword instruction - accelerator "
@@ -4151,107 +3763,86 @@ msgstr ""
 "Végezz el egy „carry-less” (hordás nélküli) szorzást egy négyszavas "
 "operanduson – gyorsító az GCM-hez"
 
-#. !/flag:dtes64
 msgctxt "x86-flag"
 msgid "64-bit Debug Store"
 msgstr "64 bites hibakereső tároló"
 
-#. !/flag:monitor
 msgctxt "x86-flag"
 msgid "Monitor/Mwait support (Intel SSE3 supplements)"
 msgstr "Monitor/Mwait támogatás (Intel SSE3 kiegészítések)"
 
-#. !/flag:ds_cpl
 msgctxt "x86-flag"
 msgid "CPL Qual. Debug Store"
 msgstr "CPL minősítő teszt. Hibakereső tároló"
 
-#. !/flag:vmx
 msgctxt "x86-flag"
 msgid "Hardware virtualization, Intel VMX"
 msgstr "Hardveres virtualizáció, Intel VMX"
 
-#. !/flag:smx
 msgctxt "x86-flag"
 msgid "Safer mode TXT (TPM support)"
 msgstr "Biztonságosabb mód TXT (TPM támogatás)"
 
-#. !/flag:est
 msgctxt "x86-flag"
 msgid "Enhanced SpeedStep"
 msgstr "Fejlett SpeedStep"
 
-#. !/flag:tm2
 msgctxt "x86-flag"
 msgid "Thermal Monitor 2"
 msgstr "Hőmérséklet-ellenőrző 2"
 
-#. !/flag:ssse3
 msgctxt "x86-flag"
 msgid "Supplemental SSE-3"
 msgstr "Kiegészítő SSE-3 utasításkészlet"
 
-#. !/flag:cid
 msgctxt "x86-flag"
 msgid "Context ID"
 msgstr "Kontextusazonosító"
 
-#. !/flag:sdbg
 msgctxt "x86-flag"
 msgid "silicon debug"
 msgstr "szilícium-alapú hibakeresés"
 
-#. !/flag:fma
 msgctxt "x86-flag"
 msgid "Fused multiply-add"
 msgstr "Összefűzött szorzás és összeadás"
 
-#. !/flag:cx16
 msgctxt "x86-flag"
 msgid "CMPXCHG16B"
 msgstr "CMPXCHG16B"
 
-#. !/flag:xtpr
 msgctxt "x86-flag"
 msgid "Send Task Priority Messages"
 msgstr "Küldje el a feladatokhoz tartozó prioritási üzeneteket"
 
-#. !/flag:pdcm
 msgctxt "x86-flag"
 msgid "Performance Capabilities"
 msgstr "Teljesítmény jellemzők"
 
-#. !/flag:pcid
 msgctxt "x86-flag"
 msgid "Process Context Identifiers"
 msgstr "Folyamat-kontextus-azonosítók"
 
-#. !/flag:dca
 msgctxt "x86-flag"
 msgid "Direct Cache Access"
 msgstr "Közvetlen gyorsítótár-hozzáférés"
 
-#. !/flag:sse4_1
 msgctxt "x86-flag"
 msgid "SSE-4.1"
 msgstr "SSE-4.1"
 
-#. !/flag:sse4_2
 msgctxt "x86-flag"
 msgid "SSE-4.2"
 msgstr "SSE-4.2"
 
-#. !/flag:x2apic
 msgctxt "x86-flag"
 msgid "x2APIC"
 msgstr "x2APIC"
 
-#. !/flag:movbe
 msgctxt "x86-flag"
 msgid "Move Data After Swapping Bytes instruction"
 msgstr "A „Byte-ok felcserélése” utasítás után helyezze át az adatokat"
 
-#. !/flag:popcnt
 msgctxt "x86-flag"
 msgid ""
 "Return the Count of Number of Bits Set to 1 instruction (Hamming weight, "
@@ -4264,97 +3855,79 @@ msgctxt "x86-flag"
 msgid "Tsc deadline timer"
 msgstr "A TSC határidő lejáratának időmérője"
 
-#. !/flag:aes
 msgctxt "x86-flag"
 msgid "Advanced Encryption Standard"
 msgstr "Fejlett titkosítási szabvány"
 
-#. !/flag:aes-ni
 msgctxt "x86-flag"
 msgid "Advanced Encryption Standard (New Instructions)"
 msgstr "Fejlett titkosítási szabvány (új utasítások)"
 
-#. !/flag:xsave
 msgctxt "x86-flag"
 msgid "Save Processor Extended States: also provides XGETBY,XRSTOR,XSETBY"
 msgstr ""
 "Mentse el a processzor kiterjesztett állapotait: emellett biztosítja az "
 "XGETBY, XRSTOR és XSETBY utasításokat"
 
-#. !/flag:avx
 msgctxt "x86-flag"
 msgid "Advanced Vector Extensions"
 msgstr "Fejlett vektoros utasításkészlet"
 
-#. !/flag:f16c
 msgctxt "x86-flag"
 msgid "16-bit fp conversions (CVT16)"
 msgstr "16 bites lebegőpontos számok átalakítása (CVT16)"
 
-#. !/flag:rdrand
 msgctxt "x86-flag"
 msgid "Read Random Number from hardware random number generator instruction"
 msgstr ""
 "Olvassa be a véletlenszámot a hardveres véletlenszám-generátor utasításából"
 
-#. !/flag:hypervisor
 msgctxt "x86-flag"
 msgid "Running on a hypervisor"
 msgstr "Egy hipervizoron fut"
 
-#. !/flag:rng
 msgctxt "x86-flag"
 msgid "Random Number Generator present (xstore)"
 msgstr "Véletlenszám-generátor található (xstore)"
 
-#. !/flag:rng_en
 msgctxt "x86-flag"
 msgid "Random Number Generator enabled"
 msgstr "A véletlenszám-generátor be van kapcsolva"
 
-#. !/flag:ace
 msgctxt "x86-flag"
 msgid "on-CPU crypto (xcrypt)"
 msgstr "központi feldolgozó egységen végzett titkosítás (xcrypt)"
 
-#. !/flag:ace_en
 msgctxt "x86-flag"
 msgid "on-CPU crypto enabled"
 msgstr ""
 "A központi feldolgozóegységen (CPU) végzett kriptográfiai műveletek "
 "engedélyezve"
 
-#. !/flag:ace2
 msgctxt "x86-flag"
 msgid "Advanced Cryptography Engine v2"
 msgstr "Fejlett titkosítási motor, 2. verzió"
 
-#. !/flag:ace2_en
 msgctxt "x86-flag"
 msgid "ACE v2 enabled"
 msgstr "Az ACE v2 funkció engedélyezve"
 
-#. !/flag:phe
 msgctxt "x86-flag"
 msgid "PadLock Hash Engine"
 msgstr "PadLock hash-motor"
 
-#. !/flag:phe_en
 msgctxt "x86-flag"
 msgid "PHE enabled"
 msgstr "A PHE funkció engedélyezve"
 
-#. !/flag:pmm
 msgctxt "x86-flag"
 msgid "PadLock Montgomery Multiplier"
 msgstr "PadLock Montgomery szorzó"
 
-#. !/flag:pmm_en
 msgctxt "x86-flag"
 msgid "PMM enabled"
 msgstr "A PMM engedélyezve"
 
-#. !/flag:lahf_lm
 msgctxt "x86-flag"
 msgid "Load AH from Flags (LAHF) and Store AH into Flags (SAHF) in long mode"
 msgstr ""
@@ -4362,37 +3935,30 @@ msgstr ""
 "regiszterbe tölti, a SAHF utasítás pedig az AH regiszter tartalmát a Flags "
 "regiszterbe írja"
 
-#. !/flag:cmp_legacy
 msgctxt "x86-flag"
 msgid "If yes HyperThreading not valid"
 msgstr "Ha igen, a HyperThreading funkció nem érvényes"
 
-#. !/flag:svm
 msgctxt "x86-flag"
 msgid "\"Secure virtual machine\": AMD-V"
 msgstr "„Biztonságos virtuális gép” – MD-V"
 
-#. !/flag:extapic
 msgctxt "x86-flag"
 msgid "Extended APIC space"
 msgstr "Kiterjesztett APIC-tér"
 
-#. !/flag:cr8_legacy
 msgctxt "x86-flag"
 msgid "CR8 in 32-bit mode"
 msgstr "CR8 32 bites módban"
 
-#. !/flag:abm
 msgctxt "x86-flag"
 msgid "Advanced Bit Manipulation"
 msgstr "Haladó bitműveletek"
 
-#. !/flag:sse4a
 msgctxt "x86-flag"
 msgid "SSE-4A"
 msgstr "SSE-4A"
 
-#. !/flag:misalignsse
 msgctxt "x86-flag"
 msgid ""
 "indicates if a GP exception is generated when some legacy SSE instructions "
@@ -4401,12 +3967,10 @@ msgstr ""
 "Azt jelzi, hogy egy általános célú regiszter (GP) kivétel keletkezik-e, "
 "amikor bizonyos régebbi SSE-utasítások nem igazított adatokon működnek"
 
-#. !/flag:3dnowprefetch
 msgctxt "x86-flag"
 msgid "3DNow prefetch instructions"
 msgstr "3DNow előreolvasó utasítások"
 
-#. !/flag:osvw
 msgctxt "x86-flag"
 msgid ""
 "indicates OS Visible Workaround, which allows the OS to work around "
@@ -4415,681 +3979,546 @@ msgstr ""
 "azt jelzi, hogy az operációs rendszer alkalmaz egy megoldást a processzorban "
 "található hibákra."
 
-#. !/flag:ibs
 msgctxt "x86-flag"
 msgid "Instruction Based Sampling"
 msgstr "Instrukcióalapú mintavétel"
 
-#. !/flag:xop
 msgctxt "x86-flag"
 msgid "extended AVX instructions"
 msgstr "bővített AVX-utasítások"
 
-#. !/flag:skinit
 msgctxt "x86-flag"
 msgid "SKINIT/STGI instructions"
 msgstr "SKINIT/STGI használati útmutató"
 
-#. !/flag:wdt
 msgctxt "x86-flag"
 msgid "Watchdog timer"
 msgstr "Őrző időzítő"
 
-#. !/flag:lwp
 msgctxt "x86-flag"
 msgid "Light Weight Profiling"
 msgstr "Könnyű súlyú profilalkotás"
 
-#. !/flag:fma4
 msgctxt "x86-flag"
 msgid "4 operands MAC instructions"
 msgstr "4 operándusú MAC utasítások"
 
-#. !/flag:tce
 msgctxt "x86-flag"
 msgid "translation cache extension"
 msgstr "fordítási gyorsítótár-bővítmény"
 
-#. !/flag:nodeid_msr
 msgctxt "x86-flag"
 msgid "NodeId MSR"
 msgstr "Csomópontazonosító: MSR"
 
-#. !/flag:tbm
 msgctxt "x86-flag"
 msgid "Trailing Bit Manipulation"
 msgstr "Vezető bitmanipuláció"
 
-#. !/flag:topoext
 msgctxt "x86-flag"
 msgid "Topology Extensions CPUID leafs"
 msgstr "Topológia-kiterjesztések, CPUID levélstruktúrák"
 
-#. !/flag:perfctr_core
 msgctxt "x86-flag"
 msgid "Core Performance Counter Extensions"
 msgstr "Alapvető teljesítménymérő kiterjesztések"
 
-#. !/flag:perfctr_nb
 msgctxt "x86-flag"
 msgid "NB Performance Counter Extensions"
 msgstr "NB teljesítményfigyelő kiterjesztések"
 
-#. !/flag:bpext
 msgctxt "x86-flag"
 msgid "data breakpoint extension"
 msgstr "adat-szünetpont bővítmény"
 
-#. !/flag:ptsc
 msgctxt "x86-flag"
 msgid "performance time-stamp counter"
 msgstr "teljesítmény-idbélyeg-számláló"
 
-#. !/flag:perfctr_l2
 msgctxt "x86-flag"
 msgid "L2 Performance Counter Extensions"
 msgstr "L2 teljesítménymérő kiterjesztések"
 
-#. !/flag:mwaitx
 msgctxt "x86-flag"
 msgid "MWAIT extension (MONITORX/MWAITX)"
 msgstr "MWAIT kiterjesztés (MONITORX/MWAITX)"
 
-#. !/flag:cpb
 msgctxt "x86-flag"
 msgid "Intel CPUID Faulting"
 msgstr "Intel CPUID hiba"
 
-#. !/flag:cpb
 msgctxt "x86-flag"
 msgid "AMD Core Performance Boost"
 msgstr "AMD Core Performance Boost"
 
-#. !/flag:epb
 msgctxt "x86-flag"
 msgid "IA32_ENERGY_PERF_BIAS support"
 msgstr "IA32_ENERGY_PERF_BIAS támogatás"
 
-#. !/flag:hw_pstate
 msgctxt "x86-flag"
 msgid "AMD HW-PState"
 msgstr "AMD hardveres állapotkezelő"
 
-#. !/flag:proc_feedback
 msgctxt "x86-flag"
 msgid "AMD ProcFeedbackInterface"
 msgstr "AMD folyamat-visszajelző felület"
 
-#. !/flag:intel_pt
 msgctxt "x86-flag"
 msgid "Intel Processor Tracing"
 msgstr "Intel processzor-nyomkövetés"
 
-#. !/flag:pti
 msgctxt "x86-flag"
 msgid "Kernel PAge Table Isolation Enabled"
 msgstr "A kernel oldaltábla-szigetelés engedélyezve"
 
-#. !/flag:ibrs
 msgctxt "x86-flag"
 msgid "Set/clear IBRS on kernel entry/exit"
 msgstr "Állítsa/törölje az IBRS-t a kernel belépésekor/kilépésekor"
 
-#. !/flag:ssbd
 msgctxt "x86-flag"
 msgid "Speculative Store Bypass Disable"
 msgstr "Spekulatív adattár-átjárás letiltása"
 
-#. !/flag:ibrs
 msgctxt "x86-flag"
 msgid "Indirect Branch Restricted Speculation"
 msgstr "Közvetett ágban korlátozott spekuláció"
 
-#. !/flag:ibpb
 msgctxt "x86-flag"
 msgid "Indirect Branch Prediction Barrier without guaranteed RSB flush"
 msgstr ""
 "Közvetett ág-előrejelzési akadály, amely nem garantálja az RSB-tár "
 "tartalmának törlését"
 
-#. !/flag:stibp
 msgctxt "x86-flag"
 msgid "Single Thread Indirect Branch Predictors"
 msgstr "Egyetlen szálú, indirekt ágváltás-előrejelzők"
 
-#. !/flag:ibrs_enhanced
 msgctxt "x86-flag"
 msgid "Enhanced IBRS"
 msgstr "Fejlett IBRS"
 
-#. !/flag:tpr_shadow
 msgctxt "x86-flag"
 msgid "Intel TPR Shadow"
 msgstr "Intel TPR árnyékolás"
 
-#. !/flag:vnmi
 msgctxt "x86-flag"
 msgid "Intel Virtual NMI"
 msgstr "Intel virtuális NMI"
 
-#. !/flag:flexpriority
 msgctxt "x86-flag"
 msgid "Intel FlexPriority"
 msgstr "Intel FlexPriority"
 
-#. !/flag:ept
 msgctxt "x86-flag"
 msgid "Intel Extended Page Table"
 msgstr "Intel kiterjesztett oldal-táblázat"
 
-#. !/flag:vpid
 msgctxt "x86-flag"
 msgid "Intel Virtual Processor ID"
 msgstr "Intel virtuális processzorazonosító"
 
-#. !/flag:vmmcall
 msgctxt "x86-flag"
 msgid "prefer VMMCALL to VMCALL"
 msgstr "A VMMCALL-t részesítjük előnyben a VMCALL-lal szemben"
 
-#. !/flag:ept_ad
 msgctxt "x86-flag"
 msgid "Intel Extended Page Table access-dirty bit"
 msgstr "Intel kiterjesztett oldal tábla – hozzáférés-módosítás bit"
 
-#. !/flag:avx512_bf16
 msgctxt "x86-flag"
 msgid "AVX512 BFLOAT16 instructions"
 msgstr "AVX512 BFLOAT16 utasítások"
 
-#. !/flag:fsgsbase
 msgctxt "x86-flag"
 msgid "{RD/WR}{FS/GS}BASE instructions"
 msgstr "{RD/WR}{FS/GS} alapvető utasítások"
 
-#. !/flag:tsc_adjust
 msgctxt "x86-flag"
 msgid "TSC adjustment MSR"
 msgstr "TSC-beállítás, MSR"
 
-#. !/flag:sgx
 msgctxt "x86-flag"
 msgid "Software Guard Extensions"
 msgstr "Szoftveres védelmi kiterjesztések"
 
-#. !/flag:bmi1
 msgctxt "x86-flag"
 msgid "1st group bit manipulation extensions"
 msgstr "1. csoport: bitműveleti bővítmények"
 
-#. !/flag:hle
 msgctxt "x86-flag"
 msgid "Hardware Lock Elision"
 msgstr "Hardveres alapú zárak elhagyása"
 
-#. !/flag:avx2
 msgctxt "x86-flag"
 msgid "AVX2 instructions"
 msgstr "AVX2 utasítások"
 
-#. !/flag:smep
 msgctxt "x86-flag"
 msgid "Supervisor Mode Execution Protection"
 msgstr "Felügyelői módú végrehajtásvédelem"
 
-#. !/flag:bmi2
 msgctxt "x86-flag"
 msgid "2nd group bit manipulation extensions"
 msgstr "A 2. csoport: bitműveleti bővítmények"
 
-#. !/flag:erms
 msgctxt "x86-flag"
 msgid "Enhanced REP MOVSB/STOSB"
 msgstr "Fejlett REP MOVSB/STOSB utasítások"
 
-#. !/flag:invpcid
 msgctxt "x86-flag"
 msgid "Invalidate Processor Context ID"
 msgstr "Érvénytelenítse a processzor-kontextus azonosítóját"
 
-#. !/flag:invpcid_single
 msgctxt "x86-flag"
 msgid "Invalidate Processor Context ID (Single)"
 msgstr "Érvénytelenítse a processzor-kontextus azonosítóját (egyes példány)"
 
-#. !/flag:rtm
 msgctxt "x86-flag"
 msgid "Restricted Transactional Memory"
 msgstr "Korlátozott tranzakciós memória"
 
-#. !/flag:cqm
 msgctxt "x86-flag"
 msgid "Cache QoS Monitoring"
 msgstr "A gyorsítótár QoS-figyelése"
 
-#. !/flag:mpx
 msgctxt "x86-flag"
 msgid "Memory Protection Extension"
 msgstr "Memóriavédelmi kiterjesztés"
 
-#. !/flag:avx512f
 msgctxt "x86-flag"
 msgid "AVX-512 foundation"
 msgstr "AVX-512 alapjai"
 
-#. !/flag:avx512dq
 msgctxt "x86-flag"
 msgid "AVX-512 Double/Quad instructions"
 msgstr "AVX-512 dupla/négyes utasítások"
 
-#. !/flag:rdseed
 msgctxt "x86-flag"
 msgid "The RDSEED instruction"
 msgstr "Az RDSEED utasítás"
 
-#. !/flag:adx
 msgctxt "x86-flag"
 msgid "The ADCX and ADOX instructions"
 msgstr "Az ADCX és ADOX utasítások"
 
-#. !/flag:smap
 msgctxt "x86-flag"
 msgid "Supervisor Mode Access Prevention"
 msgstr "A felügyelői módhoz való hozzáférés megakadályozása"
 
-#. !/flag:avx512ifma
 msgctxt "x86-flag"
 msgid "AVX-512 Integer Fused Multiply-Add instructions"
 msgstr ""
 "AVX-512 egész számokra optimalizált, fúzionált szorzás-összeadás utasítások"
 
-#. !/flag:clflushopt
 msgctxt "x86-flag"
 msgid "CLFLUSHOPT instruction"
 msgstr "CLFLUSHOPT utasítás"
 
-#. !/flag:clwb
 msgctxt "x86-flag"
 msgid "CLWB instruction"
 msgstr "CLWB utasítás"
 
-#. !/flag:avx512pf
 msgctxt "x86-flag"
 msgid "AVX-512 Prefetch"
 msgstr "AVX-512 előreolvasás"
 
-#. !/flag:avx512er
 msgctxt "x86-flag"
 msgid "AVX-512 Exponential and Reciprocal"
 msgstr "AVX-512: Exponenciális és reciprok függvények"
 
-#. !/flag:avx512cd
 msgctxt "x86-flag"
 msgid "AVX-512 Conflict Detection"
 msgstr "AVX-512 ütközésérzékelés"
 
-#. !/flag:sha_ni
 msgctxt "x86-flag"
 msgid "SHA1/SHA256 Instruction Extensions"
 msgstr "SHA1/SHA256 utasításhalmaz-bővítmények"
 
-#. !/flag:avx512bw
 msgctxt "x86-flag"
 msgid "AVX-512 Byte/Word instructions"
 msgstr "AVX-512 byte- és szó-műveletekhez használt utasítások"
 
-#. !/flag:avx512vl
 msgctxt "x86-flag"
 msgid "AVX-512 128/256 Vector Length extensions"
 msgstr "AVX-512 128/256 bites hosszúságú vektoros utasításkészlet-bővítmények"
 
-#. !/flag:md_clear
 msgctxt "x86-flag"
 msgid "VERW clears CPU buffers"
 msgstr "A VERW kiüríti a CPU puffereit"
 
-#. !/flag:flush_l1d
 msgctxt "x86-flag"
 msgid "Flush L1D cache"
 msgstr "Ürítsd ki az L1D gyorsítótárat"
 
-#. !/flag:arch_capabilities
 msgctxt "x86-flag"
 msgid "IA32_ARCH_CAPABILITIES MSR (Intel)"
 msgstr "IA32_ARCH_CAPABILITIES MSR (Intel)"
 
-#. !/flag:xsaveopt
 msgctxt "x86-flag"
 msgid "Optimized XSAVE"
 msgstr "Optimalizált XSAVE"
 
-#. !/flag:xsavec
 msgctxt "x86-flag"
 msgid "XSAVEC"
 msgstr "XSAVEC"
 
-#. !/flag:xgetbv1
 msgctxt "x86-flag"
 msgid "XGETBV with ECX = 1"
 msgstr "XGETBV, ahol ECX = 1"
 
-#. !/flag:xsaves
 msgctxt "x86-flag"
 msgid "XSAVES/XRSTORS"
 msgstr "XSAVES/XRSTORS"
 
-#. !/flag:cqm_llc
 msgctxt "x86-flag"
 msgid "LLC QoS"
 msgstr "LLC QoS"
 
-#. !/flag:cqm_occup_llc
 msgctxt "x86-flag"
 msgid "LLC occupancy monitoring"
 msgstr ""
 "Korlátozott felelősségű társaságok által használt helyiségfoglalás-figyelő "
 "rendszer"
 
-#. !/flag:cqm_mbm_total
 msgctxt "x86-flag"
 msgid "LLC total MBM monitoring"
 msgstr "Az LLC által végzett teljes MBM-ellenőrzés"
 
-#. !/flag:cqm_mbm_local
 msgctxt "x86-flag"
 msgid "LLC local MBM monitoring"
 msgstr "A helyi MBM-rendszer működtetése egy LLC-n belül"
 
-#. !/flag:split_lock_detect
 msgctxt "x86-flag"
 msgid "AC for split lock"
 msgstr "AC a kettős zár számára"
 
-#. !/flag:clzero
 msgctxt "x86-flag"
 msgid "CLZERO instruction"
 msgstr "CLZERO utasítás"
 
-#. !/flag:irperf
 msgctxt "x86-flag"
 msgid "instructions retired performance counter"
 msgstr "utasítások, melyek a régebbi teljesítménymérőkhöz tartoznak"
 
-#. !/flag:xsaveerptr
 msgctxt "x86-flag"
 msgid "Always save/restore FP error pointers"
 msgstr "Mindig mentsd és állítsd vissza a lebegőpontos hibamutatókat"
 
-#. !/flag:wbnoinvd
 msgctxt "x86-flag"
 msgid "WBNOINVD instruction"
 msgstr "WBNOINVD utasítás"
 
-#. !/flag:dtherm
 msgctxt "x86-flag"
 msgid "digital thermal sensor"
 msgstr "digitális hőmérséklet-érzékelő"
 
-#. !/flag:ida
 msgctxt "x86-flag"
 msgid "Intel Dynamic Acceleration"
 msgstr "Intel dinamikus gyorsítás"
 
-#. !/flag:arat
 msgctxt "x86-flag"
 msgid "Always Running APIC Timer"
 msgstr "Az APIC időzítője mindig fut"
 
-#. !/flag:pln
 msgctxt "x86-flag"
 msgid "Intel Power Limit Notification"
 msgstr "Intel teljesítménykorlátozási értesítés"
 
-#. !/flag:pts
 msgctxt "x86-flag"
 msgid "Intel Package Thermal Status"
 msgstr "Intel processzor hőmérsékleti állapota"
 
-#. !/flag:hwp
 msgctxt "x86-flag"
 msgid "Intel Hardware P-states"
 msgstr "Intel hardveres P-állapotok"
 
-#. !/flag:hwp_notify
 msgctxt "x86-flag"
 msgid "HWP notification"
 msgstr "HWP értesítés"
 
-#. !/flag:hwp_act_window
 msgctxt "x86-flag"
 msgid "HWP Activity Window"
 msgstr "HWP tevékenységablak"
 
-#. !/flag:hwp_epp
 msgctxt "x86-flag"
 msgid "HWP Energy Performance Preference"
 msgstr "HWP energiahatékonysági előnyök"
 
-#. !/flag:hwp_pkg_req
 msgctxt "x86-flag"
 msgid "HWP package-level request"
 msgstr "HWP csomag szintű kérés"
 
-#. !/flag:npt
 msgctxt "x86-flag"
 msgid "AMD Nested Page Table support"
 msgstr "AMD beágyazott oldal tábla támogatás"
 
-#. !/flag:lbrv
 msgctxt "x86-flag"
 msgid "AMD LBR Virtualization support"
 msgstr "AMD LBR virtualizációs támogatás"
 
-#. !/flag:svm_lock
 msgctxt "x86-flag"
 msgid "AMD SVM locking MSR"
 msgstr "AMD SVM zárolási MSR"
 
-#. !/flag:nrip_save
 msgctxt "x86-flag"
 msgid "AMD SVM next_rip save"
 msgstr "AMD SVM, a következő utasítás címének mentése"
 
-#. !/flag:tsc_scale
 msgctxt "x86-flag"
 msgid "AMD TSC scaling support"
 msgstr "AMD TSC skálázási támogatás"
 
-#. !/flag:vmcb_clean
 msgctxt "x86-flag"
 msgid "AMD VMCB clean bits support"
 msgstr "AMD VMCB tisztító bitek támogatása"
 
-#. !/flag:flushbyasid
 msgctxt "x86-flag"
 msgid "AMD flush-by-ASID support"
 msgstr "AMD támogatja az ASID-alapú gyorsítótár-ürítést"
 
-#. !/flag:decodeassists
 msgctxt "x86-flag"
 msgid "AMD Decode Assists support"
 msgstr "Az AMD dekódolási funkciói támogatottak"
 
-#. !/flag:pausefilter
 msgctxt "x86-flag"
 msgid "AMD filtered pause intercept"
 msgstr "AMD: szűrt szünet-leállás"
 
-#. !/flag:pfthreshold
 msgctxt "x86-flag"
 msgid "AMD pause filter threshold"
 msgstr "AMD zajszűrő küszöbérték"
 
-#. !/flag:avic
 msgctxt "x86-flag"
 msgid "Virtual Interrupt Controller"
 msgstr "Virtuális megszakításvezérlő"
 
-#. !/flag:v_vmsave_vmload
 msgctxt "x86-flag"
 msgid "Virtual VMSAVE VMLOAD"
 msgstr "Virtuális VMSAVE, VMLOAD"
 
-#. !/flag:avx512vbmi
 msgctxt "x86-flag"
 msgid "AVX512 Vector Bit Manipulation instructions"
 msgstr "AVX512 vektoros bitműveleti utasítások"
 
-#. !/flag:umip
 msgctxt "x86-flag"
 msgid "User Mode Instruction Protection"
 msgstr "Felhasználói módú utasításvédelem"
 
-#. !/flag:pku
 msgctxt "x86-flag"
 msgid "Protection Keys for Userspace"
 msgstr "Védelmi kulcsok a felhasználói térben"
 
-#. !/flag:ospke
 msgctxt "x86-flag"
 msgid "OS Protection Keys Enable"
 msgstr "Az operációs rendszer védelmi kulcsainak engedélyezése"
 
-#. !/flag:avx512_vbmi2
 msgctxt "x86-flag"
 msgid "Additional AVX512 Vector Bit Manipulation instructions"
 msgstr "További AVX512 vektoros bitműveleti utasítások"
 
-#. !/flag:gfni
 msgctxt "x86-flag"
 msgid "Galois Field New instructions"
 msgstr "Galois-mező – Új utasítások"
 
-#. !/flag:vaes
 msgctxt "x86-flag"
 msgid "Vector AES"
 msgstr "Vektor AES"
 
-#. !/flag:vpclmulqdq
 msgctxt "x86-flag"
 msgid "Carry-Less Multiplication Double QuadWord"
 msgstr "Kisebb hordozással történő szorzás, dupla квадворд"
 
-#. !/flag:avx512_vnni
 msgctxt "x86-flag"
 msgid "Vector Neural Network Instructions"
 msgstr "Vektoros neurális hálózatok használati útmutatója"
 
-#. !/flag:avx512_bitalg
 msgctxt "x86-flag"
 msgid "Support for VPOPCNT[B,W] and VPSHUF-BITQMB instructions"
 msgstr "Támogatás a VPOPCNT[B,W] és a VPSHUF-BITQMB utasításokhoz"
 
-#. !/flag:avx512_vpopcntdq
 msgctxt "x86-flag"
 msgid "POPCNT for vectors of DW/DQ"
 msgstr "POPCNT a DW/DQ típusú vektorokhoz"
 
-#. !/flag:rdpid
 msgctxt "x86-flag"
 msgid "RDPID instruction"
 msgstr "RDPID utasítás"
 
-#. !/flag:sgx_lc
 msgctxt "x86-flag"
 msgid "Software Guard Extensions Launch Control"
 msgstr "Szoftveres védelemhez használt kiterjesztések indításvezérlése"
 
-#. !/flag:overflow_recov
 msgctxt "x86-flag"
 msgid "MCA overflow recovery support"
 msgstr "Támogatás az MCA-túlfutásból való helyreállításhoz"
 
-#. !/flag:succor
 msgctxt "x86-flag"
 msgid "uncorrectable error containment and recovery"
 msgstr "kijavíthatatlan hibák kezelése és a rendszer helyreállítása"
 
-#. !/flag:smca
 msgctxt "x86-flag"
 msgid "Scalable MCA"
 msgstr "Skálázható MCA"
 
-#. !/flag:fsrm
 msgctxt "x86-flag"
 msgid "Fast Short Rep Mov"
 msgstr "Gyors, rövid ismétlések"
 
-#. !/bug:f00f
 msgctxt "x86-flag"
 msgid "Intel F00F bug"
 msgstr "Intel F00F hiba"
 
-#. !/bug:fdiv
 msgctxt "x86-flag"
 msgid "FPU FDIV"
 msgstr "Lebegőpontos egység, osztás művelet"
 
-#. !/bug:coma
 msgctxt "x86-flag"
 msgid "Cyrix 6x86 coma"
 msgstr "Cyrix 6x86, a múlt időben"
 
-#. !/bug:tlb_mmatch
 msgctxt "x86-flag"
 msgid "AMD Erratum 383"
 msgstr "AMD hibaértesítő 383. szám"
 
-#. !/bug:apic_c1e
-#. !/bug:amd_e400
 msgctxt "x86-flag"
 msgid "AMD Erratum 400"
 msgstr "AMD hibaértesítő 400"
 
-#. !/bug:11ap
 msgctxt "x86-flag"
 msgid "Bad local APIC aka 11AP"
 msgstr "Hibás helyi APIC, más néven 11AP"
 
-#. !/bug:fxsave_leak
 msgctxt "x86-flag"
 msgid "FXSAVE leaks FOP/FIP/FOP"
 msgstr "Az FXSAVE parancs FOP/FIP/FOP memóriaszivárgást okoz"
 
-#. !/bug:clflush_monitor
 msgctxt "x86-flag"
 msgid "AAI65, CLFLUSH required before MONITOR"
 msgstr ""
 "AAI65: A MONITOR használata előtt a CLFLUSH parancsot kell végrehajtani"
 
-#. !/bug:sysret_ss_attrs
 msgctxt "x86-flag"
 msgid "SYSRET doesn't fix up SS attrs"
 msgstr "A SYSRET nem javítja ki az SS attribútumokat"
 
-#. !/bug:espfix
 msgctxt "x86-flag"
 msgid "IRET to 16-bit SS corrupts ESP/RSP high bits"
 msgstr ""
 "Az IRET utasítás 16 bites SS-re váltásakor az ESP/RSP legfelső bitei "
 "sérülhetnek"
 
-#. !/bug:null_seg
 msgctxt "x86-flag"
 msgid "Nulling a selector preserves the base"
 msgstr "Egy kiválasztó érvénytelenítésével az alapérték megmarad"
 
-#. !/bug:swapgs_fence
 msgctxt "x86-flag"
 msgid "SWAPGS without input dep on GS"
 msgstr "SWAPGS, anélkül, hogy a GS-re támaszkodna"
 
-#. !/bug:monitor
 msgctxt "x86-flag"
 msgid "IPI required to wake up remote CPU"
 msgstr "IPI szükséges a távoli processzor felébresztéséhez"
 
-#. !/bug:cpu_insecure & bug:cpu_meltdown
 msgctxt "x86-flag"
 msgid ""
 "CPU is affected by meltdown attack and needs kernel page table isolation"
@@ -5097,180 +4526,147 @@ msgstr ""
 "A CPU érintett a Meltdown nevű támadásban, ezért kernel oldali oldaltábla-"
 "szigetelésre van szükség"
 
-#. !/bug:spectre_v1
 msgctxt "x86-flag"
 msgid "CPU is affected by Spectre variant 1 attack with conditional branches"
 msgstr ""
 "A processzor érintett a Spectre típusú támadás 1-es variánsában, amely "
 "feltételes elágazásokat használ"
 
-#. !/bug:spectre_v2
 msgctxt "x86-flag"
 msgid "CPU is affected by Spectre variant 2 attack with indirect branches"
 msgstr ""
 "A processzor érintett a Spectre típusú támadás 2-es variánsában, amely "
 "indirekt elágazásokat használ"
 
-#. !/bug:spec_store_bypass
 msgctxt "x86-flag"
 msgid "CPU is affected by speculative store bypass attack"
 msgstr "A CPU sérülékeny a spekulatív tároló-átirányítási támadásra"
 
-#. !/bug:l1tf
 msgctxt "x86-flag"
 msgid "CPU is affected by L1 Terminal Fault"
 msgstr "A processzor L1-es terminális hibát jelez"
 
-#. !/bug:mds
 msgctxt "x86-flag"
 msgid "CPU is affected by Microarchitectual data sampling"
 msgstr "A CPU-t a mikroarchitektúrában végzett adattömörítés befolyásolja"
 
-#. !/bug:swapgs
 msgctxt "x86-flag"
 msgid "CPU is affected by speculation through SWAPGS"
 msgstr "A CPU-t a SWAPGS utasítás által végzett spekulatív végrehajtás érinti"
 
-#. !/bug:itlb_multihit
 msgctxt "x86-flag"
 msgid "CPU may incur MCE during certain page attribute changes"
 msgstr ""
 "A processzor bizonyos oldalattribútum-módosítások során MCE-t (Machine Check "
 "Exception) okozhat"
 
-#. !/bug:srbds
 msgctxt "x86-flag"
 msgid "CPU may leak RNG bits if not mitigated"
 msgstr ""
 "A processzor véletlenszám-generátorának bitei kiszivároghatnak, ha nem "
 "alkalmaznak megfelelő intézkedéseket"
 
-#. !/bug:mmio_stale_data
 msgctxt "x86-flag"
 msgid "CPU is affected by Proccesor MMIO Stale Data vulnerbilities"
 msgstr ""
 "A processzor érintett a Processzor MMIO-val kapcsolatos adatfrissítési "
 "problémák által"
 
-#. !/bug:mmio_unknown
 msgctxt "x86-flag"
 msgid "MMIO State Data status is unknown"
 msgstr "Az MMIO állapotadatok állapota ismeretlen"
 
-#. !/bug:retbleed
 msgctxt "x86-flag"
 msgid "CPU is affected by RETBleed"
 msgstr "A CPU érintett a RETBleed sebezhetőség által"
 
-#. !/bug:eibrs_pbrsb
 msgctxt "x86-flag"
 msgid "EIBRS is vulnerable to Post Barrier Address Predictions"
 msgstr "Az EIBRS sebezhető a Barrier utáni címek előrejelzésével szemben"
 
-#. !/bug:gds
 msgctxt "x86-flag"
 msgid "CPU is affected by Gather Data Sampling"
 msgstr "A CPU-t befolyásolja az adatmintavételezés"
 
-#. !/bug:srso
 msgctxt "x86-flag"
 msgid "AMD BTB untrain RETs"
 msgstr "AMD: a BTB-táblázatban található RET-értékek törlése"
 
-#. !/bug:bhi
 msgctxt "x86-flag"
 msgid "CPU is affected by Branch History Injection"
 msgstr ""
 "A CPU sérülékennyé válik a Branch History Injection támadásával szemben"
 
-#. !/bug:ibpb_no_ret
 msgctxt "x86-flag"
 msgid "IBPB omits return target predictions"
 msgstr "Az IBPB nem tesz közzé előrejelzéseket a várható hozamokról"
 
-#. !/bug:spectre_v2_user
 msgctxt "x86-flag"
 msgid "CPU is affected by Spectre variant 2 attack between user processes"
 msgstr ""
 "A CPU érintett a Spectre típusú támadás 2-es változata által, amely a "
 "felhasználói folyamatok között terjed"
 
-#. !/bug:its
 msgctxt "x86-flag"
 msgid "CPU is affected by Indirect Target Selection"
 msgstr "A CPU-t érinti az indirekt célpontválasztás"
 
-#. !/bug:its_native_only
 msgctxt "x86-flag"
 msgid "CPU is affected by ITS, VMX is not affected"
 msgstr "A CPU-t érinti az ITS, a VMX-et nem"
 
-#. !/bug:tsa
 msgctxt "x86-flag"
 msgid "CPU is affected by Transient Scheduler Attacks"
 msgstr "A processzor érintett a pillanatnyi ütemezőre irányuló támadásokban"
 
-#. !/bug:vmscape
 msgctxt "x86-flag"
 msgid "CPU is affected by VMSCAPE attacks from guests"
 msgstr "A CPU érintett a vendégrendszerekből érkező VMSCAPE-támadások által"
 
-#. !/flag:pm:ts
 msgctxt "x86-flag"
 msgid "temperature sensor"
 msgstr "hőmérséklet-érzékelő"
 
-#. !/flag:pm:fid
 msgctxt "x86-flag"
 msgid "frequency id control"
 msgstr "frekvenciaazonosító-vezérlés"
 
-#. !/flag:pm:vid
 msgctxt "x86-flag"
 msgid "voltage id control"
 msgstr "feszültség-azonosító vezérlés"
 
-#. !/flag:pm:ttp
 msgctxt "x86-flag"
 msgid "thermal trip"
 msgstr "hőmérséklet-függő kioldás"
 
-#. !/flag:pm:tm
 msgctxt "x86-flag"
 msgid "hardware thermal control"
 msgstr "hardveres hőmérséklet-szabályozás"
 
-#. !/flag:pm:stc
 msgctxt "x86-flag"
 msgid "software thermal control"
 msgstr "szoftveres hőmérséklet-szabályozás"
 
-#. !/flag:pm:100mhzsteps
 msgctxt "x86-flag"
 msgid "100 MHz multiplier control"
 msgstr "100 MHz-es frekvenciaszorzó vezérlés"
 
-#. !/flag:pm:hwpstate
 msgctxt "x86-flag"
 msgid "hardware P-state control"
 msgstr "hardveres P-állapot-vezérlés"
 
-#. !/flag:pm:cpb
 msgctxt "x86-flag"
 msgid "core performance boost"
 msgstr "A teljesítmény jelentős mértékű növelése"
 
-#. !/flag:pm:eff_freq_ro
 msgctxt "x86-flag"
 msgid "Readonly aperf/mperf"
 msgstr "Csak olvasható: aperf/mperf"
 
-#. !/flag:pm:proc_feedback
 msgctxt "x86-flag"
 msgid "processor feedback interface"
 msgstr "processzor-visszacsatolási felület"
 
-#. !/flag:pm:acc_power
 msgctxt "x86-flag"
 msgid "accumulated power mechanism"
 msgstr "felhalmozott energiamechanizmus"
@@ -5337,6 +4733,9 @@ msgstr "Célállomás/átjáró"
 
 msgid "Mask"
 msgstr "Maszk"
+
+msgid "Network"
+msgstr "Hálózat"
 
 msgid "Gathers information about this computer's network connection"
 msgstr "Adatok összegyűjtése a számítógép hálózati kapcsolatairól"
@@ -5525,8 +4924,458 @@ msgstr "(Nincs megadva)"
 msgid "Broadcast Address"
 msgstr "Műsorszórási cím"
 
-msgid "RAM"
-msgstr "RAM"
+msgid "Benchmark stopped"
+msgstr "A benchmark leállt"
+
+msgid "Benchmark failed. Check that the required tools are installed."
+msgstr ""
+"A benchmark sikertelen. Ellenőrizze, hogy a szükséges eszközök telepítve "
+"vannak-e."
+
+msgid "Running benchmark…"
+msgstr "Benchmark futtatása…"
+
+msgid "_Stop"
+msgstr "Leállítás"
+
+msgid "System information and benchmarks for UFlinux, based on HardInfo2."
+msgstr ""
+"Rendszerinformációk és benchmarkok a(z) UFlinux rendszerhez, a HardInfo2 "
+"alapú."
+
+msgid "Packaging by:"
+msgstr "A csomagok készítői:"
+
+msgid "Upstream project"
+msgstr "Eredeti projekt"
+
+msgid "_Generate Report"
+msgstr "_Jelentés készítése"
+
+msgid "_Download Data…"
+msgstr "Adatok letöltése…"
+
+msgid "_Copy to Clipboard"
+msgstr "_Másolás a vágólapra"
+
+msgid "Search _Pages"
+msgstr "_Oldalak keresése"
+
+msgid "_Refresh"
+msgstr "_Frissítés"
+
+msgid "Show _Side Pane"
+msgstr "Oldalsáv megjelenítése"
+
+msgid "_Search"
+msgstr "Keresés"
+
+msgid "Download Data on _Startup"
+msgstr "Adatok letöltése _indításkor"
+
+msgid "Project _Website"
+msgstr "Projekt _honlap"
+
+msgid "HardInfo2 User _Guide"
+msgstr "HardInfo2 felhasználói _kalauz"
+
+msgid "Open in _Store"
+msgstr "Megnyitás az _Áruházban"
+
+msgid "_Report bug"
+msgstr "_Hibabejelentés"
+
+msgid "_About System Information"
+msgstr "Rendszerinformáció _névjegy"
+
+msgid "_Quit"
+msgstr "_Kilépés"
+
+msgid "Overview"
+msgstr "Áttekintés"
+
+msgid "Toggle Sidebar"
+msgstr "Oldalsáv átkapcsolása"
+
+msgid "Main Menu"
+msgstr "Főmenü"
+
+msgid "Find in Table"
+msgstr "Keresés a táblázatban"
+
+msgid "Find in table"
+msgstr "Keresés a táblázatban"
+
+msgid "Search pages"
+msgstr "Oldalak keresése"
+
+msgid "No matching pages"
+msgstr "Nincs egyező oldal"
+
+msgid "Could not generate the report"
+msgstr "Nem sikerült létrehozni a jelentést"
+
+msgid "Could not save report"
+msgstr "Nem sikerült menteni a jelentést"
+
+msgid "_Close"
+msgstr "Bezárás"
+
+msgid "Report saved"
+msgstr "Jelentés mentve"
+
+msgid "Open"
+msgstr "Megnyitás"
+
+msgid "Generating report…"
+msgstr "Jelentés létrehozása…"
+
+msgid "Save Report"
+msgstr "Jelentés mentése"
+
+msgid "Generate Report"
+msgstr "Jelentés"
+
+msgid "_Save…"
+msgstr "_Mentés…"
+
+msgid "Plain Text"
+msgstr "Szöveges"
+
+msgid "Shell Dump"
+msgstr "Parancssori mentés"
+
+msgid "Format"
+msgstr "Formátum"
+
+msgid "Sections"
+msgstr "Szakaszok"
+
+msgid ""
+"Reports may contain personal data. Only existing benchmark results are "
+"included."
+msgstr ""
+"A jelentések személyes adatokat tartalmazhatnak. Csak a meglévő benchmark-"
+"eredmények kerülnek bele."
+
+msgid "All"
+msgstr "Összes"
+
+msgid "No matches"
+msgstr "Nincs találat"
+
+msgid "Copied to clipboard"
+msgstr "Vágólapra másolva"
+
+msgid "Copy All Text"
+msgstr "Összes szöveg másolása"
+
+msgid "Copy Selected Row"
+msgstr "Kiválasztott sor másolása"
+
+msgid "Copy All Rows"
+msgstr "Összes sor másolása"
+
+msgid "URL"
+msgstr "URL"
+
+msgid "Support URL"
+msgstr "Támogatási URL"
+
+msgid "Wikipedia"
+msgstr "Wikipedia"
+
+msgid "Progress"
+msgstr "Folyamat"
+
+msgid "Extra1"
+msgstr "Kiegészítő oszlop 1"
+
+msgid "Extra2"
+msgstr "Kiegészítő oszlop 2"
+
+msgid "Unavailable"
+msgstr "Nem érhető el"
+
+msgid "No information available"
+msgstr "Nincs elérhető információ"
+
+msgid "System Overview"
+msgstr "Rendszeráttekintés"
+
+msgid "Hardware"
+msgstr "Hardver"
+
+msgid "Software"
+msgstr "Szoftver"
+
+msgid "Information unavailable"
+msgstr "Az információ nem érhető el"
+
+msgid "Dismiss"
+msgstr "Elvetés"
+
+msgid "Run Benchmark"
+msgstr "Benchmark futtatása"
+
+msgid "No data available"
+msgstr "Nincs elérhető adat"
+
+msgid "No entries were found for this section. Refresh to check again."
+msgstr ""
+"Nem található bejegyzés ehhez a szakaszhoz. Frissítsen az újrapróbáláshoz."
+
+#, c-format
+msgid "Invalid download for %s"
+msgstr "Érvénytelen letöltés a(z) %s elemhez"
+
+msgid "Data downloaded"
+msgstr "A letöltött adatok"
+
+msgid "Cancel"
+msgstr "Mégse"
+
+msgid "Download Data"
+msgstr "Adatok letöltése"
+
+msgid "Download"
+msgstr "Letöltés"
+
+msgid ""
+"Download databases from HardInfo2. Hardware details and benchmark results "
+"stay on this computer."
+msgstr ""
+"Adatbázisok letöltése a HardInfo2 programból. A hardver részletei és a "
+"benchmark eredmények ezen a számítógépen maradnak."
+
+#~ msgid "Error"
+#~ msgstr "Hiba"
+
+#~ msgid "Warning"
+#~ msgstr "Figyelem!"
+
+#~ msgid "Fatal Error"
+#~ msgstr "Végzetes hiba"
+
+#~ msgid "user note attached to benchmark results. Group-MachineName-ServerReq"
+#~ msgstr ""
+#~ "Felhasználói megjegyzés a teljesítményteszt eredményeihez csatolva. "
+#~ "Csoport-Gépenv-Szerverigény"
+
+#~ msgid ""
+#~ "User Note invalid (letters+numbers Group-MachineName-ServerReq)\n"
+#~ "User Note params are optional and usernote can be left blank.\n"
+#~ "Have only a group, group-MachineName and also a special request to server "
+#~ "for the return benchmark data from server\n"
+#~ msgstr ""
+#~ "Felhasználói megjegyzés: érvénytelen (betűk+számok, csoport-gépenv-"
+#~ "szerverigény)\n"
+#~ "A felhasználói megjegyzés paraméterei opcionálisak, és a felhasználói "
+#~ "megjegyzés mező üresen is hagyható.\n"
+#~ "Csak egy csoport, egy csoport-gépenv, valamint egy különleges kérés a "
+#~ "szerver felé, hogy a szerver adja vissza a teljesítményadatokat\n"
+
+#~ msgid "Check Update Version"
+#~ msgstr "Ellenőrizze a frissítés verzióját"
+
+#~ msgid "System Information and Benchmark"
+#~ msgstr "Rendszer-információ és teljesítménymérés"
+
+#~ msgid ""
+#~ "HardInfo2 is free software; you can redistribute it and/or modify it "
+#~ "under the terms of the GNU General Public License as published by the "
+#~ "Free Software Foundation, version 2 or later.\n"
+#~ "\n"
+#~ "This program is distributed in the hope that it will be useful, but "
+#~ "WITHOUT ANY WARRANTY; without even the implied warranty of "
+#~ "MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General "
+#~ "Public License for more details.\n"
+#~ "\n"
+#~ "You should have received a copy of the GNU General Public License along "
+#~ "with this program; if not, write to the Free Software Foundation, Inc., "
+#~ "51 Franklin St, Fifth Floor, Boston, MA  02110-1301 USA"
+#~ msgstr ""
+#~ "A HardInfo2 ingyenes szoftver; terjesztheti és/vagy módosíthatja a GNU "
+#~ "általános nyilvános licenc feltételei szerint, amelyet a Free Software "
+#~ "Foundation tett közzé, 2. vagy újabb verzióban.\n"
+#~ "\n"
+#~ "Ez a program azzal a reménnyel kerül terjesztésre, hogy hasznos lesz, de "
+#~ "BÁRMILYEN GARANCIA NÉLKÜL; még a kereskedelmi forgalomra alkalmasságra "
+#~ "vagy egy adott célra való alkalmasságra vonatkozó hallgatólagos garancia "
+#~ "nélkül is. További részletekért tekintse meg a GNU általános nyilvános "
+#~ "licencet.\n"
+#~ "\n"
+#~ "A GNU általános nyilvános licenc egy példányát a programmal együtt "
+#~ "kellett volna kapnia; ha ez nem történt meg, írjon a Free Software "
+#~ "Foundation, Inc.-nek, 51 Franklin St, Fifth Floor, Boston, MA 02110-1301 "
+#~ "USA címre"
+
+#~ msgid "_Synchronize"
+#~ msgstr "Fel_töltés"
+
+#~ msgid "HardInfo2 _Web Site"
+#~ msgstr "HardInfo2 – weboldal"
+
+#~ msgid "_Help - User Guide"
+#~ msgstr "Súgó – Felhasználói kézikönyv"
+
+#~ msgid "_Update HardInfo2"
+#~ msgstr "_Frissítse a HardInfo2-t_"
+
+#~ msgid "_About HardInfo2"
+#~ msgstr "_Névjegy"
+
+#~ msgid "Synchronize"
+#~ msgstr "Feltöltés"
+
+#~ msgid "Search"
+#~ msgstr "Keresés"
+
+#~ msgid "Save File"
+#~ msgstr "Fájl mentése"
+
+#~ msgid "Cannot create ReportContext. Programming bug?"
+#~ msgstr "Nem lehet létrehozni a ReportContext objektumot. Programozási hiba?"
+
+#~ msgid "_No"
+#~ msgstr "_Nem"
+
+#~ msgid "_Open"
+#~ msgstr "_Megnyitás"
+
+#~ msgid "Open the report with your web browser?"
+#~ msgstr "Megnyitja a jelentést böngészőben?"
+
+#~ msgid "Generating report..."
+#~ msgstr "Jelentés létrehozása..."
+
+#~ msgid "Report saved."
+#~ msgstr "A jelentés mentve."
+
+#~ msgid "Error while creating the report."
+#~ msgstr "Hiba történt a jelentés létrehozása közben."
+
+#~ msgid ""
+#~ "<big><b>Generate Report</b></big>\n"
+#~ "Please choose the information that you wish to view in your report:"
+#~ msgstr ""
+#~ "<big><b>Jelentés készítése a rendszerről</b></big>\n"
+#~ "Kérem, válassza ki mely elemek szerepeljenek a jelentésben:"
+
+#~ msgid "Select _None"
+#~ msgstr "Egyik _sem"
+
+#~ msgid "Select _All"
+#~ msgstr "_Összes"
+
+#~ msgid "_Cancel"
+#~ msgstr "_Mégse"
+
+#~ msgid "_Generate"
+#~ msgstr "_Létrehozás"
+
+#~ msgid "Enter text to search, double-click to select all"
+#~ msgstr ""
+#~ "Írja be a keresni kívánt szöveget, duplakattintással jelölheti ki az "
+#~ "összeset"
+
+#~ msgid "Search not available"
+#~ msgstr "A keresés jelenleg nem elérhető"
+
+#, c-format
+#~ msgid "%s - System Information and Benchmark"
+#~ msgstr "%s – Rendszerinformációk és teljesítményteszt"
+
+#, c-format
+#~ msgid ""
+#~ "<b>Hardinfo2 not packaged correctly</b>\n"
+#~ "\n"
+#~ "Missing packages:\n"
+#~ "\n"
+#~ "%s\n"
+#~ "\n"
+#~ "Please fix by installing manually"
+#~ msgstr ""
+#~ "<b>A Hardinfo2 csomag nem lett megfelelően csomagolva</b>\n"
+#~ "\n"
+#~ "Hiányzó csomagok:\n"
+#~ "\n"
+#~ "%s\n"
+#~ "\n"
+#~ "Kérjük, javítsa a problémát manuális telepítéssel"
+
+#~ msgid "Copy selected row"
+#~ msgstr "Másold a kiválasztott sort"
+
+#~ msgid "Copy all rows"
+#~ msgstr "Másold ki az összes sort"
+
+#~ msgid "Copy all text"
+#~ msgstr "Másold ki az összes szöveget"
+
+#, c-format
+#~ msgid "<b>%s → Summary</b>"
+#~ msgstr "<b>%s → Összegzés</b>"
+
+#~ msgid "Updating..."
+#~ msgstr "Frissítés..."
+
+#~ msgid ""
+#~ "<big><b>Synchronize with Central Database</b></big>\n"
+#~ "The following information may be synchronized\n"
+#~ "with the HardInfo2 central database."
+#~ msgstr ""
+#~ "<big><b>Hardveradatok feltöltése központi adatbázisba</b></big>\n"
+#~ "Az alábbi adatok kerülnek feltöltésre a HardInfo2 adatbázisába."
+
+#~ msgid ""
+#~ "<big><b>Synchronizing</b></big>\n"
+#~ "This may take some time."
+#~ msgstr ""
+#~ "<big><b>Feltöltés</b></big>\n"
+#~ "Ez eltarthat egy ideig."
+
+#~ msgid "(canceled)"
+#~ msgstr "(megszakítva)"
+
+#~ msgid "(failed)"
+#~ msgstr "(sikertelen)"
+
+#~ msgid "Send benchmark results"
+#~ msgstr "Küldje el a teszteredményeket!"
+
+#~ msgid "User Note "
+#~ msgstr "Felhasználói megjegyzés"
+
+#~ msgid "Leave it default/blank or see "
+#~ msgstr "Hagyd az alapértelmezett/üres értéket, vagy nézd meg"
+
+#~ msgid "User Guide"
+#~ msgstr "Felhasználói kézikönyv"
+
+#~ msgid "Privacy Policy"
+#~ msgstr "Adatvédelmi irányelv"
+
+#, c-format
+#~ msgid "Synchronizing: %s"
+#~ msgstr "Szinkronizálás: %s"
+
+#, c-format
+#~ msgid "Benchmarking: <b>%s</b>."
+#~ msgstr "Összehasonlító elemzés: <b>%s</b>."
+
+#, c-format
+#~ msgid "Benchmarking: %s"
+#~ msgstr "Összehasonlító teszt: %s"
+
+#~ msgid ""
+#~ "Please do not move your mouse\n"
+#~ "or press any keys."
+#~ msgstr ""
+#~ "Kérjük, ne mozgassa az egeret, és ne nyomjon le semmilyen billentyűt."
+
+#~ msgid "Receive benchmark results"
+#~ msgstr "Érkeznek a teszteredmények"
 
 #~ msgid "Generate _Report"
 #~ msgstr "_Jelentés"
@@ -5593,182 +5442,3 @@ msgstr "RAM"
 
 #~ msgid "Stop"
 #~ msgstr "Megszakítás"
-
-msgid "Cancel"
-msgstr "Mégse"
-
-msgid "Overview"
-msgstr "Áttekintés"
-
-msgid "Software"
-msgstr "Szoftver"
-
-msgid "Deprecated. Benchmark uploads have been removed."
-msgstr "Elavult. A benchmark-feltöltések eltávolításra kerültek."
-
-msgid ""
-"The --user-note option is ignored. Benchmark uploads have been removed."
-msgstr ""
-"A(z) --user-note opció figyelmen kívül hagyva. A benchmark-feltöltések "
-"eltávolításra kerültek."
-
-msgid "UFlinux System Information"
-msgstr "UFlinux Rendszerinformáció"
-
-msgid "Benchmark comparisons"
-msgstr "Benchmark-összehasonlítások"
-
-msgid "Benchmark stopped"
-msgstr "A benchmark leállt"
-
-msgid "Benchmark failed. Check that the required tools are installed."
-msgstr ""
-"A benchmark sikertelen. Ellenőrizze, hogy a szükséges eszközök telepítve "
-"vannak-e."
-
-msgid "Running benchmark…"
-msgstr "Benchmark futtatása…"
-
-msgid "System information and benchmarks for UFlinux, based on HardInfo2."
-msgstr ""
-"Rendszerinformációk és benchmarkok a(z) UFlinux rendszerhez, a HardInfo2 "
-"alapú."
-
-msgid "_Download Data…"
-msgstr "Adatok letöltése…"
-
-msgid "Search _Pages"
-msgstr "_Oldalak keresése"
-
-msgid "Download Data on _Startup"
-msgstr "Adatok letöltése _indításkor"
-
-msgid "Project _Website"
-msgstr "Projekt _honlap"
-
-msgid "HardInfo2 User _Guide"
-msgstr "HardInfo2 felhasználói _kalauz"
-
-msgid "Open in _Store"
-msgstr "Megnyitás az _Áruházban"
-
-msgid "_About System Information"
-msgstr "Rendszerinformáció _névjegy"
-
-msgid "Toggle Sidebar"
-msgstr "Oldalsáv átkapcsolása"
-
-msgid "Find in Table"
-msgstr "Keresés a táblázatban"
-
-msgid "Find in table"
-msgstr "Keresés a táblázatban"
-
-msgid "Search pages"
-msgstr "Oldalak keresése"
-
-msgid "No matching pages"
-msgstr "Nincs egyező oldal"
-
-msgid "Could not generate the report"
-msgstr "Nem sikerült létrehozni a jelentést"
-
-msgid "Could not save report"
-msgstr "Nem sikerült menteni a jelentést"
-
-msgid "Report saved"
-msgstr "Jelentés mentve"
-
-msgid "Open"
-msgstr "Megnyitás"
-
-msgid "Generating report…"
-msgstr "Jelentés létrehozása…"
-
-msgid "Save Report"
-msgstr "Jelentés mentése"
-
-msgid "_Save…"
-msgstr "_Mentés…"
-
-msgid "Plain Text"
-msgstr "Szöveges"
-
-msgid "Shell Dump"
-msgstr "Parancssori mentés"
-
-msgid "Format"
-msgstr "Formátum"
-
-msgid "Sections"
-msgstr "Szakaszok"
-
-msgid ""
-"Reports may contain personal data. Only existing benchmark results are "
-"included."
-msgstr ""
-"A jelentések személyes adatokat tartalmazhatnak. Csak a meglévő benchmark-"
-"eredmények kerülnek bele."
-
-msgid "All"
-msgstr "Összes"
-
-msgid "No matches"
-msgstr "Nincs találat"
-
-msgid "Copied to clipboard"
-msgstr "Vágólapra másolva"
-
-msgid "Copy All Text"
-msgstr "Összes szöveg másolása"
-
-msgid "Copy Selected Row"
-msgstr "Kiválasztott sor másolása"
-
-msgid "Copy All Rows"
-msgstr "Összes sor másolása"
-
-msgid "Unavailable"
-msgstr "Nem érhető el"
-
-msgid "No information available"
-msgstr "Nincs elérhető információ"
-
-msgid "System Overview"
-msgstr "Rendszeráttekintés"
-
-msgid "Hardware"
-msgstr "Hardver"
-
-msgid "Information unavailable"
-msgstr "Az információ nem érhető el"
-
-msgid "Run Benchmark"
-msgstr "Benchmark futtatása"
-
-msgid "No data available"
-msgstr "Nincs elérhető adat"
-
-msgid "No entries were found for this section. Refresh to check again."
-msgstr ""
-"Nem található bejegyzés ehhez a szakaszhoz. Frissítsen az újrapróbáláshoz."
-
-#, c-format
-msgid "Invalid download for %s"
-msgstr "Érvénytelen letöltés a(z) %s elemhez"
-
-msgid "Data downloaded"
-msgstr "A letöltött adatok"
-
-msgid "Download Data"
-msgstr "Adatok letöltése"
-
-msgid "Download"
-msgstr "Letöltés"
-
-msgid ""
-"Download databases from HardInfo2. Hardware details and benchmark results "
-"stay on this computer."
-msgstr ""
-"Adatbázisok letöltése a HardInfo2 programból. A hardver részletei és a "
-"benchmark eredmények ezen a számítógépen maradnak."

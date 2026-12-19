@@ -14,10 +14,10 @@ msgstr ""
 "Last-Translator: 秦凡东 <qinfandong@kylinos.cn>\n"
 "Language-Team: Chinese\n"
 "Language: zh_CN\n"
-"X-Poedit-Basepath: ../\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"X-Poedit-Basepath: ../\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Poedit 2.0.8\n"
 "X-Poedit-SourceCharset: UTF-8\n"
@@ -310,7 +310,6 @@ msgstr "迷你电脑"
 msgid "Stick PC"
 msgstr "电脑棒"
 
-#. !/ %d will be latest year of copyright
 #, c-format
 msgid ""
 "Copyright (C) 2003-2023 L. A. F. Pereira. 2024-%d Hardinfo2 Project.\n"
@@ -397,15 +396,6 @@ msgstr "%.1f TiB"
 msgid "%.1f PiB"
 msgstr "%.1f PiB"
 
-msgid "Error"
-msgstr "错误"
-
-msgid "Warning"
-msgstr "警告"
-
-msgid "Fatal Error"
-msgstr "严重错误"
-
 msgid "do not print status messages to standard output"
 msgstr "不打印状态信息到标准输出"
 
@@ -424,8 +414,8 @@ msgstr "在缓存的命令行报告中搜索主题（-t getlist 显示可用选�
 msgid "run single benchmark eg. -b 'FPU FFT' (Default all Benchmarks runs)"
 msgstr "运行单个基准测试，例如 -b 'FPU FFT'（默认运行所有基准测试）"
 
-msgid "user note attached to benchmark results. Group-MachineName-ServerReq"
-msgstr "附加到基准测试结果的用户注释。组-机器名-服务器请求"
+msgid "Deprecated. Benchmark uploads have been removed."
+msgstr "已弃用。基准测试上传功能已被移除。"
 
 msgid "benchmark result format ([short], conf, shell)"
 msgstr "基准测试结果格式（[short]，conf，shell）"
@@ -455,16 +445,8 @@ msgstr ""
 "无法识别的参数。\n"
 "尝试“%s --help”获取更多信息。\n"
 
-msgid ""
-"User Note invalid (letters+numbers Group-MachineName-ServerReq)\n"
-"User Note params are optional and usernote can be left blank.\n"
-"Have only a group, group-MachineName and also a special request to server "
-"for the return benchmark data from server\n"
-msgstr ""
-"用户注释无效 （字母+数字 组-机器名-服务器请求）\n"
-"用户注释参数是可选的，可以留空。\n"
-"只有一个组、组-机器名，以及向服务器发出特殊请求以返回来自服务器的基准测试数"
-"据\n"
+msgid "The --user-note option is ignored. Benchmark uploads have been removed."
+msgstr "--user-note 选项将被忽略。基准测试上传功能已被移除。"
 
 #, c-format
 msgid "Scanning: %s..."
@@ -476,260 +458,17 @@ msgstr "完成。"
 msgid "Update vendor list"
 msgstr "更新供应商列表"
 
-msgid "Check Update Version"
-msgstr "检查版本更新"
-
 msgid "Unknown"
 msgstr "未知"
 
-msgid "System Information and Benchmark"
-msgstr "系统信息和基准测试"
+msgid "(Unknown)"
+msgstr "（未知）"
 
-msgid ""
-"HardInfo2 is free software; you can redistribute it and/or modify it under "
-"the terms of the GNU General Public License as published by the Free "
-"Software Foundation, version 2 or later.\n"
-"\n"
-"This program is distributed in the hope that it will be useful, but WITHOUT "
-"ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or "
-"FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for "
-"more details.\n"
-"\n"
-"You should have received a copy of the GNU General Public License along with "
-"this program; if not, write to the Free Software Foundation, Inc., 51 "
-"Franklin St, Fifth Floor, Boston, MA  02110-1301 USA"
-msgstr ""
-"HardInfo2 是自由软件；您可以按照自由软件基金会发布的 GNU 通用公共许可证的条款"
-"重新分发和/或修改它，许可证版本为第 2 版或更高版本。\n"
-"\n"
-"这个程序的发布是希望它能有用，但没有任何担保；甚至没有适销性或针对特定用途的"
-"隐含保证。有关更多详细信息，请参阅 GNU 通用公共许可证。\n"
-"\n"
-"您应该随同本程序收到一份 GNU 通用公共许可证的副本；如果没有，请写信给自由软件"
-"基金会，地址为 51 Franklin St, Fifth Floor, Boston, MA 02110-1301 USA"
+msgid "UFlinux System Information"
+msgstr "UFlinux 系统信息"
 
-msgid "_Generate Report"
-msgstr "生成报告(_G)"
-
-msgid "_Synchronize"
-msgstr "同步（_S）"
-
-msgid "_Copy to Clipboard"
-msgstr "复制到剪贴板(_C)"
-
-msgid "_Quit"
-msgstr "退出（_Q）"
-
-msgid "_Refresh"
-msgstr "刷新（_R）"
-
-msgid "Show _Side Pane"
-msgstr "显示侧边栏(_S)"
-
-msgid "_Search"
-msgstr "搜索(_S)"
-
-msgid "Synchronize On _Startup"
-msgstr ""
-
-msgid "HardInfo2 _Web Site"
-msgstr "HardInfo2 网站（_W）"
-
-msgid "_Help - User Guide"
-msgstr "用户手册（_H）"
-
-msgid "_Update HardInfo2"
-msgstr "升级 HardInfo2（_U）"
-
-msgid "_Report bug"
-msgstr "报告错误（_B）"
-
-msgid "_About HardInfo2"
-msgstr "关于 HardInfo2（_A）"
-
-msgid "Refresh"
-msgstr "刷新"
-
-msgid "Generate Report"
-msgstr "生成报表"
-
-msgid "Synchronize"
-msgstr "同步"
-
-msgid "Update available"
-msgstr ""
-
-msgid "Search"
-msgstr "搜索"
-
-msgid "Main Menu"
-msgstr "主菜单"
-
-msgid "Save File"
-msgstr "保存文件"
-
-msgid "Cannot create ReportContext. Programming bug?"
-msgstr "无法创建报告内容，或许是程序错误？"
-
-msgid "_No"
-msgstr "否（_N）"
-
-msgid "_Open"
-msgstr "打开（_O）"
-
-msgid "Open the report with your web browser?"
-msgstr "在默认浏览器中打开报告吗？"
-
-msgid "Generating report..."
-msgstr "生成报告..."
-
-msgid "Report saved."
-msgstr "报告已保存。"
-
-msgid "Error while creating the report."
-msgstr "在创建报告时出错。"
-
-msgid ""
-"<big><b>Generate Report</b></big>\n"
-"Please choose the information that you wish to view in your report:"
-msgstr ""
-"<big><b>生成报告</b></big>\n"
-"请选择您希望在报告中查看的信息："
-
-msgid "Select _None"
-msgstr "不选择（_N）"
-
-msgid "Select _All"
-msgstr "选中全部（_A）"
-
-msgid "_Cancel"
-msgstr "取消（_C）"
-
-msgid "_Generate"
-msgstr "生成（_G）"
-
-msgid "Enter text to search, double-click to select all"
-msgstr "输入文本以搜索，双击以全选"
-
-msgid "Search not available"
-msgstr "搜索不可用"
-
-msgid "Benchmark"
-msgstr "基准测试"
-
-msgid "Dismiss"
-msgstr "关闭"
-
-#, c-format
-msgid "%s - System Information and Benchmark"
-msgstr "%s - 系统信息和基准测试"
-
-msgid "Starting..."
-msgstr ""
-
-#, c-format
-msgid ""
-"<b>Hardinfo2 not packaged correctly</b>\n"
-"\n"
-"Missing packages:\n"
-"\n"
-"%s\n"
-"\n"
-"Please fix by installing manually"
-msgstr ""
-"<b>Hardinfo2 打包不正确</b>\n"
-"\n"
-"缺少软件包：\n"
-"\n"
-"%s\n"
-"\n"
-"请通过手动安装修复"
-
-msgid "Copy selected row"
-msgstr "复制所选行"
-
-msgid "Copy all rows"
-msgstr "复制全部行"
-
-msgid "Copy all text"
-msgstr "复制全部文本"
-
-msgid "Network"
-msgstr "网络"
-
-msgid "URL"
-msgstr "URL"
-
-msgid "Support URL"
-msgstr "支持 URL"
-
-msgid "Wikipedia"
-msgstr "维基百科"
-
-#, c-format
-msgid "<b>%s → Summary</b>"
-msgstr "<b>%s → 概要</b>"
-
-msgid "Updating..."
-msgstr "正在更新..."
-
-msgid "Progress"
-msgstr "进度"
-
-msgid "Name"
-msgstr "名称"
-
-msgid "Extra1"
-msgstr "附加项 1"
-
-msgid "Extra2"
-msgstr "附加项 2"
-
-msgid "Value"
-msgstr "值"
-
-msgid "_Close"
-msgstr "关闭(_C)"
-
-msgid ""
-"<big><b>Synchronize with Central Database</b></big>\n"
-"The following information may be synchronized\n"
-"with the HardInfo2 central database."
-msgstr ""
-"<big><b>与中央数据库同步</b></big>\n"
-"以下信息可能会同步到 HardInfo2 中央数据库。"
-
-msgid ""
-"<big><b>Synchronizing</b></big>\n"
-"This may take some time."
-msgstr ""
-"<big><b>同步中</b></big>\n"
-"请等待一段时间。"
-
-msgid "(canceled)"
-msgstr "（已取消）"
-
-msgid "(failed)"
-msgstr "（失败）"
-
-msgid "Send benchmark results"
-msgstr "发送基准测试结果"
-
-msgid "User Note "
-msgstr "用户注释 "
-
-msgid "Leave it default/blank or see "
-msgstr "保持默认、空白或查看 "
-
-msgid "User Guide"
-msgstr "用户指南"
-
-msgid "Privacy Policy"
-msgstr "隐私政策"
-
-#, c-format
-msgid "Synchronizing: %s"
-msgstr "同步中：%s"
+msgid "RAM"
+msgstr "内存"
 
 msgid "This Machine"
 msgstr "本机"
@@ -749,35 +488,14 @@ msgstr "CPU 配置"
 msgid "CPU"
 msgstr "CPU"
 
-#, c-format
-msgid "Benchmarking: <b>%s</b>."
-msgstr "基准测试：<b>%s</b>。"
-
-#, c-format
-msgid "Benchmarking: %s"
-msgstr "正在运行基准测试：%s"
-
-msgid ""
-"Please do not move your mouse\n"
-"or press any keys."
-msgstr "请不要移动鼠标或按任何键。"
-
-msgid "_Stop"
-msgstr "停止(_S)"
-
 msgid "Benchmarks"
 msgstr "基准测试"
 
 msgid "Perform tasks and compare with other systems"
 msgstr "执行任务并和其他系统比较"
 
-msgid "Receive benchmark results"
-msgstr "接收基准测试结果"
-
-#. !/ Used for an unknown value. Having it in only one place cleans up the .po
-#. * line references
-msgid "(Unknown)"
-msgstr "（未知）"
+msgid "Benchmark comparisons"
+msgstr "基准测试对比"
 
 msgid "MHz"
 msgstr "MHz"
@@ -802,12 +520,10 @@ msgid "%d NUMA node"
 msgid_plural "%d NUMA nodes"
 msgstr[0] "%d NUMA 节点"
 
-#. !/NP procs; NC cores across NN nodes; NT threads
 #, c-format
 msgid "%s; %s across %s; %s"
 msgstr "%s; %s 跨 %s; %s"
 
-#. !/NP procs; NC cores; NT threads
 #, c-format
 msgid "%s; %s; %s"
 msgstr "%s; %s; %s"
@@ -875,6 +591,9 @@ msgstr "内存"
 
 msgid "Pointer Size"
 msgstr "指针大小"
+
+msgid "Benchmark"
+msgstr "基准测试"
 
 msgid "Result"
 msgstr "结果"
@@ -1176,6 +895,9 @@ msgstr "域"
 msgid "Description"
 msgstr "描述"
 
+msgid "Value"
+msgstr "值"
+
 msgid "Virtual (Xen)"
 msgstr "虚拟化（Xen）"
 
@@ -1374,6 +1096,9 @@ msgstr "CPU 硬件漏洞"
 
 msgid "Loaded Modules"
 msgstr "已加载的模块"
+
+msgid "Name"
+msgstr "名称"
 
 msgid "Date & Time"
 msgstr "日期和时间"
@@ -1855,14 +1580,10 @@ msgstr "版本："
 msgid "MATE Desktop Environment "
 msgstr "MATE 桌面环境"
 
-msgid "Not X11"
-msgstr ""
-
 #, c-format
 msgid "Unknown (Window Manager: %s)"
 msgstr "未知（窗口管理器：%s）"
 
-#. !/{desktop environment} on {session type}
 #, c-format
 msgid "%s on %s"
 msgstr "%s 于 %s"
@@ -1888,21 +1609,17 @@ msgstr "部分启用（mmap 基址+堆栈+VDSO 基址）"
 msgid "Fully enabled (mmap base+stack+VDSO base+heap)"
 msgstr "完全启用（mmap 基址+堆栈+VDSO 基址+堆）"
 
-#. !/bits of entropy for rng (0)
 msgid "(None or not available)"
 msgstr "（不存在或不可用）"
 
-#. !/bits of entropy for rng (low/poor value)
 #, c-format
 msgid "%d bits (low)"
 msgstr "%d 位（低）"
 
-#. !/bits of entropy for rng (medium value)
 #, c-format
 msgid "%d bits (medium)"
 msgstr "%d 位（中）"
 
-#. !/bits of entropy for rng (high/good value)
 #, c-format
 msgid "%d bits (healthy)"
 msgstr "%d 位（健康）"
@@ -2048,222 +1765,178 @@ msgstr "BogoMips"
 msgid "Byte Order"
 msgstr "字节序"
 
-#. !/flag:swp
 msgctxt "arm-flag"
 msgid "SWP instruction (atomic read-modify-write)"
 msgstr "SWP 指令（原子读-修改-写）"
 
-#. !/flag:half
 msgctxt "arm-flag"
 msgid "Half-word loads and stores"
 msgstr "半字加载和存储"
 
-#. !/flag:thumb
 msgctxt "arm-flag"
 msgid "Thumb (16-bit instruction set)"
 msgstr "Thumb（16 位指令集）"
 
-#. !/flag:26bit
 msgctxt "arm-flag"
 msgid "26-Bit Model (Processor status register folded into program counter)"
 msgstr "26 位模型（处理器状态寄存器折叠到程序计数器）"
 
-#. !/flag:fastmult
 msgctxt "arm-flag"
 msgid "32x32->64-bit multiplication"
 msgstr "32x32->64 位乘法"
 
-#. !/flag:fpa
 msgctxt "arm-flag"
 msgid "Floating point accelerator"
 msgstr "浮点加速器"
 
-#. !/flag:vfp
 msgctxt "arm-flag"
 msgid "VFP (early SIMD vector floating point instructions)"
 msgstr "VFP（早期 SIMD 向量浮点指令）"
 
-#. !/flag:edsp
 msgctxt "arm-flag"
 msgid "DSP extensions (the 'e' variant of the ARM9 CPUs, and all others above)"
 msgstr "DSP 扩展（ARM9 CPU 的'e'变种，以及以上所有其他 CPU）"
 
-#. !/flag:java
 msgctxt "arm-flag"
 msgid "Jazelle (Java bytecode accelerator)"
 msgstr "Jazelle（Java 字节码加速器）"
 
-#. !/flag:iwmmxt
 msgctxt "arm-flag"
 msgid "SIMD instructions similar to Intel MMX"
 msgstr "类似于 Intel MMX 的 SIMD 指令"
 
-#. !/flag:crunch
 msgctxt "arm-flag"
 msgid "MaverickCrunch coprocessor (if kernel support enabled)"
 msgstr "MaverickCrunch 协处理器（如果内核支持已启用）"
 
-#. !/flag:thumbee
 msgctxt "arm-flag"
 msgid "ThumbEE"
 msgstr "ThumbEE"
 
-#. !/flag:neon
 msgctxt "arm-flag"
 msgid "Advanced SIMD/NEON on AArch32"
 msgstr "AArch32 上的高级 SIMD/NEON"
 
-#. !/flag:evtstrm
 msgctxt "arm-flag"
 msgid "Kernel event stream using generic architected timer"
 msgstr "使用通用架构计时器的内核事件流"
 
-#. !/flag:vfpv3
 msgctxt "arm-flag"
 msgid "VFP version 3"
 msgstr "VFP 版本 3"
 
-#. !/flag:vfpv3d16
 msgctxt "arm-flag"
 msgid "VFP version 3 with 16 D-registers"
 msgstr "带有 16 个 D 寄存器的 VFP 版本 3"
 
-#. !/flag:vfpv4
 msgctxt "arm-flag"
 msgid "VFP version 4 with fast context switching"
 msgstr "具有快速上下文切换功能的 VFP 版本 4"
 
-#. !/flag:vfpd32
 msgctxt "arm-flag"
 msgid "VFP with 32 D-registers"
 msgstr "带有 32 个 D 寄存器的 VFP"
 
-#. !/flag:tls
 msgctxt "arm-flag"
 msgid "TLS register"
 msgstr "TLS 寄存器"
 
-#. !/flag:idiva
 msgctxt "arm-flag"
 msgid "SDIV and UDIV hardware division in ARM mode"
 msgstr "ARM 模式下的 SDIV 和 UDIV 硬件除法"
 
-#. !/flag:idivt
 msgctxt "arm-flag"
 msgid "SDIV and UDIV hardware division in Thumb mode"
 msgstr "Thumb 模式下的 SDIV 和 UDIV 硬件除法"
 
-#. !/flag:lpae
 msgctxt "arm-flag"
 msgid "40-bit Large Physical Address Extension"
 msgstr "40 位大物理地址扩展"
 
-#. !/flag:pmull
 msgctxt "arm-flag"
 msgid "64x64->128-bit F2m multiplication (arch>=8)"
 msgstr "64x64->128 位 F2m 乘法（架构>=8）"
 
-#. !/flag:aes
 msgctxt "arm-flag"
 msgid "Crypto:AES (arch>=8)"
 msgstr "加密：AES（架构>=8）"
 
-#. !/flag:sha1
 msgctxt "arm-flag"
 msgid "Crypto:SHA1 (arch>=8)"
 msgstr "加密：SHA1（架构>=8）"
 
-#. !/flag:sha2
 msgctxt "arm-flag"
 msgid "Crypto:SHA2 (arch>=8)"
 msgstr "加密：SHA2（架构>=8）"
 
-#. !/flag:crc32
 msgctxt "arm-flag"
 msgid "CRC32 checksum instructions (arch>=8)"
 msgstr "CRC32 校验和指令（架构>=8）"
 
-#. !/flag:fp
 msgctxt "arm-flag"
 msgid "Floating-point on AArch64 (arch>=8)"
 msgstr "AArch64 上的浮点运算（架构>=8）"
 
-#. !/flag:asimd
 msgctxt "arm-flag"
 msgid "Advanced SIMD/NEON on AArch64 (arch>=8)"
 msgstr "AArch64 上的高级 SIMD/NEON（架构>=8）"
 
-#. !/flag:atomics
 msgctxt "arm-flag"
 msgid "Atomic instructions on AArch64 (arch>=8)"
 msgstr "AArch64 上的原子指令（架构>=8）"
 
-#. !/flag:fphp
 msgctxt "arm-flag"
 msgid "Half precision floating point on AArch64 (arch>=8)"
 msgstr "AArch64 上的半精度浮点（arch>=8）"
 
-#. !/flag:asimdhp
 msgctxt "arm-flag"
 msgid "Advanced SIMD with BFloat16 on AArch64 (arch>=8)"
 msgstr "AArch64 上的带 BFloat16 的高级 SIMD（arch>=8）"
 
-#. !/flag:cpuid
 msgctxt "arm-flag"
 msgid "CPU features can be read on AArch64 (arch>=8)"
 msgstr "可以在 AArch64 上读取 CPU 特性（arch>=8）"
 
-#. !/flag:asimdrdm
 msgctxt "arm-flag"
 msgid "Advanced SIMD rounding Double MulAcc on AArch64 (arch>=8)"
 msgstr "AArch64 上的高级 SIMD 舍入双倍乘加（arch>=8）"
 
-#. !/flag:jscvt
 msgctxt "arm-flag"
 msgid "JacaScript conversion on AArch64 (arch>=8)"
 msgstr "AArch64 上的 JacaScript 转换（arch>=8）"
 
-#. !/flag:fcma
 msgctxt "arm-flag"
 msgid "Complex number SIMD on AArch64 (arch>=8)"
 msgstr "AArch64 上的复数 SIMD（arch>=8）"
 
-#. !/flag:lrcpc
 msgctxt "arm-flag"
 msgid "Weak release consistency on AArch64 (arch>=8)"
 msgstr "AArch64 上的弱释放一致性（arch>=8）"
 
-#. !/flag:dcpop
 msgctxt "arm-flag"
 msgid "Data cache clean to Point of Persistence on AArch64 (arch>=8)"
 msgstr "AArch64 上的数据缓存清理到持久点（arch>=8）"
 
-#. !/flag:sha3
 msgctxt "arm-flag"
 msgid "SHA-3 instructions on AArch64 (arch>=8)"
 msgstr "AArch64 上的 SHA-3 指令（arch>=8）"
 
-#. !/flag:sm3
 msgctxt "arm-flag"
 msgid "SM3 instructions on AArch64 (arch>=8)"
 msgstr "AArch64 上的 SM3 指令（arch>=8）"
 
-#. !/flag:sm4
 msgctxt "arm-flag"
 msgid "SM4 instructions on AArch64 (arch>=8)"
 msgstr "AArch64 上的 SM4 指令（arch>=8）"
 
-#. !/flag:asimddp
 msgctxt "arm-flag"
 msgid "SIMD Dot Product on AArch64 (arch>=8)"
 msgstr "AArch64 上的 SIMD 点积（arch>=8）"
 
-#. !/flag:sha512
 msgctxt "arm-flag"
 msgid "SHA512 instructions on AArch64 (arch>=8)"
 msgstr "AArch64 上的 SHA512 指令（arch>=8）"
 
-#. !/flag:sve
 msgctxt "arm-flag"
 msgid "Scalable Vector Extension on AArch64 (arch>=8)"
 msgstr "AArch64 上的可伸缩向量扩展（arch>=8）"
@@ -3142,6 +2815,9 @@ msgstr "接口信号电平"
 msgid "Configuration type"
 msgstr "配置类型"
 
+msgid "Refresh"
+msgstr "刷新"
+
 msgid "Timings"
 msgstr "时序"
 
@@ -3695,149 +3371,120 @@ msgstr "最大频率"
 msgid "Package Information"
 msgstr "封装信息"
 
-#. !/flag:fpu
 msgctxt "x86-flag"
 msgid "Onboard FPU (floating point support)"
 msgstr "板载 FPU（支持浮点运算）"
 
-#. !/flag:vme
 msgctxt "x86-flag"
 msgid "Virtual 8086 mode enhancements"
 msgstr "虚拟 8085 模式增强"
 
-#. !/flag:de
 msgctxt "x86-flag"
 msgid "Debugging Extensions (CR4.DE)"
 msgstr "调试扩展（CR4.DE）"
 
-#. !/flag:pse
 msgctxt "x86-flag"
 msgid "Page Size Extensions (4MB memory pages)"
 msgstr "页面大小扩展（4MB 内存页）"
 
-#. !/flag:tsc
 msgctxt "x86-flag"
 msgid "Time Stamp Counter (RDTSC)"
 msgstr "时间戳计数器（RDTSC）"
 
-#. !/flag:msr
 msgctxt "x86-flag"
 msgid "Model-Specific Registers (RDMSR, WRMSR)"
 msgstr "型号特定寄存器（RDMSR，WRMSR）"
 
-#. !/flag:pae
 msgctxt "x86-flag"
 msgid "Physical Address Extensions (support for more than 4GB of RAM)"
 msgstr "物理地址扩展（支持超过 4GB 的 RAM）"
 
-#. !/flag:mce
 msgctxt "x86-flag"
 msgid "Machine Check Exception"
 msgstr "机器检查异常"
 
-#. !/flag:cx8
 msgctxt "x86-flag"
 msgid "CMPXCHG8 instruction (64-bit compare-and-swap)"
 msgstr "CMPXCHG8 指令（64 位比较和交换）"
 
-#. !/flag:apic
 msgctxt "x86-flag"
 msgid "Onboard APIC"
 msgstr "板载 APIC"
 
-#. !/flag:sep
 msgctxt "x86-flag"
 msgid "SYSENTER/SYSEXIT"
 msgstr "SYSENTER/SYSEXIT"
 
-#. !/flag:mtrr
 msgctxt "x86-flag"
 msgid "Memory Type Range Registers"
 msgstr "内存类型范围寄存器"
 
-#. !/flag:pge
 msgctxt "x86-flag"
 msgid "Page Global Enable (global bit in PDEs and PTEs)"
 msgstr "页面全局使能（PDE 和 PTE 中的全局位）"
 
-#. !/flag:mca
 msgctxt "x86-flag"
 msgid "Machine Check Architecture"
 msgstr "机器检查架构"
 
-#. !/flag:cmov
 msgctxt "x86-flag"
 msgid "CMOV instructions (conditional move) (also FCMOV)"
 msgstr "CMOV 指令（条件移动）（也包括 FCMOV）"
 
-#. !/flag:pat
 msgctxt "x86-flag"
 msgid "Page Attribute Table"
 msgstr "页面属性表"
 
-#. !/flag:pse36
 msgctxt "x86-flag"
 msgid "36-bit PSEs (huge pages)"
 msgstr "36 位 PSE（大页面）"
 
-#. !/flag:pn
 msgctxt "x86-flag"
 msgid "Processor serial number"
 msgstr "处理器序列号"
 
-#. !/flag:clflush
 msgctxt "x86-flag"
 msgid "Cache Line Flush instruction"
 msgstr "缓存行刷新指令"
 
-#. !/flag:dts
 msgctxt "x86-flag"
 msgid ""
 "Debug Store (buffer for debugging and profiling instructions), or "
 "alternately: digital thermal sensor"
 msgstr "调试存储（用于调试和分析指令的缓冲区），或数字温度传感器"
 
-#. !/flag:acpi
 msgctxt "x86-flag"
 msgid "ACPI via MSR (temperature monitoring and clock speed modulation)"
 msgstr "通过 MSR 的 ACPI（温度监控和时钟速度调制）"
 
-#. !/flag:mmx
 msgctxt "x86-flag"
 msgid "Multimedia Extensions"
 msgstr "多媒体扩展"
 
-#. !/flag:fxsr
 msgctxt "x86-flag"
 msgid "FXSAVE/FXRSTOR, CR4.OSFXSR"
 msgstr "FXSAVE/FXRSTOR，CR4.OSFXSR"
 
-#. !/flag:sse
 msgctxt "x86-flag"
 msgid "Intel SSE vector instructions"
 msgstr "Intel SSE 向量指令"
 
-#. !/flag:sse2
 msgctxt "x86-flag"
 msgid "SSE2"
 msgstr "SSE2"
 
-#. !/flag:ss
 msgctxt "x86-flag"
 msgid "CPU self snoop"
 msgstr "CPU 自监视"
 
-#. !/flag:ht
 msgctxt "x86-flag"
 msgid "Hyper-Threading"
 msgstr "超线程"
 
-#. !/flag:tm
 msgctxt "x86-flag"
 msgid "Automatic clock control (Thermal Monitor)"
 msgstr "自动时钟控制（热监控）"
 
-#. !/flag:ia64
 msgctxt "x86-flag"
 msgid ""
 "Intel Itanium Architecture 64-bit (not to be confused with Intel's 64-bit "
@@ -3846,309 +3493,248 @@ msgstr ""
 "Intel Itanium 架构 64 位（不要与 Intel 的 64 位 x86 架构混淆，后者由标志 "
 "x86-64 或\"AMD64\"位表示）"
 
-#. !/flag:pbe
 msgctxt "x86-flag"
 msgid "Pending Break Enable (PBE# pin) wakeup support"
 msgstr "挂起中断使能（PBE# 引脚）唤醒支持"
 
-#. !/flag:syscall
 msgctxt "x86-flag"
 msgid "SYSCALL (Fast System Call) and SYSRET (Return From Fast System Call)"
 msgstr "SYSCALL（快速系统调用）和 SYSRET（从快速系统调用返回）"
 
-#. !/flag:mp
 msgctxt "x86-flag"
 msgid "Multiprocessing Capable."
 msgstr "多处理能力。"
 
-#. !/flag:nx
 msgctxt "x86-flag"
 msgid "Execute Disable"
 msgstr "执行禁用"
 
-#. !/flag:mmxext
 msgctxt "x86-flag"
 msgid "AMD MMX extensions"
 msgstr "AMD MMX 扩展"
 
-#. !/flag:fxsr_opt
 msgctxt "x86-flag"
 msgid "FXSAVE/FXRSTOR optimizations"
 msgstr "FXSAVE/FXRSTOR 优化"
 
-#. !/flag:pdpe1gb
 msgctxt "x86-flag"
 msgid "One GB pages (allows hugepagesz=1G)"
 msgstr "1GB 页面（允许 hugepagesz=1G）"
 
-#. !/flag:rdtscp
 msgctxt "x86-flag"
 msgid "Read Time-Stamp Counter and Processor ID"
 msgstr "读取时间戳计数器和处理器 ID"
 
-#. !/flag:lm
 msgctxt "x86-flag"
 msgid "Long Mode (x86-64: amd64, also known as Intel 64, i.e. 64-bit capable)"
 msgstr "长模式（x86-64：amd64，也称为 Intel 64，即 64 位兼容）"
 
-#. !/flag:3dnow
 msgctxt "x86-flag"
 msgid "3DNow! (AMD vector instructions, competing with Intel's SSE1)"
 msgstr "3DNow!（AMD 向量指令，与 Intel 的 SSE1 竞争）"
 
-#. !/flag:3dnowext
 msgctxt "x86-flag"
 msgid "AMD 3DNow! extensions"
 msgstr "AMD 3DNow! 扩展"
 
-#. !/flag:recovery
 msgctxt "x86-flag"
 msgid "CPU in recovery mode"
 msgstr "CPU 处于恢复模式"
 
-#. !/flag:longrun
 msgctxt "x86-flag"
 msgid "Longrun power control"
 msgstr "Longrun 电源控制"
 
-#. !/flag:lrti
 msgctxt "x86-flag"
 msgid "LongRun table interface"
 msgstr "LongRun 表接口"
 
-#. !/flag:cxmmx
 msgctxt "x86-flag"
 msgid "Cyrix MMX extensions"
 msgstr "Cyrix MMX 扩展"
 
-#. !/flag:k6_mtrr
 msgctxt "x86-flag"
 msgid "AMD K6 nonstandard MTRRs"
 msgstr "AMD K6 非标准 MTRR"
 
-#. !/flag:cyrix_arr
 msgctxt "x86-flag"
 msgid "Cyrix ARRs (= MTRRs)"
 msgstr "Cyrix ARRs（= MTRRs）"
 
-#. !/flag:centaur_mcr
 msgctxt "x86-flag"
 msgid "Centaur MCRs (= MTRRs)"
 msgstr "Centaur MCRs（= MTRRs）"
 
-#. !/flag:constant_tsc
 msgctxt "x86-flag"
 msgid "TSC ticks at a constant rate"
 msgstr "TSC 以恒定速率滴答"
 
-#. !/flag:up
 msgctxt "x86-flag"
 msgid "SMP kernel running on UP"
 msgstr "SMP 内核运行在 UP 上"
 
-#. !/flag:art
 msgctxt "x86-flag"
 msgid "Always-Running Timer"
 msgstr "始终运行的计时器"
 
-#. !/flag:arch_perfmon
 msgctxt "x86-flag"
 msgid "Intel Architectural PerfMon"
 msgstr "Intel 架构性能监控"
 
-#. !/flag:pebs
 msgctxt "x86-flag"
 msgid "Precise-Event Based Sampling"
 msgstr "基于精确事件的采样"
 
-#. !/flag:bts
 msgctxt "x86-flag"
 msgid "Branch Trace Store"
 msgstr "分支跟踪存储"
 
-#. !/flag:rep_good
 msgctxt "x86-flag"
 msgid "rep microcode works well"
 msgstr "rep 微码工作良好"
 
-#. !/flag:acc_power
 msgctxt "x86-flag"
 msgid "AMD accumulated power mechanism"
 msgstr "AMD 累计功率机制"
 
-#. !/flag:nopl
 msgctxt "x86-flag"
 msgid "The NOPL (0F 1F) instructions"
 msgstr "NOPL（0F 1F）指令"
 
-#. !/flag:xtopology
 msgctxt "x86-flag"
 msgid "cpu topology enum extensions"
 msgstr "CPU 拓扑枚举扩展"
 
-#. !/flag:tsc_reliable
 msgctxt "x86-flag"
 msgid "TSC is known to be reliable"
 msgstr "TSC 被认为是可靠的"
 
-#. !/flag:nonstop_tsc
 msgctxt "x86-flag"
 msgid "TSC does not stop in C states"
 msgstr "TSC 在 C 状态下不会停止"
 
-#. !/flag:cpuid
 msgctxt "x86-flag"
 msgid "CPU has CPUID instruction itself"
 msgstr "CPU 具有 CPUID 指令本身"
 
-#. !/flag:extd_apicid
 msgctxt "x86-flag"
 msgid "has extended APICID (8 bits)"
 msgstr "具有扩展 APICID（8 位）"
 
-#. !/flag:amd_dcm
 msgctxt "x86-flag"
 msgid "multi-node processor"
 msgstr "多节点处理器"
 
-#. !/flag:aperfmperf
 msgctxt "x86-flag"
 msgid "APERFMPERF"
 msgstr "APERFMPERF"
 
-#. !/flag:eagerfpu
 msgctxt "x86-flag"
 msgid "Non lazy FPU restore"
 msgstr "非惰性 FPU 恢复"
 
-#. !/flag:nonstop_tsc_s3
 msgctxt "x86-flag"
 msgid "TSC doesn't stop in S3 state"
 msgstr "TSC 在 S3 状态下不会停止"
 
-#. !/flag:tsc_known_freq
 msgctxt "x86-flag"
 msgid "TSC has known frequency"
 msgstr "TSC 具有已知频率"
 
-#. !/flag:mce_recovery
 msgctxt "x86-flag"
 msgid "CPU has recoverable machine checks"
 msgstr "CPU 具有可恢复的机器检查"
 
-#. !/flag:pni
 msgctxt "x86-flag"
 msgid "SSE-3 (\"Prescott New Instructions\")"
 msgstr "SSE-3（“Prescott 新指令”）"
 
-#. !/flag:pclmulqdq
 msgctxt "x86-flag"
 msgid ""
 "Perform a Carry-Less Multiplication of Quadword instruction - accelerator "
 "for GCM)"
 msgstr "执行四字无进位乘法指令 - GCM 加速器）"
 
-#. !/flag:dtes64
 msgctxt "x86-flag"
 msgid "64-bit Debug Store"
 msgstr "64 位调试存储"
 
-#. !/flag:monitor
 msgctxt "x86-flag"
 msgid "Monitor/Mwait support (Intel SSE3 supplements)"
 msgstr "监视器/Mwait 支持（Intel SSE3 补充）"
 
-#. !/flag:ds_cpl
 msgctxt "x86-flag"
 msgid "CPL Qual. Debug Store"
 msgstr "CPL Qual. 调试存储"
 
-#. !/flag:vmx
 msgctxt "x86-flag"
 msgid "Hardware virtualization, Intel VMX"
 msgstr "硬件虚拟化，Intel VMX"
 
-#. !/flag:smx
 msgctxt "x86-flag"
 msgid "Safer mode TXT (TPM support)"
 msgstr "更安全的 TXT 模式（TPM 支持）"
 
-#. !/flag:est
 msgctxt "x86-flag"
 msgid "Enhanced SpeedStep"
 msgstr "增强型 SpeedStep"
 
-#. !/flag:tm2
 msgctxt "x86-flag"
 msgid "Thermal Monitor 2"
 msgstr "热监控 2"
 
-#. !/flag:ssse3
 msgctxt "x86-flag"
 msgid "Supplemental SSE-3"
 msgstr "补充 SSE-3"
 
-#. !/flag:cid
 msgctxt "x86-flag"
 msgid "Context ID"
 msgstr "上下文 ID"
 
-#. !/flag:sdbg
 msgctxt "x86-flag"
 msgid "silicon debug"
 msgstr "硅调试"
 
-#. !/flag:fma
 msgctxt "x86-flag"
 msgid "Fused multiply-add"
 msgstr "融合乘加"
 
-#. !/flag:cx16
 msgctxt "x86-flag"
 msgid "CMPXCHG16B"
 msgstr "CMPXCHG16B"
 
-#. !/flag:xtpr
 msgctxt "x86-flag"
 msgid "Send Task Priority Messages"
 msgstr "发送任务优先级消息"
 
-#. !/flag:pdcm
 msgctxt "x86-flag"
 msgid "Performance Capabilities"
 msgstr "性能能力"
 
-#. !/flag:pcid
 msgctxt "x86-flag"
 msgid "Process Context Identifiers"
 msgstr "进程上下文标识符"
 
-#. !/flag:dca
 msgctxt "x86-flag"
 msgid "Direct Cache Access"
 msgstr "直接缓存访问"
 
-#. !/flag:sse4_1
 msgctxt "x86-flag"
 msgid "SSE-4.1"
 msgstr "SSE-4.1"
 
-#. !/flag:sse4_2
 msgctxt "x86-flag"
 msgid "SSE-4.2"
 msgstr "SSE-4.2"
 
-#. !/flag:x2apic
 msgctxt "x86-flag"
 msgid "x2APIC"
 msgstr "x2APIC"
 
-#. !/flag:movbe
 msgctxt "x86-flag"
 msgid "Move Data After Swapping Bytes instruction"
 msgstr "字节交换后移动数据指令"
 
-#. !/flag:popcnt
 msgctxt "x86-flag"
 msgid ""
 "Return the Count of Number of Bits Set to 1 instruction (Hamming weight, "
@@ -4159,978 +3745,783 @@ msgctxt "x86-flag"
 msgid "Tsc deadline timer"
 msgstr "Tsc 截止时间计时器"
 
-#. !/flag:aes
 msgctxt "x86-flag"
 msgid "Advanced Encryption Standard"
 msgstr "高级加密标准"
 
-#. !/flag:aes-ni
 msgctxt "x86-flag"
 msgid "Advanced Encryption Standard (New Instructions)"
 msgstr "高级加密标准（新指令）"
 
-#. !/flag:xsave
 msgctxt "x86-flag"
 msgid "Save Processor Extended States: also provides XGETBY,XRSTOR,XSETBY"
 msgstr "保存处理器扩展状态：还提供 XGETBY，XRSTOR，XSETBY"
 
-#. !/flag:avx
 msgctxt "x86-flag"
 msgid "Advanced Vector Extensions"
 msgstr "高级矢量扩展"
 
-#. !/flag:f16c
 msgctxt "x86-flag"
 msgid "16-bit fp conversions (CVT16)"
 msgstr "16 位浮点转换（CVT16）"
 
-#. !/flag:rdrand
 msgctxt "x86-flag"
 msgid "Read Random Number from hardware random number generator instruction"
 msgstr "从硬件随机数生成器指令读取随机数"
 
-#. !/flag:hypervisor
 msgctxt "x86-flag"
 msgid "Running on a hypervisor"
 msgstr "在虚拟机监控程序上运行"
 
-#. !/flag:rng
 msgctxt "x86-flag"
 msgid "Random Number Generator present (xstore)"
 msgstr "存在随机数生成器（xstore）"
 
-#. !/flag:rng_en
 msgctxt "x86-flag"
 msgid "Random Number Generator enabled"
 msgstr "随机数生成器已启用"
 
-#. !/flag:ace
 msgctxt "x86-flag"
 msgid "on-CPU crypto (xcrypt)"
 msgstr "CPU 上的加密（xcrypt）"
 
-#. !/flag:ace_en
 msgctxt "x86-flag"
 msgid "on-CPU crypto enabled"
 msgstr "CPU 上的加密已启用"
 
-#. !/flag:ace2
 msgctxt "x86-flag"
 msgid "Advanced Cryptography Engine v2"
 msgstr "高级密码引擎 v2"
 
-#. !/flag:ace2_en
 msgctxt "x86-flag"
 msgid "ACE v2 enabled"
 msgstr "ACE v2 已启用"
 
-#. !/flag:phe
 msgctxt "x86-flag"
 msgid "PadLock Hash Engine"
 msgstr "PadLock 哈希引擎"
 
-#. !/flag:phe_en
 msgctxt "x86-flag"
 msgid "PHE enabled"
 msgstr "PHE 已启用"
 
-#. !/flag:pmm
 msgctxt "x86-flag"
 msgid "PadLock Montgomery Multiplier"
 msgstr "PadLock 蒙哥马利乘法器"
 
-#. !/flag:pmm_en
 msgctxt "x86-flag"
 msgid "PMM enabled"
 msgstr "PMM 已启用"
 
-#. !/flag:lahf_lm
 msgctxt "x86-flag"
 msgid "Load AH from Flags (LAHF) and Store AH into Flags (SAHF) in long mode"
 msgstr "在长模式下从标志加载 AH（LAHF）并将 AH 存储到标志（SAHF）"
 
-#. !/flag:cmp_legacy
 msgctxt "x86-flag"
 msgid "If yes HyperThreading not valid"
 msgstr "如果是，则超线程无效"
 
-#. !/flag:svm
 msgctxt "x86-flag"
 msgid "\"Secure virtual machine\": AMD-V"
 msgstr "“安全虚拟机”：AMD-V"
 
-#. !/flag:extapic
 msgctxt "x86-flag"
 msgid "Extended APIC space"
 msgstr "扩展 APIC 空间"
 
-#. !/flag:cr8_legacy
 msgctxt "x86-flag"
 msgid "CR8 in 32-bit mode"
 msgstr "32 位模式下的 CR8"
 
-#. !/flag:abm
 msgctxt "x86-flag"
 msgid "Advanced Bit Manipulation"
 msgstr "高级位操作"
 
-#. !/flag:sse4a
 msgctxt "x86-flag"
 msgid "SSE-4A"
 msgstr "SSE-4A"
 
-#. !/flag:misalignsse
 msgctxt "x86-flag"
 msgid ""
 "indicates if a GP exception is generated when some legacy SSE instructions "
 "operate on unaligned data"
 msgstr "指示当某些传统 SSE 指令在未对齐数据上操作时是否生成一般保护异常"
 
-#. !/flag:3dnowprefetch
 msgctxt "x86-flag"
 msgid "3DNow prefetch instructions"
 msgstr "3DNow 预取指令"
 
-#. !/flag:osvw
 msgctxt "x86-flag"
 msgid ""
 "indicates OS Visible Workaround, which allows the OS to work around "
 "processor errata."
 msgstr "表示操作系统可见的变通方法，允许操作系统绕过处理器勘误。"
 
-#. !/flag:ibs
 msgctxt "x86-flag"
 msgid "Instruction Based Sampling"
 msgstr "基于指令的采样"
 
-#. !/flag:xop
 msgctxt "x86-flag"
 msgid "extended AVX instructions"
 msgstr "扩展 AVX 指令"
 
-#. !/flag:skinit
 msgctxt "x86-flag"
 msgid "SKINIT/STGI instructions"
 msgstr "SKINIT/STGI 指令"
 
-#. !/flag:wdt
 msgctxt "x86-flag"
 msgid "Watchdog timer"
 msgstr "看门狗定时器"
 
-#. !/flag:lwp
 msgctxt "x86-flag"
 msgid "Light Weight Profiling"
 msgstr "轻量级分析"
 
-#. !/flag:fma4
 msgctxt "x86-flag"
 msgid "4 operands MAC instructions"
 msgstr "4 操作数 MAC 指令"
 
-#. !/flag:tce
 msgctxt "x86-flag"
 msgid "translation cache extension"
 msgstr "转换缓存扩展"
 
-#. !/flag:nodeid_msr
 msgctxt "x86-flag"
 msgid "NodeId MSR"
 msgstr "NodeId MSR"
 
-#. !/flag:tbm
 msgctxt "x86-flag"
 msgid "Trailing Bit Manipulation"
 msgstr "尾部位操作"
 
-#. !/flag:topoext
 msgctxt "x86-flag"
 msgid "Topology Extensions CPUID leafs"
 msgstr "拓扑扩展 CPUID 叶"
 
-#. !/flag:perfctr_core
 msgctxt "x86-flag"
 msgid "Core Performance Counter Extensions"
 msgstr "核心性能计数器扩展"
 
-#. !/flag:perfctr_nb
 msgctxt "x86-flag"
 msgid "NB Performance Counter Extensions"
 msgstr "北桥性能计数器扩展"
 
-#. !/flag:bpext
 msgctxt "x86-flag"
 msgid "data breakpoint extension"
 msgstr "数据断点扩展"
 
-#. !/flag:ptsc
 msgctxt "x86-flag"
 msgid "performance time-stamp counter"
 msgstr "性能时间戳计数器"
 
-#. !/flag:perfctr_l2
 msgctxt "x86-flag"
 msgid "L2 Performance Counter Extensions"
 msgstr "L2 性能计数器扩展"
 
-#. !/flag:mwaitx
 msgctxt "x86-flag"
 msgid "MWAIT extension (MONITORX/MWAITX)"
 msgstr "MWAIT 扩展（MONITORX/MWAITX）"
 
-#. !/flag:cpb
 msgctxt "x86-flag"
 msgid "Intel CPUID Faulting"
 msgstr "Intel CPUID 故障"
 
-#. !/flag:cpb
 msgctxt "x86-flag"
 msgid "AMD Core Performance Boost"
 msgstr "AMD 核心性能加速"
 
-#. !/flag:epb
 msgctxt "x86-flag"
 msgid "IA32_ENERGY_PERF_BIAS support"
 msgstr "IA32_ENERGY_PERF_BIAS 支持"
 
-#. !/flag:hw_pstate
 msgctxt "x86-flag"
 msgid "AMD HW-PState"
 msgstr "AMD HW-PState"
 
-#. !/flag:proc_feedback
 msgctxt "x86-flag"
 msgid "AMD ProcFeedbackInterface"
 msgstr "AMD ProcFeedbackInterface"
 
-#. !/flag:intel_pt
 msgctxt "x86-flag"
 msgid "Intel Processor Tracing"
 msgstr "Intel 处理器跟踪"
 
-#. !/flag:pti
 msgctxt "x86-flag"
 msgid "Kernel PAge Table Isolation Enabled"
 msgstr "内核页表隔离已启用"
 
-#. !/flag:ibrs
 msgctxt "x86-flag"
 msgid "Set/clear IBRS on kernel entry/exit"
 msgstr "在内核进入/退出时设置/清除 IBRS"
 
-#. !/flag:ssbd
 msgctxt "x86-flag"
 msgid "Speculative Store Bypass Disable"
 msgstr "禁用投机存储绕过"
 
-#. !/flag:ibrs
 msgctxt "x86-flag"
 msgid "Indirect Branch Restricted Speculation"
 msgstr "间接分支受限投机"
 
-#. !/flag:ibpb
 msgctxt "x86-flag"
 msgid "Indirect Branch Prediction Barrier without guaranteed RSB flush"
 msgstr "间接分支预测屏障，无保证的 RSB 刷新"
 
-#. !/flag:stibp
 msgctxt "x86-flag"
 msgid "Single Thread Indirect Branch Predictors"
 msgstr "单线程间接分支预测器"
 
-#. !/flag:ibrs_enhanced
 msgctxt "x86-flag"
 msgid "Enhanced IBRS"
 msgstr "增强型 IBRS"
 
-#. !/flag:tpr_shadow
 msgctxt "x86-flag"
 msgid "Intel TPR Shadow"
 msgstr "Intel TPR 影子"
 
-#. !/flag:vnmi
 msgctxt "x86-flag"
 msgid "Intel Virtual NMI"
 msgstr "Intel 虚拟 NMI"
 
-#. !/flag:flexpriority
 msgctxt "x86-flag"
 msgid "Intel FlexPriority"
 msgstr "Intel FlexPriority"
 
-#. !/flag:ept
 msgctxt "x86-flag"
 msgid "Intel Extended Page Table"
 msgstr "Intel 扩展页表"
 
-#. !/flag:vpid
 msgctxt "x86-flag"
 msgid "Intel Virtual Processor ID"
 msgstr "Intel 虚拟处理器 ID"
 
-#. !/flag:vmmcall
 msgctxt "x86-flag"
 msgid "prefer VMMCALL to VMCALL"
 msgstr "优先使用 VMMCALL 而非 VMCALL"
 
-#. !/flag:ept_ad
 msgctxt "x86-flag"
 msgid "Intel Extended Page Table access-dirty bit"
 msgstr "Intel 扩展页表访问脏位"
 
-#. !/flag:avx512_bf16
 msgctxt "x86-flag"
 msgid "AVX512 BFLOAT16 instructions"
 msgstr "AVX512 BFLOAT16 指令"
 
-#. !/flag:fsgsbase
 msgctxt "x86-flag"
 msgid "{RD/WR}{FS/GS}BASE instructions"
 msgstr "{RD/WR}{FS/GS}BASE 指令"
 
-#. !/flag:tsc_adjust
 msgctxt "x86-flag"
 msgid "TSC adjustment MSR"
 msgstr "TSC 调整 MSR"
 
-#. !/flag:sgx
 msgctxt "x86-flag"
 msgid "Software Guard Extensions"
 msgstr "软件保护扩展"
 
-#. !/flag:bmi1
 msgctxt "x86-flag"
 msgid "1st group bit manipulation extensions"
 msgstr "第一组位操作扩展"
 
-#. !/flag:hle
 msgctxt "x86-flag"
 msgid "Hardware Lock Elision"
 msgstr "硬件锁省略"
 
-#. !/flag:avx2
 msgctxt "x86-flag"
 msgid "AVX2 instructions"
 msgstr "AVX2 指令"
 
-#. !/flag:smep
 msgctxt "x86-flag"
 msgid "Supervisor Mode Execution Protection"
 msgstr "监管模式执行保护"
 
-#. !/flag:bmi2
 msgctxt "x86-flag"
 msgid "2nd group bit manipulation extensions"
 msgstr "第二组位操作扩展"
 
-#. !/flag:erms
 msgctxt "x86-flag"
 msgid "Enhanced REP MOVSB/STOSB"
 msgstr "增强型 REP MOVSB/STOSB"
 
-#. !/flag:invpcid
 msgctxt "x86-flag"
 msgid "Invalidate Processor Context ID"
 msgstr "使处理器上下文 ID 无效"
 
-#. !/flag:invpcid_single
 msgctxt "x86-flag"
 msgid "Invalidate Processor Context ID (Single)"
 msgstr "使处理器上下文 ID 无效（单个）"
 
-#. !/flag:rtm
 msgctxt "x86-flag"
 msgid "Restricted Transactional Memory"
 msgstr "受限事务内存"
 
-#. !/flag:cqm
 msgctxt "x86-flag"
 msgid "Cache QoS Monitoring"
 msgstr "缓存 QoS 监控"
 
-#. !/flag:mpx
 msgctxt "x86-flag"
 msgid "Memory Protection Extension"
 msgstr "内存保护扩展"
 
-#. !/flag:avx512f
 msgctxt "x86-flag"
 msgid "AVX-512 foundation"
 msgstr "AVX-512 基础"
 
-#. !/flag:avx512dq
 msgctxt "x86-flag"
 msgid "AVX-512 Double/Quad instructions"
 msgstr "AVX-512 双/四 指令"
 
-#. !/flag:rdseed
 msgctxt "x86-flag"
 msgid "The RDSEED instruction"
 msgstr "RDSEED 指令"
 
-#. !/flag:adx
 msgctxt "x86-flag"
 msgid "The ADCX and ADOX instructions"
 msgstr "ADCX 和 ADOX 指令"
 
-#. !/flag:smap
 msgctxt "x86-flag"
 msgid "Supervisor Mode Access Prevention"
 msgstr "监管模式访问阻止"
 
-#. !/flag:avx512ifma
 msgctxt "x86-flag"
 msgid "AVX-512 Integer Fused Multiply-Add instructions"
 msgstr "AVX-512 整数融合乘加指令"
 
-#. !/flag:clflushopt
 msgctxt "x86-flag"
 msgid "CLFLUSHOPT instruction"
 msgstr "CLFLUSHOPT 指令"
 
-#. !/flag:clwb
 msgctxt "x86-flag"
 msgid "CLWB instruction"
 msgstr "CLWB 指令"
 
-#. !/flag:avx512pf
 msgctxt "x86-flag"
 msgid "AVX-512 Prefetch"
 msgstr "AVX-512 预取"
 
-#. !/flag:avx512er
 msgctxt "x86-flag"
 msgid "AVX-512 Exponential and Reciprocal"
 msgstr "AVX-512 指数和倒数"
 
-#. !/flag:avx512cd
 msgctxt "x86-flag"
 msgid "AVX-512 Conflict Detection"
 msgstr "AVX-512 冲突检测"
 
-#. !/flag:sha_ni
 msgctxt "x86-flag"
 msgid "SHA1/SHA256 Instruction Extensions"
 msgstr "SHA1/SHA256 指令扩展"
 
-#. !/flag:avx512bw
 msgctxt "x86-flag"
 msgid "AVX-512 Byte/Word instructions"
 msgstr "AVX-512 字节/字 指令"
 
-#. !/flag:avx512vl
 msgctxt "x86-flag"
 msgid "AVX-512 128/256 Vector Length extensions"
 msgstr "AVX-512 128/256 向量长度扩展"
 
-#. !/flag:md_clear
 msgctxt "x86-flag"
 msgid "VERW clears CPU buffers"
 msgstr "VERW 清除 CPU 缓冲区"
 
-#. !/flag:flush_l1d
 msgctxt "x86-flag"
 msgid "Flush L1D cache"
 msgstr "刷新 L1D 缓存"
 
-#. !/flag:arch_capabilities
 msgctxt "x86-flag"
 msgid "IA32_ARCH_CAPABILITIES MSR (Intel)"
 msgstr "IA32_ARCH_CAPABILITIES MSR（Intel）"
 
-#. !/flag:xsaveopt
 msgctxt "x86-flag"
 msgid "Optimized XSAVE"
 msgstr "优化的 XSAVE"
 
-#. !/flag:xsavec
 msgctxt "x86-flag"
 msgid "XSAVEC"
 msgstr "XSAVEC"
 
-#. !/flag:xgetbv1
 msgctxt "x86-flag"
 msgid "XGETBV with ECX = 1"
 msgstr "ECX=1 的 XGETBV"
 
-#. !/flag:xsaves
 msgctxt "x86-flag"
 msgid "XSAVES/XRSTORS"
 msgstr "XSAVES/XRSTORS"
 
-#. !/flag:cqm_llc
 msgctxt "x86-flag"
 msgid "LLC QoS"
 msgstr "LLC QoS"
 
-#. !/flag:cqm_occup_llc
 msgctxt "x86-flag"
 msgid "LLC occupancy monitoring"
 msgstr "LLC 占用监控"
 
-#. !/flag:cqm_mbm_total
 msgctxt "x86-flag"
 msgid "LLC total MBM monitoring"
 msgstr "LLC 总 MBM 监控"
 
-#. !/flag:cqm_mbm_local
 msgctxt "x86-flag"
 msgid "LLC local MBM monitoring"
 msgstr "LLC 本地 MBM 监控"
 
-#. !/flag:split_lock_detect
 msgctxt "x86-flag"
 msgid "AC for split lock"
 msgstr "分裂锁的 AC"
 
-#. !/flag:clzero
 msgctxt "x86-flag"
 msgid "CLZERO instruction"
 msgstr "CLZERO 指令"
 
-#. !/flag:irperf
 msgctxt "x86-flag"
 msgid "instructions retired performance counter"
 msgstr "已退役指令性能计数器"
 
-#. !/flag:xsaveerptr
 msgctxt "x86-flag"
 msgid "Always save/restore FP error pointers"
 msgstr "始终保存/恢复 FP 错误指针"
 
-#. !/flag:wbnoinvd
 msgctxt "x86-flag"
 msgid "WBNOINVD instruction"
 msgstr "WBNOINVD 指令"
 
-#. !/flag:dtherm
 msgctxt "x86-flag"
 msgid "digital thermal sensor"
 msgstr "数字温度传感器"
 
-#. !/flag:ida
 msgctxt "x86-flag"
 msgid "Intel Dynamic Acceleration"
 msgstr "Intel 动态加速"
 
-#. !/flag:arat
 msgctxt "x86-flag"
 msgid "Always Running APIC Timer"
 msgstr "始终运行的 APIC 定时器"
 
-#. !/flag:pln
 msgctxt "x86-flag"
 msgid "Intel Power Limit Notification"
 msgstr "Intel 功率限制通知"
 
-#. !/flag:pts
 msgctxt "x86-flag"
 msgid "Intel Package Thermal Status"
 msgstr "Intel 封装热状态"
 
-#. !/flag:hwp
 msgctxt "x86-flag"
 msgid "Intel Hardware P-states"
 msgstr "Intel 硬件 P 状态"
 
-#. !/flag:hwp_notify
 msgctxt "x86-flag"
 msgid "HWP notification"
 msgstr "HWP 通知"
 
-#. !/flag:hwp_act_window
 msgctxt "x86-flag"
 msgid "HWP Activity Window"
 msgstr "HWP 活动窗口"
 
-#. !/flag:hwp_epp
 msgctxt "x86-flag"
 msgid "HWP Energy Performance Preference"
 msgstr "HWP 能源性能偏好"
 
-#. !/flag:hwp_pkg_req
 msgctxt "x86-flag"
 msgid "HWP package-level request"
 msgstr "HWP 封装级请求"
 
-#. !/flag:npt
 msgctxt "x86-flag"
 msgid "AMD Nested Page Table support"
 msgstr "AMD 嵌套页表支持"
 
-#. !/flag:lbrv
 msgctxt "x86-flag"
 msgid "AMD LBR Virtualization support"
 msgstr "AMD LBR 虚拟化支持"
 
-#. !/flag:svm_lock
 msgctxt "x86-flag"
 msgid "AMD SVM locking MSR"
 msgstr "AMD SVM 锁定 MSR"
 
-#. !/flag:nrip_save
 msgctxt "x86-flag"
 msgid "AMD SVM next_rip save"
 msgstr "AMD SVM next_rip 保存"
 
-#. !/flag:tsc_scale
 msgctxt "x86-flag"
 msgid "AMD TSC scaling support"
 msgstr "AMD TSC 缩放支持"
 
-#. !/flag:vmcb_clean
 msgctxt "x86-flag"
 msgid "AMD VMCB clean bits support"
 msgstr "AMD VMCB 清理位支持"
 
-#. !/flag:flushbyasid
 msgctxt "x86-flag"
 msgid "AMD flush-by-ASID support"
 msgstr "AMD 按 ASID 刷新支持"
 
-#. !/flag:decodeassists
 msgctxt "x86-flag"
 msgid "AMD Decode Assists support"
 msgstr "AMD 解码辅助支持"
 
-#. !/flag:pausefilter
 msgctxt "x86-flag"
 msgid "AMD filtered pause intercept"
 msgstr "AMD 过滤暂停拦截"
 
-#. !/flag:pfthreshold
 msgctxt "x86-flag"
 msgid "AMD pause filter threshold"
 msgstr "AMD 暂停过滤阈值"
 
-#. !/flag:avic
 msgctxt "x86-flag"
 msgid "Virtual Interrupt Controller"
 msgstr "虚拟中断控制器"
 
-#. !/flag:v_vmsave_vmload
 msgctxt "x86-flag"
 msgid "Virtual VMSAVE VMLOAD"
 msgstr "虚拟 VMSAVE VMLOAD"
 
-#. !/flag:avx512vbmi
 msgctxt "x86-flag"
 msgid "AVX512 Vector Bit Manipulation instructions"
 msgstr "AVX512 向量位操作指令"
 
-#. !/flag:umip
 msgctxt "x86-flag"
 msgid "User Mode Instruction Protection"
 msgstr "用户模式指令保护"
 
-#. !/flag:pku
 msgctxt "x86-flag"
 msgid "Protection Keys for Userspace"
 msgstr "用户空间保护键"
 
-#. !/flag:ospke
 msgctxt "x86-flag"
 msgid "OS Protection Keys Enable"
 msgstr "OS 保护键启用"
 
-#. !/flag:avx512_vbmi2
 msgctxt "x86-flag"
 msgid "Additional AVX512 Vector Bit Manipulation instructions"
 msgstr "附加 AVX512 向量位操作指令"
 
-#. !/flag:gfni
 msgctxt "x86-flag"
 msgid "Galois Field New instructions"
 msgstr "伽罗瓦域新指令"
 
-#. !/flag:vaes
 msgctxt "x86-flag"
 msgid "Vector AES"
 msgstr "向量 AES"
 
-#. !/flag:vpclmulqdq
 msgctxt "x86-flag"
 msgid "Carry-Less Multiplication Double QuadWord"
 msgstr "无进位乘法双四字"
 
-#. !/flag:avx512_vnni
 msgctxt "x86-flag"
 msgid "Vector Neural Network Instructions"
 msgstr "向量神经网络指令"
 
-#. !/flag:avx512_bitalg
 msgctxt "x86-flag"
 msgid "Support for VPOPCNT[B,W] and VPSHUF-BITQMB instructions"
 msgstr "支持 VPOPCNT[B，W] 和 VPSHUF-BITQMB 指令"
 
-#. !/flag:avx512_vpopcntdq
 msgctxt "x86-flag"
 msgid "POPCNT for vectors of DW/DQ"
 msgstr "DW/DQ 向量的 POPCNT"
 
-#. !/flag:rdpid
 msgctxt "x86-flag"
 msgid "RDPID instruction"
 msgstr "RDPID 指令"
 
-#. !/flag:sgx_lc
 msgctxt "x86-flag"
 msgid "Software Guard Extensions Launch Control"
 msgstr "软件保护扩展启动控制"
 
-#. !/flag:overflow_recov
 msgctxt "x86-flag"
 msgid "MCA overflow recovery support"
 msgstr "MCA 溢出恢复支持"
 
-#. !/flag:succor
 msgctxt "x86-flag"
 msgid "uncorrectable error containment and recovery"
 msgstr "不可纠正错误遏制和恢复"
 
-#. !/flag:smca
 msgctxt "x86-flag"
 msgid "Scalable MCA"
 msgstr "可扩展 MCA"
 
-#. !/flag:fsrm
 msgctxt "x86-flag"
 msgid "Fast Short Rep Mov"
 msgstr "快速短 REP MOV"
 
-#. !/bug:f00f
 msgctxt "x86-flag"
 msgid "Intel F00F bug"
 msgstr "Intel F00F bug"
 
-#. !/bug:fdiv
 msgctxt "x86-flag"
 msgid "FPU FDIV"
 msgstr "FPU FDIV"
 
-#. !/bug:coma
 msgctxt "x86-flag"
 msgid "Cyrix 6x86 coma"
 msgstr "Cyrix 6x86 coma"
 
-#. !/bug:tlb_mmatch
 msgctxt "x86-flag"
 msgid "AMD Erratum 383"
 msgstr "AMD 勘误 383"
 
-#. !/bug:apic_c1e
-#. !/bug:amd_e400
 msgctxt "x86-flag"
 msgid "AMD Erratum 400"
 msgstr "AMD 勘误 400"
 
-#. !/bug:11ap
 msgctxt "x86-flag"
 msgid "Bad local APIC aka 11AP"
 msgstr "错误的本地 APIC 又称 11AP"
 
-#. !/bug:fxsave_leak
 msgctxt "x86-flag"
 msgid "FXSAVE leaks FOP/FIP/FOP"
 msgstr "FXSAVE 泄漏 FOP/FIP/FOP"
 
-#. !/bug:clflush_monitor
 msgctxt "x86-flag"
 msgid "AAI65, CLFLUSH required before MONITOR"
 msgstr "AAI65，MONITOR 之前需要 CLFLUSH"
 
-#. !/bug:sysret_ss_attrs
 msgctxt "x86-flag"
 msgid "SYSRET doesn't fix up SS attrs"
 msgstr "SYSRET 不修正 SS 属性"
 
-#. !/bug:espfix
 msgctxt "x86-flag"
 msgid "IRET to 16-bit SS corrupts ESP/RSP high bits"
 msgstr "IRET 到 16 位 SS 会破坏 ESP/RSP 高位"
 
-#. !/bug:null_seg
 msgctxt "x86-flag"
 msgid "Nulling a selector preserves the base"
 msgstr "清零选择器会保留基址"
 
-#. !/bug:swapgs_fence
 msgctxt "x86-flag"
 msgid "SWAPGS without input dep on GS"
 msgstr "SWAPGS 无输入依赖 GS"
 
-#. !/bug:monitor
 msgctxt "x86-flag"
 msgid "IPI required to wake up remote CPU"
 msgstr "需要 IPI 唤醒远程 CPU"
 
-#. !/bug:cpu_insecure & bug:cpu_meltdown
 msgctxt "x86-flag"
 msgid ""
 "CPU is affected by meltdown attack and needs kernel page table isolation"
 msgstr "CPU 受熔毁攻击影响，需要内核页表隔离"
 
-#. !/bug:spectre_v1
 msgctxt "x86-flag"
 msgid "CPU is affected by Spectre variant 1 attack with conditional branches"
 msgstr "CPU 受 Spectre 变体 1 攻击（条件分支）影响"
 
-#. !/bug:spectre_v2
 msgctxt "x86-flag"
 msgid "CPU is affected by Spectre variant 2 attack with indirect branches"
 msgstr "CPU 受 Spectre 变体 2 攻击（间接分支）影响"
 
-#. !/bug:spec_store_bypass
 msgctxt "x86-flag"
 msgid "CPU is affected by speculative store bypass attack"
 msgstr "CPU 受投机存储绕过攻击影响"
 
-#. !/bug:l1tf
 msgctxt "x86-flag"
 msgid "CPU is affected by L1 Terminal Fault"
 msgstr "CPU 受 L1 终端错误影响"
 
-#. !/bug:mds
 msgctxt "x86-flag"
 msgid "CPU is affected by Microarchitectual data sampling"
 msgstr "CPU 受微架构数据采样影响"
 
-#. !/bug:swapgs
 msgctxt "x86-flag"
 msgid "CPU is affected by speculation through SWAPGS"
 msgstr "CPU 受通过 SWAPGS 的投机影响"
 
-#. !/bug:itlb_multihit
 msgctxt "x86-flag"
 msgid "CPU may incur MCE during certain page attribute changes"
 msgstr "在某些页属性更改期间 CPU 可能发生 MCE"
 
-#. !/bug:srbds
 msgctxt "x86-flag"
 msgid "CPU may leak RNG bits if not mitigated"
 msgstr "若不缓解，CPU 可能泄漏 RNG 位"
 
-#. !/bug:mmio_stale_data
 msgctxt "x86-flag"
 msgid "CPU is affected by Proccesor MMIO Stale Data vulnerbilities"
 msgstr "CPU 受处理器 MMIO 过时数据漏洞影响"
 
-#. !/bug:mmio_unknown
 msgctxt "x86-flag"
 msgid "MMIO State Data status is unknown"
 msgstr "MMIO 状态数据状态未知"
 
-#. !/bug:retbleed
 msgctxt "x86-flag"
 msgid "CPU is affected by RETBleed"
 msgstr "CPU 受 RETBleed 影响"
 
-#. !/bug:eibrs_pbrsb
 msgctxt "x86-flag"
 msgid "EIBRS is vulnerable to Post Barrier Address Predictions"
 msgstr "EIBRS 易受后屏障地址预测影响"
 
-#. !/bug:gds
 msgctxt "x86-flag"
 msgid "CPU is affected by Gather Data Sampling"
 msgstr "CPU 受 Gather Data Sampling 影响"
 
-#. !/bug:srso
 msgctxt "x86-flag"
 msgid "AMD BTB untrain RETs"
 msgstr "AMD BTB 去训练 RETs"
 
-#. !/bug:bhi
 msgctxt "x86-flag"
 msgid "CPU is affected by Branch History Injection"
 msgstr "CPU 受分支历史注入影响"
 
-#. !/bug:ibpb_no_ret
 msgctxt "x86-flag"
 msgid "IBPB omits return target predictions"
 msgstr "IBPB 忽略返回目标预测"
 
-#. !/bug:spectre_v2_user
 msgctxt "x86-flag"
 msgid "CPU is affected by Spectre variant 2 attack between user processes"
 msgstr "CPU 受用户进程间 Spectre 变体 2 攻击影响"
 
-#. !/bug:its
 msgctxt "x86-flag"
 msgid "CPU is affected by Indirect Target Selection"
 msgstr "CPU 受间接目标选择影响"
 
-#. !/bug:its_native_only
 msgctxt "x86-flag"
 msgid "CPU is affected by ITS, VMX is not affected"
 msgstr "CPU 受 ITS 影响，VMX 不受影响"
 
-#. !/bug:tsa
 msgctxt "x86-flag"
 msgid "CPU is affected by Transient Scheduler Attacks"
 msgstr "CPU 受瞬态调度器攻击影响"
 
-#. !/bug:vmscape
 msgctxt "x86-flag"
 msgid "CPU is affected by VMSCAPE attacks from guests"
 msgstr "CPU 受来自客户机的 VMSCAPE 攻击影响"
 
-#. !/flag:pm:ts
 msgctxt "x86-flag"
 msgid "temperature sensor"
 msgstr "温度传感器"
 
-#. !/flag:pm:fid
 msgctxt "x86-flag"
 msgid "frequency id control"
 msgstr "频率标识控制"
 
-#. !/flag:pm:vid
 msgctxt "x86-flag"
 msgid "voltage id control"
 msgstr "电压标识控制"
 
-#. !/flag:pm:ttp
 msgctxt "x86-flag"
 msgid "thermal trip"
 msgstr "热区 trip"
 
-#. !/flag:pm:tm
 msgctxt "x86-flag"
 msgid "hardware thermal control"
 msgstr "硬件热控制"
 
-#. !/flag:pm:stc
 msgctxt "x86-flag"
 msgid "software thermal control"
 msgstr "软件热控制"
 
-#. !/flag:pm:100mhzsteps
 msgctxt "x86-flag"
 msgid "100 MHz multiplier control"
 msgstr "100 MHz 倍频控制"
 
-#. !/flag:pm:hwpstate
 msgctxt "x86-flag"
 msgid "hardware P-state control"
 msgstr "硬件 P 状态控制"
 
-#. !/flag:pm:cpb
 msgctxt "x86-flag"
 msgid "core performance boost"
 msgstr "核心性能提升"
 
-#. !/flag:pm:eff_freq_ro
 msgctxt "x86-flag"
 msgid "Readonly aperf/mperf"
 msgstr "只读 aperf/mperf"
 
-#. !/flag:pm:proc_feedback
 msgctxt "x86-flag"
 msgid "processor feedback interface"
 msgstr "处理器反馈接口"
 
-#. !/flag:pm:acc_power
 msgctxt "x86-flag"
 msgid "accumulated power mechanism"
 msgstr "累积功率机制"
@@ -5197,6 +4588,9 @@ msgstr "目标地址 / 网关"
 
 msgid "Mask"
 msgstr "掩码"
+
+msgid "Network"
+msgstr "网络"
 
 msgid "Gathers information about this computer's network connection"
 msgstr "收集该计算机的网络连接信息"
@@ -5385,8 +4779,436 @@ msgstr "（未设定）"
 msgid "Broadcast Address"
 msgstr "广播地址"
 
-msgid "RAM"
-msgstr "内存"
+msgid "Benchmark stopped"
+msgstr "基准测试已停止"
+
+msgid "Benchmark failed. Check that the required tools are installed."
+msgstr "基准测试失败。请检查是否已安装所需的工具。"
+
+msgid "Running benchmark…"
+msgstr "正在运行基准测试……"
+
+msgid "_Stop"
+msgstr "停止(_S)"
+
+msgid "System information and benchmarks for UFlinux, based on HardInfo2."
+msgstr "基于 HardInfo2 的 UFlinux 系统信息和基准测试。"
+
+msgid "Packaging by:"
+msgstr "打包人员："
+
+msgid "Upstream project"
+msgstr "上游项目"
+
+msgid "_Generate Report"
+msgstr "生成报告(_G)"
+
+msgid "_Download Data…"
+msgstr "下载数据…"
+
+msgid "_Copy to Clipboard"
+msgstr "复制到剪贴板(_C)"
+
+msgid "Search _Pages"
+msgstr "搜索_页面"
+
+msgid "_Refresh"
+msgstr "刷新（_R）"
+
+msgid "Show _Side Pane"
+msgstr "显示侧边栏(_S)"
+
+msgid "_Search"
+msgstr "搜索(_S)"
+
+msgid "Download Data on _Startup"
+msgstr "启动时下载数据"
+
+msgid "Project _Website"
+msgstr "项目_网站"
+
+msgid "HardInfo2 User _Guide"
+msgstr "HardInfo2 用户指南(_G)"
+
+msgid "Open in _Store"
+msgstr "在_商店中打开"
+
+msgid "_Report bug"
+msgstr "报告错误（_B）"
+
+msgid "_About System Information"
+msgstr "关于系统信息"
+
+msgid "_Quit"
+msgstr "退出（_Q）"
+
+msgid "Overview"
+msgstr "概览"
+
+msgid "Toggle Sidebar"
+msgstr "切换侧边栏"
+
+msgid "Main Menu"
+msgstr "主菜单"
+
+msgid "Find in Table"
+msgstr "在表格中查找"
+
+msgid "Find in table"
+msgstr "在表格中查找"
+
+msgid "Search pages"
+msgstr "搜索页面"
+
+msgid "No matching pages"
+msgstr "没有匹配的页面"
+
+msgid "Could not generate the report"
+msgstr "无法生成报告"
+
+msgid "Could not save report"
+msgstr "无法保存报告"
+
+msgid "_Close"
+msgstr "关闭(_C)"
+
+msgid "Report saved"
+msgstr "报告已保存"
+
+msgid "Open"
+msgstr "打开"
+
+msgid "Generating report…"
+msgstr "正在生成报告…"
+
+msgid "Save Report"
+msgstr "保存报告"
+
+msgid "Generate Report"
+msgstr "生成报表"
+
+msgid "_Save…"
+msgstr "保存…"
+
+msgid "Plain Text"
+msgstr "纯文本"
+
+msgid "Shell Dump"
+msgstr "Shell 转储"
+
+msgid "Format"
+msgstr "格式"
+
+msgid "Sections"
+msgstr "部分"
+
+msgid ""
+"Reports may contain personal data. Only existing benchmark results are "
+"included."
+msgstr "报告可能包含个人数据。仅包含现有的基准测试结果。"
+
+msgid "All"
+msgstr "全部"
+
+msgid "No matches"
+msgstr "无匹配项"
+
+msgid "Copied to clipboard"
+msgstr "已复制到剪贴板"
+
+msgid "Copy All Text"
+msgstr "复制所有文本"
+
+msgid "Copy Selected Row"
+msgstr "复制选定行"
+
+msgid "Copy All Rows"
+msgstr "复制所有行"
+
+msgid "URL"
+msgstr "URL"
+
+msgid "Support URL"
+msgstr "支持 URL"
+
+msgid "Wikipedia"
+msgstr "维基百科"
+
+msgid "Progress"
+msgstr "进度"
+
+msgid "Extra1"
+msgstr "附加项 1"
+
+msgid "Extra2"
+msgstr "附加项 2"
+
+msgid "Unavailable"
+msgstr "不可用"
+
+msgid "No information available"
+msgstr "没有可用信息"
+
+msgid "System Overview"
+msgstr "系统概览"
+
+msgid "Hardware"
+msgstr "硬件"
+
+msgid "Software"
+msgstr "软件"
+
+msgid "Information unavailable"
+msgstr "信息不可用"
+
+msgid "Dismiss"
+msgstr "关闭"
+
+msgid "Run Benchmark"
+msgstr "运行基准测试"
+
+msgid "No data available"
+msgstr "没有可用数据"
+
+msgid "No entries were found for this section. Refresh to check again."
+msgstr "未找到此部分的条目。请刷新以重新检查。"
+
+#, c-format
+msgid "Invalid download for %s"
+msgstr "%s 的下载无效"
+
+msgid "Data downloaded"
+msgstr "数据已下载"
+
+msgid "Cancel"
+msgstr "取消"
+
+msgid "Download Data"
+msgstr "下载数据"
+
+msgid "Download"
+msgstr "下载"
+
+msgid ""
+"Download databases from HardInfo2. Hardware details and benchmark results "
+"stay on this computer."
+msgstr "从 HardInfo2 下载数据库。硬件详情和基准测试结果将保留在此计算机上。"
+
+#~ msgid "Error"
+#~ msgstr "错误"
+
+#~ msgid "Warning"
+#~ msgstr "警告"
+
+#~ msgid "Fatal Error"
+#~ msgstr "严重错误"
+
+#~ msgid "user note attached to benchmark results. Group-MachineName-ServerReq"
+#~ msgstr "附加到基准测试结果的用户注释。组-机器名-服务器请求"
+
+#~ msgid ""
+#~ "User Note invalid (letters+numbers Group-MachineName-ServerReq)\n"
+#~ "User Note params are optional and usernote can be left blank.\n"
+#~ "Have only a group, group-MachineName and also a special request to server "
+#~ "for the return benchmark data from server\n"
+#~ msgstr ""
+#~ "用户注释无效 （字母+数字 组-机器名-服务器请求）\n"
+#~ "用户注释参数是可选的，可以留空。\n"
+#~ "只有一个组、组-机器名，以及向服务器发出特殊请求以返回来自服务器的基准测试"
+#~ "数据\n"
+
+#~ msgid "Check Update Version"
+#~ msgstr "检查版本更新"
+
+#~ msgid "System Information and Benchmark"
+#~ msgstr "系统信息和基准测试"
+
+#~ msgid ""
+#~ "HardInfo2 is free software; you can redistribute it and/or modify it "
+#~ "under the terms of the GNU General Public License as published by the "
+#~ "Free Software Foundation, version 2 or later.\n"
+#~ "\n"
+#~ "This program is distributed in the hope that it will be useful, but "
+#~ "WITHOUT ANY WARRANTY; without even the implied warranty of "
+#~ "MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General "
+#~ "Public License for more details.\n"
+#~ "\n"
+#~ "You should have received a copy of the GNU General Public License along "
+#~ "with this program; if not, write to the Free Software Foundation, Inc., "
+#~ "51 Franklin St, Fifth Floor, Boston, MA  02110-1301 USA"
+#~ msgstr ""
+#~ "HardInfo2 是自由软件；您可以按照自由软件基金会发布的 GNU 通用公共许可证的"
+#~ "条款重新分发和/或修改它，许可证版本为第 2 版或更高版本。\n"
+#~ "\n"
+#~ "这个程序的发布是希望它能有用，但没有任何担保；甚至没有适销性或针对特定用途"
+#~ "的隐含保证。有关更多详细信息，请参阅 GNU 通用公共许可证。\n"
+#~ "\n"
+#~ "您应该随同本程序收到一份 GNU 通用公共许可证的副本；如果没有，请写信给自由"
+#~ "软件基金会，地址为 51 Franklin St, Fifth Floor, Boston, MA 02110-1301 USA"
+
+#~ msgid "_Synchronize"
+#~ msgstr "同步（_S）"
+
+#~ msgid "HardInfo2 _Web Site"
+#~ msgstr "HardInfo2 网站（_W）"
+
+#~ msgid "_Help - User Guide"
+#~ msgstr "用户手册（_H）"
+
+#~ msgid "_Update HardInfo2"
+#~ msgstr "升级 HardInfo2（_U）"
+
+#~ msgid "_About HardInfo2"
+#~ msgstr "关于 HardInfo2（_A）"
+
+#~ msgid "Synchronize"
+#~ msgstr "同步"
+
+#~ msgid "Search"
+#~ msgstr "搜索"
+
+#~ msgid "Save File"
+#~ msgstr "保存文件"
+
+#~ msgid "Cannot create ReportContext. Programming bug?"
+#~ msgstr "无法创建报告内容，或许是程序错误？"
+
+#~ msgid "_No"
+#~ msgstr "否（_N）"
+
+#~ msgid "_Open"
+#~ msgstr "打开（_O）"
+
+#~ msgid "Open the report with your web browser?"
+#~ msgstr "在默认浏览器中打开报告吗？"
+
+#~ msgid "Generating report..."
+#~ msgstr "生成报告..."
+
+#~ msgid "Report saved."
+#~ msgstr "报告已保存。"
+
+#~ msgid "Error while creating the report."
+#~ msgstr "在创建报告时出错。"
+
+#~ msgid ""
+#~ "<big><b>Generate Report</b></big>\n"
+#~ "Please choose the information that you wish to view in your report:"
+#~ msgstr ""
+#~ "<big><b>生成报告</b></big>\n"
+#~ "请选择您希望在报告中查看的信息："
+
+#~ msgid "Select _None"
+#~ msgstr "不选择（_N）"
+
+#~ msgid "Select _All"
+#~ msgstr "选中全部（_A）"
+
+#~ msgid "_Cancel"
+#~ msgstr "取消（_C）"
+
+#~ msgid "_Generate"
+#~ msgstr "生成（_G）"
+
+#~ msgid "Enter text to search, double-click to select all"
+#~ msgstr "输入文本以搜索，双击以全选"
+
+#~ msgid "Search not available"
+#~ msgstr "搜索不可用"
+
+#, c-format
+#~ msgid "%s - System Information and Benchmark"
+#~ msgstr "%s - 系统信息和基准测试"
+
+#, c-format
+#~ msgid ""
+#~ "<b>Hardinfo2 not packaged correctly</b>\n"
+#~ "\n"
+#~ "Missing packages:\n"
+#~ "\n"
+#~ "%s\n"
+#~ "\n"
+#~ "Please fix by installing manually"
+#~ msgstr ""
+#~ "<b>Hardinfo2 打包不正确</b>\n"
+#~ "\n"
+#~ "缺少软件包：\n"
+#~ "\n"
+#~ "%s\n"
+#~ "\n"
+#~ "请通过手动安装修复"
+
+#~ msgid "Copy selected row"
+#~ msgstr "复制所选行"
+
+#~ msgid "Copy all rows"
+#~ msgstr "复制全部行"
+
+#~ msgid "Copy all text"
+#~ msgstr "复制全部文本"
+
+#, c-format
+#~ msgid "<b>%s → Summary</b>"
+#~ msgstr "<b>%s → 概要</b>"
+
+#~ msgid "Updating..."
+#~ msgstr "正在更新..."
+
+#~ msgid ""
+#~ "<big><b>Synchronize with Central Database</b></big>\n"
+#~ "The following information may be synchronized\n"
+#~ "with the HardInfo2 central database."
+#~ msgstr ""
+#~ "<big><b>与中央数据库同步</b></big>\n"
+#~ "以下信息可能会同步到 HardInfo2 中央数据库。"
+
+#~ msgid ""
+#~ "<big><b>Synchronizing</b></big>\n"
+#~ "This may take some time."
+#~ msgstr ""
+#~ "<big><b>同步中</b></big>\n"
+#~ "请等待一段时间。"
+
+#~ msgid "(canceled)"
+#~ msgstr "（已取消）"
+
+#~ msgid "(failed)"
+#~ msgstr "（失败）"
+
+#~ msgid "Send benchmark results"
+#~ msgstr "发送基准测试结果"
+
+#~ msgid "User Note "
+#~ msgstr "用户注释 "
+
+#~ msgid "Leave it default/blank or see "
+#~ msgstr "保持默认、空白或查看 "
+
+#~ msgid "User Guide"
+#~ msgstr "用户指南"
+
+#~ msgid "Privacy Policy"
+#~ msgstr "隐私政策"
+
+#, c-format
+#~ msgid "Synchronizing: %s"
+#~ msgstr "同步中：%s"
+
+#, c-format
+#~ msgid "Benchmarking: <b>%s</b>."
+#~ msgstr "基准测试：<b>%s</b>。"
+
+#, c-format
+#~ msgid "Benchmarking: %s"
+#~ msgstr "正在运行基准测试：%s"
+
+#~ msgid ""
+#~ "Please do not move your mouse\n"
+#~ "or press any keys."
+#~ msgstr "请不要移动鼠标或按任何键。"
+
+#~ msgid "Receive benchmark results"
+#~ msgstr "接收基准测试结果"
 
 #~ msgid "Generate _Report"
 #~ msgstr "生成报表（_R）"
@@ -5453,171 +5275,3 @@ msgstr "内存"
 
 #~ msgid "Stop"
 #~ msgstr "停止"
-
-msgid "Cancel"
-msgstr "取消"
-
-msgid "Hardware"
-msgstr "硬件"
-
-msgid "No matches"
-msgstr "无匹配项"
-
-msgid "Overview"
-msgstr "概览"
-
-msgid "Software"
-msgstr "软件"
-
-msgid "Deprecated. Benchmark uploads have been removed."
-msgstr "已弃用。基准测试上传功能已被移除。"
-
-msgid ""
-"The --user-note option is ignored. Benchmark uploads have been removed."
-msgstr "--user-note 选项将被忽略。基准测试上传功能已被移除。"
-
-msgid "UFlinux System Information"
-msgstr "UFlinux 系统信息"
-
-msgid "Benchmark comparisons"
-msgstr "基准测试对比"
-
-msgid "Benchmark stopped"
-msgstr "基准测试已停止"
-
-msgid "Benchmark failed. Check that the required tools are installed."
-msgstr "基准测试失败。请检查是否已安装所需的工具。"
-
-msgid "Running benchmark…"
-msgstr "正在运行基准测试……"
-
-msgid "System information and benchmarks for UFlinux, based on HardInfo2."
-msgstr "基于 HardInfo2 的 UFlinux 系统信息和基准测试。"
-
-msgid "_Download Data…"
-msgstr "下载数据…"
-
-msgid "Search _Pages"
-msgstr "搜索_页面"
-
-msgid "Download Data on _Startup"
-msgstr "启动时下载数据"
-
-msgid "Project _Website"
-msgstr "项目_网站"
-
-msgid "HardInfo2 User _Guide"
-msgstr "HardInfo2 用户指南(_G)"
-
-msgid "Open in _Store"
-msgstr "在_商店中打开"
-
-msgid "_About System Information"
-msgstr "关于系统信息"
-
-msgid "Toggle Sidebar"
-msgstr "切换侧边栏"
-
-msgid "Find in Table"
-msgstr "在表格中查找"
-
-msgid "Find in table"
-msgstr "在表格中查找"
-
-msgid "Search pages"
-msgstr "搜索页面"
-
-msgid "No matching pages"
-msgstr "没有匹配的页面"
-
-msgid "Could not generate the report"
-msgstr "无法生成报告"
-
-msgid "Could not save report"
-msgstr "无法保存报告"
-
-msgid "Report saved"
-msgstr "报告已保存"
-
-msgid "Open"
-msgstr "打开"
-
-msgid "Generating report…"
-msgstr "正在生成报告…"
-
-msgid "Save Report"
-msgstr "保存报告"
-
-msgid "_Save…"
-msgstr "保存…"
-
-msgid "Plain Text"
-msgstr "纯文本"
-
-msgid "Shell Dump"
-msgstr "Shell 转储"
-
-msgid "Format"
-msgstr "格式"
-
-msgid "Sections"
-msgstr "部分"
-
-msgid ""
-"Reports may contain personal data. Only existing benchmark results are "
-"included."
-msgstr "报告可能包含个人数据。仅包含现有的基准测试结果。"
-
-msgid "All"
-msgstr "全部"
-
-msgid "Copied to clipboard"
-msgstr "已复制到剪贴板"
-
-msgid "Copy All Text"
-msgstr "复制所有文本"
-
-msgid "Copy Selected Row"
-msgstr "复制选定行"
-
-msgid "Copy All Rows"
-msgstr "复制所有行"
-
-msgid "Unavailable"
-msgstr "不可用"
-
-msgid "No information available"
-msgstr "没有可用信息"
-
-msgid "System Overview"
-msgstr "系统概览"
-
-msgid "Information unavailable"
-msgstr "信息不可用"
-
-msgid "Run Benchmark"
-msgstr "运行基准测试"
-
-msgid "No data available"
-msgstr "没有可用数据"
-
-msgid "No entries were found for this section. Refresh to check again."
-msgstr "未找到此部分的条目。请刷新以重新检查。"
-
-#, c-format
-msgid "Invalid download for %s"
-msgstr "%s 的下载无效"
-
-msgid "Data downloaded"
-msgstr "数据已下载"
-
-msgid "Download Data"
-msgstr "下载数据"
-
-msgid "Download"
-msgstr "下载"
-
-msgid ""
-"Download databases from HardInfo2. Hardware details and benchmark results "
-"stay on this computer."
-msgstr "从 HardInfo2 下载数据库。硬件详情和基准测试结果将保留在此计算机上。"

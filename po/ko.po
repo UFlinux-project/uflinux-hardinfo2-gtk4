@@ -7,10 +7,10 @@ msgstr ""
 "Last-Translator: Yunji Lee<yunlisa96@gmail.com>\n"
 "Language-Team: \n"
 "Language: ko\n"
-"X-Poedit-Basepath: ../\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"X-Poedit-Basepath: ../\n"
 "X-Generator: Poedit 2.3\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
@@ -302,7 +302,6 @@ msgstr "미니 PC"
 msgid "Stick PC"
 msgstr "스틱 PC"
 
-#. !/ %d will be latest year of copyright
 #, c-format
 msgid ""
 "Copyright (C) 2003-2023 L. A. F. Pereira. 2024-%d Hardinfo2 Project.\n"
@@ -387,15 +386,6 @@ msgstr "%.1f TiB"
 msgid "%.1f PiB"
 msgstr "%.1f PiB"
 
-msgid "Error"
-msgstr "오류"
-
-msgid "Warning"
-msgstr "경고"
-
-msgid "Fatal Error"
-msgstr "치명적 오류"
-
 msgid "do not print status messages to standard output"
 msgstr "상태 메시지를 표준 출력으로 인쇄하지 않습니다"
 
@@ -418,9 +408,8 @@ msgstr ""
 msgid "run single benchmark eg. -b 'FPU FFT' (Default all Benchmarks runs)"
 msgstr "단일 벤치마크 실행 예: -b 'FPU FFT' （기본적으로 모든 벤치마크 실행）"
 
-msgid "user note attached to benchmark results. Group-MachineName-ServerReq"
-msgstr ""
-"벤치마크 결과에 첨부된 사용자 메모입니다. 그룹-머신 이름-서버 요구 사항"
+msgid "Deprecated. Benchmark uploads have been removed."
+msgstr "사용 중단됨. 벤치마크 업로드가 제거되었습니다."
 
 msgid "benchmark result format ([short], conf, shell)"
 msgstr "벤치마크 결과 형식（[짧은], conf, 셸）"
@@ -450,17 +439,8 @@ msgstr ""
 "인식할 수 없는 인수입니다.\n"
 "자세한 내용은 ``%s --help''를 시도하십시오.\n"
 
-msgid ""
-"User Note invalid (letters+numbers Group-MachineName-ServerReq)\n"
-"User Note params are optional and usernote can be left blank.\n"
-"Have only a group, group-MachineName and also a special request to server "
-"for the return benchmark data from server\n"
-msgstr ""
-"사용자 메모는 유효하지 않습니다（문자+숫자, 그룹-머신 이름-서버 요청 형"
-"식）.\n"
-"사용자 메모 매개변수는 선택 사항이며, 비워둘 수 있습니다.\n"
-"그룹, 그룹-머신 이름만 있거나, 서버에서 반환되는 벤치마크 데이터를 요청하는 "
-"특별 요청이 있을 수 있습니다\n"
+msgid "The --user-note option is ignored. Benchmark uploads have been removed."
+msgstr "--user-note 옵션은 무시됩니다. 벤치마크 업로드 기능이 제거되었습니다."
 
 #, c-format
 msgid "Scanning: %s..."
@@ -472,264 +452,17 @@ msgstr "완료."
 msgid "Update vendor list"
 msgstr "공급업체 목록 업데이트"
 
-msgid "Check Update Version"
-msgstr "업데이트 버전 확인"
-
 msgid "Unknown"
 msgstr "알 수 없음"
 
-msgid "System Information and Benchmark"
-msgstr "시스템 정보 및 성능 테스트"
+msgid "(Unknown)"
+msgstr "（알 수 없음）"
 
-msgid ""
-"HardInfo2 is free software; you can redistribute it and/or modify it under "
-"the terms of the GNU General Public License as published by the Free "
-"Software Foundation, version 2 or later.\n"
-"\n"
-"This program is distributed in the hope that it will be useful, but WITHOUT "
-"ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or "
-"FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for "
-"more details.\n"
-"\n"
-"You should have received a copy of the GNU General Public License along with "
-"this program; if not, write to the Free Software Foundation, Inc., 51 "
-"Franklin St, Fifth Floor, Boston, MA  02110-1301 USA"
-msgstr ""
-"HardInfo2는 자유 소프트웨어이며, 자유 소프트웨어 재단에서 게시한 GNU 일반 공"
-"중 사용 허가서 버전 2 또는 이후 버전에 따라 재배포 및/또는 수정할 수 있습니"
-"다.\n"
-"\n"
-"이 프로그램은 유용할 것이라는 희망으로 배포되지만, 어떠한 보증도 제공되지 않"
-"습니다. 특히 상품성 또는 특정 목적에 대한 적합성에 대한 묵시적 보증도 제공되"
-"지 않습니다. 자세한 내용은 GNU 일반 공중 사용 허가서를 참조하십시오.\n"
-"\n"
-"이 프로그램과 함께 GNU 일반 공중 사용 허가서 사본을 받으셨어야 합니다. 그렇"
-"지 않은 경우, 자유 소프트웨어 재단（Free Software Foundation, Inc., 51 "
-"Franklin St, Fifth Floor, Boston, MA 02110-1301 USA）으로 문의하십시오"
+msgid "UFlinux System Information"
+msgstr "UFlinux 시스템 정보"
 
-msgid "_Generate Report"
-msgstr "보고서 생성(_G)"
-
-msgid "_Synchronize"
-msgstr "동기화（_S）"
-
-msgid "_Copy to Clipboard"
-msgstr "클립보드에 복사(_C)"
-
-msgid "_Quit"
-msgstr "끝내기（_Q）"
-
-msgid "_Refresh"
-msgstr "새로고침（_R）"
-
-msgid "Show _Side Pane"
-msgstr "사이드 패널 표시(_S)"
-
-msgid "_Search"
-msgstr "검색(_S)"
-
-msgid "Synchronize On _Startup"
-msgstr ""
-
-msgid "HardInfo2 _Web Site"
-msgstr "HardInfo2 _웹사이트"
-
-msgid "_Help - User Guide"
-msgstr "도움말 - 사용자 가이드"
-
-msgid "_Update HardInfo2"
-msgstr "하드인포2 업데이트"
-
-msgid "_Report bug"
-msgstr "버그 신고（_R）"
-
-msgid "_About HardInfo2"
-msgstr "Hardinfo 정보（_A）"
-
-msgid "Refresh"
-msgstr "새로고침"
-
-msgid "Generate Report"
-msgstr "보고서 생성"
-
-msgid "Synchronize"
-msgstr "동기화"
-
-msgid "Update available"
-msgstr ""
-
-msgid "Search"
-msgstr "검색"
-
-msgid "Main Menu"
-msgstr "주 메뉴"
-
-msgid "Save File"
-msgstr "파일을 저장"
-
-msgid "Cannot create ReportContext. Programming bug?"
-msgstr "ReportContext를 생성할 수 없습니다. 프로그래밍 버그?"
-
-msgid "_No"
-msgstr "아니오（_N）"
-
-msgid "_Open"
-msgstr "열기（_O）"
-
-msgid "Open the report with your web browser?"
-msgstr "웹 브라우저로 보고서를 여시겠습니까?"
-
-msgid "Generating report..."
-msgstr "보고서 생성 중..."
-
-msgid "Report saved."
-msgstr "보고서가 저장되었습니다."
-
-msgid "Error while creating the report."
-msgstr "보고서를 만드는 동안 오류가 발생했습니다."
-
-msgid ""
-"<big><b>Generate Report</b></big>\n"
-"Please choose the information that you wish to view in your report:"
-msgstr ""
-"<big><b>보고서 생성</b></big>\n"
-"보고서에서 보고 싶은 정보를 선택하십시오:"
-
-msgid "Select _None"
-msgstr "선택 안함（_N）"
-
-msgid "Select _All"
-msgstr "모두 선택（_A）"
-
-msgid "_Cancel"
-msgstr "취소（_C）"
-
-msgid "_Generate"
-msgstr "생성（_G）"
-
-msgid "Enter text to search, double-click to select all"
-msgstr "검색할 텍스트를 입력하고, 전체 선택하려면 두 번 클릭하세요"
-
-msgid "Search not available"
-msgstr "검색 기능이 없습니다"
-
-msgid "Benchmark"
-msgstr "벤치마크"
-
-msgid "Dismiss"
-msgstr "닫기"
-
-#, c-format
-msgid "%s - System Information and Benchmark"
-msgstr "%s - 시스템 정보 및 성능 테스트"
-
-msgid "Starting..."
-msgstr ""
-
-#, c-format
-msgid ""
-"<b>Hardinfo2 not packaged correctly</b>\n"
-"\n"
-"Missing packages:\n"
-"\n"
-"%s\n"
-"\n"
-"Please fix by installing manually"
-msgstr ""
-"<b>Hardinfo2가 제대로 패키징되지 않았습니다.</b>\n"
-"\n"
-"누락된 패키지:\n"
-"\n"
-"%s\n"
-"\n"
-"수동으로 설치하여 문제를 해결해 주세요"
-
-msgid "Copy selected row"
-msgstr "선택한 행 복사"
-
-msgid "Copy all rows"
-msgstr "모든 행 복사"
-
-msgid "Copy all text"
-msgstr "모든 텍스트를 복사합니다"
-
-msgid "Network"
-msgstr "네트워크"
-
-msgid "URL"
-msgstr "URL"
-
-msgid "Support URL"
-msgstr "지원 URL"
-
-msgid "Wikipedia"
-msgstr "위키피디아"
-
-#, c-format
-msgid "<b>%s → Summary</b>"
-msgstr "<b>%s → 요약</b>"
-
-msgid "Updating..."
-msgstr "업데이트 중..."
-
-msgid "Progress"
-msgstr "진행 상황"
-
-msgid "Name"
-msgstr "이름"
-
-msgid "Extra1"
-msgstr "추가1"
-
-msgid "Extra2"
-msgstr "추가2"
-
-msgid "Value"
-msgstr "값"
-
-msgid "_Close"
-msgstr "닫기(_C)"
-
-msgid ""
-"<big><b>Synchronize with Central Database</b></big>\n"
-"The following information may be synchronized\n"
-"with the HardInfo2 central database."
-msgstr ""
-"<big><b>중앙 데이터베이스와 동기화</b></big>\n"
-"다음 정보가 동기화될 수 있습니다.\n"
-"HardInfo2 중앙 데이터베이스와 함께."
-
-msgid ""
-"<big><b>Synchronizing</b></big>\n"
-"This may take some time."
-msgstr ""
-"<big><b>동기화 중</b></big>\n"
-"시간이 다소 걸릴 수 있습니다."
-
-msgid "(canceled)"
-msgstr "（취소 된）"
-
-msgid "(failed)"
-msgstr "（실패한）"
-
-msgid "Send benchmark results"
-msgstr "벤치마크 결과 보내기"
-
-msgid "User Note "
-msgstr "사용자 참고 사항"
-
-msgid "Leave it default/blank or see "
-msgstr "기본 설정 그대로 두거나, 또는 아래 내용을 참고하세요"
-
-msgid "User Guide"
-msgstr "사용자 설명서"
-
-msgid "Privacy Policy"
-msgstr "개인 정보 정책"
-
-#, c-format
-msgid "Synchronizing: %s"
-msgstr "동기화 중: %s"
+msgid "RAM"
+msgstr "램"
 
 msgid "This Machine"
 msgstr "이 머신"
@@ -749,35 +482,14 @@ msgstr "CPU 구성"
 msgid "CPU"
 msgstr "CPU"
 
-#, c-format
-msgid "Benchmarking: <b>%s</b>."
-msgstr "벤치마킹: <b>%s</b>."
-
-#, c-format
-msgid "Benchmarking: %s"
-msgstr "벤치마킹: %s"
-
-msgid ""
-"Please do not move your mouse\n"
-"or press any keys."
-msgstr "마우스 움직임이나 키 입력을 삼가 주십시오."
-
-msgid "_Stop"
-msgstr "중지(_S)"
-
 msgid "Benchmarks"
 msgstr "벤치마크"
 
 msgid "Perform tasks and compare with other systems"
 msgstr "작업 수행 및 다른 시스템과 비교"
 
-msgid "Receive benchmark results"
-msgstr "벤치마크 결과 수신"
-
-#. !/ Used for an unknown value. Having it in only one place cleans up the .po
-#. * line references
-msgid "(Unknown)"
-msgstr "（알 수 없음）"
+msgid "Benchmark comparisons"
+msgstr "벤치마크 비교"
 
 msgid "MHz"
 msgstr "MHz"
@@ -802,12 +514,10 @@ msgid "%d NUMA node"
 msgid_plural "%d NUMA nodes"
 msgstr[0] "%d NUMA 노드"
 
-#. !/NP procs; NC cores across NN nodes; NT threads
 #, c-format
 msgid "%s; %s across %s; %s"
 msgstr "%s; %s에서 %s; %s"
 
-#. !/NP procs; NC cores; NT threads
 #, c-format
 msgid "%s; %s; %s"
 msgstr "%s; %s; %s"
@@ -876,6 +586,9 @@ msgstr "메모리"
 
 msgid "Pointer Size"
 msgstr "포인터 크기"
+
+msgid "Benchmark"
+msgstr "벤치마크"
 
 msgid "Result"
 msgstr "결과"
@@ -1177,6 +890,9 @@ msgstr "필드"
 msgid "Description"
 msgstr "설명"
 
+msgid "Value"
+msgstr "값"
+
 msgid "Virtual (Xen)"
 msgstr "가상（Xen）"
 
@@ -1375,6 +1091,9 @@ msgstr "CPU 취약점"
 
 msgid "Loaded Modules"
 msgstr "로드된 모듈"
+
+msgid "Name"
+msgstr "이름"
 
 msgid "Date & Time"
 msgstr "날짜 & 시간"
@@ -1866,14 +1585,10 @@ msgstr "버전: "
 msgid "MATE Desktop Environment "
 msgstr "MATE 데스크탑 환경 "
 
-msgid "Not X11"
-msgstr ""
-
 #, c-format
 msgid "Unknown (Window Manager: %s)"
 msgstr "알 수 없음（창 관리자: %s）"
 
-#. !/{desktop environment} on {session type}
 #, c-format
 msgid "%s on %s"
 msgstr "%s의 %s"
@@ -1899,21 +1614,17 @@ msgstr "부분적으로 활성화됨（mmap base+stack+VDSO base）"
 msgid "Fully enabled (mmap base+stack+VDSO base+heap)"
 msgstr "완전히 활성화됨（mmap base+stack+VDSO base+heap）"
 
-#. !/bits of entropy for rng (0)
 msgid "(None or not available)"
 msgstr "（없음 또는 사용할 수 없음）"
 
-#. !/bits of entropy for rng (low/poor value)
 #, c-format
 msgid "%d bits (low)"
 msgstr "%d비트（낮음）"
 
-#. !/bits of entropy for rng (medium value)
 #, c-format
 msgid "%d bits (medium)"
 msgstr "%d비트（중간）"
 
-#. !/bits of entropy for rng (high/good value)
 #, c-format
 msgid "%d bits (healthy)"
 msgstr "%d비트（정상）"
@@ -2059,224 +1770,180 @@ msgstr "보고밉스"
 msgid "Byte Order"
 msgstr "바이트 순서"
 
-#. !/flag:swp
 msgctxt "arm-flag"
 msgid "SWP instruction (atomic read-modify-write)"
 msgstr "SWP 명령（원자 읽기-수정-쓰기）"
 
-#. !/flag:half
 msgctxt "arm-flag"
 msgid "Half-word loads and stores"
 msgstr "하프워드 로드 및 저장"
 
-#. !/flag:thumb
 msgctxt "arm-flag"
 msgid "Thumb (16-bit instruction set)"
 msgstr "Thumb（16비트 명령어 세트）"
 
-#. !/flag:26bit
 msgctxt "arm-flag"
 msgid "26-Bit Model (Processor status register folded into program counter)"
 msgstr "26비트 모델（프로그램 카운터에 접힌 프로세서 상태 레지스터）"
 
-#. !/flag:fastmult
 msgctxt "arm-flag"
 msgid "32x32->64-bit multiplication"
 msgstr "32x32->64비트 증식"
 
-#. !/flag:fpa
 msgctxt "arm-flag"
 msgid "Floating point accelerator"
 msgstr "부동 소수점 가속기"
 
-#. !/flag:vfp
 msgctxt "arm-flag"
 msgid "VFP (early SIMD vector floating point instructions)"
 msgstr "VFP（초기 SIMD 벡터 부동 소수점 명령어）"
 
-#. !/flag:edsp
 msgctxt "arm-flag"
 msgid "DSP extensions (the 'e' variant of the ARM9 CPUs, and all others above)"
 msgstr "DSP 확장（ARM9 CPU의 'e' 변형 및 위의 다른 모든 CPU）"
 
-#. !/flag:java
 msgctxt "arm-flag"
 msgid "Jazelle (Java bytecode accelerator)"
 msgstr "Jazelle（자바 바이트코드 가속기）"
 
-#. !/flag:iwmmxt
 msgctxt "arm-flag"
 msgid "SIMD instructions similar to Intel MMX"
 msgstr "Intel MMX와 유사한 SIMD 명령어"
 
-#. !/flag:crunch
 msgctxt "arm-flag"
 msgid "MaverickCrunch coprocessor (if kernel support enabled)"
 msgstr "MaverickCrunch 보조 프로세서（커널 지원이 활성화된 경우）"
 
-#. !/flag:thumbee
 msgctxt "arm-flag"
 msgid "ThumbEE"
 msgstr "썸비"
 
-#. !/flag:neon
 msgctxt "arm-flag"
 msgid "Advanced SIMD/NEON on AArch32"
 msgstr "AArch32의 고급 SIMD/NEON"
 
-#. !/flag:evtstrm
 msgctxt "arm-flag"
 msgid "Kernel event stream using generic architected timer"
 msgstr "일반 아키텍처 타이머를 사용하는 커널 이벤트 스트림"
 
-#. !/flag:vfpv3
 msgctxt "arm-flag"
 msgid "VFP version 3"
 msgstr "VFP 버전 3"
 
-#. !/flag:vfpv3d16
 msgctxt "arm-flag"
 msgid "VFP version 3 with 16 D-registers"
 msgstr "16개의 D 레지스터가 있는 VFP 버전 3"
 
-#. !/flag:vfpv4
 msgctxt "arm-flag"
 msgid "VFP version 4 with fast context switching"
 msgstr "빠른 컨텍스트 전환이 가능한 VFP 버전 4"
 
-#. !/flag:vfpd32
 msgctxt "arm-flag"
 msgid "VFP with 32 D-registers"
 msgstr "32개의 D 레지스터가 있는 VFP"
 
-#. !/flag:tls
 msgctxt "arm-flag"
 msgid "TLS register"
 msgstr "TLS 레지스터"
 
-#. !/flag:idiva
 msgctxt "arm-flag"
 msgid "SDIV and UDIV hardware division in ARM mode"
 msgstr "ARM 모드에서 SDIV 및 UDIV 하드웨어 분할"
 
-#. !/flag:idivt
 msgctxt "arm-flag"
 msgid "SDIV and UDIV hardware division in Thumb mode"
 msgstr "Thumb 모드의 SDIV 및 UDIV 하드웨어 분할"
 
-#. !/flag:lpae
 msgctxt "arm-flag"
 msgid "40-bit Large Physical Address Extension"
 msgstr "40비트 대형 물리적 주소 확장"
 
-#. !/flag:pmull
 msgctxt "arm-flag"
 msgid "64x64->128-bit F2m multiplication (arch>=8)"
 msgstr "64x64->128비트 F2m 증식（arch>=8）"
 
-#. !/flag:aes
 msgctxt "arm-flag"
 msgid "Crypto:AES (arch>=8)"
 msgstr "암호화:AES （arch>=8）"
 
-#. !/flag:sha1
 msgctxt "arm-flag"
 msgid "Crypto:SHA1 (arch>=8)"
 msgstr "암호화:SHA1（arch>=8）"
 
-#. !/flag:sha2
 msgctxt "arm-flag"
 msgid "Crypto:SHA2 (arch>=8)"
 msgstr "암호화:SHA2 （arch>=8）"
 
-#. !/flag:crc32
 msgctxt "arm-flag"
 msgid "CRC32 checksum instructions (arch>=8)"
 msgstr "CRC32 체크섬 명령어（arch>=8）"
 
-#. !/flag:fp
 msgctxt "arm-flag"
 msgid "Floating-point on AArch64 (arch>=8)"
 msgstr "AArch64 아키텍처（arch>=8）에서의 부동 소수점 연산"
 
-#. !/flag:asimd
 msgctxt "arm-flag"
 msgid "Advanced SIMD/NEON on AArch64 (arch>=8)"
 msgstr "AArch64의 고급 SIMD/NEON（arch>=8）"
 
-#. !/flag:atomics
 msgctxt "arm-flag"
 msgid "Atomic instructions on AArch64 (arch>=8)"
 msgstr "AArch64 아키텍처（arch>=8）에서 사용되는 원자적 명령어"
 
-#. !/flag:fphp
 msgctxt "arm-flag"
 msgid "Half precision floating point on AArch64 (arch>=8)"
 msgstr "AArch64 아키텍처（arch>=8）에서 반정밀 부동 소수점 연산"
 
-#. !/flag:asimdhp
 msgctxt "arm-flag"
 msgid "Advanced SIMD with BFloat16 on AArch64 (arch>=8)"
 msgstr "AArch64에서 BFloat16을 사용하는 고급 SIMD （arch>=8）"
 
-#. !/flag:cpuid
 msgctxt "arm-flag"
 msgid "CPU features can be read on AArch64 (arch>=8)"
 msgstr "AArch64（arch>=8）에서 CPU 기능을 확인할 수 있습니다"
 
-#. !/flag:asimdrdm
 msgctxt "arm-flag"
 msgid "Advanced SIMD rounding Double MulAcc on AArch64 (arch>=8)"
 msgstr ""
 "AArch64에서 고급 SIMD를 사용하여 부동 소수점 배정밀도 곱셈-누적 연산 수행 "
 "（arch>=8）"
 
-#. !/flag:jscvt
 msgctxt "arm-flag"
 msgid "JacaScript conversion on AArch64 (arch>=8)"
 msgstr "AArch64（arch>=8）에서 JacaScript 변환"
 
-#. !/flag:fcma
 msgctxt "arm-flag"
 msgid "Complex number SIMD on AArch64 (arch>=8)"
 msgstr "AArch64 아키텍처（arch>=8）에서 복소수 SIMD 연산"
 
-#. !/flag:lrcpc
 msgctxt "arm-flag"
 msgid "Weak release consistency on AArch64 (arch>=8)"
 msgstr "AArch64（아키텍처 버전 8 이상）에서 약한 릴리스 일관성 문제 발생"
 
-#. !/flag:dcpop
 msgctxt "arm-flag"
 msgid "Data cache clean to Point of Persistence on AArch64 (arch>=8)"
 msgstr "AArch64（arch>=8）에서 데이터 캐시를 영구 저장 지점까지 정리합니다"
 
-#. !/flag:sha3
 msgctxt "arm-flag"
 msgid "SHA-3 instructions on AArch64 (arch>=8)"
 msgstr "AArch64 아키텍처（arch>=8）에서 SHA-3 명령어 사용법"
 
-#. !/flag:sm3
 msgctxt "arm-flag"
 msgid "SM3 instructions on AArch64 (arch>=8)"
 msgstr "AArch64 아키텍처（arch>=8）에서 사용되는 SM3 명령어"
 
-#. !/flag:sm4
 msgctxt "arm-flag"
 msgid "SM4 instructions on AArch64 (arch>=8)"
 msgstr "AArch64 아키텍처（arch>=8）에서 사용되는 SM4 명령어"
 
-#. !/flag:asimddp
 msgctxt "arm-flag"
 msgid "SIMD Dot Product on AArch64 (arch>=8)"
 msgstr "AArch64 아키텍처（arch>=8）에서 SIMD 내적 연산"
 
-#. !/flag:sha512
 msgctxt "arm-flag"
 msgid "SHA512 instructions on AArch64 (arch>=8)"
 msgstr "AArch64 아키텍처（arch>=8）에서 SHA512 명령어 사용"
 
-#. !/flag:sve
 msgctxt "arm-flag"
 msgid "Scalable Vector Extension on AArch64 (arch>=8)"
 msgstr ""
@@ -3156,6 +2823,9 @@ msgstr "인터페이스 신호 레벨"
 msgid "Configuration type"
 msgstr "구성 유형"
 
+msgid "Refresh"
+msgstr "새로고침"
+
 msgid "Timings"
 msgstr "타이밍"
 
@@ -3709,102 +3379,82 @@ msgstr "최대 주파수"
 msgid "Package Information"
 msgstr "패키지 정보"
 
-#. !/flag:fpu
 msgctxt "x86-flag"
 msgid "Onboard FPU (floating point support)"
 msgstr "온보드 FPU（부동 소수점 지원）"
 
-#. !/flag:vme
 msgctxt "x86-flag"
 msgid "Virtual 8086 mode enhancements"
 msgstr "가상 8086 모드 개선 사항"
 
-#. !/flag:de
 msgctxt "x86-flag"
 msgid "Debugging Extensions (CR4.DE)"
 msgstr "디버깅 확장（CR4.DE）"
 
-#. !/flag:pse
 msgctxt "x86-flag"
 msgid "Page Size Extensions (4MB memory pages)"
 msgstr "페이지 크기 확장（4MB 메모리 페이지）"
 
-#. !/flag:tsc
 msgctxt "x86-flag"
 msgid "Time Stamp Counter (RDTSC)"
 msgstr "타임스탬프 카운터（RDTSC）"
 
-#. !/flag:msr
 msgctxt "x86-flag"
 msgid "Model-Specific Registers (RDMSR, WRMSR)"
 msgstr "모델별 레지스터（RDMSR, WRMSR）"
 
-#. !/flag:pae
 msgctxt "x86-flag"
 msgid "Physical Address Extensions (support for more than 4GB of RAM)"
 msgstr "물리적 주소 확장（4GB 이상의 RAM 지원）"
 
-#. !/flag:mce
 msgctxt "x86-flag"
 msgid "Machine Check Exception"
 msgstr "머신 점검 예외"
 
-#. !/flag:cx8
 msgctxt "x86-flag"
 msgid "CMPXCHG8 instruction (64-bit compare-and-swap)"
 msgstr "CMPXCHG8 명령어（64비트 비교 및 교환）"
 
-#. !/flag:apic
 msgctxt "x86-flag"
 msgid "Onboard APIC"
 msgstr "온보드 APIC"
 
-#. !/flag:sep
 msgctxt "x86-flag"
 msgid "SYSENTER/SYSEXIT"
 msgstr "SYSENTER/SYSEXIT"
 
-#. !/flag:mtrr
 msgctxt "x86-flag"
 msgid "Memory Type Range Registers"
 msgstr "메모리 유형 범위 레지스터"
 
-#. !/flag:pge
 msgctxt "x86-flag"
 msgid "Page Global Enable (global bit in PDEs and PTEs)"
 msgstr "페이지 전역 활성화（PDE 및 PTE의 전역 비트）"
 
-#. !/flag:mca
 msgctxt "x86-flag"
 msgid "Machine Check Architecture"
 msgstr "머신 체크 아키텍처"
 
-#. !/flag:cmov
 msgctxt "x86-flag"
 msgid "CMOV instructions (conditional move) (also FCMOV)"
 msgstr "CMOV 명령（조건부 이동）（FCMOV도 포함）"
 
-#. !/flag:pat
 msgctxt "x86-flag"
 msgid "Page Attribute Table"
 msgstr "페이지 속성 테이블"
 
-#. !/flag:pse36
 msgctxt "x86-flag"
 msgid "36-bit PSEs (huge pages)"
 msgstr "36비트 PSE（거대한 페이지）"
 
-#. !/flag:pn
 msgctxt "x86-flag"
 msgid "Processor serial number"
 msgstr "프로세서 시리얼넘버"
 
-#. !/flag:clflush
 msgctxt "x86-flag"
 msgid "Cache Line Flush instruction"
 msgstr "캐시 라인 플러시 명령"
 
-#. !/flag:dts
 msgctxt "x86-flag"
 msgid ""
 "Debug Store (buffer for debugging and profiling instructions), or "
@@ -3812,47 +3462,38 @@ msgid ""
 msgstr ""
 "디버그 저장소（디버깅 및 프로파일링 명령어용 버퍼） 또는 대안: 디지털 열 센서"
 
-#. !/flag:acpi
 msgctxt "x86-flag"
 msgid "ACPI via MSR (temperature monitoring and clock speed modulation)"
 msgstr "MSR을 통한 ACPI（온도 모니터링 및 클럭 속도 변조）"
 
-#. !/flag:mmx
 msgctxt "x86-flag"
 msgid "Multimedia Extensions"
 msgstr "멀티미디어 확장"
 
-#. !/flag:fxsr
 msgctxt "x86-flag"
 msgid "FXSAVE/FXRSTOR, CR4.OSFXSR"
 msgstr "FXSAVE/FXRSTOR, CR4.OSFXSR"
 
-#. !/flag:sse
 msgctxt "x86-flag"
 msgid "Intel SSE vector instructions"
 msgstr "인텔 SSE 벡터 지침"
 
-#. !/flag:sse2
 msgctxt "x86-flag"
 msgid "SSE2"
 msgstr "SSE2"
 
-#. !/flag:ss
 msgctxt "x86-flag"
 msgid "CPU self snoop"
 msgstr "CPU 자체 스눕"
 
-#. !/flag:ht
 msgctxt "x86-flag"
 msgid "Hyper-Threading"
 msgstr "하이퍼 스레딩"
 
-#. !/flag:tm
 msgctxt "x86-flag"
 msgid "Automatic clock control (Thermal Monitor)"
 msgstr "자동 클럭 제어（Thermal Monitor）"
 
-#. !/flag:ia64
 msgctxt "x86-flag"
 msgid ""
 "Intel Itanium Architecture 64-bit (not to be confused with Intel's 64-bit "
@@ -3861,309 +3502,248 @@ msgstr ""
 "Intel Itanium Architecture 64비트（플래그 x86-64 또는 플래그 lm으로 표시된 "
 "\"AMD64\" 비트가 있는 Intel의 64비트 x86 아키텍처와 혼동하지 마십시오）"
 
-#. !/flag:pbe
 msgctxt "x86-flag"
 msgid "Pending Break Enable (PBE# pin) wakeup support"
 msgstr "보류 중인 중단 활성화（PBE# 핀） 웨이크업 지원"
 
-#. !/flag:syscall
 msgctxt "x86-flag"
 msgid "SYSCALL (Fast System Call) and SYSRET (Return From Fast System Call)"
 msgstr "SYSCALL（빠른 시스템 호출） 및 SYSRET（빠른 시스템 호출에서 반환）"
 
-#. !/flag:mp
 msgctxt "x86-flag"
 msgid "Multiprocessing Capable."
 msgstr "다중 처리 가능."
 
-#. !/flag:nx
 msgctxt "x86-flag"
 msgid "Execute Disable"
 msgstr "실행 비활성화"
 
-#. !/flag:mmxext
 msgctxt "x86-flag"
 msgid "AMD MMX extensions"
 msgstr "AMD MMX 확장"
 
-#. !/flag:fxsr_opt
 msgctxt "x86-flag"
 msgid "FXSAVE/FXRSTOR optimizations"
 msgstr "FXSAVE/FXRSTOR 최적화"
 
-#. !/flag:pdpe1gb
 msgctxt "x86-flag"
 msgid "One GB pages (allows hugepagesz=1G)"
 msgstr "1GB 페이지（hugepagesz=1G 허용）"
 
-#. !/flag:rdtscp
 msgctxt "x86-flag"
 msgid "Read Time-Stamp Counter and Processor ID"
 msgstr "타임스탬프 카운터 및 프로세서 ID 읽기"
 
-#. !/flag:lm
 msgctxt "x86-flag"
 msgid "Long Mode (x86-64: amd64, also known as Intel 64, i.e. 64-bit capable)"
 msgstr "긴 모드（x86-64: amd64, Intel 64라고도 함, 즉 64비트 지원）"
 
-#. !/flag:3dnow
 msgctxt "x86-flag"
 msgid "3DNow! (AMD vector instructions, competing with Intel's SSE1)"
 msgstr "3DNow! （AMD 벡터 명령어, 인텔의 SSE1과 경쟁）"
 
-#. !/flag:3dnowext
 msgctxt "x86-flag"
 msgid "AMD 3DNow! extensions"
 msgstr "AMD 3DNow! 확장"
 
-#. !/flag:recovery
 msgctxt "x86-flag"
 msgid "CPU in recovery mode"
 msgstr "복구 모드의 CPU"
 
-#. !/flag:longrun
 msgctxt "x86-flag"
 msgid "Longrun power control"
 msgstr "롱런 파워 컨트롤"
 
-#. !/flag:lrti
 msgctxt "x86-flag"
 msgid "LongRun table interface"
 msgstr "롱런 테이블 인터페이스"
 
-#. !/flag:cxmmx
 msgctxt "x86-flag"
 msgid "Cyrix MMX extensions"
 msgstr "Cyrix MMX 확장"
 
-#. !/flag:k6_mtrr
 msgctxt "x86-flag"
 msgid "AMD K6 nonstandard MTRRs"
 msgstr "AMD K6 비표준 MTRR"
 
-#. !/flag:cyrix_arr
 msgctxt "x86-flag"
 msgid "Cyrix ARRs (= MTRRs)"
 msgstr "Cyrix ARR （= MTRR）"
 
-#. !/flag:centaur_mcr
 msgctxt "x86-flag"
 msgid "Centaur MCRs (= MTRRs)"
 msgstr "센타우르 MCR（메모리 제어 레지스터） （= MTRR）"
 
-#. !/flag:constant_tsc
 msgctxt "x86-flag"
 msgid "TSC ticks at a constant rate"
 msgstr "TSC가 일정한 비율로 째깍거림"
 
-#. !/flag:up
 msgctxt "x86-flag"
 msgid "SMP kernel running on UP"
 msgstr "UP에서 실행되는 SMP 커널"
 
-#. !/flag:art
 msgctxt "x86-flag"
 msgid "Always-Running Timer"
 msgstr "항상 실행되는 타이머"
 
-#. !/flag:arch_perfmon
 msgctxt "x86-flag"
 msgid "Intel Architectural PerfMon"
 msgstr "인텔 아키텍처 PerfMon"
 
-#. !/flag:pebs
 msgctxt "x86-flag"
 msgid "Precise-Event Based Sampling"
 msgstr "정확한 이벤트 기반 샘플링"
 
-#. !/flag:bts
 msgctxt "x86-flag"
 msgid "Branch Trace Store"
 msgstr "브랜치 트레이스 스토어"
 
-#. !/flag:rep_good
 msgctxt "x86-flag"
 msgid "rep microcode works well"
 msgstr "rep 마이크로코드가 잘 작동합니다"
 
-#. !/flag:acc_power
 msgctxt "x86-flag"
 msgid "AMD accumulated power mechanism"
 msgstr "AMD 축적 전력 메커니즘"
 
-#. !/flag:nopl
 msgctxt "x86-flag"
 msgid "The NOPL (0F 1F) instructions"
 msgstr "NOPL（0F 1F） 명령어"
 
-#. !/flag:xtopology
 msgctxt "x86-flag"
 msgid "cpu topology enum extensions"
 msgstr "CPU 토폴로지 열거형 확장"
 
-#. !/flag:tsc_reliable
 msgctxt "x86-flag"
 msgid "TSC is known to be reliable"
 msgstr "TSC는 신뢰할 수 있는 것으로 알려져 있습니다"
 
-#. !/flag:nonstop_tsc
 msgctxt "x86-flag"
 msgid "TSC does not stop in C states"
 msgstr "TSC는 C 상태에서 멈추지 않습니다"
 
-#. !/flag:cpuid
 msgctxt "x86-flag"
 msgid "CPU has CPUID instruction itself"
 msgstr "CPU에는 자체 CPUID 명령어가 있습니다"
 
-#. !/flag:extd_apicid
 msgctxt "x86-flag"
 msgid "has extended APICID (8 bits)"
 msgstr "확장 APICID（8비트）가 있습니다"
 
-#. !/flag:amd_dcm
 msgctxt "x86-flag"
 msgid "multi-node processor"
 msgstr "다중 노드 프로세서"
 
-#. !/flag:aperfmperf
 msgctxt "x86-flag"
 msgid "APERFMPERF"
 msgstr "APERFMPERF"
 
-#. !/flag:eagerfpu
 msgctxt "x86-flag"
 msgid "Non lazy FPU restore"
 msgstr "비 지연 FPU 복원"
 
-#. !/flag:nonstop_tsc_s3
 msgctxt "x86-flag"
 msgid "TSC doesn't stop in S3 state"
 msgstr "TSC는 S3 상태에서 멈추지 않습니다"
 
-#. !/flag:tsc_known_freq
 msgctxt "x86-flag"
 msgid "TSC has known frequency"
 msgstr "TSC는 알려진 주파수를 가지고 있습니다"
 
-#. !/flag:mce_recovery
 msgctxt "x86-flag"
 msgid "CPU has recoverable machine checks"
 msgstr "CPU에는 복구 가능한 머신 검사가 있습니다"
 
-#. !/flag:pni
 msgctxt "x86-flag"
 msgid "SSE-3 (\"Prescott New Instructions\")"
 msgstr "SSE-3（\"Prescott 새 지침\"）"
 
-#. !/flag:pclmulqdq
 msgctxt "x86-flag"
 msgid ""
 "Perform a Carry-Less Multiplication of Quadword instruction - accelerator "
 "for GCM)"
 msgstr "쿼드워드 곱셈 연산（GCM 가속을 위한 연산）을 수행합니다"
 
-#. !/flag:dtes64
 msgctxt "x86-flag"
 msgid "64-bit Debug Store"
 msgstr "64비트 디버그 저장소"
 
-#. !/flag:monitor
 msgctxt "x86-flag"
 msgid "Monitor/Mwait support (Intel SSE3 supplements)"
 msgstr "모니터/Mwait 지원（Intel SSE3 보완）"
 
-#. !/flag:ds_cpl
 msgctxt "x86-flag"
 msgid "CPL Qual. Debug Store"
 msgstr "CPL Qual. 디버그 스토어"
 
-#. !/flag:vmx
 msgctxt "x86-flag"
 msgid "Hardware virtualization, Intel VMX"
 msgstr "하드웨어 가상화, Intel VMX"
 
-#. !/flag:smx
 msgctxt "x86-flag"
 msgid "Safer mode TXT (TPM support)"
 msgstr "안전 모드 TXT（TPM 지원）"
 
-#. !/flag:est
 msgctxt "x86-flag"
 msgid "Enhanced SpeedStep"
 msgstr "향상된 스피드스텝"
 
-#. !/flag:tm2
 msgctxt "x86-flag"
 msgid "Thermal Monitor 2"
 msgstr "열 감지 장치 2"
 
-#. !/flag:ssse3
 msgctxt "x86-flag"
 msgid "Supplemental SSE-3"
 msgstr "보충 SSE-3"
 
-#. !/flag:cid
 msgctxt "x86-flag"
 msgid "Context ID"
 msgstr "컨텍스트 ID"
 
-#. !/flag:sdbg
 msgctxt "x86-flag"
 msgid "silicon debug"
 msgstr "실리콘 디버그"
 
-#. !/flag:fma
 msgctxt "x86-flag"
 msgid "Fused multiply-add"
 msgstr "융합 곱셈 더하기"
 
-#. !/flag:cx16
 msgctxt "x86-flag"
 msgid "CMPXCHG16B"
 msgstr "CMPXCHG16B"
 
-#. !/flag:xtpr
 msgctxt "x86-flag"
 msgid "Send Task Priority Messages"
 msgstr "작업 우선 순위 메시지 보내기"
 
-#. !/flag:pdcm
 msgctxt "x86-flag"
 msgid "Performance Capabilities"
 msgstr "성능 기능"
 
-#. !/flag:pcid
 msgctxt "x86-flag"
 msgid "Process Context Identifiers"
 msgstr "프로세스 컨텍스트 식별자"
 
-#. !/flag:dca
 msgctxt "x86-flag"
 msgid "Direct Cache Access"
 msgstr "직접 캐시 액세스"
 
-#. !/flag:sse4_1
 msgctxt "x86-flag"
 msgid "SSE-4.1"
 msgstr "SSE-4.1"
 
-#. !/flag:sse4_2
 msgctxt "x86-flag"
 msgid "SSE-4.2"
 msgstr "SSE-4.2"
 
-#. !/flag:x2apic
 msgctxt "x86-flag"
 msgid "x2APIC"
 msgstr "x2APIC"
 
-#. !/flag:movbe
 msgctxt "x86-flag"
 msgid "Move Data After Swapping Bytes instruction"
 msgstr "바이트 교체 후 데이터 이동 명령어"
 
-#. !/flag:popcnt
 msgctxt "x86-flag"
 msgid ""
 "Return the Count of Number of Bits Set to 1 instruction (Hamming weight, "
@@ -4174,127 +3754,102 @@ msgctxt "x86-flag"
 msgid "Tsc deadline timer"
 msgstr "Tsc 마감 타이머"
 
-#. !/flag:aes
 msgctxt "x86-flag"
 msgid "Advanced Encryption Standard"
 msgstr "고급 암호화 표준"
 
-#. !/flag:aes-ni
 msgctxt "x86-flag"
 msgid "Advanced Encryption Standard (New Instructions)"
 msgstr "고급 암호화 표준（새 지침）"
 
-#. !/flag:xsave
 msgctxt "x86-flag"
 msgid "Save Processor Extended States: also provides XGETBY,XRSTOR,XSETBY"
 msgstr "프로세서 확장 상태 저장: XGETBY, XRSTOR, XSETBY도 제공"
 
-#. !/flag:avx
 msgctxt "x86-flag"
 msgid "Advanced Vector Extensions"
 msgstr "고급 벡터 확장"
 
-#. !/flag:f16c
 msgctxt "x86-flag"
 msgid "16-bit fp conversions (CVT16)"
 msgstr "16비트 fp 변환（CVT16）"
 
-#. !/flag:rdrand
 msgctxt "x86-flag"
 msgid "Read Random Number from hardware random number generator instruction"
 msgstr "하드웨어 난수 생성기 명령어에서 난수 읽기"
 
-#. !/flag:hypervisor
 msgctxt "x86-flag"
 msgid "Running on a hypervisor"
 msgstr "하이퍼바이저에서 실행"
 
-#. !/flag:rng
 msgctxt "x86-flag"
 msgid "Random Number Generator present (xstore)"
 msgstr "난수 생성기 존재（xstore）"
 
-#. !/flag:rng_en
 msgctxt "x86-flag"
 msgid "Random Number Generator enabled"
 msgstr "난수 생성기 활성화됨"
 
-#. !/flag:ace
 msgctxt "x86-flag"
 msgid "on-CPU crypto (xcrypt)"
 msgstr "CPU 암호화（xcrypt）"
 
-#. !/flag:ace_en
 msgctxt "x86-flag"
 msgid "on-CPU crypto enabled"
 msgstr "on-CPU 암호화 활성화"
 
-#. !/flag:ace2
 msgctxt "x86-flag"
 msgid "Advanced Cryptography Engine v2"
 msgstr "고급 암호화 엔진 v2"
 
-#. !/flag:ace2_en
 msgctxt "x86-flag"
 msgid "ACE v2 enabled"
 msgstr "ACE v2 활성화"
 
-#. !/flag:phe
 msgctxt "x86-flag"
 msgid "PadLock Hash Engine"
 msgstr "PadLock 해시 엔진"
 
-#. !/flag:phe_en
 msgctxt "x86-flag"
 msgid "PHE enabled"
 msgstr "PHE 활성화"
 
-#. !/flag:pmm
 msgctxt "x86-flag"
 msgid "PadLock Montgomery Multiplier"
 msgstr "PadLock 몽고메리 승수"
 
-#. !/flag:pmm_en
 msgctxt "x86-flag"
 msgid "PMM enabled"
 msgstr "PMM 활성화"
 
-#. !/flag:lahf_lm
 msgctxt "x86-flag"
 msgid "Load AH from Flags (LAHF) and Store AH into Flags (SAHF) in long mode"
 msgstr "Long 모드에서 플래그（LAHF）에서 AH 로드 및 플래그（SAHF）에 AH 저장"
 
-#. !/flag:cmp_legacy
 msgctxt "x86-flag"
 msgid "If yes HyperThreading not valid"
 msgstr "'예'인 경우 하이퍼스레딩이 유효하지 않음"
 
-#. !/flag:svm
 msgctxt "x86-flag"
 msgid "\"Secure virtual machine\": AMD-V"
 msgstr "\"보안 가상 머신\": AMD-V"
 
-#. !/flag:extapic
 msgctxt "x86-flag"
 msgid "Extended APIC space"
 msgstr "확장된 APIC 공간"
 
-#. !/flag:cr8_legacy
 msgctxt "x86-flag"
 msgid "CR8 in 32-bit mode"
 msgstr "32비트 모드의 CR8"
 
-#. !/flag:abm
 msgctxt "x86-flag"
 msgid "Advanced Bit Manipulation"
 msgstr "고급 비트 조작"
 
-#. !/flag:sse4a
 msgctxt "x86-flag"
 msgid "SSE-4A"
 msgstr "SSE-4A"
 
-#. !/flag:misalignsse
 msgctxt "x86-flag"
 msgid ""
 "indicates if a GP exception is generated when some legacy SSE instructions "
@@ -4303,12 +3858,10 @@ msgstr ""
 "특정 레거시 SSE 명령어가 정렬되지 않은 데이터에 대해 작동할 때 GP 예외가 발생"
 "하는지 여부를 나타냅니다"
 
-#. !/flag:3dnowprefetch
 msgctxt "x86-flag"
 msgid "3DNow prefetch instructions"
 msgstr "3DNow 프리페치 지침"
 
-#. !/flag:osvw
 msgctxt "x86-flag"
 msgid ""
 "indicates OS Visible Workaround, which allows the OS to work around "
@@ -4317,843 +3870,675 @@ msgstr ""
 "OS가 프로세서 정오표를 해결할 수 있도록 하는 OS Visible Workaround를 나타냅니"
 "다."
 
-#. !/flag:ibs
 msgctxt "x86-flag"
 msgid "Instruction Based Sampling"
 msgstr "명령어 기반 샘플링"
 
-#. !/flag:xop
 msgctxt "x86-flag"
 msgid "extended AVX instructions"
 msgstr "확장 AVX 명령어"
 
-#. !/flag:skinit
 msgctxt "x86-flag"
 msgid "SKINIT/STGI instructions"
 msgstr "SKINIT/STGI 지침"
 
-#. !/flag:wdt
 msgctxt "x86-flag"
 msgid "Watchdog timer"
 msgstr "워치독 타이머"
 
-#. !/flag:lwp
 msgctxt "x86-flag"
 msgid "Light Weight Profiling"
 msgstr "경량 프로파일링"
 
-#. !/flag:fma4
 msgctxt "x86-flag"
 msgid "4 operands MAC instructions"
 msgstr "4 피연산자 MAC 명령어"
 
-#. !/flag:tce
 msgctxt "x86-flag"
 msgid "translation cache extension"
 msgstr "번역 캐시 확장"
 
-#. !/flag:nodeid_msr
 msgctxt "x86-flag"
 msgid "NodeId MSR"
 msgstr "노드 ID MSR"
 
-#. !/flag:tbm
 msgctxt "x86-flag"
 msgid "Trailing Bit Manipulation"
 msgstr "후행 비트 조작"
 
-#. !/flag:topoext
 msgctxt "x86-flag"
 msgid "Topology Extensions CPUID leafs"
 msgstr "토폴로지 확장 CPUID 리프"
 
-#. !/flag:perfctr_core
 msgctxt "x86-flag"
 msgid "Core Performance Counter Extensions"
 msgstr "핵심 성능 카운터 확장"
 
-#. !/flag:perfctr_nb
 msgctxt "x86-flag"
 msgid "NB Performance Counter Extensions"
 msgstr "NB 성능 카운터 확장"
 
-#. !/flag:bpext
 msgctxt "x86-flag"
 msgid "data breakpoint extension"
 msgstr "데이터 중단점 확장"
 
-#. !/flag:ptsc
 msgctxt "x86-flag"
 msgid "performance time-stamp counter"
 msgstr "성능 타임스탬프 카운터"
 
-#. !/flag:perfctr_l2
 msgctxt "x86-flag"
 msgid "L2 Performance Counter Extensions"
 msgstr "L2 성능 카운터 확장"
 
-#. !/flag:mwaitx
 msgctxt "x86-flag"
 msgid "MWAIT extension (MONITORX/MWAITX)"
 msgstr "MWAIT 확장（MONITORX/MWAITX）"
 
-#. !/flag:cpb
 msgctxt "x86-flag"
 msgid "Intel CPUID Faulting"
 msgstr "인텔 CPUID 오류 발생"
 
-#. !/flag:cpb
 msgctxt "x86-flag"
 msgid "AMD Core Performance Boost"
 msgstr "AMD 코어 성능 부스트"
 
-#. !/flag:epb
 msgctxt "x86-flag"
 msgid "IA32_ENERGY_PERF_BIAS support"
 msgstr "IA32_ENERGY_PERF_BIAS 지원"
 
-#. !/flag:hw_pstate
 msgctxt "x86-flag"
 msgid "AMD HW-PState"
 msgstr "AMD HW-P 상태"
 
-#. !/flag:proc_feedback
 msgctxt "x86-flag"
 msgid "AMD ProcFeedbackInterface"
 msgstr "AMD ProcFeedback인터페이스"
 
-#. !/flag:intel_pt
 msgctxt "x86-flag"
 msgid "Intel Processor Tracing"
 msgstr "인텔 프로세서 추적"
 
-#. !/flag:pti
 msgctxt "x86-flag"
 msgid "Kernel PAge Table Isolation Enabled"
 msgstr "커널 페이지 테이블 격리 기능 활성화됨"
 
-#. !/flag:ibrs
 msgctxt "x86-flag"
 msgid "Set/clear IBRS on kernel entry/exit"
 msgstr "커널 진입/종료 시 IBRS 설정/해제"
 
-#. !/flag:ssbd
 msgctxt "x86-flag"
 msgid "Speculative Store Bypass Disable"
 msgstr "추측 기반 스토어 우회 비활성화"
 
-#. !/flag:ibrs
 msgctxt "x86-flag"
 msgid "Indirect Branch Restricted Speculation"
 msgstr "간접 지점 제한적 투기"
 
-#. !/flag:ibpb
 msgctxt "x86-flag"
 msgid "Indirect Branch Prediction Barrier without guaranteed RSB flush"
 msgstr "RSB 플러시가 보장되지 않는 간접 분기 예측 방지 메커니즘"
 
-#. !/flag:stibp
 msgctxt "x86-flag"
 msgid "Single Thread Indirect Branch Predictors"
 msgstr "단일 스레드 간접 분기 예측기"
 
-#. !/flag:ibrs_enhanced
 msgctxt "x86-flag"
 msgid "Enhanced IBRS"
 msgstr "향상된 IBRS"
 
-#. !/flag:tpr_shadow
 msgctxt "x86-flag"
 msgid "Intel TPR Shadow"
 msgstr "인텔 TPR 섀도우"
 
-#. !/flag:vnmi
 msgctxt "x86-flag"
 msgid "Intel Virtual NMI"
 msgstr "인텔 가상 NMI"
 
-#. !/flag:flexpriority
 msgctxt "x86-flag"
 msgid "Intel FlexPriority"
 msgstr "인텔 플렉스우선순위"
 
-#. !/flag:ept
 msgctxt "x86-flag"
 msgid "Intel Extended Page Table"
 msgstr "인텔 확장 페이지 테이블"
 
-#. !/flag:vpid
 msgctxt "x86-flag"
 msgid "Intel Virtual Processor ID"
 msgstr "인텔 가상 프로세서 ID"
 
-#. !/flag:vmmcall
 msgctxt "x86-flag"
 msgid "prefer VMMCALL to VMCALL"
 msgstr "VMCALL보다 VMMCALL 선호"
 
-#. !/flag:ept_ad
 msgctxt "x86-flag"
 msgid "Intel Extended Page Table access-dirty bit"
 msgstr "인텔 확장 페이지 테이블 접근-더티 비트"
 
-#. !/flag:avx512_bf16
 msgctxt "x86-flag"
 msgid "AVX512 BFLOAT16 instructions"
 msgstr "AVX512 BFLOAT16 명령어"
 
-#. !/flag:fsgsbase
 msgctxt "x86-flag"
 msgid "{RD/WR}{FS/GS}BASE instructions"
 msgstr "{RD/WR}{FS/GS}기본 지침"
 
-#. !/flag:tsc_adjust
 msgctxt "x86-flag"
 msgid "TSC adjustment MSR"
 msgstr "TSC 조정 MSR"
 
-#. !/flag:sgx
 msgctxt "x86-flag"
 msgid "Software Guard Extensions"
 msgstr "소프트웨어 가드 확장 기능"
 
-#. !/flag:bmi1
 msgctxt "x86-flag"
 msgid "1st group bit manipulation extensions"
 msgstr "첫 번째 그룹 비트 조작 확장"
 
-#. !/flag:hle
 msgctxt "x86-flag"
 msgid "Hardware Lock Elision"
 msgstr "하드웨어 잠금 제거"
 
-#. !/flag:avx2
 msgctxt "x86-flag"
 msgid "AVX2 instructions"
 msgstr "AVX2 지침"
 
-#. !/flag:smep
 msgctxt "x86-flag"
 msgid "Supervisor Mode Execution Protection"
 msgstr "감독자 모드 실행 보호"
 
-#. !/flag:bmi2
 msgctxt "x86-flag"
 msgid "2nd group bit manipulation extensions"
 msgstr "두 번째 그룹 비트 조작 확장"
 
-#. !/flag:erms
 msgctxt "x86-flag"
 msgid "Enhanced REP MOVSB/STOSB"
 msgstr "향상된 REP MOVSB/STOSB"
 
-#. !/flag:invpcid
 msgctxt "x86-flag"
 msgid "Invalidate Processor Context ID"
 msgstr "프로세서 컨텍스트 ID 무효화"
 
-#. !/flag:invpcid_single
 msgctxt "x86-flag"
 msgid "Invalidate Processor Context ID (Single)"
 msgstr "프로세서 컨텍스트 ID 무효화 （단일）"
 
-#. !/flag:rtm
 msgctxt "x86-flag"
 msgid "Restricted Transactional Memory"
 msgstr "제한된 트랜잭션 메모리"
 
-#. !/flag:cqm
 msgctxt "x86-flag"
 msgid "Cache QoS Monitoring"
 msgstr "캐시 QoS 모니터링"
 
-#. !/flag:mpx
 msgctxt "x86-flag"
 msgid "Memory Protection Extension"
 msgstr "메모리 보호 확장"
 
-#. !/flag:avx512f
 msgctxt "x86-flag"
 msgid "AVX-512 foundation"
 msgstr "AVX-512 파운데이션"
 
-#. !/flag:avx512dq
 msgctxt "x86-flag"
 msgid "AVX-512 Double/Quad instructions"
 msgstr "AVX-512 더블/쿼드 명령어"
 
-#. !/flag:rdseed
 msgctxt "x86-flag"
 msgid "The RDSEED instruction"
 msgstr "RDSEED 명령어"
 
-#. !/flag:adx
 msgctxt "x86-flag"
 msgid "The ADCX and ADOX instructions"
 msgstr "ADCX 및 ADOX 명령어"
 
-#. !/flag:smap
 msgctxt "x86-flag"
 msgid "Supervisor Mode Access Prevention"
 msgstr "감독자 모드 접근 방지"
 
-#. !/flag:avx512ifma
 msgctxt "x86-flag"
 msgid "AVX-512 Integer Fused Multiply-Add instructions"
 msgstr "AVX-512 정수형 융합 곱셈-덧셈 명령어"
 
-#. !/flag:clflushopt
 msgctxt "x86-flag"
 msgid "CLFLUSHOPT instruction"
 msgstr "CLFLUSHOPT 명령어"
 
-#. !/flag:clwb
 msgctxt "x86-flag"
 msgid "CLWB instruction"
 msgstr "CLWB 명령"
 
-#. !/flag:avx512pf
 msgctxt "x86-flag"
 msgid "AVX-512 Prefetch"
 msgstr "AVX-512 프리페치"
 
-#. !/flag:avx512er
 msgctxt "x86-flag"
 msgid "AVX-512 Exponential and Reciprocal"
 msgstr "AVX-512 지수 및 역수"
 
-#. !/flag:avx512cd
 msgctxt "x86-flag"
 msgid "AVX-512 Conflict Detection"
 msgstr "AVX-512 충돌 감지"
 
-#. !/flag:sha_ni
 msgctxt "x86-flag"
 msgid "SHA1/SHA256 Instruction Extensions"
 msgstr "SHA1/SHA256 명령어 확장"
 
-#. !/flag:avx512bw
 msgctxt "x86-flag"
 msgid "AVX-512 Byte/Word instructions"
 msgstr "AVX-512 바이트/워드 명령어"
 
-#. !/flag:avx512vl
 msgctxt "x86-flag"
 msgid "AVX-512 128/256 Vector Length extensions"
 msgstr "AVX-512 128/256 벡터 길이 확장"
 
-#. !/flag:md_clear
 msgctxt "x86-flag"
 msgid "VERW clears CPU buffers"
 msgstr "VERW는 CPU 버퍼를 지웁니다"
 
-#. !/flag:flush_l1d
 msgctxt "x86-flag"
 msgid "Flush L1D cache"
 msgstr "L1D 캐시 비우기"
 
-#. !/flag:arch_capabilities
 msgctxt "x86-flag"
 msgid "IA32_ARCH_CAPABILITIES MSR (Intel)"
 msgstr "IA32_ARCH_CAPABILITIES MSR（인텔）"
 
-#. !/flag:xsaveopt
 msgctxt "x86-flag"
 msgid "Optimized XSAVE"
 msgstr "최적화된 XSAVE"
 
-#. !/flag:xsavec
 msgctxt "x86-flag"
 msgid "XSAVEC"
 msgstr "XSAVEC"
 
-#. !/flag:xgetbv1
 msgctxt "x86-flag"
 msgid "XGETBV with ECX = 1"
 msgstr "ECX가 있는 XGETBV = 1"
 
-#. !/flag:xsaves
 msgctxt "x86-flag"
 msgid "XSAVES/XRSTORS"
 msgstr "XSAVES/XRSTORS"
 
-#. !/flag:cqm_llc
 msgctxt "x86-flag"
 msgid "LLC QoS"
 msgstr "LLC QoS"
 
-#. !/flag:cqm_occup_llc
 msgctxt "x86-flag"
 msgid "LLC occupancy monitoring"
 msgstr "LLC 점유 모니터링"
 
-#. !/flag:cqm_mbm_total
 msgctxt "x86-flag"
 msgid "LLC total MBM monitoring"
 msgstr "LLC 총 MBM 모니터링"
 
-#. !/flag:cqm_mbm_local
 msgctxt "x86-flag"
 msgid "LLC local MBM monitoring"
 msgstr "LLC 로컬 MBM 모니터링"
 
-#. !/flag:split_lock_detect
 msgctxt "x86-flag"
 msgid "AC for split lock"
 msgstr "분리형 잠금장치용 AC"
 
-#. !/flag:clzero
 msgctxt "x86-flag"
 msgid "CLZERO instruction"
 msgstr "CLZERO 명령"
 
-#. !/flag:irperf
 msgctxt "x86-flag"
 msgid "instructions retired performance counter"
 msgstr "지침 폐기된 성능 카운터"
 
-#. !/flag:xsaveerptr
 msgctxt "x86-flag"
 msgid "Always save/restore FP error pointers"
 msgstr "FP 오류 포인터를 항상 저장/복원하세요"
 
-#. !/flag:wbnoinvd
 msgctxt "x86-flag"
 msgid "WBNOINVD instruction"
 msgstr "WBNOINVD 명령어"
 
-#. !/flag:dtherm
 msgctxt "x86-flag"
 msgid "digital thermal sensor"
 msgstr "디지털 열 감지 센서"
 
-#. !/flag:ida
 msgctxt "x86-flag"
 msgid "Intel Dynamic Acceleration"
 msgstr "인텔 동적 가속"
 
-#. !/flag:arat
 msgctxt "x86-flag"
 msgid "Always Running APIC Timer"
 msgstr "항상 실행 중인 APIC 타이머"
 
-#. !/flag:pln
 msgctxt "x86-flag"
 msgid "Intel Power Limit Notification"
 msgstr "인텔 전력 제한 알림"
 
-#. !/flag:pts
 msgctxt "x86-flag"
 msgid "Intel Package Thermal Status"
 msgstr "인텔 패키지 열 상태"
 
-#. !/flag:hwp
 msgctxt "x86-flag"
 msgid "Intel Hardware P-states"
 msgstr "인텔 하드웨어 P-상태"
 
-#. !/flag:hwp_notify
 msgctxt "x86-flag"
 msgid "HWP notification"
 msgstr "HWP 알림"
 
-#. !/flag:hwp_act_window
 msgctxt "x86-flag"
 msgid "HWP Activity Window"
 msgstr "HWP 활동 창"
 
-#. !/flag:hwp_epp
 msgctxt "x86-flag"
 msgid "HWP Energy Performance Preference"
 msgstr "HWP 에너지 성능 선호도"
 
-#. !/flag:hwp_pkg_req
 msgctxt "x86-flag"
 msgid "HWP package-level request"
 msgstr "HWP 패키지 수준 요청"
 
-#. !/flag:npt
 msgctxt "x86-flag"
 msgid "AMD Nested Page Table support"
 msgstr "AMD 중첩 페이지 테이블 지원"
 
-#. !/flag:lbrv
 msgctxt "x86-flag"
 msgid "AMD LBR Virtualization support"
 msgstr "AMD LBR 가상화 지원"
 
-#. !/flag:svm_lock
 msgctxt "x86-flag"
 msgid "AMD SVM locking MSR"
 msgstr "AMD SVM 잠금 MSR"
 
-#. !/flag:nrip_save
 msgctxt "x86-flag"
 msgid "AMD SVM next_rip save"
 msgstr "AMD SVM next_rip 저장"
 
-#. !/flag:tsc_scale
 msgctxt "x86-flag"
 msgid "AMD TSC scaling support"
 msgstr "AMD TSC 확장 지원"
 
-#. !/flag:vmcb_clean
 msgctxt "x86-flag"
 msgid "AMD VMCB clean bits support"
 msgstr "AMD VMCB 클린 비트 지원"
 
-#. !/flag:flushbyasid
 msgctxt "x86-flag"
 msgid "AMD flush-by-ASID support"
 msgstr "AMD Flush-by-ASID 지원"
 
-#. !/flag:decodeassists
 msgctxt "x86-flag"
 msgid "AMD Decode Assists support"
 msgstr "AMD 디코드 어시스트 지원"
 
-#. !/flag:pausefilter
 msgctxt "x86-flag"
 msgid "AMD filtered pause intercept"
 msgstr "AMD 필터링된 일시 중지 인터셉트"
 
-#. !/flag:pfthreshold
 msgctxt "x86-flag"
 msgid "AMD pause filter threshold"
 msgstr "AMD 일시 중지 필터 임계값"
 
-#. !/flag:avic
 msgctxt "x86-flag"
 msgid "Virtual Interrupt Controller"
 msgstr "가상 인터럽트 컨트롤러"
 
-#. !/flag:v_vmsave_vmload
 msgctxt "x86-flag"
 msgid "Virtual VMSAVE VMLOAD"
 msgstr "가상 VMSAVE, VMLOAD"
 
-#. !/flag:avx512vbmi
 msgctxt "x86-flag"
 msgid "AVX512 Vector Bit Manipulation instructions"
 msgstr "AVX512 벡터 비트 조작 명령어"
 
-#. !/flag:umip
 msgctxt "x86-flag"
 msgid "User Mode Instruction Protection"
 msgstr "사용자 모드 명령어 보호"
 
-#. !/flag:pku
 msgctxt "x86-flag"
 msgid "Protection Keys for Userspace"
 msgstr "사용자 공간에 대한 보호 키"
 
-#. !/flag:ospke
 msgctxt "x86-flag"
 msgid "OS Protection Keys Enable"
 msgstr "OS 보호 키 활성화"
 
-#. !/flag:avx512_vbmi2
 msgctxt "x86-flag"
 msgid "Additional AVX512 Vector Bit Manipulation instructions"
 msgstr "추가적인 AVX512 벡터 비트 조작 명령어"
 
-#. !/flag:gfni
 msgctxt "x86-flag"
 msgid "Galois Field New instructions"
 msgstr "갈루아 필드 관련 새로운 명령어"
 
-#. !/flag:vaes
 msgctxt "x86-flag"
 msgid "Vector AES"
 msgstr "벡터 AES"
 
-#. !/flag:vpclmulqdq
 msgctxt "x86-flag"
 msgid "Carry-Less Multiplication Double QuadWord"
 msgstr "자리 올림이 없는 곱셈, 2배, 쿼드워드"
 
-#. !/flag:avx512_vnni
 msgctxt "x86-flag"
 msgid "Vector Neural Network Instructions"
 msgstr "벡터 신경망 명령어"
 
-#. !/flag:avx512_bitalg
 msgctxt "x86-flag"
 msgid "Support for VPOPCNT[B,W] and VPSHUF-BITQMB instructions"
 msgstr "VPOPCNT[B,W] 및 VPSHUF-BITQMB 명령어 지원"
 
-#. !/flag:avx512_vpopcntdq
 msgctxt "x86-flag"
 msgid "POPCNT for vectors of DW/DQ"
 msgstr "DW/DQ 벡터에 대한 POPCNT"
 
-#. !/flag:rdpid
 msgctxt "x86-flag"
 msgid "RDPID instruction"
 msgstr "RDPID 명령어"
 
-#. !/flag:sgx_lc
 msgctxt "x86-flag"
 msgid "Software Guard Extensions Launch Control"
 msgstr "소프트웨어 가드 확장 기능 실행 제어"
 
-#. !/flag:overflow_recov
 msgctxt "x86-flag"
 msgid "MCA overflow recovery support"
 msgstr "MCA 오버플로 복구 지원"
 
-#. !/flag:succor
 msgctxt "x86-flag"
 msgid "uncorrectable error containment and recovery"
 msgstr "수정 불가능한 오류 억제 및 복구"
 
-#. !/flag:smca
 msgctxt "x86-flag"
 msgid "Scalable MCA"
 msgstr "확장 가능한 MCA"
 
-#. !/flag:fsrm
 msgctxt "x86-flag"
 msgid "Fast Short Rep Mov"
 msgstr "빠르고 짧은 반복 운동"
 
-#. !/bug:f00f
 msgctxt "x86-flag"
 msgid "Intel F00F bug"
 msgstr "인텔 F00F 버그"
 
-#. !/bug:fdiv
 msgctxt "x86-flag"
 msgid "FPU FDIV"
 msgstr "FPU FDIV"
 
-#. !/bug:coma
 msgctxt "x86-flag"
 msgid "Cyrix 6x86 coma"
 msgstr "사이릭스 6x86 코마"
 
-#. !/bug:tlb_mmatch
 msgctxt "x86-flag"
 msgid "AMD Erratum 383"
 msgstr "AMD 오류 수정 383"
 
-#. !/bug:apic_c1e
-#. !/bug:amd_e400
 msgctxt "x86-flag"
 msgid "AMD Erratum 400"
 msgstr "AMD 오류 수정 400"
 
-#. !/bug:11ap
 msgctxt "x86-flag"
 msgid "Bad local APIC aka 11AP"
 msgstr "잘못된 로컬 APIC（일명 11AP）"
 
-#. !/bug:fxsave_leak
 msgctxt "x86-flag"
 msgid "FXSAVE leaks FOP/FIP/FOP"
 msgstr "FXSAVE 유출 FOP/FIP/FOP"
 
-#. !/bug:clflush_monitor
 msgctxt "x86-flag"
 msgid "AAI65, CLFLUSH required before MONITOR"
 msgstr "AAI65, MONITOR 전에 CLFLUSH 필요"
 
-#. !/bug:sysret_ss_attrs
 msgctxt "x86-flag"
 msgid "SYSRET doesn't fix up SS attrs"
 msgstr "SYSRET은 SS 속성을 수정하지 않습니다"
 
-#. !/bug:espfix
 msgctxt "x86-flag"
 msgid "IRET to 16-bit SS corrupts ESP/RSP high bits"
 msgstr "16비트 SS에 대한 IRET는 ESP/RSP 상위 비트를 손상시킵니다"
 
-#. !/bug:null_seg
 msgctxt "x86-flag"
 msgid "Nulling a selector preserves the base"
 msgstr "선택자를 Null하면 기본이 유지됩니다"
 
-#. !/bug:swapgs_fence
 msgctxt "x86-flag"
 msgid "SWAPGS without input dep on GS"
 msgstr "GS에 입력 dep가 없는 SWAPGS"
 
-#. !/bug:monitor
 msgctxt "x86-flag"
 msgid "IPI required to wake up remote CPU"
 msgstr "원격 CPU를 깨우기 위해 필요한 IPI"
 
-#. !/bug:cpu_insecure & bug:cpu_meltdown
 msgctxt "x86-flag"
 msgid ""
 "CPU is affected by meltdown attack and needs kernel page table isolation"
 msgstr "CPU는 멜트다운 공격의 영향을 받고 커널 페이지 테이블 격리가 필요합니다"
 
-#. !/bug:spectre_v1
 msgctxt "x86-flag"
 msgid "CPU is affected by Spectre variant 1 attack with conditional branches"
 msgstr "CPU는 조건부 분기를 사용하는 Spectre 변형 1 공격의 영향을 받습니다"
 
-#. !/bug:spectre_v2
 msgctxt "x86-flag"
 msgid "CPU is affected by Spectre variant 2 attack with indirect branches"
 msgstr "CPU는 간접 분기를 사용한 Spectre 변형 2 공격의 영향을 받습니다"
 
-#. !/bug:spec_store_bypass
 msgctxt "x86-flag"
 msgid "CPU is affected by speculative store bypass attack"
 msgstr "CPU는 투기적 저장소 우회 공격의 영향을 받습니다"
 
-#. !/bug:l1tf
 msgctxt "x86-flag"
 msgid "CPU is affected by L1 Terminal Fault"
 msgstr "CPU는 L1 터미널 오류의 영향을 받습니다"
 
-#. !/bug:mds
 msgctxt "x86-flag"
 msgid "CPU is affected by Microarchitectual data sampling"
 msgstr "CPU는 마이크로 아키텍처 데이터 샘플링의 영향을 받습니다"
 
-#. !/bug:swapgs
 msgctxt "x86-flag"
 msgid "CPU is affected by speculation through SWAPGS"
 msgstr "CPU는 SWAPGS를 통해 추측 공격의 영향을 받습니다"
 
-#. !/bug:itlb_multihit
 msgctxt "x86-flag"
 msgid "CPU may incur MCE during certain page attribute changes"
 msgstr ""
 "특정 페이지 속성 변경 시 CPU에서 MCE（Machine Check Exception）가 발생할 수 "
 "있습니다"
 
-#. !/bug:srbds
 msgctxt "x86-flag"
 msgid "CPU may leak RNG bits if not mitigated"
 msgstr ""
 "CPU는 적절한 조치가 취해지지 않으면 난수 생성기（RNG） 비트를 유출할 수 있습"
 "니다"
 
-#. !/bug:mmio_stale_data
 msgctxt "x86-flag"
 msgid "CPU is affected by Proccesor MMIO Stale Data vulnerbilities"
 msgstr "CPU는 프로세서 MMIO 스태일 데이터 취약점에 영향을 받습니다"
 
-#. !/bug:mmio_unknown
 msgctxt "x86-flag"
 msgid "MMIO State Data status is unknown"
 msgstr "MMIO 상태 데이터 상태는 알 수 없음"
 
-#. !/bug:retbleed
 msgctxt "x86-flag"
 msgid "CPU is affected by RETBleed"
 msgstr "CPU는 RETBleed 공격에 취약합니다"
 
-#. !/bug:eibrs_pbrsb
 msgctxt "x86-flag"
 msgid "EIBRS is vulnerable to Post Barrier Address Predictions"
 msgstr "EIBRS는 포스트 배리어 주소 예측에 취약합니다"
 
-#. !/bug:gds
 msgctxt "x86-flag"
 msgid "CPU is affected by Gather Data Sampling"
 msgstr "CPU는 데이터 샘플링 과정에 영향을 받습니다"
 
-#. !/bug:srso
 msgctxt "x86-flag"
 msgid "AMD BTB untrain RETs"
 msgstr "AMD BTB에서 RET를 학습 해제합니다"
 
-#. !/bug:bhi
 msgctxt "x86-flag"
 msgid "CPU is affected by Branch History Injection"
 msgstr "CPU는 분기 기록 주입 공격에 취약합니다"
 
-#. !/bug:ibpb_no_ret
 msgctxt "x86-flag"
 msgid "IBPB omits return target predictions"
 msgstr "IBPB는 목표 수익률 예측을 생략합니다"
 
-#. !/bug:spectre_v2_user
 msgctxt "x86-flag"
 msgid "CPU is affected by Spectre variant 2 attack between user processes"
 msgstr "CPU는 사용자 프로세스 간의 스펙터 변종 2 공격에 영향을 받습니다"
 
-#. !/bug:its
 msgctxt "x86-flag"
 msgid "CPU is affected by Indirect Target Selection"
 msgstr "CPU는 간접 대상 선택의 영향을 받습니다"
 
-#. !/bug:its_native_only
 msgctxt "x86-flag"
 msgid "CPU is affected by ITS, VMX is not affected"
 msgstr "CPU는 ITS의 영향을 받지만, VMX는 영향을 받지 않습니다"
 
-#. !/bug:tsa
 msgctxt "x86-flag"
 msgid "CPU is affected by Transient Scheduler Attacks"
 msgstr "CPU는 일시적인 스케줄러 공격의 영향을 받습니다"
 
-#. !/bug:vmscape
 msgctxt "x86-flag"
 msgid "CPU is affected by VMSCAPE attacks from guests"
 msgstr "CPU는 게스트에서 발생하는 VMSCAPE 공격의 영향을 받습니다"
 
-#. !/flag:pm:ts
 msgctxt "x86-flag"
 msgid "temperature sensor"
 msgstr "온도 센서"
 
-#. !/flag:pm:fid
 msgctxt "x86-flag"
 msgid "frequency id control"
 msgstr "주파수 ID 제어"
 
-#. !/flag:pm:vid
 msgctxt "x86-flag"
 msgid "voltage id control"
 msgstr "전압 ID 제어"
 
-#. !/flag:pm:ttp
 msgctxt "x86-flag"
 msgid "thermal trip"
 msgstr "열 과전류 차단"
 
-#. !/flag:pm:tm
 msgctxt "x86-flag"
 msgid "hardware thermal control"
 msgstr "하드웨어 열 제어"
 
-#. !/flag:pm:stc
 msgctxt "x86-flag"
 msgid "software thermal control"
 msgstr "소프트웨어 기반 열 제어"
 
-#. !/flag:pm:100mhzsteps
 msgctxt "x86-flag"
 msgid "100 MHz multiplier control"
 msgstr "100MHz 승수 제어"
 
-#. !/flag:pm:hwpstate
 msgctxt "x86-flag"
 msgid "hardware P-state control"
 msgstr "하드웨어 P-상태 제어"
 
-#. !/flag:pm:cpb
 msgctxt "x86-flag"
 msgid "core performance boost"
 msgstr "코어 성능 향상"
 
-#. !/flag:pm:eff_freq_ro
 msgctxt "x86-flag"
 msgid "Readonly aperf/mperf"
 msgstr "읽기 전용 aperf/mperf"
 
-#. !/flag:pm:proc_feedback
 msgctxt "x86-flag"
 msgid "processor feedback interface"
 msgstr "프로세서 피드백 인터페이스"
 
-#. !/flag:pm:acc_power
 msgctxt "x86-flag"
 msgid "accumulated power mechanism"
 msgstr "축적된 동력 메커니즘"
@@ -5220,6 +4605,9 @@ msgstr "대상/게이트웨이"
 
 msgid "Mask"
 msgstr "마스크"
+
+msgid "Network"
+msgstr "네트워크"
 
 msgid "Gathers information about this computer's network connection"
 msgstr "이 컴퓨터의 네트워크 연결에 대한 정보를 수집합니다"
@@ -5408,8 +4796,446 @@ msgstr "（설정되지 않음）"
 msgid "Broadcast Address"
 msgstr "브로드캐스트 주소"
 
-msgid "RAM"
-msgstr "램"
+msgid "Benchmark stopped"
+msgstr "벤치마크가 중지되었습니다"
+
+msgid "Benchmark failed. Check that the required tools are installed."
+msgstr "벤치마크 실패. 필요한 도구가 설치되어 있는지 확인하십시오."
+
+msgid "Running benchmark…"
+msgstr "벤치마크 실행 중…"
+
+msgid "_Stop"
+msgstr "중지(_S)"
+
+msgid "System information and benchmarks for UFlinux, based on HardInfo2."
+msgstr "HardInfo2를 기반으로 한 UFlinux 시스템 정보 및 벤치마크 도구입니다."
+
+msgid "Packaging by:"
+msgstr "패키징 제작:"
+
+msgid "Upstream project"
+msgstr "업스트림 프로젝트"
+
+msgid "_Generate Report"
+msgstr "보고서 생성(_G)"
+
+msgid "_Download Data…"
+msgstr "데이터 _다운로드…"
+
+msgid "_Copy to Clipboard"
+msgstr "클립보드에 복사(_C)"
+
+msgid "Search _Pages"
+msgstr "_페이지 검색"
+
+msgid "_Refresh"
+msgstr "새로고침（_R）"
+
+msgid "Show _Side Pane"
+msgstr "사이드 패널 표시(_S)"
+
+msgid "_Search"
+msgstr "검색(_S)"
+
+msgid "Download Data on _Startup"
+msgstr "_시작 시 데이터 다운로드"
+
+msgid "Project _Website"
+msgstr "프로젝트 _웹사이트"
+
+msgid "HardInfo2 User _Guide"
+msgstr "HardInfo2 사용자 안내서(_G)"
+
+msgid "Open in _Store"
+msgstr "_스토어에서 열기"
+
+msgid "_Report bug"
+msgstr "버그 신고（_R）"
+
+msgid "_About System Information"
+msgstr "시스템 정보 _정보"
+
+msgid "_Quit"
+msgstr "끝내기（_Q）"
+
+msgid "Overview"
+msgstr "개요"
+
+msgid "Toggle Sidebar"
+msgstr "사이드바 전환"
+
+msgid "Main Menu"
+msgstr "주 메뉴"
+
+msgid "Find in Table"
+msgstr "표에서 찾기"
+
+msgid "Find in table"
+msgstr "표에서 찾기"
+
+msgid "Search pages"
+msgstr "페이지 검색"
+
+msgid "No matching pages"
+msgstr "일치하는 페이지 없음"
+
+msgid "Could not generate the report"
+msgstr "리포트를 생성할 수 없습니다"
+
+msgid "Could not save report"
+msgstr "리포트를 저장할 수 없습니다"
+
+msgid "_Close"
+msgstr "닫기(_C)"
+
+msgid "Report saved"
+msgstr "리포트가 저장되었습니다"
+
+msgid "Open"
+msgstr "열기"
+
+msgid "Generating report…"
+msgstr "리포트 생성 중…"
+
+msgid "Save Report"
+msgstr "리포트 저장"
+
+msgid "Generate Report"
+msgstr "보고서 생성"
+
+msgid "_Save…"
+msgstr "_저장…"
+
+msgid "Plain Text"
+msgstr "평문"
+
+msgid "Shell Dump"
+msgstr "셸 덤프"
+
+msgid "Format"
+msgstr "형식"
+
+msgid "Sections"
+msgstr "섹션"
+
+msgid ""
+"Reports may contain personal data. Only existing benchmark results are "
+"included."
+msgstr ""
+"보고서에는 개인 데이터가 포함될 수 있습니다. 기존 벤치마크 결과만 포함됩니다."
+
+msgid "All"
+msgstr "전체"
+
+msgid "No matches"
+msgstr "일치 항목 없음"
+
+msgid "Copied to clipboard"
+msgstr "클립보드에 복사됨"
+
+msgid "Copy All Text"
+msgstr "모든 텍스트 복사"
+
+msgid "Copy Selected Row"
+msgstr "선택된 행 복사"
+
+msgid "Copy All Rows"
+msgstr "모든 행 복사"
+
+msgid "URL"
+msgstr "URL"
+
+msgid "Support URL"
+msgstr "지원 URL"
+
+msgid "Wikipedia"
+msgstr "위키피디아"
+
+msgid "Progress"
+msgstr "진행 상황"
+
+msgid "Extra1"
+msgstr "추가1"
+
+msgid "Extra2"
+msgstr "추가2"
+
+msgid "Unavailable"
+msgstr "사용할 수 없음"
+
+msgid "No information available"
+msgstr "사용 가능한 정보 없음"
+
+msgid "System Overview"
+msgstr "시스템 개요"
+
+msgid "Hardware"
+msgstr "하드웨어"
+
+msgid "Software"
+msgstr "소프트웨어"
+
+msgid "Information unavailable"
+msgstr "정보를 사용할 수 없습니다"
+
+msgid "Dismiss"
+msgstr "닫기"
+
+msgid "Run Benchmark"
+msgstr "벤치마크 실행"
+
+msgid "No data available"
+msgstr "사용 가능한 데이터 없음"
+
+msgid "No entries were found for this section. Refresh to check again."
+msgstr ""
+"이 섹션에 대한 항목을 찾을 수 없습니다. 다시 확인하려면 새로고침을 하십시오."
+
+#, c-format
+msgid "Invalid download for %s"
+msgstr "%s에 대한 잘못된 다운로드"
+
+msgid "Data downloaded"
+msgstr "데이터 다운로드됨"
+
+msgid "Cancel"
+msgstr "취소"
+
+msgid "Download Data"
+msgstr "데이터 다운로드"
+
+msgid "Download"
+msgstr "다운로드"
+
+msgid ""
+"Download databases from HardInfo2. Hardware details and benchmark results "
+"stay on this computer."
+msgstr ""
+"HardInfo2에서 데이터베이스를 다운로드합니다. 하드웨어 세부 정보 및 벤치마크 "
+"결과는 이 컴퓨터에 유지됩니다."
+
+#~ msgid "Error"
+#~ msgstr "오류"
+
+#~ msgid "Warning"
+#~ msgstr "경고"
+
+#~ msgid "Fatal Error"
+#~ msgstr "치명적 오류"
+
+#~ msgid "user note attached to benchmark results. Group-MachineName-ServerReq"
+#~ msgstr ""
+#~ "벤치마크 결과에 첨부된 사용자 메모입니다. 그룹-머신 이름-서버 요구 사항"
+
+#~ msgid ""
+#~ "User Note invalid (letters+numbers Group-MachineName-ServerReq)\n"
+#~ "User Note params are optional and usernote can be left blank.\n"
+#~ "Have only a group, group-MachineName and also a special request to server "
+#~ "for the return benchmark data from server\n"
+#~ msgstr ""
+#~ "사용자 메모는 유효하지 않습니다（문자+숫자, 그룹-머신 이름-서버 요청 형"
+#~ "식）.\n"
+#~ "사용자 메모 매개변수는 선택 사항이며, 비워둘 수 있습니다.\n"
+#~ "그룹, 그룹-머신 이름만 있거나, 서버에서 반환되는 벤치마크 데이터를 요청하"
+#~ "는 특별 요청이 있을 수 있습니다\n"
+
+#~ msgid "Check Update Version"
+#~ msgstr "업데이트 버전 확인"
+
+#~ msgid "System Information and Benchmark"
+#~ msgstr "시스템 정보 및 성능 테스트"
+
+#~ msgid ""
+#~ "HardInfo2 is free software; you can redistribute it and/or modify it "
+#~ "under the terms of the GNU General Public License as published by the "
+#~ "Free Software Foundation, version 2 or later.\n"
+#~ "\n"
+#~ "This program is distributed in the hope that it will be useful, but "
+#~ "WITHOUT ANY WARRANTY; without even the implied warranty of "
+#~ "MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General "
+#~ "Public License for more details.\n"
+#~ "\n"
+#~ "You should have received a copy of the GNU General Public License along "
+#~ "with this program; if not, write to the Free Software Foundation, Inc., "
+#~ "51 Franklin St, Fifth Floor, Boston, MA  02110-1301 USA"
+#~ msgstr ""
+#~ "HardInfo2는 자유 소프트웨어이며, 자유 소프트웨어 재단에서 게시한 GNU 일반 "
+#~ "공중 사용 허가서 버전 2 또는 이후 버전에 따라 재배포 및/또는 수정할 수 있"
+#~ "습니다.\n"
+#~ "\n"
+#~ "이 프로그램은 유용할 것이라는 희망으로 배포되지만, 어떠한 보증도 제공되지 "
+#~ "않습니다. 특히 상품성 또는 특정 목적에 대한 적합성에 대한 묵시적 보증도 제"
+#~ "공되지 않습니다. 자세한 내용은 GNU 일반 공중 사용 허가서를 참조하십시오.\n"
+#~ "\n"
+#~ "이 프로그램과 함께 GNU 일반 공중 사용 허가서 사본을 받으셨어야 합니다. 그"
+#~ "렇지 않은 경우, 자유 소프트웨어 재단（Free Software Foundation, Inc., 51 "
+#~ "Franklin St, Fifth Floor, Boston, MA 02110-1301 USA）으로 문의하십시오"
+
+#~ msgid "_Synchronize"
+#~ msgstr "동기화（_S）"
+
+#~ msgid "HardInfo2 _Web Site"
+#~ msgstr "HardInfo2 _웹사이트"
+
+#~ msgid "_Help - User Guide"
+#~ msgstr "도움말 - 사용자 가이드"
+
+#~ msgid "_Update HardInfo2"
+#~ msgstr "하드인포2 업데이트"
+
+#~ msgid "_About HardInfo2"
+#~ msgstr "Hardinfo 정보（_A）"
+
+#~ msgid "Synchronize"
+#~ msgstr "동기화"
+
+#~ msgid "Search"
+#~ msgstr "검색"
+
+#~ msgid "Save File"
+#~ msgstr "파일을 저장"
+
+#~ msgid "Cannot create ReportContext. Programming bug?"
+#~ msgstr "ReportContext를 생성할 수 없습니다. 프로그래밍 버그?"
+
+#~ msgid "_No"
+#~ msgstr "아니오（_N）"
+
+#~ msgid "_Open"
+#~ msgstr "열기（_O）"
+
+#~ msgid "Open the report with your web browser?"
+#~ msgstr "웹 브라우저로 보고서를 여시겠습니까?"
+
+#~ msgid "Generating report..."
+#~ msgstr "보고서 생성 중..."
+
+#~ msgid "Report saved."
+#~ msgstr "보고서가 저장되었습니다."
+
+#~ msgid "Error while creating the report."
+#~ msgstr "보고서를 만드는 동안 오류가 발생했습니다."
+
+#~ msgid ""
+#~ "<big><b>Generate Report</b></big>\n"
+#~ "Please choose the information that you wish to view in your report:"
+#~ msgstr ""
+#~ "<big><b>보고서 생성</b></big>\n"
+#~ "보고서에서 보고 싶은 정보를 선택하십시오:"
+
+#~ msgid "Select _None"
+#~ msgstr "선택 안함（_N）"
+
+#~ msgid "Select _All"
+#~ msgstr "모두 선택（_A）"
+
+#~ msgid "_Cancel"
+#~ msgstr "취소（_C）"
+
+#~ msgid "_Generate"
+#~ msgstr "생성（_G）"
+
+#~ msgid "Enter text to search, double-click to select all"
+#~ msgstr "검색할 텍스트를 입력하고, 전체 선택하려면 두 번 클릭하세요"
+
+#~ msgid "Search not available"
+#~ msgstr "검색 기능이 없습니다"
+
+#, c-format
+#~ msgid "%s - System Information and Benchmark"
+#~ msgstr "%s - 시스템 정보 및 성능 테스트"
+
+#, c-format
+#~ msgid ""
+#~ "<b>Hardinfo2 not packaged correctly</b>\n"
+#~ "\n"
+#~ "Missing packages:\n"
+#~ "\n"
+#~ "%s\n"
+#~ "\n"
+#~ "Please fix by installing manually"
+#~ msgstr ""
+#~ "<b>Hardinfo2가 제대로 패키징되지 않았습니다.</b>\n"
+#~ "\n"
+#~ "누락된 패키지:\n"
+#~ "\n"
+#~ "%s\n"
+#~ "\n"
+#~ "수동으로 설치하여 문제를 해결해 주세요"
+
+#~ msgid "Copy selected row"
+#~ msgstr "선택한 행 복사"
+
+#~ msgid "Copy all rows"
+#~ msgstr "모든 행 복사"
+
+#~ msgid "Copy all text"
+#~ msgstr "모든 텍스트를 복사합니다"
+
+#, c-format
+#~ msgid "<b>%s → Summary</b>"
+#~ msgstr "<b>%s → 요약</b>"
+
+#~ msgid "Updating..."
+#~ msgstr "업데이트 중..."
+
+#~ msgid ""
+#~ "<big><b>Synchronize with Central Database</b></big>\n"
+#~ "The following information may be synchronized\n"
+#~ "with the HardInfo2 central database."
+#~ msgstr ""
+#~ "<big><b>중앙 데이터베이스와 동기화</b></big>\n"
+#~ "다음 정보가 동기화될 수 있습니다.\n"
+#~ "HardInfo2 중앙 데이터베이스와 함께."
+
+#~ msgid ""
+#~ "<big><b>Synchronizing</b></big>\n"
+#~ "This may take some time."
+#~ msgstr ""
+#~ "<big><b>동기화 중</b></big>\n"
+#~ "시간이 다소 걸릴 수 있습니다."
+
+#~ msgid "(canceled)"
+#~ msgstr "（취소 된）"
+
+#~ msgid "(failed)"
+#~ msgstr "（실패한）"
+
+#~ msgid "Send benchmark results"
+#~ msgstr "벤치마크 결과 보내기"
+
+#~ msgid "User Note "
+#~ msgstr "사용자 참고 사항"
+
+#~ msgid "Leave it default/blank or see "
+#~ msgstr "기본 설정 그대로 두거나, 또는 아래 내용을 참고하세요"
+
+#~ msgid "User Guide"
+#~ msgstr "사용자 설명서"
+
+#~ msgid "Privacy Policy"
+#~ msgstr "개인 정보 정책"
+
+#, c-format
+#~ msgid "Synchronizing: %s"
+#~ msgstr "동기화 중: %s"
+
+#, c-format
+#~ msgid "Benchmarking: <b>%s</b>."
+#~ msgstr "벤치마킹: <b>%s</b>."
+
+#, c-format
+#~ msgid "Benchmarking: %s"
+#~ msgstr "벤치마킹: %s"
+
+#~ msgid ""
+#~ "Please do not move your mouse\n"
+#~ "or press any keys."
+#~ msgstr "마우스 움직임이나 키 입력을 삼가 주십시오."
+
+#~ msgid "Receive benchmark results"
+#~ msgstr "벤치마크 결과 수신"
 
 #~ msgid "Generate _Report"
 #~ msgstr "보고서 생성（_R）"
@@ -5476,171 +5302,3 @@ msgstr "램"
 
 #~ msgid "Stop"
 #~ msgstr "멈춰"
-
-msgid "Cancel"
-msgstr "취소"
-
-msgid "Overview"
-msgstr "개요"
-
-msgid "Software"
-msgstr "소프트웨어"
-
-msgid "Deprecated. Benchmark uploads have been removed."
-msgstr "사용 중단됨. 벤치마크 업로드가 제거되었습니다."
-
-msgid ""
-"The --user-note option is ignored. Benchmark uploads have been removed."
-msgstr "--user-note 옵션은 무시됩니다. 벤치마크 업로드 기능이 제거되었습니다."
-
-msgid "UFlinux System Information"
-msgstr "UFlinux 시스템 정보"
-
-msgid "Benchmark comparisons"
-msgstr "벤치마크 비교"
-
-msgid "Benchmark stopped"
-msgstr "벤치마크가 중지되었습니다"
-
-msgid "Benchmark failed. Check that the required tools are installed."
-msgstr "벤치마크 실패. 필요한 도구가 설치되어 있는지 확인하십시오."
-
-msgid "Running benchmark…"
-msgstr "벤치마크 실행 중…"
-
-msgid "System information and benchmarks for UFlinux, based on HardInfo2."
-msgstr "HardInfo2를 기반으로 한 UFlinux 시스템 정보 및 벤치마크 도구입니다."
-
-msgid "_Download Data…"
-msgstr "데이터 _다운로드…"
-
-msgid "Search _Pages"
-msgstr "_페이지 검색"
-
-msgid "Download Data on _Startup"
-msgstr "_시작 시 데이터 다운로드"
-
-msgid "Project _Website"
-msgstr "프로젝트 _웹사이트"
-
-msgid "HardInfo2 User _Guide"
-msgstr "HardInfo2 사용자 안내서(_G)"
-
-msgid "Open in _Store"
-msgstr "_스토어에서 열기"
-
-msgid "_About System Information"
-msgstr "시스템 정보 _정보"
-
-msgid "Toggle Sidebar"
-msgstr "사이드바 전환"
-
-msgid "Find in Table"
-msgstr "표에서 찾기"
-
-msgid "Find in table"
-msgstr "표에서 찾기"
-
-msgid "Search pages"
-msgstr "페이지 검색"
-
-msgid "No matching pages"
-msgstr "일치하는 페이지 없음"
-
-msgid "Could not generate the report"
-msgstr "리포트를 생성할 수 없습니다"
-
-msgid "Could not save report"
-msgstr "리포트를 저장할 수 없습니다"
-
-msgid "Report saved"
-msgstr "리포트가 저장되었습니다"
-
-msgid "Open"
-msgstr "열기"
-
-msgid "Generating report…"
-msgstr "리포트 생성 중…"
-
-msgid "Save Report"
-msgstr "리포트 저장"
-
-msgid "_Save…"
-msgstr "_저장…"
-
-msgid "Plain Text"
-msgstr "평문"
-
-msgid "Shell Dump"
-msgstr "셸 덤프"
-
-msgid "Format"
-msgstr "형식"
-
-msgid "Sections"
-msgstr "섹션"
-
-msgid ""
-"Reports may contain personal data. Only existing benchmark results are "
-"included."
-msgstr "보고서에는 개인 데이터가 포함될 수 있습니다. 기존 벤치마크 결과만 포함됩니다."
-
-msgid "All"
-msgstr "전체"
-
-msgid "No matches"
-msgstr "일치 항목 없음"
-
-msgid "Copied to clipboard"
-msgstr "클립보드에 복사됨"
-
-msgid "Copy All Text"
-msgstr "모든 텍스트 복사"
-
-msgid "Copy Selected Row"
-msgstr "선택된 행 복사"
-
-msgid "Copy All Rows"
-msgstr "모든 행 복사"
-
-msgid "Unavailable"
-msgstr "사용할 수 없음"
-
-msgid "No information available"
-msgstr "사용 가능한 정보 없음"
-
-msgid "System Overview"
-msgstr "시스템 개요"
-
-msgid "Hardware"
-msgstr "하드웨어"
-
-msgid "Information unavailable"
-msgstr "정보를 사용할 수 없습니다"
-
-msgid "Run Benchmark"
-msgstr "벤치마크 실행"
-
-msgid "No data available"
-msgstr "사용 가능한 데이터 없음"
-
-msgid "No entries were found for this section. Refresh to check again."
-msgstr "이 섹션에 대한 항목을 찾을 수 없습니다. 다시 확인하려면 새로고침을 하십시오."
-
-#, c-format
-msgid "Invalid download for %s"
-msgstr "%s에 대한 잘못된 다운로드"
-
-msgid "Data downloaded"
-msgstr "데이터 다운로드됨"
-
-msgid "Download Data"
-msgstr "데이터 다운로드"
-
-msgid "Download"
-msgstr "다운로드"
-
-msgid ""
-"Download databases from HardInfo2. Hardware details and benchmark results "
-"stay on this computer."
-msgstr "HardInfo2에서 데이터베이스를 다운로드합니다. 하드웨어 세부 정보 및 벤치마크 결과는 이 컴퓨터에 유지됩니다."

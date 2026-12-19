@@ -177,12 +177,17 @@ void cb_about(void)
         "2x910",
         "tutralex",
         "",
-        "Packaging by:",
+        NULL
+    };
+    /* UFlinux: the dialog names UFlinux as the developer, so the packagers of the
+     * upstream distro builds are credited in their own section instead of being
+     * listed as developers of this edition. */
+    static const gchar *packagers[] = {
         "Topazus (Fedora/Redhat branches)",
         "Yochananmargos (Arch+Manjaro)",
         "hosiet (Debian/Ubuntu branches)",
         "david-geiger (Mageia)",
-        "Kieltux (Opensuse/Suse branches)",
+        "Kieltux (openSUSE/SUSE branches)",
         "AngryPenguinPL (OpenMandriva)",
         "quincyf467 (Gentoo)",
         "terryn94 (PCLinuxOS)",
@@ -192,7 +197,6 @@ void cb_about(void)
         "K1ngfish3r (Clear Linux)",
         "adamthiede (Alpine branches)",
         "k0tran+glinkinvd (Alt Linux branches)",
-        "",
         NULL
     };
     AdwAboutDialog *about = ADW_ABOUT_DIALOG(adw_about_dialog_new());
@@ -204,9 +208,10 @@ void cb_about(void)
     adw_about_dialog_set_copyright(about, "© 2003–2023 L. A. F. Pereira\n© 2024–2026 HardInfo2 Project\n© 2026 UFlinux contributors");
     adw_about_dialog_set_license_type(about, GTK_LICENSE_GPL_2_0);
     adw_about_dialog_set_developers(about, authors);
+    adw_about_dialog_add_credit_section(about, _("Packaging by:"), packagers);
     adw_about_dialog_set_website(about, HI_PROJECT);
     adw_about_dialog_set_issue_url(about, HI_PROJECT "/issues");
-    adw_about_dialog_add_link(about, "HardInfo2", "https://hardinfo2.org");
+    adw_about_dialog_add_link(about, _("Upstream project"), "https://hardinfo2.org");
     adw_dialog_present(ADW_DIALOG(about), shell_get_main_shell()->window);
 }
 

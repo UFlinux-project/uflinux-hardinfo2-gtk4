@@ -45,6 +45,31 @@ file(READ "${CMAKE_CURRENT_SOURCE_DIR}/tools/org.uflinux.SystemInformation.metai
 string(REPLACE "VERSION" "${HARDINFO2_VERSION}" METAINFO_CONTENT "${METAINFO_CONTENT}" )
 string(REPLACE "RELEASE_DATE" "${HARDINFO2_RELEASE_DATE}" METAINFO_CONTENT "${METAINFO_CONTENT}" )
 string(REPLACE "DESCRIPTION" "${HARDINFO2_RELEASE_NOTE_HTML}" METAINFO_CONTENT "${METAINFO_CONTENT}" )
+#An odd patch number is a development release, so AppStream may not call it stable
+if("${HARDINFO2_VERSION}" MATCHES "\\.([0-9]+)$")
+    set(HARDINFO2_PATCH "${CMAKE_MATCH_1}")
+else()
+    set(HARDINFO2_PATCH "0")
+endif()
+math(EXPR HARDINFO2_ODD_PATCH "${HARDINFO2_PATCH} % 2")
+if(HARDINFO2_ODD_PATCH)
+    set(HARDINFO2_APPSTREAM_TYPE "development")
+else()
+    set(HARDINFO2_APPSTREAM_TYPE "stable")
+endif()
+string(REPLACE "RELEASE_TYPE" "${HARDINFO2_APPSTREAM_TYPE}" METAINFO_CONTENT "${METAINFO_CONTENT}" )
+#The supported languages are the catalogs we install from po/, generated here so a
+#new or dropped translation cannot leave the metainfo behind
+file(GLOB HARDINFO2_PO_CATALOGS RELATIVE "${CMAKE_CURRENT_SOURCE_DIR}/po" "${CMAKE_CURRENT_SOURCE_DIR}/po/*.po")
+set(HARDINFO2_APPSTREAM_LANGS "")
+foreach(catalog ${HARDINFO2_PO_CATALOGS})
+    string(REGEX REPLACE "\\.po$" "" lang "${catalog}")
+    if(HARDINFO2_APPSTREAM_LANGS)
+        string(APPEND HARDINFO2_APPSTREAM_LANGS "\n    ")
+    endif()
+    string(APPEND HARDINFO2_APPSTREAM_LANGS "<lang>${lang}</lang>")
+endforeach()
+string(REPLACE "LANGUAGES" "${HARDINFO2_APPSTREAM_LANGS}" METAINFO_CONTENT "${METAINFO_CONTENT}" )
 
 SET(CMAKE_MODULE_PATH  "${CMAKE_CURRENT_SOURCE_DIR}/cmake")
 include(GNUInstallDirs)
@@ -240,9 +265,12 @@ endif()
 #centos/redhat/oracle/opensuse/suse 6
 if(${disversion} LESS 6.99)
   if((${distro} MATCHES "Red*" OR ${distro} MATCHES "CentOS*" OR ${distro} MATCHES "Oracle*" OR ${distro} MATCHES "openSUSE*" OR ${distro} MATCHES "SUSE*"))
-    message("RPM EL6 - Too old to have run directory - creating at install")
-    #create run directory owned by root
-    install(DIRECTORY DESTINATION /run)
+    message("RPM EL6 - Too old to have run directory - the fetch script makes it")
+    #UFlinux: no install(DIRECTORY DESTINATION /run) here. /run is a runtime
+    #filesystem, not package content: a packaged /run directory takes ownership of
+    #the real one, and an absolute DESTINATION would be written to the host root
+    #during the package build. tools/hwinfo2_fetch_sysdata creates /run/hardinfo2
+    #itself on every run, and EL6 has no systemd-tmpfiles to install instead.
     message("RPM EL6 - too old for GTK4 - GUI disabled")
     set(HARDINFO2_GTK4 0)
     message("RPM EL6 - LS24 - deprecated version 2.34.3 - but ok")
@@ -801,18 +829,23 @@ configure_file(config.h.cmake ${CMAKE_BINARY_DIR}/config.h @ONLY)
 configure_file(hardinfo2.desktop.cmake ${CMAKE_BINARY_DIR}/org.uflinux.SystemInformation.desktop @ONLY)
 
 if(HARDINFO2_SERVICE)
+    #UFlinux: every service path is relative to CMAKE_INSTALL_PREFIX, an absolute
+    #DESTINATION ignores the prefix and DESTDIR, so a package build wrote the unit
+    #into the live host root and the package itself carried no unit file.
+    #The SystemV and runit packages want the real /etc, not ${CMAKE_INSTALL_PREFIX}/etc;
+    #they configure with -DCMAKE_INSTALL_SYSCONFDIR=/etc, which still stages into DESTDIR.
     #cannot use CMAKE_INSTALL_LIBDIR due to distros with dual lib (arch)-gnu-linux,lib64
-    set(CMAKE_INSTALL_SERVICEDIR "/usr/lib" CACHE PATH "Path where the systemd service file gets installed")
+    set(CMAKE_INSTALL_SERVICEDIR "lib/systemd/system" CACHE PATH "Path where the systemd service file gets installed")
     message("ServiceDir=" ${CMAKE_INSTALL_SERVICEDIR})
 
     if(${HARDINFO2_RUNIT})
-        install(FILES ${CMAKE_CURRENT_SOURCE_DIR}/tools/run DESTINATION /etc/sv/hardinfo2/
+        install(FILES ${CMAKE_CURRENT_SOURCE_DIR}/tools/run DESTINATION ${CMAKE_INSTALL_SYSCONFDIR}/sv/hardinfo2/
         PERMISSIONS OWNER_READ OWNER_WRITE OWNER_EXECUTE GROUP_READ GROUP_EXECUTE WORLD_READ WORLD_EXECUTE)
     elseif(${HARDINFO2_SYSTEMV})
-        install(FILES ${CMAKE_CURRENT_SOURCE_DIR}/tools/hardinfo2 DESTINATION /etc/init.d/
+        install(FILES ${CMAKE_CURRENT_SOURCE_DIR}/tools/hardinfo2 DESTINATION ${CMAKE_INSTALL_SYSCONFDIR}/init.d/
         PERMISSIONS OWNER_READ OWNER_WRITE OWNER_EXECUTE GROUP_READ GROUP_EXECUTE WORLD_READ WORLD_EXECUTE)
     else()
-        install(FILES ${CMAKE_CURRENT_SOURCE_DIR}/tools/hardinfo2.service DESTINATION ${CMAKE_INSTALL_SERVICEDIR}/systemd/system/)
+        install(FILES ${CMAKE_CURRENT_SOURCE_DIR}/tools/hardinfo2.service DESTINATION ${CMAKE_INSTALL_SERVICEDIR}/)
     endif()
     configure_file(${CMAKE_CURRENT_SOURCE_DIR}/tools/postinst ${CMAKE_CURRENT_BINARY_DIR}/packaging/postinst)
     configure_file(${CMAKE_CURRENT_SOURCE_DIR}/tools/prerm ${CMAKE_CURRENT_BINARY_DIR}/packaging/prerm)

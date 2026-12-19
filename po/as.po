@@ -2,6 +2,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: hardinfo2\n"
+"Report-Msgid-Bugs-To: \n"
 "PO-Revision-Date: 2026-12-15 00:00+0000\n"
 "Last-Translator: UFLinux contributors\n"
 "Language-Team: Assamese\n"
@@ -407,13 +408,11 @@ msgid "search for a topic in CLI report (-t getlist shows available)"
 msgstr "CLI ৰিপৰ্টত এটা বিষয় সন্ধান কৰে (-t getlist উপলব্ধসমূহ দেখুৱায়)"
 
 msgid "search for a topic in Cached CLI report (-t getlist shows available)"
-msgstr ""
-"Cached CLI ৰিপৰ্টত এটা বিষয় সন্ধান কৰে (-t getlist উপলব্ধসমূহ দেখুৱায়)"
+msgstr "Cached CLI ৰিপৰ্টত এটা বিষয় সন্ধান কৰে (-t getlist উপলব্ধসমূহ দেখুৱায়)"
 
 msgid "run single benchmark eg. -b 'FPU FFT' (Default all Benchmarks runs)"
 msgstr ""
-"এটা একক বেঞ্চমাৰ্ক ৰন কৰে, উদাহৰণস্বৰূপ -b 'FPU FFT' (ডিফল্টত সকলো "
-"বেঞ্চমাৰ্ক ৰন হয়)"
+"এটা একক বেঞ্চমাৰ্ক ৰন কৰে, উদাহৰণস্বৰূপ -b 'FPU FFT' (ডিফল্টত সকলো বেঞ্চমাৰ্ক ৰন হয়)"
 
 msgid "Deprecated. Benchmark uploads have been removed."
 msgstr "প্ৰাচীন। বেঞ্চমাৰ্ক আপলোডসমূহ আঁতৰাই দিয়া হৈছে।"
@@ -448,8 +447,7 @@ msgstr ""
 
 msgid "The --user-note option is ignored. Benchmark uploads have been removed."
 msgstr ""
-"--user-note বিকল্পটো উপেক্ষা কৰা হৈছে। বেঞ্চমাৰ্ক আপলোডসমূহ আঁতৰাই দিয়া "
-"হৈছে।"
+"--user-note বিকল্পটো উপেক্ষা কৰা হৈছে। বেঞ্চমাৰ্ক আপলোডসমূহ আঁতৰাই দিয়া হৈছে।"
 
 #, c-format
 msgid "Scanning: %s..."
@@ -571,8 +569,8 @@ msgid ""
 "This result is from an old version of HardInfo. Results might not be "
 "comparable to current version. Some details are missing."
 msgstr ""
-"এই ফলাফলটো HardInfo-ৰ পুৰণি সংস্কৰণৰ পৰা অহা। ফলাফলসমূহ বৰ্তমান সংস্কৰণৰ "
-"সৈতে তুলনাযোগ্য নহ'ব পাৰে। কিছুমান বিৱৰণ অনুপস্থিত।"
+"এই ফলাফলটো HardInfo-ৰ পুৰণি সংস্কৰণৰ পৰা অহা। ফলাফলসমূহ বৰ্তমান সংস্কৰণৰ সৈতে "
+"তুলনাযোগ্য নহ'ব পাৰে। কিছুমান বিৱৰণ অনুপস্থিত।"
 
 msgid "Machine"
 msgstr "মেচিন"
@@ -1298,8 +1296,8 @@ msgid ""
 "X.org's <i><b>xrandr</b></i> utility provides additional details when "
 "available."
 msgstr ""
-"X.org-ৰ <i><b>xrandr</b></i> ইউটিলিটি উপলব্ধ থকা ক্ষেত্ৰত অতিৰিক্ত বিৱৰণ "
-"প্ৰদান কৰে।"
+"X.org-ৰ <i><b>xrandr</b></i> ইউটিলিটি উপলব্ধ থকা ক্ষেত্ৰত অতিৰিক্ত বিৱৰণ প্ৰদান "
+"কৰে।"
 
 msgid ""
 "Mesa's <i><b>glxinfo</b></i> utility is required for OpenGL information."
@@ -1307,8 +1305,7 @@ msgstr "OpenGL তথ্যৰ বাবে Mesa-ৰ <i><b>glxinfo</b></i> ই�
 
 msgid ""
 "Vulkan's <i><b>vulkaninfo</b></i> utility is required for Vulkan information."
-msgstr ""
-"Vulkan তথ্যৰ বাবে Vulkan-ৰ <i><b>vulkaninfo</b></i> ইউটিলিটি প্ৰয়োজন।"
+msgstr "Vulkan তথ্যৰ বাবে Vulkan-ৰ <i><b>vulkaninfo</b></i> ইউটিলিটি প্ৰয়োজন।"
 
 msgid "Audio Adapter"
 msgstr "অডিঅ’ এডাপ্টাৰ"
@@ -1420,16 +1417,14 @@ msgstr "মেমৰী শেহতীয়াকৈ ব্যৱহাৰ ক
 
 msgid "Anonymous memory used more recently and not swapped out"
 msgstr ""
-"অনামী মেমৰী শেহতীয়াকৈ অধিক ব্যৱহাৰ কৰা হৈছে আৰু ইয়াক সোল্ড আউট কৰা হোৱা "
-"নাই"
+"অনামী মেমৰী শেহতীয়াকৈ অধিক ব্যৱহাৰ কৰা হৈছে আৰু ইয়াক সোল্ড আউট কৰা হোৱা নাই"
 
 msgid "Anonymous memory not been used and can be swapped out"
 msgstr "এনানিমাছ মেমৰী ব্যৱহাৰ কৰা হোৱা নাই আৰু ইয়াক সোল্ড আউট কৰিব পাৰি"
 
 msgid "Pagecache memory been used more recently and not reclaimed"
 msgstr ""
-"পেজকেচ মেমৰী শেহতীয়াকৈ অধিক ব্যৱহাৰ কৰা হৈছে আৰু ইয়াক পুনৰ লাভ কৰা হোৱা "
-"নাই"
+"পেজকেচ মেমৰী শেহতীয়াকৈ অধিক ব্যৱহাৰ কৰা হৈছে আৰু ইয়াক পুনৰ লাভ কৰা হোৱা নাই"
 
 msgid "Pagecache memory reclaimable without huge performance impact"
 msgstr "পেজকেচ মেমৰী বিশাল প্ৰদৰ্শন প্ৰভাৱ নোহোৱাকৈ পুনৰ লাভ কৰিব পাৰি"
@@ -1785,8 +1780,8 @@ msgid ""
 "Ensure hardinfo2 service is enabled+started: sudo systemctl enable hardinfo2 "
 "--now (systemd distro)"
 msgstr ""
-"hardinfo2 ছাৰ্ভিছ সক্ৰিয়+আৰম্ভ হৈ আছে নে নাই নিশ্চিত কৰক: sudo systemctl "
-"enable hardinfo2 --now (systemd distro)"
+"hardinfo2 ছাৰ্ভিছ সক্ৰিয়+আৰম্ভ হৈ আছে নে নাই নিশ্চিত কৰক: sudo systemctl enable "
+"hardinfo2 --now (systemd distro)"
 
 msgid ""
 "Add yourself to hardinfo2 group:\n"
@@ -1846,8 +1841,7 @@ msgstr "VFP (প্ৰাৰম্ভিক SIMD ভেক্টৰ ফ্ল’
 
 msgctxt "arm-flag"
 msgid "DSP extensions (the 'e' variant of the ARM9 CPUs, and all others above)"
-msgstr ""
-"DSP এক্সটেনচন (ARM9 CPU-সমূহৰ 'e' ভেৰিয়েণ্ট, আৰু ওপৰত উল্লেখ কৰা অন্য সকলো)"
+msgstr "DSP এক্সটেনচন (ARM9 CPU-সমূহৰ 'e' ভেৰিয়েণ্ট, আৰু ওপৰত উল্লেখ কৰা অন্য সকলো)"
 
 msgctxt "arm-flag"
 msgid "Jazelle (Java bytecode accelerator)"
@@ -2310,7 +2304,8 @@ msgid "Memory Information requires more Setup:"
 msgstr "মেমৰী তথ্যৰ বাবে অধিক ছেটআপৰ প্ৰয়োজন:"
 
 msgid ""
-"\"More often than not, information contained in the DMI tables is inaccurate,\n"
+"\"More often than not, information contained in the DMI tables is "
+"inaccurate,\n"
 "incomplete or simply wrong.\" -<i><b>dmidecode</b></i> manual page"
 msgstr ""
 "বেছিভাগ ক্ষেত্ৰতে, DMI তালিকাসমূহত থকা তথ্য অশুদ্ধ,\n"
@@ -2348,8 +2343,8 @@ msgstr "বৰ্তমান মেটাডেটাত পোৱা যায
 
 msgid "Requires a bootloader mode to be manually enabled by the user"
 msgstr ""
-"ফাৰ্মৱেৰ প্ৰয়োগ কৰিবলৈ বা হাৰ্ডৱেৰ ৰিলোড কৰিবলৈ ব্যৱহাৰকাৰীয়ে মানুহেই "
-"বুটল’ডাৰ ম’ড সক্ৰিয় কৰাৰ প্ৰয়োজন"
+"ফাৰ্মৱেৰ প্ৰয়োগ কৰিবলৈ বা হাৰ্ডৱেৰ ৰিলোড কৰিবলৈ ব্যৱহাৰকাৰীয়ে মানুহেই বুটল’ডাৰ ম’ড "
+"সক্ৰিয় কৰাৰ প্ৰয়োজন"
 
 msgid "Has been registered with other plugins"
 msgstr "অন্য প্লাগইনস"
@@ -3551,8 +3546,8 @@ msgid ""
 "Debug Store (buffer for debugging and profiling instructions), or "
 "alternately: digital thermal sensor"
 msgstr ""
-"ডিবাগ ষ্ট’ৰ (ডিবাগিং আৰু প্ৰ’ফাইলিং নিৰ্দেশসমূহৰ বাবে বাফাৰ), অথবা "
-"বিকল্পভাৱে: ডিজিটেল থাৰ্মেল ছেন্সৰ"
+"ডিবাগ ষ্ট’ৰ (ডিবাগিং আৰু প্ৰ’ফাইলিং নিৰ্দেশসমূহৰ বাবে বাফাৰ), অথবা বিকল্পভাৱে: "
+"ডিজিটেল থাৰ্মেল ছেন্সৰ"
 
 msgctxt "x86-flag"
 msgid "ACPI via MSR (temperature monitoring and clock speed modulation)"
@@ -3588,12 +3583,11 @@ msgstr "স্বয়ংক্ৰিয় ক্লক নিয়ন্ত�
 
 msgctxt "x86-flag"
 msgid ""
-"Intel Itanium Architecture 64-bit (not to be confused with Intel's 64-bit x86"
-" architecture with flag x86-64 or \"AMD64\" bit indicated by flag lm)"
+"Intel Itanium Architecture 64-bit (not to be confused with Intel's 64-bit "
+"x86 architecture with flag x86-64 or \"AMD64\" bit indicated by flag lm)"
 msgstr ""
-"ইণ্টেল ইটানিয়াম আৰ্কিটেকচাৰ 64-বিট (ইণ্টেলৰ 64-বিট x86 আৰ্কিটেকচাৰৰ সৈতে "
-"গুলিয়াই নল'ব, য'ত x86-64 ফ্লেগ বা lm ফ্লেগৰ দ্বাৰা সূচায়িত \"AMD64\" বিট "
-"থাকে)"
+"ইণ্টেল ইটানিয়াম আৰ্কিটেকচাৰ 64-বিট (ইণ্টেলৰ 64-বিট x86 আৰ্কিটেকচাৰৰ সৈতে গুলিয়াই "
+"নল'ব, য'ত x86-64 ফ্লেগ বা lm ফ্লেগৰ দ্বাৰা সূচায়িত \"AMD64\" বিট থাকে)"
 
 msgctxt "x86-flag"
 msgid "Pending Break Enable (PBE# pin) wakeup support"
@@ -3629,8 +3623,7 @@ msgstr "ৰিড টাইম-ষ্টেম্প কাউণ্টাৰ �
 
 msgctxt "x86-flag"
 msgid "Long Mode (x86-64: amd64, also known as Intel 64, i.e. 64-bit capable)"
-msgstr ""
-"লং ম’ড (x86-64: amd64, ইণ্টেল 64 নামেৰেও জনা যায়, অৰ্থাৎ 64-বিট সক্ষম)"
+msgstr "লং ম’ড (x86-64: amd64, ইণ্টেল 64 নামেৰেও জনা যায়, অৰ্থাৎ 64-বিট সক্ষম)"
 
 msgctxt "x86-flag"
 msgid "3DNow! (AMD vector instructions, competing with Intel's SSE1)"
@@ -3754,8 +3747,8 @@ msgstr "SSE-3 (\"প্ৰেছকট নতুন নিৰ্দেশনা\
 
 msgctxt "x86-flag"
 msgid ""
-"Perform a Carry-Less Multiplication of Quadword instruction - accelerator for"
-" GCM)"
+"Perform a Carry-Less Multiplication of Quadword instruction - accelerator "
+"for GCM)"
 msgstr "Quadword নিৰ্দেশৰ কেৰি-লেছ গুণন সম্পাদন কৰা - GCM ৰ বাবে এক্সেলাৰেটৰ)"
 
 msgctxt "x86-flag"
@@ -3840,11 +3833,11 @@ msgstr "মুভ ডেটা আফ্টাৰ সোয়াপিং ব�
 
 msgctxt "x86-flag"
 msgid ""
-"Return the Count of Number of Bits Set to 1 instruction (Hamming weight, i.e."
-" bit count)"
+"Return the Count of Number of Bits Set to 1 instruction (Hamming weight, "
+"i.e. bit count)"
 msgstr ""
-"১ লৈ ছেট কৰা বিটসমূহৰ সংখ্যা গণনা কৰা নিৰ্দেশ (হেমিং ওজন, অৰ্থাৎ বিট গণনা) "
-"ঘূৰাই দিয়ে"
+"১ লৈ ছেট কৰা বিটসমূহৰ সংখ্যা গণনা কৰা নিৰ্দেশ (হেমিং ওজন, অৰ্থাৎ বিট গণনা) ঘূৰাই "
+"দিয়ে"
 
 msgctxt "x86-flag"
 msgid "Tsc deadline timer"
@@ -3860,8 +3853,7 @@ msgstr "এডভান্সড এনক্ৰিপচন ষ্টেণ্�
 
 msgctxt "x86-flag"
 msgid "Save Processor Extended States: also provides XGETBY,XRSTOR,XSETBY"
-msgstr ""
-"প্ৰচেছৰৰ এক্সটেণ্ডেড ষ্টেটস ৰক্ষা কৰে: XGETBY, XRSTOR, XSETBY ও প্ৰদান কৰে"
+msgstr "প্ৰচেছৰৰ এক্সটেণ্ডেড ষ্টেটস ৰক্ষা কৰে: XGETBY, XRSTOR, XSETBY ও প্ৰদান কৰে"
 
 msgctxt "x86-flag"
 msgid "Advanced Vector Extensions"
@@ -3953,8 +3945,8 @@ msgid ""
 "indicates if a GP exception is generated when some legacy SSE instructions "
 "operate on unaligned data"
 msgstr ""
-"কিছুমান লেগেচি SSE নিৰ্দেশ আলাইন নোহোৱা ডেটাৰ ওপৰত কাৰ্য কৰিলে GP এক্সেপচন "
-"সৃষ্টি হয় নে নাই সেয়া সূচায়"
+"কিছুমান লেগেচি SSE নিৰ্দেশ আলাইন নোহোৱা ডেটাৰ ওপৰত কাৰ্য কৰিলে GP এক্সেপচন সৃষ্টি "
+"হয় নে নাই সেয়া সূচায়"
 
 msgctxt "x86-flag"
 msgid "3DNow prefetch instructions"
@@ -3962,11 +3954,11 @@ msgstr "3DNow প্ৰিফেচ নিৰ্দেশ"
 
 msgctxt "x86-flag"
 msgid ""
-"indicates OS Visible Workaround, which allows the OS to work around processor"
-" errata."
+"indicates OS Visible Workaround, which allows the OS to work around "
+"processor errata."
 msgstr ""
-"OS Visible Workaround সূচায়, যিয়ে OS-ক প্ৰচেছৰ এৰেটাৰ বাবে বিকল্প উপায় "
-"গ্ৰহণ কৰিবলৈ অনুমতি দিয়ে।"
+"OS Visible Workaround সূচায়, যিয়ে OS-ক প্ৰচেছৰ এৰেটাৰ বাবে বিকল্প উপায় গ্ৰহণ "
+"কৰিবলৈ অনুমতি দিয়ে।"
 
 msgctxt "x86-flag"
 msgid "Instruction Based Sampling"
@@ -4504,13 +4496,11 @@ msgctxt "x86-flag"
 msgid ""
 "CPU is affected by meltdown attack and needs kernel page table isolation"
 msgstr ""
-"CPU মেল্টডাউন আক্ৰমণৰ দ্বাৰা প্ৰভাৱিত হয় আৰু কাৰ্নেল পেজ টেবুল আইছ’লেচনৰ "
-"প্ৰয়োজন"
+"CPU মেল্টডাউন আক্ৰমণৰ দ্বাৰা প্ৰভাৱিত হয় আৰু কাৰ্নেল পেজ টেবুল আইছ’লেচনৰ প্ৰয়োজন"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by Spectre variant 1 attack with conditional branches"
-msgstr ""
-"CPU চাৰ্তসাপেক্ষ ব্ৰাঞ্চসহ Spectre ভেৰিয়েণ্ট 1 আক্ৰমণৰ দ্বাৰা প্ৰভাৱিত হয়"
+msgstr "CPU চাৰ্তসাপেক্ষ ব্ৰাঞ্চসহ Spectre ভেৰিয়েণ্ট 1 আক্ৰমণৰ দ্বাৰা প্ৰভাৱিত হয়"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by Spectre variant 2 attack with indirect branches"
@@ -4900,8 +4890,7 @@ msgid "Benchmark stopped"
 msgstr "বেঞ্চমাৰ্ক বন্ধ হ'ল"
 
 msgid "Benchmark failed. Check that the required tools are installed."
-msgstr ""
-"বেঞ্চমাৰ্ক বিফল হ'ল। প্ৰয়োজনীয় সঁজুলিসমূহ ইনষ্টল হৈছে নে নাই পৰীক্ষা কৰক।"
+msgstr "বেঞ্চমাৰ্ক বিফল হ'ল। প্ৰয়োজনীয় সঁজুলিসমূহ ইনষ্টল হৈছে নে নাই পৰীক্ষা কৰক।"
 
 msgid "Running benchmark…"
 msgstr "বেঞ্চমাৰ্ক চলি আছে…"
@@ -4912,6 +4901,12 @@ msgstr "বন্ধ কৰক (_S)"
 
 msgid "System information and benchmarks for UFlinux, based on HardInfo2."
 msgstr "UFlinux ৰ বাবে চিষ্টেম তথ্য আৰু বেঞ্চমাৰ্ক, HardInfo2 ৰ ওপৰত আধাৰিত।"
+
+msgid "Packaging by:"
+msgstr "পেকেজ প্ৰস্তুতকাৰী:"
+
+msgid "Upstream project"
+msgstr "মূল প্ৰকল্প"
 
 msgid "_Generate Report"
 msgstr "_প্ৰতিবেদন সৃষ্টি কৰক"
@@ -5023,8 +5018,8 @@ msgid ""
 "Reports may contain personal data. Only existing benchmark results are "
 "included."
 msgstr ""
-"ৰিপৰ্টসমূহত ব্যক্তিগত তথ্য থাকিব পাৰে। কেৱল বিদ্যমান বেঞ্চমাৰ্ক ফলাফলসমূহহে "
-"অন্তৰ্ভুক্ত কৰা হয়।"
+"ৰিপৰ্টসমূহত ব্যক্তিগত তথ্য থাকিব পাৰে। কেৱল বিদ্যমান বেঞ্চমাৰ্ক ফলাফলসমূহহে অন্তৰ্ভুক্ত "
+"কৰা হয়।"
 
 # Matched against installed GNOME translation catalogs.
 msgid "All"
@@ -5094,8 +5089,7 @@ msgid "No data available"
 msgstr "কোনো ডেটা উপলব্ধ নাই"
 
 msgid "No entries were found for this section. Refresh to check again."
-msgstr ""
-"এই অংশৰ বাবে কোনো প্ৰৱিষ্টি পোৱা নগ'ল। পুনৰ পৰীক্ষা কৰিবলৈ ৰিফ্ৰেছ কৰক।"
+msgstr "এই অংশৰ বাবে কোনো প্ৰৱিষ্টি পোৱা নগ'ল। পুনৰ পৰীক্ষা কৰিবলৈ ৰিফ্ৰেছ কৰক।"
 
 #, c-format
 msgid "Invalid download for %s"

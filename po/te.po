@@ -2,6 +2,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: hardinfo2\n"
+"Report-Msgid-Bugs-To: \n"
 "PO-Revision-Date: 2026-12-15 00:00+0000\n"
 "Last-Translator: UFLinux contributors\n"
 "Language-Team: Telugu\n"
@@ -406,14 +407,11 @@ msgid "chooses a report format ([text], html)"
 msgstr "నివేదిక ఫార్మాట్‌ను ఎంచుకుంటుంది ([text], html)"
 
 msgid "search for a topic in CLI report (-t getlist shows available)"
-msgstr ""
-"CLI నివేదికలో ఒక అంశం కోసం శోధించండి (-t getlist అందుబాటులో ఉన్నవాటిని "
-"చూపిస్తుంది)"
+msgstr "CLI నివేదికలో ఒక అంశం కోసం శోధించండి (-t getlist అందుబాటులో ఉన్నవాటిని చూపిస్తుంది)"
 
 msgid "search for a topic in Cached CLI report (-t getlist shows available)"
 msgstr ""
-"క్యాష్ చేసిన CLI నివేదికలో ఒక అంశం కోసం శోధించండి (-t getlist అందుబాటులో "
-"ఉన్నవాటిని చూపిస్తుంది)"
+"క్యాష్ చేసిన CLI నివేదికలో ఒక అంశం కోసం శోధించండి (-t getlist అందుబాటులో ఉన్నవాటిని చూపిస్తుంది)"
 
 msgid "run single benchmark eg. -b 'FPU FFT' (Default all Benchmarks runs)"
 msgstr "ఒకే బెంచ్‌మ"
@@ -450,8 +448,7 @@ msgstr ""
 "మరింత సమాచారం కోసం ``%s --help'' ప్రయత్నించండి.\n"
 
 msgid "The --user-note option is ignored. Benchmark uploads have been removed."
-msgstr ""
-"--user-note ఎంపిక విస్మరించబడింది. బెంచ్‌మార్క్ అప్‌లోడ్‌లు తొలగించబడ్డాయి."
+msgstr "--user-note ఎంపిక విస్మరించబడింది. బెంచ్‌మార్క్ అప్‌లోడ్‌లు తొలగించబడ్డాయి."
 
 #, c-format
 msgid "Scanning: %s..."
@@ -572,8 +569,8 @@ msgid ""
 "This result is from an old version of HardInfo. Results might not be "
 "comparable to current version. Some details are missing."
 msgstr ""
-"ఈ ఫలితం HardInfo యొక్క పాత వెర్షన్ నుండి వచ్చింది. ఫలితాలు ప్రస్తుత "
-"వెర్షన్‌తో పోల్చదగినవి కాకపోవచ్చు. కొన్ని వివరాలు ల"
+"ఈ ఫలితం HardInfo యొక్క పాత వెర్షన్ నుండి వచ్చింది. ఫలితాలు ప్రస్తుత వెర్షన్‌తో పోల్చదగినవి కాకపోవచ్చు. "
+"కొన్ని వివరాలు ల"
 
 msgid "Machine"
 msgstr "మెషీన్"
@@ -1301,8 +1298,7 @@ msgid ""
 "X.org's <i><b>xrandr</b></i> utility provides additional details when "
 "available."
 msgstr ""
-"X.org యొక్క <i><b>xrandr</b></i> యుటిలిటీ అందుబాటులో ఉన్నప్పుడు అదనపు "
-"వివరాలను అందిస్తుంది."
+"X.org యొక్క <i><b>xrandr</b></i> యుటిలిటీ అందుబాటులో ఉన్నప్పుడు అదనపు వివరాలను అందిస్తుంది."
 
 msgid ""
 "Mesa's <i><b>glxinfo</b></i> utility is required for OpenGL information."
@@ -1407,8 +1403,7 @@ msgid "Total and free memory directly mapped into kernel space"
 msgstr "నేరుగా కెర్నల్ స్పేస్‌లో మ్యాప్ చేయబడిన మొత్తం మరియు ఫ్రీ మెమరీ"
 
 msgid "Available memory for allocation to any process, without swapping"
-msgstr ""
-"స్వాపింగ్ లేకుండా ఏదైనా ప్రాసెస్‌కు కేటాయించడానికి అందుబాటులో ఉన్న మెమరీ"
+msgstr "స్వాపింగ్ లేకుండా ఏదైనా ప్రాసెస్‌కు కేటాయించడానికి అందుబాటులో ఉన్న మెమరీ"
 
 msgid "Memory in buffer cache, temporary storage for raw disk blocks"
 msgstr "బఫర్ క్యాష్‌లోని మెమరీ, రా డిస్క్ బ్లాక్‌ల కోసం తాత్కాలిక నిల్వ"
@@ -1417,24 +1412,19 @@ msgid "Memory in the page cache (diskcache, shared memory, tmpfs and shmem)"
 msgstr "పేజ్"
 
 msgid "Memory used more recently and not swapped out or reclaimed"
-msgstr ""
-"ఇటీవల ఉపయోగించబడిన, స్వాప్ చేయబడని లేదా తిరిగి స్వాధీనం చేసుకోబడని మెమరీ"
+msgstr "ఇటీవల ఉపయోగించబడిన, స్వాప్ చేయబడని లేదా తిరిగి స్వాధీనం చేసుకోబడని మెమరీ"
 
 msgid "Memory not been used recently and can be swapped out or reclaimed"
-msgstr ""
-"మెమరీ ఇటీవల ఉపయోగించబడలేదు మరియు స్వాప్ అవుట్ చేయబడవచ్చు లేదా తిరిగి "
-"పొందబడవచ్చు"
+msgstr "మెమరీ ఇటీవల ఉపయోగించబడలేదు మరియు స్వాప్ అవుట్ చేయబడవచ్చు లేదా తిరిగి పొందబడవచ్చు"
 
 msgid "Anonymous memory used more recently and not swapped out"
-msgstr ""
-"అనానిమస్ మెమరీ ఇటీవల ఎక్కువగా ఉపయోగించబడింది మరియు స్వాప్ అవుట్ చేయబడలేదు"
+msgstr "అనానిమస్ మెమరీ ఇటీవల ఎక్కువగా ఉపయోగించబడింది మరియు స్వాప్ అవుట్ చేయబడలేదు"
 
 msgid "Anonymous memory not been used and can be swapped out"
 msgstr "అనానిమస్ మెమరీ ఉపయోగించబడలేదు మరియు స్వాప్ అవుట్ చేయబడవచ్చు"
 
 msgid "Pagecache memory been used more recently and not reclaimed"
-msgstr ""
-"పేజ్‌క్యాష్ మెమరీ ఇటీవల ఎక్కువగా ఉపయోగించబడింది మరియు తిరిగి పొందబడలేదు"
+msgstr "పేజ్‌క్యాష్ మెమరీ ఇటీవల ఎక్కువగా ఉపయోగించబడింది మరియు తిరిగి పొందబడలేదు"
 
 msgid "Pagecache memory reclaimable without huge performance impact"
 msgstr "పేజ్‌క్యాష్ మెమరీని భారీ పనితీరు ప్రభావం లేకుండా తిరిగి పొందవచ్చు"
@@ -1458,8 +1448,7 @@ msgid "Memory which is actively being written back to disk"
 msgstr "డిస్క్‌లోకి చురుకుగా తిరిగి రాయబడుతున్న మెమరీ"
 
 msgid "Non-file backed pages mapped into userspace page tables"
-msgstr ""
-"నాన్-ఫైల్ బ్యాక్డ్ పేజీలు యూజర్‌స్పేస్ పేజ్ టేబుల్స్‌లోకి మ్యాప్ చేయబడ్డాయి"
+msgstr "నాన్-ఫైల్ బ్యాక్డ్ పేజీలు యూజర్‌స్పేస్ పేజ్ టేబుల్స్‌లోకి మ్యాప్ చేయబడ్డాయి"
 
 msgid "Files which have been mmapped, such as libraries"
 msgstr "మ్యాప్ చేయబడిన ఫైళ్లు, ఉదాహరణకు లైబ్రరీలు"
@@ -1791,8 +1780,8 @@ msgid ""
 "Ensure hardinfo2 service is enabled+started: sudo systemctl enable hardinfo2 "
 "--now (systemd distro)"
 msgstr ""
-"hardinfo2 సేవ ఎనేబుల్+ప్రారంభించబడిందని నిర్ధారించుకోండి: sudo systemctl "
-"enable hardinfo2 --now (systemd డిస్ట్రో)"
+"hardinfo2 సేవ ఎనేబుల్+ప్రారంభించబడిందని నిర్ధారించుకోండి: sudo systemctl enable hardinfo2 "
+"--now (systemd డిస్ట్రో)"
 
 msgid ""
 "Add yourself to hardinfo2 group:\n"
@@ -1836,9 +1825,7 @@ msgstr "థంబ్ (16-బిట్ ఇన్‌స్ట్రక్షన్
 
 msgctxt "arm-flag"
 msgid "26-Bit Model (Processor status register folded into program counter)"
-msgstr ""
-"26-బిట్ మోడల్ (ప్రాసెసర్ స్టేటస్ రిజిస్టర్ ప్రోగ్రామ్ కౌంటర్‌లో ఫోల్డ్ "
-"చేయబడినది)"
+msgstr "26-బిట్ మోడల్ (ప్రాసెసర్ స్టేటస్ రిజిస్టర్ ప్రోగ్రామ్ కౌంటర్‌లో ఫోల్డ్ చేయబడినది)"
 
 msgctxt "arm-flag"
 msgid "32x32->64-bit multiplication"
@@ -1854,8 +1841,7 @@ msgstr "VFP (ప్రారంభ SIMD వెక్టర్ ఫ్లోటి
 
 msgctxt "arm-flag"
 msgid "DSP extensions (the 'e' variant of the ARM9 CPUs, and all others above)"
-msgstr ""
-"DSP ఎక్స్‌టెన్షన్లు (ARM9 CPUల 'e' వేరియంట్, మరియు పైన ఉన్న మిగతా అన్నీ)"
+msgstr "DSP ఎక్స్‌టెన్షన్లు (ARM9 CPUల 'e' వేరియంట్, మరియు పైన ఉన్న మిగతా అన్నీ)"
 
 msgctxt "arm-flag"
 msgid "Jazelle (Java bytecode accelerator)"
@@ -2013,8 +1999,7 @@ msgstr "క్యాషెస్"
 
 #, c-format
 msgid "Level %d (%s)#%d=%dx %dKB (%dKB), %d-way set-associative, %d sets\n"
-msgstr ""
-"స్థాయి %d (%s)#%d=%dx %dKB (%dKB), %d-మార్గ సెట్-అసోసియేటివ్, %d సెట్లు\n"
+msgstr "స్థాయి %d (%s)#%d=%dx %dKB (%dKB), %d-మార్గ సెట్-అసోసియేటివ్, %d సెట్లు\n"
 
 msgid "ARM Processor"
 msgstr "ARM ప్రాసెసర్"
@@ -2320,7 +2305,8 @@ msgid "Memory Information requires more Setup:"
 msgstr "మెమరీ సమాచారానికి ఎక్కువ సెటప్ అవసరం:"
 
 msgid ""
-"\"More often than not, information contained in the DMI tables is inaccurate,\n"
+"\"More often than not, information contained in the DMI tables is "
+"inaccurate,\n"
 "incomplete or simply wrong.\" -<i><b>dmidecode</b></i> manual page"
 msgstr ""
 "చాలా సందర్భాలలో, DMI పట్టికలలో ఉన్న సమాచారం తప్పు,\n"
@@ -2363,9 +2349,7 @@ msgid "Has been registered with other plugins"
 msgstr "ఇతర ప్లగిన్‌లతో నమోదు చేయబడింది"
 
 msgid "Requires a reboot to apply firmware or to reload hardware"
-msgstr ""
-"ఫర్మ్‌వేర్‌ను అన్వయించడానికి లేదా హార్డ్‌వేర్‌ను తిరిగి లోడ్ చేయడానికి "
-"రీబూట్ అవసరం"
+msgstr "ఫర్మ్‌వేర్‌ను అన్వయించడానికి లేదా హార్డ్‌వేర్‌ను తిరిగి లోడ్ చేయడానికి రీబూట్ అవసరం"
 
 msgid "Requires system shutdown to apply firmware"
 msgstr "ఫర్మ్‌వేర్‌ను అన్వయించడానికి సిస్టమ్ షట్‌డౌన్ అవసరం"
@@ -2403,9 +2387,7 @@ msgstr "డివైస్ అప్‌డేట్‌ను విడిగా 
 msgid ""
 "Ensure the version is a valid semantic version, e.g. numbers separated with "
 "dots"
-msgstr ""
-"వెర్షన్ చెల్లుబాటు అయ్యే సెమాంటిక్ వెర్షన్‌గా ఉందని నిర్ధారించుకోండి, ఉదా. "
-"డాట్‌లతో వేరు చేయబ"
+msgstr "వెర్షన్ చెల్లుబాటు అయ్యే సెమాంటిక్ వెర్షన్‌గా ఉందని నిర్ధారించుకోండి, ఉదా. డాట్‌లతో వేరు చేయబ"
 
 msgid "Extra metadata can be exposed about this device"
 msgstr "ఈ పరికరం గురించి అదనపు మెటాడేటాను బహిర్గతం చేయవచ్చు"
@@ -3598,12 +3580,11 @@ msgstr "ఆటోమేటిక్ క్లాక్ కంట్రోల్ 
 
 msgctxt "x86-flag"
 msgid ""
-"Intel Itanium Architecture 64-bit (not to be confused with Intel's 64-bit x86"
-" architecture with flag x86-64 or \"AMD64\" bit indicated by flag lm)"
+"Intel Itanium Architecture 64-bit (not to be confused with Intel's 64-bit "
+"x86 architecture with flag x86-64 or \"AMD64\" bit indicated by flag lm)"
 msgstr ""
-"ఇంటెల్ ఇటానియం ఆర్కిటెక్చర్ 64-బిట్ (ఫ్లాగ్ x86-64 ఉన్న ఇంటెల్ 64-బిట్ x86 "
-"ఆర్కిటెక్చర్‌తో, లేదా ఫ్లాగ్ lm ద్వారా సూచించబడిన \"AMD64\" బిట్‌తో "
-"గందరగోళపడకూడదు)"
+"ఇంటెల్ ఇటానియం ఆర్కిటెక్చర్ 64-బిట్ (ఫ్లాగ్ x86-64 ఉన్న ఇంటెల్ 64-బిట్ x86 ఆర్కిటెక్చర్‌తో, లేదా ఫ్లాగ్ lm "
+"ద్వారా సూచించబడిన \"AMD64\" బిట్‌తో గందరగోళపడకూడదు)"
 
 msgctxt "x86-flag"
 msgid "Pending Break Enable (PBE# pin) wakeup support"
@@ -3611,9 +3592,7 @@ msgstr "పెండింగ్ బ్రేక్ ఎనేబుల్ (PBE# 
 
 msgctxt "x86-flag"
 msgid "SYSCALL (Fast System Call) and SYSRET (Return From Fast System Call)"
-msgstr ""
-"SYSCALL (ఫాస్ట్ సిస్టమ్ కాల్) మరియు SYSRET (ఫాస్ట్ సిస్టమ్ కాల్ నుండి తిరిగి"
-" రావడం)"
+msgstr "SYSCALL (ఫాస్ట్ సిస్టమ్ కాల్) మరియు SYSRET (ఫాస్ట్ సిస్టమ్ కాల్ నుండి తిరిగి రావడం)"
 
 msgctxt "x86-flag"
 msgid "Multiprocessing Capable."
@@ -3641,9 +3620,7 @@ msgstr "రీడ్ టైమ్‌స్టాంప్ కౌంటర్ మ
 
 msgctxt "x86-flag"
 msgid "Long Mode (x86-64: amd64, also known as Intel 64, i.e. 64-bit capable)"
-msgstr ""
-"లాంగ్ మోడ్ (x86-64: amd64, ఇంటెల్ 64 అని కూడా పిలుస్తారు, అంటే 64-బిట్ "
-"సామర్థ్యం కలది)"
+msgstr "లాంగ్ మోడ్ (x86-64: amd64, ఇంటెల్ 64 అని కూడా పిలుస్తారు, అంటే 64-బిట్ సామర్థ్యం కలది)"
 
 msgctxt "x86-flag"
 msgid "3DNow! (AMD vector instructions, competing with Intel's SSE1)"
@@ -3767,8 +3744,8 @@ msgstr "SSE-3 (\"ప్రెస్కాట్ న్యూ ఇన్‌స్�
 
 msgctxt "x86-flag"
 msgid ""
-"Perform a Carry-Less Multiplication of Quadword instruction - accelerator for"
-" GCM)"
+"Perform a Carry-Less Multiplication of Quadword instruction - accelerator "
+"for GCM)"
 msgstr "క్వాడ్‌వర్డ్ ఇన్‌స్ట్రక్షన్ యొక్క క్యారీ-లెస్ మల్టిప"
 
 msgctxt "x86-flag"
@@ -3853,11 +3830,9 @@ msgstr "బైట్లను స్వాప్ చేసిన తర్వా
 
 msgctxt "x86-flag"
 msgid ""
-"Return the Count of Number of Bits Set to 1 instruction (Hamming weight, i.e."
-" bit count)"
-msgstr ""
-"1కి సెట్ చేయబడిన బిట్ల సంఖ్య లెక్కను తిరిగి ఇవ్వి సూచన (హామింగ్ వెయిట్, అంటే"
-" బిట్ కౌంట్)"
+"Return the Count of Number of Bits Set to 1 instruction (Hamming weight, "
+"i.e. bit count)"
+msgstr "1కి సెట్ చేయబడిన బిట్ల సంఖ్య లెక్కను తిరిగి ఇవ్వి సూచన (హామింగ్ వెయిట్, అంటే బిట్ కౌంట్)"
 
 msgctxt "x86-flag"
 msgid "Tsc deadline timer"
@@ -3873,9 +3848,7 @@ msgstr "అడ్వాన్స్డ్ ఎన్‌క్రిప్షన�
 
 msgctxt "x86-flag"
 msgid "Save Processor Extended States: also provides XGETBY,XRSTOR,XSETBY"
-msgstr ""
-"ప్రాసెసర్ విస్తరించిన స్థితులను సేవ్ చేయి: XGETBY, XRSTOR, XSETBYలను కూడా "
-"అందిస్తుంది"
+msgstr "ప్రాసెసర్ విస్తరించిన స్థితులను సేవ్ చేయి: XGETBY, XRSTOR, XSETBYలను కూడా అందిస్తుంది"
 
 msgctxt "x86-flag"
 msgid "Advanced Vector Extensions"
@@ -3966,8 +3939,7 @@ msgid ""
 "indicates if a GP exception is generated when some legacy SSE instructions "
 "operate on unaligned data"
 msgstr ""
-"కొన్ని లెగసీ SSE సూచనలు అలైన్ కాని డేటాపై పనిచేసినప్పుడు GP ఎక్సెప్షన్ "
-"ఉత్పత్తి అవుతుందో లేదో సూచిస్తుంది"
+"కొన్ని లెగసీ SSE సూచనలు అలైన్ కాని డేటాపై పనిచేసినప్పుడు GP ఎక్సెప్షన్ ఉత్పత్తి అవుతుందో లేదో సూచిస్తుంది"
 
 msgctxt "x86-flag"
 msgid "3DNow prefetch instructions"
@@ -3975,11 +3947,10 @@ msgstr "3DNow ప్రీఫెచ్ సూచనలు"
 
 msgctxt "x86-flag"
 msgid ""
-"indicates OS Visible Workaround, which allows the OS to work around processor"
-" errata."
+"indicates OS Visible Workaround, which allows the OS to work around "
+"processor errata."
 msgstr ""
-"OS విజిబుల్ వర్క్‌అరౌండ్‌ను సూచిస్తుంది; ఇది OSకి ప్రాసెసర్ ఎర్రాటాలను "
-"అధిగమించడానికి అనుమతిస్తుంది."
+"OS విజిబుల్ వర్క్‌అరౌండ్‌ను సూచిస్తుంది; ఇది OSకి ప్రాసెసర్ ఎర్రాటాలను అధిగమించడానికి అనుమతిస్తుంది."
 
 msgctxt "x86-flag"
 msgid "Instruction Based Sampling"
@@ -4516,19 +4487,15 @@ msgstr "రిమోట్ CPUను మేల్కొలపడానికి 
 msgctxt "x86-flag"
 msgid ""
 "CPU is affected by meltdown attack and needs kernel page table isolation"
-msgstr ""
-"CPU మెల్ట్‌డౌన్ దాడి వల్ల ప్రభావితమవుతుంది మరియు కెర్నల్ పేజ్ టేబుల్ "
-"ఐసోలేషన్ అవసరం"
+msgstr "CPU మెల్ట్‌డౌన్ దాడి వల్ల ప్రభావితమవుతుంది మరియు కెర్నల్ పేజ్ టేబుల్ ఐసోలేషన్ అవసరం"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by Spectre variant 1 attack with conditional branches"
-msgstr ""
-"CPU కండిషనల్ బ్రాంచెస్‌తో స్పెక్ట్ర్ వేరియంట్ 1 దాడి వల్ల ప్రభావితమవుతుంది"
+msgstr "CPU కండిషనల్ బ్రాంచెస్‌తో స్పెక్ట్ర్ వేరియంట్ 1 దాడి వల్ల ప్రభావితమవుతుంది"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by Spectre variant 2 attack with indirect branches"
-msgstr ""
-"CPU ఇండైరెక్ట్ బ్రాంచెస్‌తో స్పెక్ట్ర్ వేరియంట్ 2 దాడి వల్ల ప్రభావితమవుతుంది"
+msgstr "CPU ఇండైరెక్ట్ బ్రాంచెస్‌తో స్పెక్ట్ర్ వేరియంట్ 2 దాడి వల్ల ప్రభావితమవుతుంది"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by speculative store bypass attack"
@@ -4724,8 +4691,7 @@ msgid "Network"
 msgstr "నెట్‌వర్క్"
 
 msgid "Gathers information about this computer's network connection"
-msgstr ""
-"ఈ కంప్యూటర్ యొక్క నెట్‌వర్క్ కనెక్షన్ గురించి సమాచారాన్ని సేకరిస్తుంది"
+msgstr "ఈ కంప్యూటర్ యొక్క నెట్‌వర్క్ కనెక్షన్ గురించి సమాచారాన్ని సేకరిస్తుంది"
 
 msgctxt "wi-op-mode"
 msgid "Auto"
@@ -4915,8 +4881,7 @@ msgid "Benchmark stopped"
 msgstr "బెంచ్‌మార్క్ ఆగిపోయింది"
 
 msgid "Benchmark failed. Check that the required tools are installed."
-msgstr ""
-"బెంచ్‌మార్క్ విఫలమైంది. అవసరమైన టూల్స్ ఇన్‌స్టాల్ చేయబడ్డాయని తనిఖీ చేయండి."
+msgstr "బెంచ్‌మార్క్ విఫలమైంది. అవసరమైన టూల్స్ ఇన్‌స్టాల్ చేయబడ్డాయని తనిఖీ చేయండి."
 
 msgid "Running benchmark…"
 msgstr "బెంచ్‌మార్క్ నడుస్తోంది…"
@@ -4925,8 +4890,13 @@ msgid "_Stop"
 msgstr "ఆపివేయి (_S)"
 
 msgid "System information and benchmarks for UFlinux, based on HardInfo2."
-msgstr ""
-"UFlinux కోసం సిస్టమ్ సమాచారం మరియు బెంచ్‌మార్క్‌లు, HardInfo2 ఆధారంగా."
+msgstr "UFlinux కోసం సిస్టమ్ సమాచారం మరియు బెంచ్‌మార్క్‌లు, HardInfo2 ఆధారంగా."
+
+msgid "Packaging by:"
+msgstr "ప్యాకేజ్ చేసినవారు:"
+
+msgid "Upstream project"
+msgstr "మూల ప్రాజెక్టు"
 
 msgid "_Generate Report"
 msgstr "_నివేది"
@@ -5104,9 +5074,7 @@ msgid "No data available"
 msgstr "డేటా అందుబాటులో లేదు"
 
 msgid "No entries were found for this section. Refresh to check again."
-msgstr ""
-"ఈ విభాగానికి ఎలాంటి ఎంట్రీలు కనుగొనబడలేదు. మళ్లీ తనిఖీ చేయడానికి రిఫ్రెష్ "
-"చేయండి."
+msgstr "ఈ విభాగానికి ఎలాంటి ఎంట్రీలు కనుగొనబడలేదు. మళ్లీ తనిఖీ చేయడానికి రిఫ్రెష్ చేయండి."
 
 #, c-format
 msgid "Invalid download for %s"

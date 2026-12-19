@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Copyright 2024 Hardinfo2 Project-->
+<!-- Copyright 2026 UFlinux contributors -->
 <component type="desktop-application">
   <id>org.uflinux.SystemInformation</id>
   <metadata_license>CC0-1.0</metadata_license>
@@ -12,15 +13,437 @@
   </supports>
 
   <name>UFlinux System Information</name>
+  <name xml:lang="af">UFlinux-stelselinligting</name>
+  <name xml:lang="am">የ UFlinux ስርዓት መረጃ</name>
+  <name xml:lang="an">Información d'o sistema de UFlinux</name>
+  <name xml:lang="ar">معلومات النظام في UFlinux</name>
+  <name xml:lang="as">UFlinux প্ৰণালী তথ্য</name>
+  <name xml:lang="ast">Información del sistema de UFlinux</name>
+  <name xml:lang="az">UFlinux Sistem Məlumatları</name>
+  <name xml:lang="be-Cyrl">Звесткі пра сістэму UFlinux</name>
+  <name xml:lang="be-Latn">Zviestki pra sistemu UFlinux</name>
+  <name xml:lang="bg">Системна информация на UFlinux</name>
+  <name xml:lang="bn">UFlinux সিস্টেম তথ্য</name>
+  <name xml:lang="bo">UFlinux མ་ལག་ཆ་ཤེས</name>
+  <name xml:lang="bs-Latn">Informacije o sistemu UFlinux</name>
+  <name xml:lang="ca">Informació del sistema UFlinux</name>
+  <name xml:lang="ckb">زانیاری سیستەمی UFlinux</name>
   <name xml:lang="cs">Informace o systému UFlinuxu</name>
+  <name xml:lang="cy">Gwybodaeth System UFlinux</name>
+  <name xml:lang="da">UFlinux systeminformation</name>
+  <name xml:lang="de">UFlinux-Systeminformationen</name>
+  <name xml:lang="el">Πληροφορίες συστήματος UFlinux</name>
+  <name xml:lang="eo">Sistema Informado de UFlinux</name>
+  <name xml:lang="es">Información del sistema UFlinux</name>
+  <name xml:lang="et">UFlinuxi süsteemiteave</name>
+  <name xml:lang="eu">UFlinuxen sistemaren informazioa</name>
+  <name xml:lang="fa">اطلاعات سیستم UFlinux</name>
+  <name xml:lang="fi">UFlinux-järjestelmätiedot</name>
+  <name xml:lang="fil">Impormasyon ng Sistema ng UFlinux</name>
+  <name xml:lang="fo">UFlinux kervisupplýsingar</name>
+  <name xml:lang="fr">Informations système UFlinux</name>
+  <name xml:lang="fur">Informazions dal sisteme di UFlinux</name>
+  <name xml:lang="fy">UFlinux Systeemynformaasje</name>
+  <name xml:lang="ga">Eolas Córais UFlinux</name>
+  <name xml:lang="gd">Fiosrachadh an t-siostaim UFlinux</name>
+  <name xml:lang="gl">Información do sistema UFlinux</name>
+  <name xml:lang="gu">UFlinux સિસ્ટમ માહિતી</name>
+  <name xml:lang="he">מידע על המערכת של UFlinux</name>
+  <name xml:lang="hi">UFlinux सिस्टम जानकारी</name>
+  <name xml:lang="hr">Podaci o sustavu UFlinux</name>
+  <name xml:lang="ht">Enfòmasyon Sistèm UFlinux</name>
+  <name xml:lang="hu">UFlinux rendszerinformáció</name>
+  <name xml:lang="hy">UFlinux համակարգի տվյալներ</name>
+  <name xml:lang="ia">Information del sistema de UFlinux</name>
+  <name xml:lang="id">Informasi Sistem UFlinux</name>
+  <name xml:lang="ie">Information del sistema UFlinux</name>
+  <name xml:lang="io">Sistemala informo di UFlinux</name>
+  <name xml:lang="is">UFlinux kerfisupplýsingar</name>
+  <name xml:lang="it">Informazioni di sistema UFlinux</name>
+  <name xml:lang="ja">UFlinux システム情報</name>
+  <name xml:lang="ka">UFlinux-ის სისტემური ინფორმაცია</name>
+  <name xml:lang="kab">Isallen n unagraw UFlinux</name>
+  <name xml:lang="kk-Cyrl">UFlinux жүйесі туралы мәліметтер</name>
+  <name xml:lang="km">ព័ត៌មានប្រព័ន្ធ UFlinux</name>
+  <name xml:lang="kn">UFlinux ವ್ಯವಸ್ಥೆ ಮಾಹಿತಿ</name>
+  <name xml:lang="ko">UFlinux 시스템 정보</name>
+  <name xml:lang="ku">Zanyariyên Sîstemê UFlinux</name>
+  <name xml:lang="ky">UFlinux система маалыматы</name>
+  <name xml:lang="lo">ຂໍ້ມູນລະບົບຂອງ UFlinux</name>
+  <name xml:lang="lt">UFlinux sistemos informacija</name>
+  <name xml:lang="lv">UFlinux sistēmas informācija</name>
+  <name xml:lang="mg">Fampahalalana ny rafitra UFlinux</name>
+  <name xml:lang="mk">Системски информации за UFlinux</name>
+  <name xml:lang="ml">UFlinux സിസ്റ്റം വിവരങ്ങൾ</name>
+  <name xml:lang="mn-Cyrl">UFlinux Системийн мэдээлэл</name>
+  <name xml:lang="mr">UFlinux सिस्टम माहिती</name>
+  <name xml:lang="ms">Maklumat Sistem UFlinux</name>
+  <name xml:lang="my">UFlinux စနစ်အချက်အလက်</name>
+  <name xml:lang="nb">UFlinux systeminformasjon</name>
+  <name xml:lang="ne">UFlinux प्रणाली जानकारी</name>
+  <name xml:lang="nl">UFlinux-systeeminformatie</name>
+  <name xml:lang="nn">UFlinux systeminformasjon</name>
+  <name xml:lang="oc">Informacions sistèma UFlinux</name>
+  <name xml:lang="or">UFlinux ତନ୍ତ୍ର ସୂଚନା</name>
+  <name xml:lang="pa">UFlinux ਸਿਸਟਮ ਜਾਣਕਾਰੀ</name>
+  <name xml:lang="pl">Informacje o systemie UFlinux</name>
+  <name xml:lang="ps">د UFlinux سیسټم معلومات</name>
+  <name xml:lang="pt">Informações do sistema UFlinux</name>
+  <name xml:lang="ro">Informații despre sistem UFlinux</name>
+  <name xml:lang="ru">Сведения о системе UFlinux</name>
+  <name xml:lang="si">UFlinux පද්ධති තොරතුරු</name>
+  <name xml:lang="sk">Informácie o systéme UFlinux</name>
+  <name xml:lang="sl">Podatki o sistemu UFlinux</name>
+  <name xml:lang="so">Macluumaadka Nidaamka UFlinux</name>
+  <name xml:lang="sq">Të dhëna sistemi UFlinux</name>
+  <name xml:lang="sr-Cyrl">Подаци о систему UFlinux</name>
+  <name xml:lang="sr-Latn">Podaci o sistemu UFlinux</name>
+  <name xml:lang="sv">Systeminformation för UFlinux</name>
+  <name xml:lang="sw">Maelezo ya Mfumo ya UFlinux</name>
+  <name xml:lang="szl">Informacyje ô systemie UFlinux</name>
+  <name xml:lang="ta">UFlinux கணினித் தகவல்</name>
+  <name xml:lang="te">UFlinux సిస్టమ్ వివరాలు</name>
+  <name xml:lang="tg">Маълумоти системавии UFlinux</name>
+  <name xml:lang="th">ข้อมูลระบบ UFlinux</name>
+  <name xml:lang="tk">UFlinux ulgam maglumatlary</name>
+  <name xml:lang="tl">Impormasyon ng Sistema ng UFlinux</name>
+  <name xml:lang="tr">UFlinux Sistem Bilgisi</name>
+  <name xml:lang="tt">UFlinux системасы турында мәгълүмат</name>
+  <name xml:lang="ug">UFlinux سىستېما ئۇچۇرى</name>
+  <name xml:lang="uk">Відомості про систему UFlinux</name>
+  <name xml:lang="ur">UFlinux سسٹم کی معلومات</name>
+  <name xml:lang="uz-Latn">UFlinux tizim maʼlumotlari</name>
+  <name xml:lang="uz-Cyrl">UFlinux тизими ҳақида маълумот</name>
+  <name xml:lang="vi">Thông tin hệ thống UFlinux</name>
+  <name xml:lang="wa">Informåcions do sistinme UFlinux</name>
+  <name xml:lang="yi-Hebr">UFlinux סיסטעם־אינפֿאָרמאַציע</name>
+  <name xml:lang="zh-CN">UFlinux 系统信息</name>
+  <name xml:lang="zh-TW">UFlinux 系統資訊</name>
   <summary>Inspect hardware, explore system details and run benchmarks</summary>
+  <summary xml:lang="af">Bekyk hardeware, verken stelselbesonderhede en hardloop benchmarks</summary>
+  <summary xml:lang="am">ሃርድዌሩን ይመልከቱ፣ የስርዓት ዝርዝሮችን ዳስሰዉ እና የአፈጻጸም ማወዳደሪያዎችን ያካሂዱ</summary>
+  <summary xml:lang="an">Inspecciona o hardware, explora os detalles d'o sistema y executa benchmarks</summary>
+  <summary xml:lang="ar">افحص العتاد واستعرض تفاصيل النظام ونفّذ الاختبارات المرجعية</summary>
+  <summary xml:lang="as">হাৰ্ডৱেৰ পৰীক্ষা কৰক, প্ৰণালীৰ বিৱৰণ অন্ৱেষণ কৰক আৰু বেঞ্চমাৰ্ক চলাওক</summary>
+  <summary xml:lang="ast">Inspecciona'l hardware, esamina los detalles del sistema y executa pruebes de rendimientu</summary>
+  <summary xml:lang="az">Aparat tərkibini nəzərdən keçirin, sistem detallarına baxın və testlər işlədin</summary>
+  <summary xml:lang="be-Cyrl">Аглядайце абсталяванне, вывучайце падрабязнасці сістэмы і запускайце тэсты прадукцыйнасці</summary>
+  <summary xml:lang="be-Latn">Ahladź abstalavańnie, vyvučaj padrabiaznaści sistemy i vykonvaj benchmarki</summary>
+  <summary xml:lang="bg">Прегледайте хардуера, разгледайте системните детайли и изпълнявайте бенчмаркове</summary>
+  <summary xml:lang="bn">হার্ডওয়্যার পরীক্ষা করুন, সিস্টেমের বিবরণ দেখুন এবং বেঞ্চমার্ক চালান</summary>
+  <summary xml:lang="bo">སྲ་ཆས་ལྟ་ཞིབ་དང་མ་ལག་གི་ཞིབ་ཕྲ་ལྟ་བ། ཚད་གཞི་ལྟ་ཞིབ་སྤྱོད་པ</summary>
+  <summary xml:lang="bs-Latn">Pregledajte hardver, istražite detalje sistema i pokrenite testove performansi</summary>
+  <summary xml:lang="ca">Inspecteu el maquinari, exploreu els detalls del sistema i executeu proves de rendiment</summary>
+  <summary xml:lang="ckb">پشکنینی کەرەستە، وردەکاریی سیستەم و جێبەجێکردنی پێوەرەکان</summary>
   <summary xml:lang="cs">Zobrazte informace o hardwaru a systému a změřte výkon</summary>
+  <summary xml:lang="cy">Archwilio'r caledwedd, darganfod manylion y system a rhedeg maenarnafau</summary>
+  <summary xml:lang="da">Undersøg hardware, udforsk systemdetaljer og kør benchmarks</summary>
+  <summary xml:lang="de">Hardware prüfen, Systemdetails erkunden und Leistungstests ausführen</summary>
+  <summary xml:lang="el">Επιθεωρήστε το υλικό, εξερευνήστε τις λεπτομέρειες του συστήματος και εκτελέστε δοκιμές απόδοσης</summary>
+  <summary xml:lang="eo">Inspektu la aparataron, esploru sistemajn detalojn kaj lanĉu benĉmarkojn</summary>
+  <summary xml:lang="es">Inspeccione el hardware, explore los detalles del sistema y ejecute pruebas de rendimiento</summary>
+  <summary xml:lang="et">Vaadake riistvara, sirvige süsteemi üksikasju ja käivitage jõudlusteste</summary>
+  <summary xml:lang="eu">Ikusi hardwarea, arakatu sistemaren xehetasunak eta exekutatu benchmark-ak</summary>
+  <summary xml:lang="fa">سخت‌افزار را بررسی کنید، جزئیات سیستم را کاوش کنید و بنچمارک اجرا کنید</summary>
+  <summary xml:lang="fi">Tarkista laitteisto, tutustu järjestelmän tietoihin ja suorita suorituskykytestejä</summary>
+  <summary xml:lang="fil">Suriin ang hardware, tuklasin ang mga detalye ng sistema at patakbuhin ang mga benchmark</summary>
+  <summary xml:lang="fo">Hygg at tilfarinum, kanna kervisupplýsingar og koyr koyriroyndir</summary>
+  <summary xml:lang="fr">Inspectez le matériel, explorez les détails du système et lancez des tests de performance</summary>
+  <summary xml:lang="fur">Controle l'hardware, esplore i detais dal sisteme e eseguisî i benchmark</summary>
+  <summary xml:lang="fy">Besjoch de hardware, besjoch systeemdetails en draai benchmarks</summary>
+  <summary xml:lang="ga">Scrúdaigh an chrua-earraí, taiscéal sonraí an chórais agus rith tagarmhairc</summary>
+  <summary xml:lang="gd">Sgrùd an bathar-cruaidh, rùraich mion-fhiosrachadh an t-siostaim is ruith deuchainnean-coileanaidh</summary>
+  <summary xml:lang="gl">Inspecte o hardware, explore os detalles do sistema e execute probas de rendemento</summary>
+  <summary xml:lang="gu">હાર્ડવેર તપાસો, સિસ્ટમ વિગતો જુઓ અને બેન્ચમાર્ક ચલાવો</summary>
+  <summary xml:lang="he">בחינת חומרה, עיון בפרטי המערכת והרצת בדיקות ביצועים</summary>
+  <summary xml:lang="hi">हार्डवेयर देखें, सिस्टम विवरण जानें और बेंचमार्क चलाएँ</summary>
+  <summary xml:lang="hr">Pregledajte hardver, istražite pojedinosti sustava i pokrenite testove izvedbe</summary>
+  <summary xml:lang="ht">Ekamine materyèl la, eksplore detay sistèm nan e lanse benchmark</summary>
+  <summary xml:lang="hu">Vizsgálja meg a hardvert, tekintse meg a rendszer adatait és futtasson teljesítményteszteket</summary>
+  <summary xml:lang="hy">Զննեք սարքավորումները, ուսումնասիրեք համակարգի մանրամասները և գործարկեք կատարողականի թեստեր</summary>
+  <summary xml:lang="ia">Inspicar le hardware, explorar le detalios del sistema e executar benchmarks</summary>
+  <summary xml:lang="id">Periksa perangkat keras, telusuri rincian sistem, dan jalankan benchmark</summary>
+  <summary xml:lang="ie">Inspectar li hardware, explorar li detalies del sistema e executar benchmarks</summary>
+  <summary xml:lang="io">Inspektez la hardware, explorez la detali dil sistemo e lansez benchmarki</summary>
+  <summary xml:lang="is">Skoðaðu vélbúnaðinn, vafðu um kerfisupplýsingar og keyrðu afkastapróf</summary>
+  <summary xml:lang="it">Ispeziona l'hardware, esplora i dettagli di sistema ed esegui benchmark</summary>
+  <summary xml:lang="ja">ハードウェアの確認、システム詳細の閲覧、ベンチマークの実行</summary>
+  <summary xml:lang="ka">დაათვალიერეთ აპარატურა, შეისწავლიეთ სისტემის დეტალები და გაუშვით ბენჩმარკები</summary>
+  <summary xml:lang="kab">Ssnemmel tidebt, ẓer tilqutin n unagraw, sener benchmarks</summary>
+  <summary xml:lang="kk-Cyrl">Жабдықты қарап шығып, жүйе мәліметтерін зерттеп, эталондық сынақтарды орындаңыз</summary>
+  <summary xml:lang="km">ពិនិត្យឧបករណ៍រឹង រុករកព័ត៌មានលម្អិតនៃប្រព័ន្ធ ហើយដំណើរការការវាស់សមត្ថភាព</summary>
+  <summary xml:lang="kn">ಹಾರ್ಡ್‌ವೇರ್ ಅನ್ನು ಪರಿಶೀಲಿಸಿ, ವ್ಯವಸ್ಥೆಯ ವಿವರಗಳನ್ನು ಅನ್ವೇಷಿಸಿ ಮತ್ತು ಬೆಂಚ್‌ಮಾರ್ಕ್‌ಗಳನ್ನು ನಡೆಸಿ</summary>
+  <summary xml:lang="ko">하드웨어 점검, 시스템 상세 정보 탐색, 벤치마크 실행</summary>
+  <summary xml:lang="ku">Amûra hişk kontrol bike, hûrgiliyên sîstemê lê bigere û benchmark bimeşîne</summary>
+  <summary xml:lang="ky">Аппараттык камсыздоону карап чыгыңыз, системанын кеңири маалыматын издеңиз жана өндүрүмдүүлүк сыноолорун иштетиңиз</summary>
+  <summary xml:lang="lo">ກວດເບິ່ງຮາດແວ, ສຳຫຼວດລາຍລະອຽດຂອງລະບົບ ແລະ ແລ່ນການທົດສອບປະສິດທິພາບ</summary>
+  <summary xml:lang="lt">Apžiūrėkite aparatinę įrangą, naršykite sistemos detales ir paleiskite lyginamuosius testus</summary>
+  <summary xml:lang="lv">Apskatiet aparatūru, pārlūkojiet sistēmas detaļas un palaidiet veiktspējas testus</summary>
+  <summary xml:lang="mg">Jereo ny hardware, andramo ny antsipirian'ny rafitra ary alefaso ny benchmark</summary>
+  <summary xml:lang="mk">Прегледајте го хардверот, разгледајте ги деталите за системот и стартувајте бенчмаркови</summary>
+  <summary xml:lang="ml">ഹാർഡ്‌വെയർ പരിശോധിക്കുക, സിസ്റ്റം വിവരങ്ങൾ പര്യവേക്ഷണം ചെയ്യുക, ബെഞ്ച്മാർക്കുകൾ പ്രവർത്തിപ്പിക്കുക</summary>
+  <summary xml:lang="mn-Cyrl">Төхөөрөмжийг шалгаж, системийн дэлгэрэнгүйг үзэж, гүйцэтгэлийн тест ажиллуулна уу</summary>
+  <summary xml:lang="mr">हार्डवेयर तपासा, सिस्टम तपशील पहा आणि बेंचमार्क चालवा</summary>
+  <summary xml:lang="ms">Periksa perkakasan, teroka butiran sistem dan jalankan penanda aras</summary>
+  <summary xml:lang="my">ဟာ့ဒ်ဝဲကို စစ်ဆေးပြီး စနစ်အသေးစိတ်ကို ကြည့်ရှုကာ စွမ်းဆောင်ရည်စမ်းသပ်မှုများကို လည်ပတ်ပါ</summary>
+  <summary xml:lang="nb">Se på maskinvaren, utforsk systemdetaljer og kjør ytelsestester</summary>
+  <summary xml:lang="ne">हार्डवेयर जाँच गर्नुहोस्, प्रणाली विवरण हेर्नुहोस् र बेंचमार्क चलाउनुहोस्</summary>
+  <summary xml:lang="nl">Hardware inspecteren, systeemdetails verkennen en benchmarks uitvoeren</summary>
+  <summary xml:lang="nn">Sjå på maskinvaren, utforsk systemdetaljar og køyr ytingstestar</summary>
+  <summary xml:lang="oc">Inspectar lo material, explorar los detalhs del sistèma e lançar de benches de performància</summary>
+  <summary xml:lang="or">ହାର୍ଡୱେର ପରୀକ୍ଷା କରନ୍ତୁ, ତନ୍ତ୍ର ବିବରଣୀ ଅନୁସନ୍ଧାନ କରନ୍ତୁ ଏବଂ ବେଞ୍ଚମାର୍କ ଚଳାନ୍ତୁ</summary>
+  <summary xml:lang="pa">ਹਾਰਡਵੇਅਰ ਦੇਖੋ, ਸਿਸਟਮ ਵੇਰਵੇ ਜਾਣੋ ਅਤੇ ਬੈਂਚਮਾਰਕ ਚਲਾਓ</summary>
+  <summary xml:lang="pl">Sprawdź sprzęt, przeglądaj informacje o systemie i uruchamiaj testy wydajności</summary>
+  <summary xml:lang="ps">هاردویئر وګورئ، د سیسټم جزئیات وپلټئ او بنچمارکونه پیل کړئ</summary>
+  <summary xml:lang="pt">Inspecione o hardware, explore os detalhes do sistema e execute benchmarks</summary>
+  <summary xml:lang="ro">Inspectați componentele, explorați detaliile sistemului și rulați benchmark-uri</summary>
+  <summary xml:lang="ru">Просмотр аппаратного обеспечения, сведений о системе и запуск тестов производительности</summary>
+  <summary xml:lang="si">දෘඪාංග පරීක්ෂා කර, පද්ධති විස්තර ගවේෂණය කර, බෙන්ච්මාර්ක් ධාවනය කරන්න</summary>
+  <summary xml:lang="sk">Skontrolujte hardvér, prezrite si podrobnosti o systéme a spustite testy výkonu</summary>
+  <summary xml:lang="sl">Preglejte strojno opremo, razišjte podrobnosti sistema in zaženite primerjalne preizkuse</summary>
+  <summary xml:lang="so">Baar qalabka adag, sahamin faahfaahinta nidaamka, kuna socodsii imtixaanno waxqabad</summary>
+  <summary xml:lang="sq">Shiqni pajisjet, zbuloni hollësitë e sistemit dhe kryeni teste performancë</summary>
+  <summary xml:lang="sr-Cyrl">Прегледајте хардвер, истражите детаље о систему и покрените тестове перформанси</summary>
+  <summary xml:lang="sr-Latn">Pregledajte hardver, istražite detalje sistema i pokrenite testove performansi</summary>
+  <summary xml:lang="sv">Inspektera hårdvara, utforska systemdetaljer och kör prestandatester</summary>
+  <summary xml:lang="sw">Kagua hardware, chunguza maelezo ya mfumo na endesha vipimo vya utendaji</summary>
+  <summary xml:lang="szl">Przejzdrzij hardware, przedokołuj detale systemu i puszczej benchmarki</summary>
+  <summary xml:lang="ta">வன்பொருளை ஆயுங்கள், கணினி விவரங்களை ஆராயுங்கள், பெஞ்ச்மார்குகளை இயக்குங்கள்</summary>
+  <summary xml:lang="te">హార్డ్‌వేర్‌ను పరిశీలించండి, సిస్టమ్ వివరాలను అన్వేషించండి మరియు బెంచ్‌మార్క్‌లను నడపండి</summary>
+  <summary xml:lang="tg">Таҷҳизотро санҷед, ҷузъиёти системаро дидан кунед ва бенчмаркҳоро иҷро намоед</summary>
+  <summary xml:lang="th">ตรวจสอบฮาร์ดแวร์ สำรวจรายละเอียดระบบ และรันเบนช์มาร์ก</summary>
+  <summary xml:lang="tk">Üpjünçlik enjamlaryny barlaň, ulgam jikme-jikliklerini öwreniň we öndürijilik synaglaryny işlediň</summary>
+  <summary xml:lang="tl">Suriin ang hardware, tuklasin ang mga detalye ng sistema at magpatakbo ng mga benchmark</summary>
+  <summary xml:lang="tr">Donanımı inceleyin, sistem ayrıntılarını keşfedin ve performans testleri çalıştırın</summary>
+  <summary xml:lang="tt">Җиһазны тикшерегез, системаның җентекләмәләрен карап чыгыгез һәм тизлек сынауларын җибәрегез</summary>
+  <summary xml:lang="ug">قاتتىق دېتالنى تەكشۈرۈڭ، سىستېما تەپسىلاتلىرىنى كۆرۈڭ ۋە ئىقتىدار سىنىقى ئىجرا قىلىڭ</summary>
+  <summary xml:lang="uk">Перевірте обладнання, перегляньте відомості про систему та запускайте тести продуктивності</summary>
+  <summary xml:lang="ur">ہارڈ ویئر کا معائنہ کریں، سسٹم کی تفصیلات دیکھیں اور بینچ مارک چلائیں</summary>
+  <summary xml:lang="uz-Latn">Texnik taʼminotni koʻrib chiqing, tizim tafsilotlarini oʻrganing va unumdorlik testlarini ishga tushiring</summary>
+  <summary xml:lang="uz-Cyrl">Ускунани кўрик қилинг, тизим тафсилотларини кўринг ва қиёсий тестларни ишга туширинг</summary>
+  <summary xml:lang="vi">Kiểm tra phần cứng, khám phá chi tiết hệ thống và chạy đo hiệu năng</summary>
+  <summary xml:lang="wa">Ravize li hardwère, esplôrcî les detays do sistinme et enonder des benchmarks</summary>
+  <summary xml:lang="yi-Hebr">אונטערזוכן די האַרדוועיר, דורכקוקן די סיסטעם־פּרטים און אויספֿירן בענטשמאַרקס</summary>
+  <summary xml:lang="zh-CN">查看硬件、浏览系统详细信息并运行基准测试</summary>
+  <summary xml:lang="zh-TW">檢視硬體、探索系統詳細資訊並執行效能測試</summary>
   <description>
     <p>Check the processor, memory, graphics and storage in your computer. Browse connected
     devices, network interfaces and operating system details, or follow sensor readings over time.</p>
     <p>Run individual benchmarks and compare your results with downloaded reference data.
     Save selected sections as a report for troubleshooting. This UFlinux edition of HardInfo2
     keeps your benchmark results on your computer.</p>
+    <p xml:lang="af">Kyk na die verwerker, geheue, grafika en berging in jou rekenaar. Blaai deur aangeslote apparate, netwerkkoppelvlakke en bedryfstelselbesonderhede, of volg sensorlesings oor tyd.</p>
+    <p xml:lang="af">Hardloop individuele benchmarks en vergelyk jou resultate met afgelaaide verwysingsdata. Stoor gekose afdelings as 'n verslag vir probleemoplossing. Hierdie UFlinux-weergawe van HardInfo2 hou jou benchmarkresultate op jou rekenaar.</p>
+    <p xml:lang="am">በኮምፒውተርዎ ውስጥ ያለውን ፕሮሰሰር፣ ማህደረ ትውስታ፣ ግራፊክስ እና ማከማቻ ይፈትሹ። የተገናኙ መሣሪያዎችን፣ የአውታረ መረብ መገናኛዎች እና የኦፕሬቲንግ ስርዓት ዝርዝሮችን ይቃኙ፣ ወይም የሴንሰር ንባቦችን ከጊዜ ጋር ይከታተሉ።</p>
+    <p xml:lang="am">የአፈጻጸም ማወዳደሪያዎችን በየብቻ ያካሂዱ እና ውጤቶችዎን ከተወረዱ መረጃዎች ጋር ያዳምሩ። ለችግር ፈቺ ምክንያት የተመረጡ ክፍሎችን እንደ ሪፖርት ይቁልፉ። የ HardInfo2 ይህ የ UFlinux እትም የአፈጻጸም ውጤቶችዎን በኮምፒውተርዎ ላይ ይይዛል።</p>
+    <p xml:lang="an">Compreba o processor, a memoria, a grafica y l'almacenamiento d'o tuyo ordenador. Escareta os dispositivos connectaus, as interfaces de rete y os detalles d'o sistema operativo, u sigue as lecturas d'os sensors con o tiempo.</p>
+    <p xml:lang="an">Executa benchmarks individuals y compara os tuyos resultaus con os datos de referencia descargaus. Guarda as seccions seleccionadas como un informe ta resolver problemas. Ista edición de UFlinux de HardInfo2 guarda os tuyos resultaus de benchmarks en o tuyo ordenador.</p>
+    <p xml:lang="ar">تحقق من المعالج والذاكرة والرسوميات والتخزين في حاسوبك. تصفح الأجهزة المتصلة وواجهات الشبكة وتفاصيل نظام التشغيل، أو تابع قراءات المستشعرات بمرور الوقت.</p>
+    <p xml:lang="ar">نفّذ الاختبارات المرجعية واحدة تلو الأخرى وقارن نتائجك بالبيانات المرجعية المنزّلة. احفظ الأقسام المحددة كتقرير لاستكشاف الأعطال. يحتفظ إصدار UFlinux من HardInfo2 بنتائج اختباراتك على حاسوبك.</p>
+    <p xml:lang="as">আপোনাৰ কম্পিউটাৰত প্ৰচেছৰ, মেমৰি, গ্ৰাফিক্স আৰু সংৰক্ষণস্থল পৰীক্ষা কৰক। সংযুক্ত সঁজুলি, নেটৱৰ্ক ইণ্টাৰফেচ আৰু অপাৰেটিং প্ৰণালীৰ বিৱৰণ চাওক, বা সময়ৰ লগে লগে চেन्সৰৰ পাঠসমূহ অনুসৰণ কৰক।</p>
+    <p xml:lang="as">স্বতন্ত্ৰ বেঞ্চমাৰ্ক চলাওক আৰু ডাউনলোড কৰা প্ৰসংগ তথ্যৰ সৈতে আপোনাৰ ফলাফলসমূহ তুলনা কৰক। সমস্যা নিৰ্ণয়ৰ বাবে নিৰ্বাচিত অংশসমূহ একোটা প্ৰতিবেদন হিচাপে সংৰক্ষণ কৰক। HardInfo2-ৰ এই UFlinux সংস্কৰণে আপোনাৰ বেঞ্চমাৰ্ক ফলাফলসমূহ আপোনাৰ কম্পিউটাৰত ৰাখে।</p>
+    <p xml:lang="ast">Comprueba'l procesador, la memoria, los gráficos y l'almacenamientu del to ordenador. Restola los dispositivos coneutaos, les interfaces de red y los detalles del sistema operativu, o sigue les llectures de los sensores col tiempu.</p>
+    <p xml:lang="ast">Executa pruebes de rendimientu individuales y compara los tos resultaos con datos de referencia descargaos. Guarda les seiciones esbillaes como informe pa la resolución de problemes. Esta edición de UFlinux de HardInfo2 caltién los tos resultaos de pruebes nel to ordenador.</p>
+    <p xml:lang="az">Kompüterinizdəki prosessoru, yaddaşı, qrafikanı və saxlama qurğusunu yoxlayın. Qoşulmuş qurğulara, şəbəkə interfeyslərinə və əməliyyat sistemi detallarına baxın və ya sensor göstəricilərini zamanla izləyin.</p>
+    <p xml:lang="az">Fərdi testlər işlədin və nəticələrinizi yüklənmiş istinad məlumatları ilə müqayisə edin. Seçilmiş bölmələri hesabat kimi yadda saxlayın. HardInfo2-nin bu UFlinux versiyası test nəticələrinizi kompüterinizdə saxlayır.</p>
+    <p xml:lang="be-Cyrl">Праверце працэсар, памяць, графіку і носьбіты даных у вашым камп'ютары. Праглядайце падлучаныя прылады, сеткавыя інтэрфейсы і падрабязнасці аперацыйнай сістэмы або назірайце за паказчыкамі датчыкаў у часе.</p>
+    <p xml:lang="be-Cyrl">Запускайце асобныя тэсты прадукцыйнасці і параўноўвайце вынікі з загружанымі эталоннымі данымі. Захоўвайце выбраныя раздзелы як справаздачу для выяўлення непаладак. Гэта версія HardInfo2 для UFlinux захоўвае вынікі тэставання прадукцыйнасці на вашым камп'ютары.</p>
+    <p xml:lang="be-Latn">Pravier pracesar, apieratyŭnuju pamiaciać, hrafiku i nahromadžvač u svaim kampjutary. Prahladi padłučanyja prystasavańni, sietkavyja interfejsy i padrabiaznaści apieracyjnaj sistemy abo sačy za pakaznikami datčykaŭ z časam.</p>
+    <p xml:lang="be-Latn">Zapuskaj asobnyja benchmarki i paroŭnivaj svaje vyniki z zahružanymi referentnymi danymi. Zachoŭvaj vybranija razdzły jak spravazdaču dla vyjaŭleńnia prablem. Heta vydańnie HardInfo2 dla UFlinux zachoŭvaje vyniki tvajch benchmarkaŭ na tvaim kampjutary.</p>
+    <p xml:lang="bg">Проверете процесора, паметта, графиката и съхранението във вашия компютър. Разгледайте свързаните устройства, мрежовите интерфейси и данните за операционната система или следете показанията на сензорите с течение на времето.</p>
+    <p xml:lang="bg">Изпълнете отделни бенчмаркове и сравнете резултатите си с изтеглените референтни данни. Запазете избраните раздели като отчет за отстраняване на неизправности. Това издание на HardInfo2 за UFlinux съхранява резултатите от бенчмарковете на вашия компютър.</p>
+    <p xml:lang="bn">আপনার কম্পিউটারে প্রসেসর, মেমরি, গ্রাফিক্স এবং স্টোরেজ পরীক্ষা করুন। সংযুক্ত ডিভাইস, নেটওয়ার্ক ইন্টারফেস এবং অপারেটিং সিস্টেমের বিবরণ দেখুন, কিংবা সময়ের সাথে সেন্সরের পাঠ অনুসরণ করুন।</p>
+    <p xml:lang="bn">পৃথক বেঞ্চমার্ক চালান এবং ডাউনলোড করা প্রাসঙ্গিক তথ্যের সাথে আপনার ফলাফল তুলনা করুন। সমস্যা নিরসনের জন্য নির্বাচিত অংশ একটি প্রতিবেদন হিসেবে সংরক্ষণ করুন। HardInfo2-এর এই UFlinux সংস্করণ আপনার বেঞ্চমার্ক ফলাফল আপনার কম্পিউটারেই রাখে।</p>
+    <p xml:lang="bo">ཁྱེད་ཀྱི་གློག་ཀླད་ནང་གི་ཀླད་ཆས་དང་དྲན་ཆས། པར་སྟོན་ཆས། ཉར་ཚགས་ཆས་བཅས་ལྟ་ཞིབ་བྱོས། སྦྲེལ་ཟིན་སྒྲིག་ཆས་དང་དྲ་མཐའ། བྱེད་ལས་མ་ལག་གི་ཞིབ་ཕྲ་ལྟ་བ། ཡང་ན་ཚོར་ཆས་ཀྱི་ཀློག་གཞི་དུས་རིམ་བཞིན་ལྟ་བ་བྱོས།</p>
+    <p xml:lang="bo">ཚད་གཞི་ལྟ་ཞིབ་རེ་རེ་བཞིན་སྤྱོད་ཅིང་ཁྱེད་ཀྱི་འབྲས་བུ་ཕབ་ལེན་བྱས་པའི་གཞི་གཞུང་གྲངས་ཀ་དང་བསྡུར། གནད་དོན་སེལ་ཐབས་སུ་འདེམས་ཟིན་ཡན་ཆད་གོ་རིམ་ཞིབ་འབྲི་ལྟར་ཉར་ཚགས་བྱོས། HardInfo2 གི་UFlinux པར་མ་འདིས་ཁྱེད་ཀྱི་ཚད་གཞིའི་འབྲས་བུ་ཁྱེད་ཀྱི་གློག་ཀླད་ནང་ཉར་ཚགས་བྱེད།</p>
+    <p xml:lang="bs-Latn">Provjerite procesor, memoriju, grafiku i pohranu u vašem računaru. Pregledajte povezane uređaje, mrežne interfejse i podatke o operativnom sistemu ili pratite očitanja senzora tokom vremena.</p>
+    <p xml:lang="bs-Latn">Pokrenite pojedinačne testove performansi i uporedite svoje rezultate s preuzetim referentnim podacima. Sačuvajte odabrane odjeljke kao izvještaj za rješavanje problema. Ovo UFlinux izdanje aplikacije HardInfo2 čuva vaše rezultate testova na računaru.</p>
+    <p xml:lang="ca">Comproveu el processador, la memòria, els gràfics i l'emmagatzematge del vostre ordinador. Navegueu pels dispositius connectats, les interfícies de xarxa i els detalls del sistema operatiu, o seguiu les lectures dels sensors amb el temps.</p>
+    <p xml:lang="ca">Executeu proves de rendiment individuals i compareu els resultats amb les dades de referència descarregades. Desa les seccions seleccionades com a informe per resoldre problemes. Aquesta edició de l'HardInfo2 per a UFlinux desa els resultats de les vostres proves de rendiment al vostre ordinador.</p>
+    <p xml:lang="ckb">پڕۆسێسەر، بیرگە، گرافیک و شوێنی هەڵگرتن لە کۆمپیوتەرەکەتدا بپشکنە. ئامێرە بەستراوەکان، ڕووکارەکانی تۆڕ و وردەکارییەکانی سیستەمی کارپێکەر بگەڕێ، یان بەدواداچوونی خوێندنەوەکانی هەستەوەر بە درێژایی کات بکە.</p>
+    <p xml:lang="ckb">پێوەرەی تاکەکەسی جێبەجێ بکە و ئەنجامەکانت لەگەڵ داتاکانی سەرچاوەی داگوتراو بەراورد بکە. بەشە هەڵبژێردراوەکان وەک ڕاپۆرت پاشەکەوت بکە بۆ چارەسەرکردنی کێشەکان. ئەم وەشانە UFlinuxە لە HardInfo2 ئەنجامەکانی پێوەرەکانت لە کۆمپیوتەرەکەتدا ڕادەگرێت.</p>
+    <p xml:lang="cs">Zkontrolujte procesor, paměť, grafiku a úložiště ve svém počítači. Procházejte připojená zařízení, síťová rozhraní a podrobnosti operačního systému, nebo sledujte hodnoty senzorů v čase.</p>
+    <p xml:lang="cs">Spusťte jednotlivé benchmarky a porovnejte své výsledky s staženými referenčními údaji. Vybrané sekce uložte jako hlášení pro řešení problémů. Tato edice HardInfo2 pro UFlinux uchovává výsledky benchmarků ve vašem počítači.</p>
+    <p xml:lang="cy">Gwiriwyr y brosesydd, y cof, y graffeg a'r storfa yn eich cyfrifiadur. Poriwch y dyfeisiau wedi'u cysylltu, y rhyngwynebau rhwydwaith a manylion y system weithredu, neu dilynwch ddarlleniadau synwyryddion dros amser.</p>
+    <p xml:lang="cy">Rhedwch faenarnafau unigol a chymharwch eich canlyniadau â data cyfeirio wedi'i lawrlwytho. Cadwch adrannau dethol fel adroddiad ar gyfer datrys problemau. Mae argraffiad UFlinux HardInfo2 hon yn cadw eich canlyniadau maenarnaf ar eich cyfrifiadur.</p>
+    <p xml:lang="da">Tjek processoren, hukommelsen, grafikkortet og lageret i din computer. Gennemse tilsluttede enheder, netværkskort og detaljer om styresystemet, eller følg målingerne fra sensorerne over tid.</p>
+    <p xml:lang="da">Kør enkelte benchmarks og sammenlign dine resultater med downloadede referencedata. Gem de valgte sektioner som en rapport til fejlfinding. Denne UFlinux-udgave af HardInfo2 opbevarer dine benchmarkresultater på din computer.</p>
+    <p xml:lang="de">Prüfen Sie Prozessor, Arbeitsspeicher, Grafik und Festplatte in Ihrem Computer. Durchsuchen Sie angeschlossene Geräte, Netzwerkschnittstellen und Details zum Betriebssystem oder verfolgen Sie Sensorwerte über die Zeit.</p>
+    <p xml:lang="de">Führen Sie einzelne Leistungstests durch und vergleichen Sie Ihre Ergebnisse mit heruntergeladenen Referenzdaten. Speichern Sie ausgewählte Abschnitte als Bericht zur Fehleranalyse. Diese UFlinux-Ausgabe von HardInfo2 bewahrt Ihre Testergebnisse auf Ihrem Computer auf.</p>
+    <p xml:lang="el">Ελέγξτε τον επεξεργαστή, τη μνήμη, τα γραφικά και τον αποθηκευτικό χώρο του υπολογιστή σας. Περιηγηθείτε στις συνδεδεμένες συσκευές, τις διεπαφές δικτύου και τις λεπτομέρειες του λειτουργικού συστήματος, ή παρακολουθήστε τις ενδείξεις των αισθητήρων με την πάροδο του χρόνου.</p>
+    <p xml:lang="el">Εκτελέστε μεμονωμένες δοκιμές απόδοσης και συγκρίνετε τα αποτελέσματά σας με δεδομένα αναφοράς που έχουν ληφθεί. Αποθηκεύστε επιλεγμένες ενότητες ως αναφορά για την αντιμετώπιση προβλημάτων. Αυτή η έκδοση του HardInfo2 για το UFlinux διατηρεί τα αποτελέσματα των δοκιμών απόδοσης στον υπολογιστή σας.</p>
+    <p xml:lang="eo">Kontrolu la procesoron, la memoron, la grafikadon kaj la datumtenilon en via komputilo. Rigardu ligitajn aparatojn, reto-interfacojn kaj detalojn de la operaciumo, aŭ sekvu la mezurojn de sensiloj dumtempe.</p>
+    <p xml:lang="eo">Lanĉu unuopajn benĉmarkojn kaj komparu viajn rezultojn kun elŝutitaj referencaj datumoj. Konservu elektitajn sekciojn kiel raporton por erarserĉado. Ĉi tiu UFlinux-eldono de HardInfo2 konservas viajn benĉmarkrezultojn en via komputilo.</p>
+    <p xml:lang="es">Consulte el procesador, la memoria, los gráficos y el almacenamiento de su equipo. Explore los dispositivos conectados, las interfaces de red y los detalles del sistema operativo, o siga las lecturas de los sensores con el paso del tiempo.</p>
+    <p xml:lang="es">Ejecute pruebas de rendimiento individuales y compare sus resultados con los datos de referencia descargados. Guarde las secciones seleccionadas como informe para resolver problemas. Esta edición de HardInfo2 para UFlinux conserva sus resultados de pruebas en su equipo.</p>
+    <p xml:lang="et">Kontrollige oma arvuti protsessorit, mälu, graafikat ja salvestusruumi. Sirvige ühendatud seadmeid, võrguliideseid ja operatsioonisüsteemi üksikasju või jälgige andurite näite ajaga.</p>
+    <p xml:lang="et">Käivitage üksikuid jõudlusteste ja võrrelge oma tulemusi allalaaditud võrdlusandmetega. Salvestage valitud osad aruandena tõrkeotsingu jaoks. Selle HardInfo2 UFlinuxi väljaanne hoiab teie jõudlustestide tulemused teie arvutis.</p>
+    <p xml:lang="eu">Egiaztatu zure ordenagailuko prozesadorea, memoria, grafikoa eta biltegiratzea. Arakatu konektatutako gailuak, sare-interfazeei eta sistema eragileari dagozkien xehetasunak, edo jarraitu sentsoreen irakurketak denboran zehar.</p>
+    <p xml:lang="eu">Exekutatu banakako benchmark-ak eta alderatu zure emaitzak deskargatako erreferentzia-daturekin. Gorde hautatako atalak txosten gisa, arazoak konpontzeko. HardInfo2-ren UFlinux edizio honek zure benchmark emaitzak zure ordenagailuan gordetzen ditu.</p>
+    <p xml:lang="fa">پردازنده، حافظه، گرافیک و فضای ذخیره‌سازی رایانه خود را بررسی کنید. دستگاه‌های متصل، رابط‌های شبکه و جزئیات سیستم‌عامل را ببینید یا خوانش‌های حسگر را در طول زمان دنبال کنید.</p>
+    <p xml:lang="fa">بنچمارک‌های جداگانه را اجرا کنید و نتیجه‌های خود را با داده‌های مرجع بارگیری‌شده مقایسه کنید. بخش‌های برگزیده را به‌عنوان گزارش برای عیب‌یابی ذخیره کنید. این نسخه UFlinux از HardInfo2 نتیجه‌های بنچمارک شما را روی رایانه‌تان نگه می‌دارد.</p>
+    <p xml:lang="fi">Tarkista tietokoneen prosessori, muisti, näytönohjain ja tallennustila. Selaa liitettyjä laitteita, verkkoliitäntöjä ja käyttöjärjestelmän tietoja tai seuraa antureiden lukemia ajan kuluessa.</p>
+    <p xml:lang="fi">Suorita yksittäisiä suorituskykytestejä ja vertaa tuloksia ladattuihin vertailutietoihin. Tallenna valitut osiot raportiksi vianetsintää varten. Tämä HardInfo2:n UFlinux-julkaisu säilyttää suorituskykytestien tulokset tietokoneellasi.</p>
+    <p xml:lang="fil">Suriin ang processor, memorya, graphics at imbakan sa iyong computer. Tingnan ang mga nakakonektang device, mga interface ng network at mga detalye ng operating system, o sundan ang mga pagbasa ng sensor sa paglipas ng panahon.</p>
+    <p xml:lang="fil">Patakbuhin ang mga indibidwal na benchmark at ihambing ang iyong mga resulta sa mga na-download na reference data. I-save ang mga napiling bahagi bilang ulat para sa pag-troubleshoot. Ang edisyong ito ng HardInfo2 para sa UFlinux ay pinapanatili ang iyong mga resulta ng benchmark sa iyong computer.</p>
+    <p xml:lang="fo">Kanna prosessorin, minnið, grafikkinn og goymsluna í telduni. Far eftir tilkoplaðum eindum, netmarkflatum og upplýsingum um stýriskipanina, ella fylg málingunum frá sensorum yvir tíð.</p>
+    <p xml:lang="fo">Koyr einstakar koyriroyndir og samanber tíni úrslitini við niðurtikið viðmiðanardáta. Goym útvaldar partar sum frágreiðing til feilfinding. Henda UFlinux útgávan av HardInfo2 goymir koyriroyndarúrslitini á telduni.</p>
+    <p xml:lang="fr">Vérifiez le processeur, la mémoire, la carte graphique et le stockage de votre ordinateur. Parcourez les périphériques connectés, les interfaces réseau et les détails du système d'exploitation, ou suivez l'évolution des relevés des capteurs dans le temps.</p>
+    <p xml:lang="fr">Lancez des tests de performance individuels et comparez vos résultats aux données de référence téléchargées. Enregistrez les sections sélectionnées sous forme de rapport pour le dépannage. Cette édition UFlinux de HardInfo2 conserve vos résultats de tests de performance sur votre ordinateur.</p>
+    <p xml:lang="fur">Controle il processadôr, la memorie, la grafiche e la memorizazion dal to computer. Scor i dispositîfs coligâts, lis interfacis di rêt e i detais dal sisteme operatîf, o ten di voli lis leturngis dai sensôrs tal timp.</p>
+    <p xml:lang="fur">Eseguìs i benchmark individâi e compare i tiei risultâts cui dâts di riferiment discjamâts. Salve lis sezions sielzudis come rapuart par resolvi i problemis. Cheste edizion UFlinux di HardInfo2 e ten i tiei risultâts dai benchmark sul to computer.</p>
+    <p xml:lang="fy">Kontrolearje de prosessor, it ûnthâld, de grafika en de opslach yn jo komputer. Blêdzje troch oansletten apparaten, netwurinterfaces en details fan it bestjoeringssysteem, of folgje sensorwearden yn 'e rin fan 'e tiid.</p>
+    <p xml:lang="fy">Draai losse benchmarks en fergelykje jo resultaten mei downlaude referinsjegegevens. Bewarje de keazen ûnderdielen as rapport foar it opspoaren fan flaters. Dizze UFlinux-ferzje fan HardInfo2 bewarret jo benchmarkresultaten op jo komputer.</p>
+    <p xml:lang="ga">Seiceáil an próiseálaí, an chuimhne, na grafaicí agus an stóráil i do ríomhaire. Brabhsáil na feisteanna ceangailte, na comhéadain líonra agus sonraí an chórais oibriúcháin, nó lean léamha na mbraiteoirí le himeacht ama.</p>
+    <p xml:lang="ga">Rith tagarmhairc aonair agus déan do thorthaí a chur i gcomparáid le sonraí tagartha a íoslódáladh. Sábháil na codanna roghnaithe mar thuairisc chun fadhbanna a réiteach. Coinníonn leagan UFlinux de HardInfo2 seo do thorthaí tagarmhairc ar do ríomhaire.</p>
+    <p xml:lang="gd">Thoir sùil air a' phròiseasar, a' chuimhne, a' ghrafag agus an t-ionad-tasgaidh sa choimpiutair agad. Rùraich na h-innealan ceangailte, eadar-aghaidhean lìonraidh is mion-fhiosrachadh an t-siostaim obrachaidh, no lean leughaidhean nam braitearan thar ùine.</p>
+    <p xml:lang="gd">Ruith deuchainnean-coileanaidh fa leth is dèan coimeas eadar na toraidhean agad agus dàta iomraidh a chaidh a luchdachadh sìos. Sàbhail na h-earrannan a thagh thu mar aithisg airson bhiteagan a rèiteach. Cumaidh an deasachadh UFlinux seo de HardInfo2 na toraidhean-deuchainn agad air a' choimpiutair agad.</p>
+    <p xml:lang="gl">Comprobe o procesador, a memoria, os gráficos e o almacenamiento do seu equipo. Explore os dispositivos conectados, as interfaces de rede e os detalles do sistema operativo, ou siga as lecturas dos sensores co paso do tempo.</p>
+    <p xml:lang="gl">Execute probas de rendemento individuais e compare os seus resultados cos datos de referencia descargados. Garde as seccións seleccionadas como informe para resolver problemas. Esta edición de HardInfo2 para UFlinux conserva os seus resultados no equipo.</p>
+    <p xml:lang="gu">તમારા કમ્પ્યુટરમાં પ્રોસેસર, મેમરી, ગ્રાફિક્સ અને સ્ટોરેજ તપાસો. કનેક્ટ થયેલ ઉપકરણો, નેટવર્ક ઇન્ટરફેસ અને ઓપરેટિંગ સિસ્ટમ વિગતો જુઓ, અથવા સમય સાથે સેન્સર વાંચનને અનુસરો.</p>
+    <p xml:lang="gu">વ્યક્તિગત બેન્ચમાર્ક ચલાવો અને ડાઉનલોડ કરેલા સંદર્ભ ડેટા સાથે તમારા પરિણામોની સરખામણી કરો. સમસ્યા નિવારણ માટે પસંદ કરેલા વિભાગોને રિપોર્ટ તરીકે સંગ્રહો. HardInfo2 ના આ UFlinux આવૃત્તિ તમારા બેન્ચમાર્ક પરિણામો તમારા કમ્પ્યુટરમાં જ રાખે છે.</p>
+    <p xml:lang="he">בדוק את המעבד, הזיכרון, הכרטיס הגרפי והאחסון במחשב שלך. עיין בפרטי ההתקנים המחוברים, ממשקי הרשת ומערכת ההפעלה, או עקוב אחר קריאות חיישנים לאורך זמן.</p>
+    <p xml:lang="he">הרץ בדיקות ביצועים בודדות והשווה את התוצאות שלך מול נתוני ייחוס שהורדו. שמור מקטעים נבחרים כדוח לצורך אבחון תקלות. גרסת ה־UFlinux הזו של HardInfo2 שומרת את תוצאות בדיקות הביצועים במחשב שלך.</p>
+    <p xml:lang="hi">अपने कंप्यूटर में प्रोसेसर, मेमोरी, ग्राफिक्स और स्टोरेज की जाँच करें। जुड़े हुए उपकरणों, नेटवर्क इंटरफ़ेस और ऑपरेटिंग सिस्टम विवरण देखें, या समय के साथ सेंसर रीडिंग पर नज़र रखें।</p>
+    <p xml:lang="hi">अलग-अलग बेंचमार्क चलाएँ और अपने परिणामों की तुलना डाउनलोड किए गए संदर्भ डेटा से करें। चुने गए अनुभागों को समस्या-समाधान के लिए रिपोर्ट के रूप में सहेजें। HardInfo2 का यह UFlinux संस्करण आपके बेंचमार्क परिणाम आपके कंप्यूटर पर ही रखता है।</p>
+    <p xml:lang="hr">Provjerite procesor, memoriju, grafiku i pohranu u svom računalu. Pregledajte povezane uređaje, mrežna sučelja i pojedinosti operativnog sustava ili pratite očitanja senzora tijekom vremena.</p>
+    <p xml:lang="hr">Pokrenite pojedinačne testove izvedbe i usporedite svoje rezultate s preuzetim referentnim podacima. Spremite odabrane odjeljke kao izvještaj za rješavanje problema. Ovo UFlinux izdanje HardInfo2-a čuva vaše rezultate testova izvedbe na vašem računalu.</p>
+    <p xml:lang="ht">Tcheke pwosesis la, memwa a, grafik yo ak espas stokaj nan òdinatè w lan. Ekzamine aparèy ki konekte yo, entèfas rezo yo ak detay sistèm operasyon an, oswa swiv lekti kapteur yo nan tan.</p>
+    <p xml:lang="ht">Lanse benchmark endividyèl e konpare rezilta w yo ak done referans yo te telechaje. Sove seksyon ou chwazi yo kòm yon rapò pou dyagnostike pwoblèm. Edisyon UFlinux HardInfo2 sa a kenbe rezilta benchmark w yo sou òdinatè w.</p>
+    <p xml:lang="hu">Ellenőrizze a processzort, a memóriát, a grafikusat és a tárolót a számítógépében. Böngésszen a csatlakoztatott eszközök, a hálózati interfészek és az operációs rendszer adatai között, vagy kövesse az érzékelők értékeit az idő múlásával.</p>
+    <p xml:lang="hu">Futtasson egyedi teljesítményteszteket, és hasonlítsa össze eredményeit a letöltött referenciaadatokkal. Mentse el a kiválasztott szakaszokat jelentésként a hibaelhárításhoz. A HardInfo2 ezen UFlinux kiadása a számítógépén tárolja a teljesítményteszt-eredményeit.</p>
+    <p xml:lang="hy">Ստուգեք ձեր համակարգչի պրոցեսորը, հիշողությունը, գրաֆիկան և պահեստավորումը։ Զննեք միացված սարքերը, ցանցային ինտերֆեյսերը և օպերացիոն համակարգի մանրամասները, կամ հետևեք զգայիչների ցուցմունքներին ժամանակի ընթացքում։</p>
+    <p xml:lang="hy">Գործարկեք առանձին կատարողականի թեստեր և համեմատեք ձեր արդյունքները բեռնված հղման տվյալների հետ։ Պահպանեք ընտրված բաժինները որպես հաշվետվություն՝ խնդիրների լուծման համար։ HardInfo2-ի UFlinux այս տարբերակը ձեր կատարողականի թեստերի արդյունքները պահում է ձեր համակարգչում։</p>
+    <p xml:lang="ia">Verifica le processator, le memoria, le graphica e le immagazinage in tu computro. Percurre le dispositivos connectite, le interfacies de rete e le detalios del systema operative, o sequi le lecturas del sensores con le tempore.</p>
+    <p xml:lang="ia">Executa benchmarks individual e compara tu resultatos con datos de referentia discargate. Salva le sectiones seligite como un reporto pro le resolution de problemas. Iste edition UFlinux de HardInfo2 mantene tu resultatos de benchmark in tu computro.</p>
+    <p xml:lang="id">Periksa prosesor, memori, grafis, dan penyimpanan di komputer Anda. Telusuri perangkat yang terhubung, antarmuka jaringan, dan rincian sistem operasi, atau pantau pembacaan sensor dari waktu ke waktu.</p>
+    <p xml:lang="id">Jalankan benchmark secara terpisah dan bandingkan hasil Anda dengan data acuan yang diunduh. Simpan bagian terpilih sebagai laporan untuk penguraian masalah. Versi HardInfo2 edisi UFlinux ini menyimpan hasil benchmark Anda di komputer Anda.</p>
+    <p xml:lang="ie">Controla li processore, li memorie, li grafica e li storage in tó computer. Percurr li aparates connectet, li interfaces de rete e li detalies del sistema operational, o seque le lecturas del sensores con li passage del témpor.</p>
+    <p xml:lang="ie">Executa singul benchmarks e compara tó resultates con li datos de referentia downloadet. Salva li sectiones selectet quam un report por resolver problemas. Ti edition UFlinux de HardInfo2 conserva li resultates de tó benchmarks sur tó computer.</p>
+    <p xml:lang="io">Kontroliez la procesoro, la memoro, la grafiko e la storeyo en vua komputilo. Foliumez la konektita apparati, la retinterfaci e la detali dil operacala sistemo, o sequez la lejuri dil sensori dum la tempo.</p>
+    <p xml:lang="io">Lancez individuala benchmarki e kompariez vua rezultaji kun la deskargita referacala datumi. Konserves la elektita parti kom raporto por diagnostiko di problemi. Ca UFlinux-versiono di HardInfo2 konservas vua benchmarkala rezultaji en vua komputilo.</p>
+    <p xml:lang="is">Athugaðu örgjörvann, minnið, myndvinnsluna og geymsluna í tölvunni. Farðu um tengd tæki, nettengi og upplýsingar um stjórnkerfið eða fylgdu mælingum skynjara með tímanum.</p>
+    <p xml:lang="is">Keyrðu einstök afkastapróf og berðu niðurstöðurnar þínar saman við niðurhalað viðmiðunargögn. Vistaðu valda hluta sem skýrslu til að rekja villur. Þessi UFlinux útgáfa af HardInfo2 geymir afkastaprófsniðurstöðurnar þínar á tölvunni.</p>
+    <p xml:lang="it">Controlla processore, memoria, scheda video e archiviazione del tuo computer. Sfoglia i dispositivi connessi, le interfacce di rete e i dettagli del sistema operativo, oppure monitora i valori dei sensori nel tempo.</p>
+    <p xml:lang="it">Esegui singoli benchmark e confronta i tuoi risultati con i dati di riferimento scaricati. Salva le sezioni selezionate come report per la risoluzione dei problemi. Questa edizione UFlinux di HardInfo2 conserva i risultati dei tuoi benchmark sul tuo computer.</p>
+    <p xml:lang="ja">コンピューター内のプロセッサー、メモリー、グラフィックス、ストレージを確認できます。接続されているデバイス、ネットワークインターフェース、オペレーティングシステムの詳細を閲覧したり、センサーの計測値を経時的に追跡したりできます。</p>
+    <p xml:lang="ja">個々のベンチマークを実行し、ダウンロードした参照データと結果を比較できます。トラブルシューティング用のレポートとして、選択したセクションを保存できます。この UFlinux 版の HardInfo2 は、ベンチマークの結果をコンピューター内に保存します。</p>
+    <p xml:lang="ka">შამოწმეთ პროცესორი, მეხსიერება, გრაფიკა და საცავი თქვენს კომპიუტერში. დაათვალიერეთ შეერთებული მოწყობილობები, ქსელის ინტერფეისები და ოპერაციული სისტემის დეტალები, ან დროთა განმავლობაში დააკვირდით სენსორების ჩვენებებს.</p>
+    <p xml:lang="ka">გაუშვით ცალკეული ბენჩმარკები და შეადარეთ თქვენი შედეგები ჩამოტვირთულ საყრდენ მონაცემებს. შეინახეთ შერჩეული განყოფილებები ანგარიშად შეცდომების საპოვნელად. HardInfo2-ის ეს UFlinux გამოცემა ბენჩმარკის შედეგებს თქვენს კომპიუტერში ინახავს.</p>
+    <p xml:lang="kab">Senqed processor, memory, graphics akked storage n uselkam-ik. Inig ibekkay ittwamedden, interface-yen n uẓeṭṭa akked tilqutin n unagraw, neɣ ḍfer iqrayen n yisegnafen s wakud.</p>
+    <p xml:lang="kab">Sener benchmarks iḥerzen, smeseḥ igmaḍ-ik akked wansayen i d-idewwren. Sekles ibeddaten ittwafren am yaneflay i usefqed n wuguren. Lqem-a UFlinux n HardInfo2 ittkellim igmaḍ n benchmarks-ik ɣef uselkam-ik.</p>
+    <p xml:lang="kk-Cyrl">Компьютеріңіздегі процессорды, жедел жадыды, графикалық жүйені және сақтауышты тексеріңіз. Қосылған құрылғыларды, желі интерфейстерін және операциялық жүйе мәліметтерін қарап шығыңыз немесе сенсор көрсеткіштерін уақыт өте келе бақылаңыз.</p>
+    <p xml:lang="kk-Cyrl">Жеке эталондық сынақтарды орындап, нәтижелеріңізді жүктелген эталондық деректермен салыстырыңыз. Ақауларды жою үшін таңдалған бөлімдерді есеп ретінде сақтаңыз. HardInfo2-нің бұл UFlinux нұсқасы эталондық сынақ нәтижелеріңізді компьютеріңізде сақтайды.</p>
+    <p xml:lang="km">ពិនិត្យមើលប្រូសេស៊ូរ អនុស្សាវរីយ៍ ក្រាហ្វិក និងកន្លែងរក្សាទុកនៅក្នុងកុំព្យូទ័ររបស់អ្នក។ រុករកឧបករណ៍ដែលបានភ្ជាប់ ចំណុចប្រទាក់បណ្តាញ និងព័ត៌មានលម្អិតនៃប្រព័ន្ធប្រតិបត្តិការ ឬតាមដានការអានពីឧបករណ៍ចាប់សញ្ញាតាមពេលវេលា។</p>
+    <p xml:lang="km">ដំណើរការការវាស់សមត្ថភាពនីមួយៗ ហើយប្រៀបធៀបលទ្ធផលរបស់អ្នកជាមួយទិន្នន័យយោងដែលបានទាញយក។ រក្សាទុកផ្នែកដែលបានជ្រើសរើសជារាយការណ៍សម្រាប់កែសម្រួលបញ្ហា។ កំណែ UFlinux នៃ HardInfo2 នេះរក្សាទុកលទ្ធផលការវាស់សមត្ថភាពរបស់អ្នកនៅលើកុំព្យូទ័ររបស់អ្នក។</p>
+    <p xml:lang="kn">ನಿಮ್ಮ ಕಂಪ್ಯೂಟರ್‌ನ ಪ್ರೊಸೆಸರ್, ಮೆಮೊರಿ, ಗ್ರಾಫಿಕ್ಸ್ ಮತ್ತು ಸಂಗ್ರಹಣೆಯನ್ನು ಪರಿಶೀಲಿಸಿ. ಸಂಪರ್ಕಿಸಲಾದ ಸಾಧನಗಳು, ನೆಟ್‌ವರ್ಕ್ ಇಂಟರ್‌ಫೇಸ್‌ಗಳು ಮತ್ತು ಆಪರೇಟಿಂಗ್ ವ್ಯವಸ್ಥೆಯ ವಿವರಗಳನ್ನು ವೀಕ್ಷಿಸಿ ಅಥವಾ ಸಮಯದೊಂದಿಗೆ ಸೆನ್ಸರ್ ಓದುಗಳನ್ನು ಅನುಸರಿಸಿ.</p>
+    <p xml:lang="kn">ಪ್ರತ್ಯೇಕ ಬೆಂಚ್‌ಮಾರ್ಕ್‌ಗಳನ್ನು ನಡೆಸಿ ಮತ್ತು ಡೌನ್‌ಲೋಡ್ ಮಾಡಲಾದ ಉಲ್ಲೇಖ ದತ್ತಾಂಶದೊಂದಿಗೆ ನಿಮ್ಮ ಫಲಿತಾಂಶಗಳನ್ನು ಹೋಲಿಸಿ. ಸಮಸ್ಯೆ ನಿವಾರಣೆಗಾಗಿ ಆಯ್ಕೆ ಮಾಡಿದ ವಿಭಾಗಗಳನ್ನು ವರದಿಯಾಗಿ ಉಳಿಸಿ. HardInfo2 ನ ಈ UFlinux ಆವೃತ್ತಿಯು ನಿಮ್ಮ ಬೆಂಚ್‌ಮಾರ್ಕ್ ಫಲಿತಾಂಶಗಳನ್ನು ನಿಮ್ಮ ಕಂಪ್ಯೂಟರ್‌ನಲ್ಲಿಯೇ ಇಡುತ್ತದೆ.</p>
+    <p xml:lang="ko">컴퓨터의 프로세서, 메모리, 그래픽, 저장 장치를 확인하세요. 연결된 장치, 네트워크 인터페이스, 운영 체제 정보를 살펴보고, 센서 수치를 시간 경과에 따라 추적할 수 있습니다.</p>
+    <p xml:lang="ko">개별 벤치마크를 실행하고 다운로드한 기준 데이터와 결과를 비교하세요. 문제 해결을 위해 선택한 섹션을 보고서로 저장할 수 있습니다. 이 UFlinux용 HardInfo2 버전은 벤치마크 결과를 컴퓨터에 보관합니다.</p>
+    <p xml:lang="ku">Pêvajoker, bîrgî, grafîk û hilanîna di komputerê xwe de kontrol bike. Amûrên girêdayî, rûyên torê û hûrgiliyên pergala xebitandinê bigerîne, an jî xwendina sensoran bi demê re bişopîne.</p>
+    <p xml:lang="ku">Benchmarkên takekesî bimeşîne û encamên xwe bi daneyên referens ên daxistî re bidin ber hev. Beşên hilbijartî wek raporek ji bo çareserkirina pirsgirêkan hilîne. Vê çapa UFlinux a HardInfo2 encamên benchmarkên te li komputerê te dihêle.</p>
+    <p xml:lang="ky">Компьютериңиздеги процессорду, эс тутумду, графикалык картаны жана сактагычты текшериңиз. Туташкан түзүлүштөрдү, тармак интерфейсдерин жана операциялык системанын кеңири маалыматын карап чыгыңыз же сенсор көрсөткүчтөрүн убакыттын өтүшү менен байкаңыз.</p>
+    <p xml:lang="ky">Айрым өндүрүмдүүлүк сыноолорун иштетиңиз жана натыйжаларыңызды жүктөлгөн салыштыруу маалыматтары менен салыштырыңыз. Кемчиликтерди жоюу үчүн тандалган бөлүмдөрдү отчёт катары сактаңыз. HardInfo2нин бул UFlinux версиясы өндүрүмдүүлүк сыноолорунун натыйжаларын компьютериңизде сактайт.</p>
+    <p xml:lang="lo">ກວດເບິ່ງໂປຣເຊສເຊີ, ໜ່ວຍຄວາມຈຳ, ກາຟິກ ແລະ ສະຕໍເຊຈໃນຄອມພິວເຕີຂອງທ່ານ. ເບິ່ງອຸປະກອນທີ່ເຊື່ອມຕໍ່, ອິນເຕີເຟດເຄືອຂ່າຍ ແລະ ລາຍລະອຽດຂອງລະບົບປະຕິບັດການ, ຫຼື ຕິດຕາມຄ່າທີ່ອ່ານໄດ້ຈາກເຊນເຊີຕາມເວລາ.</p>
+    <p xml:lang="lo">ແລ່ນການທົດສອບປະສິດທິພາບແຕ່ລະຕົວ ແລ້ວປຽບທຽບຜົນຂອງທ່ານກັບຂໍ້ມູນອ້າງອີງທີ່ດາວໂຫຼດມາ. ບັນທຶກສ່ວນທີ່ເລືອກເປັນລາຍງານເພື່ອແກ້ໄຂບັນຫາ. HardInfo2 ເວີຊັນ UFlinux ນີ້ຈະເກັບຜົນການທົດສອບປະສິດທິພາບຂອງທ່ານໄວ້ໃນຄອມພິວເຕີ.</p>
+    <p xml:lang="lt">Patikrinkite kompiuteryje procesorių, atmintį, vaizdo sistemą ir saugyklą. Peržiūrėkite prijungtus įrenginius, tinklo sąsajas ir operacinės sistemos duomenis arba stebėkite jutiklių rodmenis laikui bėgant.</p>
+    <p xml:lang="lt">Paleiskite atskirus lyginamuosius testus ir palyginkite savo rezultatus su atsisiųstais etaloniniais duomenimis. Pasirinktus skilnius įrašykite ataskaita trikčių šalinimui. Ši UFlinux HardInfo2 laida jūsų testų rezultatus laiko jūsų kompiuteryje.</p>
+    <p xml:lang="lv">Pārbaudiet datora procesoru, atmiņu, grafiku un krātuvi. Pārlūkojiet pievienotās ierīces, tīkla saskarnes un operētājsistēmas informāciju vai sekojiet sensoru rādījumiem laika gaitā.</p>
+    <p xml:lang="lv">Palaidiet atsevišķus veiktspējas testus un salīdziniet rezultātus ar lejupielādētajiem atsauces datiem. Saglabājiet atlasītās sadaļas kā pārskatu problēmu novēršanai. Šī HardInfo2 UFlinux versija saglabā jūsu veiktspējas testu rezultātus jūsu datorā.</p>
+    <p xml:lang="mg">Jereo ny mpandraikitra, ny vonje, ny grafika ary ny fitoerana fitehirizana ao amin'ny solosainao. Hojerenao ny fitaovana mampifandray, ny interface-n'ny tambajotra ary ny antsipiriany momba ny rafitra miasa, na araho ny valin'ny sensora mandritra ny fotoana.</p>
+    <p xml:lang="mg">Alefaso ny benchmark tsirairay ary ampitahao amin'ny angona fototra nalaina ny vokatra azonao. Tehiro ny fizarana voafidy ho tatao ho an'ny fanamboarana olana. Ity version UFlinux an'ny HardInfo2 ity dia mitahiry ny vokatra benchmark ao amin'ny solosainao.</p>
+    <p xml:lang="mk">Проверете го процесорот, меморијата, графиката и просторот за складирање во вашиот компјутер. Прелистајте ги поврзаните уреди, мрежните интерфејси и податоците за оперативниот систем или следете ги отчитите од сензорите низ времето.</p>
+    <p xml:lang="mk">Стартувајте поединечни бенчмаркови и споредете ги вашите резултати со преземените референтни податоци. Снимете ги избраните делови како извештај за отстранување грешки. Ова UFlinux издание на HardInfo2 ги чува вашите резултати од бенчмарките на вашиот компјутер.</p>
+    <p xml:lang="ml">നിങ്ങളുടെ കമ്പ്യൂട്ടറിലെ പ്രോസസ്സർ, മെമ്മറി, ഗ്രാഫിക്‌സ്, സ്റ്റോറേജ് എന്നിവ പരിശോധിക്കുക. ബന്ധിപ്പിച്ച ഉപകരണങ്ങൾ, നെറ്റ്‌വർക്ക് ഇന്റർഫേസുകൾ, ഓപ്പറേറ്റിംഗ് സിസ്റ്റം വിവരങ്ങൾ എന്നിവ ബ്രൗസ് ചെയ്യുക, അല്ലെങ്കിൽ കാലക്രമേണ സെൻസർ വായനകൾ നിരീക്ഷിക്കുക.</p>
+    <p xml:lang="ml">വ്യക്തിഗത ബെഞ്ച്മാർക്കുകൾ പ്രവർത്തിപ്പിക്കുകയും ഡൗൺലോഡ് ചെയ്ത റഫറൻസ് ഡാറ്റയുമായി ഫലങ്ങൾ താരതമ്യം ചെയ്യുകയും ചെയ്യുക. പ്രശ്നപരിഹാരത്തിനായി തിരഞ്ഞെടുത്ത വിഭാഗങ്ങൾ ഒരു റിപ്പോർട്ടായി സേവ് ചെയ്യുക. HardInfo2-ന്റെ ഈ UFlinux പതിപ്പ് നിങ്ങളുടെ ബെഞ്ച്മാർക്ക് ഫലങ്ങൾ നിങ്ങളുടെ കമ്പ്യൂട്ടറിൽ സൂക്ഷിക്കുന്നു.</p>
+    <p xml:lang="mn-Cyrl">Компьютер дээрх процессор, санах ой, график, хадгалах сангаа шалгаарай. Холбогдсон төхөөрөмж, сүлжээний интерфейс, үйлдлийн системийн дэлгэрэнгүй мэдээллийг үзэх эсвэл мэдрэгчийн үзүүлэлтийг цаг хугацааны явцад хянаарай.</p>
+    <p xml:lang="mn-Cyrl">Гүйцэтгэлийн тест тус бүрийг ажиллуулж, үр дүнг татаж авсан жишиг өгөгдөлтэй харьцуулаарай. Асуудал шийдвэрлэхийн тулд сонгосон хэсгүүдийг тайлан хэлбэрээр хадгалаарай. HardInfo2-ын энэ UFlinux хувилбар нь гүйцэтгэлийн тестийн үр дүнг компьютерт тань хадгална.</p>
+    <p xml:lang="mr">तुमच्या संगणकातील प्रोसेसर, मेमरी, ग्राफिक्स आणि संचयन तपासा. जोडलेली साधने, नेटवर्क इंटरफेस आणि ऑपरेटिंग सिस्टम तपशील पहा, किंवा काळासोबत सेन्सर वाचनांचा मागोवा घ्या.</p>
+    <p xml:lang="mr">वैयक्तिक बेंचमार्क चालवा आणि तुमच्या निकालांची तुलना डाउनलोड केलेल्या संदर्भ डेटाशी करा. निवडलेले विभाग समस्यानिवारणासाठी अहवाल म्हणून जतन करा. HardInfo2 च्या या UFlinux आवृत्तीत तुमचे बेंचमार्क निकाल तुमच्या संगणकावरच राहतात.</p>
+    <p xml:lang="ms">Periksa pemproses, memori, grafik dan storan dalam komputer anda. Layari peranti bersambung, antara muka rangkaian dan butiran sistem operasi, atau ikuti bacaan sensor mengikut masa.</p>
+    <p xml:lang="ms">Jalankan penanda aras individu dan bandingkan keputusan anda dengan data rujukan yang dimuat turun. Simpan bahagian terpilih sebagai laporan untuk menyelesaikan masalah. Edisi UFlinux bagi HardInfo2 ini menyimpan keputusan penanda aras anda pada komputer anda.</p>
+    <p xml:lang="my">သင့်ကွန်ပျူတာရှိ ပရိုဆက်ဆာ၊ မှတ်ဉာဏ်၊ ဂရပ်ဖစ်နှင့် သိမ်းဆည်းမှုတို့ကို စစ်ဆေးပါ။ ချိတ်ဆက်ထားသော စက်ပစ္စည်းများ၊ ကွန်ရက်အင်တာဖေ့စ်များနှင့် လည်ပတ်စနစ်အသေးစိတ်များကို ကြည့်ရှုပါ၊ သို့မဟုတ် ဆင်ဆာဖတ်တန်ဖိုးများကို အချိန်နှင့်တစ်ပြေးညီ လိုက်ပါကြည့်ပါ။</p>
+    <p xml:lang="my">စွမ်းဆောင်ရည်စမ်းသပ်မှု တစ်ခုချင်းစီကို လည်ပတ်ပြီး ဒေါင်းလုဒ်လုပ်ထားသော ရည်ညွှန်းဒေတာနှင့် သင့်ရလဒ်များကို နှိုင်းယှဉ်ပါ။ ပြဿနာရှာဖွေရန် ရွေးချယ်ထားသော အပိုင်းများကို အစီရင်ခံစာအဖြစ် သိမ်းဆည်းပါ။ ဤ UFlinux ဗားရှင်း HardInfo2 သည် သင့်စွမ်းဆောင်ရည် ရလဒ်များကို သင့်ကွန်ပျူတာတွင် သိမ်းဆည်းထားပါသည်။</p>
+    <p xml:lang="nb">Kontroller prosessoren, minnet, grafikken og lageret i datamaskinen. Bla i tilkoblede enheter, nettverksgrensesnitt og detaljer om operativsystemet, eller følg sensoravlesninger over tid.</p>
+    <p xml:lang="nb">Kjør enkelte ytelsestester og sammenlign resultatene dine med nedlastede referansedata. Lagre valgte avsnitt som en rapport for feilsøking. Denne UFlinux-utgaven av HardInfo2 tar vare på ytelsestestresultatene dine på datamaskinen.</p>
+    <p xml:lang="ne">आफ्नो कम्प्युटरमा प्रोसेसर, मेमोरी, ग्राफिक्स र भण्डारण जाँच गर्नुहोस्। जडान गरिएका यन्त्रहरू, नेटवर्क इन्टरफेस र अपरेटिङ प्रणालीका विवरणहरू हेर्नुहोस्, वा समयसँगै सेन्सर पाठहरू अनुसरण गर्नुहोस्।</p>
+    <p xml:lang="ne">व्यक्तिगत बेंचमार्कहरू चलाउनुहोस् र डाउनलोड गरिएको सन्दर्भ डेटासँग आफ्ना नतिजा तुलना गर्नुहोस्। समस्या निवारणका लागि चयनित खण्डहरूलाई प्रतिवेदनको रूपमा सुरक्षित गर्नुहोस्। HardInfo2 को यो UFlinux संस्करणले तपाईंका बेंचमार्क नतिजा तपाईंकै कम्प्युटरमा राख्छ।</p>
+    <p xml:lang="nl">Controleer de processor, het geheugen, de grafische kaart en de opslag in uw computer. Blader door aangesloten apparaten, netwerkinterfaces en details over het besturingssysteem, of volg de metingen van sensoren in de loop van de tijd.</p>
+    <p xml:lang="nl">Voer losse benchmarks uit en vergelijk uw resultaten met gedownloade referentiegegevens. Sla geselecteerde secties op als rapport voor probleemoplossing. Deze UFlinux-editie van HardInfo2 bewaart uw benchmarkresultaten op uw computer.</p>
+    <p xml:lang="nn">Sjekk prosessoren, minnet, grafikken og lageret i datamaskina. Bla i tilkopla einingar, nettverksgrensesnitt og detaljar om styresystemet, eller fylg sensoravlesingar over tid.</p>
+    <p xml:lang="nn">Køyr einskilde ytingstestar og samanlikn resultata dine med nedlasta referansedata. Lagre valde avsnitt som ein rapport for feilsøking. Denne UFlinux-utgåva av HardInfo2 tek vare på ytingstestresultata dine på datamaskina.</p>
+    <p xml:lang="oc">Verificatz lo processor, la memòria, la graficariá e l'emmagazinatge de vòstre ordenador. Percorrètz los periferics connectats, las interfàcias de ret e los detalhs del sistèma d'expleitacion, o seguissètz los mesuraments dels captadors amb lo temps.</p>
+    <p xml:lang="oc">Lançatz de benches de performància individuals e comparatz vòstres resultats amb las donadas de referéncia telecargadas. Enregistratz las seccions seleccionadas coma rapòrt per la resolucion de problèmas. Aquesta edicion UFlinux de HardInfo2 garda vòstres resultats de bench sus vòstre ordenador.</p>
+    <p xml:lang="or">ଆପଣଙ୍କ କମ୍ପ୍ୟୁଟରରେ ପ୍ରୋସେସର, ମେମୋରି, ଗ୍ରାଫିକ୍ସ ଏବଂ ଷ୍ଟୋରେଜ୍ ପରୀକ୍ଷା କରନ୍ତୁ। ସଂଯୁକ୍ତ ଉପକରଣ, ନେଟୱାର୍କ ইଣ୍ଟରଫେସ୍ ଏବଂ ଅପରେଟିଂ ସିଷ୍ଟମର ବିବରଣୀ ବ୍ରାଉଜ୍ କରନ୍ତୁ, କିମ୍ବା ସମୟ ସହିତ ସେନ୍ସର ପାଠ୍ୟାଙ୍କ ଅନୁସରଣ କରନ୍ତୁ।</p>
+    <p xml:lang="or">ବ୍ୟକ୍ତିଗତ ବେଞ୍ଚମାର୍କ ଚଳାନ୍ତୁ ଏବଂ ଆପଣଙ୍କ ଫଳାଫଳକୁ ଡାଉନଲୋଡ୍ ହୋଇଥିବା ରେଫରେନ୍ସ ତଥ୍ୟ ସହିତ ତୁଳନା କରନ୍ତୁ। ସମସ୍ୟା ନିରାକରଣ ପାଇଁ ମନୋନୀତ ଅଂଶଗୁଡ଼ିକୁ ପ୍ରତିବେଦନ ଭାବରେ ସଞ୍ଚୟ କରନ୍ତୁ। HardInfo2 ର ଏହି UFlinux ସଂସ୍କରଣ ଆପଣଙ୍କ ବେଞ୍ଚମାର୍କ ଫଳାଫଳକୁ ଆପଣଙ୍କ କମ୍ପ୍ୟୁଟରରେ ସଞ୍ଚୟ ରଖେ।</p>
+    <p xml:lang="pa">ਆਪਣੇ ਕੰਪਿਊਟਰ ਵਿੱਚ ਪ੍ਰੋਸੈਸਰ, ਮੈਮੋਰੀ, ਗ੍ਰਾਫਿਕਸ ਅਤੇ ਸਟੋਰੇਜ਼ ਦੀ ਜਾਂਚ ਕਰੋ। ਜੁੜੇ ਯੰਤਰਾਂ, ਨੈੱਟਵਰਕ ਇੰਟਰਫੇਸ ਅਤੇ ਓਪਰੇਟਿੰਗ ਸਿਸਟਮ ਵੇਰਵਿਆਂ ਨੂੰ ਵੇਖੋ, ਜਾਂ ਸਮੇਂ ਨਾਲ ਸੈਂਸਰ ਰੀਡਿੰਗਾਂ ਉੱਤੇ ਨਜ਼ਰ ਰੱਖੋ।</p>
+    <p xml:lang="pa">ਵੱਖੋ-ਵੱਖ ਬੈਂਚਮਾਰਕ ਚਲਾਓ ਅਤੇ ਆਪਣੇ ਨਤੀਜਿਆਂ ਦੀ ਤੁਲਨਾ ਡਾਊਨਲੋਡ ਕੀਤੇ ਹਵਾਲਾ ਡਾਟਾ ਨਾਲ ਕਰੋ। ਚੁਣੇ ਹਿੱਸਿਆਂ ਨੂੰ ਸਮੱਸਿਆ-ਨਿਵਾਰਨ ਲਈ ਰਿਪੋਰਟ ਵਜੋਂ ਸੰਭਾਲੋ। HardInfo2 ਦਾ ਇਹ UFlinux ਸੰਸਕਰਣ ਤੁਹਾਡੇ ਬੈਂਚਮਾਰਕ ਨਤੀਜੇ ਤੁਹਾਡੇ ਕੰਪਿਊਟਰ ਉੱਤੇ ਹੀ ਰੱਖਦਾ ਹੈ।</p>
+    <p xml:lang="pl">Sprawdź procesor, pamięć, grafikę i nośniki danych w swoim komputerze. Przeglądaj podłączone urządzenia, interfejsy sieciowe i szczegóły systemu operacyjnego lub śledź odczyty czujników w czasie.</p>
+    <p xml:lang="pl">Uruchamiaj poszczególne testy wydajności i porównuj swoje wyniki z pobranymi danymi referencyjnymi. Zapisuj wybrane sekcje jako raport ułatwiający rozwiązywanie problemów. Ta wersja HardInfo2 dla UFlinux przechowuje wyniki testów wydajności na twoim komputerze.</p>
+    <p xml:lang="ps">په خپل کمپیوټر کې پروسیسر، حافظه، ګرافیک او ذخیره وګورئ. تړلې وسیلې، د شبکې انټرفېسونه او د عملیاتي سیسټم جزئیات وپلټئ، یا د حساسو لوستلونه د وخت په تېرېدو سره تعقیب کړئ.</p>
+    <p xml:lang="ps">جلا بنچمارکونه پیل کړئ او خپلې پایلې د ښکته شوي مرجعي ډاټا سره پرتله کړئ. د ستونزو د هواري لپاره ټاکل شوې برخې د راپور په بڼه خوندي کړئ. د HardInfo2 د UFlinux دا نسخه ستاسو د بنچمارک پایلې ستاسو په کمپیوټر کې ساتي.</p>
+    <p xml:lang="pt">Verifique o processador, a memória, os gráficos e o armazenamento do seu computador. Navegue pelos dispositivos conectados, interfaces de rede e detalhes do sistema operacional, ou acompanhe as leituras dos sensores ao longo do tempo.</p>
+    <p xml:lang="pt">Execute benchmarks individuais e compare seus resultados com os dados de referência baixados. Salve as seções selecionadas como um relatório para solução de problemas. Esta edição do HardInfo2 para UFlinux mantém seus resultados de benchmark no seu computador.</p>
+    <p xml:lang="ro">Verificați procesorul, memoria, placa video și spațiul de stocare din calculator. Parcurgeți dispozitivele conectate, interfețele de rețea și detaliile sistemului de operare, sau urmăriți citirile senzorilor în timp.</p>
+    <p xml:lang="ro">Rulați benchmark-uri individuale și comparați rezultatele cu datele de referință descărcate. Salvați secțiunile selectate ca raport pentru remedierea problemelor. Această ediție UFlinux a HardInfo2 vă păstrează rezultatele benchmark pe calculator.</p>
+    <p xml:lang="ru">Проверьте процессор, оперативную память, графику и накопители в вашем компьютере. Просматривайте подключённые устройства, сетевые интерфейсы и сведения об операционной системе либо наблюдайте за показаниями датчиков в динамике.</p>
+    <p xml:lang="ru">Запускайте отдельные тесты производительности и сравнивайте результаты с загруженными эталонными данными. Сохраняйте выбранные разделы в виде отчёта для устранения неполадок. В этой версии HardInfo2 для UFlinux результаты тестов хранятся на вашем компьютере.</p>
+    <p xml:lang="si">ඔබේ පරිගණකයේ ප්‍රොසෙසරය, මතකය, රූප සටහන් සහ ගබඩාව පරීක්ෂා කරන්න. සම්බන්ධිත උපාංග, ජාල අතුරුමුහුණත් සහ මෙහෙයුම් පද්ධතියේ විස්තර බලන්න, නැතහොත් කාලයත් සමඟ සංවේදක කියවීම් නිරීක්ෂණය කරන්න.</p>
+    <p xml:lang="si">තනි බෙන්ච්මාර්ක් ධාවනය කර, ඔබේ ප්‍රතිඵල බාගත කළ යොමු දත්ත සමඟ සසඳන්න. දෝෂ නිවැරදි කිරීම සඳහා තෝරාගත් කොටස් වාර්තාවක් ලෙස සුරකින්න. HardInfo2 හි මෙම UFlinux අනුවාදය ඔබේ බෙන්ච්මාර්ක් ප්‍රතිඵල ඔබේ පරිගණකයේම තබා ගනී.</p>
+    <p xml:lang="sk">Skontrolujte procesor, pamäť, grafiku a úložisko vo vašom počítači. Prezrite si pripojené zariadenia, sieťové rozhrania a podrobnosti o operačnom systéme alebo sledujte namerané hodnoty zo senzorov v čase.</p>
+    <p xml:lang="sk">Spustite jednotlivé testy výkonu a porovnajte svoje výsledky so stiahnutými referenčnými údajmi. Uložte vybrané časti ako správu na riešenie problémov. Táto verzia HardInfo2 pre UFlinux uchováva výsledky testov výkonu vo vašom počítači.</p>
+    <p xml:lang="sl">Preverite procesor, pomnilnik, grafiko in shrambo v računalniku. Prebrskajte priključene naprave, omrežne vmesnike in podrobnosti operacijskega sistema ali pa spremljajte odčitke senzorjev skozi čas.</p>
+    <p xml:lang="sl">Zaženite posamezne primerjalne preizkuse in rezultate primerjajte s prenesenimi referenčnimi podatki. Izbrane razdelke shranite kot poročilo za odpravljanje težav. Ta izdaja HardInfo2 za UFlinux vaše rezultate primerjalnih preizkusov hrani v vašem računalniku.</p>
+    <p xml:lang="so">Baar processor-ka, memory-ga, garaafyada iyo keydka ku yaal kombiyuutarkaaga. Fiiri qalabka ku xiran, wejigyada shabakadda iyo faahfaahinta nidaamka hawlgalka, ama la soco akhriska sensorrada waqti ka waqti.</p>
+    <p xml:lang="so">Socodsii imtixaanno waxqabad oo gooni ah oo kuna barbardhig natiijooyinkaaga xogaha tixraaca ee la soo dejiyay. Kaydi qaybaha la doortay warbixin ahaan si aad u xalliso dhibaatooyinka. Nooca UFlinux ee HardInfo2 wuxuu natiijooyinkaaga imtixaanka ku hayaa kombiyuutarkaaga.</p>
+    <p xml:lang="sq">Kontrolloni përpunuesin, memorjen, grafikën dhe hapësirën ruajtëse në kompjuterin tuaj. Shfletoni pajisjet e lidhura, ndërfaqet e rrjetit dhe hollësitë e sistemit operativ, ose ndiqni leximet e sensorëve me kalimin e kohës.</p>
+    <p xml:lang="sq">Kryeni teste performancë të veçanta dhe krahasoni rezultatet me të dhënat reference të shkarkuara. Ruani seksionet e përzgjedhura si raport për diagnostikim. Ky version UFlinux i HardInfo2 i ruan rezultatet e testeve tuaja në kompjuterin tuaj.</p>
+    <p xml:lang="sr-Cyrl">Проверите процесор, меморију, графику и складиштење у рачунару. Прегледајте повезане уређаје, мрежне интерфејсе и податке о оперативном систему или пратите очитавања сензора током времена.</p>
+    <p xml:lang="sr-Cyrl">Покрените појединачне тестове перформанси и упоредите резултате са преузетим референтним подацима. Сачувајте изабране одељке као извештај за решавање проблема. Ово UFlinux издање програма HardInfo2 чува ваше резултате тестова перформанси на вашем рачунару.</p>
+    <p xml:lang="sr-Latn">Proverite procesor, memoriju, grafiku i skladište u vašem računaru. Pregledajte povezane uređaje, mrežne interfejse i podatke o operativnom sistemu, ili pratite očitanja senzora tokom vremena.</p>
+    <p xml:lang="sr-Latn">Pokrenite pojedinačne testove performansi i uporedite svoje rezultate sa preuzetim referentnim podacima. Sačuvajte izabrane odeljke kao izveštaj za otklanjanje grešaka. Ovo UFlinux izdanje programa HardInfo2 čuva vaše rezultate testova na računaru.</p>
+    <p xml:lang="sv">Kontrollera processor, minne, grafik och lagring i din dator. Bläddra bland anslutna enheter, nätverksgränssnitt och detaljer om operativsystemet, eller följ sensoravläsningar över tid.</p>
+    <p xml:lang="sv">Kör enskilda prestandatester och jämför dina resultat med hämtade referensdata. Spara valda avsnitt som en rapport för felsökning. Denna UFlinux-utgåva av HardInfo2 behåller dina prestandatestresultat på din dator.</p>
+    <p xml:lang="sw">Kagua kichakataji, kumbukumbu, grafiki na hifadhi katika kompyuta yako. Vinjari vifaa vilivyounganishwa, kiolesura cha mtandao na maelezo ya mfumo wa uendeshaji, au fuata visomwa vya sensa kadri muda unavyoenda.</p>
+    <p xml:lang="sw">Endesha vipimo binafsi vya utendaji na ulinganishe matokeo yako na data ya marejeo iliyopakuliwa. Hifadhi sehemu zilizochaguliwa kama ripoti ya kutatua matatizo. Toleo hili la UFlinux la HardInfo2 huhifadhi matokeo yako ya vipimo vya utendaji kwenye kompyuta yako.</p>
+    <p xml:lang="szl">Skontroluj procesor, pamiyń, grafika i pamiyń maszyny we twojim kompjuterze. Przejzdrzij podłōnczōne przijyrzōndy, interfejsy neczowe i detale systemu operacyjnego abo śledź odczyty czujnikōw przez czas.</p>
+    <p xml:lang="szl">Puszczej jednostajne benchmarki a porōwnej swoje wyniki ze sciōngnymi referencyjnymi datami. Zapisz wybrane sekcyje jako raport do rozwizowaniy problemōw. Ta edycyja HardInfo2 na UFlinux trzimaje twoje wyniki benchmarkōw na twojim kompjuterze.</p>
+    <p xml:lang="ta">உங்கள் கணினியில் செயலி, நினைவகம், வரைபடம், சேமிப்பகம் ஆகியவற்றைச் சோதிக்கவும். இணைக்கப்பட்ட சாதனங்கள், பிணைய இடைமுகங்கள், இயக்க முறைமை விவரங்கள் ஆகியவற்றைப் பார்வையிடவும், அல்லது காலப்போக்கில் சென்சார் அளவுகளைக் கண்காணிக்கவும்.</p>
+    <p xml:lang="ta">தனித்தனி பெஞ்ச்மார்குகளை இயக்கி, பதிவிறக்கிய குறிப்புத் தரவுடன் உங்கள் முடிவுகளை ஒப்பிடுங்கள். சிக்கல் தீர்வுக்காகத் தேர்ந்தெடுக்கப்பட்ட பிரிவுகளை அறிக்கையாகச் சேமிக்கவும். HardInfo2-இன் இந்த UFlinux பதிப்பு உங்கள் பெஞ்ச்மार्क முடிவுகளை உங்கள் கணினியிலேயே வைத்திருக்கிறது.</p>
+    <p xml:lang="te">మీ కంప్యూటర్‌లోని ప్రాసెసర్, మెమరీ, గ్రాఫిక్స్, స్టోరేజ్‌ను పరిశీలించండి. అనుసంధానమైన పరికరాలు, నెట్‌వర్క్ ఇంటర్‌ఫేస్‌లు, ఆపరేటింగ్ సిస్టమ్ వివరాలను చూడండి, లేదా కాలక్రమేణా సెన్సార్ రీడింగ్‌లను గమనించండి.</p>
+    <p xml:lang="te">వ్యక్తిగత బెంచ్‌మార్క్‌లను నడిపండి మరియు డౌన్‌లోడ్ చేసిన రెఫరెన్స్ డేటాతో మీ ఫలితాలను పోల్చండి. సమస్య నివృత్తి కోసం ఎంపిక చేసిన విభాగాలను నివేదికగా భద్రపరచండి. HardInfo2 యొక్క ఈ UFlinux సంస్కరణ మీ బెంచ్‌మార్క్ ఫలితాలను మీ కంప్యూటర్‌లోనే భద్రపరుస్తుంది.</p>
+    <p xml:lang="tg">Протсессор, хотира, график ва фазои нигоҳдориро дар компютери худ санҷед. Дастгоҳҳои пайвастшуда, интерфейсҳои шабака ва ҷузъиёти системаи амалиётӣ дидан кунед ё нишондиҳандаҳои сенсорҳоро дар тӯли вақт назорат намоед.</p>
+    <p xml:lang="tg">Бенчмаркҳои алоҳидаро иҷро кунед ва натиҷаҳои худро бо маълумоти истинодии боргирӣшуда муқоиса намоед. Қисматҳои интихобшударо ҳамчун ҳисобот барои ислоҳи хатогиҳо захира кунед. Ин нашри UFlinux-и HardInfo2 натиҷаҳои бенчмарки шуморо дар компютери шумо нигоҳ медорад.</p>
+    <p xml:lang="th">ตรวจสอบโปรเซสเซอร์ หน่วยความจำ กราฟิก และพื้นที่จัดเก็บในคอมพิวเตอร์ของคุณ เรียกดูอุปกรณ์ที่เชื่อมต่อ อินเทอร์เฟซเครือข่าย และรายละเอียดระบบปฏิบัติการ หรือติดตามค่าที่อ่านได้จากเซนเซอร์ตามช่วงเวลา</p>
+    <p xml:lang="th">รันเบนช์มาร์กรายตัวและเปรียบเทียบกับข้อมูลอ้างอิงที่ดาวน์โหลดไว้ บันทึกส่วนที่เลือกเป็นรายงานสำหรับการแก้ไขปัญหา UFlinux รุ่นของ HardInfo2 นี้เก็บผลเบนช์มาร์กของคุณไว้ในคอมพิวเตอร์ของคุณ</p>
+    <p xml:lang="tk">Kompýuteriňizdäki prosessory, ýady, grafikany we maglumat saklaýjyny barlaň. Birikdirilen enjamlara, tor interfeýslerine we operasion ulgamyň jikme-jikliklerine serediň ýa-da sensor görkezijilerini wagt geçdigiçe yzarlaň.</p>
+    <p xml:lang="tk">Aýratyn öndürijilik synaglaryny işlediň we netijeleriňizi ýüklenen salgylanma maglumatlary bilen deňeşdiriň. Meseleleri çözmek üçin saýlanan bölümleri hasabat hökmünde ýatda saklaň. HardInfo2-niň bu UFlinux neşiri öndürijilik synag netijeleriňizi kompýuteriňizde saklaýar.</p>
+    <p xml:lang="tl">Suriin ang processor, memorya, graphics at storage ng iyong kompyuter. Tingnan ang mga nakakonektang device, interface ng network at mga detalye ng operating system, o sundan ang mga pagbasa ng sensor sa paglipas ng panahon.</p>
+    <p xml:lang="tl">Magpatakbo ng mga indibidwal na benchmark at ihambing ang iyong mga resulta sa mga na-download na reference data. I-save ang mga napiling seksyon bilang ulat para sa pag-troubleshoot. Ang edisyong ito ng HardInfo2 para sa UFlinux ay pinapanatili ang iyong mga resulta ng benchmark sa iyong kompyuter.</p>
+    <p xml:lang="tr">Bilgisayarınızdaki işlemciyi, belleği, grafik birimlerini ve depolama alanını denetleyin. Bağlı aygıtlara, ağ arayüzlerine ve işletim sistemi ayrıntılarına göz atın ya da sensör okumalarını zaman içinde izleyin.</p>
+    <p xml:lang="tr">Tekil performans testleri çalıştırın ve sonuçlarınızı indirilen başvuru verileriyle karşılaştırın. Sorun giderme için seçili bölümleri bir rapor olarak kaydedin. HardInfo2'nin bu UFlinux sürümü performans testi sonuçlarınızı bilgisayarınızda saklar.</p>
+    <p xml:lang="tt">Компьютерыгыздагы процессорны, хәтерне, графиканы һәм саклагычны тикшерегез. Тоташтырылган җиһазларны, челтәр интерфейсларын һәм операцион системаның җентекләмәләрен карап чыгыгез яки сенсор күрсәткечләрен вакыт узу белән күзәтегез.</p>
+    <p xml:lang="tt">Аерым тизлек сынауларын җибәрегез һәм нәтиҗәләрегезне йөкләнгән эталон мәгълүматлар белән чагыштырыгыз. Хаталарны төзәтү өчен сайланган бүлекләрне отчет итеп саклагыз. HardInfo2-нең бу UFlinux версиясе тизлек сынавы нәтиҗәләрегезне компьютерыгызда саклый.</p>
+    <p xml:lang="ug">كومپيۇتىرىڭىزدىكى بىر تەرەپ قىلغۇچ، ساقلىغۇچ، گرافىك ۋە ساقلاش بوشلۇقىنى تەكشۈرۈڭ. ئۇلانغان ئۈسكۈنىلەر، تور ئارايۈزلىرى ۋە مەشغۇلات سىستېمىسىنىڭ تەپسىلاتلىرىنى كۆرۈڭ ياكى سەزگۈچ ئوقۇشلىرىنى ۋاقىت ئۆتۈشى بىلەن كۆزىتىڭ.</p>
+    <p xml:lang="ug">ئايرىم ئىقتىدار سىنىقلىرىنى ئىجرا قىلىڭ ۋە نەتىجىلىرىڭىزنى چۈشۈرۈلگەن پايدىلىنىش سانلىق مەلۇماتى بىلەن سېلىشتۇرۇڭ. تاللانغان بۆلەكلەرنى مەسىلە ھەل قىلىش ئۈچۈن دوكلات قىلىپ ساقلاڭ. HardInfo2 نىڭ بۇ UFlinux نەشرى ئىقتىدار سىنىقى نەتىجىلىرىڭىزنى كومپيۇتىرىڭىزدا ساقلايدۇ.</p>
+    <p xml:lang="uk">Перевірте процесор, пам'ять, графіку та накопичувачі у вашому комп'ютері. Перегляньте під'єднані пристрої, мережеві інтерфейси та відомості про операційну систему або стежте за показниками датчиків у часі.</p>
+    <p xml:lang="uk">Запускайте окремі тести продуктивності та порівнюйте ваші результати із завантаженими еталонними даними. Зберігайте вибрані розділи як звіт для усунення несправностей. Ця версія HardInfo2 для UFlinux зберігає результати тестування продуктивності на вашому комп'ютері.</p>
+    <p xml:lang="ur">اپنے کمپیوٹر میں پروسیسر، میموری، گرافکس اور اسٹوریج کو دیکھیں۔ منسلک آلات، نیٹ ورک انٹرفیس اور آپریٹنگ سسٹم کی تفصیلات دیکھیں، یا سینسر کی ریڈنگز کو وقت کے ساتھ دیکھتے رہیں۔</p>
+    <p xml:lang="ur">انفرادی بینچ مارک چلائیں اور اپنے نتائج کو ڈاؤن لوڈ کیے گئے حوالہ جاتی ڈیٹا سے موازنہ کریں۔ مسائل کے حل کے لیے منتخب حصوں کو رپورٹ کے طور پر محفوظ کریں۔ HardInfo2 کا یہ UFlinux ایڈیشن آپ کے بینچ مارک نتائج آپ کے کمپیوٹر میں محفوظ رکھتا ہے۔</p>
+    <p xml:lang="uz-Latn">Kompyuteringizdagi protsessor, xotira, grafika va saqlash qurilmasini tekshiring. Ulangan qurilmalar, tarmoq interfeyslari va operatsion tizim tafsilotlarini koʻrib chiqing yoki sensor koʻrsatkichlarini vaqt davomida kuzating.</p>
+    <p xml:lang="uz-Latn">Alohida unumdorlik testlarini ishga tushiring va natijalaringizni yuklab olingan maʼlumotlar bilan taqqoslang. Tanlangan boʻlimlarni xatolarni aniqlash uchun hisobot sifatida saqlang. HardInfo2 ning bu UFlinux nashri unumdorlik testlari natijalaringizni kompyuteringizda saqlaydi.</p>
+    <p xml:lang="uz-Cyrl">Компьютериңиздаги процессор, хотира, графика ва сақлаш қурилмасини текширинг. Уланган қурилмалар, тармоқ интерфейслари ва операцион тизим тафсилотларини кўринг ёки сенсор кўрсаткичларини вақт давомида кузатинг.</p>
+    <p xml:lang="uz-Cyrl">Алоҳида қиёсий тестларни ишга туширинг ва натижаларингизни юкланган эталон маълумотлар билан солиштиринг. Нуқсонларни бартараф этиш учун танланган бўлимларни ҳисобот сифатида сақланг. HardInfo2нинг бу UFlinux нашри қиёсий тест натижаларини компьютерингизда сақлайди.</p>
+    <p xml:lang="vi">Kiểm tra bộ vi xử lý, bộ nhớ, đồ họa và dung lượng lưu trữ trên máy tính của bạn. Xem qua các thiết bị đã kết nối, giao diện mạng và thông tin chi tiết về hệ điều hành, hoặc theo dõi các chỉ số cảm biến theo thời gian.</p>
+    <p xml:lang="vi">Chạy từng bài đo hiệu năng riêng lẻ và so sánh kết quả của bạn với dữ liệu tham chiếu đã tải xuống. Lưu các phần đã chọn dưới dạng báo cáo để xử lý sự cố. Phiên bản HardInfo2 cho UFlinux này lưu giữ kết quả đo hiệu năng của bạn trên máy tính của bạn.</p>
+    <p xml:lang="wa">Ravize li processeu, l' memwere, les grafikes ey l' espåce di wardi e vosse ordinateur. Waite les aparataches raloyîs, les intefaces do ratiw ey les detays do sistinme d' operåcion, ou shuve les léjhaedjes des capteus å long do tins.</p>
+    <p xml:lang="wa">Enondez des benchmarks onk après l' ôte et conprindre vos rissultats avou les dnêyes di referince rabayeyes. Schôtez les pårts tchoezis come rapoirt po resoudre les problemes. Cisse edicion UFlinux di HardInfo2 wåde vos rissultats di benchmarks sol vosse ordinateur.</p>
+    <p xml:lang="yi-Hebr">קאָנטראָלירט דעם פּראָצעסאָר, דעם זפּיכער, די גראַפֿיק און דעם אָפּהיט אין אייער קאָמפּיוטער. בלאַטערט דורך די פֿאַרבינדענע געצייג, די נעצ־אויבערפֿלאַכן און די פּרטים פֿונעם באַטרייבונגס־סיסטעם, אָדער פֿאָלגט די סענסאָר־מעסטן מיט דער צייט.</p>
+    <p xml:lang="yi-Hebr">פֿירט אויס איינצלנע בענטשמאַרקס און פֿאַרגלייכט אייערע רעזולטאַטן מיט אַראָפּגעלאָדענע רעפֿערענץ־דאַטן. שפּייכערט די אויסגעקליבענע אָפּטיילן ווי אַ באַריכט פֿאַר פֿעלערזוכונג. די UFlinux אויסגאַבע פֿון HardInfo2 האַלט אייערע בענטשמאַרק־רעזולטאַטן אויף אייער קאָמפּיוטער.</p>
+    <p xml:lang="zh-CN">查看计算机中的处理器、内存、显卡和存储设备。浏览已连接的设备、网络接口和操作系统详细信息，或随时间跟踪传感器读数。</p>
+    <p xml:lang="zh-CN">运行单项基准测试，并将您的结果与已下载的参考数据进行比较。将选定的部分保存为报告，以便排查问题。此 UFlinux 版 HardInfo2 会将您的基准测试结果保存在您的计算机上。</p>
+    <p xml:lang="zh-TW">檢查您電腦中的處理器、記憶體、顯示卡與儲存裝置。瀏覽已連接的裝置、網路介面與作業系統詳細資訊，或持續追蹤感測器讀值。</p>
+    <p xml:lang="zh-TW">執行各項效能測試，並將您的結果與已下載的參考資料比較。將選取的章節儲存為報告，以利疑難排解。這個 HardInfo2 的 UFlinux 版本會將您的效能測試結果保留在您的電腦上。</p>
   </description>
   <url type="homepage">https://github.com/UFlinux-project/uflinux-hardinfo2-gtk4</url>
   <url type="help">https://hardinfo2.org/userguide</url>
@@ -36,24 +459,18 @@
   <content_rating type="oars-1.0" />
 
   <releases>
-    <release type="stable" version="VERSION" date="RELEASE_DATE">
+    <!-- The release type is set at configure time: HardInfo2 uses an odd patch
+         number for a development release, so AppStream must not call it stable. -->
+    <release type="RELEASE_TYPE" version="VERSION" date="RELEASE_DATE">
       <description>
 	DESCRIPTION
       </description>
     </release>
   </releases>
+  <translation type="gettext">hardinfo2</translation>
+  <!-- The language list is generated at configure time from the catalogs in po/,
+       so it cannot drift away from the translations the package installs. -->
   <languages>
-    <lang>cs</lang>
-    <lang>da</lang>
-    <lang>de</lang>
-    <lang>es</lang>
-    <lang>fr</lang>
-    <lang>hu</lang>
-    <lang>ko</lang>
-    <lang>pt</lang>
-    <lang>pt_BR</lang>
-    <lang>ru</lang>
-    <lang>tr</lang>
-    <lang>zh_CN</lang>
+    LANGUAGES
   </languages>
 </component>

@@ -2,6 +2,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: hardinfo2\n"
+"Report-Msgid-Bugs-To: \n"
 "PO-Revision-Date: 2026-12-15 00:00+0000\n"
 "Last-Translator: UFLinux contributors\n"
 "Language-Team: Serbian Jekavian\n"
@@ -9,7 +10,8 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=3; plural=n % 10 == 1 && n % 100 != 11 ? 0 : n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14) ? 1 : 2;\n"
+"Plural-Forms: nplurals=3; plural=n % 10 == 1 && n % 100 != 11 ? 0 : n % 10 "
+">= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14) ? 1 : 2;\n"
 
 msgid "Little Endian"
 msgstr ""
@@ -309,7 +311,7 @@ msgstr ""
 msgid ""
 "Copyright (C) 2003-2023 L. A. F. Pereira. 2024-%d Hardinfo2 Project.\n"
 "\n"
-msgstr ""
+msgstr "Ауторска права (Ц) 2003-2023 Л. А. Ф. Переира. 2024-%d Пројекат Хардинфо2.\n\n"
 
 #, c-format
 msgid ""
@@ -323,11 +325,11 @@ msgid ""
 "  Library        :  %s\n"
 "  Locale         :  %s\n"
 "  Compiled for   :  %s\n"
-msgstr ""
+msgstr "Опције приликом компајлирања:\n  Верзија за објављивање:  %s (%s)\n  Верзија LibSoup:  %s\n  Верзија OpenGL :  %s\n  Верзија Vulkan :  %s\n  Верзија GTK    :  %s\n  Подаци           :  %s\n  Библиотека        :  %s\n  Локал          :  %s\n  Компајлирано за   :  %s\n"
 
 #, c-format
 msgid "Unknown benchmark ``%s''\n"
-msgstr ""
+msgstr "Непознат бенчмарк ``%s''\n"
 
 msgid "Don't know what to do. Exiting."
 msgstr ""
@@ -432,10 +434,9 @@ msgstr ""
 msgid ""
 "Unrecognized arguments.\n"
 "Try ``%s --help'' for more information.\n"
-msgstr ""
+msgstr "Непрепознати аргументи.\nПробајте ``%s --help'' за више информација.\n"
 
-msgid ""
-"The --user-note option is ignored. Benchmark uploads have been removed."
+msgid "The --user-note option is ignored. Benchmark uploads have been removed."
 msgstr ""
 
 #, c-format
@@ -1297,8 +1298,7 @@ msgid ""
 msgstr ""
 
 msgid ""
-"Vulkan's <i><b>vulkaninfo</b></i> utility is required for Vulkan "
-"information."
+"Vulkan's <i><b>vulkaninfo</b></i> utility is required for Vulkan information."
 msgstr ""
 
 msgid "Audio Adapter"
@@ -1558,7 +1558,7 @@ msgid "Update kernel module icon table"
 msgstr ""
 
 msgid "[Parameters]\n"
-msgstr ""
+msgstr "[Параметри]\n"
 
 msgid "(Not available)"
 msgstr ""
@@ -1772,8 +1772,8 @@ msgid "A full <i><b>pci.ids</b></i> is not available on the system."
 msgstr ""
 
 msgid ""
-"Ensure hardinfo2 service is enabled+started: sudo systemctl enable hardinfo2"
-" --now (systemd distro)"
+"Ensure hardinfo2 service is enabled+started: sudo systemctl enable hardinfo2 "
+"--now (systemd distro)"
 msgstr ""
 
 msgid ""
@@ -1828,8 +1828,7 @@ msgid "VFP (early SIMD vector floating point instructions)"
 msgstr ""
 
 msgctxt "arm-flag"
-msgid ""
-"DSP extensions (the 'e' variant of the ARM9 CPUs, and all others above)"
+msgid "DSP extensions (the 'e' variant of the ARM9 CPUs, and all others above)"
 msgstr ""
 
 msgctxt "arm-flag"
@@ -1977,18 +1976,18 @@ msgid "Scalable Vector Extension on AArch64 (arch>=8)"
 msgstr ""
 
 msgid "Cache information not available=\n"
-msgstr ""
+msgstr "Информације из кеша нису доступне=\n"
 
 #, c-format
 msgid "Level %d (%s)=%d-way set-associative, %d sets, %dKB size\n"
-msgstr ""
+msgstr "Ниво %d (%s)=%d-насочен скуп-асоцијативан, %d скупови, %d величина КБ\n"
 
 msgid "Caches"
 msgstr ""
 
 #, c-format
 msgid "Level %d (%s)#%d=%dx %dKB (%dKB), %d-way set-associative, %d sets\n"
-msgstr ""
+msgstr "Ниво %d (%s)#%d=%dx %dKB (%dKB), %d-насочно скупно-асоцијативно, %d скупови\n"
 
 msgid "ARM Processor"
 msgstr ""
@@ -2050,7 +2049,7 @@ msgid ""
 "Manufacturer=%s\n"
 "Model Number=%s\n"
 "Serial Number=%s\n"
-msgstr ""
+msgstr "\n[Батерија: %s]\nСтање=%s (оптерећење: %s)\nКапацитет=%s / %s (%.2f%%)\nТехнологија батерије=%s (%s)\nПроизвођач=%s\nБрој модела=%s\nСеријски број=%s\n"
 
 #, c-format
 msgid ""
@@ -2060,7 +2059,7 @@ msgid ""
 "AC Power Type=%s\n"
 "Voltage now=%.3f V\n"
 "Voltage max design=%.3f V\n"
-msgstr ""
+msgstr "\n[Напајање из мреже: %s]\nОнлајн=%s\nТип напајања из мреже=%s\nНапон тренутно=%.3f В\nМакс. пројектовани напон=%.3f В\n"
 
 #, c-format
 msgid ""
@@ -2068,7 +2067,7 @@ msgid ""
 "[AC Power Supply: %s]\n"
 "Online=%s\n"
 "AC Power Type=%s\n"
-msgstr ""
+msgstr "\n[Напајање из мреже: %s]\nОнлајн=%s\nТип напајања из мреже=%s\n"
 
 #, c-format
 msgid ""
@@ -2115,7 +2114,7 @@ msgid ""
 "Using=%s\n"
 "APM driver version=%s\n"
 "APM BIOS version=%s\n"
-msgstr ""
+msgstr "\n[Батерија (АПМ)]\nПуњење=%d%%\nПреостала капацитет батерије=%s од %s\nУпотреба=%s\nВерзија драјвера АПМ=%s\nАПМ BIOS верзија=%s\n"
 
 #, c-format
 msgid ""
@@ -2125,12 +2124,12 @@ msgid ""
 "Using=%s\n"
 "APM driver version=%s\n"
 "APM BIOS version=%s\n"
-msgstr ""
+msgstr "\n[Батерија (АПМ)]\nПуњење=%d%%\nУпотреба=%s\nВерзија драјвера АПМ=%s\nАПМ BIOS верзија=%s\n"
 
 msgid ""
 "[No batteries]\n"
 "No batteries found on this system=\n"
-msgstr ""
+msgstr "[Без батерија]\nНису пронађене батерије на овом систему=\n"
 
 msgid "Compatible"
 msgstr ""
@@ -2259,7 +2258,8 @@ msgid "Memory Information requires more Setup:"
 msgstr ""
 
 msgid ""
-"\"More often than not, information contained in the DMI tables is inaccurate,\n"
+"\"More often than not, information contained in the DMI tables is "
+"inaccurate,\n"
 "incomplete or simply wrong.\" -<i><b>dmidecode</b></i> manual page"
 msgstr ""
 
@@ -2621,28 +2621,28 @@ msgid "POWER Processor"
 msgstr ""
 
 msgid "⚬ Can do black and white printing=\n"
-msgstr ""
+msgstr "⚬ Може да изводи штампу у црно-белој боји=\n"
 
 msgid "⚬ Can do color printing=\n"
-msgstr ""
+msgstr "⚬ Може да ради бојну штампу=\n"
 
 msgid "⚬ Can do duplexing=\n"
-msgstr ""
+msgstr "⚬ Може да изврши дуплексирање=\n"
 
 msgid "⚬ Can do staple output=\n"
-msgstr ""
+msgstr "⚬ Може да изврши степл-излаз=\n"
 
 msgid "⚬ Can do copies=\n"
-msgstr ""
+msgstr "⚬ Може да прави копије=\n"
 
 msgid "⚬ Can collate copies=\n"
-msgstr ""
+msgstr "⚬ Може да пореди копије=\n"
 
 msgid "⚬ Printer is rejecting jobs=\n"
-msgstr ""
+msgstr "⚬ Штампач одбија задатке=\n"
 
 msgid "⚬ Printer was automatically discovered and added=\n"
-msgstr ""
+msgstr "⚬ Штампач је аутоматски откривен и додат=\n"
 
 msgid "Idle"
 msgstr ""
@@ -2659,12 +2659,12 @@ msgid ""
 msgstr ""
 
 msgid "[Printers (CUPS)]\n"
-msgstr ""
+msgstr "[Штампачи (ЦУПС)]\n"
 
 msgid ""
 "[Printers]\n"
 "No printers found=\n"
-msgstr ""
+msgstr "[Штампачи]\nНису пронађени штампачи=\n"
 
 msgid "uarch"
 msgstr "уарч"
@@ -3132,7 +3132,7 @@ msgstr ""
 msgid ""
 "[Drive Information]\n"
 "Model=%s\n"
-msgstr ""
+msgstr "[Информације о погону]\nМодел=%s\n"
 
 #, c-format
 msgid ""
@@ -3141,25 +3141,25 @@ msgid ""
 "Serial=%s\n"
 "Size=%s\n"
 "Features=%s\n"
-msgstr ""
+msgstr "Ревизија=%s\nБлок уређај=%s\nСеријски број=%s\nВеличина=%s\nКарактеристике=%s\n"
 
 #, c-format
 msgid "Rotation Rate=%d RPM\n"
-msgstr ""
+msgstr "Брзина ротације=%d о/мин\n"
 
 #, c-format
 msgid ""
 "Media=%s\n"
 "Media compatibility=%s\n"
-msgstr ""
+msgstr "Медија=%s\nКомпатибилност медија=%s\n"
 
 #, c-format
 msgid "I/F Speed=%s, %s (%llu MHz)\n"
-msgstr ""
+msgstr "И/Ф Брзина=%s, %s (%llu МХз)\n"
 
 #, c-format
 msgid "Connection bus=%s\n"
-msgstr ""
+msgstr "Конекциони автобус=%s\n"
 
 msgid "WWN"
 msgstr "WWN"
@@ -3212,7 +3212,7 @@ msgid ""
 "Bad Sectors=%lld\n"
 "Power on time=%lld days %lld hours\n"
 "Temperature=%d°C\n"
-msgstr ""
+msgstr "[Самопраћење (С.М.А.Р.Т.)]\nСтатус=%s\nЛоши сектори=%lld\nВреме укључености=%lld дана %lld сати\nТемпература=%d°C\n"
 
 msgid "Failing"
 msgstr ""
@@ -3224,12 +3224,12 @@ msgstr "У реду"
 msgid ""
 "[S.M.A.R.T. Attributes]\n"
 "Attribute=<tt>Value</tt>\n"
-msgstr ""
+msgstr "[С.М.А.Р.Т. атрибути]\nАтрибут=<tt>Вредност</tt>\n"
 
 msgid ""
 "[S.M.A.R.T. Attributes]\n"
 "Attribute=<tt>Value      / Normalized / Worst / Threshold</tt>\n"
-msgstr ""
+msgstr "[С.М.А.Р.Т. атрибути]\nАтрибут=<tt>Вредност      / Нормализовано / Најгоре / Праг</tt>\n"
 
 #, c-format
 msgid "%lld sector"
@@ -3250,22 +3250,22 @@ msgstr "(%d) %s=<tt>%s</tt>\n"
 msgid ""
 "[Partition table]\n"
 "Type=%s\n"
-msgstr ""
+msgstr "[Табела партиција]\nТип=%s\n"
 
 #, c-format
 msgid "Partition %s=%s\n"
-msgstr ""
+msgstr "Партиција %s=%s\n"
 
 msgid ""
 "\n"
 "[SCSI Disks]\n"
-msgstr ""
+msgstr "\n[СЦСИ дискови]\n"
 
 #, c-format
 msgid ""
 "[Device Information]\n"
 "Model=%s\n"
-msgstr ""
+msgstr "[Информације о уређају]\nМодел=%s\n"
 
 #, c-format
 msgid ""
@@ -3276,30 +3276,30 @@ msgid ""
 "Channel=%d\n"
 "ID=%d\n"
 "LUN=%d\n"
-msgstr ""
+msgstr "Тип=%s\nРевизија=%s\n[Контролер SCSI]\nКонтролер=scsi%d\nКанал=%d\nИД=%d\nЛУН=%d\n"
 
 msgid ""
 "\n"
 "[IDE Disks]\n"
-msgstr ""
+msgstr "\n[ИДЕ дискови]\n"
 
 #, c-format
 msgid "Driver=%s\n"
-msgstr ""
+msgstr "Драјвер=%s\n"
 
 #, c-format
 msgid ""
 "Device Name=hd%c\n"
 "Media=%s\n"
 "Cache=%dkb\n"
-msgstr ""
+msgstr "Име уређаја=хд%c\nМедија=%s\nКеш=%dкб\n"
 
 #, c-format
 msgid ""
 "[Geometry]\n"
 "Physical=%s\n"
 "Logical=%s\n"
-msgstr ""
+msgstr "[Геометрија]\nФизичко=%s\nЛогичко=%s\n"
 
 #, c-format
 msgid ""
@@ -4798,6 +4798,12 @@ msgstr "_Заустави"
 
 msgid "System information and benchmarks for UFlinux, based on HardInfo2."
 msgstr ""
+
+msgid "Packaging by:"
+msgstr "Паковање урадили:"
+
+msgid "Upstream project"
+msgstr "Изворни пројекат"
 
 msgid "_Generate Report"
 msgstr ""

@@ -2,6 +2,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: hardinfo2\n"
+"Report-Msgid-Bugs-To: \n"
 "PO-Revision-Date: 2026-12-15 00:00+0000\n"
 "Last-Translator: UFLinux contributors\n"
 "Language-Team: Catalan (Valencian)\n"
@@ -9,7 +10,8 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=3; plural=(n == 1 ? 0 : n != 0 && n % 1000000 == 0 ? 1 : 2);\n"
+"Plural-Forms: nplurals=3; plural=(n == 1 ? 0 : n != 0 && n % 1000000 == 0 ? "
+"1 : 2);\n"
 
 msgid "Little Endian"
 msgstr ""
@@ -310,7 +312,7 @@ msgstr ""
 msgid ""
 "Copyright (C) 2003-2023 L. A. F. Pereira. 2024-%d Hardinfo2 Project.\n"
 "\n"
-msgstr ""
+msgstr "Drets d'autor (C) 2003-2023 L. A. F. Pereira. 2024-%d Projecte Hardinfo2.\n\n"
 
 #, c-format
 msgid ""
@@ -324,11 +326,11 @@ msgid ""
 "  Library        :  %s\n"
 "  Locale         :  %s\n"
 "  Compiled for   :  %s\n"
-msgstr ""
+msgstr "Opcions a temps de compilació:\n Versió de llançament:  %s (%s)\n Versió de LibSoup:  %s\n Versió d'OpenGL :  %s\n Versió de Vulkan :  %s\n Versió GTK    :  %s\n Dades           :  %s\n Biblioteca        :  %s\n Lloc         :  %s\n Compilat per   :  %s\n"
 
 #, c-format
 msgid "Unknown benchmark ``%s''\n"
-msgstr ""
+msgstr "Marcador de referència desconegut ``%s''\n"
 
 msgid "Don't know what to do. Exiting."
 msgstr ""
@@ -434,7 +436,7 @@ msgstr ""
 msgid ""
 "Unrecognized arguments.\n"
 "Try ``%s --help'' for more information.\n"
-msgstr ""
+msgstr "Arguments no reconeguts.\nProva ``%s --help'' per obtenir més informació.\n"
 
 msgid "The --user-note option is ignored. Benchmark uploads have been removed."
 msgstr ""
@@ -1558,7 +1560,7 @@ msgid "Update kernel module icon table"
 msgstr ""
 
 msgid "[Parameters]\n"
-msgstr ""
+msgstr "[Paràmetres]\n"
 
 msgid "(Not available)"
 msgstr ""
@@ -1977,18 +1979,18 @@ msgid "Scalable Vector Extension on AArch64 (arch>=8)"
 msgstr ""
 
 msgid "Cache information not available=\n"
-msgstr ""
+msgstr "Informació de caché no disponible=\n"
 
 #, c-format
 msgid "Level %d (%s)=%d-way set-associative, %d sets, %dKB size\n"
-msgstr ""
+msgstr "Nivell %d (%s)=%d-mètode asociatiu per conjunts, %d conjunts, %d capacitat de 1 KB\n"
 
 msgid "Caches"
 msgstr ""
 
 #, c-format
 msgid "Level %d (%s)#%d=%dx %dKB (%dKB), %d-way set-associative, %d sets\n"
-msgstr ""
+msgstr "Nivell %d (%s)#%d=%dx %dKB (%dKB), %d-via set-associativa, %d conjunts\n"
 
 msgid "ARM Processor"
 msgstr ""
@@ -2049,7 +2051,7 @@ msgid ""
 "Manufacturer=%s\n"
 "Model Number=%s\n"
 "Serial Number=%s\n"
-msgstr ""
+msgstr "\n[Bateria: %s]\nEstat=%s (càrrega: %s)\nCapacitat=%s / %s (%.2f%%)\nTecnologia de bateria=%s (%s)\nFabricant=%s\nNúmero de model=%s\nNúmero de sèrie=%s\n"
 
 #, c-format
 msgid ""
@@ -2059,7 +2061,7 @@ msgid ""
 "AC Power Type=%s\n"
 "Voltage now=%.3f V\n"
 "Voltage max design=%.3f V\n"
-msgstr ""
+msgstr "\n[Subministrament d'energia CA: %s]\nEn línia=%s\nTipus d'energia CA=%s\nTensió actual=%.3f V\nTensió màxima de disseny=%.3f V\n"
 
 #, c-format
 msgid ""
@@ -2067,7 +2069,7 @@ msgid ""
 "[AC Power Supply: %s]\n"
 "Online=%s\n"
 "AC Power Type=%s\n"
-msgstr ""
+msgstr "\n[Font d'alimentació CA: %s]\nOnline=%s\nTipus de font d'alimentació CA=%s\n"
 
 #, c-format
 msgid ""
@@ -2087,7 +2089,7 @@ msgid ""
 "Manufacturer=%s\n"
 "Model Number=%s\n"
 "Serial Number=%s\n"
-msgstr ""
+msgstr "\n[Bateria: %s]\nEstat=%s\nCapacitat=%s %% / %s\nÚs de la bateria=%.0f W\nTemps restant=%02dh %02dm\nSalut de la bateria=%.0f %%\nEnergia nominal=%.3f Wh\nEnergia actual=%.3f Wh\nCapacitat nominal=%.3f Ah\nCapacitat actual=%.3f Ah\nTensió nominal=%.3f V\nTecnologia de la bateria=%s\nFabricant=%s\nNúmero de model=%s\nNúmero de sèrie=%s\n"
 
 #, c-format
 msgid ""
@@ -2098,7 +2100,7 @@ msgid ""
 "Using=%s\n"
 "APM driver version=%s\n"
 "APM BIOS version=%s\n"
-msgstr ""
+msgstr "\n[Bateria (APM)]\nCàrrega=%d%%\nCàrrega restant=%s de %s\nÚs=%s\nVersió del controlador APM=%s\nVersió del BIOS APM=%s\n"
 
 #, c-format
 msgid ""
@@ -2108,12 +2110,12 @@ msgid ""
 "Using=%s\n"
 "APM driver version=%s\n"
 "APM BIOS version=%s\n"
-msgstr ""
+msgstr "\n[Bateria (APM)]\nCàrrega=%d%%\nÚs=%s\nVersió del controlador APM=%s\nVersió del BIOS APM=%s\n"
 
 msgid ""
 "[No batteries]\n"
 "No batteries found on this system=\n"
-msgstr ""
+msgstr "[Sense bateries]\nNo s'han trobat bateries en aquest sistema=\n"
 
 msgid "Compatible"
 msgstr ""
@@ -2242,7 +2244,8 @@ msgid "Memory Information requires more Setup:"
 msgstr ""
 
 msgid ""
-"\"More often than not, information contained in the DMI tables is inaccurate,\n"
+"\"More often than not, information contained in the DMI tables is "
+"inaccurate,\n"
 "incomplete or simply wrong.\" -<i><b>dmidecode</b></i> manual page"
 msgstr ""
 
@@ -2605,28 +2608,28 @@ msgid "POWER Processor"
 msgstr ""
 
 msgid "⚬ Can do black and white printing=\n"
-msgstr ""
+msgstr "⚬ Pot imprimir en negre i blanc=\n"
 
 msgid "⚬ Can do color printing=\n"
-msgstr ""
+msgstr "⚬ Pot fer impressió en color=\n"
 
 msgid "⚬ Can do duplexing=\n"
-msgstr ""
+msgstr "⚬ Pots fer duplexat=\n"
 
 msgid "⚬ Can do staple output=\n"
-msgstr ""
+msgstr "⚬ Pots fer sortida estàndard=\n"
 
 msgid "⚬ Can do copies=\n"
-msgstr ""
+msgstr "⚬ Pots fer còpies=\n"
 
 msgid "⚬ Can collate copies=\n"
-msgstr ""
+msgstr "⚬ Pots col·lacionar còpies=\n"
 
 msgid "⚬ Printer is rejecting jobs=\n"
-msgstr ""
+msgstr "⚬ La impressora està rebutjant tasques=\n"
 
 msgid "⚬ Printer was automatically discovered and added=\n"
-msgstr ""
+msgstr "⚬ La impressora es va descobrir automàticament i es va afegir=\n"
 
 msgid "Idle"
 msgstr ""
@@ -2643,12 +2646,12 @@ msgid ""
 msgstr ""
 
 msgid "[Printers (CUPS)]\n"
-msgstr ""
+msgstr "[Impressores (CUPS)]\n"
 
 msgid ""
 "[Printers]\n"
 "No printers found=\n"
-msgstr ""
+msgstr "[Impresores]\nNo s'han trobat impresores=\n"
 
 msgid "uarch"
 msgstr "uarch"
@@ -3116,7 +3119,7 @@ msgstr ""
 msgid ""
 "[Drive Information]\n"
 "Model=%s\n"
-msgstr ""
+msgstr "[Informació del disc]\nModel=%s\n"
 
 #, c-format
 msgid ""
@@ -3125,25 +3128,25 @@ msgid ""
 "Serial=%s\n"
 "Size=%s\n"
 "Features=%s\n"
-msgstr ""
+msgstr "Revisió=%s\nDispositiu de bloc=%s\nSerial=%s\nMides=%s\nCaracterístiques=%s\n"
 
 #, c-format
 msgid "Rotation Rate=%d RPM\n"
-msgstr ""
+msgstr "Ràtio de rotació=%d RPM\n"
 
 #, c-format
 msgid ""
 "Media=%s\n"
 "Media compatibility=%s\n"
-msgstr ""
+msgstr "Media=%s\nCompatibilitat amb mitjans=%s\n"
 
 #, c-format
 msgid "I/F Speed=%s, %s (%llu MHz)\n"
-msgstr ""
+msgstr "Velocitat I/F=%s, %s (%llu MHz)\n"
 
 #, c-format
 msgid "Connection bus=%s\n"
-msgstr ""
+msgstr "Bus de connexió=%s\n"
 
 msgid "WWN"
 msgstr "WWN"
@@ -3182,7 +3185,7 @@ msgid ""
 "SLC Flash Status=%s\n"
 "MLC Flash Status=%s\n"
 "Pre EOL Status=%s\n"
-msgstr ""
+msgstr "[Automonitoratge ExtCSD]\nData de producció=%s\nEstat de flash SLC=%s\nEstat de flash MLC=%s\nEstat abans de finalització del cicle de vida=%s\n"
 
 #, c-format
 msgid ""
@@ -3191,7 +3194,7 @@ msgid ""
 "Bad Sectors=%lld\n"
 "Power on time=%lld days %lld hours\n"
 "Temperature=%d°C\n"
-msgstr ""
+msgstr "[Automonitoratge (S.M.A.R.T.)]\nEstat=%s\nSectors defectuosos=%lld\nTiempo d'encendre=%lld dies %lld hores\nTemperatura=%d°C\n"
 
 msgid "Failing"
 msgstr ""
@@ -3203,12 +3206,12 @@ msgstr "D'acord"
 msgid ""
 "[S.M.A.R.T. Attributes]\n"
 "Attribute=<tt>Value</tt>\n"
-msgstr ""
+msgstr "[Atributs S.M.A.R.T.]\nAtribut=<tt>Valor</tt>\n"
 
 msgid ""
 "[S.M.A.R.T. Attributes]\n"
 "Attribute=<tt>Value      / Normalized / Worst / Threshold</tt>\n"
-msgstr ""
+msgstr "[Atributs S.M.A.R.T.]\nAtribut=<tt>Valor      / Normalitzat / Pitjor / Tancament</tt>\n"
 
 #, c-format
 msgid "%lld sector"
@@ -3229,22 +3232,22 @@ msgstr "(%d) %s=<tt>%s</tt>\n"
 msgid ""
 "[Partition table]\n"
 "Type=%s\n"
-msgstr ""
+msgstr "[Taula de particions]\nTipus=%s\n"
 
 #, c-format
 msgid "Partition %s=%s\n"
-msgstr ""
+msgstr "Partició %s=%s\n"
 
 msgid ""
 "\n"
 "[SCSI Disks]\n"
-msgstr ""
+msgstr "\n[Discos SCSI]\n"
 
 #, c-format
 msgid ""
 "[Device Information]\n"
 "Model=%s\n"
-msgstr ""
+msgstr "[Informació del dispositiu]\nModel=%s\n"
 
 #, c-format
 msgid ""
@@ -3255,30 +3258,30 @@ msgid ""
 "Channel=%d\n"
 "ID=%d\n"
 "LUN=%d\n"
-msgstr ""
+msgstr "Tipus=%s\nRevisió=%s\n[Controlador SCSI]\nControlador=scsi%d\nCanal=%d\nID=%d\nLUN=%d\n"
 
 msgid ""
 "\n"
 "[IDE Disks]\n"
-msgstr ""
+msgstr "\n[Discs IDE]\n"
 
 #, c-format
 msgid "Driver=%s\n"
-msgstr ""
+msgstr "Controlador=%s\n"
 
 #, c-format
 msgid ""
 "Device Name=hd%c\n"
 "Media=%s\n"
 "Cache=%dkb\n"
-msgstr ""
+msgstr "Nom del dispositiu=hd%c\nMediació=%s\nCaché=%dkb\n"
 
 #, c-format
 msgid ""
 "[Geometry]\n"
 "Physical=%s\n"
 "Logical=%s\n"
-msgstr ""
+msgstr "[Geometria]\nFísic=%s\nLògic=%s\n"
 
 #, c-format
 msgid ""
@@ -3469,8 +3472,8 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid ""
-"Intel Itanium Architecture 64-bit (not to be confused with Intel's 64-bit x86"
-" architecture with flag x86-64 or \"AMD64\" bit indicated by flag lm)"
+"Intel Itanium Architecture 64-bit (not to be confused with Intel's 64-bit "
+"x86 architecture with flag x86-64 or \"AMD64\" bit indicated by flag lm)"
 msgstr ""
 
 msgctxt "x86-flag"
@@ -3631,8 +3634,8 @@ msgstr "SSE-3 (\"Instruccions noves de Prescott\")"
 
 msgctxt "x86-flag"
 msgid ""
-"Perform a Carry-Less Multiplication of Quadword instruction - accelerator for"
-" GCM)"
+"Perform a Carry-Less Multiplication of Quadword instruction - accelerator "
+"for GCM)"
 msgstr ""
 
 msgctxt "x86-flag"
@@ -3717,8 +3720,8 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid ""
-"Return the Count of Number of Bits Set to 1 instruction (Hamming weight, i.e."
-" bit count)"
+"Return the Count of Number of Bits Set to 1 instruction (Hamming weight, "
+"i.e. bit count)"
 msgstr ""
 
 msgctxt "x86-flag"
@@ -3833,8 +3836,8 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid ""
-"indicates OS Visible Workaround, which allows the OS to work around processor"
-" errata."
+"indicates OS Visible Workaround, which allows the OS to work around "
+"processor errata."
 msgstr ""
 
 msgctxt "x86-flag"
@@ -4777,6 +4780,12 @@ msgstr "_Atura"
 
 msgid "System information and benchmarks for UFlinux, based on HardInfo2."
 msgstr ""
+
+msgid "Packaging by:"
+msgstr "Empaquetat per:"
+
+msgid "Upstream project"
+msgstr "Projecte original"
 
 msgid "_Generate Report"
 msgstr ""

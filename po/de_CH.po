@@ -2,6 +2,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: hardinfo2\n"
+"Report-Msgid-Bugs-To: \n"
 "PO-Revision-Date: 2026-12-15 00:00+0000\n"
 "Last-Translator: UFLinux contributors\n"
 "Language-Team: Swiss German\n"
@@ -401,13 +402,13 @@ msgstr "Wählt ein Reportformat ([text], html)"
 
 msgid "search for a topic in CLI report (-t getlist shows available)"
 msgstr ""
-"Suchen Sie in der Befehlszeilenschnittstelle nach einem Thema im Bericht (-t"
-" getlist zeigt die verfügbaren Themen an)"
+"Suchen Sie in der Befehlszeilenschnittstelle nach einem Thema im Bericht (-t "
+"getlist zeigt die verfügbaren Themen an)"
 
 msgid "search for a topic in Cached CLI report (-t getlist shows available)"
 msgstr ""
-"Suchen Sie nach einem Thema im zwischengespeicherten CLI-Bericht (-t getlist"
-" zeigt die verfügbaren Themen an)"
+"Suchen Sie nach einem Thema im zwischengespeicherten CLI-Bericht (-t getlist "
+"zeigt die verfügbaren Themen an)"
 
 msgid "run single benchmark eg. -b 'FPU FFT' (Default all Benchmarks runs)"
 msgstr ""
@@ -424,8 +425,8 @@ msgid ""
 "maximum number of benchmark results to include (-1 for no limit, default is "
 "250)"
 msgstr ""
-"Maximale Anzahl an Benchmark-Ergebnissen zum einbeziehen (-1 für kein Limit,"
-" Standard ist 250)"
+"Maximale Anzahl an Benchmark-Ergebnissen zum einbeziehen (-1 für kein Limit, "
+"Standard ist 250)"
 
 msgid "shows program version and quit"
 msgstr "Zeigt Programmversion und beendet"
@@ -447,8 +448,7 @@ msgstr ""
 "Argumente nicht erkannt.\n"
 "Versuche ``%s --help'' für mehr Informationen.\n"
 
-msgid ""
-"The --user-note option is ignored. Benchmark uploads have been removed."
+msgid "The --user-note option is ignored. Benchmark uploads have been removed."
 msgstr ""
 
 #, c-format
@@ -571,8 +571,8 @@ msgid ""
 "comparable to current version. Some details are missing."
 msgstr ""
 "Dieses Ergebnis stammt aus einer älteren Version von HardInfo. Die "
-"Ergebnisse sind möglicherweise nicht mit der aktuellen Version vergleichbar."
-" Einige Details fehlen."
+"Ergebnisse sind möglicherweise nicht mit der aktuellen Version vergleichbar. "
+"Einige Details fehlen."
 
 msgid "Machine"
 msgstr "Maschine"
@@ -1289,8 +1289,7 @@ msgstr ""
 "Mesa erforderlich."
 
 msgid ""
-"Vulkan's <i><b>vulkaninfo</b></i> utility is required for Vulkan "
-"information."
+"Vulkan's <i><b>vulkaninfo</b></i> utility is required for Vulkan information."
 msgstr ""
 "Für die Anzeige von Vulkan-Informationen ist das Dienstprogramm "
 "<i><b>vulkaninfo</b></i> von Vulkan erforderlich."
@@ -1429,8 +1428,8 @@ msgstr ""
 
 msgid "Pagecache memory reclaimable without huge performance impact"
 msgstr ""
-"Der im Pagecache belegte Speicher kann freigegeben werden, ohne die Leistung"
-" wesentlich zu beeinträchtigen"
+"Der im Pagecache belegte Speicher kann freigegeben werden, ohne die Leistung "
+"wesentlich zu beeinträchtigen"
 
 msgid "Unevictable pages can't be swapped out for a variety of reasons"
 msgstr ""
@@ -1438,8 +1437,7 @@ msgstr ""
 "verschiedenen Gründen nicht ausgetauscht werden"
 
 msgid "Pages locked to memory using the mlock() system call"
-msgstr ""
-"Seiten werden mithilfe des Systemaufrufs `mlock()` im Speicher fixiert"
+msgstr "Seiten werden mithilfe des Systemaufrufs `mlock()` im Speicher fixiert"
 
 msgid "Memory consumed by the zswap backend (compressed size)"
 msgstr "Speicher, der vom zswap-Backend belegt wird (komprimierte Größe)"
@@ -1585,12 +1583,10 @@ msgstr ""
 
 msgid "Total amount of memory consumed by huge pages of all sizes"
 msgstr ""
-"Gesamte Speichermenge, die von großen Speicherseiten aller Größen belegt "
-"wird"
+"Gesamte Speichermenge, die von großen Speicherseiten aller Größen belegt wird"
 
 msgid "Breakdown of page table sizes of 4k size"
-msgstr ""
-"Aufschlüsselung der Größen von Seitentabellen mit einer Größe von 4 KB"
+msgstr "Aufschlüsselung der Größen von Seitentabellen mit einer Größe von 4 KB"
 
 msgid "Breakdown of page table sizes of 2M size"
 msgstr "Aufschlüsselung der Seitentabellengrößen bei einer Größe von 2 MB"
@@ -1812,11 +1808,11 @@ msgstr ""
 "verfügbar."
 
 msgid ""
-"Ensure hardinfo2 service is enabled+started: sudo systemctl enable hardinfo2"
-" --now (systemd distro)"
+"Ensure hardinfo2 service is enabled+started: sudo systemctl enable hardinfo2 "
+"--now (systemd distro)"
 msgstr ""
-"Stellen Sie sicher, dass der Dienst „hardinfo2“ aktiviert und gestartet ist:"
-" `sudo systemctl enable hardinfo2 --now` (für Systemd-Distributionen)"
+"Stellen Sie sicher, dass der Dienst „hardinfo2“ aktiviert und gestartet ist: "
+"`sudo systemctl enable hardinfo2 --now` (für Systemd-Distributionen)"
 
 msgid ""
 "Add yourself to hardinfo2 group:\n"
@@ -1876,8 +1872,7 @@ msgid "VFP (early SIMD vector floating point instructions)"
 msgstr ""
 
 msgctxt "arm-flag"
-msgid ""
-"DSP extensions (the 'e' variant of the ARM9 CPUs, and all others above)"
+msgid "DSP extensions (the 'e' variant of the ARM9 CPUs, and all others above)"
 msgstr ""
 
 msgctxt "arm-flag"
@@ -2049,7 +2044,7 @@ msgstr "Uhren"
 
 #, c-format
 msgid "%.2f-%.2f %s=%dx\n"
-msgstr ""
+msgstr "%.2f-%.2f %s=%dx\n"
 
 msgid "Linux Name"
 msgstr "Linux-Name"
@@ -2334,14 +2329,16 @@ msgid ""
 "Add yourself to hardinfo2 group: sudo usermod -a -G hardinfo2 $USER\n"
 "Logout/Reboot for groups to be updated..."
 msgstr ""
-"Fügen Sie sich der Gruppe „hardinfo2“ hinzu: sudo usermod -a -G hardinfo2 $USER\n"
+"Fügen Sie sich der Gruppe „hardinfo2“ hinzu: sudo usermod -a -G hardinfo2 "
+"$USER\n"
 "Abmelden/Neustart, damit die Gruppenänderungen wirksam werden."
 
 msgid "Memory Information requires more Setup:"
 msgstr "Speicherinformationen erfordern weitere Konfiguration:"
 
 msgid ""
-"\"More often than not, information contained in the DMI tables is inaccurate,\n"
+"\"More often than not, information contained in the DMI tables is "
+"inaccurate,\n"
 "incomplete or simply wrong.\" -<i><b>dmidecode</b></i> manual page"
 msgstr ""
 
@@ -2399,8 +2396,8 @@ msgstr "Benutze immer die Laufzeitversion anstelle des Bootloaders"
 
 msgid "Install composite firmware on the parent before the child"
 msgstr ""
-"Installieren Sie die kombinierte Firmware zuerst auf dem Hauptgerät und dann"
-" auf dem Nebengerät"
+"Installieren Sie die kombinierte Firmware zuerst auf dem Hauptgerät und dann "
+"auf dem Nebengerät"
 
 msgid "Is currently in bootloader mode"
 msgstr "Ist zurzeit im Bootloader-Modus"
@@ -3150,7 +3147,7 @@ msgstr "Gesamtzahl der nicht verwendeten, reservierten Blöcke"
 msgid ""
 "\n"
 "[UDisks2]\n"
-msgstr ""
+msgstr "\n[UDisks2]\n"
 
 msgid "Removable"
 msgstr "Abnehmbar"
@@ -3226,7 +3223,7 @@ msgstr "WWN / EUI"
 
 #, c-format
 msgid "$^$%s=[%s] %s\n"
-msgstr ""
+msgstr "$^$%s=[%s] %s\n"
 
 msgid "IEEE OUI"
 msgstr "IEEE OUI"
@@ -3301,11 +3298,11 @@ msgstr[1] ""
 
 #, c-format
 msgid "%s=<tt>%s</tt>\n"
-msgstr ""
+msgstr "%s=<tt>%s</tt>\n"
 
 #, c-format
 msgid "(%d) %s=<tt>%s</tt>\n"
-msgstr ""
+msgstr "(%d) %s=<tt>%s</tt>\n"
 
 #, c-format
 msgid ""
@@ -3317,7 +3314,7 @@ msgstr ""
 
 #, c-format
 msgid "Partition %s=%s\n"
-msgstr ""
+msgstr "Partition %s=%s\n"
 
 msgid ""
 "\n"
@@ -4884,6 +4881,12 @@ msgstr "_Stopp"
 
 msgid "System information and benchmarks for UFlinux, based on HardInfo2."
 msgstr ""
+
+msgid "Packaging by:"
+msgstr "Paketiert von:"
+
+msgid "Upstream project"
+msgstr "Upstream-Projekt"
 
 msgid "_Generate Report"
 msgstr ""

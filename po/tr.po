@@ -15,10 +15,10 @@ msgstr ""
 "Last-Translator: Serkan ÖNDER <serkanonder@outlook.com>\n"
 "Language-Team: Türkçe <takim@gnome.org.tr>\n"
 "Language: tr\n"
-"X-Poedit-Basepath: ../\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"X-Poedit-Basepath: ../\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Generator: Poedit 3.4.4\n"
 
@@ -310,7 +310,6 @@ msgstr "Mini PC"
 msgid "Stick PC"
 msgstr "Çubuk PC"
 
-#. !/ %d will be latest year of copyright
 #, c-format
 msgid ""
 "Copyright (C) 2003-2023 L. A. F. Pereira. 2024-%d Hardinfo2 Project.\n"
@@ -401,15 +400,6 @@ msgstr "%.1f TB"
 msgid "%.1f PiB"
 msgstr "%.1f PB"
 
-msgid "Error"
-msgstr "Hata"
-
-msgid "Warning"
-msgstr "Uyarı"
-
-msgid "Fatal Error"
-msgstr "Ölümcül Hata"
-
 msgid "do not print status messages to standard output"
 msgstr "durum mesajlarını standart çıktıya yazdırma"
 
@@ -432,10 +422,8 @@ msgstr ""
 "tek bir kıyaslama çalıştır örneğin -b 'FPU FFT' (Varsayılan olarak tüm "
 "Kıyaslamalar çalışır)"
 
-msgid "user note attached to benchmark results. Group-MachineName-ServerReq"
-msgstr ""
-"karşılaştırma sonuçlarına eklenmiş kullanıcı notu. Grup-MakineAdı-"
-"Sunucuİsteği"
+msgid "Deprecated. Benchmark uploads have been removed."
+msgstr "Kullanımdan kaldırıldı. Test yüklemeleri kaldırıldı."
 
 msgid "benchmark result format ([short], conf, shell)"
 msgstr "karşılaştırma sonuç biçimi ([kısa], conf, kabuk)"
@@ -467,17 +455,8 @@ msgstr ""
 "Tanınmayan argümanlar.\n"
 "Daha fazla bilgi için ``%s --help '' deneyin.\n"
 
-msgid ""
-"User Note invalid (letters+numbers Group-MachineName-ServerReq)\n"
-"User Note params are optional and usernote can be left blank.\n"
-"Have only a group, group-MachineName and also a special request to server "
-"for the return benchmark data from server\n"
-msgstr ""
-"Kullanıcı Notu geçersiz (harfler+rakamlar Grup-MakineAdı-Sunucuİsteği)\n"
-"Kullanıcı Notu parametreleri isteğe bağlıdır ve kullanıcı notu boş "
-"bırakılabilir.\n"
-"Sadece bir grup, grup-makine adı ve sunucudan kıyaslama verilerinin "
-"döndürülmesi için sunucuya özel bir istek ekleyin\n"
+msgid "The --user-note option is ignored. Benchmark uploads have been removed."
+msgstr "--user-note seçeneği yok sayılır. Test yüklemeleri kaldırıldı."
 
 #, c-format
 msgid "Scanning: %s..."
@@ -489,264 +468,17 @@ msgstr "Bitti."
 msgid "Update vendor list"
 msgstr "Satıcı listesini güncelleyin"
 
-msgid "Check Update Version"
-msgstr "Güncelleme Sürümünü Kontrol Edin"
-
 msgid "Unknown"
 msgstr "Bilinmeyen"
 
-msgid "System Information and Benchmark"
-msgstr "Sistem Bilgileri ve Karşılaştırma"
+msgid "(Unknown)"
+msgstr "(Bilinmeyen)"
 
-msgid ""
-"HardInfo2 is free software; you can redistribute it and/or modify it under "
-"the terms of the GNU General Public License as published by the Free "
-"Software Foundation, version 2 or later.\n"
-"\n"
-"This program is distributed in the hope that it will be useful, but WITHOUT "
-"ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or "
-"FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for "
-"more details.\n"
-"\n"
-"You should have received a copy of the GNU General Public License along with "
-"this program; if not, write to the Free Software Foundation, Inc., 51 "
-"Franklin St, Fifth Floor, Boston, MA  02110-1301 USA"
-msgstr ""
-"HardInfo2 özgür bir yazılımdır; onu, Özgür Yazılım Vakfı tarafından "
-"yayınlanan GNU Genel Kamu Lisansı'nın 2. veya sonraki sürümlerindeki "
-"koşullar uyarınca yeniden dağıtabilir ve/veya değiştirebilirsiniz.\n"
-"\n"
-"Bu program yararlı olacağı umuduyla dağıtılmaktadır, ancak HERHANGİ BİR "
-"GARANTİ OLMADAN; hatta TİCARİ ELVERİŞLİLİK veya BELİRLİ BİR AMACA UYGUNLUK "
-"konusunda ima edilen bir garanti bile olmadan. Daha fazla ayrıntı için GNU "
-"Genel Kamu Lisansı'na bakın.\n"
-"\n"
-"Bu programla birlikte GNU Genel Kamu Lisansı'nın bir kopyasını almış olmanız "
-"gerekir; eğer almadıysanız, Free Software Foundation, Inc., 51 Franklin St, "
-"Fifth Floor, Boston, MA 02110-1301 USA adresine yazın"
+msgid "UFlinux System Information"
+msgstr "UFlinux Sistem Bilgisi"
 
-msgid "_Generate Report"
-msgstr "_Rapor Oluştur"
-
-msgid "_Synchronize"
-msgstr "_Eşzamanla"
-
-msgid "_Copy to Clipboard"
-msgstr "_Panoya Kopyala"
-
-msgid "_Quit"
-msgstr "_Çık"
-
-msgid "_Refresh"
-msgstr "_Yenile"
-
-msgid "Show _Side Pane"
-msgstr "Yan _Paneli'ni Göster"
-
-msgid "_Search"
-msgstr "_Ara"
-
-msgid "Synchronize On _Startup"
-msgstr ""
-
-msgid "HardInfo2 _Web Site"
-msgstr "HardInfo2 _Web Sitesi"
-
-msgid "_Help - User Guide"
-msgstr "_Yardım - Kullanıcı Kılavuzu"
-
-msgid "_Update HardInfo2"
-msgstr "_HardInfo2'yi Güncelle"
-
-msgid "_Report bug"
-msgstr "Hata _Bildir"
-
-msgid "_About HardInfo2"
-msgstr "HardInfo2 _Hakkında"
-
-msgid "Refresh"
-msgstr "Yenile"
-
-msgid "Generate Report"
-msgstr "Rapor Oluştur"
-
-msgid "Synchronize"
-msgstr "Eşzamanla"
-
-msgid "Update available"
-msgstr ""
-
-msgid "Search"
-msgstr "Ara"
-
-msgid "Main Menu"
-msgstr "Ana Menü"
-
-msgid "Save File"
-msgstr "Dosya Kaydet"
-
-msgid "Cannot create ReportContext. Programming bug?"
-msgstr "ReportContext oluşturulamıyor. Hatalı programlama mı?"
-
-msgid "_No"
-msgstr "_Hayır"
-
-msgid "_Open"
-msgstr "_Aç"
-
-msgid "Open the report with your web browser?"
-msgstr "Raporu web tarayıcınızla açın?"
-
-msgid "Generating report..."
-msgstr "Rapor üretiliyor ..."
-
-msgid "Report saved."
-msgstr "Rapor kaydedildi."
-
-msgid "Error while creating the report."
-msgstr "Rapor oluşturulurken hata oluştu."
-
-msgid ""
-"<big><b>Generate Report</b></big>\n"
-"Please choose the information that you wish to view in your report:"
-msgstr ""
-"<big><b>Rapor Oluştur</b></big>\n"
-"Lütfen raporunuzda görmek istediğiniz bilgileri seçin:"
-
-msgid "Select _None"
-msgstr "Seçim _Yok"
-
-msgid "Select _All"
-msgstr "_Tümünü Seç"
-
-msgid "_Cancel"
-msgstr "İ_ptal"
-
-msgid "_Generate"
-msgstr "_Oluştur"
-
-msgid "Enter text to search, double-click to select all"
-msgstr "Aramak istediğiniz metni girin, tümünü seçmek için çift tıklayın"
-
-msgid "Search not available"
-msgstr "Arama özelliği kullanılamıyor"
-
-msgid "Benchmark"
-msgstr "Karşılaştırma"
-
-msgid "Dismiss"
-msgstr "Kapat"
-
-#, c-format
-msgid "%s - System Information and Benchmark"
-msgstr "%s - Sistem Bilgileri ve Karşılaştırma"
-
-msgid "Starting..."
-msgstr ""
-
-#, c-format
-msgid ""
-"<b>Hardinfo2 not packaged correctly</b>\n"
-"\n"
-"Missing packages:\n"
-"\n"
-"%s\n"
-"\n"
-"Please fix by installing manually"
-msgstr ""
-"<b>Hardinfo2 doğru şekilde paketlenmemiş</b>\n"
-"\n"
-"Eksik paketler:\n"
-"\n"
-"%s\n"
-"\n"
-"Lütfen manuel olarak yükleyerek düzeltin"
-
-msgid "Copy selected row"
-msgstr "Seçili satırı kopyala"
-
-msgid "Copy all rows"
-msgstr "Tüm satırları kopyala"
-
-msgid "Copy all text"
-msgstr "Tüm metni kopyala"
-
-msgid "Network"
-msgstr "Ağ"
-
-msgid "URL"
-msgstr "URL"
-
-msgid "Support URL"
-msgstr "Destek URL"
-
-msgid "Wikipedia"
-msgstr "Wikipedia"
-
-#, c-format
-msgid "<b>%s → Summary</b>"
-msgstr "<b>%s → Özet</b>"
-
-msgid "Updating..."
-msgstr "Güncelleniyor..."
-
-msgid "Progress"
-msgstr "İlerleme"
-
-msgid "Name"
-msgstr "İsim"
-
-msgid "Extra1"
-msgstr "Ek1"
-
-msgid "Extra2"
-msgstr "Ek2"
-
-msgid "Value"
-msgstr "Değer"
-
-msgid "_Close"
-msgstr "_Kapat"
-
-msgid ""
-"<big><b>Synchronize with Central Database</b></big>\n"
-"The following information may be synchronized\n"
-"with the HardInfo2 central database."
-msgstr ""
-"<big><b>Merkez Veritabanı ile Eşzamanla</b></big>\n"
-"Aşağıdaki bilgiler HardInfo2 merkezi veri tabanı ile eşzamanlanır."
-
-msgid ""
-"<big><b>Synchronizing</b></big>\n"
-"This may take some time."
-msgstr ""
-"<big><b>Eşzamanlanıyor</b></big>\n"
-"Bu biraz zaman alabilir."
-
-msgid "(canceled)"
-msgstr "(iptal edildi)"
-
-msgid "(failed)"
-msgstr "(hatalı)"
-
-msgid "Send benchmark results"
-msgstr "Karşılaştırma sonucunu gönder"
-
-msgid "User Note "
-msgstr "Kullanıcı Notu "
-
-msgid "Leave it default/blank or see "
-msgstr "Varsayılan/boş bırakın veya bakın "
-
-msgid "User Guide"
-msgstr "Kullanıcı Kılavuzu"
-
-msgid "Privacy Policy"
-msgstr "Gizlilik İlkesi"
-
-#, c-format
-msgid "Synchronizing: %s"
-msgstr "Eşitleniyor: %s"
+msgid "RAM"
+msgstr "RAM"
 
 msgid "This Machine"
 msgstr "Bu Makine"
@@ -766,37 +498,14 @@ msgstr "CPU Yapılandırması"
 msgid "CPU"
 msgstr "İşlemci"
 
-#, c-format
-msgid "Benchmarking: <b>%s</b>."
-msgstr "Karşılaştırılıyor: <b>%s</b>."
-
-#, c-format
-msgid "Benchmarking: %s"
-msgstr "Karşılaştırma: %s"
-
-msgid ""
-"Please do not move your mouse\n"
-"or press any keys."
-msgstr ""
-"Lütfen farenizi hareket ettirmeyin\n"
-"veya herhangi bir tuşa basmayın."
-
-msgid "_Stop"
-msgstr "_Durdur"
-
 msgid "Benchmarks"
 msgstr "Kıyaslamalar"
 
 msgid "Perform tasks and compare with other systems"
 msgstr "Görevleri yerine getir ve diğer sistemler ile karşılaştır"
 
-msgid "Receive benchmark results"
-msgstr "Karşılaştırma sonuçlarını al"
-
-#. !/ Used for an unknown value. Having it in only one place cleans up the .po
-#. * line references
-msgid "(Unknown)"
-msgstr "(Bilinmeyen)"
+msgid "Benchmark comparisons"
+msgstr "Karşılaştırmalı testler"
 
 msgid "MHz"
 msgstr "MHz"
@@ -825,12 +534,10 @@ msgid_plural "%d NUMA nodes"
 msgstr[0] "%d NUMA düğümü"
 msgstr[1] "%d NUMA düğümü"
 
-#. !/NP procs; NC cores across NN nodes; NT threads
 #, c-format
 msgid "%s; %s across %s; %s"
 msgstr "%s; %s / %s; %s"
 
-#. !/NP procs; NC cores; NT threads
 #, c-format
 msgid "%s; %s; %s"
 msgstr "%s; %s; %s"
@@ -899,6 +606,9 @@ msgstr "Bellek"
 
 msgid "Pointer Size"
 msgstr "İşaretçi Boyutu"
+
+msgid "Benchmark"
+msgstr "Karşılaştırma"
 
 msgid "Result"
 msgstr "Sonuç"
@@ -1202,6 +912,9 @@ msgstr "Alan"
 msgid "Description"
 msgstr "Tanım"
 
+msgid "Value"
+msgstr "Değer"
+
 msgid "Virtual (Xen)"
 msgstr "Sanal (Xen)"
 
@@ -1400,6 +1113,9 @@ msgstr "CPU Güvenlik Açıkları"
 
 msgid "Loaded Modules"
 msgstr "Yüklü Modüller"
+
+msgid "Name"
+msgstr "İsim"
 
 msgid "Date & Time"
 msgstr "Tarih & Zaman"
@@ -1903,14 +1619,10 @@ msgstr "Sürüm: "
 msgid "MATE Desktop Environment "
 msgstr "MATE Masaüstü Ortamı "
 
-msgid "Not X11"
-msgstr ""
-
 #, c-format
 msgid "Unknown (Window Manager: %s)"
 msgstr "Bilinmeyen (Pencere Yöneticisi: %s)"
 
-#. !/{desktop environment} on {session type}
 #, c-format
 msgid "%s on %s"
 msgstr "%s de %s"
@@ -1936,21 +1648,17 @@ msgstr "Kısmen etkin (mmap tabanı+yığın+VDSO tabanı)"
 msgid "Fully enabled (mmap base+stack+VDSO base+heap)"
 msgstr "Tamamen etkin (mmap tabanı+yığın+VDSO tabanı+yığın)"
 
-#. !/bits of entropy for rng (0)
 msgid "(None or not available)"
 msgstr "(Yok veya uygun değil)"
 
-#. !/bits of entropy for rng (low/poor value)
 #, c-format
 msgid "%d bits (low)"
 msgstr "%d bit (düşük)"
 
-#. !/bits of entropy for rng (medium value)
 #, c-format
 msgid "%d bits (medium)"
 msgstr "%d bit (orta)"
 
-#. !/bits of entropy for rng (high/good value)
 #, c-format
 msgid "%d bits (healthy)"
 msgstr "%d bit (yüksek)"
@@ -2096,223 +1804,179 @@ msgstr "BogoMips"
 msgid "Byte Order"
 msgstr "Bayt Sırası"
 
-#. !/flag:swp
 msgctxt "arm-flag"
 msgid "SWP instruction (atomic read-modify-write)"
 msgstr "SWP talimatı (atomik okuma-değiştirme-yazma)"
 
-#. !/flag:half
 msgctxt "arm-flag"
 msgid "Half-word loads and stores"
 msgstr "Yarım kelime yüklemeleri ve depolar"
 
-#. !/flag:thumb
 msgctxt "arm-flag"
 msgid "Thumb (16-bit instruction set)"
 msgstr "Başparmak (16 bit komut seti)"
 
-#. !/flag:26bit
 msgctxt "arm-flag"
 msgid "26-Bit Model (Processor status register folded into program counter)"
 msgstr "26 Bit Modeli (İşlemci durum kaydı program sayacına katlanmış)"
 
-#. !/flag:fastmult
 msgctxt "arm-flag"
 msgid "32x32->64-bit multiplication"
 msgstr "32x32-> 64-bit çarpma"
 
-#. !/flag:fpa
 msgctxt "arm-flag"
 msgid "Floating point accelerator"
 msgstr "Kayan nokta hızlandırıcı"
 
-#. !/flag:vfp
 msgctxt "arm-flag"
 msgid "VFP (early SIMD vector floating point instructions)"
 msgstr "VFP (erken SIMD vektör kayan nokta talimatları)"
 
-#. !/flag:edsp
 msgctxt "arm-flag"
 msgid "DSP extensions (the 'e' variant of the ARM9 CPUs, and all others above)"
 msgstr "DSP uzantıları (ARM9 CPU'ların 'e' çeşidi ve yukarıdakilerin tümü)"
 
-#. !/flag:java
 msgctxt "arm-flag"
 msgid "Jazelle (Java bytecode accelerator)"
 msgstr "Jazelle (Java bayt kodu hızlandırıcı)"
 
-#. !/flag:iwmmxt
 msgctxt "arm-flag"
 msgid "SIMD instructions similar to Intel MMX"
 msgstr "Intel MMX'e benzer SIMD talimatları"
 
-#. !/flag:crunch
 msgctxt "arm-flag"
 msgid "MaverickCrunch coprocessor (if kernel support enabled)"
 msgstr "MaverickCrunch yardımcı işlemcisi (çekirdek desteği etkinse)"
 
-#. !/flag:thumbee
 msgctxt "arm-flag"
 msgid "ThumbEE"
 msgstr "ThumbEE"
 
-#. !/flag:neon
 msgctxt "arm-flag"
 msgid "Advanced SIMD/NEON on AArch32"
 msgstr "AArch32'de gelişmiş SIMD / NEON"
 
-#. !/flag:evtstrm
 msgctxt "arm-flag"
 msgid "Kernel event stream using generic architected timer"
 msgstr "Genel mimarili zamanlayıcı kullanan çekirdek olay akışı"
 
-#. !/flag:vfpv3
 msgctxt "arm-flag"
 msgid "VFP version 3"
 msgstr "VFP sürüm 3"
 
-#. !/flag:vfpv3d16
 msgctxt "arm-flag"
 msgid "VFP version 3 with 16 D-registers"
 msgstr "16 D-yazmaçlı VFP sürüm 3"
 
-#. !/flag:vfpv4
 msgctxt "arm-flag"
 msgid "VFP version 4 with fast context switching"
 msgstr "Hızlı içerik değiştirme özelliğine sahip VFP sürüm 4"
 
-#. !/flag:vfpd32
 msgctxt "arm-flag"
 msgid "VFP with 32 D-registers"
 msgstr "32 D kayıtlı VFP"
 
-#. !/flag:tls
 msgctxt "arm-flag"
 msgid "TLS register"
 msgstr "TLS kaydı"
 
-#. !/flag:idiva
 msgctxt "arm-flag"
 msgid "SDIV and UDIV hardware division in ARM mode"
 msgstr "ARM modunda SDIV ve UDIV donanım bölümü"
 
-#. !/flag:idivt
 msgctxt "arm-flag"
 msgid "SDIV and UDIV hardware division in Thumb mode"
 msgstr "Başparmak modunda SDIV ve UDIV donanım bölümü"
 
-#. !/flag:lpae
 msgctxt "arm-flag"
 msgid "40-bit Large Physical Address Extension"
 msgstr "40 bit Büyük Fiziksel Adres Uzantısı"
 
-#. !/flag:pmull
 msgctxt "arm-flag"
 msgid "64x64->128-bit F2m multiplication (arch>=8)"
 msgstr "64x64-> 128-bit F2m çarpma (arch> 8)"
 
-#. !/flag:aes
 msgctxt "arm-flag"
 msgid "Crypto:AES (arch>=8)"
 msgstr "Kripto: AES (arch> 8)"
 
-#. !/flag:sha1
 msgctxt "arm-flag"
 msgid "Crypto:SHA1 (arch>=8)"
 msgstr "Kripto: SHA1 (arch> 8)"
 
-#. !/flag:sha2
 msgctxt "arm-flag"
 msgid "Crypto:SHA2 (arch>=8)"
 msgstr "Kripto: SHA2 (arch> 8)"
 
-#. !/flag:crc32
 msgctxt "arm-flag"
 msgid "CRC32 checksum instructions (arch>=8)"
 msgstr "CRC32 sağlama toplamı talimatları (arch> 8)"
 
-#. !/flag:fp
 msgctxt "arm-flag"
 msgid "Floating-point on AArch64 (arch>=8)"
 msgstr "AArch64'te kayan nokta (arch>=8)"
 
-#. !/flag:asimd
 msgctxt "arm-flag"
 msgid "Advanced SIMD/NEON on AArch64 (arch>=8)"
 msgstr "AArch64'te gelişmiş SIMD / NEON (arch> 8)"
 
-#. !/flag:atomics
 msgctxt "arm-flag"
 msgid "Atomic instructions on AArch64 (arch>=8)"
 msgstr "AArch64 (arch>=8) üzerindeki atomik talimatlar"
 
-#. !/flag:fphp
 msgctxt "arm-flag"
 msgid "Half precision floating point on AArch64 (arch>=8)"
 msgstr "AArch64'te (arch>=8) yarı hassasiyetli kayan nokta"
 
-#. !/flag:asimdhp
 msgctxt "arm-flag"
 msgid "Advanced SIMD with BFloat16 on AArch64 (arch>=8)"
 msgstr "AArch64 (arch>=8) üzerinde BFloat16 ile Gelişmiş SIMD"
 
-#. !/flag:cpuid
 msgctxt "arm-flag"
 msgid "CPU features can be read on AArch64 (arch>=8)"
 msgstr "CPU özellikleri AArch64 (arch>=8) üzerinde okunabilir"
 
-#. !/flag:asimdrdm
 msgctxt "arm-flag"
 msgid "Advanced SIMD rounding Double MulAcc on AArch64 (arch>=8)"
 msgstr "Gelişmiş SIMD yuvarlama AArch64'te Double MulAcc (arch>=8)"
 
-#. !/flag:jscvt
 msgctxt "arm-flag"
 msgid "JacaScript conversion on AArch64 (arch>=8)"
 msgstr "AArch64 (arch>=8) üzerinde JavaScript dönüşümü"
 
-#. !/flag:fcma
 msgctxt "arm-flag"
 msgid "Complex number SIMD on AArch64 (arch>=8)"
 msgstr "AArch64 üzerinde karmaşık sayı SIMD (arch>=8)"
 
-#. !/flag:lrcpc
 msgctxt "arm-flag"
 msgid "Weak release consistency on AArch64 (arch>=8)"
 msgstr "AArch64'te (arch>=8) zayıf sürüm tutarlılığı"
 
-#. !/flag:dcpop
 msgctxt "arm-flag"
 msgid "Data cache clean to Point of Persistence on AArch64 (arch>=8)"
 msgstr ""
 "AArch64 (arch>=8) üzerinde Kalıcılık Noktasına kadar veri önbelleği temizliği"
 
-#. !/flag:sha3
 msgctxt "arm-flag"
 msgid "SHA-3 instructions on AArch64 (arch>=8)"
 msgstr "AArch64 (arch>=8) üzerindeki SHA-3 talimatları"
 
-#. !/flag:sm3
 msgctxt "arm-flag"
 msgid "SM3 instructions on AArch64 (arch>=8)"
 msgstr "AArch64 (arch>=8) üzerindeki SM3 talimatları"
 
-#. !/flag:sm4
 msgctxt "arm-flag"
 msgid "SM4 instructions on AArch64 (arch>=8)"
 msgstr "AArch64 (arch>=8) üzerindeki SM4 talimatları"
 
-#. !/flag:asimddp
 msgctxt "arm-flag"
 msgid "SIMD Dot Product on AArch64 (arch>=8)"
 msgstr "AArch64 (arch>=8) üzerinde SIMD Nokta Ürünü"
 
-#. !/flag:sha512
 msgctxt "arm-flag"
 msgid "SHA512 instructions on AArch64 (arch>=8)"
 msgstr "AArch64 (arch>=8) üzerindeki SHA512 talimatları"
 
-#. !/flag:sve
 msgctxt "arm-flag"
 msgid "Scalable Vector Extension on AArch64 (arch>=8)"
 msgstr "AArch64'te Ölçeklenebilir Vektör Uzantısı (arch>=8)"
@@ -2446,7 +2110,23 @@ msgid ""
 "Manufacturer=%s\n"
 "Model Number=%s\n"
 "Serial Number=%s\n"
-msgstr "\n[Pil: %s]\nDurum=%s\nKapasite=%s%% / %s\nPil Gücü=%.0f W\nKalan Süre=%02ds %02dd\nPil Sağlığı=%.0f%%\nTasarım Tam Enerjisi=%.3f Wh\nMevcut Tam Enerjisi=%.3f Wh\nTasarım Tam Kapasitesi=%.3f Ah\nMevcut Tam Kapasitesi=%.3f Ah\nVoltaj Tasarımı=%.3f V\nPil Teknolojisi=%s\nÜretici=%s\nModel Numarası=%s\nSeri Numarası=%s\n"
+msgstr ""
+"\n"
+"[Pil: %s]\n"
+"Durum=%s\n"
+"Kapasite=%s%% / %s\n"
+"Pil Gücü=%.0f W\n"
+"Kalan Süre=%02ds %02dd\n"
+"Pil Sağlığı=%.0f%%\n"
+"Tasarım Tam Enerjisi=%.3f Wh\n"
+"Mevcut Tam Enerjisi=%.3f Wh\n"
+"Tasarım Tam Kapasitesi=%.3f Ah\n"
+"Mevcut Tam Kapasitesi=%.3f Ah\n"
+"Voltaj Tasarımı=%.3f V\n"
+"Pil Teknolojisi=%s\n"
+"Üretici=%s\n"
+"Model Numarası=%s\n"
+"Seri Numarası=%s\n"
 
 #, c-format
 msgid ""
@@ -3181,6 +2861,9 @@ msgstr "Arayüz sinyal seviyeleri"
 msgid "Configuration type"
 msgstr "Yapılandırma türü"
 
+msgid "Refresh"
+msgstr "Yenile"
+
 msgid "Timings"
 msgstr "Zamanlamalar"
 
@@ -3735,102 +3418,82 @@ msgstr "En yüksek Frekans"
 msgid "Package Information"
 msgstr "Paket Bilgisi"
 
-#. !/flag:fpu
 msgctxt "x86-flag"
 msgid "Onboard FPU (floating point support)"
 msgstr "Yerleşik FPU (kayan nokta desteği)"
 
-#. !/flag:vme
 msgctxt "x86-flag"
 msgid "Virtual 8086 mode enhancements"
 msgstr "Sanal 8086 modu geliştirmeleri"
 
-#. !/flag:de
 msgctxt "x86-flag"
 msgid "Debugging Extensions (CR4.DE)"
 msgstr "Uzantılarda Hata Ayıklama (CR4.DE)"
 
-#. !/flag:pse
 msgctxt "x86-flag"
 msgid "Page Size Extensions (4MB memory pages)"
 msgstr "Sayfa Boyutu Uzantıları (4MB bellek sayfaları)"
 
-#. !/flag:tsc
 msgctxt "x86-flag"
 msgid "Time Stamp Counter (RDTSC)"
 msgstr "Zaman Damgası Sayacı (RDTSC)"
 
-#. !/flag:msr
 msgctxt "x86-flag"
 msgid "Model-Specific Registers (RDMSR, WRMSR)"
 msgstr "Modele Özgü Kayıtlar (RDMSR, WRMSR)"
 
-#. !/flag:pae
 msgctxt "x86-flag"
 msgid "Physical Address Extensions (support for more than 4GB of RAM)"
 msgstr "Fiziksel Adres Uzantıları (4GB'dan fazla RAM desteği)"
 
-#. !/flag:mce
 msgctxt "x86-flag"
 msgid "Machine Check Exception"
 msgstr "Makine Kontrolü İstisnası"
 
-#. !/flag:cx8
 msgctxt "x86-flag"
 msgid "CMPXCHG8 instruction (64-bit compare-and-swap)"
 msgstr "CMPXCHG8 talimatı (64-bit karşılaştırma ve değiştirme)"
 
-#. !/flag:apic
 msgctxt "x86-flag"
 msgid "Onboard APIC"
 msgstr "Yerleşik APIC"
 
-#. !/flag:sep
 msgctxt "x86-flag"
 msgid "SYSENTER/SYSEXIT"
 msgstr "SİS GİRİŞ/SİS ÇIKIŞ"
 
-#. !/flag:mtrr
 msgctxt "x86-flag"
 msgid "Memory Type Range Registers"
 msgstr "Bellek Tipi Aralık Kayıtları"
 
-#. !/flag:pge
 msgctxt "x86-flag"
 msgid "Page Global Enable (global bit in PDEs and PTEs)"
 msgstr "Sayfa Genel Etkinleştir (Pde'lerde ve Pte'lerde genel bit)"
 
-#. !/flag:mca
 msgctxt "x86-flag"
 msgid "Machine Check Architecture"
 msgstr "Makine Kontrol Mimarisi"
 
-#. !/flag:cmov
 msgctxt "x86-flag"
 msgid "CMOV instructions (conditional move) (also FCMOV)"
 msgstr "CMOV talimatları (koşullu hareket) (ayrıca FCMOV)"
 
-#. !/flag:pat
 msgctxt "x86-flag"
 msgid "Page Attribute Table"
 msgstr "Sayfa Öznitelik Tablosu"
 
-#. !/flag:pse36
 msgctxt "x86-flag"
 msgid "36-bit PSEs (huge pages)"
 msgstr "36 bit PSE'ler (büyük sayfalar)"
 
-#. !/flag:pn
 msgctxt "x86-flag"
 msgid "Processor serial number"
 msgstr "İşlemci seri numarası"
 
-#. !/flag:clflush
 msgctxt "x86-flag"
 msgid "Cache Line Flush instruction"
 msgstr "Önbellek Hat Temizleme talimatı"
 
-#. !/flag:dts
 msgctxt "x86-flag"
 msgid ""
 "Debug Store (buffer for debugging and profiling instructions), or "
@@ -3839,47 +3502,38 @@ msgstr ""
 "Hata Ayıklama Deposu (hata ayıklama ve profil oluşturma talimatları için "
 "arabellek) veya alternatif olarak: dijital sıcaklık sensörü"
 
-#. !/flag:acpi
 msgctxt "x86-flag"
 msgid "ACPI via MSR (temperature monitoring and clock speed modulation)"
 msgstr "MSR aracılığıyla ACPI (sıcaklık izleme ve saat hızı modülasyonu)"
 
-#. !/flag:mmx
 msgctxt "x86-flag"
 msgid "Multimedia Extensions"
 msgstr "Multimedya Uzantıları"
 
-#. !/flag:fxsr
 msgctxt "x86-flag"
 msgid "FXSAVE/FXRSTOR, CR4.OSFXSR"
 msgstr "FXSAVE/FXRSTOR, CR4.OSFXSR"
 
-#. !/flag:sse
 msgctxt "x86-flag"
 msgid "Intel SSE vector instructions"
 msgstr "Intel SSE vektör talimatları"
 
-#. !/flag:sse2
 msgctxt "x86-flag"
 msgid "SSE2"
 msgstr "SSE2"
 
-#. !/flag:ss
 msgctxt "x86-flag"
 msgid "CPU self snoop"
 msgstr "CPU kendini gözetleme"
 
-#. !/flag:ht
 msgctxt "x86-flag"
 msgid "Hyper-Threading"
 msgstr "Yüksek-İş parçacığı"
 
-#. !/flag:tm
 msgctxt "x86-flag"
 msgid "Automatic clock control (Thermal Monitor)"
 msgstr "Otomatik saat kontrolü (Sıcaklık Monitör)"
 
-#. !/flag:ia64
 msgctxt "x86-flag"
 msgid ""
 "Intel Itanium Architecture 64-bit (not to be confused with Intel's 64-bit "
@@ -3889,204 +3543,164 @@ msgstr ""
 "mimarisiyle veya işaret lm ile gösterilen “AMD64” bitiyle "
 "karıştırılmamalıdır)"
 
-#. !/flag:pbe
 msgctxt "x86-flag"
 msgid "Pending Break Enable (PBE# pin) wakeup support"
 msgstr "Beklemede Arayı Etkinleştirme (PBE # pin) uyandırma desteği"
 
-#. !/flag:syscall
 msgctxt "x86-flag"
 msgid "SYSCALL (Fast System Call) and SYSRET (Return From Fast System Call)"
 msgstr ""
 "SYSCALL (Hızlı Sistem Çağrısı) ve SYSRET (Hızlı Sistem Çağrısından Dönüş)"
 
-#. !/flag:mp
 msgctxt "x86-flag"
 msgid "Multiprocessing Capable."
 msgstr "Çoklu İşlem Yeteneği."
 
-#. !/flag:nx
 msgctxt "x86-flag"
 msgid "Execute Disable"
 msgstr "Devre Dışı Bırak"
 
-#. !/flag:mmxext
 msgctxt "x86-flag"
 msgid "AMD MMX extensions"
 msgstr "AMD MMX uzantıları"
 
-#. !/flag:fxsr_opt
 msgctxt "x86-flag"
 msgid "FXSAVE/FXRSTOR optimizations"
 msgstr "FXSAVE / FXRSTOR optimizasyonları"
 
-#. !/flag:pdpe1gb
 msgctxt "x86-flag"
 msgid "One GB pages (allows hugepagesz=1G)"
 msgstr "Bir GB sayfa (büyüksayfalar = 1G'ye izin verir)"
 
-#. !/flag:rdtscp
 msgctxt "x86-flag"
 msgid "Read Time-Stamp Counter and Processor ID"
 msgstr "Zaman Damgası Sayacını ve İşlemci Kimliğini Oku"
 
-#. !/flag:lm
 msgctxt "x86-flag"
 msgid "Long Mode (x86-64: amd64, also known as Intel 64, i.e. 64-bit capable)"
 msgstr ""
 "Uzun Mod (x86-64: amd64, Intel 64 olarak da bilinir, yani 64 bit özellikli)"
 
-#. !/flag:3dnow
 msgctxt "x86-flag"
 msgid "3DNow! (AMD vector instructions, competing with Intel's SSE1)"
 msgstr "3BŞimdi! (Intel'in SSE1 ile rekabet eden AMD vektör talimatları)"
 
-#. !/flag:3dnowext
 msgctxt "x86-flag"
 msgid "AMD 3DNow! extensions"
 msgstr "AMD 3BŞimdi! uzantıları"
 
-#. !/flag:recovery
 msgctxt "x86-flag"
 msgid "CPU in recovery mode"
 msgstr "Kurtarma modunda CPU"
 
-#. !/flag:longrun
 msgctxt "x86-flag"
 msgid "Longrun power control"
 msgstr "Uzun süreli güç kontrolü"
 
-#. !/flag:lrti
 msgctxt "x86-flag"
 msgid "LongRun table interface"
 msgstr "Uzun koşu tablo arayüzü"
 
-#. !/flag:cxmmx
 msgctxt "x86-flag"
 msgid "Cyrix MMX extensions"
 msgstr "Cyrix MMX uzantıları"
 
-#. !/flag:k6_mtrr
 msgctxt "x86-flag"
 msgid "AMD K6 nonstandard MTRRs"
 msgstr "AMD K6 standart olmayan MTRR'ler"
 
-#. !/flag:cyrix_arr
 msgctxt "x86-flag"
 msgid "Cyrix ARRs (= MTRRs)"
 msgstr "Cyrix ARRs (= MTRRs)"
 
-#. !/flag:centaur_mcr
 msgctxt "x86-flag"
 msgid "Centaur MCRs (= MTRRs)"
 msgstr "Centaur MCRs (= MTRRs)"
 
-#. !/flag:constant_tsc
 msgctxt "x86-flag"
 msgid "TSC ticks at a constant rate"
 msgstr "TSC sabit bir oranda geçiyor"
 
-#. !/flag:up
 msgctxt "x86-flag"
 msgid "SMP kernel running on UP"
 msgstr "UP'de çalışan SMP çekirdeği"
 
-#. !/flag:art
 msgctxt "x86-flag"
 msgid "Always-Running Timer"
 msgstr "Her Zaman Çalışan Zamanlayıcı"
 
-#. !/flag:arch_perfmon
 msgctxt "x86-flag"
 msgid "Intel Architectural PerfMon"
 msgstr "Intel Mimari PerfMon"
 
-#. !/flag:pebs
 msgctxt "x86-flag"
 msgid "Precise-Event Based Sampling"
 msgstr "Kesin Olay Bazlı Örnekleme"
 
-#. !/flag:bts
 msgctxt "x86-flag"
 msgid "Branch Trace Store"
 msgstr "Şube İzleme Mağazası"
 
-#. !/flag:rep_good
 msgctxt "x86-flag"
 msgid "rep microcode works well"
 msgstr "rep mikro kodu iyi çalışıyor"
 
-#. !/flag:acc_power
 msgctxt "x86-flag"
 msgid "AMD accumulated power mechanism"
 msgstr "AMD birikmiş güç mekanizması"
 
-#. !/flag:nopl
 msgctxt "x86-flag"
 msgid "The NOPL (0F 1F) instructions"
 msgstr "NOPL (0F 1F) talimatları"
 
-#. !/flag:xtopology
 msgctxt "x86-flag"
 msgid "cpu topology enum extensions"
 msgstr "cpu topolojisi numaralandırma uzantıları"
 
-#. !/flag:tsc_reliable
 msgctxt "x86-flag"
 msgid "TSC is known to be reliable"
 msgstr "TSC'nin güvenilir olduğu biliniyor"
 
-#. !/flag:nonstop_tsc
 msgctxt "x86-flag"
 msgid "TSC does not stop in C states"
 msgstr "TSC, C bölgelerinde durmuyor"
 
-#. !/flag:cpuid
 msgctxt "x86-flag"
 msgid "CPU has CPUID instruction itself"
 msgstr "CPU, kendi CPUID komutuna sahiptir"
 
-#. !/flag:extd_apicid
 msgctxt "x86-flag"
 msgid "has extended APICID (8 bits)"
 msgstr "genişletilmiş APICID (8 bit)"
 
-#. !/flag:amd_dcm
 msgctxt "x86-flag"
 msgid "multi-node processor"
 msgstr "çok düğümlü işlemci"
 
-#. !/flag:aperfmperf
 msgctxt "x86-flag"
 msgid "APERFMPERF"
 msgstr "APERFMPERF"
 
-#. !/flag:eagerfpu
 msgctxt "x86-flag"
 msgid "Non lazy FPU restore"
 msgstr "Tembel olmayan FPU geri yüklemesi"
 
-#. !/flag:nonstop_tsc_s3
 msgctxt "x86-flag"
 msgid "TSC doesn't stop in S3 state"
 msgstr "TSC S3 durumunda durmuyor"
 
-#. !/flag:tsc_known_freq
 msgctxt "x86-flag"
 msgid "TSC has known frequency"
 msgstr "TSC'nin bilinen bir frekansı vardır"
 
-#. !/flag:mce_recovery
 msgctxt "x86-flag"
 msgid "CPU has recoverable machine checks"
 msgstr "CPU'da kurtarılabilir makine kontrolleri var"
 
-#. !/flag:pni
 msgctxt "x86-flag"
 msgid "SSE-3 (\"Prescott New Instructions\")"
 msgstr "SSE-3 (“Prescott Yeni Talimatlar”)"
 
-#. !/flag:pclmulqdq
 msgctxt "x86-flag"
 msgid ""
 "Perform a Carry-Less Multiplication of Quadword instruction - accelerator "
@@ -4095,107 +3709,86 @@ msgstr ""
 "Quadword talimatının Carry-Less Çarpımını gerçekleştirin - GCM için "
 "hızlandırıcı)"
 
-#. !/flag:dtes64
 msgctxt "x86-flag"
 msgid "64-bit Debug Store"
 msgstr "64-bit Hata Ayıklama Deposu"
 
-#. !/flag:monitor
 msgctxt "x86-flag"
 msgid "Monitor/Mwait support (Intel SSE3 supplements)"
 msgstr "Monitor / Mwait desteği (Intel SSE3 ekleri)"
 
-#. !/flag:ds_cpl
 msgctxt "x86-flag"
 msgid "CPL Qual. Debug Store"
 msgstr "CPL Kalitesi Hata Ayıklama Deposu"
 
-#. !/flag:vmx
 msgctxt "x86-flag"
 msgid "Hardware virtualization, Intel VMX"
 msgstr "Donanım sanallaştırma, Intel VMX"
 
-#. !/flag:smx
 msgctxt "x86-flag"
 msgid "Safer mode TXT (TPM support)"
 msgstr "Daha güvenli mod TXT (TPM desteği)"
 
-#. !/flag:est
 msgctxt "x86-flag"
 msgid "Enhanced SpeedStep"
 msgstr "Gelişmiş Hız Adımı"
 
-#. !/flag:tm2
 msgctxt "x86-flag"
 msgid "Thermal Monitor 2"
 msgstr "Sıcaklık Monitörü 2"
 
-#. !/flag:ssse3
 msgctxt "x86-flag"
 msgid "Supplemental SSE-3"
 msgstr "Tamamlayıcı SSE-3"
 
-#. !/flag:cid
 msgctxt "x86-flag"
 msgid "Context ID"
 msgstr "Bağlam Kimliği"
 
-#. !/flag:sdbg
 msgctxt "x86-flag"
 msgid "silicon debug"
 msgstr "silikon hata ayıklama"
 
-#. !/flag:fma
 msgctxt "x86-flag"
 msgid "Fused multiply-add"
 msgstr "Kaynaşmış çarpma-ekleme"
 
-#. !/flag:cx16
 msgctxt "x86-flag"
 msgid "CMPXCHG16B"
 msgstr "CMPXCHG16B"
 
-#. !/flag:xtpr
 msgctxt "x86-flag"
 msgid "Send Task Priority Messages"
 msgstr "Görev Öncelikli Mesajları Gönderin"
 
-#. !/flag:pdcm
 msgctxt "x86-flag"
 msgid "Performance Capabilities"
 msgstr "Performans Yetenekleri"
 
-#. !/flag:pcid
 msgctxt "x86-flag"
 msgid "Process Context Identifiers"
 msgstr "İşlem Bağlam Tanımlayıcıları"
 
-#. !/flag:dca
 msgctxt "x86-flag"
 msgid "Direct Cache Access"
 msgstr "Doğrudan Önbellek Erişimi"
 
-#. !/flag:sse4_1
 msgctxt "x86-flag"
 msgid "SSE-4.1"
 msgstr "SSE-4.1"
 
-#. !/flag:sse4_2
 msgctxt "x86-flag"
 msgid "SSE-4.2"
 msgstr "SSE-4.2"
 
-#. !/flag:x2apic
 msgctxt "x86-flag"
 msgid "x2APIC"
 msgstr "x2APIC"
 
-#. !/flag:movbe
 msgctxt "x86-flag"
 msgid "Move Data After Swapping Bytes instruction"
 msgstr "Bayt Değiştirildikten Sonra Verileri Taşı talimatı"
 
-#. !/flag:popcnt
 msgctxt "x86-flag"
 msgid ""
 "Return the Count of Number of Bits Set to 1 instruction (Hamming weight, "
@@ -4208,130 +3801,105 @@ msgctxt "x86-flag"
 msgid "Tsc deadline timer"
 msgstr "Tsc son tarih zamanlayıcı"
 
-#. !/flag:aes
 msgctxt "x86-flag"
 msgid "Advanced Encryption Standard"
 msgstr "Gelişmiş Şifreleme Standardı"
 
-#. !/flag:aes-ni
 msgctxt "x86-flag"
 msgid "Advanced Encryption Standard (New Instructions)"
 msgstr "Gelişmiş Şifreleme Standardı (Yeni Talimatlar)"
 
-#. !/flag:xsave
 msgctxt "x86-flag"
 msgid "Save Processor Extended States: also provides XGETBY,XRSTOR,XSETBY"
 msgstr ""
 "İşlemci Genişletilmiş Durumlarını Kaydet: ayrıca XGETBY, XRSTOR, XSETBY "
 "sağlar"
 
-#. !/flag:avx
 msgctxt "x86-flag"
 msgid "Advanced Vector Extensions"
 msgstr "Gelişmiş Vektör Uzantıları"
 
-#. !/flag:f16c
 msgctxt "x86-flag"
 msgid "16-bit fp conversions (CVT16)"
 msgstr "16 bit fp dönüşümleri (CVT16)"
 
-#. !/flag:rdrand
 msgctxt "x86-flag"
 msgid "Read Random Number from hardware random number generator instruction"
 msgstr "Donanım rasgele sayı üreteci talimatından Rasgele Sayı okuyun"
 
-#. !/flag:hypervisor
 msgctxt "x86-flag"
 msgid "Running on a hypervisor"
 msgstr "Bir hiper yönetici üzerinde çalıştırma"
 
-#. !/flag:rng
 msgctxt "x86-flag"
 msgid "Random Number Generator present (xstore)"
 msgstr "Rastgele Sayı Üreticisi mevcut (xstore)"
 
-#. !/flag:rng_en
 msgctxt "x86-flag"
 msgid "Random Number Generator enabled"
 msgstr "Rastgele Sayı Üreticisi etkinleştirildi"
 
-#. !/flag:ace
 msgctxt "x86-flag"
 msgid "on-CPU crypto (xcrypt)"
 msgstr "CPU üzerinde kripto (xcrypt)"
 
-#. !/flag:ace_en
 msgctxt "x86-flag"
 msgid "on-CPU crypto enabled"
 msgstr "CPU üzerinde kripto etkin"
 
-#. !/flag:ace2
 msgctxt "x86-flag"
 msgid "Advanced Cryptography Engine v2"
 msgstr "Gelişmiş Şifreleme Motoru v2"
 
-#. !/flag:ace2_en
 msgctxt "x86-flag"
 msgid "ACE v2 enabled"
 msgstr "ACE v2 etkin"
 
-#. !/flag:phe
 msgctxt "x86-flag"
 msgid "PadLock Hash Engine"
 msgstr "PadLock Karma Motoru"
 
-#. !/flag:phe_en
 msgctxt "x86-flag"
 msgid "PHE enabled"
 msgstr "PHE etkin"
 
-#. !/flag:pmm
 msgctxt "x86-flag"
 msgid "PadLock Montgomery Multiplier"
 msgstr "PadLock Montgomery Çarpanı"
 
-#. !/flag:pmm_en
 msgctxt "x86-flag"
 msgid "PMM enabled"
 msgstr "PMM etkin"
 
-#. !/flag:lahf_lm
 msgctxt "x86-flag"
 msgid "Load AH from Flags (LAHF) and Store AH into Flags (SAHF) in long mode"
 msgstr ""
 "AH'yi Flags'den (LAHF) yükleyin ve AH'yi Flags'e (SAHF) uzun modda kaydedin"
 
-#. !/flag:cmp_legacy
 msgctxt "x86-flag"
 msgid "If yes HyperThreading not valid"
 msgstr "Evetse, HyperThreading geçerli değil"
 
-#. !/flag:svm
 msgctxt "x86-flag"
 msgid "\"Secure virtual machine\": AMD-V"
 msgstr "“Güvenli sanal makine“: AMD-V"
 
-#. !/flag:extapic
 msgctxt "x86-flag"
 msgid "Extended APIC space"
 msgstr "Genişletilmiş APIC alanı"
 
-#. !/flag:cr8_legacy
 msgctxt "x86-flag"
 msgid "CR8 in 32-bit mode"
 msgstr "32 bit modunda CR8"
 
-#. !/flag:abm
 msgctxt "x86-flag"
 msgid "Advanced Bit Manipulation"
 msgstr "Gelişmiş Bit Manipülasyonu"
 
-#. !/flag:sse4a
 msgctxt "x86-flag"
 msgid "SSE-4A"
 msgstr "SSE-4A"
 
-#. !/flag:misalignsse
 msgctxt "x86-flag"
 msgid ""
 "indicates if a GP exception is generated when some legacy SSE instructions "
@@ -4340,12 +3908,10 @@ msgstr ""
 "Şunu gösterir: Bazı eski SSE komutları hizalanmamış veriler üzerinde işlem "
 "yaptığında bir GP istisnası oluşturulup oluşturulmayacağını belirtir"
 
-#. !/flag:3dnowprefetch
 msgctxt "x86-flag"
 msgid "3DNow prefetch instructions"
 msgstr "3BŞimdi önceden getirme talimatları"
 
-#. !/flag:osvw
 msgctxt "x86-flag"
 msgid ""
 "indicates OS Visible Workaround, which allows the OS to work around "
@@ -4354,673 +3920,538 @@ msgstr ""
 "işletim Sisteminin işlemci hataları etrafında çalışmasına izin veren İşletim "
 "Sistemi Görünür Geçici Çözümünü belirtir."
 
-#. !/flag:ibs
 msgctxt "x86-flag"
 msgid "Instruction Based Sampling"
 msgstr "Talimat Tabanlı Örnekleme"
 
-#. !/flag:xop
 msgctxt "x86-flag"
 msgid "extended AVX instructions"
 msgstr "genişletilmiş AVX talimatları"
 
-#. !/flag:skinit
 msgctxt "x86-flag"
 msgid "SKINIT/STGI instructions"
 msgstr "SKINIT / STGI talimatları"
 
-#. !/flag:wdt
 msgctxt "x86-flag"
 msgid "Watchdog timer"
 msgstr "Watchdog zamanlayıcı"
 
-#. !/flag:lwp
 msgctxt "x86-flag"
 msgid "Light Weight Profiling"
 msgstr "Hafif Profilleme"
 
-#. !/flag:fma4
 msgctxt "x86-flag"
 msgid "4 operands MAC instructions"
 msgstr "4 işlenen MAC talimatları"
 
-#. !/flag:tce
 msgctxt "x86-flag"
 msgid "translation cache extension"
 msgstr "çeviri önbellek uzantısı"
 
-#. !/flag:nodeid_msr
 msgctxt "x86-flag"
 msgid "NodeId MSR"
 msgstr "NodeId MSR"
 
-#. !/flag:tbm
 msgctxt "x86-flag"
 msgid "Trailing Bit Manipulation"
 msgstr "Sondaki Bit Manipülasyonu"
 
-#. !/flag:topoext
 msgctxt "x86-flag"
 msgid "Topology Extensions CPUID leafs"
 msgstr "Topoloji Uzantıları CPUID yaprakları"
 
-#. !/flag:perfctr_core
 msgctxt "x86-flag"
 msgid "Core Performance Counter Extensions"
 msgstr "Çekirdek Performans Sayacı Uzantıları"
 
-#. !/flag:perfctr_nb
 msgctxt "x86-flag"
 msgid "NB Performance Counter Extensions"
 msgstr "NB Performans Sayacı Uzantıları"
 
-#. !/flag:bpext
 msgctxt "x86-flag"
 msgid "data breakpoint extension"
 msgstr "veri kesme noktası uzantısı"
 
-#. !/flag:ptsc
 msgctxt "x86-flag"
 msgid "performance time-stamp counter"
 msgstr "performans zaman damgası sayacı"
 
-#. !/flag:perfctr_l2
 msgctxt "x86-flag"
 msgid "L2 Performance Counter Extensions"
 msgstr "L2 Performans Sayacı Uzantıları"
 
-#. !/flag:mwaitx
 msgctxt "x86-flag"
 msgid "MWAIT extension (MONITORX/MWAITX)"
 msgstr "MWAIT uzantısı (MONITORX / MWAITX)"
 
-#. !/flag:cpb
 msgctxt "x86-flag"
 msgid "Intel CPUID Faulting"
 msgstr "Intel CPUID Hatası"
 
-#. !/flag:cpb
 msgctxt "x86-flag"
 msgid "AMD Core Performance Boost"
 msgstr "AMD Çekirdek Performans Artışı"
 
-#. !/flag:epb
 msgctxt "x86-flag"
 msgid "IA32_ENERGY_PERF_BIAS support"
 msgstr "IA32_ENERJİ_PERFORMANS_EĞİLİMİ desteği"
 
-#. !/flag:hw_pstate
 msgctxt "x86-flag"
 msgid "AMD HW-PState"
 msgstr "AMD HW-PState"
 
-#. !/flag:proc_feedback
 msgctxt "x86-flag"
 msgid "AMD ProcFeedbackInterface"
 msgstr "AMD Pro Geri Bildirim Arayüzü"
 
-#. !/flag:intel_pt
 msgctxt "x86-flag"
 msgid "Intel Processor Tracing"
 msgstr "Intel İşlemci İzleme"
 
-#. !/flag:pti
 msgctxt "x86-flag"
 msgid "Kernel PAge Table Isolation Enabled"
 msgstr "Çekirdek Sayfa Tablosu Yalıtımı Etkinleştirildi"
 
-#. !/flag:ibrs
 msgctxt "x86-flag"
 msgid "Set/clear IBRS on kernel entry/exit"
 msgstr "Çekirdek girişinde/çıkışında IBRS'yi ayarla/sıfırla"
 
-#. !/flag:ssbd
 msgctxt "x86-flag"
 msgid "Speculative Store Bypass Disable"
 msgstr "Tahmini Önbellek Atlaması Devre Dışı Bırakma"
 
-#. !/flag:ibrs
 msgctxt "x86-flag"
 msgid "Indirect Branch Restricted Speculation"
 msgstr "Dolaylı Şube Kısıtlı Tahmin"
 
-#. !/flag:ibpb
 msgctxt "x86-flag"
 msgid "Indirect Branch Prediction Barrier without guaranteed RSB flush"
 msgstr "Garantili RSB temizlemesi olmadan dolaylı dallanma tahmini engeli"
 
-#. !/flag:stibp
 msgctxt "x86-flag"
 msgid "Single Thread Indirect Branch Predictors"
 msgstr "Tek İş Parçacıklı Dolaylı Dallanma Tahminleyiciler"
 
-#. !/flag:ibrs_enhanced
 msgctxt "x86-flag"
 msgid "Enhanced IBRS"
 msgstr "Geliştirilmiş IBRS"
 
-#. !/flag:tpr_shadow
 msgctxt "x86-flag"
 msgid "Intel TPR Shadow"
 msgstr "Intel TPR Gölgesi"
 
-#. !/flag:vnmi
 msgctxt "x86-flag"
 msgid "Intel Virtual NMI"
 msgstr "Intel Sanal NMI"
 
-#. !/flag:flexpriority
 msgctxt "x86-flag"
 msgid "Intel FlexPriority"
 msgstr "Intel Flex Önceliği"
 
-#. !/flag:ept
 msgctxt "x86-flag"
 msgid "Intel Extended Page Table"
 msgstr "Intel Genişletilmiş Sayfa Tablosu"
 
-#. !/flag:vpid
 msgctxt "x86-flag"
 msgid "Intel Virtual Processor ID"
 msgstr "Intel Sanal İşlemci Kimliği"
 
-#. !/flag:vmmcall
 msgctxt "x86-flag"
 msgid "prefer VMMCALL to VMCALL"
 msgstr "VMMCALL'u VMCALL'a tercih edin"
 
-#. !/flag:ept_ad
 msgctxt "x86-flag"
 msgid "Intel Extended Page Table access-dirty bit"
 msgstr "Intel Genişletilmiş Sayfa Tablosu erişimi - değiştirilmiş bit"
 
-#. !/flag:avx512_bf16
 msgctxt "x86-flag"
 msgid "AVX512 BFLOAT16 instructions"
 msgstr "AVX512 BFLOAT16 komutları"
 
-#. !/flag:fsgsbase
 msgctxt "x86-flag"
 msgid "{RD/WR}{FS/GS}BASE instructions"
 msgstr "{RD/WR}{FS/GS}TABAN talimatları"
 
-#. !/flag:tsc_adjust
 msgctxt "x86-flag"
 msgid "TSC adjustment MSR"
 msgstr "TSC ayarı MSR"
 
-#. !/flag:sgx
 msgctxt "x86-flag"
 msgid "Software Guard Extensions"
 msgstr "Yazılım Güvenlik Uzantıları"
 
-#. !/flag:bmi1
 msgctxt "x86-flag"
 msgid "1st group bit manipulation extensions"
 msgstr "1. grup bit manipülasyon uzantıları"
 
-#. !/flag:hle
 msgctxt "x86-flag"
 msgid "Hardware Lock Elision"
 msgstr "Donanım Kilidi Elision"
 
-#. !/flag:avx2
 msgctxt "x86-flag"
 msgid "AVX2 instructions"
 msgstr "AVX2 talimatları"
 
-#. !/flag:smep
 msgctxt "x86-flag"
 msgid "Supervisor Mode Execution Protection"
 msgstr "Süpervizör Modu Yürütme Koruması"
 
-#. !/flag:bmi2
 msgctxt "x86-flag"
 msgid "2nd group bit manipulation extensions"
 msgstr "2. grup bit işleme uzantıları"
 
-#. !/flag:erms
 msgctxt "x86-flag"
 msgid "Enhanced REP MOVSB/STOSB"
 msgstr "Gelişmiş REP MOVSB / STOSB"
 
-#. !/flag:invpcid
 msgctxt "x86-flag"
 msgid "Invalidate Processor Context ID"
 msgstr "İşlemci Bağlam Kimliğini Geçersiz Kıl"
 
-#. !/flag:invpcid_single
 msgctxt "x86-flag"
 msgid "Invalidate Processor Context ID (Single)"
 msgstr "İşlemci Bağlam Kimliğini Geçersiz Kıl (Tekil)"
 
-#. !/flag:rtm
 msgctxt "x86-flag"
 msgid "Restricted Transactional Memory"
 msgstr "Sınırlandırılmış İşlem Belleği"
 
-#. !/flag:cqm
 msgctxt "x86-flag"
 msgid "Cache QoS Monitoring"
 msgstr "Önbellek QoS İzleme"
 
-#. !/flag:mpx
 msgctxt "x86-flag"
 msgid "Memory Protection Extension"
 msgstr "Bellek Koruma Uzantısı"
 
-#. !/flag:avx512f
 msgctxt "x86-flag"
 msgid "AVX-512 foundation"
 msgstr "AVX-512 temeli"
 
-#. !/flag:avx512dq
 msgctxt "x86-flag"
 msgid "AVX-512 Double/Quad instructions"
 msgstr "AVX-512 Çift / Dörtlü talimatlar"
 
-#. !/flag:rdseed
 msgctxt "x86-flag"
 msgid "The RDSEED instruction"
 msgstr "RDSEED talimatı"
 
-#. !/flag:adx
 msgctxt "x86-flag"
 msgid "The ADCX and ADOX instructions"
 msgstr "ADCX ve ADOX talimatları"
 
-#. !/flag:smap
 msgctxt "x86-flag"
 msgid "Supervisor Mode Access Prevention"
 msgstr "Gözetmen Modu Erişim Engelleme"
 
-#. !/flag:avx512ifma
 msgctxt "x86-flag"
 msgid "AVX-512 Integer Fused Multiply-Add instructions"
 msgstr "AVX-512 tamsayı birleşik çarpma-toplama komutları"
 
-#. !/flag:clflushopt
 msgctxt "x86-flag"
 msgid "CLFLUSHOPT instruction"
 msgstr "CLFLUSHOPT talimatı"
 
-#. !/flag:clwb
 msgctxt "x86-flag"
 msgid "CLWB instruction"
 msgstr "CLWB talimatı"
 
-#. !/flag:avx512pf
 msgctxt "x86-flag"
 msgid "AVX-512 Prefetch"
 msgstr "AVX-512 Ön Getirme"
 
-#. !/flag:avx512er
 msgctxt "x86-flag"
 msgid "AVX-512 Exponential and Reciprocal"
 msgstr "AVX-512 Üstel ve Karşılıklı"
 
-#. !/flag:avx512cd
 msgctxt "x86-flag"
 msgid "AVX-512 Conflict Detection"
 msgstr "AVX-512 Çakışma Algılama"
 
-#. !/flag:sha_ni
 msgctxt "x86-flag"
 msgid "SHA1/SHA256 Instruction Extensions"
 msgstr "SHA1 / SHA256 Talimat Uzantıları"
 
-#. !/flag:avx512bw
 msgctxt "x86-flag"
 msgid "AVX-512 Byte/Word instructions"
 msgstr "AVX-512 Bayt / Kelime talimatları"
 
-#. !/flag:avx512vl
 msgctxt "x86-flag"
 msgid "AVX-512 128/256 Vector Length extensions"
 msgstr "AVX-512 128/256 Vektör Uzunluğu uzantıları"
 
-#. !/flag:md_clear
 msgctxt "x86-flag"
 msgid "VERW clears CPU buffers"
 msgstr "VERW, CPU önbelleklerini temizler"
 
-#. !/flag:flush_l1d
 msgctxt "x86-flag"
 msgid "Flush L1D cache"
 msgstr "L1D önbelleğini temizle"
 
-#. !/flag:arch_capabilities
 msgctxt "x86-flag"
 msgid "IA32_ARCH_CAPABILITIES MSR (Intel)"
 msgstr "IA32_ARCH_CAPABILITIES MSR (Intel)"
 
-#. !/flag:xsaveopt
 msgctxt "x86-flag"
 msgid "Optimized XSAVE"
 msgstr "Optimize edilmiş XSAVE"
 
-#. !/flag:xsavec
 msgctxt "x86-flag"
 msgid "XSAVEC"
 msgstr "XSAVEC"
 
-#. !/flag:xgetbv1
 msgctxt "x86-flag"
 msgid "XGETBV with ECX = 1"
 msgstr "ECX = 1 ile XGETBV"
 
-#. !/flag:xsaves
 msgctxt "x86-flag"
 msgid "XSAVES/XRSTORS"
 msgstr "XSAVES/XRSTORS"
 
-#. !/flag:cqm_llc
 msgctxt "x86-flag"
 msgid "LLC QoS"
 msgstr "LLC QoS"
 
-#. !/flag:cqm_occup_llc
 msgctxt "x86-flag"
 msgid "LLC occupancy monitoring"
 msgstr "LLC doluluk izleme"
 
-#. !/flag:cqm_mbm_total
 msgctxt "x86-flag"
 msgid "LLC total MBM monitoring"
 msgstr "LLC toplam MBM izleme"
 
-#. !/flag:cqm_mbm_local
 msgctxt "x86-flag"
 msgid "LLC local MBM monitoring"
 msgstr "LLC yerel MBM izleme"
 
-#. !/flag:split_lock_detect
 msgctxt "x86-flag"
 msgid "AC for split lock"
 msgstr "Bölünmüş kilit için AC"
 
-#. !/flag:clzero
 msgctxt "x86-flag"
 msgid "CLZERO instruction"
 msgstr "CLZERO talimatı"
 
-#. !/flag:irperf
 msgctxt "x86-flag"
 msgid "instructions retired performance counter"
 msgstr "talimatlar emekli performans sayacı"
 
-#. !/flag:xsaveerptr
 msgctxt "x86-flag"
 msgid "Always save/restore FP error pointers"
 msgstr "FP hata işaretçilerini her zaman kaydedin/geri yükleyin"
 
-#. !/flag:wbnoinvd
 msgctxt "x86-flag"
 msgid "WBNOINVD instruction"
 msgstr "WBNOINVD komutu"
 
-#. !/flag:dtherm
 msgctxt "x86-flag"
 msgid "digital thermal sensor"
 msgstr "dijital sıcaklık sensörü"
 
-#. !/flag:ida
 msgctxt "x86-flag"
 msgid "Intel Dynamic Acceleration"
 msgstr "Intel Dinamik Hızlandırma"
 
-#. !/flag:arat
 msgctxt "x86-flag"
 msgid "Always Running APIC Timer"
 msgstr "Daima Çalışan APIC Zamanlayıcı"
 
-#. !/flag:pln
 msgctxt "x86-flag"
 msgid "Intel Power Limit Notification"
 msgstr "Intel Güç Sınırı Bildirimi"
 
-#. !/flag:pts
 msgctxt "x86-flag"
 msgid "Intel Package Thermal Status"
 msgstr "Intel Paket Sıcaklık Durumu"
 
-#. !/flag:hwp
 msgctxt "x86-flag"
 msgid "Intel Hardware P-states"
 msgstr "Intel Donanım P durumları"
 
-#. !/flag:hwp_notify
 msgctxt "x86-flag"
 msgid "HWP notification"
 msgstr "HWP bildirimi"
 
-#. !/flag:hwp_act_window
 msgctxt "x86-flag"
 msgid "HWP Activity Window"
 msgstr "HWP Etkinlik Penceresi"
 
-#. !/flag:hwp_epp
 msgctxt "x86-flag"
 msgid "HWP Energy Performance Preference"
 msgstr "HWP Enerji Performans Tercihi"
 
-#. !/flag:hwp_pkg_req
 msgctxt "x86-flag"
 msgid "HWP package-level request"
 msgstr "HWP paket düzeyinde istek"
 
-#. !/flag:npt
 msgctxt "x86-flag"
 msgid "AMD Nested Page Table support"
 msgstr "AMD İç İçe Sayfa Tablosu desteği"
 
-#. !/flag:lbrv
 msgctxt "x86-flag"
 msgid "AMD LBR Virtualization support"
 msgstr "AMD LBR Sanallaştırma desteği"
 
-#. !/flag:svm_lock
 msgctxt "x86-flag"
 msgid "AMD SVM locking MSR"
 msgstr "AMD SVM kilitleme MSR"
 
-#. !/flag:nrip_save
 msgctxt "x86-flag"
 msgid "AMD SVM next_rip save"
 msgstr "AMD SVM sonraki_rip kaydetme"
 
-#. !/flag:tsc_scale
 msgctxt "x86-flag"
 msgid "AMD TSC scaling support"
 msgstr "AMD TSC ölçeklendirme desteği"
 
-#. !/flag:vmcb_clean
 msgctxt "x86-flag"
 msgid "AMD VMCB clean bits support"
 msgstr "AMD VMCB temiz bit desteği"
 
-#. !/flag:flushbyasid
 msgctxt "x86-flag"
 msgid "AMD flush-by-ASID support"
 msgstr "AMD flush-by-ASID desteği"
 
-#. !/flag:decodeassists
 msgctxt "x86-flag"
 msgid "AMD Decode Assists support"
 msgstr "AMD Decode Assists desteği"
 
-#. !/flag:pausefilter
 msgctxt "x86-flag"
 msgid "AMD filtered pause intercept"
 msgstr "AMD filtreli duraklatma engellemesi"
 
-#. !/flag:pfthreshold
 msgctxt "x86-flag"
 msgid "AMD pause filter threshold"
 msgstr "AMD duraklatma filtresi eşiği"
 
-#. !/flag:avic
 msgctxt "x86-flag"
 msgid "Virtual Interrupt Controller"
 msgstr "Sanal Kesme Denetleyicisi"
 
-#. !/flag:v_vmsave_vmload
 msgctxt "x86-flag"
 msgid "Virtual VMSAVE VMLOAD"
 msgstr "Sanal VMSAVE VMLOAD"
 
-#. !/flag:avx512vbmi
 msgctxt "x86-flag"
 msgid "AVX512 Vector Bit Manipulation instructions"
 msgstr "AVX512 vektör bit işlemleri komutları"
 
-#. !/flag:umip
 msgctxt "x86-flag"
 msgid "User Mode Instruction Protection"
 msgstr "Kullanıcı Modu Komut Koruması"
 
-#. !/flag:pku
 msgctxt "x86-flag"
 msgid "Protection Keys for Userspace"
 msgstr "Kullanıcı Alanı için Koruma Anahtarları"
 
-#. !/flag:ospke
 msgctxt "x86-flag"
 msgid "OS Protection Keys Enable"
 msgstr "İşletim Sistemi Koruma Anahtarlarını Etkinleştir"
 
-#. !/flag:avx512_vbmi2
 msgctxt "x86-flag"
 msgid "Additional AVX512 Vector Bit Manipulation instructions"
 msgstr "Ek AVX512 vektör bit manipülasyonu komutu"
 
-#. !/flag:gfni
 msgctxt "x86-flag"
 msgid "Galois Field New instructions"
 msgstr "Galois Alanı: Yeni komutlar"
 
-#. !/flag:vaes
 msgctxt "x86-flag"
 msgid "Vector AES"
 msgstr "Vektör AES"
 
-#. !/flag:vpclmulqdq
 msgctxt "x86-flag"
 msgid "Carry-Less Multiplication Double QuadWord"
 msgstr "Daha Az Taşıma İşlemi Gerektiren Çarpma, Çift Dörtlü Kelime"
 
-#. !/flag:avx512_vnni
 msgctxt "x86-flag"
 msgid "Vector Neural Network Instructions"
 msgstr "Vektörsel Sinir Ağı Talimatları"
 
-#. !/flag:avx512_bitalg
 msgctxt "x86-flag"
 msgid "Support for VPOPCNT[B,W] and VPSHUF-BITQMB instructions"
 msgstr "VPOPCNT[B,W] ve VPSHUF-BITQMB talimatları için destek"
 
-#. !/flag:avx512_vpopcntdq
 msgctxt "x86-flag"
 msgid "POPCNT for vectors of DW/DQ"
 msgstr "DW/DQ vektörleri için POPCNT"
 
-#. !/flag:rdpid
 msgctxt "x86-flag"
 msgid "RDPID instruction"
 msgstr "RDPID talimatı"
 
-#. !/flag:sgx_lc
 msgctxt "x86-flag"
 msgid "Software Guard Extensions Launch Control"
 msgstr "Yazılım Korumalı Genişletmeler Başlatma Kontrolü"
 
-#. !/flag:overflow_recov
 msgctxt "x86-flag"
 msgid "MCA overflow recovery support"
 msgstr "MCA taşma kurtarma desteği"
 
-#. !/flag:succor
 msgctxt "x86-flag"
 msgid "uncorrectable error containment and recovery"
 msgstr "düzeltilemez hata önleme ve kurtarma"
 
-#. !/flag:smca
 msgctxt "x86-flag"
 msgid "Scalable MCA"
 msgstr "Ölçeklenebilir MCA"
 
-#. !/flag:fsrm
 msgctxt "x86-flag"
 msgid "Fast Short Rep Mov"
 msgstr "Hızlı, Kısa Tekrarlı Hareket"
 
-#. !/bug:f00f
 msgctxt "x86-flag"
 msgid "Intel F00F bug"
 msgstr "Intel F00F hatası"
 
-#. !/bug:fdiv
 msgctxt "x86-flag"
 msgid "FPU FDIV"
 msgstr "FPU FDIV"
 
-#. !/bug:coma
 msgctxt "x86-flag"
 msgid "Cyrix 6x86 coma"
 msgstr "Cyrix 6x86 coma"
 
-#. !/bug:tlb_mmatch
 msgctxt "x86-flag"
 msgid "AMD Erratum 383"
 msgstr "AMD Erratum 383"
 
-#. !/bug:apic_c1e
-#. !/bug:amd_e400
 msgctxt "x86-flag"
 msgid "AMD Erratum 400"
 msgstr "AMD Erratum 400"
 
-#. !/bug:11ap
 msgctxt "x86-flag"
 msgid "Bad local APIC aka 11AP"
 msgstr "Kötü yerel APIC, 11AP"
 
-#. !/bug:fxsave_leak
 msgctxt "x86-flag"
 msgid "FXSAVE leaks FOP/FIP/FOP"
 msgstr "FXSAVE FOP/FIP/FOP sızdırıyor"
 
-#. !/bug:clflush_monitor
 msgctxt "x86-flag"
 msgid "AAI65, CLFLUSH required before MONITOR"
 msgstr "AAI65, CLFLUSH MONITOR'dan önce gereklidir"
 
-#. !/bug:sysret_ss_attrs
 msgctxt "x86-flag"
 msgid "SYSRET doesn't fix up SS attrs"
 msgstr "SYSRET, SS özniteliklerini düzeltmiyor"
 
-#. !/bug:espfix
 msgctxt "x86-flag"
 msgid "IRET to 16-bit SS corrupts ESP/RSP high bits"
 msgstr "IRET to 16-bit SS, ESP/RSP yüksek bitlerini bozar"
 
-#. !/bug:null_seg
 msgctxt "x86-flag"
 msgid "Nulling a selector preserves the base"
 msgstr "Bir seçiciyi geçersiz kılmak, tabanı korur"
 
-#. !/bug:swapgs_fence
 msgctxt "x86-flag"
 msgid "SWAPGS without input dep on GS"
 msgstr "GS üzerinde giriş deposu olmayan SWAPGS"
 
-#. !/bug:monitor
 msgctxt "x86-flag"
 msgid "IPI required to wake up remote CPU"
 msgstr "Uzak CPU'yu uyandırmak için IPI gerekli"
 
-#. !/bug:cpu_insecure & bug:cpu_meltdown
 msgctxt "x86-flag"
 msgid ""
 "CPU is affected by meltdown attack and needs kernel page table isolation"
@@ -5028,172 +4459,139 @@ msgstr ""
 "CPU erime saldırısından etkilenir ve çekirdek sayfa tablosu izolasyonuna "
 "ihtiyaç duyar"
 
-#. !/bug:spectre_v1
 msgctxt "x86-flag"
 msgid "CPU is affected by Spectre variant 1 attack with conditional branches"
 msgstr "CPU, koşullu dallara sahip Hayalet varyant 1 saldırısından etkilenir"
 
-#. !/bug:spectre_v2
 msgctxt "x86-flag"
 msgid "CPU is affected by Spectre variant 2 attack with indirect branches"
 msgstr "CPU, dolaylı dallarla Hayalet varyant 2 saldırısından etkilenir"
 
-#. !/bug:spec_store_bypass
 msgctxt "x86-flag"
 msgid "CPU is affected by speculative store bypass attack"
 msgstr "CPU, spekülatif mağaza baypas saldırısından etkilenir"
 
-#. !/bug:l1tf
 msgctxt "x86-flag"
 msgid "CPU is affected by L1 Terminal Fault"
 msgstr "CPU, L1 Terminal Arızasından etkilenir"
 
-#. !/bug:mds
 msgctxt "x86-flag"
 msgid "CPU is affected by Microarchitectual data sampling"
 msgstr "CPU, mikro mimari veri örneklemesinden etkilenir"
 
-#. !/bug:swapgs
 msgctxt "x86-flag"
 msgid "CPU is affected by speculation through SWAPGS"
 msgstr "CPU, SWAPGS aracılığıyla yapılan tahminleme yoluyla etkileniyor"
 
-#. !/bug:itlb_multihit
 msgctxt "x86-flag"
 msgid "CPU may incur MCE during certain page attribute changes"
 msgstr ""
 "CPU, belirli sayfa öznitelik değişiklikleri sırasında MCE hatası verebilir"
 
-#. !/bug:srbds
 msgctxt "x86-flag"
 msgid "CPU may leak RNG bits if not mitigated"
 msgstr ""
 "CPU, gerekli önlemler alınmazsa rastgele sayı üreteci (RNG) bitlerini "
 "sızdırabilir"
 
-#. !/bug:mmio_stale_data
 msgctxt "x86-flag"
 msgid "CPU is affected by Proccesor MMIO Stale Data vulnerbilities"
 msgstr "CPU, İşlemci MMIO Yanlış Veri güvenlik açığından etkileniyor"
 
-#. !/bug:mmio_unknown
 msgctxt "x86-flag"
 msgid "MMIO State Data status is unknown"
 msgstr "MMIO Durum Verisi durumu bilinmiyor"
 
-#. !/bug:retbleed
 msgctxt "x86-flag"
 msgid "CPU is affected by RETBleed"
 msgstr "CPU, RETBleed güvenlik açığından etkileniyor"
 
-#. !/bug:eibrs_pbrsb
 msgctxt "x86-flag"
 msgid "EIBRS is vulnerable to Post Barrier Address Predictions"
 msgstr "EIBRS, Bariyer Sonrası Adres Tahminlerine karşı savunmasızdır"
 
-#. !/bug:gds
 msgctxt "x86-flag"
 msgid "CPU is affected by Gather Data Sampling"
 msgstr "CPU, Veri Toplama Örneklemesinden etkilenir"
 
-#. !/bug:srso
 msgctxt "x86-flag"
 msgid "AMD BTB untrain RETs"
 msgstr "AMD BTB, RET'leri eğitimsiz bırakır"
 
-#. !/bug:bhi
 msgctxt "x86-flag"
 msgid "CPU is affected by Branch History Injection"
 msgstr "CPU, Dal Geçmiş Enjeksiyonundan etkileniyor"
 
-#. !/bug:ibpb_no_ret
 msgctxt "x86-flag"
 msgid "IBPB omits return target predictions"
 msgstr "IBPB, hedef getiri tahminlerini yayınlamaktan vazgeçti"
 
-#. !/bug:spectre_v2_user
 msgctxt "x86-flag"
 msgid "CPU is affected by Spectre variant 2 attack between user processes"
 msgstr ""
 "CPU, kullanıcı süreçleri arasındaki Spectre varyantı 2 saldırısından "
 "etkileniyor"
 
-#. !/bug:its
 msgctxt "x86-flag"
 msgid "CPU is affected by Indirect Target Selection"
 msgstr "CPU, Dolaylı Hedef Seçimi'nden etkileniyor"
 
-#. !/bug:its_native_only
 msgctxt "x86-flag"
 msgid "CPU is affected by ITS, VMX is not affected"
 msgstr "CPU, ITS'den etkileniyor, VMX etkilenmiyor"
 
-#. !/bug:tsa
 msgctxt "x86-flag"
 msgid "CPU is affected by Transient Scheduler Attacks"
 msgstr "CPU, Geçici Zamanlayıcı Saldırıları'ndan etkileniyor"
 
-#. !/bug:vmscape
 msgctxt "x86-flag"
 msgid "CPU is affected by VMSCAPE attacks from guests"
 msgstr "CPU, sanal makinelerden gelen VMSCAPE saldırılarından etkileniyor"
 
-#. !/flag:pm:ts
 msgctxt "x86-flag"
 msgid "temperature sensor"
 msgstr "sıcaklık sensörü"
 
-#. !/flag:pm:fid
 msgctxt "x86-flag"
 msgid "frequency id control"
 msgstr "frekans kimliği kontrolü"
 
-#. !/flag:pm:vid
 msgctxt "x86-flag"
 msgid "voltage id control"
 msgstr "voltaj kimliği kontrolü"
 
-#. !/flag:pm:ttp
 msgctxt "x86-flag"
 msgid "thermal trip"
 msgstr "ısı gezisi"
 
-#. !/flag:pm:tm
 msgctxt "x86-flag"
 msgid "hardware thermal control"
 msgstr "donanım ısı kontrolü"
 
-#. !/flag:pm:stc
 msgctxt "x86-flag"
 msgid "software thermal control"
 msgstr "yazılım ısı kontrolü"
 
-#. !/flag:pm:100mhzsteps
 msgctxt "x86-flag"
 msgid "100 MHz multiplier control"
 msgstr "100 MHz çarpan kontrolü"
 
-#. !/flag:pm:hwpstate
 msgctxt "x86-flag"
 msgid "hardware P-state control"
 msgstr "donanım P durumu kontrolü"
 
-#. !/flag:pm:cpb
 msgctxt "x86-flag"
 msgid "core performance boost"
 msgstr "çekirdek performans artışı"
 
-#. !/flag:pm:eff_freq_ro
 msgctxt "x86-flag"
 msgid "Readonly aperf/mperf"
 msgstr "Salt okunur aperf/mperf"
 
-#. !/flag:pm:proc_feedback
 msgctxt "x86-flag"
 msgid "processor feedback interface"
 msgstr "işlemci geri bildirim arayüzü"
 
-#. !/flag:pm:acc_power
 msgctxt "x86-flag"
 msgid "accumulated power mechanism"
 msgstr "birikmiş güç mekanizması"
@@ -5260,6 +4658,9 @@ msgstr "Hedef/Ağ Geçidi"
 
 msgid "Mask"
 msgstr "Mask"
+
+msgid "Network"
+msgstr "Ağ"
 
 msgid "Gathers information about this computer's network connection"
 msgstr "Bu bilgisayarın ağ bağlantısı hakkında bilgi toplar"
@@ -5448,8 +4849,449 @@ msgstr "(Ayarlanmadı)"
 msgid "Broadcast Address"
 msgstr "Yayın adresi"
 
-msgid "RAM"
-msgstr "RAM"
+msgid "Benchmark stopped"
+msgstr "Test durduruldu"
+
+msgid "Benchmark failed. Check that the required tools are installed."
+msgstr "Test başarısız oldu. Gerekli araçların yüklü olduğundan emin olun."
+
+msgid "Running benchmark…"
+msgstr "Test çalıştırılıyor…"
+
+msgid "_Stop"
+msgstr "_Durdur"
+
+msgid "System information and benchmarks for UFlinux, based on HardInfo2."
+msgstr "UFlinux için HardInfo2 tabanlı sistem bilgisi ve testler."
+
+msgid "Packaging by:"
+msgstr "Paketleyen:"
+
+msgid "Upstream project"
+msgstr "Asıl proje"
+
+msgid "_Generate Report"
+msgstr "_Rapor Oluştur"
+
+msgid "_Download Data…"
+msgstr "Verileri İndir…"
+
+msgid "_Copy to Clipboard"
+msgstr "_Panoya Kopyala"
+
+msgid "Search _Pages"
+msgstr "Sayfaları Ara"
+
+msgid "_Refresh"
+msgstr "_Yenile"
+
+msgid "Show _Side Pane"
+msgstr "Yan _Paneli'ni Göster"
+
+msgid "_Search"
+msgstr "_Ara"
+
+msgid "Download Data on _Startup"
+msgstr "Başlangıçta Verileri İndir"
+
+msgid "Project _Website"
+msgstr "Proje Web Sitesi"
+
+msgid "HardInfo2 User _Guide"
+msgstr "HardInfo2 Kullanıcı Kılavuzu"
+
+msgid "Open in _Store"
+msgstr "Mağazada Aç"
+
+msgid "_Report bug"
+msgstr "Hata _Bildir"
+
+msgid "_About System Information"
+msgstr "Sistem Bilgisi Hakkında"
+
+msgid "_Quit"
+msgstr "_Çık"
+
+msgid "Overview"
+msgstr "Genel Görünüm"
+
+msgid "Toggle Sidebar"
+msgstr "Kenar Çubuğunu Değiştir"
+
+msgid "Main Menu"
+msgstr "Ana Menü"
+
+msgid "Find in Table"
+msgstr "Tabloda Bul"
+
+msgid "Find in table"
+msgstr "Tabloda bul"
+
+msgid "Search pages"
+msgstr "Sayfaları ara"
+
+msgid "No matching pages"
+msgstr "Eşleşen sayfa yok"
+
+msgid "Could not generate the report"
+msgstr "Rapor oluşturulamadı"
+
+msgid "Could not save report"
+msgstr "Rapor kaydedilemedi"
+
+msgid "_Close"
+msgstr "_Kapat"
+
+msgid "Report saved"
+msgstr "Rapor kaydedildi"
+
+msgid "Open"
+msgstr "Aç"
+
+msgid "Generating report…"
+msgstr "Rapor oluşturuluyor…"
+
+msgid "Save Report"
+msgstr "Raporu Kaydet"
+
+msgid "Generate Report"
+msgstr "Rapor Oluştur"
+
+msgid "_Save…"
+msgstr "Kaydet…"
+
+msgid "Plain Text"
+msgstr "Düz Metin"
+
+msgid "Shell Dump"
+msgstr "Kabuk Dökümü"
+
+msgid "Format"
+msgstr "Biçim"
+
+msgid "Sections"
+msgstr "Bölümler"
+
+msgid ""
+"Reports may contain personal data. Only existing benchmark results are "
+"included."
+msgstr ""
+"Raporlar kişisel veriler içerebilir. Yalnızca mevcut benchmark sonuçları "
+"dahil edilir."
+
+msgid "All"
+msgstr "Tümü"
+
+msgid "No matches"
+msgstr "Eşleşme yok"
+
+msgid "Copied to clipboard"
+msgstr "Panoya kopyalandı"
+
+msgid "Copy All Text"
+msgstr "Tüm Metni Kopyala"
+
+msgid "Copy Selected Row"
+msgstr "Seçili Satırı Kopyala"
+
+msgid "Copy All Rows"
+msgstr "Tüm Satırları Kopyala"
+
+msgid "URL"
+msgstr "URL"
+
+msgid "Support URL"
+msgstr "Destek URL"
+
+msgid "Wikipedia"
+msgstr "Wikipedia"
+
+msgid "Progress"
+msgstr "İlerleme"
+
+msgid "Extra1"
+msgstr "Ek1"
+
+msgid "Extra2"
+msgstr "Ek2"
+
+msgid "Unavailable"
+msgstr "Mevcut değil"
+
+msgid "No information available"
+msgstr "Bilgi mevcut değil"
+
+msgid "System Overview"
+msgstr "Sistem Genel Bakış"
+
+msgid "Hardware"
+msgstr "Donanım"
+
+msgid "Software"
+msgstr "Yazılım"
+
+msgid "Information unavailable"
+msgstr "Bilgi mevcut değil"
+
+msgid "Dismiss"
+msgstr "Kapat"
+
+msgid "Run Benchmark"
+msgstr "Benchmark Çalıştır"
+
+msgid "No data available"
+msgstr "Veri mevcut değil"
+
+msgid "No entries were found for this section. Refresh to check again."
+msgstr "Bu bölüm için kayıt bulunamadı. Tekrar kontrol etmek için yenileyin."
+
+#, c-format
+msgid "Invalid download for %s"
+msgstr "%s için geçersiz indirme"
+
+msgid "Data downloaded"
+msgstr "Veriler indirildi"
+
+msgid "Cancel"
+msgstr "İptal"
+
+msgid "Download Data"
+msgstr "Verileri İndir"
+
+msgid "Download"
+msgstr "İndir"
+
+msgid ""
+"Download databases from HardInfo2. Hardware details and benchmark results "
+"stay on this computer."
+msgstr ""
+"Veritabanlarını HardInfo2'den indirin. Donanım ayrıntıları ve referans test "
+"sonuçları bu bilgisayarda kalır."
+
+#~ msgid "Error"
+#~ msgstr "Hata"
+
+#~ msgid "Warning"
+#~ msgstr "Uyarı"
+
+#~ msgid "Fatal Error"
+#~ msgstr "Ölümcül Hata"
+
+#~ msgid "user note attached to benchmark results. Group-MachineName-ServerReq"
+#~ msgstr ""
+#~ "karşılaştırma sonuçlarına eklenmiş kullanıcı notu. Grup-MakineAdı-"
+#~ "Sunucuİsteği"
+
+#~ msgid ""
+#~ "User Note invalid (letters+numbers Group-MachineName-ServerReq)\n"
+#~ "User Note params are optional and usernote can be left blank.\n"
+#~ "Have only a group, group-MachineName and also a special request to server "
+#~ "for the return benchmark data from server\n"
+#~ msgstr ""
+#~ "Kullanıcı Notu geçersiz (harfler+rakamlar Grup-MakineAdı-Sunucuİsteği)\n"
+#~ "Kullanıcı Notu parametreleri isteğe bağlıdır ve kullanıcı notu boş "
+#~ "bırakılabilir.\n"
+#~ "Sadece bir grup, grup-makine adı ve sunucudan kıyaslama verilerinin "
+#~ "döndürülmesi için sunucuya özel bir istek ekleyin\n"
+
+#~ msgid "Check Update Version"
+#~ msgstr "Güncelleme Sürümünü Kontrol Edin"
+
+#~ msgid "System Information and Benchmark"
+#~ msgstr "Sistem Bilgileri ve Karşılaştırma"
+
+#~ msgid ""
+#~ "HardInfo2 is free software; you can redistribute it and/or modify it "
+#~ "under the terms of the GNU General Public License as published by the "
+#~ "Free Software Foundation, version 2 or later.\n"
+#~ "\n"
+#~ "This program is distributed in the hope that it will be useful, but "
+#~ "WITHOUT ANY WARRANTY; without even the implied warranty of "
+#~ "MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General "
+#~ "Public License for more details.\n"
+#~ "\n"
+#~ "You should have received a copy of the GNU General Public License along "
+#~ "with this program; if not, write to the Free Software Foundation, Inc., "
+#~ "51 Franklin St, Fifth Floor, Boston, MA  02110-1301 USA"
+#~ msgstr ""
+#~ "HardInfo2 özgür bir yazılımdır; onu, Özgür Yazılım Vakfı tarafından "
+#~ "yayınlanan GNU Genel Kamu Lisansı'nın 2. veya sonraki sürümlerindeki "
+#~ "koşullar uyarınca yeniden dağıtabilir ve/veya değiştirebilirsiniz.\n"
+#~ "\n"
+#~ "Bu program yararlı olacağı umuduyla dağıtılmaktadır, ancak HERHANGİ BİR "
+#~ "GARANTİ OLMADAN; hatta TİCARİ ELVERİŞLİLİK veya BELİRLİ BİR AMACA "
+#~ "UYGUNLUK konusunda ima edilen bir garanti bile olmadan. Daha fazla "
+#~ "ayrıntı için GNU Genel Kamu Lisansı'na bakın.\n"
+#~ "\n"
+#~ "Bu programla birlikte GNU Genel Kamu Lisansı'nın bir kopyasını almış "
+#~ "olmanız gerekir; eğer almadıysanız, Free Software Foundation, Inc., 51 "
+#~ "Franklin St, Fifth Floor, Boston, MA 02110-1301 USA adresine yazın"
+
+#~ msgid "_Synchronize"
+#~ msgstr "_Eşzamanla"
+
+#~ msgid "HardInfo2 _Web Site"
+#~ msgstr "HardInfo2 _Web Sitesi"
+
+#~ msgid "_Help - User Guide"
+#~ msgstr "_Yardım - Kullanıcı Kılavuzu"
+
+#~ msgid "_Update HardInfo2"
+#~ msgstr "_HardInfo2'yi Güncelle"
+
+#~ msgid "_About HardInfo2"
+#~ msgstr "HardInfo2 _Hakkında"
+
+#~ msgid "Synchronize"
+#~ msgstr "Eşzamanla"
+
+#~ msgid "Search"
+#~ msgstr "Ara"
+
+#~ msgid "Save File"
+#~ msgstr "Dosya Kaydet"
+
+#~ msgid "Cannot create ReportContext. Programming bug?"
+#~ msgstr "ReportContext oluşturulamıyor. Hatalı programlama mı?"
+
+#~ msgid "_No"
+#~ msgstr "_Hayır"
+
+#~ msgid "_Open"
+#~ msgstr "_Aç"
+
+#~ msgid "Open the report with your web browser?"
+#~ msgstr "Raporu web tarayıcınızla açın?"
+
+#~ msgid "Generating report..."
+#~ msgstr "Rapor üretiliyor ..."
+
+#~ msgid "Report saved."
+#~ msgstr "Rapor kaydedildi."
+
+#~ msgid "Error while creating the report."
+#~ msgstr "Rapor oluşturulurken hata oluştu."
+
+#~ msgid ""
+#~ "<big><b>Generate Report</b></big>\n"
+#~ "Please choose the information that you wish to view in your report:"
+#~ msgstr ""
+#~ "<big><b>Rapor Oluştur</b></big>\n"
+#~ "Lütfen raporunuzda görmek istediğiniz bilgileri seçin:"
+
+#~ msgid "Select _None"
+#~ msgstr "Seçim _Yok"
+
+#~ msgid "Select _All"
+#~ msgstr "_Tümünü Seç"
+
+#~ msgid "_Cancel"
+#~ msgstr "İ_ptal"
+
+#~ msgid "_Generate"
+#~ msgstr "_Oluştur"
+
+#~ msgid "Enter text to search, double-click to select all"
+#~ msgstr "Aramak istediğiniz metni girin, tümünü seçmek için çift tıklayın"
+
+#~ msgid "Search not available"
+#~ msgstr "Arama özelliği kullanılamıyor"
+
+#, c-format
+#~ msgid "%s - System Information and Benchmark"
+#~ msgstr "%s - Sistem Bilgileri ve Karşılaştırma"
+
+#, c-format
+#~ msgid ""
+#~ "<b>Hardinfo2 not packaged correctly</b>\n"
+#~ "\n"
+#~ "Missing packages:\n"
+#~ "\n"
+#~ "%s\n"
+#~ "\n"
+#~ "Please fix by installing manually"
+#~ msgstr ""
+#~ "<b>Hardinfo2 doğru şekilde paketlenmemiş</b>\n"
+#~ "\n"
+#~ "Eksik paketler:\n"
+#~ "\n"
+#~ "%s\n"
+#~ "\n"
+#~ "Lütfen manuel olarak yükleyerek düzeltin"
+
+#~ msgid "Copy selected row"
+#~ msgstr "Seçili satırı kopyala"
+
+#~ msgid "Copy all rows"
+#~ msgstr "Tüm satırları kopyala"
+
+#~ msgid "Copy all text"
+#~ msgstr "Tüm metni kopyala"
+
+#, c-format
+#~ msgid "<b>%s → Summary</b>"
+#~ msgstr "<b>%s → Özet</b>"
+
+#~ msgid "Updating..."
+#~ msgstr "Güncelleniyor..."
+
+#~ msgid ""
+#~ "<big><b>Synchronize with Central Database</b></big>\n"
+#~ "The following information may be synchronized\n"
+#~ "with the HardInfo2 central database."
+#~ msgstr ""
+#~ "<big><b>Merkez Veritabanı ile Eşzamanla</b></big>\n"
+#~ "Aşağıdaki bilgiler HardInfo2 merkezi veri tabanı ile eşzamanlanır."
+
+#~ msgid ""
+#~ "<big><b>Synchronizing</b></big>\n"
+#~ "This may take some time."
+#~ msgstr ""
+#~ "<big><b>Eşzamanlanıyor</b></big>\n"
+#~ "Bu biraz zaman alabilir."
+
+#~ msgid "(canceled)"
+#~ msgstr "(iptal edildi)"
+
+#~ msgid "(failed)"
+#~ msgstr "(hatalı)"
+
+#~ msgid "Send benchmark results"
+#~ msgstr "Karşılaştırma sonucunu gönder"
+
+#~ msgid "User Note "
+#~ msgstr "Kullanıcı Notu "
+
+#~ msgid "Leave it default/blank or see "
+#~ msgstr "Varsayılan/boş bırakın veya bakın "
+
+#~ msgid "User Guide"
+#~ msgstr "Kullanıcı Kılavuzu"
+
+#~ msgid "Privacy Policy"
+#~ msgstr "Gizlilik İlkesi"
+
+#, c-format
+#~ msgid "Synchronizing: %s"
+#~ msgstr "Eşitleniyor: %s"
+
+#, c-format
+#~ msgid "Benchmarking: <b>%s</b>."
+#~ msgstr "Karşılaştırılıyor: <b>%s</b>."
+
+#, c-format
+#~ msgid "Benchmarking: %s"
+#~ msgstr "Karşılaştırma: %s"
+
+#~ msgid ""
+#~ "Please do not move your mouse\n"
+#~ "or press any keys."
+#~ msgstr ""
+#~ "Lütfen farenizi hareket ettirmeyin\n"
+#~ "veya herhangi bir tuşa basmayın."
+
+#~ msgid "Receive benchmark results"
+#~ msgstr "Karşılaştırma sonuçlarını al"
 
 #~ msgid "Generate _Report"
 #~ msgstr "_Rapor Oluştur"
@@ -5516,175 +5358,3 @@ msgstr "RAM"
 
 #~ msgid "Stop"
 #~ msgstr "Durdur"
-
-msgid "Cancel"
-msgstr "İptal"
-
-msgid "Overview"
-msgstr "Genel Görünüm"
-
-msgid "Software"
-msgstr "Yazılım"
-
-msgid "Deprecated. Benchmark uploads have been removed."
-msgstr "Kullanımdan kaldırıldı. Test yüklemeleri kaldırıldı."
-
-msgid ""
-"The --user-note option is ignored. Benchmark uploads have been removed."
-msgstr "--user-note seçeneği yok sayılır. Test yüklemeleri kaldırıldı."
-
-msgid "UFlinux System Information"
-msgstr "UFlinux Sistem Bilgisi"
-
-msgid "Benchmark comparisons"
-msgstr "Karşılaştırmalı testler"
-
-msgid "Benchmark stopped"
-msgstr "Test durduruldu"
-
-msgid "Benchmark failed. Check that the required tools are installed."
-msgstr "Test başarısız oldu. Gerekli araçların yüklü olduğundan emin olun."
-
-msgid "Running benchmark…"
-msgstr "Test çalıştırılıyor…"
-
-msgid "System information and benchmarks for UFlinux, based on HardInfo2."
-msgstr "UFlinux için HardInfo2 tabanlı sistem bilgisi ve testler."
-
-msgid "_Download Data…"
-msgstr "Verileri İndir…"
-
-msgid "Search _Pages"
-msgstr "Sayfaları Ara"
-
-msgid "Download Data on _Startup"
-msgstr "Başlangıçta Verileri İndir"
-
-msgid "Project _Website"
-msgstr "Proje Web Sitesi"
-
-msgid "HardInfo2 User _Guide"
-msgstr "HardInfo2 Kullanıcı Kılavuzu"
-
-msgid "Open in _Store"
-msgstr "Mağazada Aç"
-
-msgid "_About System Information"
-msgstr "Sistem Bilgisi Hakkında"
-
-msgid "Toggle Sidebar"
-msgstr "Kenar Çubuğunu Değiştir"
-
-msgid "Find in Table"
-msgstr "Tabloda Bul"
-
-msgid "Find in table"
-msgstr "Tabloda bul"
-
-msgid "Search pages"
-msgstr "Sayfaları ara"
-
-msgid "No matching pages"
-msgstr "Eşleşen sayfa yok"
-
-msgid "Could not generate the report"
-msgstr "Rapor oluşturulamadı"
-
-msgid "Could not save report"
-msgstr "Rapor kaydedilemedi"
-
-msgid "Report saved"
-msgstr "Rapor kaydedildi"
-
-msgid "Open"
-msgstr "Aç"
-
-msgid "Generating report…"
-msgstr "Rapor oluşturuluyor…"
-
-msgid "Save Report"
-msgstr "Raporu Kaydet"
-
-msgid "_Save…"
-msgstr "Kaydet…"
-
-msgid "Plain Text"
-msgstr "Düz Metin"
-
-msgid "Shell Dump"
-msgstr "Kabuk Dökümü"
-
-msgid "Format"
-msgstr "Biçim"
-
-msgid "Sections"
-msgstr "Bölümler"
-
-msgid ""
-"Reports may contain personal data. Only existing benchmark results are "
-"included."
-msgstr ""
-"Raporlar kişisel veriler içerebilir. Yalnızca mevcut benchmark sonuçları "
-"dahil edilir."
-
-msgid "All"
-msgstr "Tümü"
-
-msgid "No matches"
-msgstr "Eşleşme yok"
-
-msgid "Copied to clipboard"
-msgstr "Panoya kopyalandı"
-
-msgid "Copy All Text"
-msgstr "Tüm Metni Kopyala"
-
-msgid "Copy Selected Row"
-msgstr "Seçili Satırı Kopyala"
-
-msgid "Copy All Rows"
-msgstr "Tüm Satırları Kopyala"
-
-msgid "Unavailable"
-msgstr "Mevcut değil"
-
-msgid "No information available"
-msgstr "Bilgi mevcut değil"
-
-msgid "System Overview"
-msgstr "Sistem Genel Bakış"
-
-msgid "Hardware"
-msgstr "Donanım"
-
-msgid "Information unavailable"
-msgstr "Bilgi mevcut değil"
-
-msgid "Run Benchmark"
-msgstr "Benchmark Çalıştır"
-
-msgid "No data available"
-msgstr "Veri mevcut değil"
-
-msgid "No entries were found for this section. Refresh to check again."
-msgstr "Bu bölüm için kayıt bulunamadı. Tekrar kontrol etmek için yenileyin."
-
-#, c-format
-msgid "Invalid download for %s"
-msgstr "%s için geçersiz indirme"
-
-msgid "Data downloaded"
-msgstr "Veriler indirildi"
-
-msgid "Download Data"
-msgstr "Verileri İndir"
-
-msgid "Download"
-msgstr "İndir"
-
-msgid ""
-"Download databases from HardInfo2. Hardware details and benchmark results "
-"stay on this computer."
-msgstr ""
-"Veritabanlarını HardInfo2'den indirin. Donanım ayrıntıları ve referans test "
-"sonuçları bu bilgisayarda kalır."

@@ -2,6 +2,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: hardinfo2\n"
+"Report-Msgid-Bugs-To: \n"
 "PO-Revision-Date: 2026-12-15 00:00+0000\n"
 "Last-Translator: UFLinux contributors\n"
 "Language-Team: Mexican Spanish\n"
@@ -9,7 +10,8 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=3; plural=(n == 1 ? 0 : n != 0 && n % 1000000 == 0 ? 1 : 2);\n"
+"Plural-Forms: nplurals=3; plural=(n == 1 ? 0 : n != 0 && n % 1000000 == 0 ? "
+"1 : 2);\n"
 
 msgid "Little Endian"
 msgstr ""
@@ -407,8 +409,8 @@ msgstr ""
 
 msgid "search for a topic in Cached CLI report (-t getlist shows available)"
 msgstr ""
-"busca un tema en el informe de la CLI en caché (-t getlist muestra los temas"
-" disponibles)"
+"busca un tema en el informe de la CLI en caché (-t getlist muestra los temas "
+"disponibles)"
 
 msgid "run single benchmark eg. -b 'FPU FFT' (Default all Benchmarks runs)"
 msgstr ""
@@ -449,8 +451,7 @@ msgstr ""
 "Argumentos no reconocidos.\n"
 "Pruebe ``%s --help'' para obtener más información.\n"
 
-msgid ""
-"The --user-note option is ignored. Benchmark uploads have been removed."
+msgid "The --user-note option is ignored. Benchmark uploads have been removed."
 msgstr ""
 
 #, c-format
@@ -1292,8 +1293,7 @@ msgstr ""
 "información sobre OpenGL."
 
 msgid ""
-"Vulkan's <i><b>vulkaninfo</b></i> utility is required for Vulkan "
-"information."
+"Vulkan's <i><b>vulkaninfo</b></i> utility is required for Vulkan information."
 msgstr ""
 "La utilidad <i><b>vulkaninfo</b></i> de Vulkan es necesaria para obtener "
 "información sobre Vulkan."
@@ -1394,8 +1394,8 @@ msgstr ""
 
 msgid "Available memory for allocation to any process, without swapping"
 msgstr ""
-"Memoria disponible para asignar a cualquier proceso, sin utilizar la memoria"
-" virtual"
+"Memoria disponible para asignar a cualquier proceso, sin utilizar la memoria "
+"virtual"
 
 msgid "Memory in buffer cache, temporary storage for raw disk blocks"
 msgstr ""
@@ -1425,13 +1425,13 @@ msgstr "La memoria anónima no se está utilizando y se puede liberar"
 
 msgid "Pagecache memory been used more recently and not reclaimed"
 msgstr ""
-"La memoria del caché de páginas se ha utilizado más recientemente y no se ha"
-" liberado"
+"La memoria del caché de páginas se ha utilizado más recientemente y no se ha "
+"liberado"
 
 msgid "Pagecache memory reclaimable without huge performance impact"
 msgstr ""
-"Se puede liberar memoria del caché de páginas sin afectar significativamente"
-" el rendimiento"
+"Se puede liberar memoria del caché de páginas sin afectar significativamente "
+"el rendimiento"
 
 msgid "Unevictable pages can't be swapped out for a variety of reasons"
 msgstr ""
@@ -1476,8 +1476,7 @@ msgid "Part of Slab, that might be reclaimed, such as caches"
 msgstr "Parte de la losa que podría recuperarse, como las memorias caché"
 
 msgid "Part of Slab, that cannot be reclaimed on memory pressure"
-msgstr ""
-"Parte de la losa que no se puede liberar en caso de escasez de memoria"
+msgstr "Parte de la losa que no se puede liberar en caso de escasez de memoria"
 
 msgid "Memory consumed by the kernel stacks of all tasks"
 msgstr "Memoria utilizada por las pilas del núcleo de todas las tareas"
@@ -1521,8 +1520,8 @@ msgstr "Cantidad de memoria que el núcleo identifica como corrupta"
 
 msgid "Non-file backed huge pages mapped into userspace page tables"
 msgstr ""
-"Páginas enormes que no están respaldadas por archivos y que se asignan a las"
-" tablas de páginas del espacio de usuario"
+"Páginas enormes que no están respaldadas por archivos y que se asignan a las "
+"tablas de páginas del espacio de usuario"
 
 msgid "Memory used by shmem and tmpfs allocated with huge pages"
 msgstr "Memoria utilizada por shmem y tmpfs asignada con páginas grandes"
@@ -1549,8 +1548,7 @@ msgid "Free remaining memory in the CMA reserves"
 msgstr "Libera la memoria restante en las reservas de CMA"
 
 msgid "Amount of unaccepted memory usable by the kernel"
-msgstr ""
-"Cantidad de memoria no utilizada que puede ser utilizada por el núcleo"
+msgstr "Cantidad de memoria no utilizada que puede ser utilizada por el núcleo"
 
 msgid "Size of the pool of huge pages"
 msgstr "Tamaño del conjunto de páginas grandes"
@@ -1795,8 +1793,8 @@ msgstr ""
 "No se dispone de una lista completa de <i><b>pci.ids</b></i> en el sistema."
 
 msgid ""
-"Ensure hardinfo2 service is enabled+started: sudo systemctl enable hardinfo2"
-" --now (systemd distro)"
+"Ensure hardinfo2 service is enabled+started: sudo systemctl enable hardinfo2 "
+"--now (systemd distro)"
 msgstr ""
 "Asegúrese de que el servicio hardinfo2 esté habilitado y en ejecución: sudo "
 "systemctl enable hardinfo2 --now (distribución que utiliza systemd)"
@@ -1808,13 +1806,15 @@ msgid ""
 msgstr ""
 "Añada su usuario al grupo hardinfo2:\n"
 "sudo usermod -a -G hardinfo2 $USER\n"
-"Cierre la sesión/reinicie el sistema para que se apliquen los cambios en los grupos..."
+"Cierre la sesión/reinicie el sistema para que se apliquen los cambios en los "
+"grupos..."
 
 msgid ""
 "Any NVMe storage devices present are not listed.\n"
 "<b><i>udisks2</i></b> is required for NVMe devices."
 msgstr ""
-"Ninguno de los dispositivos de almacenamiento NVMe presentes aparece en la lista.\n"
+"Ninguno de los dispositivos de almacenamiento NVMe presentes aparece en la "
+"lista.\n"
 "\n"
 "<b><i>udisks2</i></b> es necesario para los dispositivos NVMe."
 
@@ -1859,8 +1859,7 @@ msgid "VFP (early SIMD vector floating point instructions)"
 msgstr ""
 
 msgctxt "arm-flag"
-msgid ""
-"DSP extensions (the 'e' variant of the ARM9 CPUs, and all others above)"
+msgid "DSP extensions (the 'e' variant of the ARM9 CPUs, and all others above)"
 msgstr ""
 
 msgctxt "arm-flag"
@@ -2036,7 +2035,7 @@ msgstr "Frecuencias de reloj"
 
 #, c-format
 msgid "%.2f-%.2f %s=%dx\n"
-msgstr ""
+msgstr "%.2f-%.2f %s=%dx\n"
 
 msgid "Linux Name"
 msgstr "Nombre de Linux"
@@ -2321,17 +2320,21 @@ msgid ""
 "Logout/Reboot for groups to be updated..."
 msgstr ""
 "Añada su usuario al grupo hardinfo2: sudo usermod -a -G hardinfo2 $USER\n"
-"Cierre la sesión o reinicie el sistema para que se apliquen los cambios en los grupos..."
+"Cierre la sesión o reinicie el sistema para que se apliquen los cambios en "
+"los grupos..."
 
 msgid "Memory Information requires more Setup:"
 msgstr "La información de la memoria requiere una configuración adicional:"
 
 msgid ""
-"\"More often than not, information contained in the DMI tables is inaccurate,\n"
+"\"More often than not, information contained in the DMI tables is "
+"inaccurate,\n"
 "incomplete or simply wrong.\" -<i><b>dmidecode</b></i> manual page"
 msgstr ""
-"«La mayoría de las veces, la información contenida en las tablas de DMI es inexacta,\n"
-"incompleta o simplemente incorrecta». -página del manual de <i><b>dmidecode</b></i>"
+"«La mayoría de las veces, la información contenida en las tablas de DMI es "
+"inexacta,\n"
+"incompleta o simplemente incorrecta». -página del manual de <i><b>dmidecode</"
+"b></i>"
 
 msgctxt "cache-type"
 msgid "Data"
@@ -2365,8 +2368,7 @@ msgstr "Se encuentra en los metadatos actuales"
 
 msgid "Requires a bootloader mode to be manually enabled by the user"
 msgstr ""
-"Requiere que el usuario habilite manualmente un modo del cargador de "
-"arranque"
+"Requiere que el usuario habilite manualmente un modo del cargador de arranque"
 
 msgid "Has been registered with other plugins"
 msgstr "Ha sido registrado con otros complementos"
@@ -3220,7 +3222,7 @@ msgstr "WWN / EUI"
 
 #, c-format
 msgid "$^$%s=[%s] %s\n"
-msgstr ""
+msgstr "$^$%s=[%s] %s\n"
 
 msgid "IEEE OUI"
 msgstr "IEEE OUI"
@@ -3296,11 +3298,11 @@ msgstr[2] "sectores %lld"
 
 #, c-format
 msgid "%s=<tt>%s</tt>\n"
-msgstr ""
+msgstr "%s=<tt>%s</tt>\n"
 
 #, c-format
 msgid "(%d) %s=<tt>%s</tt>\n"
-msgstr ""
+msgstr "(%d) %s=<tt>%s</tt>\n"
 
 #, c-format
 msgid ""
@@ -4875,6 +4877,12 @@ msgstr "_Detener"
 
 msgid "System information and benchmarks for UFlinux, based on HardInfo2."
 msgstr ""
+
+msgid "Packaging by:"
+msgstr "Empaquetado por:"
+
+msgid "Upstream project"
+msgstr "Proyecto original"
 
 msgid "_Generate Report"
 msgstr ""

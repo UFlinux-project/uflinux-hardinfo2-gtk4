@@ -3,9 +3,11 @@ Description=Hardinfo2 support for root access
 After=basic.target
 
 [Service]
-Type=simple
-ExecStart=/usr/bin/hwinfo2_fetch_sysdata
+# One fetch of the data that needs root, then the process exits; UFlinux ships
+# this unit disabled (see tools/postinst), so it runs only once it is enabled.
+Type=oneshot
 RemainAfterExit=yes
+ExecStart=/usr/bin/hwinfo2_fetch_sysdata
 
 [Install]
-WantedBy=basic.target
+WantedBy=multi-user.target
