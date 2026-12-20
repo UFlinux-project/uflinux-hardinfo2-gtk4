@@ -751,6 +751,13 @@ add_library(sysobj_early STATIC
 	deps/sysobj_early/src/format_early.c
 )
 set_target_properties(sysobj_early PROPERTIES COMPILE_FLAGS "-std=c11 -Wno-parentheses -Werror=implicit-function-declaration")
+# The archive is linked into the executable, and the executable is linked with -pie below.
+# A static library only inherits position independence when it is asked for: a compiler that
+# compiles non-PIE by default (Debian's gcc, and Fedora's until it changed the default) builds
+# these objects with absolute relocations, and the link then dies on
+# `relocation R_X86_64_32 against `.rodata.str1.1' can not be used when making a PIE object`.
+# Asking for it costs nothing on a compiler that already does it.
+set_target_properties(sysobj_early PROPERTIES POSITION_INDEPENDENT_CODE ON)
 target_link_libraries(sysobj_early m)
 
 set_source_files_properties(
