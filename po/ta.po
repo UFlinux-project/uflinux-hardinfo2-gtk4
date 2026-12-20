@@ -447,7 +447,9 @@ msgstr "- அமைப்பு தகவல் மற்றும் பெ"
 msgid ""
 "Unrecognized arguments.\n"
 "Try ``%s --help'' for more information.\n"
-msgstr "அங்கீகரிக்கப்படாத ஆர்குமெண்டுகள்.\n மேலும் தகவலுக்கு ``%s --help'' ஐ முயற்சிக்கவும்.\n"
+msgstr ""
+"அங்கீகரிக்கப்படாத ஆர்குமெண்டுகள்.\n"
+" மேலும் தகவலுக்கு ``%s --help'' ஐ முயற்சிக்கவும்.\n"
 
 msgid "The --user-note option is ignored. Benchmark uploads have been removed."
 msgstr ""
@@ -2022,7 +2024,8 @@ msgstr "கேஷ்கள்"
 
 #, c-format
 msgid "Level %d (%s)#%d=%dx %dKB (%dKB), %d-way set-associative, %d sets\n"
-msgstr "நிலை %d (%s)#%d=%dx %dKB (%dKB), %d-வழி செட்-அசோசியேட்டிவ், %d செட்டுகள்\n"
+msgstr ""
+"நிலை %d (%s)#%d=%dx %dKB (%dKB), %d-வழி செட்-அசோசியேட்டிவ், %d செட்டுகள்\n"
 
 msgid "ARM Processor"
 msgstr "ARM செயலியகம்"
