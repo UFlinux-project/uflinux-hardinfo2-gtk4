@@ -698,6 +698,9 @@ msgstr "Скорост на четене/записване в съхранен�
 msgid "Cache/Memory"
 msgstr "Кеш/памет"
 
+msgid "Cache/Memory (16 MiB)"
+msgstr "Кеш/Памет (16 MiB)"
+
 msgid "Results in events/second. Higher is better."
 msgstr "Резултати в събития/секунда. По-високо е по-добре."
 
@@ -717,11 +720,23 @@ msgstr ""
 "Резултати в HIMarks. По-високо е по-добре.\n"
 "Много десктоп среди използват само софтуер."
 
+msgid "Smaller working set. Compare only with other 16 MiB runs."
+msgstr "По-малък работен набор. Сравнявайте само с други резултати от 16 MiB."
+
 msgid "Results in MB/s. Higher is better."
 msgstr "Резултати в MB/s. По-високо е по-добре."
 
 msgid "Results in FPS. Higher is better."
 msgstr "Резултати в FPS. По-високо е по-добре."
+
+msgid "Insufficient available memory. Try Cache/Memory (16 MiB)."
+msgstr "Недостатъчно свободна памет. Опитайте с Кеш/Памет (16 MiB)."
+
+msgid "Insufficient available memory for Cache/Memory (16 MiB)."
+msgstr "Недостатъчно свободна памет за Кеш/Памет (16 MiB)."
+
+msgid "Performing Cache/Memory Benchmark (16 MiB)..."
+msgstr "Изпълнява се тест на Кеш/Памет (16 MiB)..."
 
 msgid "GPU Benchmarking..."
 msgstr "Бенчмаркинг на GPU..."

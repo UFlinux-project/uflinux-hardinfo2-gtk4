@@ -693,6 +693,9 @@ msgstr "Saklaýyş oku/writme tizligi"
 msgid "Cache/Memory"
 msgstr "Käş/Ýat"
 
+msgid "Cache/Memory (16 MiB)"
+msgstr "Keş/Ýat (16 MiB)"
+
 msgid "Results in events/second. Higher is better."
 msgstr "Netijeler wakalar/saniýede. Näçe ýokary bolsa, şonça gowy."
 
@@ -712,11 +715,23 @@ msgstr ""
 "HIMarks-daky netijeler. Näçe ýokary bolsa, şonça gowy.\n"
 "Köp stol üstü gurşawlary diňe programma üpjünçiligini ulanýar."
 
+msgid "Smaller working set. Compare only with other 16 MiB runs."
+msgstr "Kiçi iş toplomy. Diňe beýleki 16 MiB synaglar bilen deňeşdiriň."
+
 msgid "Results in MB/s. Higher is better."
 msgstr "Netijeler MB/s bilen görkezilýär. Näçe ýokary bolsa, şonça gowy."
 
 msgid "Results in FPS. Higher is better."
 msgstr "Netijeler FPS bilen görkezilýär. Näçe ýokary bolsa, şonça gowy."
+
+msgid "Insufficient available memory. Try Cache/Memory (16 MiB)."
+msgstr "Elýeterli ýat ýetmeýär. Keş/Ýat (16 MiB)-i synanyşyň."
+
+msgid "Insufficient available memory for Cache/Memory (16 MiB)."
+msgstr "Keş/Ýat (16 MiB) üçin elýeterli ýat ýetmeýär."
+
+msgid "Performing Cache/Memory Benchmark (16 MiB)..."
+msgstr "Keş/Ýat synagy (16 MiB) ýerine ýetirilýär..."
 
 msgid "GPU Benchmarking..."
 msgstr "GPU benchmarkingi..."

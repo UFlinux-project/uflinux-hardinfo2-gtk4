@@ -702,6 +702,9 @@ msgstr "Tárolási sebesség (olvasás/írás)"
 msgid "Cache/Memory"
 msgstr "Gyorsítótár/Memória"
 
+msgid "Cache/Memory (16 MiB)"
+msgstr "Gyorsítótár/Memória (16 MiB)"
+
 msgid "Results in events/second. Higher is better."
 msgstr ""
 "Az eredmények másodpercenkénti eseményekben mérhetők. A nagyobb érték jobb."
@@ -722,6 +725,9 @@ msgstr ""
 "Eredmények a HIMarks-ban. A magasabb érték jobb.\n"
 "Számos asztali környezet kizárólag szoftvereket használ."
 
+msgid "Smaller working set. Compare only with other 16 MiB runs."
+msgstr "Kisebb munkakészlet. Csak más 16 MiB-es futásokkal hasonlítsd össze."
+
 msgid "Results in MB/s. Higher is better."
 msgstr "Eredmények MB/s-ban. A nagyobb érték jobb."
 
@@ -729,6 +735,15 @@ msgid "Results in FPS. Higher is better."
 msgstr ""
 "Eredmények: másodpercenkénti képkockaszám (FPS). Minél nagyobb az érték, "
 "annál jobb."
+
+msgid "Insufficient available memory. Try Cache/Memory (16 MiB)."
+msgstr "Nincs elég szabad memória. Próbáld a Gyorsítótár/Memória (16 MiB) tesztet."
+
+msgid "Insufficient available memory for Cache/Memory (16 MiB)."
+msgstr "Nincs elég szabad memória a Gyorsítótár/Memória (16 MiB) teszthez."
+
+msgid "Performing Cache/Memory Benchmark (16 MiB)..."
+msgstr "Gyorsítótár/Memória (16 MiB) teljesítményteszt fut..."
 
 msgid "GPU Benchmarking..."
 msgstr "GPU-benchmarkelés…"

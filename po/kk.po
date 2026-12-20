@@ -700,6 +700,9 @@ msgstr "Сақтау орнының оқу/жазу жылдамдығы"
 msgid "Cache/Memory"
 msgstr "Кэш/Жады"
 
+msgid "Cache/Memory (16 MiB)"
+msgstr "Кэш/Жады (16 МиБ)"
+
 msgid "Results in events/second. Higher is better."
 msgstr "Нәтижелер оқиғалар/секунд. Жоғарырақ болғаны жақсы."
 
@@ -719,11 +722,23 @@ msgstr ""
 "HIMarks-тағы нәтижелер. Жоғарырақ болғаны жақсы.\n"
 "Көптеген жұмыс үстелі орталары тек бағдарламалық ж"
 
+msgid "Smaller working set. Compare only with other 16 MiB runs."
+msgstr "Кішірек жұмыс жиынтығы. Мұны тек басқа 16 МиБ сынамаларымен салыстырыңыз."
+
 msgid "Results in MB/s. Higher is better."
 msgstr "Нәтижелер MB/с бірлігінде. Жоғарырақ болғаны жақсы."
 
 msgid "Results in FPS. Higher is better."
 msgstr "Нәтижелер FPS бірлігінде. Жоғарырақ болғаны жақсы."
+
+msgid "Insufficient available memory. Try Cache/Memory (16 MiB)."
+msgstr "Қолжетімді жады жеткіліксіз. Кэш/Жады (16 МиБ) сынамасын байқап көріңіз."
+
+msgid "Insufficient available memory for Cache/Memory (16 MiB)."
+msgstr "Кэш/Жады (16 МиБ) үшін қолжетімді жады жеткіліксіз."
+
+msgid "Performing Cache/Memory Benchmark (16 MiB)..."
+msgstr "Кэш/Жады (16 МиБ) сынамасы орындалуда..."
 
 msgid "GPU Benchmarking..."
 msgstr "GPU бенчмаркингі..."

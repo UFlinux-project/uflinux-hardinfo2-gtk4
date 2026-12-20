@@ -688,6 +688,9 @@ msgstr "סטאָרידזש R/W גיכקייט"
 msgid "Cache/Memory"
 msgstr "קאַש/מעמאָרי"
 
+msgid "Cache/Memory (16 MiB)"
+msgstr "קאַש/זכּרון (16 MiB)"
+
 msgid "Results in events/second. Higher is better."
 msgstr "רעזולטאַטן אין עווענטן/סעקונדע. העכער איז בעסער."
 
@@ -707,11 +710,23 @@ msgstr ""
 "רעזולטאַטן אין HIMarks. העכער איז בעסער.\n"
 "אַ סך דעסקטאָפּ־סביבות נוצן נ"
 
+msgid "Smaller working set. Compare only with other 16 MiB runs."
+msgstr "קלענערער אַרבעט־סעט. פֿאַרגלײַכט נאָר מיט אַנדערע 16 MiB לויפֿן."
+
 msgid "Results in MB/s. Higher is better."
 msgstr "רעזולטאַטן אין MB/s. העכער איז בעסער."
 
 msgid "Results in FPS. Higher is better."
 msgstr "רעזולטאַטן אין FPS. העכער איז בעסער."
+
+msgid "Insufficient available memory. Try Cache/Memory (16 MiB)."
+msgstr "נישט גענוג פֿאַראַנענער זכּרון. פּרוּווט קאַש/זכּרון (16 MiB)."
+
+msgid "Insufficient available memory for Cache/Memory (16 MiB)."
+msgstr "נישט גענוג פֿאַראַנענער זכּרון פֿאַר קאַש/זכּרון (16 MiB)."
+
+msgid "Performing Cache/Memory Benchmark (16 MiB)..."
+msgstr "מען פֿירט אויס דעם קאַש/זכּרון־בענטשמאַרק (16 MiB)..."
 
 msgid "GPU Benchmarking..."
 msgstr "GPU בענטשמאַרקינג..."

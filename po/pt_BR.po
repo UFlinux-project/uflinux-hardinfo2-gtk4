@@ -710,6 +710,9 @@ msgstr "Velocidade de R/W de Armazenamento"
 msgid "Cache/Memory"
 msgstr "Cache/Memória"
 
+msgid "Cache/Memory (16 MiB)"
+msgstr "Cache/Memória (16 MiB)"
+
 msgid "Results in events/second. Higher is better."
 msgstr "Resultados em eventos por segundo. Quanto maior, melhor."
 
@@ -729,11 +732,23 @@ msgstr ""
 "Resultados em HIMarks. Quanto maior, melhor.\n"
 "Muitos ambientes de desktop usam apenas software."
 
+msgid "Smaller working set. Compare only with other 16 MiB runs."
+msgstr "Conjunto de trabalho mais pequeno. Compare apenas com outras execuções de 16 MiB."
+
 msgid "Results in MB/s. Higher is better."
 msgstr "Resultados em MB/s. Quanto maior, melhor."
 
 msgid "Results in FPS. Higher is better."
 msgstr "Resultados em FPS. Quanto maior, melhor."
+
+msgid "Insufficient available memory. Try Cache/Memory (16 MiB)."
+msgstr "Memória disponível insuficiente. Tente Cache/Memória (16 MiB)."
+
+msgid "Insufficient available memory for Cache/Memory (16 MiB)."
+msgstr "Memória disponível insuficiente para Cache/Memória (16 MiB)."
+
+msgid "Performing Cache/Memory Benchmark (16 MiB)..."
+msgstr "A executar o teste de referência Cache/Memória (16 MiB)..."
 
 msgid "GPU Benchmarking..."
 msgstr "Executando benchmark de GPU..."

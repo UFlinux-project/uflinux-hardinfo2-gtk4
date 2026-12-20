@@ -699,6 +699,9 @@ msgstr "საცავის ჩაწერა/წაკითხვის ს
 msgid "Cache/Memory"
 msgstr "კეში/მეხსიერება"
 
+msgid "Cache/Memory (16 MiB)"
+msgstr "ქეში/მეხსიერება (16 MiB)"
+
 msgid "Results in events/second. Higher is better."
 msgstr "შედეგის ერთეულია მოვლენა/წმ. რაც მეტი, მით უკეთესი."
 
@@ -718,11 +721,23 @@ msgstr ""
 "შედეგის ერთეულია HiMark. რაც მეტი, მით უკეთესი.\n"
 "ბევრი სამუშაო მაგიდის გარემო მხოლოდ პროგრამას იყენებს."
 
+msgid "Smaller working set. Compare only with other 16 MiB runs."
+msgstr "მცირე სამუშაო ნაკრები. შეადარეთ მხოლოდ სხვა 16 MiB-იან გაშვებებს."
+
 msgid "Results in MB/s. Higher is better."
 msgstr "შედეგის ერთეულია მბ/წმ. რაც მეტი, მით უკეთესი."
 
 msgid "Results in FPS. Higher is better."
 msgstr "შედეგის ერთეულია კადრი/წმ. რაც მეტი, მით უკეთესი."
+
+msgid "Insufficient available memory. Try Cache/Memory (16 MiB)."
+msgstr "ხელმისაწვდომი მეხსიერება არ არის საკმარისი. სცადეთ ქეში/მეხსიერება (16 MiB)."
+
+msgid "Insufficient available memory for Cache/Memory (16 MiB)."
+msgstr "ქეში/მეხსიერებისთვის (16 MiB) ხელმისაწვდომი მეხსიერება არ არის საკმარისი."
+
+msgid "Performing Cache/Memory Benchmark (16 MiB)..."
+msgstr "მიმდინარეობს ქეში/მეხსიერების ბენჩმარკი (16 MiB)..."
 
 msgid "GPU Benchmarking..."
 msgstr "GPU-ის ბენჩმარკინგი..."

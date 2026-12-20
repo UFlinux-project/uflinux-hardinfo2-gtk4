@@ -695,6 +695,9 @@ msgstr "Bilis ng R/W sa Storage"
 msgid "Cache/Memory"
 msgstr "Cache/Memorya"
 
+msgid "Cache/Memory (16 MiB)"
+msgstr "Cache/Memorya (16 MiB)"
+
 msgid "Results in events/second. Higher is better."
 msgstr "Mga resulta sa mga event bawat segundo. Mas mataas ay mas mabuti."
 
@@ -714,11 +717,23 @@ msgstr ""
 "Mga resulta sa HIMarks. Mas mataas ay mas mabuti.\n"
 "Maraming Desktop Environment ay gumagamit lamang ng software."
 
+msgid "Smaller working set. Compare only with other 16 MiB runs."
+msgstr "Mas maliit na working set. Ihambing lamang sa ibang 16 MiB na pagpapatakbo."
+
 msgid "Results in MB/s. Higher is better."
 msgstr "Mga resulta sa MB/s. Mas mataas ay mas mabuti."
 
 msgid "Results in FPS. Higher is better."
 msgstr "Mga resulta sa FPS. Mas mataas ay mas mabuti."
+
+msgid "Insufficient available memory. Try Cache/Memory (16 MiB)."
+msgstr "Kulang ang maaaring gamitin na memorya. Subukan ang Cache/Memorya (16 MiB)."
+
+msgid "Insufficient available memory for Cache/Memory (16 MiB)."
+msgstr "Kulang ang maaaring gamitin na memorya para sa Cache/Memorya (16 MiB)."
+
+msgid "Performing Cache/Memory Benchmark (16 MiB)..."
+msgstr "Isinasagawa ang Benchmark ng Cache/Memorya (16 MiB)..."
 
 msgid "GPU Benchmarking..."
 msgstr "Pagsubok sa GPU..."

@@ -696,6 +696,9 @@ msgstr "Opslag-lees/skryfspoed"
 msgid "Cache/Memory"
 msgstr "Kas/Geheue"
 
+msgid "Cache/Memory (16 MiB)"
+msgstr "Kas/Geheue (16 MiB)"
+
 msgid "Results in events/second. Higher is better."
 msgstr "Resultate in gebeure/sekonde. Hoër is beter."
 
@@ -715,11 +718,23 @@ msgstr ""
 "Resultate in HIMarks. Hoe hoër, hoe beter.\n"
 "Baie Desktop-omgewings gebruik slegs sagteware."
 
+msgid "Smaller working set. Compare only with other 16 MiB runs."
+msgstr "Kleiner werkstel. Vergelyk slegs met ander 16 MiB-lopies."
+
 msgid "Results in MB/s. Higher is better."
 msgstr "Resultate in MB/s. Hoe hoër, hoe beter."
 
 msgid "Results in FPS. Higher is better."
 msgstr "Resultate in FPS. Hoe hoër, hoe beter."
+
+msgid "Insufficient available memory. Try Cache/Memory (16 MiB)."
+msgstr "Beskikbare geheue is onvoldoende. Probeer Kas/Geheue (16 MiB)."
+
+msgid "Insufficient available memory for Cache/Memory (16 MiB)."
+msgstr "Beskikbare geheue is onvoldoende vir Kas/Geheue (16 MiB)."
+
+msgid "Performing Cache/Memory Benchmark (16 MiB)..."
+msgstr "Voer Kas/Geheue-benchmark (16 MiB) uit..."
 
 msgid "GPU Benchmarking..."
 msgstr "GPU-benadering..."

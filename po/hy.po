@@ -692,6 +692,9 @@ msgstr "Պահեստի ընթերցման/գրման արագություն"
 msgid "Cache/Memory"
 msgstr "Կեշ/Հիշողություն"
 
+msgid "Cache/Memory (16 MiB)"
+msgstr "Քեշ/հիշողություն (16 MiB)"
+
 msgid "Results in events/second. Higher is better."
 msgstr "Արդյունքները՝ իրադարձություններ/վայրկյան։ Ո"
 
@@ -711,11 +714,23 @@ msgstr ""
 "Արդյունքները HIMarks-ում։ Որքան բարձր, այնքան լավ։\n"
 " Շատ սեղանադիր միջավայրեր օգտագործում են միայն ծրագրային ապահովում։"
 
+msgid "Smaller working set. Compare only with other 16 MiB runs."
+msgstr "Ավելի փոքր աշխատանքային հավաքածու։ Համեմատեք միայն 16 MiB-ի այլ գործարկումների հետ։"
+
 msgid "Results in MB/s. Higher is better."
 msgstr "Արդյունքները MB/s-ով։ Որքան բարձր, այնքան լավ։"
 
 msgid "Results in FPS. Higher is better."
 msgstr "Արդյունքները FPS-ով։ Որքան բարձր, այնքան լավ։"
+
+msgid "Insufficient available memory. Try Cache/Memory (16 MiB)."
+msgstr "Հասանելի հիշողությունը բավարար չէ։ Փորձեք քեշ/հիշողություն (16 MiB)։"
+
+msgid "Insufficient available memory for Cache/Memory (16 MiB)."
+msgstr "Քեշ/հիշողության համար բավարար հասանելի հիշողություն չկա (16 MiB)։"
+
+msgid "Performing Cache/Memory Benchmark (16 MiB)..."
+msgstr "Կատարվում է քեշի/հիշողության կատարողականության ստուգում (16 MiB)..."
 
 msgid "GPU Benchmarking..."
 msgstr "GPU բենչմարկինգ..."
@@ -1790,10 +1805,7 @@ msgid ""
 "Add yourself to hardinfo2 group:\n"
 "sudo usermod -a -G hardinfo2 $USER\n"
 "Logout/Reboot for groups to be updated..."
-msgstr ""
-"Ավելացրու քեզ hardinfo2 �մբում՝\n"
-"sudo usermod -a -G hardinfo2 $USER\n"
-"Դուրս գա/վերագործարկ"
+msgstr "Ավելացրեք ձեզ hardinfo2 խմբին․\nsudo usermod -a -G hardinfo2 $USER\nԴուրս եկեք հաշվից կամ վերագործարկեք՝ խմբի փոփոխություններն ուժի մեջ մտնելու համար..."
 
 msgid ""
 "Any NVMe storage devices present are not listed.\n"
@@ -1845,9 +1857,7 @@ msgstr "VFP (վաղ SIMD վեկտորային լողացող կետային հր
 
 msgctxt "arm-flag"
 msgid "DSP extensions (the 'e' variant of the ARM9 CPUs, and all others above)"
-msgstr ""
-"DSP �նդլայնումներ (ARM9 CPU-ների «e» տարբերակը և վերևում նշված բոլոր "
-"մյուսները)"
+msgstr "DSP ընդլայնումներ (ARM9 պրոցեսորների «e» տարբերակը և վերը նշված բոլոր մյուսները)"
 
 msgctxt "arm-flag"
 msgid "Jazelle (Java bytecode accelerator)"
@@ -2307,9 +2317,7 @@ msgstr "<b><i>dmidecode</i></b> փաթեթը տեղադրված է"
 msgid ""
 "Add yourself to hardinfo2 group: sudo usermod -a -G hardinfo2 $USER\n"
 "Logout/Reboot for groups to be updated..."
-msgstr ""
-"Ավելացրու քեզ hardinfo2 �մբում՝ sudo usermod -a -G hardinfo2 $USER\n"
-"Դուրս գա/վերագործարկիր,"
+msgstr "Ավելացրեք ձեզ hardinfo2 խմբին․ sudo usermod -a -G hardinfo2 $USER\nԴուրս եկեք հաշվից կամ վերագործարկեք՝ խմբի փոփոխություններն ուժի մեջ մտնելու համար..."
 
 msgid "Memory Information requires more Setup:"
 msgstr "Հիշողության տեղեկատվությունը պահանջում է ա"
@@ -2823,7 +2831,7 @@ msgstr "Գործարքային հիշողություն"
 
 msgctxt "rv-ext"
 msgid "Packed SIMD instructions"
-msgstr "Փաթեթավորված SIMD �րահանգներ"
+msgstr "Փաթեթավորված SIMD հրահանգներ"
 
 msgctxt "rv-ext"
 msgid "Decimal floating-point instructions"
@@ -3615,7 +3623,7 @@ msgstr "Իրականացրու Անջատիր"
 
 msgctxt "x86-flag"
 msgid "AMD MMX extensions"
-msgstr "AMD MMX �նդլայնումներ"
+msgstr "AMD MMX ընդլայնումներ"
 
 msgctxt "x86-flag"
 msgid "FXSAVE/FXRSTOR optimizations"
@@ -3641,7 +3649,7 @@ msgstr "3DNow! (AMD վեկտորային հրահանգներ, մրցակցու�
 
 msgctxt "x86-flag"
 msgid "AMD 3DNow! extensions"
-msgstr "AMD 3DNow! �նդլայնումներ"
+msgstr "AMD 3DNow! ընդլայնումներ"
 
 msgctxt "x86-flag"
 msgid "CPU in recovery mode"
@@ -3657,7 +3665,7 @@ msgstr "LongRun աղյուսակի ինտերֆեյս"
 
 msgctxt "x86-flag"
 msgid "Cyrix MMX extensions"
-msgstr "Cyrix MMX �նդլայնումներ"
+msgstr "Cyrix MMX ընդլայնումներ"
 
 msgctxt "x86-flag"
 msgid "AMD K6 nonstandard MTRRs"
@@ -3709,7 +3717,7 @@ msgstr "NOPL (0F 1F) հրահանգները"
 
 msgctxt "x86-flag"
 msgid "cpu topology enum extensions"
-msgstr "CPU տոպոլոգիայի enum �նդլայնումներ"
+msgstr "CPU-ի տոպոլոգիայի enum ընդլայնումներ"
 
 msgctxt "x86-flag"
 msgid "TSC is known to be reliable"
@@ -3868,7 +3876,7 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "Advanced Vector Extensions"
-msgstr "Ընդլայնված վեկտորային �նդլայնումներ"
+msgstr "Ընդլայնված վեկտորային ընդլայնումներ"
 
 msgctxt "x86-flag"
 msgid "16-bit fp conversions (CVT16)"
@@ -3997,7 +4005,7 @@ msgstr "4 օպերանդով MAC հրահանգներ"
 
 msgctxt "x86-flag"
 msgid "translation cache extension"
-msgstr "թարգմանության քեշի �նդլայնում"
+msgstr "թարգմանության քեշի ընդլայնում"
 
 msgctxt "x86-flag"
 msgid "NodeId MSR"
@@ -4222,7 +4230,7 @@ msgstr "AVX-512 բախումների հայտնաբերում"
 
 msgctxt "x86-flag"
 msgid "SHA1/SHA256 Instruction Extensions"
-msgstr "SHA1/SHA256 հրահանգների �նդլայնումներ"
+msgstr "SHA1/SHA256 հրահանգների ընդլայնումներ"
 
 msgctxt "x86-flag"
 msgid "AVX-512 Byte/Word instructions"
@@ -4434,7 +4442,7 @@ msgstr "RDPID հրահանգ"
 
 msgctxt "x86-flag"
 msgid "Software Guard Extensions Launch Control"
-msgstr "ծրագրային ապահովման պաշտպանության �նդլայնումներ՝ գործարկման կառավարում"
+msgstr "Software Guard Extensions գործարկման կառավարում"
 
 msgctxt "x86-flag"
 msgid "MCA overflow recovery support"

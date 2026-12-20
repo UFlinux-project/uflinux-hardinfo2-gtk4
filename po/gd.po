@@ -719,6 +719,9 @@ msgstr "Luaths Sgrìobhaidh/Lèughaidh Stòraidh"
 msgid "Cache/Memory"
 msgstr "Cache/Cuimhne"
 
+msgid "Cache/Memory (16 MiB)"
+msgstr "Tasgadan/Cuimhne (16 MiB)"
+
 msgid "Results in events/second. Higher is better."
 msgstr "Toraidhean ann an tachartasan/diog. 'S fheàrr nas àirde."
 
@@ -738,11 +741,23 @@ msgstr ""
 "Toraidhean ann an HIMarks. Mar as àirde, ’s ann as fheàrr.\n"
 "Chan eil mòran àrainneachdan deasg a’ cleachdadh ach bathar-bog."
 
+msgid "Smaller working set. Compare only with other 16 MiB runs."
+msgstr "Seata obrach nas lugha. Dèan coimeas ri ruith eile de 16 MiB a-mhàin."
+
 msgid "Results in MB/s. Higher is better."
 msgstr "Toraidhean ann am MB/s. 'S fheàrr nas àirde."
 
 msgid "Results in FPS. Higher is better."
 msgstr "Toraidhean ann am FPS. 'S fheàrr nas àirde."
+
+msgid "Insufficient available memory. Try Cache/Memory (16 MiB)."
+msgstr "Chan eil cuimhne gu leòr ri fhaighinn. Feuch Tasgadan/Cuimhne (16 MiB)."
+
+msgid "Insufficient available memory for Cache/Memory (16 MiB)."
+msgstr "Chan eil cuimhne gu leòr ri fhaighinn airson Tasgadan/Cuimhne (16 MiB)."
+
+msgid "Performing Cache/Memory Benchmark (16 MiB)..."
+msgstr "A' ruith deuchainn-choileanaidh Tasgadan/Cuimhne (16 MiB)..."
 
 msgid "GPU Benchmarking..."
 msgstr "Deuchainneachadh GPU..."

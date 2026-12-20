@@ -686,6 +686,9 @@ msgstr "የማከማቻ R/W ፍጥነት"
 msgid "Cache/Memory"
 msgstr "ካሽ/ማህደረ ትውስታ"
 
+msgid "Cache/Memory (16 MiB)"
+msgstr "ካሽ/ማህደረ ትውስታ (16 MiB)"
+
 msgid "Results in events/second. Higher is better."
 msgstr "በሰከንድ በክስተቶች የሚገኙ ውጤቶች። ከፍተኛ መሆን ይሻ"
 
@@ -705,11 +708,23 @@ msgstr ""
 "በHIMarks ውስጥ ውጤቶች። ከፍተኛ መሆን ይሻላል።\n"
 "ብዙ ዴስ"
 
+msgid "Smaller working set. Compare only with other 16 MiB runs."
+msgstr "የተነሰ የሥራ ስብስብ። ከሌሎች የ16 MiB ውጤቶች ጋር ብቻ ያዛምዱ።"
+
 msgid "Results in MB/s. Higher is better."
 msgstr "ውጤቶች በMB/s። ከፍተኛ መሆን ይሻላል።"
 
 msgid "Results in FPS. Higher is better."
 msgstr "ውጤቶች በFPS። ከፍተኛ መሆን ይሻላል።"
+
+msgid "Insufficient available memory. Try Cache/Memory (16 MiB)."
+msgstr "በቂ ማህደረ ትውስታ የለም። ካሽ/ማህደረ ትውስታ (16 MiB) ይሞክሩ።"
+
+msgid "Insufficient available memory for Cache/Memory (16 MiB)."
+msgstr "ለካሽ/ማህደረ ትውስታ (16 MiB) በቂ ማህደረ ትውስታ የለም።"
+
+msgid "Performing Cache/Memory Benchmark (16 MiB)..."
+msgstr "የካሽ/ማህደረ ትውስታ ማመዛዘኝ (16 MiB) እየተካሄደ ነው..."
 
 msgid "GPU Benchmarking..."
 msgstr "GPU ባንችማርኪንግ..."

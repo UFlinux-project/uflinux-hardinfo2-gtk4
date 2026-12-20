@@ -707,6 +707,9 @@ msgstr "מהירות אחסון ראש/כתיבה"
 msgid "Cache/Memory"
 msgstr "קיצוב/זיכרון"
 
+msgid "Cache/Memory (16 MiB)"
+msgstr "מטמון/זיכרון (16 MiB)"
+
 msgid "Results in events/second. Higher is better."
 msgstr "תוצאות לפי אירועים לשנייה. ככל שהגבוה יותר, כך טוב יותר."
 
@@ -726,11 +729,23 @@ msgstr ""
 "תוצאות ב-HIMarks. יותר טוב.\n"
 "רבים מהסביבות לדפדפן משתמשים רק בפתרונות תוכנה."
 
+msgid "Smaller working set. Compare only with other 16 MiB runs."
+msgstr "קבוצת עבודה קטנה יותר. יש להשוות רק מול הרצות אחרות של 16 MiB."
+
 msgid "Results in MB/s. Higher is better."
 msgstr "תוצאות ב MB/שנייה. ככל שהיא גבוהה יותר, כך טוב יותר."
 
 msgid "Results in FPS. Higher is better."
-msgstr "תוצאות ב� FPS. ככל שהיא גבוהה יותר, כך טוב יותר."
+msgstr "התוצאות ב־FPS. ערך גבוה יותר הוא טוב יותר."
+
+msgid "Insufficient available memory. Try Cache/Memory (16 MiB)."
+msgstr "אין מספיק זיכרון זמין. נא לנסות מטמון/זיכרון (16 MiB)."
+
+msgid "Insufficient available memory for Cache/Memory (16 MiB)."
+msgstr "אין מספיק זיכרון זמין למטמון/זיכרון (16 MiB)."
+
+msgid "Performing Cache/Memory Benchmark (16 MiB)..."
+msgstr "מריץ בדיקת ביצועים של מטמון/זיכרון (16 MiB)..."
 
 msgid "GPU Benchmarking..."
 msgstr "בדיקת ביצועי GPU..."
@@ -4584,7 +4599,7 @@ msgstr "ה-CPU נפגע מהתקיפה Spectre variant 2 בין תהליכי ה�
 
 msgctxt "x86-flag"
 msgid "CPU is affected by Indirect Target Selection"
-msgstr "ה-CPU נפגע מ�בחירת יעדים indirect"
+msgstr "ה־CPU מושפע מ־Indirect Target Selection"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by ITS, VMX is not affected"

@@ -709,6 +709,9 @@ msgstr "Brzina čitanja/pisanja skladišta"
 msgid "Cache/Memory"
 msgstr "Keš/Memorija"
 
+msgid "Cache/Memory (16 MiB)"
+msgstr "Keš/Memorija (16 MiB)"
+
 msgid "Results in events/second. Higher is better."
 msgstr "Rezultati u događajima/sekundu. Što je više, to je bolje."
 
@@ -728,11 +731,23 @@ msgstr ""
 "Rezultati u HIMarks. Što je više, to je bolje.\n"
 "Mnoga radna okruženja koriste samo softver."
 
+msgid "Smaller working set. Compare only with other 16 MiB runs."
+msgstr "Manji radni skup. Upoređuj samo sa drugim testovima od 16 MiB."
+
 msgid "Results in MB/s. Higher is better."
 msgstr "Rezultati u MB/s. Što je više, to je bolje."
 
 msgid "Results in FPS. Higher is better."
 msgstr "Rezultati u FPS-u. Što je više, to je bolje."
+
+msgid "Insufficient available memory. Try Cache/Memory (16 MiB)."
+msgstr "Nedovoljno dostupne memorije. Probaj Keš/Memorija (16 MiB)."
+
+msgid "Insufficient available memory for Cache/Memory (16 MiB)."
+msgstr "Nedovoljno dostupne memorije za Keš/Memorija (16 MiB)."
+
+msgid "Performing Cache/Memory Benchmark (16 MiB)..."
+msgstr "Izvršava se test performansi Keš/Memorija (16 MiB)..."
 
 msgid "GPU Benchmarking..."
 msgstr "Benčmarkiranje GPU-a..."

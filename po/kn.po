@@ -696,6 +696,9 @@ msgstr "ಸ್ಟೋರೇಜ್ R/W ವೇಗ"
 msgid "Cache/Memory"
 msgstr "ಕ್ಯಾಶ್/ಮೆಮೊರಿ"
 
+msgid "Cache/Memory (16 MiB)"
+msgstr "Cache/ಮೆಮೊರಿ (16 MiB)"
+
 msgid "Results in events/second. Higher is better."
 msgstr "ಘಟನೆಗಳಲ್ಲಿ ಫಲಿತಾಂಶಗಳು/ಸೆಕೆಂಡು. ಹೆಚ್ಚಿರುವುದು ಉತ್ತಮ."
 
@@ -715,11 +718,23 @@ msgstr ""
 "HIMarks ನಲ್ಲಿನ ಫಲಿತಾಂಶಗಳು. ಹೆಚ್ಚಾದಷ್ಟು ಉತ್ತಮ.\n"
 "ಅನೇಕ"
 
+msgid "Smaller working set. Compare only with other 16 MiB runs."
+msgstr "ಕಡಿಮೆ ಕೆಲಸದ ಗಣ. ಇತರ 16 MiB ಪ್ರಯೋಗಗಳೊಂದಿಗೆ ಮಾತ್ರ ಹೋಲಿಸಿ."
+
 msgid "Results in MB/s. Higher is better."
 msgstr "ಫಲಿತಾಂಶಗಳು MB/s ನಲ್ಲಿ. ಹೆಚ್ಚಿರುವುದು ಉತ್ತಮ."
 
 msgid "Results in FPS. Higher is better."
 msgstr "ಫಲಿತಾಂಶಗಳು FPS ನಲ್ಲಿ. ಹೆಚ್ಚಿರುವುದು ಉತ್ತಮ."
+
+msgid "Insufficient available memory. Try Cache/Memory (16 MiB)."
+msgstr "ಲಭ್ಯ ಮೆಮೊರಿ ಸಾಕಾಗುವುದಿಲ್ಲ. Cache/ಮೆಮೊರಿ (16 MiB) ಪ್ರಯತ್ನಿಸಿ."
+
+msgid "Insufficient available memory for Cache/Memory (16 MiB)."
+msgstr "Cache/ಮೆಮೊರಿ (16 MiB) ಗೆ ಸಾಕಷ್ಟು ಲಭ್ಯ ಮೆಮೊರಿ ಇಲ್ಲ."
+
+msgid "Performing Cache/Memory Benchmark (16 MiB)..."
+msgstr "Cache/ಮೆಮೊರಿ ಬೆಂಚ್ಮಾರ್ಕ್ (16 MiB) ನಡೆಸಲಾಗುತ್ತಿದೆ..."
 
 msgid "GPU Benchmarking..."
 msgstr "GPU ಬೆಂಚ್ಮಾರ್ಕಿಂಗ್..."

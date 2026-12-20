@@ -704,6 +704,9 @@ msgstr "Суръати хондан/навиштан дар ҳофиза"
 msgid "Cache/Memory"
 msgstr "Кэш/Ҳофиза"
 
+msgid "Cache/Memory (16 MiB)"
+msgstr "Кеш/Ҳофиза (16 MiB)"
+
 msgid "Results in events/second. Higher is better."
 msgstr "Натиҷаҳо ба рӯйдод/сония. Ҳар қадар баландтар, ҳамон қадар беҳтар."
 
@@ -723,11 +726,23 @@ msgstr ""
 "Натиҷаҳо дар HIMarks. Ҳар қадар баландтар, ҳамон қадар беҳтар.\n"
 "Бисёр муҳитҳои рӯи миз танҳо нармафзорр"
 
+msgid "Smaller working set. Compare only with other 16 MiB runs."
+msgstr "Маҷмӯи кории хурдтар. Танҳо бо дигар озмоишҳои 16 MiB муқоиса кунед."
+
 msgid "Results in MB/s. Higher is better."
 msgstr "Натиҷаҳо бо MB/s. Ҳар қадар баландтар, ҳамон қадар беҳтар."
 
 msgid "Results in FPS. Higher is better."
 msgstr "Натиҷаҳо бо FPS. Ҳар қадар баландтар, ҳамон қадар беҳтар."
+
+msgid "Insufficient available memory. Try Cache/Memory (16 MiB)."
+msgstr "Ҳофизаи дастрас кифоя нест. Кеш/Ҳофиза (16 MiB)-ро санҷед."
+
+msgid "Insufficient available memory for Cache/Memory (16 MiB)."
+msgstr "Барои Кеш/Ҳофиза (16 MiB) ҳофизаи дастрас кифоя нест."
+
+msgid "Performing Cache/Memory Benchmark (16 MiB)..."
+msgstr "Санҷиши муқоисавии Кеш/Ҳофиза (16 MiB) иҷро шуда истодааст..."
 
 msgid "GPU Benchmarking..."
 msgstr "Санҷиши GPU..."

@@ -692,6 +692,9 @@ msgstr "Tốc độ đọc/ghi lưu trữ"
 msgid "Cache/Memory"
 msgstr "Bộ nhớ đệm/Bộ nhớ"
 
+msgid "Cache/Memory (16 MiB)"
+msgstr "Bộ nhớ đệm/Bộ nhớ (16 MiB)"
+
 msgid "Results in events/second. Higher is better."
 msgstr "Kết quả theo sự kiện/giây. Càng cao càng tốt."
 
@@ -711,11 +714,23 @@ msgstr ""
 "Kết quả dưới dạng HIMarks. Càng cao càng tốt.\n"
 "Nhiều môi trường desktop chỉ sử dụng phần mềm."
 
+msgid "Smaller working set. Compare only with other 16 MiB runs."
+msgstr "Tập dữ liệu nhỏ hơn. Chỉ so sánh với các lần chạy 16 MiB khác."
+
 msgid "Results in MB/s. Higher is better."
 msgstr "Kết quả tính bằng MB/s. Càng cao càng tốt."
 
 msgid "Results in FPS. Higher is better."
 msgstr "Kết quả tính bằng FPS. Càng cao càng tốt."
+
+msgid "Insufficient available memory. Try Cache/Memory (16 MiB)."
+msgstr "Không đủ bộ nhớ khả dụng. Hãy thử Bộ nhớ đệm/Bộ nhớ (16 MiB)."
+
+msgid "Insufficient available memory for Cache/Memory (16 MiB)."
+msgstr "Không đủ bộ nhớ khả dụng cho Bộ nhớ đệm/Bộ nhớ (16 MiB)."
+
+msgid "Performing Cache/Memory Benchmark (16 MiB)..."
+msgstr "Đang chạy kiểm tra hiệu năng Bộ nhớ đệm/Bộ nhớ (16 MiB)..."
 
 msgid "GPU Benchmarking..."
 msgstr "Đánh giá GPU..."

@@ -730,6 +730,9 @@ msgstr "Luas Léitheoireachta/Scríofa Stórála"
 msgid "Cache/Memory"
 msgstr "Ceacht/Cuimhne"
 
+msgid "Cache/Memory (16 MiB)"
+msgstr "Taschumhne/Cuimhne (16 MiB)"
+
 msgid "Results in events/second. Higher is better."
 msgstr ""
 "Torthaí i n-imeachtaí in aghaidh an tsoicind. Is fearr luach níos airde."
@@ -750,11 +753,23 @@ msgstr ""
 "Torthaí i HIMarks. Is fearr níos airde.\n"
 "Ní úsáideann go leor Timpeallachtaí Deisce ach bogearraí."
 
+msgid "Smaller working set. Compare only with other 16 MiB runs."
+msgstr "Tacar oibre níos lú. Déan comparáid le riththe eile 16 MiB amháin."
+
 msgid "Results in MB/s. Higher is better."
 msgstr "Torthaí i MB/s. Is fearr níos airde."
 
 msgid "Results in FPS. Higher is better."
 msgstr "Torthaí i FPS. Is fearr níos airde."
+
+msgid "Insufficient available memory. Try Cache/Memory (16 MiB)."
+msgstr "Níl leor cuimhne ar fáil. Bain triail as Taschumhne/Cuimhne (16 MiB)."
+
+msgid "Insufficient available memory for Cache/Memory (16 MiB)."
+msgstr "Níl leor cuimhne ar fáil do Thaschumhne/Cuimhne (16 MiB)."
+
+msgid "Performing Cache/Memory Benchmark (16 MiB)..."
+msgstr "Ag rith béinsiam Taschumhne/Cuimhne (16 MiB)..."
 
 msgid "GPU Benchmarking..."
 msgstr "Tástáil Bhenchmark GPU..."

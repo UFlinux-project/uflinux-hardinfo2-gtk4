@@ -696,6 +696,9 @@ msgstr "ਸਟੋਰੇਜ R/W ਸਪੀਡ"
 msgid "Cache/Memory"
 msgstr "ਕੈਸ਼/ਮੈਮੋਰੀ"
 
+msgid "Cache/Memory (16 MiB)"
+msgstr "ਕੈਸ਼/ਮੈਮੋਰੀ (16 MiB)"
+
 msgid "Results in events/second. Higher is better."
 msgstr "ਇਵੈਂਟਾਂ ਪ੍ਰਤੀ ਸਕਿੰਟ ਵਿੱਚ ਨਤੀਜੇ। ਵੱਧ ਹੋਣਾ ਬਿਹਤਰ ਹੈ।"
 
@@ -715,11 +718,23 @@ msgstr ""
 "HIMarks ਵਿੱਚ ਨਤੀਜੇ। ਜਿੰਨਾ ਵੱਧ ਹੋਵੇ, ਓਨਾ ਬਿਹਤਰ।\n"
 "ਕਈ ਡੈਸ"
 
+msgid "Smaller working set. Compare only with other 16 MiB runs."
+msgstr "ਛੋਟਾ ਵਰਕਿੰਗ ਸੈੱਟ। ਸਿਰਫ਼ ਹੋਰ 16 MiB ਦੌਰਾਂ ਨਾਲ ਤੁਲਨਾ ਕਰੋ।"
+
 msgid "Results in MB/s. Higher is better."
 msgstr "ਨਤੀਜੇ MB/s ਵਿੱਚ। ਜਿੰਨਾ ਵੱਧ ਹੋਵੇ ਓਨਾ ਬਿਹਤਰ।"
 
 msgid "Results in FPS. Higher is better."
 msgstr "ਨਤੀਜੇ FPS ਵਿੱਚ। ਜਿੰਨਾ ਵੱਧ ਹੋਵੇ ਓਨਾ ਬਿਹਤਰ।"
+
+msgid "Insufficient available memory. Try Cache/Memory (16 MiB)."
+msgstr "ਕਾਫ਼ੀ ਉਪਲਬਧ ਮੈਮੋਰੀ ਨਹੀਂ। ਕੈਸ਼/ਮੈਮੋਰੀ (16 MiB) ਵਾਲਾ ਟੈਸਟ ਚੁਣੋ।"
+
+msgid "Insufficient available memory for Cache/Memory (16 MiB)."
+msgstr "ਕੈਸ਼/ਮੈਮੋਰੀ (16 MiB) ਲਈ ਕਾਫ਼ੀ ਉਪਲਬਧ ਮੈਮੋਰੀ ਨਹੀਂ।"
+
+msgid "Performing Cache/Memory Benchmark (16 MiB)..."
+msgstr "ਕੈਸ਼/ਮੈਮੋਰੀ ਬੈਂਚਮਾਰਕ (16 MiB) ਚੱਲ ਰਿਹਾ ਹੈ..."
 
 msgid "GPU Benchmarking..."
 msgstr "GPU ਬੈਂਚਮਾਰਕਿੰਗ..."

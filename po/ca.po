@@ -713,6 +713,9 @@ msgstr "Velocitat R/W de l'emmagatzematge"
 msgid "Cache/Memory"
 msgstr "Caché/Memòria"
 
+msgid "Cache/Memory (16 MiB)"
+msgstr "Cau/Memòria (16 MiB)"
+
 msgid "Results in events/second. Higher is better."
 msgstr "Resultats per event/segon. Quant més alt, millor."
 
@@ -732,11 +735,23 @@ msgstr ""
 "Resultats en HIMarks. Quan és més alt, millor.\n"
 "Molts entorns de taula només utilitzen programari."
 
+msgid "Smaller working set. Compare only with other 16 MiB runs."
+msgstr "Conjunt de treball més petit. Compareu-lo només amb altres execucions de 16 MiB."
+
 msgid "Results in MB/s. Higher is better."
 msgstr "Resultats en MB/s. Quan sigui més alt, millor."
 
 msgid "Results in FPS. Higher is better."
 msgstr "Resultats en FPS. Quan sigui més alt, millor."
+
+msgid "Insufficient available memory. Try Cache/Memory (16 MiB)."
+msgstr "Memòria disponible insuficient. Prova Cau/Memòria (16 MiB)."
+
+msgid "Insufficient available memory for Cache/Memory (16 MiB)."
+msgstr "Memòria disponible insuficient per a Cau/Memòria (16 MiB)."
+
+msgid "Performing Cache/Memory Benchmark (16 MiB)..."
+msgstr "S'està executant la prova de rendiment de Cau/Memòria (16 MiB)..."
 
 msgid "GPU Benchmarking..."
 msgstr "Benchmarking de GPU..."

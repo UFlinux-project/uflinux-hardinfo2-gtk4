@@ -426,7 +426,7 @@ msgid ""
 msgstr "ഉൾപ്പെടുത്തേണ്ട ബെൻച്മാർക്ക് ഫലങ്ങളുടെ പരമാവധി എണ്ണം (-1 എന്നാൽ യാതൊരു പരിമ"
 
 msgid "shows program version and quit"
-msgstr "പ്രോഗ്രാം പതി�്പ് കാണിക്കുകയും പുറത്തുകടക്കുകയും ചെയ്യുന്നു"
+msgstr "പ്രോഗ്രാം പതിപ്പ് കാണിക്കുകയും പുറത്തുകടക്കുകയും ചെയ്യുന്നു"
 
 msgid "do not run benchmarks"
 msgstr "ബെഞ്ച്മാർക്കുകൾ നടത്തരുത്"
@@ -693,6 +693,9 @@ msgstr "സ്റ്റോറേജ് R/W വേഗത"
 msgid "Cache/Memory"
 msgstr "കാഷ്/മെമ്മറി"
 
+msgid "Cache/Memory (16 MiB)"
+msgstr "കാഷ്/മെമ്മറി (16 MiB)"
+
 msgid "Results in events/second. Higher is better."
 msgstr "ഇവൻറുകളിൽ/സെക്കൻഡ് എന്ന അളവിലുള്ള ഫലങ്ങൾ. കൂടുതലായാൽ നല്ലത്."
 
@@ -712,11 +715,23 @@ msgstr ""
 "HIMarks-ലെ ഫലങ്ങൾ. കൂടുതലായാൽ നല്ലത്.\n"
 "പല ഡെസ്ക്ടോപ്പ് എ"
 
+msgid "Smaller working set. Compare only with other 16 MiB runs."
+msgstr "കുറഞ്ഞ പ്രവർത്തന സെറ്റ്. മറ്റ് 16 MiB റണുകളുമായി മാത്രം താരതമ്യം ചെയ്യുക."
+
 msgid "Results in MB/s. Higher is better."
 msgstr "ഫലങ്ങൾ MB/s-ൽ. കൂടുതലായാൽ നല്ലത്."
 
 msgid "Results in FPS. Higher is better."
 msgstr "ഫലങ്ങൾ FPS-ൽ. കൂടുതലായാൽ നല്ലത്."
+
+msgid "Insufficient available memory. Try Cache/Memory (16 MiB)."
+msgstr "ലഭ്യമായ മെമ്മറി മതിയാകില്ല. കാഷ്/മെമ്മറി (16 MiB) ശ്രമിച്ചു നോക്കുക."
+
+msgid "Insufficient available memory for Cache/Memory (16 MiB)."
+msgstr "കാഷ്/മെമ്മറി (16 MiB) എന്നതിന് ലഭ്യമായ മെമ്മറി മതിയാകില്ല."
+
+msgid "Performing Cache/Memory Benchmark (16 MiB)..."
+msgstr "കാഷ്/മെമ്മറി ബെഞ്ച്മാർക്ക് (16 MiB) നടത്തുന്നു..."
 
 msgid "GPU Benchmarking..."
 msgstr "GPU ബെൻച്മാർക്കിംഗ്..."

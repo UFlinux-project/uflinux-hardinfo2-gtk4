@@ -696,6 +696,9 @@ msgstr "Lager R/W Hastighed"
 msgid "Cache/Memory"
 msgstr "Cache/Memory"
 
+msgid "Cache/Memory (16 MiB)"
+msgstr "Cache/Hukommelse (16 MiB)"
+
 msgid "Results in events/second. Higher is better."
 msgstr "Resultater i events/sekund. Højere er bedre."
 
@@ -715,11 +718,23 @@ msgstr ""
 "Resultater i HIMarks. Højere er bedre.Mange Skrivebords Miljø bruger kun "
 "software."
 
+msgid "Smaller working set. Compare only with other 16 MiB runs."
+msgstr "Mindre arbejdssæt. Sammenlign kun med andre forløb på 16 MiB."
+
 msgid "Results in MB/s. Higher is better."
 msgstr "Resultater i MB/s. Højere er bedre."
 
 msgid "Results in FPS. Higher is better."
 msgstr "Resultater i FPS. Højere er bedre."
+
+msgid "Insufficient available memory. Try Cache/Memory (16 MiB)."
+msgstr "Utilstrækkelig tilgængelig hukommelse. Prøv Cache/Hukommelse (16 MiB)."
+
+msgid "Insufficient available memory for Cache/Memory (16 MiB)."
+msgstr "Utilstrækkelig tilgængelig hukommelse til Cache/Hukommelse (16 MiB)."
+
+msgid "Performing Cache/Memory Benchmark (16 MiB)..."
+msgstr "Udfører benchmark af Cache/Hukommelse (16 MiB)..."
 
 msgid "GPU Benchmarking..."
 msgstr "GPU-benchmarking..."

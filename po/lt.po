@@ -709,6 +709,9 @@ msgstr "Saugyklos R/W greitis"
 msgid "Cache/Memory"
 msgstr "Kasa/atmintis"
 
+msgid "Cache/Memory (16 MiB)"
+msgstr "Podėlis/Atmintis (16 MiB)"
+
 msgid "Results in events/second. Higher is better."
 msgstr "Rezultatai per įvykusius sekundes. Kuo aukštesnis – tuo geriau."
 
@@ -728,11 +731,23 @@ msgstr ""
 "Rezultatai HIMarks. Kuo daugiau – tuo geriau.\n"
 "Daugelis darbalaukio aplinkų naudoja tik programinę įrangą."
 
+msgid "Smaller working set. Compare only with other 16 MiB runs."
+msgstr "Mažesnė darbinė imtis. Palyginkite tik su kitais 16 MiB vykdymais."
+
 msgid "Results in MB/s. Higher is better."
 msgstr "Rezultatai MB/s. Kuo daugiau – tuo geriau."
 
 msgid "Results in FPS. Higher is better."
 msgstr "Rezultatai FPS. Kuo daugiau – tuo geriau."
+
+msgid "Insufficient available memory. Try Cache/Memory (16 MiB)."
+msgstr "Nepakanka prieinamos atminties. Bandykite testą Podėlis/Atmintis (16 MiB)."
+
+msgid "Insufficient available memory for Cache/Memory (16 MiB)."
+msgstr "Nepakanka prieinamos atminties testui Podėlis/Atmintis (16 MiB)."
+
+msgid "Performing Cache/Memory Benchmark (16 MiB)..."
+msgstr "Vykdomas Podėlio/Atminties testas (16 MiB)..."
 
 msgid "GPU Benchmarking..."
 msgstr "GPU testavimas..."

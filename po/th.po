@@ -687,6 +687,9 @@ msgstr "ความเร็วอ่าน/เขียนสตอเรจ"
 msgid "Cache/Memory"
 msgstr "แคช/หน่วยความจำ"
 
+msgid "Cache/Memory (16 MiB)"
+msgstr "แคช/หน่วยความจำ (16 MiB)"
+
 msgid "Results in events/second. Higher is better."
 msgstr "ผลลัพธ์เป็นเหตุการณ์/วินาที ยิ่งสูงยิ่งดี"
 
@@ -706,11 +709,23 @@ msgstr ""
 "ผลลัพธ์ใน HIMarks ยิ่งสูงยิ่งดี\n"
 "สภาพแวดล้อมเดสก์ท็อปหลายระบบใช้เพียงซอฟต์แวร์"
 
+msgid "Smaller working set. Compare only with other 16 MiB runs."
+msgstr "ชุดใช้งานที่เล็กลง. เปรียบเทียบกับรอบ 16 MiB ด้วยกันเท่านั้น"
+
 msgid "Results in MB/s. Higher is better."
 msgstr "ผลลัพธ์เป็น MB/s ยิ่งสูงยิ่งดี"
 
 msgid "Results in FPS. Higher is better."
 msgstr "ผลลัพธ์เป็น FPS ยิ่งสูงยิ่งดี"
+
+msgid "Insufficient available memory. Try Cache/Memory (16 MiB)."
+msgstr "หน่วยความจำที่พร้อมใช้งานไม่พอ. ลองใช้แคช/หน่วยความจำ (16 MiB)"
+
+msgid "Insufficient available memory for Cache/Memory (16 MiB)."
+msgstr "หน่วยความจำที่พร้อมใช้งานไม่พอสำหรับแคช/หน่วยความจำ (16 MiB)."
+
+msgid "Performing Cache/Memory Benchmark (16 MiB)..."
+msgstr "กำลังทดสอบประสิทธิภาพแคช/หน่วยความจำ (16 MiB)..."
 
 msgid "GPU Benchmarking..."
 msgstr "การทดสอบประสิทธิภาพ GPU..."

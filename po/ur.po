@@ -691,6 +691,9 @@ msgstr "اسٹوریج R/W رفتار"
 msgid "Cache/Memory"
 msgstr "کیش/میموری"
 
+msgid "Cache/Memory (16 MiB)"
+msgstr "کیش/میموری (16 MiB)"
+
 msgid "Results in events/second. Higher is better."
 msgstr "واقعات فی سیکنڈ میں نتائج۔ زیادہ بہتر ہے۔"
 
@@ -710,11 +713,23 @@ msgstr ""
 "HIMarks میں نتائج۔ زیادہ بہتر ہے۔\n"
 "بہت سے ڈیسک ٹاپ ماحول صرف سافٹ ویئر استعمال کرتے ہ"
 
+msgid "Smaller working set. Compare only with other 16 MiB runs."
+msgstr "کام کا چھوٹا سیٹ۔ صرف دیگر 16 MiB رنز سے موازنہ کریں۔"
+
 msgid "Results in MB/s. Higher is better."
 msgstr "نتائج MB/s میں ہوں گے۔ زیادہ بہتر ہے۔"
 
 msgid "Results in FPS. Higher is better."
 msgstr "نتائج FPS میں ہوں گے۔ زیادہ بہتر ہے۔"
+
+msgid "Insufficient available memory. Try Cache/Memory (16 MiB)."
+msgstr "دستیاب میموری ناکافی ہے۔ کیش/میموری (16 MiB) آزمائیں۔"
+
+msgid "Insufficient available memory for Cache/Memory (16 MiB)."
+msgstr "کیش/میموری (16 MiB) کے لیے دستیاب میموری ناکافی ہے۔"
+
+msgid "Performing Cache/Memory Benchmark (16 MiB)..."
+msgstr "کیش/میموری بینچ مارک (16 MiB) چل رہا ہے..."
 
 msgid "GPU Benchmarking..."
 msgstr "GPU بینچ مارکنگ..."

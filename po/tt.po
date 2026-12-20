@@ -684,6 +684,9 @@ msgstr "Саклау җайланмасының уку/язу тизлеге"
 msgid "Cache/Memory"
 msgstr "Кэш/Хәтер"
 
+msgid "Cache/Memory (16 MiB)"
+msgstr "Кэш/хәтер (16 MiB)"
+
 msgid "Results in events/second. Higher is better."
 msgstr "Нәтиҗәләр вакыйга/секунд итеп. Югарырак булса, яхшырак."
 
@@ -703,11 +706,23 @@ msgstr ""
 "HIMarksта нәтиҗәләр. Никадәр югарырак, шулкадәр яхшырак.\n"
 "Күп кенә эш өстәле мохитләре бары т"
 
+msgid "Smaller working set. Compare only with other 16 MiB runs."
+msgstr "Кечерәк эш җыелмасы. Башка 16 MiB сынаулары белән генә чагыштырыгыз."
+
 msgid "Results in MB/s. Higher is better."
 msgstr "Нәтиҗәләр MB/с итеп күрсәтелә. Югарырак булса, яхшырак."
 
 msgid "Results in FPS. Higher is better."
 msgstr "Нәтиҗәләр FPS итеп күрсәтелә. Югарырак булса, яхшырак."
+
+msgid "Insufficient available memory. Try Cache/Memory (16 MiB)."
+msgstr "Ирекле хәтер җитми. Кэш/хәтер (16 MiB) кулланып карагыз."
+
+msgid "Insufficient available memory for Cache/Memory (16 MiB)."
+msgstr "Кэш/хәтер (16 MiB) өчен ирекле хәтер җитми."
+
+msgid "Performing Cache/Memory Benchmark (16 MiB)..."
+msgstr "Кэш/хәтер (16 MiB) сынавы үткәрелә..."
 
 msgid "GPU Benchmarking..."
 msgstr "GPU бенчмаркингы..."

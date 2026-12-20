@@ -693,6 +693,9 @@ msgstr "Opslach R/W-snelheid"
 msgid "Cache/Memory"
 msgstr "Cache/Memoary"
 
+msgid "Cache/Memory (16 MiB)"
+msgstr "Cache/Geheue (16 MiB)"
+
 msgid "Results in events/second. Higher is better."
 msgstr "Resultaten yn eveneminten/sekonde. Hoe heger, hoe better."
 
@@ -712,11 +715,23 @@ msgstr ""
 "Resultaten yn HIMarks. Hoe heger, hoe better.\n"
 "In protte desktopomjouwings brûke allinich software."
 
+msgid "Smaller working set. Compare only with other 16 MiB runs."
+msgstr "Lytser wurkset. Fergelykje allinne mei oare runs fan 16 MiB."
+
 msgid "Results in MB/s. Higher is better."
 msgstr "Resultaten yn MB/s. Hoe heger, hoe better."
 
 msgid "Results in FPS. Higher is better."
 msgstr "Resultaten yn FPS. Hoe heger, hoe better."
+
+msgid "Insufficient available memory. Try Cache/Memory (16 MiB)."
+msgstr "Net genôch beskikber geheue. Probearje Cache/Geheue (16 MiB)."
+
+msgid "Insufficient available memory for Cache/Memory (16 MiB)."
+msgstr "Net genôch beskikber geheue foar Cache/Geheue (16 MiB)."
+
+msgid "Performing Cache/Memory Benchmark (16 MiB)..."
+msgstr "Benchmark fan Cache/Geheue (16 MiB) wurdt útfierd..."
 
 msgid "GPU Benchmarking..."
 msgstr "GPU-benchmarking..."

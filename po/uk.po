@@ -711,6 +711,9 @@ msgstr "Швидкість R/W зберігання"
 msgid "Cache/Memory"
 msgstr "Кеш/пам'ять"
 
+msgid "Cache/Memory (16 MiB)"
+msgstr "Кеш/Пам'ять (16 МіБ)"
+
 msgid "Results in events/second. Higher is better."
 msgstr "Результати в подіях/сек.Що вище, то краще."
 
@@ -730,11 +733,23 @@ msgstr ""
 "Результати в HIMarks.Що вище, то краще.\n"
 "Багато робочих середовищ використовують лише програмне забезпечення."
 
+msgid "Smaller working set. Compare only with other 16 MiB runs."
+msgstr "Менший робочий набір. Порівнюйте лише з іншими запусками 16 МіБ."
+
 msgid "Results in MB/s. Higher is better."
 msgstr "Результати в МБ/с.Що вище, то краще."
 
 msgid "Results in FPS. Higher is better."
 msgstr "Результати в FPS.Що вище, то краще."
+
+msgid "Insufficient available memory. Try Cache/Memory (16 MiB)."
+msgstr "Недостатньо вільної пам'яті. Спробуйте Кеш/Пам'ять (16 МіБ)."
+
+msgid "Insufficient available memory for Cache/Memory (16 MiB)."
+msgstr "Недостатньо вільної пам'яті для Кеш/Пам'ять (16 МіБ)."
+
+msgid "Performing Cache/Memory Benchmark (16 MiB)..."
+msgstr "Виконується тестування Кеш/Пам'ять (16 МіБ)..."
 
 msgid "GPU Benchmarking..."
 msgstr "Тестування GPU..."

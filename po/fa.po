@@ -702,6 +702,9 @@ msgstr "سرعت ذخیره‌سازی R/W"
 msgid "Cache/Memory"
 msgstr "کش (Cache)/حافظه"
 
+msgid "Cache/Memory (16 MiB)"
+msgstr "حافظهٔ پنهان/حافظه (16 MiB)"
+
 msgid "Results in events/second. Higher is better."
 msgstr "نتایج به دلیل رویدادها/ثانیه؛ بالاتر بهتر است."
 
@@ -721,11 +724,23 @@ msgstr ""
 "نتایج را به صورت HIMarks ارائه دهید. بالاتر بودن بهتر است.\n"
 "بسیاری از محیط‌های رومیزی فقط از نرم‌افزار استفاده می‌کنند."
 
+msgid "Smaller working set. Compare only with other 16 MiB runs."
+msgstr "مجموعهٔ کاری کوچک‌تر است. آن را فقط با دیگر اجرای‌های 16 MiB مقایسه کنید."
+
 msgid "Results in MB/s. Higher is better."
 msgstr "نتایج به MB/s. بالاتر بهتر است."
 
 msgid "Results in FPS. Higher is better."
 msgstr "نتایج به FPS. بالاتر بهتر است."
+
+msgid "Insufficient available memory. Try Cache/Memory (16 MiB)."
+msgstr "حافظهٔ در دسترس کافی نیست. حافظهٔ پنهان/حافظه (16 MiB) را بیازمایید."
+
+msgid "Insufficient available memory for Cache/Memory (16 MiB)."
+msgstr "حافظهٔ در دسترس برای حافظهٔ پنهان/حافظه (16 MiB) کافی نیست."
+
+msgid "Performing Cache/Memory Benchmark (16 MiB)..."
+msgstr "اجرای آزمون مقایسهٔ حافظهٔ پنهان/حافظه (16 MiB)..."
 
 msgid "GPU Benchmarking..."
 msgstr "مقایسه‌ی GPU..."

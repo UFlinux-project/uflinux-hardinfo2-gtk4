@@ -685,6 +685,9 @@ msgstr "存储读写速度"
 msgid "Cache/Memory"
 msgstr "缓存和内存"
 
+msgid "Cache/Memory (16 MiB)"
+msgstr "缓存/内存（16 MiB）"
+
 msgid "Results in events/second. Higher is better."
 msgstr "结果以“事件数每秒”为单位，越高越好。"
 
@@ -704,11 +707,23 @@ msgstr ""
 "结果呈现为跑分，越高越好。\n"
 "许多桌面环境仅使用软件渲染。"
 
+msgid "Smaller working set. Compare only with other 16 MiB runs."
+msgstr "使用较小的工作集。仅与其他 16 MiB 运行结果进行比较。"
+
 msgid "Results in MB/s. Higher is better."
 msgstr "结果以“MB 每秒”为单位，越高越好。"
 
 msgid "Results in FPS. Higher is better."
 msgstr "结果以帧率为单位，越高越好。"
+
+msgid "Insufficient available memory. Try Cache/Memory (16 MiB)."
+msgstr "可用内存不足。请尝试缓存/内存（16 MiB）。"
+
+msgid "Insufficient available memory for Cache/Memory (16 MiB)."
+msgstr "缓存/内存（16 MiB）可用内存不足。"
+
+msgid "Performing Cache/Memory Benchmark (16 MiB)..."
+msgstr "正在执行缓存/内存基准测试（16 MiB）..."
 
 msgid "GPU Benchmarking..."
 msgstr "正在运行 GPU 基准测试……"

@@ -692,6 +692,9 @@ msgstr "د ذخیرې لوستل/لیکل سرعت"
 msgid "Cache/Memory"
 msgstr "کیش/حافظه"
 
+msgid "Cache/Memory (16 MiB)"
+msgstr "کیښ/حافظه (16 MiB)"
+
 msgid "Results in events/second. Higher is better."
 msgstr "په ثانیه کې په پېښو کې پایلې. څومره لوړ وي، هومره ښه دی."
 
@@ -711,11 +714,23 @@ msgstr ""
 "په HIMarks کې پایلې. څومره لوړ وي، هومره ښه.\n"
 "ډېری ډیسکټاپ چاپېریالونه یوازې سافټ"
 
+msgid "Smaller working set. Compare only with other 16 MiB runs."
+msgstr "کوچنۍ کاري ټولګه. یوازې د نورو 16 MiB ازموینو سره یې پرتله کړئ."
+
 msgid "Results in MB/s. Higher is better."
 msgstr "پایلې په MB/s کې دي. څومره لوړه وي، هومره ښه ده."
 
 msgid "Results in FPS. Higher is better."
 msgstr "پایلې په FPS کې دي. څومره لوړه وي، هومره ښه ده."
+
+msgid "Insufficient available memory. Try Cache/Memory (16 MiB)."
+msgstr "شته حافظه کمه ده. کیښ/حافظه (16 MiB) وآزموئ."
+
+msgid "Insufficient available memory for Cache/Memory (16 MiB)."
+msgstr "د کیښ/حافظه (16 MiB) لپاره شته حافظه کمه ده."
+
+msgid "Performing Cache/Memory Benchmark (16 MiB)..."
+msgstr "د کیښ/حافظه ازموینه (16 MiB) ترسره کېږي..."
 
 msgid "GPU Benchmarking..."
 msgstr "د GPU بنچمارکینګ..."

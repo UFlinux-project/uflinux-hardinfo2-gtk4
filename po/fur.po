@@ -699,6 +699,9 @@ msgstr "Velocità di R/W di almacenament"
 msgid "Cache/Memory"
 msgstr "Cache/Memòrie"
 
+msgid "Cache/Memory (16 MiB)"
+msgstr "Cache/Memorie (16 MiB)"
+
 msgid "Results in events/second. Higher is better."
 msgstr "Risultati in eventi/secondo. Più alti, megliô."
 
@@ -718,11 +721,23 @@ msgstr ""
 "Risultats in HIMarks. Più alt che megliô.\n"
 "Dutisò i Ambienti de scrivania usan soltant software."
 
+msgid "Smaller working set. Compare only with other 16 MiB runs."
+msgstr "Insieme di lavôr plui piçul. Confrontilu dome cun altris esecuzions di 16 MiB."
+
 msgid "Results in MB/s. Higher is better."
 msgstr "Risultati in MB/s. Più alti, megliô."
 
 msgid "Results in FPS. Higher is better."
 msgstr "Risultati in FPS. Più alti, megliô."
+
+msgid "Insufficient available memory. Try Cache/Memory (16 MiB)."
+msgstr "Memorie disponibile insuficienti. Prove cun Cache/Memorie (16 MiB)."
+
+msgid "Insufficient available memory for Cache/Memory (16 MiB)."
+msgstr "Memorie disponibile insuficienti par Cache/Memorie (16 MiB)."
+
+msgid "Performing Cache/Memory Benchmark (16 MiB)..."
+msgstr "Daûr a esegui il benchmark di Cache/Memorie (16 MiB)..."
 
 msgid "GPU Benchmarking..."
 msgstr "Benchmarking GPU..."

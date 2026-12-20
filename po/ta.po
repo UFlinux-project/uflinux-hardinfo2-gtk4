@@ -447,9 +447,7 @@ msgstr "- அமைப்பு தகவல் மற்றும் பெ"
 msgid ""
 "Unrecognized arguments.\n"
 "Try ``%s --help'' for more information.\n"
-msgstr ""
-"�ங்கீகரிக்கப்படாத ஆர்குமெண்டுகள்.\n"
-" மேலும் தகவலுக்கு ``%s --help'' ஐ முயற்சிக்கவும்.\n"
+msgstr "அங்கீகரிக்கப்படாத ஆர்குமெண்டுகள்.\n மேலும் தகவலுக்கு ``%s --help'' ஐ முயற்சிக்கவும்.\n"
 
 msgid "The --user-note option is ignored. Benchmark uploads have been removed."
 msgstr ""
@@ -699,6 +697,9 @@ msgstr "சேமிப்பு R/W வேகம்"
 msgid "Cache/Memory"
 msgstr "கேஷ்/நினைவகம்"
 
+msgid "Cache/Memory (16 MiB)"
+msgstr "தேக்ககம்/நினைவகம் (16 MiB)"
+
 msgid "Results in events/second. Higher is better."
 msgstr "நிகழ்வுகள்/வினாடி என முடிவுகள். அதிகமானது சிறந்தது."
 
@@ -718,11 +719,23 @@ msgstr ""
 "HIMarks-இல் முடிவுகள். அதிகமாக இருந்தால் சிறப்பு.\n"
 "பல டெஸ்க்டாப"
 
+msgid "Smaller working set. Compare only with other 16 MiB runs."
+msgstr "சிறிய செயல்பாட்டுத் தொகுப்பு. மற்ற 16 MiB சோதனைகளுடன் மட்டும் ஒப்பிடுக."
+
 msgid "Results in MB/s. Higher is better."
 msgstr "MB/s இல் முடிவுகள். அதிகமானது சிறந்தது."
 
 msgid "Results in FPS. Higher is better."
 msgstr "FPS இல் முடிவுகள். அதிகமானது சிறந்தது."
+
+msgid "Insufficient available memory. Try Cache/Memory (16 MiB)."
+msgstr "போதுமான நினைவகம் இல்லை. தேக்ககம்/நினைவகம் (16 MiB) சோதனையை முயற்சிக்கவும்."
+
+msgid "Insufficient available memory for Cache/Memory (16 MiB)."
+msgstr "தேக்ககம்/நினைவகம் (16 MiB) சோதனைக்குப் போதுமான நினைவகம் இல்லை."
+
+msgid "Performing Cache/Memory Benchmark (16 MiB)..."
+msgstr "தேக்ககம்/நினைவகச் சோதனை (16 MiB) நடக்கிறது..."
 
 msgid "GPU Benchmarking..."
 msgstr "GPU பெஞ்ச்மார்க்கிங்..."

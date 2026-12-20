@@ -694,6 +694,9 @@ msgstr "Shpejtësia e leximit/shkrimit të ruajtjes"
 msgid "Cache/Memory"
 msgstr "Kesh/Memorie"
 
+msgid "Cache/Memory (16 MiB)"
+msgstr "Memorja e fshehtë/Memoria (16 MiB)"
+
 msgid "Results in events/second. Higher is better."
 msgstr "Rezultatet në ngjarje/sekondë. Sa më e lartë, aq më mirë."
 
@@ -713,11 +716,23 @@ msgstr ""
 "Rezultatet në HIMarks. Sa më e lartë, aq më mirë.\n"
 "Shumë Ambiente Grafike përdorin vetëm program."
 
+msgid "Smaller working set. Compare only with other 16 MiB runs."
+msgstr "Grup pune më i vogël. Krahaso vetëm me ekzekutimet e tjera 16 MiB."
+
 msgid "Results in MB/s. Higher is better."
 msgstr "Rezultatet në MB/s. Sa më e lartë, aq më mirë."
 
 msgid "Results in FPS. Higher is better."
 msgstr "Rezultatet në FPS. Sa më e lartë, aq më mirë."
+
+msgid "Insufficient available memory. Try Cache/Memory (16 MiB)."
+msgstr "Memoria e disponueshme nuk mjafton. Provo Memorjen e fshehtë/Memorien (16 MiB)."
+
+msgid "Insufficient available memory for Cache/Memory (16 MiB)."
+msgstr "Memoria e disponueshme nuk mjafton për Memorjen e fshehtë/Memorien (16 MiB)."
+
+msgid "Performing Cache/Memory Benchmark (16 MiB)..."
+msgstr "Po kryhet testi i performancës për Memorjen e fshehtë/Memorien (16 MiB)..."
 
 msgid "GPU Benchmarking..."
 msgstr "Testimi i GPU-së..."

@@ -701,6 +701,9 @@ msgstr "Varaston kirjoitus/lukemissuhde nopeus"
 msgid "Cache/Memory"
 msgstr "Käyttömuisti/kirjainmuisti"
 
+msgid "Cache/Memory (16 MiB)"
+msgstr "Välimuisti/Muisti (16 MiB)"
+
 msgid "Results in events/second. Higher is better."
 msgstr "Tulokset tapahtumaan sekunnissa. Mitä korkeampi, sitä parempi."
 
@@ -720,11 +723,23 @@ msgstr ""
 "Vastaukset HIMarksiin. Mitä korkeampi, sitä parempi.\n"
 "Monet työpöytäympäristöt käyttävät vain ohjelmistoa."
 
+msgid "Smaller working set. Compare only with other 16 MiB runs."
+msgstr "Pienempi työjoukko. Vertaa tuloksia vain muihin 16 MiB:n suorituksiin."
+
 msgid "Results in MB/s. Higher is better."
 msgstr "Tulokset MB/s:ssä. Mitä korkeampi, sitä parempi."
 
 msgid "Results in FPS. Higher is better."
 msgstr "Tulokset FPS:ssä. Mitä korkeampi, sitä parempi."
+
+msgid "Insufficient available memory. Try Cache/Memory (16 MiB)."
+msgstr "Käytettävissä ei ole riittävästi muistia. Kokeile testiä Välimuisti/Muisti (16 MiB)."
+
+msgid "Insufficient available memory for Cache/Memory (16 MiB)."
+msgstr "Käytettävissä ei ole riittävästi muistia testille Välimuisti/Muisti (16 MiB)."
+
+msgid "Performing Cache/Memory Benchmark (16 MiB)..."
+msgstr "Suoritetaan välimuisti/muisti-testiä (16 MiB)..."
 
 msgid "GPU Benchmarking..."
 msgstr "GPU-vertailu..."

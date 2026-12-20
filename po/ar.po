@@ -732,6 +732,9 @@ msgstr "سرعة القراءة/الكتابة في التخزين"
 msgid "Cache/Memory"
 msgstr "الخبيئة/الذاكرة"
 
+msgid "Cache/Memory (16 MiB)"
+msgstr "الكاش/الذاكرة (16 MiB)"
+
 msgid "Results in events/second. Higher is better."
 msgstr "النتائج بالأحداث/الثانية. كلما زادت كانت أفضل."
 
@@ -751,11 +754,23 @@ msgstr ""
 "نتائج بوحدات HIMarks. كلما زادت كانت أفضل.\n"
 "كثير من بيئات سطح المكتب تستخدم البرمجيات فقط."
 
+msgid "Smaller working set. Compare only with other 16 MiB runs."
+msgstr "مجموعة عمل أصغر. قارنها فقط بنتائج أخرى بحجم 16 MiB."
+
 msgid "Results in MB/s. Higher is better."
 msgstr "نتائج بوحدات ميغابايت/ثانية. كلما زادت كانت أفضل."
 
 msgid "Results in FPS. Higher is better."
 msgstr "نتائج بوحدات إطارات في الثانية. كلما زادت كانت أفضل."
+
+msgid "Insufficient available memory. Try Cache/Memory (16 MiB)."
+msgstr "الذاكرة المتاحة غير كافية. جرّب الكاش/الذاكرة (16 MiB)."
+
+msgid "Insufficient available memory for Cache/Memory (16 MiB)."
+msgstr "الذاكرة المتاحة غير كافية للكاش/الذاكرة (16 MiB)."
+
+msgid "Performing Cache/Memory Benchmark (16 MiB)..."
+msgstr "جارٍ إجراء قياس أداء الكاش/الذاكرة (16 MiB)..."
 
 msgid "GPU Benchmarking..."
 msgstr "جارٍ قياس أداء وحدة معالجة الرسوميات..."

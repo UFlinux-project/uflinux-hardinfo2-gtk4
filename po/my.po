@@ -686,6 +686,9 @@ msgstr "သိုလှောင်မှု R/W အမြန်နှုန်�
 msgid "Cache/Memory"
 msgstr "Cache/မမ်မိုရီ⟦1⟧"
 
+msgid "Cache/Memory (16 MiB)"
+msgstr "Cache/မှတ်ဉာဏ် (16 MiB)"
+
 msgid "Results in events/second. Higher is better."
 msgstr "တစ်စက္ကန"
 
@@ -705,11 +708,23 @@ msgstr ""
 "HIMarks တွင် ရလဒ်များ။ ပိုမြင့်လေ ပိုကောင်းလေ။\n"
 "Desktop ပတ်ဝန်းကျင်များစွာသည် software ကိုသာ အသုံးပြုသည်။"
 
+msgid "Smaller working set. Compare only with other 16 MiB runs."
+msgstr "အလုပ်လုပ်သည့်နေရာ ပိုသေးသည်။ 16 MiB ဖြင့် ပြုလုပ်သည့် အခြားတိုင်းတာမှုများနှင့်သာ နှိုင်းယှဉ်ပါ။"
+
 msgid "Results in MB/s. Higher is better."
 msgstr "ရလဒ်များကို MB/s ဖြင့် ဖော်ပြသည်။ ပိုမြင့်လေ ပိုကောင်းသည်။"
 
 msgid "Results in FPS. Higher is better."
 msgstr "ရလဒ်များကို FPS ဖြင့် ဖော်ပြသည်။ ပိုမြင့်လေ ပိုကောင်းသည်။"
+
+msgid "Insufficient available memory. Try Cache/Memory (16 MiB)."
+msgstr "ရနိုင်သော မှတ်ဉာဏ် မလုံလောက်ပါ။ Cache/မှတ်ဉာဏ် (16 MiB) ကို စမ်းသုံးပါ။"
+
+msgid "Insufficient available memory for Cache/Memory (16 MiB)."
+msgstr "Cache/မှတ်ဉာဏ် (16 MiB) အတွက် ရနိုင်သော မှတ်ဉာဏ် မလုံလောက်ပါ။"
+
+msgid "Performing Cache/Memory Benchmark (16 MiB)..."
+msgstr "Cache/မှတ်ဉာဏ် Benchmark (16 MiB) ဆောင်ရွက်နေသည်..."
 
 msgid "GPU Benchmarking..."
 msgstr "GPU စွမ်းဆောင်ရည် စမ်းသပ်ခြင်း..."

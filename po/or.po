@@ -696,6 +696,9 @@ msgstr "ସ୍ଟୋରେଜ R/W ଗତି"
 msgid "Cache/Memory"
 msgstr "କ୍ୟାଶ/ମେମୋରୀ"
 
+msgid "Cache/Memory (16 MiB)"
+msgstr "କ୍ୟାଶ୍/ସ୍ମୃତିସ୍ଥାନ (16 MiB)"
+
 msgid "Results in events/second. Higher is better."
 msgstr "ଘଣ୍ଟାପ୍ରତି ଇଭେଣ୍ଟରେ ଫଳାଫଳ। ଅଧିକ ଭଲ।"
 
@@ -715,11 +718,23 @@ msgstr ""
 "HIMarksରେ ଫଳାଫଳ। ଅଧିକ ହେଲେ ଭଲ।\n"
 "ଅନେକ ଡେ"
 
+msgid "Smaller working set. Compare only with other 16 MiB runs."
+msgstr "ଛୋଟ ୱାର୍କିଂ ସେଟ୍। କେବଳ ଅନ୍ୟ 16 MiB ରନ୍ ସହ ତୁଳନା କରନ୍ତୁ।"
+
 msgid "Results in MB/s. Higher is better."
 msgstr "MB/s ରେ ଫଳାଫଳ। ଅଧିକ ହେଲେ ଭଲ।"
 
 msgid "Results in FPS. Higher is better."
 msgstr "FPS ରେ ଫଳାଫଳ। ଅଧିକ ହେଲେ ଭଲ।"
+
+msgid "Insufficient available memory. Try Cache/Memory (16 MiB)."
+msgstr "ଯଥେଷ୍ଟ ଉପଲବ୍ଧ ସ୍ମୃତିସ୍ଥାନ ନାହିଁ। କ୍ୟାଶ୍/ସ୍ମୃତିସ୍ଥାନ (16 MiB) ଚେଷ୍ଟା କରନ୍ତୁ।"
+
+msgid "Insufficient available memory for Cache/Memory (16 MiB)."
+msgstr "କ୍ୟାଶ୍/ସ୍ମୃତିସ୍ଥାନ (16 MiB) ପାଇଁ ଯଥେଷ୍ଟ ଉପଲବ୍ଧ ସ୍ମୃତିସ୍ଥାନ ନାହିଁ।"
+
+msgid "Performing Cache/Memory Benchmark (16 MiB)..."
+msgstr "କ୍ୟାଶ୍/ସ୍ମୃତିସ୍ଥାନ ବେଞ୍ଚମାର୍କ (16 MiB) ଚାଲୁଛି..."
 
 msgid "GPU Benchmarking..."
 msgstr "GPU ବେଞ୍ଚମାର୍କିଂ..."
@@ -3257,12 +3272,7 @@ msgid ""
 "SLC Flash Status=%s\n"
 "MLC Flash Status=%s\n"
 "Pre EOL Status=%s\n"
-msgstr ""
-"[ସ୍ୱ-ମନିଟରିଂ ExtCSD]\n"
-"ଉତ୍ପାଦନ ତାରିଖ=%s\n"
-"SLC ଫ୍ଲ�্যাশ ସ୍ଥିତି=%s\n"
-"MLC ଫ୍ଲ্যাশ ସ୍ଥିତି=%s\n"
-"EOL ପୂର୍ବ ସ୍ଥିତି=%s\n"
+msgstr "[ସ୍ୱୟଂ-ପର୍ଯ୍ୟବେକ୍ଷଣ ExtCSD]\nଉତ୍ପାଦନ ତାରିଖ=%s\nSLC ଫ୍ଲାସ୍ ସ୍ଥିତି=%s\nMLC ଫ୍ଲାସ୍ ସ୍ଥିତି=%s\nPre EOL ସ୍ଥିତି=%s\n"
 
 #, c-format
 msgid ""
@@ -3897,7 +3907,7 @@ msgstr "ACE v2 ସକ୍ଷମ"
 
 msgctxt "x86-flag"
 msgid "PadLock Hash Engine"
-msgstr "ପ୍ୟାଡଲକ ହ�্যାସ୍ ଇଞ୍ଜିନ୍"
+msgstr "PadLock ହ୍ୟାସ୍ ଇଞ୍ଜିନ୍"
 
 msgctxt "x86-flag"
 msgid "PHE enabled"

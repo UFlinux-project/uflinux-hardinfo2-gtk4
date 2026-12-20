@@ -708,6 +708,9 @@ msgstr "Брзина читања/писања складишта"
 msgid "Cache/Memory"
 msgstr "Кеш/Меморија"
 
+msgid "Cache/Memory (16 MiB)"
+msgstr "Кеш/Меморија (16 MiB)"
+
 msgid "Results in events/second. Higher is better."
 msgstr "Резултати у догађајима/секунду. Што је више, то је боље."
 
@@ -727,11 +730,23 @@ msgstr ""
 "Резултати у HIMarks. Што је више, то је боље.\n"
 "Многа радна окружења користе само софтвер."
 
+msgid "Smaller working set. Compare only with other 16 MiB runs."
+msgstr "Мањи радни скуп. Упоређуј само са другим тестовима од 16 MiB."
+
 msgid "Results in MB/s. Higher is better."
 msgstr "Резултати у МБ/с. Што је више, то је боље."
 
 msgid "Results in FPS. Higher is better."
 msgstr "Резултати у FPS-у. Што је више, то је боље."
+
+msgid "Insufficient available memory. Try Cache/Memory (16 MiB)."
+msgstr "Недовољно доступне меморије. Пробај Кеш/Меморија (16 MiB)."
+
+msgid "Insufficient available memory for Cache/Memory (16 MiB)."
+msgstr "Недовољно доступне меморије за Кеш/Меморија (16 MiB)."
+
+msgid "Performing Cache/Memory Benchmark (16 MiB)..."
+msgstr "Извршава се тест перформанси Кеш/Меморија (16 MiB)..."
 
 msgid "GPU Benchmarking..."
 msgstr "Бенчмаркирање ГПУ-а..."

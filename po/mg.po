@@ -699,6 +699,9 @@ msgstr "Hafainganam-pandehan'ny famakiana/soratana ao amin'ny fitahirizana"
 msgid "Cache/Memory"
 msgstr "Cache/Fahatsiarovana"
 
+msgid "Cache/Memory (16 MiB)"
+msgstr "Cache/Fitadidiana (16 MiB)"
+
 msgid "Results in events/second. Higher is better."
 msgstr "Valiny isan-tranga isan-segondra. Arakaraka ny ambony no tsara."
 
@@ -718,11 +721,23 @@ msgstr ""
 "Vokatra ao amin'ny HIMarks. Arakaraka ny ambony no tsara kokoa.\n"
 "Maro amin'ny Tontolo Desktop no mampiasa rindranasa ihany."
 
+msgid "Smaller working set. Compare only with other 16 MiB runs."
+msgstr "Kely kokoa ny angona ampiasaina. Ampaharo amin'ny 16 MiB hafa ihany."
+
 msgid "Results in MB/s. Higher is better."
 msgstr "Valiny amin'ny MB/s. Arakaraka ny ambony no tsara."
 
 msgid "Results in FPS. Higher is better."
 msgstr "Valiny amin'ny FPS. Arakaraka ny ambony no tsara."
+
+msgid "Insufficient available memory. Try Cache/Memory (16 MiB)."
+msgstr "Tsy ampy ny fitadidiana misy. Andramo ny Cache/Fitadidiana (16 MiB)."
+
+msgid "Insufficient available memory for Cache/Memory (16 MiB)."
+msgstr "Tsy ampy ny fitadidiana misy ho an'ny Cache/Fitadidiana (16 MiB)."
+
+msgid "Performing Cache/Memory Benchmark (16 MiB)..."
+msgstr "Mandeha ny fitsapana ny Cache/Fitadidiana (16 MiB)..."
 
 msgid "GPU Benchmarking..."
 msgstr "Fanombanana GPU..."

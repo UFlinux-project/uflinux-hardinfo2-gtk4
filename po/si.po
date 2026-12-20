@@ -490,7 +490,7 @@ msgid "Benchmarks"
 msgstr "බෙන්ච්මාක්"
 
 msgid "Perform tasks and compare with other systems"
-msgstr "��ාර්"
+msgstr "කාර්යයන් සිදු කර අනෙක් පද්ධති සමඟ සසඳන්න"
 
 msgid "Benchmark comparisons"
 msgstr "බෙන්ච්මාර්ක් සංසන්දන"
@@ -689,6 +689,9 @@ msgstr "ගබඩා R/W වේගය"
 msgid "Cache/Memory"
 msgstr "කැෂ්/මතකය"
 
+msgid "Cache/Memory (16 MiB)"
+msgstr "හැඹිලිය/මතකය (16 MiB)"
+
 msgid "Results in events/second. Higher is better."
 msgstr "විනාඩියකට සිදුවීම් ගණන. වැඩි වූ විට හොඳය."
 
@@ -708,11 +711,23 @@ msgstr ""
 "HIMarks හි ප්‍රතිඵල. වැඩි වූ විට වඩා හොඳ.\n"
 " බොහෝ ඩෙස"
 
+msgid "Smaller working set. Compare only with other 16 MiB runs."
+msgstr "කාර්ය කට්ටලය කුඩාය. අනෙක් 16 MiB පරීක්ෂණ සමඟ පමණක් සසඳන්න."
+
 msgid "Results in MB/s. Higher is better."
 msgstr "MB/s හි ප්‍රතිඵල. වැඩි වූයේ හොඳය."
 
 msgid "Results in FPS. Higher is better."
 msgstr "FPS හි ප්‍රතිඵල. වැඩි වූයේ හොඳය."
+
+msgid "Insufficient available memory. Try Cache/Memory (16 MiB)."
+msgstr "ප්‍රමාණවත් මතකයක් නොමැත. හැඹිලිය/මතකය (16 MiB) උත්සාහ කරන්න."
+
+msgid "Insufficient available memory for Cache/Memory (16 MiB)."
+msgstr "හැඹිලිය/මතකය (16 MiB) සඳහා ප්‍රමාණවත් මතකයක් නොමැත."
+
+msgid "Performing Cache/Memory Benchmark (16 MiB)..."
+msgstr "හැඹිලිය/මතකය (16 MiB) කාර්යසාධන පරීක්ෂාව සිදු කරමින්..."
 
 msgid "GPU Benchmarking..."
 msgstr "GPU බෙන්ච්මාකිං..."

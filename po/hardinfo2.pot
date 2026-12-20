@@ -673,6 +673,9 @@ msgstr ""
 msgid "Cache/Memory"
 msgstr ""
 
+msgid "Cache/Memory (16 MiB)"
+msgstr ""
+
 msgid "Results in events/second. Higher is better."
 msgstr ""
 
@@ -690,10 +693,22 @@ msgid ""
 "Many Desktop Environments only uses software."
 msgstr ""
 
+msgid "Smaller working set. Compare only with other 16 MiB runs."
+msgstr ""
+
 msgid "Results in MB/s. Higher is better."
 msgstr ""
 
 msgid "Results in FPS. Higher is better."
+msgstr ""
+
+msgid "Insufficient available memory. Try Cache/Memory (16 MiB)."
+msgstr ""
+
+msgid "Insufficient available memory for Cache/Memory (16 MiB)."
+msgstr ""
+
+msgid "Performing Cache/Memory Benchmark (16 MiB)..."
 msgstr ""
 
 msgid "GPU Benchmarking..."

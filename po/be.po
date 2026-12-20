@@ -710,6 +710,9 @@ msgstr "Хуткасць запаўнення/выдалення з хранал
 msgid "Cache/Memory"
 msgstr "Кэш/памяць"
 
+msgid "Cache/Memory (16 MiB)"
+msgstr "Кэш/памяць (16 МіБ)"
+
 msgid "Results in events/second. Higher is better."
 msgstr "Вынікі ў падзей/sekунду. Што вышэй — тое лепш."
 
@@ -729,11 +732,23 @@ msgstr ""
 "Вынікі ў HIMarks. Што вышэй — тое лепш.\n"
 "Многія настольныя асяроддзі выкарыстоўваюць толькі праграмнае забеспячэнне."
 
+msgid "Smaller working set. Compare only with other 16 MiB runs."
+msgstr "Меншы працоўны набор. Параўноўвайце толькі з іншымі запускамі 16 МіБ."
+
 msgid "Results in MB/s. Higher is better."
 msgstr "Вынікі ў МБ/с. Чым вышэй — тым лепш."
 
 msgid "Results in FPS. Higher is better."
 msgstr "Вынікі ў FPS. Чым вышэй — тым лепш."
+
+msgid "Insufficient available memory. Try Cache/Memory (16 MiB)."
+msgstr "Недастаткова даступнай памяці. Паспрабуйце Кэш/памяць (16 МіБ)."
+
+msgid "Insufficient available memory for Cache/Memory (16 MiB)."
+msgstr "Недастаткова даступнай памяці для Кэш/памяць (16 МіБ)."
+
+msgid "Performing Cache/Memory Benchmark (16 MiB)..."
+msgstr "Выкананне тэста прадукцыйнасці Кэш/памяць (16 МіБ)..."
 
 msgid "GPU Benchmarking..."
 msgstr "Бенчмаркінг GPU..."

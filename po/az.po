@@ -701,6 +701,9 @@ msgstr "Yaddaş oxu/yazma sürəti"
 msgid "Cache/Memory"
 msgstr "Kəş/Yaddaş"
 
+msgid "Cache/Memory (16 MiB)"
+msgstr "Keş/Yaddaş (16 MiB)"
+
 msgid "Results in events/second. Higher is better."
 msgstr "Nəticələr hadisə/saniyə. Nə qədər yüksək olsa, bir o qədər yaxşıdır."
 
@@ -720,11 +723,23 @@ msgstr ""
 "HIMarks-də nəticələr. Nə qədər yüksək olsa, bir o qədər yaxşı.\n"
 "Bir çox masaüstü mühiti yalnız proqram təminatından istifadə edir."
 
+msgid "Smaller working set. Compare only with other 16 MiB runs."
+msgstr "Daha kiçik iş yığını. Yalnız digər 16 MiB nəticələri ilə müqayisə edin."
+
 msgid "Results in MB/s. Higher is better."
 msgstr "Nəticələr MB/s-də. Nə qədər yüksək olsa, bir o qədər yaxşıdır."
 
 msgid "Results in FPS. Higher is better."
 msgstr "Nəticələr FPS-də. Nə qədər yüksək olsa, bir o qədər yaxşıdır."
+
+msgid "Insufficient available memory. Try Cache/Memory (16 MiB)."
+msgstr "Kifayət qədər mövcud yaddaş yoxdur. Keş/Yaddaş (16 MiB) ilə sınayın."
+
+msgid "Insufficient available memory for Cache/Memory (16 MiB)."
+msgstr "Keş/Yaddaş (16 MiB) üçün kifayət qədər mövcud yaddaş yoxdur."
+
+msgid "Performing Cache/Memory Benchmark (16 MiB)..."
+msgstr "Keş/Yaddaş performans testi (16 MiB) aparılır..."
 
 msgid "GPU Benchmarking..."
 msgstr "GPU benchmarkinqi..."

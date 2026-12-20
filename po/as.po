@@ -694,6 +694,9 @@ msgstr "ষ্টোৰেজ ৰ/ডব্লিউ গতি"
 msgid "Cache/Memory"
 msgstr "কেছ/মেমৰী"
 
+msgid "Cache/Memory (16 MiB)"
+msgstr "কেছ/মেমৰি (16 MiB)"
+
 msgid "Results in events/second. Higher is better."
 msgstr "ইভেণ্ট/ছেকেণ্ডত ফলাফল। বেছি হ'লে ভাল।"
 
@@ -713,11 +716,23 @@ msgstr ""
 "HIMarks-ত ফলাফল। বেছি হ'লে ভাল।\n"
 "বহু ডেস্কটপ পৰিৱেশে কেৱল ছফ্টৱ"
 
+msgid "Smaller working set. Compare only with other 16 MiB runs."
+msgstr "সৰু কাৰ্যক্ষম সংহতি। আন 16 MiB চালনাসমূহৰ সৈতেহে তুলনা কৰক।"
+
 msgid "Results in MB/s. Higher is better."
 msgstr "ফলাফল MB/s ৰ তৰত। বেছি হ'লে ভাল।"
 
 msgid "Results in FPS. Higher is better."
 msgstr "ফলাফল FPS ৰ তৰত। বেছি হ'লে ভাল।"
+
+msgid "Insufficient available memory. Try Cache/Memory (16 MiB)."
+msgstr "পৰ্যাপ্ত উপলব্ধ মেমৰি নাই। কেছ/মেমৰি (16 MiB) চেষ্টা কৰক।"
+
+msgid "Insufficient available memory for Cache/Memory (16 MiB)."
+msgstr "কেছ/মেমৰিৰ (16 MiB) বাবে পৰ্যাপ্ত উপলব্ধ মেমৰি নাই।"
+
+msgid "Performing Cache/Memory Benchmark (16 MiB)..."
+msgstr "কেছ/মেমৰি বেঞ্চমাৰ্ক (16 MiB) চলোৱা হৈছে..."
 
 msgid "GPU Benchmarking..."
 msgstr "GPU বেঞ্চমাৰ্কিং..."

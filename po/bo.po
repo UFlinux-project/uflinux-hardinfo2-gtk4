@@ -67,10 +67,10 @@ msgid "ID"
 msgstr "ID"
 
 msgid "BIOS Information"
-msgstr "BIOS �འཕྲིན་གཞི།"
+msgstr "BIOS ཆ་འཕྲིན།"
 
 msgid "System"
-msgstr "�མ་ལག"
+msgstr "མ་ལག"
 
 msgid "Base Board"
 msgstr "བཱ་སི་པོར་ཏ།"
@@ -91,7 +91,7 @@ msgid "Cache"
 msgstr "ཁැෂ།"
 
 msgid "Port Connector"
-msgstr "���ደብ་སྦྲེལ་ཆས།"
+msgstr "སྒོའི་མཐུད་ཆས"
 
 msgid "System Slots"
 msgstr "ཥམ་གྲུབ་སྦྱར་ཡོད་ས་"
@@ -338,7 +338,7 @@ msgid "Unknown benchmark ``%s''\n"
 msgstr "མི་ཤེས་པའི་དཔེ་གཞིའི་ཚད་གཞི་``%s''\n"
 
 msgid "Don't know what to do. Exiting."
-msgstr "���ི་ཅི་བྱེད་དགོས་པ་མི་ཤེས། ���རྒྱུག་བཞིན་ཡོད།"
+msgstr "བྱ་སྟངས་མི་ཤེས། ཕྱིར་འཐོན།"
 
 msgid "(None)"
 msgstr "(གཅིག་ཀྱང་མེད)"
@@ -388,27 +388,25 @@ msgid "%.1f PiB"
 msgstr "%.1f PiB"
 
 msgid "do not print status messages to standard output"
-msgstr "���ြ්නት་འཕྲིན་ཐོ་སྤྱིར་བཏང་གི་ཕྱིར་གཏོང་ལ་མ་པར་འདོན།"
+msgstr "ཚད་ལྡན་ཕྱིར་འདོན་དུ་གནས་སྐབས་བརྡ་འཕྲིན་མི་འབྲི"
 
 msgid "creates a report and prints to standard output"
-msgstr "���ፖርት་ཞིག་གསར་འཛུགས་བྱེད་པ་དང་སྤྱིར་བཏང་གི་ཕྱིར་གཏོང་ལ་པར་འདོན།"
+msgstr "སྙན་ཐོ་བསྐྲུན་ནས་ཚད་ལྡན་ཕྱིར་འདོན་དུ་འབྲི"
 
 msgid "chooses a report format ([text], html)"
-msgstr "���ፖርት་རྣམ་པ་ཞིག་འདེམས་པ། ([text], html)"
+msgstr "སྙན་ཐོའི་རྣམ་པ་གཏན་འབེབས་ ([text], html)"
 
 msgid "search for a topic in CLI report (-t getlist shows available)"
-msgstr "CLI ���ፖርት་ནང་བརྗོད་གཞི་ཞིག་འཚོལ་བ། (-t getlist ���ገኛ་པ་མངོན་བཅུག)"
+msgstr "བཀའ་ལམ་གྱི་སྙན་ཐོའི་བརྗོད་བྱ་འཚོལ་བཤེར (-t getlist ཡིས་ཉར་ཆོག་རྣམས་སྟོན)"
 
 msgid "search for a topic in Cached CLI report (-t getlist shows available)"
-msgstr "Cached CLI ���ፖርት་ནང་བརྗོད་གཞི་ཞིག་འཚོལ་བ། (-t getlist ���ገኛ་པ་མངོན་བཅུག)"
+msgstr "ཉར་ཟིན་བཀའ་ལམ་གྱི་སྙན་ཐོའི་བརྗོད་བྱ་འཚོལ་བཤེར (-t getlist ཡིས་ཉར་ཆོག་རྣམས་སྟོན)"
 
 msgid "run single benchmark eg. -b 'FPU FFT' (Default all Benchmarks runs)"
-msgstr ""
-"benchmark ���ིག་གཅིག་ལས་འཁྲུལ་བ། ���. -b 'FPU FFT' (default: benchmark ���ሉ་འཁྲུལ་"
-"བ)"
+msgstr "ཚད་གཞི་གཅིག་རྒྱག་ཅིག་ལྟར། -b 'FPU FFT' ལྟ་བུ། (སྔོན་སྒྲིག་ནི་ཚད་གཞི་ཆ་ཚང་རྒྱོབས)"
 
 msgid "Deprecated. Benchmark uploads have been removed."
-msgstr "���ገልግሎት་མི་འདོན་པ། Benchmark upload ���ች་བསུབས་ཟིན།"
+msgstr "བེད་མེད་དུ་བཏང་། ཚད་ལེན་འཕྲིན་འཇུག་རྣམས་ཕྱིར་འདོར་བྱས་ཟིན།"
 
 msgid "benchmark result format ([short], conf, shell)"
 msgstr "benchmark ውጤት་རྣམ་པ། ([short], conf, shell)"
@@ -416,8 +414,7 @@ msgstr "benchmark ውጤት་རྣམ་པ། ([short], conf, shell)"
 msgid ""
 "maximum number of benchmark results to include (-1 for no limit, default is "
 "250)"
-msgstr ""
-"���ེར་འདྲེན་བྱེད་པའི benchmark ውጤት་གྱི་ཆེས་མང་བའི་གྲངས། (-1 = ገደብ་མེད། default 250)"
+msgstr "འཁྱེར་བའི་ཚད་གཞིའི་མྱོང་འབྲས་ཀྱི་མང་མཐའ (-1 བཀོད་ན་མཐའ་མཚམས་མེད། སྔོན་སྒྲིག་ནི་ 250)"
 
 msgid "shows program version and quit"
 msgstr "རྩ་འཛུགས་པར་གཞི་དང་ཁ་བྲལ་རྒྱུ་མཚོན།"
@@ -426,10 +423,10 @@ msgid "do not run benchmarks"
 msgstr "benchmark་མ་སྤེལ།"
 
 msgid "show all details"
-msgstr "���་བྲག་ཡོད་ཚད་འགྲེམས།"
+msgstr "ཆ་ཚང་པོ་སྟོན"
 
 msgid "- System Information and Benchmark"
-msgstr "- ���ස්ටම ���ረጃ་དང་benchmark"
+msgstr "- མ་ལག་ཆ་འཕྲིན་དང་ཚད་ལེན།"
 
 #, c-format
 msgid ""
@@ -459,7 +456,7 @@ msgid "(Unknown)"
 msgstr "(མི་ཤེས)"
 
 msgid "UFlinux System Information"
-msgstr "UFlinux ���་སྐོར་གྱི་མ་ལག་ཆ་འཕྲིན།"
+msgstr "UFlinux མ་ལག་གི་ཆ་འཕྲིན"
 
 msgid "RAM"
 msgstr "RAM"
@@ -474,7 +471,7 @@ msgid "GPU"
 msgstr "GPU"
 
 msgid "Storage"
-msgstr "���ཞིང་བཅོས།"
+msgstr "ཉར་སྟངས"
 
 msgid "CPU Config"
 msgstr "CPUགོ་རིམ་སྒྲིག་ཆས།"
@@ -594,16 +591,16 @@ msgid "Result"
 msgstr "འབྲས་བུ།"
 
 msgid "Linux Kernel"
-msgstr "ལིནོཁ්ස් ���ར་ནེල"
+msgstr "Linux ནང་བཅུད།"
 
 msgid "Linux OS"
-msgstr "ལིནක්ස් ���.എസ്."
+msgstr "Linux མ་ལག"
 
 msgid "Physical Memory"
 msgstr "དངོས་ལུགས་ཀྱི་དྲན་ཤེས"
 
 msgid "Handles"
-msgstr "���ጀམ་རྐང་"
+msgstr "ལག་འཛིན་རྣམས།"
 
 msgid "mid"
 msgstr "དབུས"
@@ -627,7 +624,7 @@ msgid "CPU CryptoHash"
 msgstr "CPU་ཁྲི་ཕོ་ཧැཱཧི"
 
 msgid "CPU Fibonacci"
-msgstr "CPU ���བོན་ཉི་ཆི"
+msgstr "CPU Fibonacci"
 
 msgid "CPU N-Queens"
 msgstr "CPU N-Queens"
@@ -675,10 +672,13 @@ msgid "GPU Vulkan Drawing"
 msgstr "GPU Vulkan ལྒོ་རྩིག"
 
 msgid "Storage R/W Speed"
-msgstr "���ཊད་ཉར་R/W ���ጥነት"
+msgstr "ཉར་སྟངས་ཀྱི་ཀློག་འབྲི་མགྱོགས་ཚད"
 
 msgid "Cache/Memory"
 msgstr "ཁཱཧེ/རྟགས་དྲན"
+
+msgid "Cache/Memory (16 MiB)"
+msgstr "ཀེ་ཤ/རྙོག་ཆས། (16 MiB)"
 
 msgid "Results in events/second. Higher is better."
 msgstr "མི་ཐེངས/ཆའི་ནང་གི་མཇུག་འབྲས། ཁྱོན་མཐོ་བ་དེ་ལེགས།"
@@ -699,11 +699,23 @@ msgstr ""
 "HIMarks་ནང་གི་འབྲས་བུ།མཐོ་བ་ན་དེ་བས་བཟང།\n"
 "Desktop་ཁོར་ཡུག་མང་པོ་ནི་མཉེན་ཆས་མ་གཏོགས་"
 
+msgid "Smaller working set. Compare only with other 16 MiB runs."
+msgstr "ལས་ཀའི་ཚོགས་ཆུང་། 16 MiB གཞན་དང་ཙམ་བསྡུར།"
+
 msgid "Results in MB/s. Higher is better."
 msgstr "MB/s་རུ་མཇུག་འབྲས་ཡོད། ཁྱབ་ཆེ་བ་ནི་ལེགས།"
 
 msgid "Results in FPS. Higher is better."
 msgstr "FPS་རུ་མཇུག་འབྲས་ཡོད། ཁྱབ་ཆེ་བ་ནི་ལེགས།"
+
+msgid "Insufficient available memory. Try Cache/Memory (16 MiB)."
+msgstr "ཉར་ཆོག་རྙོག་ཆས་འདང་གི་མེད། ཀེ་ཤ/རྙོག་ཆས། (16 MiB) བྱོས།"
+
+msgid "Insufficient available memory for Cache/Memory (16 MiB)."
+msgstr "ཀེ་ཤ/རྙོག་ཆས། (16 MiB) ལ་ཉར་ཆོག་རྙོག་ཆས་འདང་གི་མེད།"
+
+msgid "Performing Cache/Memory Benchmark (16 MiB)..."
+msgstr "ཀེ་ཤ/རྙོག་ཆས། (16 MiB) ཚད་འཛིན་བྱེད་བཞིན་ཡོད..."
 
 msgid "GPU Benchmarking..."
 msgstr "GPU ཡི་ཚད་ལེན..."
@@ -743,14 +755,14 @@ msgid "Development"
 msgstr "ཞིབ་འཇུག་གསར་སྤེལ།"
 
 msgid "Users"
-msgstr "���ጠቃሚ་རྣམས།"
+msgstr "སྤྱོད་མཁན་རྣམས།"
 
 msgid "Groups"
-msgstr "���ོ་བྱད་རྣམས།"
+msgstr "ཚོགས་པ།"
 
 #, c-format
 msgid "%dMB (%dMB used, %dMB compressed)"
-msgstr "%dMB (%dMB ���ጠቅመዋል, %dMB ཁུངས་བཏང་)"
+msgstr "%dMB (%dMB བེད་སྤྱོད། %dMB མནན་ཡོད)"
 
 #, c-format
 msgid "%dMB (%dMB used)"
@@ -760,7 +772,7 @@ msgid "Uptime"
 msgstr "འཁོར་སྐྱོད་དུས་ཚོད"
 
 msgid "Date/Time"
-msgstr "���ທສ/དུས་ཚོད"
+msgstr "ཚེས་གྲངས/དུས་ཚོད།"
 
 msgid "Load Average"
 msgstr "ཟློག་འཇུག་ཆ་སྙོམས"
@@ -878,7 +890,7 @@ msgid "Powershell"
 msgstr "Powershell"
 
 msgid "Not found"
-msgstr "�མ་རྙེད།"
+msgstr "མ་རྙེད"
 
 msgid "Program"
 msgstr "ལེ་ཚན"
@@ -894,7 +906,7 @@ msgid "Description"
 msgstr "འགྲེལ་བཤད"
 
 msgid "Value"
-msgstr "�རིན་ཐང།"
+msgstr "ཐང་གཞི"
 
 msgid "Virtual (Xen)"
 msgstr "དྲན་རྟགས (Xen)"
@@ -922,7 +934,7 @@ msgid "Computer"
 msgstr "རྩིས་འཁོར"
 
 msgid "User Name"
-msgstr "���ጠቃሚའི་མིང།"
+msgstr "སྤྱོད་མཁན་གྱི་མིང་"
 
 msgid "Resolution"
 msgstr "བགོ་བཤའ།"
@@ -941,7 +953,7 @@ msgid "Audio Devices"
 msgstr "ශබ්ද་ཡོ་བྱད།"
 
 msgid "Input Devices"
-msgstr "���ብዓት་ཡོ་བྱད།"
+msgstr "ནང་འཇུག་སྒྲིག་ཆས།"
 
 msgid "Kernel"
 msgstr "སྙིང་ཆགས"
@@ -959,10 +971,10 @@ msgid "Current Session"
 msgstr "མིག་སྔའི་ཚོགས་འདུ།"
 
 msgid "Computer Name"
-msgstr "���පිටර ངිමས"
+msgstr "འཕྲུལ་ཆས་ཀྱི་མིང་"
 
 msgid "Language"
-msgstr "���་བྱང"
+msgstr "སྐད་ཡིག"
 
 msgid "Home Directory"
 msgstr "ཁྱིམ་ཐོག་ཁང་སྐོར་ཁུག"
@@ -1013,7 +1025,7 @@ msgid "Maximum Pool Percent"
 msgstr "རྒྱུགས་ཁང་གི་ཆ་བརྒྱ་ཚད་མཐོ་ཤོས"
 
 msgid "Accept Threshold Percent"
-msgstr "���གྲེལ་འཐེན་ཚད་གཞིའི་ཆ་བརྒྱ།"
+msgstr "ལེན་ཆོག་གི་བརྒྱ་ཆའི་ཚད་"
 
 msgid "Memory Compression (ZSwap/ZRam)"
 msgstr "བརྩམས་ཉར་གནོན་སྡུད (ZSwap/ZRam)"
@@ -1028,10 +1040,10 @@ msgid "belongs to distro and may be reg. trademark"
 msgstr "distroལ་དབང་བ་ཡིན་པ་དང་ཐོ་འགོད་བྱས་པའི་ཚོང་རྟགས་ཡིན་སྲིད།"
 
 msgid "Root Only System"
-msgstr "Root ���ቻ་ཡིན་པའི་མ་ལག"
+msgstr "root ཁོ་ནའི་མ་ལག"
 
 msgid "Single User System"
-msgstr "���ବ୍ୟକ୍ତି ༊କ୍ ཡིན་པའི་མ་ལག"
+msgstr "སྤྱོད་མཁན་གཅིག་གི་མ་ལག"
 
 msgid "Multi User System"
 msgstr "ཉପଯୋକ୍ତା ଅନେକ ཡིན་པའི་མ་ལ"
@@ -1067,7 +1079,7 @@ msgid "Health"
 msgstr "བདེ་ཐང"
 
 msgid "Available entropy in /dev/random"
-msgstr "/dev/random ���་གོ་ཆོད་པའི entropy"
+msgstr "/dev/random ནང་གི་བེད་སྤྱོད་ཆོག་པའི་ entropy"
 
 msgid "Hardening Features"
 msgstr "སྲ་བརྟན་དུ་གཏོང་བའི་ཁྱད་ཆོས།"
@@ -1107,10 +1119,10 @@ msgid "Kernel Version"
 msgstr "Kernel ཀྱི་རིམ་པ།"
 
 msgid "Available Languages"
-msgstr "���གལ་ཆོག་པའི་སྐད་རིགས།"
+msgstr "བེད་སྤྱོད་ཆོག་པའི་སྐད་ཡིག"
 
 msgid "Language Code"
-msgstr "�སྐད་རིགས་ཀྱི་ཨང་གྲངས།"
+msgstr "སྐད་ཡིག་ཨང་རྟགས།"
 
 msgid "Mounted File Systems"
 msgstr "མའོན་ཏུ་བཞག་པའི་ཡིག་ཆའི་མ་ལག"
@@ -1122,7 +1134,7 @@ msgid "Usage"
 msgstr "འཛད་སྤྱོད།"
 
 msgid "Device"
-msgstr "���཈ུན་ཆས།"
+msgstr "སྒྲིག་ཆས།"
 
 msgid "Session"
 msgstr "སེෂන"
@@ -1153,7 +1165,7 @@ msgid "Disconnected"
 msgstr "མཐུད་པ་ཁ་བྲལ།"
 
 msgid "Connected"
-msgstr "���ናኘ་ཡོད།"
+msgstr "མཐུད་ཡོད།"
 
 msgid "Unused"
 msgstr "ବ্যবহার་མ་བྱས།"
@@ -1208,10 +1220,10 @@ msgid "Driver Version"
 msgstr "Driver ཆ་བཅོས"
 
 msgid "Device Type"
-msgstr "���཈�ኪያ་རིགས"
+msgstr "སྒྲིག་ཆས་ཀྱི་རིགས།"
 
 msgid "Device Name"
-msgstr "���཈ຣኪያའི་མིང"
+msgstr "སྒྲིག་ཆས་ཀྱི་མིང་"
 
 msgid "Driver Name"
 msgstr "Driver མིང"
@@ -1261,7 +1273,7 @@ msgid "Gathers high-level computer information"
 msgstr "ཀර්ධ་རིམ་མཐོ་བའི་གློག་ཀླད་ཆ་འཕྲིན་འཚོལ་བསྡུ་བྱེད།"
 
 msgid "<i><b>lsmod</b></i> is required."
-msgstr "<i><b>lsmod</b></i> �དགོས།"
+msgstr "<i><b>lsmod</b></i> དགོས།"
 
 msgid ""
 "X.org's <i><b>xrandr</b></i> utility provides additional details when "
@@ -1322,13 +1334,13 @@ msgid "Locale Information"
 msgstr "ཡུལ་ཁམས་ཀྱི་ཆ་འཕྲིན།"
 
 msgid "Source"
-msgstr "�ུ་བོ།"
+msgstr "འབྱུང་ཁུངས།"
 
 msgid "Address"
 msgstr "འཁོར་སྡོད།"
 
 msgid "E-mail"
-msgstr "���་མེད།"
+msgstr "གློག་འཕྲིན།"
 
 msgid "Territory"
 msgstr "པབས་ཁོངས།"
@@ -1340,7 +1352,7 @@ msgid "Codeset"
 msgstr "པར་གཞི།"
 
 msgid "Couldn't obtain load average"
-msgstr "load average �ཐོབ་མ་བྱུང་།"
+msgstr "འགན་གྱི་ཆ་སྙོམས་རྙེད་མ་ཐུབ།"
 
 msgid "Total physical memory usable by the system"
 msgstr "ລະບົບ་ཀྱིས་ໃຊ້ໄດ້ພັນລະນາຍຄວາມທາງກາຍະພາບ ທັງໝົດ"
@@ -1352,13 +1364,13 @@ msgid "Virtual memory, total swap space available"
 msgstr "ཝུལ་རྟགས་རྩིས་ཤེས་དང་། ཉོགས་འཇོག་བར་སྟོང་བསྡོམས་འབོར་གོ་ཆོད་པ།"
 
 msgid "Virtual memory, remaining swap space available"
-msgstr "ཝུལ་རྟགས་རྩིས་ཤེས་དང་། ���ོད་ལུས་པའི་ཉོགས་འཇོག་བར་སྟོང་གོ་ཆོད་པ།"
+msgstr "རྟོག་བཟོས་དྲན་འཛིན། ཉར་ཆོག་པའི་སོར་ཆུད་ཀྱི་ཆ་ཤས"
 
 msgid "Memory present within main memory and in the swapfile"
 msgstr "མིག་དམུགས་རྩིས་ཤེས་ནང་དང་ཉོགས་ཡིག་ནང་གནས་པའི་རྩིས་ཤེས།"
 
 msgid "HighTotal value can vary based on the type of kernel used"
-msgstr "HighTotal ���ིག་གྲངས་ནི་བཀོལ་བའི་ཁོར་ནེල් ���ይነඉར་གཞིགས་ནས་འགྱུར་ཆོག"
+msgstr "HighTotal གནས་གྲངས་ནི་བེད་སྤྱོད་ཀྱི་ kernel རིགས་ལྟར་འགྱུར་སྲིད།"
 
 msgid "Amount of memory that is not directly mapped into kernel space"
 msgstr "ཁོར་ཡུག་བར་སྟེང་དུ་ཐད་ཀར་འབྲེལ་སྦྱོར་མ་བྱས་པའི་རྒྱུ་ནོར་གྱི་ཚད།"
@@ -1400,13 +1412,13 @@ msgid "Unevictable pages can't be swapped out for a variety of reasons"
 msgstr "རྒྱལ་མི་ཐུབ་པའི་ཤོག་ངོས་དབྱེ་བ་སྣ་ཚོགས་ཀྱི་རྒྱུ་རྐྱེན་གྱིས་བརྗེ་མི་ཆོག"
 
 msgid "Pages locked to memory using the mlock() system call"
-msgstr "mlock() ཥམ་གྲངས་མ་ལག་འབོད་ཐེངས་བཀོལ་ནས བརྟགས་དུ་བཅག་པའི ���ጽ"
+msgstr "mlock() མ་ལག་འབོད་སྐུལ་བེད་སྤྱོད་ནས་དྲན་འཛིན་དུ་རྡམ་པའི་ཤོག་ངོས"
 
 msgid "Memory consumed by the zswap backend (compressed size)"
 msgstr "zswap བརྒྱབ་རྟེན་གྱིས་སྤྱོད་པའི བརྟགས (གཙོངས་བཅུག་པའི་གཞི་ཁྱོན)"
 
 msgid "Amount of anonymous memory stored in zswap (original size)"
-msgstr "zswap ���་ཉར་ཡོད་པའི ནམ་མིང་མེད་པའི བརྟགས་ཀྱི་ཚད (མ་གཞིའི་གཞི་ཁྱོན)"
+msgstr "zswap ནང་ཉར་བའི་མིང་མེད་དྲན་འཛིན་གྱི་ཚད། (དང་པོའི་ཆེ་ཆུང)"
 
 msgid "Memory waiting to be written back to disk"
 msgstr "དེབ་སྡེར་ལ་ཕྱིར་འབྲི་བར་སྒུག་བཞིན་པའི བརྟགས"
@@ -1415,7 +1427,7 @@ msgid "Memory which is actively being written back to disk"
 msgstr "དེབ་སྡེར་ལ་དངོས་སུ་ཕྱིར་འབྲི་བཞིན་པའི བརྟགས"
 
 msgid "Non-file backed pages mapped into userspace page tables"
-msgstr "ངོ་མ་མེད་པའི་རྒྱབ་རྟེན་ལྡན་པའི ���ጽ་དག་སྤྱོད་མཁན་བར་སྟོང་གི་ཌ�ጽ་རེའུ་མིག་ནང་མ་ལེན་བྱས་པ།"
+msgstr "ཡིག་ཆ་ལ་མ་བརྟེན་པའི་ཤོག་ངོས་རྣམས་སྤྱོད་མཁན་ས་ཁུལ་གྱི་ཤོག་ཐིག་ཏུ་བསྒྱུར་བཀོད་བྱས་པ"
 
 msgid "Files which have been mmapped, such as libraries"
 msgstr "mmapped བྱས་པའི ངོ་མ་དག፣ དཔེར་ན་ཉམས་མྱོང་དཔེ་ཆ་ཁང་།"
@@ -1562,7 +1574,7 @@ msgid "Author"
 msgstr "ཕྲུའུ་རྩོམ་པ།"
 
 msgid "License"
-msgstr "���གས་འཐུས་ཆོག་འཛིན་ཡིག"
+msgstr "ཆོག་མཆན་ཡིག"
 
 msgid "Dependencies"
 msgstr "འདངས་བྱེད་ཆ་རྐྱེན་"
@@ -1574,7 +1586,7 @@ msgid "musl C Library"
 msgstr "musl C ཡིག་ཚགས།"
 
 msgid "uClibc or uClibc-ng"
-msgstr "uClibc �མམ uClibc-ng"
+msgstr "uClibc ཡང་ན་ uClibc-ng"
 
 msgid "diet libc"
 msgstr "diet libc"
@@ -1594,16 +1606,16 @@ msgstr "མི་ཤེས (Window Manager: %s)"
 
 #, c-format
 msgid "%s on %s"
-msgstr "%s དེ་%s ���་"
+msgstr "%s ནི་ %s ཐོག"
 
 msgid "Terminal"
 msgstr "ཐེར་མིན།"
 
 msgid "User access allowed"
-msgstr "���གོགས་པའི་ཡོང་བ་བྱེད་རྒྱུར་ཆོག"
+msgstr "སྤྱོད་མཁན་ལ་འགྲོ་ཆོག"
 
 msgid "User access forbidden"
-msgstr "���གོགས་པའི་ཡོང་བ་བྱེད་རྒྱུར་བཀག་འགོག་ཡོད"
+msgstr "སྤྱོད་མཁན་ལ་འགྲོ་མི་ཆོག"
 
 msgid "Access allowed (running as superuser)"
 msgstr "ཡོང་བ་བྱེད་རྒྱུར་ཆོག (superuser ཡིན་པའི་ངོས་ནས་འཁོར་བཞིན)"
@@ -1633,7 +1645,7 @@ msgid "%d bits (healthy)"
 msgstr "%d བິට (བདེ་ཐང་)"
 
 msgid "Not installed"
-msgstr "� isntall་མ་བྱས།"
+msgstr "བཀོད་སྒྲིག་མ་བྱས་པ"
 
 msgid "Enabled"
 msgstr "རྒྱུན་ལྡན་དུ་བཏང་ཡོད།"
@@ -1646,19 +1658,19 @@ msgid "Version %d"
 msgstr "ཆ་བཞག %d"
 
 msgid "User Information"
-msgstr "���ጠቃሚའི་ཆ་འཕྲིན"
+msgstr "སྤྱོད་མཁན་གྱི་ཆ་འཕྲིན"
 
 msgid "Default Shell"
 msgstr "ཀිකල්ප Shell"
 
 msgid "Graphics Processors"
-msgstr "���ིར་ཤུགས་ལས་སྣོན་མ་ཆས་"
+msgstr "རི་མོ་སྒྲུབ་ཆས།"
 
 msgid "Monitors"
 msgstr "མོནිཏོར་"
 
 msgid "PCI Devices"
-msgstr "PCI ���཈ུན་ཆས་"
+msgstr "PCI ཆས་འཁོར"
 
 msgid "USB Devices"
 msgstr "USB་སྒྲིག་ཆས།"
@@ -1667,13 +1679,13 @@ msgid "Firmware"
 msgstr "ཧྥර්ୱේර්"
 
 msgid "Battery"
-msgstr "���་ཐེ་"
+msgstr "བཀག་སྟོབས།"
 
 msgid "Sensors"
 msgstr "སྣེ་ལེན་ཆས།"
 
 msgid "System DMI"
-msgstr "���མි DMI"
+msgstr "མ་ལག་གི་ DMI"
 
 msgid "Memory Devices"
 msgstr "මතක සྒྲིག་ཆས།"
@@ -1688,7 +1700,7 @@ msgid "Released"
 msgstr "བཏོན་པ།"
 
 msgid "Release Date"
-msgstr "���ውጪའི ���ທົ່າ"
+msgstr "འགྲེམས་སྤེལ་ཚེས་གཞི།"
 
 msgid "Distro and CPU Supported Profiles"
 msgstr "Distro སྐྱེད་ཁུངས་དང་CPU རྒྱབ་སྐྱོར་བྱེད་པའི་ཕུགས་བསམ་རིགས།"
@@ -1700,13 +1712,13 @@ msgid "Sensor"
 msgstr "࿾སེན་སའོ་"
 
 msgid "Serial Number"
-msgstr "���བ་རྩིས་ཨང་གྲངས།"
+msgstr "རིམ་ཨང་"
 
 msgid "Model"
 msgstr "ਡེ་ལྟ།"
 
 msgid "Devices"
-msgstr "���ཆུགས་ཆས་"
+msgstr "སྒྲིག་ཆས་རྣམས།"
 
 msgid "Update CPU database"
 msgstr "CPUགཞི་གྲངས་མཛོད་གསར་སྒྱུར།"
@@ -1749,10 +1761,7 @@ msgid ""
 "Add yourself to hardinfo2 group:\n"
 "sudo usermod -a -G hardinfo2 $USER\n"
 "Logout/Reboot for groups to be updated..."
-msgstr ""
-"hardinfo2 ���ོངས་ཁྱུར་ནང་རང་ཉིད་འཇུག་རོགས།\n"
-"sudo usermod -a -G hardinfo2 $USER\n"
-"ཡོངས་ཁྱུར་གསར་སྒྱུར་བྱེད་པའི་ཆེད་དུ་ཕྱིར"
+msgstr "ཁྱོད་རང་ hardinfo2 ཚོགས་པའི་ནང་ཁ་སྣོན་བྱོས།"
 
 msgid ""
 "Any NVMe storage devices present are not listed.\n"
@@ -1779,11 +1788,11 @@ msgstr "SWP་བཀའ་རྒྱ།(ཏུང་སྙིང་ཀློག-�
 
 msgctxt "arm-flag"
 msgid "Half-word loads and stores"
-msgstr "���ጋማሽ-ཡིག་ལེན་དང་ཉར་འཇོག"
+msgstr "ཕྱེད་ཚིག་ཀློག་དང་འབྲི།"
 
 msgctxt "arm-flag"
 msgid "Thumb (16-bit instruction set)"
-msgstr "Thumb (16-བིට් ���መሪያ ���ብስብ)"
+msgstr "ཐུམ (16-bit བཀའ་ལམ་ཚོགས)"
 
 msgctxt "arm-flag"
 msgid "26-Bit Model (Processor status register folded into program counter)"
@@ -1911,31 +1920,31 @@ msgstr "AArch64་སྟེང་གི་སྔོན་ཐོན SIMD་རུ
 
 msgctxt "arm-flag"
 msgid "JacaScript conversion on AArch64 (arch>=8)"
-msgstr "AArch64 ���་JacaScript ངེས་འགྱུར་⟦1⟧ (arch>=8)"
+msgstr "AArch64 ཐོག་གི་ JavaScript བསྒྱུར་བ (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Complex number SIMD on AArch64 (arch>=8)"
-msgstr "AArch64 ���་ཞིབ་ཕྲའི་གྲངས SIMD⟦1⟧ (arch>=8)"
+msgstr "AArch64 ཐོག་གི་ SIMD གྲངས་རྩིས (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Weak release consistency on AArch64 (arch>=8)"
-msgstr "AArch64 ���་ཞན་པའི་འགྲེམས་གཏོང་གཅིག་གྱུར་⟦1⟧ (arch>=8)"
+msgstr "AArch64 ཐོག་གི་ཞན་པའི་དབུགས་བཏོན་ཆིག་སྒྲིལ (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Data cache clean to Point of Persistence on AArch64 (arch>=8)"
-msgstr "AArch64 ���་གཞི་གྲངས་ཁэш་དེ་Point of Persistence བར་གཙང་སྤེལ⟦1⟧ (arch>=8)"
+msgstr "AArch64 ཐོག་གི་གནས་ཐུག་ས་བར་གྱི་གཞི་གྲངས་ཁེ་ཤ་དག་པ (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "SHA-3 instructions on AArch64 (arch>=8)"
-msgstr "AArch64 ���་SHA-3 ���ཆུན་འབྲེལ⟦1⟧ (arch>=8)"
+msgstr "AArch64 ཐོག་གི་ SHA-3 བཀའ་ལམ (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "SM3 instructions on AArch64 (arch>=8)"
-msgstr "AArch64 ���་SM3 ���ཆུན་འབྲེལ⟦1⟧ (arch>=8)"
+msgstr "AArch64 ཐོག་གི་ SM3 བཀའ་ལམ (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "SM4 instructions on AArch64 (arch>=8)"
-msgstr "AArch64 ���་SM4 ���ཆུན་འབྲེལ⟦1⟧ (arch>=8)"
+msgstr "AArch64 ཐོག་གི་ SM4 བཀའ་ལམ (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "SIMD Dot Product on AArch64 (arch>=8)"
@@ -1943,11 +1952,11 @@ msgstr "AArch64་སྟེང་གི་SIMD་ཏོ་ཕན་ཐོན་�
 
 msgctxt "arm-flag"
 msgid "SHA512 instructions on AArch64 (arch>=8)"
-msgstr "AArch64 ���་SHA512 ���ཆུན་འབྲེལ⟦1⟧ (arch>=8)"
+msgstr "AArch64 ཐོག་གི་ SHA512 བཀའ་ལམ (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Scalable Vector Extension on AArch64 (arch>=8)"
-msgstr "AArch64 (arch>=8) ���་སྤྱི་འགྲོ་ཐུབ་པའི་ཝེก്ടར་རྒྱ་བསྐྱེད།"
+msgstr "AArch64 ཐོག་གི་རྒྱ་འཕེལ་ཕྱོགས་བསྟན་བརྒྱུད་ཆས (arch>=8)"
 
 msgid "Cache information not available=\n"
 msgstr "ཁག་ཆའི་ཆ་འཕྲིན་བརྒྱུད་མེད=\n"
@@ -2001,7 +2010,7 @@ msgid "Variant"
 msgstr "མིག་མངས།"
 
 msgid "Capabilities"
-msgstr "���ོན་ནུས།"
+msgstr "ནུས་པ།"
 
 msgid "SOC/Package"
 msgstr "SOC/ཐུམ་སྒྲིལ"
@@ -2183,19 +2192,19 @@ msgid "DMI Handle"
 msgstr "DMI་ཕྱོགས་བཟུང་།"
 
 msgid "Locator"
-msgstr "���ིགས་འཚོལ་།"
+msgstr "ས་གནས་ངོས་འཛིན།"
 
 msgid "Use"
 msgstr "བཀོལ་སྤྱོད།"
 
 msgid "Error Correction Type"
-msgstr "���ህተት་དག་ཐེར་བྱེད་པའི་རིགས་།"
+msgstr "ནོར་བཅོས་ཀྱི་རིགས།"
 
 msgid "Size (Present / Max)"
-msgstr "መጠን (ད་ཡོད / ���ፍተኛ)"
+msgstr "ཆེ་ཆུང (ད་ལྟ / མཐོ་མཐའ)"
 
 msgid "Devices (Populated / Sockets)"
-msgstr "መሣሪያዎች (བཀོད་པའི / ���ኬቶች)"
+msgstr "སྒྲིག་ཆས (བཀང་ཟིན / སྒོ་ཁུང་)"
 
 msgid "Types Present"
 msgstr "ད་ལྟ་གནས་པའི་རིགས།"
@@ -2210,16 +2219,16 @@ msgid "DMI Handles (Array, Socket)"
 msgstr "DMI་ཕྱོགས་བཟུང་ (Array, Socket)"
 
 msgid "Bank Locator"
-msgstr "Bank ���ིགས་འཚོལ་།"
+msgstr "Bank གནས་ས།"
 
 msgid "Form Factor"
 msgstr "རྣམ་གཞིའི་རྒྱུ་རྐྱེན"
 
 msgid "Part Number"
-msgstr "���ຍ່າງ་ཨང་གྲངས།"
+msgstr "ཆ་ཤས་ཨང་གྲངས"
 
 msgid "Rated Speed"
-msgstr "���ረጃ་ཞིབ་ཚད་མྱུར་ཚད།"
+msgstr "གཏན་འབེབས་མགྱོགས་ཚད"
 
 msgid "Configured Speed"
 msgstr "ቅንብር་བྱས་པའི་མྱུར་ཚད།"
@@ -2258,9 +2267,7 @@ msgstr "<b><i>dmidecode</i></b>་ཨར་ཁུག་སྒྲིག་སྦ�
 msgid ""
 "Add yourself to hardinfo2 group: sudo usermod -a -G hardinfo2 $USER\n"
 "Logout/Reboot for groups to be updated..."
-msgstr ""
-"hardinfo2 ���ོངས་ཁྱུར་ནང་རང་ཉིད་འཇུག་རོགས།sudo usermod -a -G hardinfo2 $USER\n"
-"ཉོག་ཐོར/བསྐྱར་འཕྲུལ་འཁོར་འགོ་རྩོམ་དགོས་པ་ནི"
+msgstr "ཁྱོད་རང་ hardinfo2 ཚོགས་པའི་ནང་ཁ་སྣོན་བྱོས། sudo usermod -a -G hardinfo2 $USER"
 
 msgid "Memory Information requires more Setup:"
 msgstr "དྲན་ཤེས་ཆ་འཕྲིན་ལ་སྒྲིག་འཛུགས་མང་པོ་དགོས།"
@@ -2286,10 +2293,10 @@ msgid "Unified"
 msgstr "༊ག་གཅིག་ཏུ་གྱུར་པ།"
 
 msgid "Device cannot be removed easily"
-msgstr "���཈�ሪያ་སླ་མོར་ཕུད་མི་ཐུབ།"
+msgstr "སྒྲིག་ཆས་སྟབས་བདེས་ཕྱིར་འདོར་མི་ཐུབ།"
 
 msgid "Device is updatable in this or any other mode"
-msgstr "���཈ຣሪያ་འདིའི་རྣམ་པའམ་གཞན་གྱི་རྣམ་པ་གང་རུང་དུ་གསར་སྒྱུར་བྱེད་ཐུབ།"
+msgstr "སྒྲིག་ཆས་འདི་རྣམ་པ་འདིའམ་གཞན་གང་དུའང་གསར་བསྒྱུར་ཐུབ།"
 
 msgid "Update can only be done from offline mode"
 msgstr "གསར་སྒྱུར་ནི་འཕྲིན་སྦྲེལ་མེད་པའི་རྣམ་པ་ནས་མ་གཏོགས་བྱེད་མི་ཐུབ།"
@@ -2301,16 +2308,16 @@ msgid "Is locked and can be unlocked"
 msgstr "འཆང་བཞག་ཡོད་པ་དང་འཆང་ཕྱེ་ཐུབ།"
 
 msgid "Is found in current metadata"
-msgstr "���ሁኑ የམෙට་ཏ་ཏ་ནང་ཡོད།"
+msgstr "ད་ལྟའི་ metadata ནང་རྙེད།"
 
 msgid "Requires a bootloader mode to be manually enabled by the user"
-msgstr "���ጠቃሚས་ལག་པས་བྱེད་འགོ་འཛུགས་མཁན་རྣམ་པ་ཞིག་ཕྱོགས་བསྟུན་བྱེད་དགོས།"
+msgstr "སྤྱོད་མཁན་གྱིས་ལག་ཏུ་འགོ་འཛུགས་ཆས་ཀྱི་རྣམ་པ་ཁ་ཕྱེ་དགོས"
 
 msgid "Has been registered with other plugins"
-msgstr "���ሎች ���ላግ‑ኢን་དང་ཐོ་འགོད་བྱས་ཡོད།"
+msgstr "plugin གཞན་དང་མཉམ་དུ་ཐོ་འགོད་ཟིན།"
 
 msgid "Requires a reboot to apply firmware or to reload hardware"
-msgstr "���རྨ་වර්ම་ཉེར་སྤྱོད་བྱེད་པའམ་ཡང་ན་སྒྲིག་ཆས་བསྐྱར་ལྷུག་གཏོང་བའི་ཆེད་དུ་སླར་འགོ་ཚུགས་པ་དགོས།"
+msgstr "ནང་ཆས་ཉེར་སྤྱོད་པའམ་ཁ་མཁར་ཆས་ཀྱི་ལོག་འདྲེན་སླར་ལེན་བྱེད་པར་ཡང་བསྐྱར་འགོ་འཛུགས་དགོས"
 
 msgid "Requires system shutdown to apply firmware"
 msgstr "firmware་བཀོལ་བའི་ཆེད་དུ་མ་ལག་བསྡད་པ་དགོས།"
@@ -2319,7 +2326,7 @@ msgid "Has been reported to a metadata server"
 msgstr "metadata་སྐུད་ཞབས་ཞིག་ལ་སྙན་སེང་བྱས་ཡོད།"
 
 msgid "User has been notified"
-msgstr "���ጠቃሚར་བརྡ་གཏོང་བྱས་ཡོད།"
+msgstr "སྤྱོད་མཁན་ལ་བརྡ་ཐོ་བཏང་ཟིན"
 
 msgid "Always use the runtime version rather than the bootloader"
 msgstr "bootloader་ལས་runtime་པར་གཞི་དུ་རྒྱུན་དུ་བཀོལ།"
@@ -2328,7 +2335,7 @@ msgid "Install composite firmware on the parent before the child"
 msgstr "child་ལས་གོང་parent་ལ་composite firmware་སྒྲིག་འཛུགས་བྱེད།"
 
 msgid "Is currently in bootloader mode"
-msgstr "���ሁತ್ತ bootloader mode་ནང་ཡོད།"
+msgstr "ད་ལྟ་ bootloader རྣམ་པའི་ནང་ཡོད།"
 
 msgid "The hardware is waiting to be replugged"
 msgstr "hardware་ཡང་བསྐྱར་སྦྲེལ་བའི་སྒུག་ཚུལ་ནང་ཡོད།"
@@ -2353,7 +2360,7 @@ msgstr ""
 "ཁ་བྲལ་བ།"
 
 msgid "Extra metadata can be exposed about this device"
-msgstr "���ཆས་འཁོར་འདིའི་སྐོར་གྱི་མེ타་གཞི་སྣོན་མ་འདོན་སྤེལ་བྱས་ཆོག"
+msgstr "སྒྲིག་ཆས་འདིའི་ metadata ཁ་སྣོན་མངོན་སྲིད།"
 
 msgid "DeviceId"
 msgstr "DeviceId"
@@ -2389,7 +2396,7 @@ msgid "Protocol"
 msgstr "བཀོད་ལམ།"
 
 msgid "Firmware List"
-msgstr "ཧྥර්මවේර් ���ིགས་ཐོ།"
+msgstr "ཧྥེར་ཝེར་ཐོ་གཞུང་།"
 
 msgid "Requires the <i><b>fwupd</b></i> daemon."
 msgstr "<i><b>fwupd</b></i> དེམན་དགོས།"
@@ -2425,7 +2432,7 @@ msgid "VRAM"
 msgstr "VRAM"
 
 msgid "Device Information"
-msgstr "���཈�ኪያའི་ཆ་འཕྲིན"
+msgstr "སྒྲིག་ཆས་ཀྱི་ཆ་འཕྲིན།"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Location"
@@ -2435,10 +2442,10 @@ msgid "DRM Device"
 msgstr "DRM་སྒྲིག་ཆས།"
 
 msgid "Class"
-msgstr "���ལාස།"
+msgstr "རིགས།"
 
 msgid "In Use"
-msgstr "���ጠቃቀም་འོག"
+msgstr "བེད་སྤྱོད་བཞིན།"
 
 msgid "Unknown integrated GPU"
 msgstr "ያልታወቀ GPU་གཞི་འདུས"
@@ -2453,7 +2460,7 @@ msgid "Operating Points (OPPv2)"
 msgstr "འཁོར་སྐྱོད་བརྡར་སྣེ (OPPv2)"
 
 msgid "Device Tree Node"
-msgstr "���཈ུན་ཆས་སྡོང་རིགས་ཀྱི་ཏོག"
+msgstr "སྒྲིག་ཆས་སྡོང་པོའི་མཚམས་སྦྱོར།"
 
 msgid "Status"
 msgstr "རྣམ་པ།"
@@ -2462,7 +2469,7 @@ msgid "GPUs"
 msgstr "གར་རིས་ལས་སྣོན་ཚན་པ་(GPUs)"
 
 msgid "No GPU devices found"
-msgstr "GPU ���཈ུན་ཆས་མ་རྙེད།"
+msgstr "GPU ཆས་འཁོར་རྙེད་མ་བྱུང་"
 
 msgid "IA64 Processor"
 msgstr "IA64 ཞིབ་འཇུག་འཕྲུལ་ཆས།"
@@ -2474,7 +2481,7 @@ msgid "CPU regs"
 msgstr "CPU ཀྲེག་སྡེར།"
 
 msgid "Features"
-msgstr "���཈་གཞི།"
+msgstr "ཁྱད་ཆོས།"
 
 msgid "Bus"
 msgstr "བུས།"
@@ -2535,16 +2542,16 @@ msgid "Speaker Allocation"
 msgstr "སྐད་བཤད་པའི་བགོ་བཤའ།"
 
 msgid "Output (Max)"
-msgstr "���རྭ་སྤྲོད་པ། (ཆེས་མང་)"
+msgstr "ཕྱིར་འདོན (མཐོ་མཐའ)"
 
 msgid "EDID Device"
-msgstr "EDID ���཈ུན་ཆས།"
+msgstr "EDID སྒྲིག་ཆས།"
 
 msgid "Serial"
 msgstr "སིར་ལ་"
 
 msgid "Manufacture Date"
-msgstr "���ོད་བཟོས་ཀាល་ཚོད།"
+msgstr "བཟོ་སྐྲུན་ཚེས་གཞི།"
 
 msgid "EDID Meta"
 msgstr "EDID་མེ་ཐ།"
@@ -2562,28 +2569,28 @@ msgid "EDID Descriptors"
 msgstr "EDID ൻིག་བརྗོད་རྣམ་གྲངས།"
 
 msgid "Detailed Timing Descriptors (DTD)"
-msgstr "���ེ་ཅན་གྱི་དུས་ཚོད་ཞིབ་འབྲི་རྒྱུ་ཆ་(DTD)"
+msgstr "ཞིབ་ཕྲའི་དུས་ཚོད་མཚོན་བྱེད (DTD)"
 
 msgid "Established Timings Bitmap (ETB)"
 msgstr "བཙུགས་པའི་དུས་ཚོད་པིට්མැප්(ETB)"
 
 msgid "Standard Timings (STD)"
-msgstr "���ደበኛ་དུས་ཚོད(STD)"
+msgstr "ཚད་ལྡན་དུས་ཡུན (STD)"
 
 msgid "E-EDID Extension Blocks"
 msgstr "E-EDID ਨརྒྱ་བསྐྱེད་པུක්"
 
 msgid "EIA/CEA-861 Data Blocks"
-msgstr "EIA/CEA-861 ���ඡན་པུක්"
+msgstr "EIA/CEA-861 གཞི་གྲངས་སྡེབ་ཚན།"
 
 msgid "EIA/CEA-861 Short Audio Descriptors"
-msgstr "EIA/CEA-861 ���ጭር ���ምጽ་ཞིབ་འབྲི་རྒྱུ་ཆ།"
+msgstr "EIA/CEA-861 ཐུང་ངུའི་སྒྲ་ཡི་མཚོན་བྱེད།"
 
 msgid "EIA/CEA-861 Short Video Descriptors"
-msgstr "EIA/CEA-861 አጭር ���ዲዮ་ཞིབ་འབྲི་རྒྱུ་ཆ།"
+msgstr "EIA/CEA-861 ཐུང་ངུའི་བརྙན་ཡི་མཚོན་བྱེད།"
 
 msgid "DisplayID Timings"
-msgstr "DisplayID ���དུས་ཚོད"
+msgstr "DisplayID དུས་ཚོད།"
 
 msgid "DisplayID Strings"
 msgstr "DisplayID སྐད་ཆ།"
@@ -2628,19 +2635,19 @@ msgid "POWER Processor"
 msgstr "POWER ཆས་སྒྲུབ་ཆས།"
 
 msgid "⚬ Can do black and white printing=\n"
-msgstr "⚬ ���ྗིད་དང་སྤེལ་གྱི་པར་འདོན་བྱེད་ཐུབ་པ་=\n"
+msgstr "⚬ དམར་པོ་སྔོན་པོ་མེད་པའི་པར་འདྲེན་བྱེད་ཐུབ།=\n"
 
 msgid "⚬ Can do color printing=\n"
 msgstr "⚬ ବಣ್ಣ་པར་འདེབས་ཐུབ་པ་=\n"
 
 msgid "⚬ Can do duplexing=\n"
-msgstr "⚬ ���ུཕレックシング་བྱེད་ཐུབ་པ་=\n"
+msgstr "⚬ ཤོག་ངོས་གཉིས་པར་འདྲེན་བྱེད་ཐུབ།=\n"
 
 msgid "⚬ Can do staple output=\n"
-msgstr "⚬ ���དུན་གཙོའི་ཐོན་ཆོད་བྱེད་ཐུབ=\n"
+msgstr "⚬ སྦྲེལ་གྲ་འདེབས་ཐུབ།=\n"
 
 msgid "⚬ Can do copies=\n"
-msgstr "⚬ ���ན་ཏོའུ་ཁུའུ་པི་=\n"
+msgstr "⚬ པར་གཅིག་མང་བྱེད་ཐུབ།=\n"
 
 msgid "⚬ Can collate copies=\n"
 msgstr "⚬ ཉར་མ་གཅིག་སྡུད་བྱེད་ཐུབ་པ་=\n"
@@ -2694,11 +2701,11 @@ msgstr "RISC-V 128-བིต"
 
 msgctxt "rv-ext"
 msgid "Base embedded integer instructions (15 registers)"
-msgstr "���གོ་རྩའི་བཅུག་སྦྱོར་གྲངས་ཀའི་བཀའ་རྒྱ་ (རེजिस्टर 15)"
+msgstr "གཞི་རྩའི་ནང་འཛུལ་གྲངས་ཀྱི་བཀའ་རྒྱ (ཐོ་ཐིག 15)"
 
 msgctxt "rv-ext"
 msgid "Base integer instructions (31 registers)"
-msgstr "���གོ་རྩའི་གྲངས་ཀའི་བཀའ་རྒྱ་ (རེजिस्टर 31)"
+msgstr "གཞི་རྩའི་གྲངས་ཀྱི་བཀའ་རྒྱ (ཐོ་ཐིག 31)"
 
 msgctxt "rv-ext"
 msgid "Hardware integer multiply and divide"
@@ -2730,7 +2737,7 @@ msgstr "བිට་བཀོལ་སྤྱོད་བཀའ་རྒྱ།"
 
 msgctxt "rv-ext"
 msgid "Vector operations"
-msgstr "ཕེක්ටර් ���ාරක ක්‍රියා"
+msgstr "ཕྱོགས་བསྟན་བཀོད་སྒྲིག"
 
 msgctxt "rv-ext"
 msgid "Scalar Cryptography"
@@ -2754,7 +2761,7 @@ msgstr "སྡེབ་ཆས་འཁྲུག་ཤུགས་བསྡོམ
 
 msgctxt "rv-ext"
 msgid "Accell Index addresses"
-msgstr "Accell Index ���ིགས་གྲངས།"
+msgstr "Accell ལྟེ་ཐོའི་ཁ་བྱང་"
 
 msgctxt "rv-ext"
 msgid "Basic bit-manipulation"
@@ -2867,7 +2874,7 @@ msgid "XMP Profile"
 msgstr "XMP་ཆ་ཚུལ།"
 
 msgid "Speed"
-msgstr "���གས།"
+msgstr "མགྱོགས་ཚད"
 
 msgid "XMP Timings"
 msgstr "XMP་དུས་ཚོད།"
@@ -2969,10 +2976,10 @@ msgid "Reallocation Event Count"
 msgstr "ངිས་བསྐྱར་བཀོད་དོན་རྐྱེན་གྲངས།"
 
 msgid "Current Pending Sector Count"
-msgstr "���ሁን የሚጠብቅ ሴክተር གྲངས།"
+msgstr "ད་ལྟའི་སྒུག་བཞིན་པའི་ཆ་ཁག་གི་གྲངས།"
 
 msgid "Uncorrectable Sector Count"
-msgstr "ཟለስልጣን་ཐག་གཅོད་མི་ཐུབ་པའི ���ክተር གྲ"
+msgstr "མ་ཞིབ་པའི་ཁེལ་གྲངས"
 
 msgid "UltraDMA CRC Error Count"
 msgstr "UltraDMA CRC་ནོར་འཁྲུལ་གྲངས།"
@@ -2993,7 +3000,7 @@ msgid "Spin Buzz"
 msgstr "་སྐོར་སྐྱོད་འབྲེ"
 
 msgid "Offline Seek Performance"
-msgstr "਱ොඅන්තර්ජාල ���ར་ཞེའུ་བྱས་ནུས་པ།"
+msgstr "ཁ་བྲལ་འཚོལ་སྐྱོད་ཀྱི་ནུས་ཚད"
 
 msgid "Disk Shift"
 msgstr "དེསི་Shift"
@@ -3059,7 +3066,7 @@ msgid "Available Reserved Space"
 msgstr "ཉར་སྤྱོད་ཆོག་པའི་བཀོད་སྒྲིག་བར་སྟོང"
 
 msgid "Program Fail Count"
-msgstr "���རོ་ཀྲัམ་ཕམ་ཁའི་གྲངས།"
+msgstr "བྱ་རིམ་ཕམ་གྱི་གྲངས"
 
 msgid "Erase Fail Count"
 msgstr "བསུབ་པའི་ཕམ་ཁའི་གྲངས།"
@@ -3087,16 +3094,16 @@ msgid "Ejectable"
 msgstr "ཕྱིར་འདོན་ཆོག"
 
 msgid "Self-monitoring (S.M.A.R.T.)"
-msgstr "���ስ-ལྟ་ཞིབ (S.M.A.R.T.)"
+msgstr "རང་ཞིབ (S.M.A.R.T.)"
 
 msgid "Power Management"
-msgstr "���උත්ནུས་དོ་དམ"
+msgstr "གློག་ནུས་འཛིན་སྐྱོང་"
 
 msgid "Advanced Power Management"
-msgstr "���ላቀ ኃඋත්ནུས་དོ་དམ"
+msgstr "ཡར་སྔོན་གྱི་ནུས་ཤུགས་དོ་དམ།"
 
 msgid "Automatic Acoustic Management"
-msgstr "���ስ-འགུལ ���སྒྲ་དོ་དམ"
+msgstr "རང་འགུལ་སྒྲ་ཡི་དོ་དམ།"
 
 #, c-format
 msgid ""
@@ -3324,13 +3331,13 @@ msgstr ""
 "%s"
 
 msgid "Sub-class"
-msgstr "���ན་རིགས"
+msgstr "རིགས་ཡན"
 
 msgid "Mb/s"
 msgstr "Mb/s"
 
 msgid "Manufacturer"
-msgstr "���བཟོ་མཁན"
+msgstr "ཐོན་སྐྱེད་མཁན།"
 
 msgid "Max Current"
 msgstr "ࢎར་གཏོང་གློག་ཆེས་མང་བ།"
@@ -3342,16 +3349,16 @@ msgid "USB Version"
 msgstr "USB ཆ་བཅོས།"
 
 msgid "Device Version"
-msgstr "���཈ུན་ཆས་ཀྱི་ཆ་བཅོས།"
+msgstr "སྒྲིག་ཆས་ཀྱི་པར་གཞི།"
 
 msgid "No USB devices found."
-msgstr "USB ���཈ུན་ཆས་རྙེད་མེད།"
+msgstr "USB ཆས་འཁོར་གང་ཡང་མ་རྙེད།"
 
 msgid "Model Name"
 msgstr "ਡོ་ལྟའི་མིང་"
 
 msgid "Family, model, stepping"
-msgstr "�ཁྱིམ་རྒྱུད། ਡོ་ལྟ། ���ིམ་སྤོ་"
+msgstr "རིགས། དཔེ་རྣམ། བརྒྱུད་རིམ།"
 
 msgid "Microcode Version"
 msgstr "མེ་ཁུ་ཚོད་པར་གཞི།"
@@ -3360,7 +3367,7 @@ msgid "Configuration"
 msgstr "ཟློས་གཏོང་།"
 
 msgid "Cache Size"
-msgstr "කැഷ് �གཞི་ཁྱོན"
+msgstr "ཁེ་ཤའི་ཆེ་ཆུང་"
 
 msgid "kb"
 msgstr "kb"
@@ -3417,7 +3424,7 @@ msgstr "མའེ་ཧྲིན་ཆེག་ཚོད་ཕུད་པ།"
 
 msgctxt "x86-flag"
 msgid "CMPXCHG8 instruction (64-bit compare-and-swap)"
-msgstr "CMPXCHG8བཀའ་རྒྱ་(64-བིට් ���བསྡུར་ནས་བརྗེ་རྒྱུ།)"
+msgstr "CMPXCHG8 བཀའ་རྒྱ (64-bit མཚུངས་ཞིབ་དང་སྤོ་འགྲོ)"
 
 msgctxt "x86-flag"
 msgid "Onboard APIC"
@@ -3445,7 +3452,7 @@ msgstr "CMOVབཀའ་རྒྱ་(ཆ་རྐྱེན་ལྡན་པའ�
 
 msgctxt "x86-flag"
 msgid "Page Attribute Table"
-msgstr "���ག་རིགས་ཁྱད་ཆོས་རེའུ་མིག"
+msgstr "ཤོག་ངོས་ཁྱད་ཆོས་ཐིག་ཕྲེང་"
 
 msgctxt "x86-flag"
 msgid "36-bit PSEs (huge pages)"
@@ -3503,10 +3510,7 @@ msgctxt "x86-flag"
 msgid ""
 "Intel Itanium Architecture 64-bit (not to be confused with Intel's 64-bit "
 "x86 architecture with flag x86-64 or \"AMD64\" bit indicated by flag lm)"
-msgstr ""
-"Intel Itanium Architecture 64-bit (Intel-གི་flag x86-64 ���རྭ་མདོག་ཡོད་པའམ་flag "
-"lm ���རྭ་མདོག་ཐོག་ནས་\"AMD64\" bit ཟེར་བ་མཚོན་པའི 64-bit x86 architecture ཁོ་ན་དང་མི་"
-"འདྲ་བ་རྒྱུ།)"
+msgstr "Intel Itanium བཟོ་དབྱིབས་ 64-bit (flag x86-64 ཡང་ན་ \"AMD64\" དང་ flag lm ཡིས་མཚོན་པའི་ Intel ཡི་ 64-bit x86 བཟོ་དབྱིབས་དང་ནོར་མི་རུང་)"
 
 msgctxt "x86-flag"
 msgid "Pending Break Enable (PBE# pin) wakeup support"
@@ -3725,7 +3729,7 @@ msgstr "ངལ་ལས་གོ་གནས་བརྡ་འཕྲིན་བ
 
 msgctxt "x86-flag"
 msgid "Performance Capabilities"
-msgstr "���ፈጻጸም་ནུས་པ།"
+msgstr "ནུས་ཚད་ཀྱི་ནུས་པ"
 
 msgctxt "x86-flag"
 msgid "Process Context Identifiers"
@@ -3801,11 +3805,11 @@ msgstr "Random Number Generatorཕྱོགས་བསྟུན་བྱས་�
 
 msgctxt "x86-flag"
 msgid "on-CPU crypto (xcrypt)"
-msgstr "CPU ���ས་ཁྲིप್ಟೋ (xcrypt)"
+msgstr "འཁོར་ཐོག་གསང་རྡོ (xcrypt)"
 
 msgctxt "x86-flag"
 msgid "on-CPU crypto enabled"
-msgstr "CPU ���ས་ཁྲིप್ಟೋ འཕྲུལ་འཁོར་བཀོལ་བཞིན་ཡོད།"
+msgstr "འཁོར་ཐོག་གསང་རྡོ་ཁ་ཕྱེ་ཟིན"
 
 msgctxt "x86-flag"
 msgid "Advanced Cryptography Engine v2"
@@ -3833,9 +3837,7 @@ msgstr "PMM འཕྲུལ་འཁོར་བཀོལ་བཞིན་ཡ�
 
 msgctxt "x86-flag"
 msgid "Load AH from Flags (LAHF) and Store AH into Flags (SAHF) in long mode"
-msgstr ""
-"long ਡྭ་མའི་ནང་Flags ���ས AH ���ར་གཏོང་ (LAHF) ແລະ Flags ���່ AH ���གས་པར་བཞག "
-"(SAHF)"
+msgstr "long mode ནང་ AH རྟགས་ཀློག་པ (LAHF) དང་ AH རྟགས་ཀྱི་ནང་ཉར་པ (SAHF)"
 
 msgctxt "x86-flag"
 msgid "If yes HyperThreading not valid"
@@ -3865,13 +3867,11 @@ msgctxt "x86-flag"
 msgid ""
 "indicates if a GP exception is generated when some legacy SSE instructions "
 "operate on unaligned data"
-msgstr ""
-"SSE ���ོན་སློབ་རྙིང་པ་ཁ་ཤས་གཞི་གྲངས་མཐུན་སྦྱོར་མ་བྱས་པའི་སྟེང་བྱ་བ་སྒྲུབ་སྐབས GP གནོད་འཕྲལ་བྱུང་མིན་"
-"མཚོན།"
+msgstr "SSE རྙིང་པའི་བཀའ་ལམ་ཁ་ཤས་ཀྱིས་སྒྲིག་མེད་གཞི་གྲངས་ལ་ལས་ཀ་བྱེད་སྐབས་ GP གནོད་འཚེ་བཏོན་མིན་གྱི་སྐོར"
 
 msgctxt "x86-flag"
 msgid "3DNow prefetch instructions"
-msgstr "3DNow ���ངས་སྔོན་ལེན་བཀའ་རྒྱ།"
+msgstr "3DNow སྔོན་ལེན་བཀའ་རྒྱ"
 
 msgctxt "x86-flag"
 msgid ""
@@ -3933,7 +3933,7 @@ msgstr "data་མཚམས་འཇོག་སྟོན་གྱི་རྒ�
 
 msgctxt "x86-flag"
 msgid "performance time-stamp counter"
-msgstr "�བཏང་བྱའི་དུས་ཚོད་སྤོ་བའི་རྟགས་འཛིན་གྲངས་འཛིན།"
+msgstr "ནུས་ཚད་དུས་ཐིག་གི་གྲངས་འཁོར"
 
 msgctxt "x86-flag"
 msgid "L2 Performance Counter Extensions"
@@ -3949,7 +3949,7 @@ msgstr "Intel CPUID འཆུག་པ།"
 
 msgctxt "x86-flag"
 msgid "AMD Core Performance Boost"
-msgstr "AMD Core ���་ཕྱོགས་ལེགས་བཅོས"
+msgstr "AMD གཙོ་བོའི་སྤྱོད་ནུས་ཇེ་མཐོ།"
 
 msgctxt "x86-flag"
 msgid "IA32_ENERGY_PERF_BIAS support"
@@ -4041,7 +4041,7 @@ msgstr "ཆོས་ཟིག་སྲུང་རྒྱ་བསྐྱེད་
 
 msgctxt "x86-flag"
 msgid "1st group bit manipulation extensions"
-msgstr "���ོ་མ་དང་པོའི་ཚོ་ཆུང་གི་པིට්་བཀོལ་སྤྱོད་རྒྱ་བསྐྱེད་པ།"
+msgstr "ཚོགས་དང་པོའི་ bit བཟོ་བཅོས་རྒྱ་བསྐྱེད་"
 
 msgctxt "x86-flag"
 msgid "Hardware Lock Elision"
@@ -4077,7 +4077,7 @@ msgstr "་ཚོད་འཛིན་བྱས་པའི ಘ୍ରାନ୍�
 
 msgctxt "x86-flag"
 msgid "Cache QoS Monitoring"
-msgstr "་ཁැෂ් QoS ���ትትል"
+msgstr "ཁེ་ཤ QoS ལྟ་ཞིབ།"
 
 msgctxt "x86-flag"
 msgid "Memory Protection Extension"
@@ -4085,7 +4085,7 @@ msgstr "་སྒྲོམ་གཞིའི ସྲུང་སྐྱོབ་�
 
 msgctxt "x86-flag"
 msgid "AVX-512 foundation"
-msgstr "AVX-512 �རྨང་གཞི།"
+msgstr "AVX-512 གཞི་རྩ།"
 
 msgctxt "x86-flag"
 msgid "AVX-512 Double/Quad instructions"
@@ -4205,7 +4205,7 @@ msgstr "WBNOINVD ངབ་འབྲེལ་བ།"
 
 msgctxt "x86-flag"
 msgid "digital thermal sensor"
-msgstr "���ිපිའུ་ཏල් තාප සංවේදක"
+msgstr "གློག་ཚད་ཚོར་ཆས"
 
 msgctxt "x86-flag"
 msgid "Intel Dynamic Acceleration"
@@ -4293,7 +4293,7 @@ msgstr "ཕར་གཏོང་VMSAVE VMLOAD"
 
 msgctxt "x86-flag"
 msgid "AVX512 Vector Bit Manipulation instructions"
-msgstr "AVX512་ཡེක්ටර් �པིට්‌བཀོལ་སྤྱོད་བཀའ་རྒྱ།"
+msgstr "AVX512 ཕྱོགས་ཀྱི་ bit བཟོ་བཅོས་བཀའ་རྒྱ"
 
 msgctxt "x86-flag"
 msgid "User Mode Instruction Protection"
@@ -4389,7 +4389,7 @@ msgstr "FXSAVE ཀྱིས FOP/FIP/FOP ཚོར་བ།"
 
 msgctxt "x86-flag"
 msgid "AAI65, CLFLUSH required before MONITOR"
-msgstr "AAI65, MONITOR ���མདུན CLFLUSH སྤྱོད་དགོས།"
+msgstr "AAI65། MONITOR སྔོན་ལ་ CLFLUSH དགོས།"
 
 msgctxt "x86-flag"
 msgid "SYSRET doesn't fix up SS attrs"
@@ -4508,11 +4508,11 @@ msgstr "རླུང་ཁམས་ཚོར་ཆས།"
 
 msgctxt "x86-flag"
 msgid "frequency id control"
-msgstr "���ግግሞሽ ID ���ོད་འཛིན།"
+msgstr "བྱེད་ནུས་ངོས་འཛིན་གྱི་ཚོད་འཛིན"
 
 msgctxt "x86-flag"
 msgid "voltage id control"
-msgstr "���ልቴጅ ID ���ོད་འཛིན།"
+msgstr "ཤུགས་ཚད་ངོས་འཛིན་གྱི་ཚོད་འཛིན"
 
 msgctxt "x86-flag"
 msgid "thermal trip"
@@ -4557,7 +4557,7 @@ msgid "IP Connections"
 msgstr "IPའབྲེལ་མཐུད།"
 
 msgid "Routing Table"
-msgstr "���ཁོར་ལམ་རེའུ་མིག"
+msgstr "ལམ་སྟོན་ཐིག་ཕྲེང་"
 
 msgid "ARP Table"
 msgstr "ARP རེའུ་མིག"
@@ -4686,11 +4686,11 @@ msgstr "ཟིར་ཐིག་དྲ་རྒྱའི་སྤྱི་ཆི
 
 msgctxt "net-if-type"
 msgid "Integrated Services Digital Network"
-msgstr "���ቀናጁ་ཞབས་ཞུའི་གྲངས་འཕྲིན་དྲ་རྒྱ།"
+msgstr "ནང་སྦྲེལ་ཞབས་ཞུའི་གློག་འཕྲིན་དྲ་བ།"
 
 msgctxt "net-if-type"
 msgid "IPv6-over-IPv4 Tunnel"
-msgstr "IPv6-over-IPv4 ���ན་널།"
+msgstr "IPv6-over-IPv4 ཕུར་བུ།"
 
 msgctxt "net-if-type"
 msgid "VMWare Virtual Network Interface (NAT)"
@@ -4702,7 +4702,7 @@ msgstr "VMWare ལྟོས་བཅས་དྲ་རྒྱའི་མཐུ�
 
 msgctxt "net-if-type"
 msgid "Personal Area Network (PAN)"
-msgstr "്පශ්‍ය �ཁྱབ་ཁོངས་དྲ་རྒྱ།(PAN)"
+msgstr "སྒེར་གྱི་དྲ་ཁྱོན (PAN)"
 
 msgctxt "net-if-type"
 msgid "Bluetooth"
@@ -4718,7 +4718,7 @@ msgstr "Hamachi ལྟོས་བཅས་്පශ්‍ය་ཁྱབ་ཁ�
 
 msgctxt "net-if-type"
 msgid "Intermediate Functional Block"
-msgstr "���ካከ�ለኛ་བྱེད་ནུས་ཆགས་པ།"
+msgstr "བར་མའི་ལས་འགན་སྡེ་ཚན།"
 
 msgctxt "net-if-type"
 msgid "GRE Network Tunnel"
@@ -4854,7 +4854,7 @@ msgid "Project _Website"
 msgstr "_ཝེブサイト་རྣམ་གྲངས།"
 
 msgid "HardInfo2 User _Guide"
-msgstr "HardInfo2 ���ጠቃሚ _མཛུབ་སྟོན།"
+msgstr "HardInfo2 སྤྱོད་མཁན་ལག་དེབ"
 
 msgid "Open in _Store"
 msgstr "_ཚོང་ཁང་ནང་ཕྱེ་བ།"
@@ -4875,7 +4875,7 @@ msgid "Toggle Sidebar"
 msgstr "ཕྱོག"
 
 msgid "Main Menu"
-msgstr "���ོན་མིག་གཙོ་བོ།"
+msgstr "གཙོ་དཀར་ཆག"
 
 msgid "Find in Table"
 msgstr "වගුའི་ནང་ནས་འཚོལ།"
@@ -4884,35 +4884,35 @@ msgid "Find in table"
 msgstr "වගුའི་ནང་ནས་འཚོལ།"
 
 msgid "Search pages"
-msgstr "���ጾች་འཚོལ།"
+msgstr "ཤོག་ངོས་འཚོལ་བཤེར"
 
 msgid "No matching pages"
-msgstr "�འཚམ་པའི་ཌ�ጾ་མེད།"
+msgstr "མཚུངས་པའི་ཤོག་ངོས་མེད"
 
 msgid "Could not generate the report"
-msgstr "���ፖርት་བཟོ་མ་ཐུབ།"
+msgstr "སྙན་ཞུ་བསྐྲུན་མ་ཐུབ།"
 
 msgid "Could not save report"
-msgstr "���ፖርት་སྙན་སྐྱོང་མ་ཐུབ།"
+msgstr "སྙན་ཞུ་ཉར་མ་ཐུབ།"
 
 # Matched against installed GNOME translation catalogs.
 msgid "_Close"
 msgstr "སྒོ་རྒྱག(_C)"
 
 msgid "Report saved"
-msgstr "���ፖርት་སྙན་སྐྱོང་བྱས་ཟིན།"
+msgstr "སྙན་ཐོ་ཉར་ཚགས་བྱས་ཟིན"
 
 msgid "Open"
 msgstr "འབྱེད།"
 
 msgid "Generating report…"
-msgstr "���ፖርት་བཟོ་བཞིན་ཡོད…"
+msgstr "སྙན་ཞུ་བསྐྲུན་བཞིན་ཡོད…"
 
 msgid "Save Report"
-msgstr "���ፖርት་སྙན་སྐྱོང་"
+msgstr "སྙན་ཐོ་ཉར་ཚགས"
 
 msgid "Generate Report"
-msgstr "���ፖርት་བཟོ།"
+msgstr "སྙན་ཞུ་བསྐྲུན།"
 
 msgid "_Save…"
 msgstr "_སྙན་སྐྱོང…"
@@ -4932,25 +4932,25 @@ msgstr "བགོ་བྱ།"
 msgid ""
 "Reports may contain personal data. Only existing benchmark results are "
 "included."
-msgstr "ሪ་ཕርቶች་ལ་མི་སྒེར་གྱི་གཞི་གྲངས་ཡོད་སྲིད། ���ባር benchmark ውጤቶች་མ་གཏོགས་མི་འདུས།"
+msgstr "སྙན་ཐོའི་ནང་སྒེར་གྱི་གཞི་གྲངས་ཡོད་ཆོག གནས་ཡོད་ཀྱི་ཚད་གཞིའི་མྱོང་འབྲས་ཁོ་ན་འཁྱེར་ཡོད།"
 
 msgid "All"
 msgstr "ཡོད་ཚད"
 
 msgid "No matches"
-msgstr "�འདྲ་མཐུན་མེད།"
+msgstr "མཚུངས་པ་གང་ཡང་མེད"
 
 msgid "Copied to clipboard"
 msgstr "clipboardལ་ཁ་ཕྱེར་བ།"
 
 msgid "Copy All Text"
-msgstr "���ሑፍ་ཡོད་ཚད་ཁ་ཕྱེར་བ།"
+msgstr "ཡི་གེ་ཚང་མ་འདྲ་བཤུས།"
 
 msgid "Copy Selected Row"
 msgstr "የተመረጠ་སྟོངས་ཁ་ཕྱེར་བ།"
 
 msgid "Copy All Rows"
-msgstr "���ོངས་ཡོད་ཚད་ཁ་ཕྱེར་བ།"
+msgstr "ཐིག་ཚང་མ་འདྲ་བཤུས།"
 
 msgid "URL"
 msgstr "URL"
@@ -4974,10 +4974,10 @@ msgid "Unavailable"
 msgstr "བེད་སྤྱོད་བྱེད་མི་ཐུབ།"
 
 msgid "No information available"
-msgstr "�འཕྲིན་གཞི་མེད།"
+msgstr "ཉར་ཆོག་པའི་ཆ་འཕྲིན་མེད"
 
 msgid "System Overview"
-msgstr "���스템་སྤྱི་ཡོངས་ལྟ་ཞིབ།"
+msgstr "མ་ལག་གི་སྤྱི་མཐོང་"
 
 msgid "Hardware"
 msgstr "སྒྲིག་ཆས།"
@@ -4987,7 +4987,7 @@ msgid "Software"
 msgstr "མཉེན་ཆས"
 
 msgid "Information unavailable"
-msgstr "�འཕྲིན་གཞི་མེད།"
+msgstr "ཆ་འཕྲིན་ཐོབ་མི་ཐུབ།"
 
 msgid "Dismiss"
 msgstr "ཕྱིར་འཐེན།"
@@ -4996,17 +4996,17 @@ msgid "Run Benchmark"
 msgstr "Benchmark་ལས་འགུལ་སྤེལ།"
 
 msgid "No data available"
-msgstr "���තුර་གཞི་མེད།"
+msgstr "ཉར་ཆོག་པའི་གཞི་གྲངས་མེད"
 
 msgid "No entries were found for this section. Refresh to check again."
-msgstr "���ፍል་འདིར་ཟིན་ཐོ་གང་ཡང་མ་རྙེད། ���ንደገና መፈተሽབྱ་ཆེད Refresh ያድርጉ።"
+msgstr "ཆ་ཚན་འདིའི་ནང་ཚིག་ཐོ་གང་ཡང་མ་རྙེད། གསར་སྒྱུར་བྱས་ནས་ཡང་བསྐྱར་ཞིབ་བཤེར་བྱོས།"
 
 #, c-format
 msgid "Invalid download for %s"
-msgstr "%s ���་དངོས་འབུལ་མི་འགྲིག"
+msgstr "%s གི་མངགས་ལེན་ནོར་འཁྲུལ།"
 
 msgid "Data downloaded"
-msgstr "���තුර་གཞི་དངོས་འབུལ་བྱས་ཡོད།"
+msgstr "གཞི་གྲངས་མངགས་ལེན་ཟིན།"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Cancel"

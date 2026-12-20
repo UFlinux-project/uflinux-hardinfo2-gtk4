@@ -690,6 +690,9 @@ msgstr "Kelajuan Baca/Tulis Penyimpanan"
 msgid "Cache/Memory"
 msgstr "Cache/Memori"
 
+msgid "Cache/Memory (16 MiB)"
+msgstr "Cache/Ingatan (16 MiB)"
+
 msgid "Results in events/second. Higher is better."
 msgstr "Keputusan dalam peristiwa/saat. Lebih tinggi lebih baik."
 
@@ -709,11 +712,23 @@ msgstr ""
 "Keputusan dalam HIMarks. Semakin tinggi, semakin baik.\n"
 "Banyak Persekitaran Meja hanya menggunakan perisian."
 
+msgid "Smaller working set. Compare only with other 16 MiB runs."
+msgstr "Set kerja lebih kecil. Bandingkan hanya dengan larian 16 MiB yang lain."
+
 msgid "Results in MB/s. Higher is better."
 msgstr "Keputusan dalam MB/s. Lebih tinggi lebih baik."
 
 msgid "Results in FPS. Higher is better."
 msgstr "Keputusan dalam FPS. Lebih tinggi lebih baik."
+
+msgid "Insufficient available memory. Try Cache/Memory (16 MiB)."
+msgstr "Ingatan tersedia tidak mencukupi. Cuba Cache/Ingatan (16 MiB)."
+
+msgid "Insufficient available memory for Cache/Memory (16 MiB)."
+msgstr "Ingatan tersedia tidak mencukupi untuk Cache/Ingatan (16 MiB)."
+
+msgid "Performing Cache/Memory Benchmark (16 MiB)..."
+msgstr "Menjalankan Penanda Aras Cache/Ingatan (16 MiB)..."
 
 msgid "GPU Benchmarking..."
 msgstr "Penanda Aras GPU..."

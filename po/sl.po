@@ -717,6 +717,9 @@ msgstr "Hitrost branja/pisanja pomnilnika"
 msgid "Cache/Memory"
 msgstr "Predpomnilnik/pomnilnik"
 
+msgid "Cache/Memory (16 MiB)"
+msgstr "Predpomnilnik/Pomnilnik (16 MiB)"
+
 msgid "Results in events/second. Higher is better."
 msgstr "Rezultati v dogodkih/sekundo. Večje je bolje."
 
@@ -736,11 +739,23 @@ msgstr ""
 "Rezultati v HIMarks. Višje je bolje.\n"
 "Številna delovna okolja uporabljajo le programsko opremo."
 
+msgid "Smaller working set. Compare only with other 16 MiB runs."
+msgstr "Manjši delovni nabor. Primerjajte samo z drugimi meritvami pri 16 MiB."
+
 msgid "Results in MB/s. Higher is better."
 msgstr "Rezultati v MB/s. Večje je bolje."
 
 msgid "Results in FPS. Higher is better."
 msgstr "Rezultati v FPS. Večje je bolje."
+
+msgid "Insufficient available memory. Try Cache/Memory (16 MiB)."
+msgstr "Na voljo je premalo pomnilnika. Poskusite s Predpomnilnik/Pomnilnik (16 MiB)."
+
+msgid "Insufficient available memory for Cache/Memory (16 MiB)."
+msgstr "Za Predpomnilnik/Pomnilnik (16 MiB) ni dovolj prostega pomnilnika."
+
+msgid "Performing Cache/Memory Benchmark (16 MiB)..."
+msgstr "Poteka preizkus hitrosti Predpomnilnik/Pomnilnik (16 MiB)..."
 
 msgid "GPU Benchmarking..."
 msgstr "Testiranje GPU..."

@@ -709,6 +709,9 @@ msgstr "Glabāšanas lasīšanas/rakstīšanas ātrums"
 msgid "Cache/Memory"
 msgstr "Kešatmiņa/Atmiņa"
 
+msgid "Cache/Memory (16 MiB)"
+msgstr "Kešatmiņa/Atmiņa (16 MiB)"
+
 msgid "Results in events/second. Higher is better."
 msgstr "Rezultāti notikumos sekundē. Jo augstāks, jo labāk."
 
@@ -728,11 +731,23 @@ msgstr ""
 "Rezultāti HIMarks. Jo augstāks, jo labāk.\n"
 "Daudzi darbstaciju vides izmanto tikai programmatūru."
 
+msgid "Smaller working set. Compare only with other 16 MiB runs."
+msgstr "Mazāka darba kopa. Salīdziniet tikai ar citām 16 MiB izpildes reizēm."
+
 msgid "Results in MB/s. Higher is better."
 msgstr "Rezultāti MB/s. Jo augstāks, jo labāk."
 
 msgid "Results in FPS. Higher is better."
 msgstr "Rezultāti FPS. Jo augstāks, jo labāk."
+
+msgid "Insufficient available memory. Try Cache/Memory (16 MiB)."
+msgstr "Nepietiek pieejamās atmiņas. Izmēģiniet testu Kešatmiņa/Atmiņa (16 MiB)."
+
+msgid "Insufficient available memory for Cache/Memory (16 MiB)."
+msgstr "Nepietiek pieejamās atmiņas testam Kešatmiņa/Atmiņa (16 MiB)."
+
+msgid "Performing Cache/Memory Benchmark (16 MiB)..."
+msgstr "Veic kešatmiņas/atmiņas testu (16 MiB)..."
 
 msgid "GPU Benchmarking..."
 msgstr "GPU testēšana..."

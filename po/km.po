@@ -445,7 +445,7 @@ msgstr ""
 " សូមសាកល្បង ``%s --help'' សម្រាប់ព័ត៌មានបន្ថែម។\n"
 
 msgid "The --user-note option is ignored. Benchmark uploads have been removed."
-msgstr "ជម្រើស --user-note ត្រូវបានមិនអើពើ។ �ារផ្ទុកបេនឆម៉ាកត្រូវបានដកចេញ។"
+msgstr "ជម្រើស --user-note ត្រូវបានមិនអើពើ។ ការផ្ទុកឡើងលទ្ធផល benchmark ត្រូវបាន យកចេញ។"
 
 #, c-format
 msgid "Scanning: %s..."
@@ -688,6 +688,9 @@ msgstr "ល្បឿនផ្ទុក/សរសេរទៅអានពីអ�
 msgid "Cache/Memory"
 msgstr "ឃែស/អង្គចងច"
 
+msgid "Cache/Memory (16 MiB)"
+msgstr "Cache/អង្គចងចាំ (16 MiB)"
+
 msgid "Results in events/second. Higher is better."
 msgstr "លទ្ធផលជា events/second។ កាន់តែខ្ពស់កាន់តែល្អ។"
 
@@ -707,11 +710,23 @@ msgstr ""
 "លទ្ធផលនៅក្នុង HIMarks។ កាន់តែខ្ពស់ កាន់តែល្អ។\n"
 "បរិស្ថានដេ"
 
+msgid "Smaller working set. Compare only with other 16 MiB runs."
+msgstr "សំណុំធ្វើការតូចជាង។ សូមប្រៀបធៀបជាមួយការដំណើរការ 16 MiB ផ្សេងទៀតតែប៉ុណ្ណោះ។"
+
 msgid "Results in MB/s. Higher is better."
 msgstr "លទ្ធផលជា MB/s។ កាន់តែខ្ពស់កាន់តែល្អ។"
 
 msgid "Results in FPS. Higher is better."
 msgstr "លទ្ធផលជា FPS។ កាន់តែខ្ពស់កាន់តែល្អ។"
+
+msgid "Insufficient available memory. Try Cache/Memory (16 MiB)."
+msgstr "អង្គចងចាំអាចប្រើបានមិនគ្រប់គ្រាន់។ សូមសាកល្បង Cache/អង្គចងចាំ (16 MiB)។"
+
+msgid "Insufficient available memory for Cache/Memory (16 MiB)."
+msgstr "អង្គចងចាំអាចប្រើបានមិនគ្រប់គ្រាន់សម្រាប់ Cache/អង្គចងចាំ (16 MiB)។"
+
+msgid "Performing Cache/Memory Benchmark (16 MiB)..."
+msgstr "កំពុងធ្វើតេស្តសមត្ថភាព Cache/អង្គចងចាំ (16 MiB)..."
 
 msgid "GPU Benchmarking..."
 msgstr "ការធ្វើតេស្តសមត្ថភាព GPU..."
@@ -979,7 +994,7 @@ msgid "Home Directory"
 msgstr "ថតផ្ទះ"
 
 msgid "Desktop Environment"
-msgstr "�រិស្ថានផ្ទៃតុ"
+msgstr "បរិស្ថានដេស្កតុ"
 
 msgid "Misc"
 msgstr "ផ្សេងៗ"
@@ -2677,7 +2692,7 @@ msgid "⚬ Printer is rejecting jobs=\n"
 msgstr "⚬ ម៉ាស៊ីនបោះពុម្ពកំពុងបដិសេធការងារ=\n"
 
 msgid "⚬ Printer was automatically discovered and added=\n"
-msgstr "⚬ �៉ាស៊ីនបោះពុម្ពត្រូវបានរកឃើញ និងបន្ថែមដោយស្វ័យប្រវត្តិ=\n"
+msgstr "⚬ ម៉ាស៊ីនបោះពុម្ពត្រូវបានរកឃើញ និង បន្ថែម ដោយស្វ័យប្រវត្តិ=\n"
 
 msgid "Idle"
 msgstr "អសកម្ម"
@@ -4587,7 +4602,7 @@ msgid "IP Connections"
 msgstr "⟦1⟧ ការតភ្ជាប់ IP"
 
 msgid "Routing Table"
-msgstr "⟦1⟧ �ារាងផ្លូវ"
+msgstr "តារាងបែងចែកផ្លូវ"
 
 msgid "ARP Table"
 msgstr "⟦1⟧ តារាង ARP"
@@ -4693,7 +4708,7 @@ msgstr "ពីចំណុចមួយទៅចំណុចមួយ"
 
 msgctxt "net-if-type"
 msgid "Wireless"
-msgstr "�តខ្សែ"
+msgstr "បណ្ដាញគ្មានខ្សែ"
 
 msgctxt "net-if-type"
 msgid "Virtual Point-to-Point (TUN)"
@@ -4717,7 +4732,7 @@ msgstr "ពិធីការអ៊ីនធឺណិតខ្សែស៊េរ
 
 msgctxt "net-if-type"
 msgid "Integrated Services Digital Network"
-msgstr "�ណ្តាញឌីជីថលសេវាកម្មរួមបញ្ចូល"
+msgstr "បណ្ដាញឌីជីថលបញ្ចូលសេវា"
 
 msgctxt "net-if-type"
 msgid "IPv6-over-IPv4 Tunnel"
@@ -4749,7 +4764,7 @@ msgstr "បណ្តាញផ្ទាល់ខ្លួននិម្មិត
 
 msgctxt "net-if-type"
 msgid "Intermediate Functional Block"
-msgstr "�្លុកមុខងារកណ្តាល"
+msgstr "ប្លុកមុខងារមធ្យម"
 
 msgctxt "net-if-type"
 msgid "GRE Network Tunnel"

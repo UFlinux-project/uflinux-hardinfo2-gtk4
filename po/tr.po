@@ -700,6 +700,9 @@ msgstr "Depolama Okuma/Yazma Hızı"
 msgid "Cache/Memory"
 msgstr "Önbellek/Bellek"
 
+msgid "Cache/Memory (16 MiB)"
+msgstr "Önbellek/Bellek (16 MiB)"
+
 msgid "Results in events/second. Higher is better."
 msgstr ""
 "Sonuçlar saniyede meydana gelen olay sayısı olarak verilmiştir. Daha yüksek "
@@ -721,11 +724,23 @@ msgstr ""
 "HIMarks'taki sonuçlar. Daha yüksek daha iyidir.\n"
 "Birçok Masaüstü Ortamı yalnızca yazılım kullanır."
 
+msgid "Smaller working set. Compare only with other 16 MiB runs."
+msgstr "Daha küçük çalışma kümesi. Yalnızca diğer 16 MiB çalıştırmalarıyla karşılaştırın."
+
 msgid "Results in MB/s. Higher is better."
 msgstr "MB/s cinsinden sonuçlar. Daha yüksek daha iyidir."
 
 msgid "Results in FPS. Higher is better."
 msgstr "FPS olarak sonuçlar. Daha yüksek daha iyidir."
+
+msgid "Insufficient available memory. Try Cache/Memory (16 MiB)."
+msgstr "Kullanılabilir bellek yetersiz. Önbellek/Bellek (16 MiB) deneyin."
+
+msgid "Insufficient available memory for Cache/Memory (16 MiB)."
+msgstr "Önbellek/Bellek (16 MiB) için kullanılabilir bellek yetersiz."
+
+msgid "Performing Cache/Memory Benchmark (16 MiB)..."
+msgstr "Önbellek/Bellek Karşılaştırması (16 MiB) yürütülüyor..."
 
 msgid "GPU Benchmarking..."
 msgstr "GPU Testi Çalıştırılıyor..."

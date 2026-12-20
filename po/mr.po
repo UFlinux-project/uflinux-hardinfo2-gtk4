@@ -693,6 +693,9 @@ msgstr "स्टोरेज R/W वेग"
 msgid "Cache/Memory"
 msgstr "कॅश/मेमरी"
 
+msgid "Cache/Memory (16 MiB)"
+msgstr "कॅशे/मेमरि (16 MiB)"
+
 msgid "Results in events/second. Higher is better."
 msgstr "प्रति सेकंद घटनांमध्ये निकाल. जास्त असणे चांगले."
 
@@ -712,11 +715,23 @@ msgstr ""
 "HIMarks मधील निकाल. जास्त असणे चांगले.\n"
 "अनेक डेस्कटॉप वातावरणे केवळ सॉफ्टवे"
 
+msgid "Smaller working set. Compare only with other 16 MiB runs."
+msgstr "लहान कार्य संच. फक्त इतर 16 MiB रनशी तुलना करा."
+
 msgid "Results in MB/s. Higher is better."
 msgstr "परिणाम MB/s मध्ये. जास्त असणे चांगले."
 
 msgid "Results in FPS. Higher is better."
 msgstr "परिणाम FPS मध्ये. जास्त असणे चांगले."
+
+msgid "Insufficient available memory. Try Cache/Memory (16 MiB)."
+msgstr "उपलब्ध मेमरि अपुरी आहे. कॅशे/मेमरि (16 MiB) वापरून पाहा."
+
+msgid "Insufficient available memory for Cache/Memory (16 MiB)."
+msgstr "कॅशे/मेमरि (16 MiB) साठी उपलब्ध मेमरि अपुरी आहे."
+
+msgid "Performing Cache/Memory Benchmark (16 MiB)..."
+msgstr "कॅशे/मेमरि बेंचमार्क (16 MiB) चालवत आहे..."
 
 msgid "GPU Benchmarking..."
 msgstr "GPU बेंचमार्किंग..."

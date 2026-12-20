@@ -694,6 +694,9 @@ msgstr "స్టోరేజ్ R/W వేగం"
 msgid "Cache/Memory"
 msgstr "క్యాష్/మెమరీ"
 
+msgid "Cache/Memory (16 MiB)"
+msgstr "కాష్/మెమొరీ (16 MiB)"
+
 msgid "Results in events/second. Higher is better."
 msgstr "ఈవెంట్లు/సెకనుకు ఫలితాలు. ఎక్కువ ఉంటే మంచిది."
 
@@ -713,11 +716,23 @@ msgstr ""
 "HIMarksలో ఫలితాలు. ఎక్కువ ఉంటే మంచిది.\n"
 "అనేక డెస్క్‌"
 
+msgid "Smaller working set. Compare only with other 16 MiB runs."
+msgstr "చిన్న వర్కింగ్ సెట్. ఇతర 16 MiB రన్‌లతో మాత్రమే పోల్చండి."
+
 msgid "Results in MB/s. Higher is better."
 msgstr "ఫలితాలు MB/sలో. ఎక్కువ ఉంటే మంచిది."
 
 msgid "Results in FPS. Higher is better."
 msgstr "ఫలితాలు FPSలో. ఎక్కువ ఉంటే మంచిది."
+
+msgid "Insufficient available memory. Try Cache/Memory (16 MiB)."
+msgstr "అందుబాటులో ఉన్న మెమొరీ సరిపోదు. కాష్/మెమొరీ (16 MiB)ను ప్రయత్నించండి."
+
+msgid "Insufficient available memory for Cache/Memory (16 MiB)."
+msgstr "కాష్/మెమొరీ (16 MiB)కు అందుబాటులో ఉన్న మెమొరీ సరిపోదు."
+
+msgid "Performing Cache/Memory Benchmark (16 MiB)..."
+msgstr "కాష్/మెమొరీ బెంచ్‌మార్క్ (16 MiB) నడుస్తోంది..."
 
 msgid "GPU Benchmarking..."
 msgstr "GPU బెంచ్‌మార్కింగ్..."

@@ -700,6 +700,9 @@ msgstr "Lese-/Schreibgeschwindigkeit des Speichers"
 msgid "Cache/Memory"
 msgstr "Cache/Speicher"
 
+msgid "Cache/Memory (16 MiB)"
+msgstr "Cache/Hauptspeicher (16 MiB)"
+
 msgid "Results in events/second. Higher is better."
 msgstr ""
 "Ergebnisse werden in Ereignissen pro Sekunde angegeben. Höhere Werte sind "
@@ -721,11 +724,23 @@ msgstr ""
 "Ergebnisse in HIMarks. Höhere Werte sind besser.\n"
 "Viele Desktop-Umgebungen verwenden ausschließlich Software."
 
+msgid "Smaller working set. Compare only with other 16 MiB runs."
+msgstr "Kleinerer Arbeitsspeicherbereich. Nur mit anderen 16-MiB-Durchläufen vergleichen."
+
 msgid "Results in MB/s. Higher is better."
 msgstr "Ergebnisse in MB/s. Höhere Werte sind besser."
 
 msgid "Results in FPS. Higher is better."
 msgstr "Ergebnisse in Bildern pro Sekunde (FPS). Höhere Werte sind besser."
+
+msgid "Insufficient available memory. Try Cache/Memory (16 MiB)."
+msgstr "Nicht genügend verfügbarer Hauptspeicher. Versuchen Sie Cache/Hauptspeicher (16 MiB)."
+
+msgid "Insufficient available memory for Cache/Memory (16 MiB)."
+msgstr "Nicht genügend verfügbarer Hauptspeicher für Cache/Hauptspeicher (16 MiB)."
+
+msgid "Performing Cache/Memory Benchmark (16 MiB)..."
+msgstr "Cache/Hauptspeicher-Benchmark (16 MiB) wird ausgeführt..."
 
 msgid "GPU Benchmarking..."
 msgstr "GPU-Benchmark läuft..."

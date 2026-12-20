@@ -694,6 +694,9 @@ msgstr "ストレージ 読み書き速度"
 msgid "Cache/Memory"
 msgstr "キャッシュ/メモリ"
 
+msgid "Cache/Memory (16 MiB)"
+msgstr "キャッシュ/メモリ (16 MiB)"
+
 msgid "Results in events/second. Higher is better."
 msgstr "結果はイベント/秒です。高いほど良いです。"
 
@@ -713,11 +716,23 @@ msgstr ""
 "結果はHIMarksです。高いほど良いです。\n"
 "多くのデスクトップ環境ではソフトウェアのみを使用します。"
 
+msgid "Smaller working set. Compare only with other 16 MiB runs."
+msgstr "作業セットが小さくなっています。他の 16 MiB の実行結果とのみ比較してください。"
+
 msgid "Results in MB/s. Higher is better."
 msgstr "結果はMB/sです。高いほど良いです。"
 
 msgid "Results in FPS. Higher is better."
 msgstr "FPSで表示されます。数値が高いほど良いです。"
+
+msgid "Insufficient available memory. Try Cache/Memory (16 MiB)."
+msgstr "利用可能なメモリが不足しています。キャッシュ/メモリ (16 MiB) をお試しください。"
+
+msgid "Insufficient available memory for Cache/Memory (16 MiB)."
+msgstr "キャッシュ/メモリ (16 MiB) に利用可能なメモリが不足しています。"
+
+msgid "Performing Cache/Memory Benchmark (16 MiB)..."
+msgstr "キャッシュ/メモリのベンチマークを実行中です (16 MiB)..."
 
 msgid "GPU Benchmarking..."
 msgstr "GPUベンチマーク実行中..."

@@ -700,6 +700,9 @@ msgstr "Sklad otáček R / W"
 msgid "Cache/Memory"
 msgstr "Cache / Paměť"
 
+msgid "Cache/Memory (16 MiB)"
+msgstr "Mezipaměť/Paměť (16 MiB)"
+
 msgid "Results in events/second. Higher is better."
 msgstr "Výsledky v událostech / sekunda. Vyšší je lepší."
 
@@ -719,11 +722,23 @@ msgstr ""
 "Výsledky v jednotkách HIMarks. Vyšší hodnota je lepší.\n"
 "V řadě pracovních prostředí probíhá vykreslování pouze softwarově."
 
+msgid "Smaller working set. Compare only with other 16 MiB runs."
+msgstr "Menší pracovní sada. Porovnávejte pouze s jinými běhy s 16 MiB."
+
 msgid "Results in MB/s. Higher is better."
 msgstr "Výsledky v MB/s. Vyšší hodnota je lepší."
 
 msgid "Results in FPS. Higher is better."
 msgstr "Výsledky ve snímcích za sekundu. Vyšší hodnota je lepší."
+
+msgid "Insufficient available memory. Try Cache/Memory (16 MiB)."
+msgstr "Nedostatek dostupné paměti. Zkuste mezipaměť/paměť (16 MiB)."
+
+msgid "Insufficient available memory for Cache/Memory (16 MiB)."
+msgstr "Nedostatek dostupné paměti pro mezipaměť/paměť (16 MiB)."
+
+msgid "Performing Cache/Memory Benchmark (16 MiB)..."
+msgstr "Probíhá test mezipaměti/paměti (16 MiB)..."
 
 msgid "GPU Benchmarking..."
 msgstr "Probíhá test výkonu grafického procesoru…"

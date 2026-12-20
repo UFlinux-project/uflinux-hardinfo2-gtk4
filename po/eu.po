@@ -705,6 +705,9 @@ msgstr "Biltegiratze R/W abiadura"
 msgid "Cache/Memory"
 msgstr "Cache/Memoria"
 
+msgid "Cache/Memory (16 MiB)"
+msgstr "Cachea/Memoria (16 MiB)"
+
 msgid "Results in events/second. Higher is better."
 msgstr "Emaitzak igandean. Handiagoa da hobea."
 
@@ -724,11 +727,23 @@ msgstr ""
 "HIMarks-en emaitzak. Handiagoa da hobea.\n"
 "Nahiko Desktop Inguruneek softwarea soilik erabiltzen dute."
 
+msgid "Smaller working set. Compare only with other 16 MiB runs."
+msgstr "Lan-multzo txikiagoa. Konparatu soilik 16 MiBko beste probekin."
+
 msgid "Results in MB/s. Higher is better."
 msgstr "Emaitzak MB/s-tan. Handiagoa da, hobea da."
 
 msgid "Results in FPS. Higher is better."
 msgstr "Emaitzak FPS-tan. Handiagoa da, hobea da."
+
+msgid "Insufficient available memory. Try Cache/Memory (16 MiB)."
+msgstr "Ez dago nahikoa memoria erabilgarri. Proba Cachea/Memoria (16 MiB)."
+
+msgid "Insufficient available memory for Cache/Memory (16 MiB)."
+msgstr "Ez dago nahikoa memoria erabilgarri Cachea/Memoria (16 MiB) probarentzat."
+
+msgid "Performing Cache/Memory Benchmark (16 MiB)..."
+msgstr "Cachea/Memoria (16 MiB) errendimendu-proba egiten..."
 
 msgid "GPU Benchmarking..."
 msgstr "GPU benchmarkak..."

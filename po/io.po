@@ -693,6 +693,9 @@ msgstr "Stokado R/W Rapido"
 msgid "Cache/Memory"
 msgstr "Kacheto/Memoro"
 
+msgid "Cache/Memory (16 MiB)"
+msgstr "Cache/Memoro (16 MiB)"
+
 msgid "Results in events/second. Higher is better."
 msgstr "Rezultoj en eventoj/sekundo. Pli alta estas pli bona."
 
@@ -712,11 +715,23 @@ msgstr ""
 "Rezultoj en HIMarks. Pli alta estas pli bona.\n"
 "Multaj Desktop-ambientoj uzas nur programaron."
 
+msgid "Smaller working set. Compare only with other 16 MiB runs."
+msgstr "Pli mikra laborantaro. Komparez nur kun altra exekuti de 16 MiB."
+
 msgid "Results in MB/s. Higher is better."
 msgstr "Rezultoj en MB/s. Pli alta estas pli bona."
 
 msgid "Results in FPS. Higher is better."
 msgstr "Rezultoj en FPS. Pli alta estas pli bona."
+
+msgid "Insufficient available memory. Try Cache/Memory (16 MiB)."
+msgstr "Nesuficienta disponebla memoro. Provez Cache/Memoro (16 MiB)."
+
+msgid "Insufficient available memory for Cache/Memory (16 MiB)."
+msgstr "Nesuficienta disponebla memoro por Cache/Memoro (16 MiB)."
+
+msgid "Performing Cache/Memory Benchmark (16 MiB)..."
+msgstr "Exekutesas benchmark di Cache/Memoro (16 MiB)..."
 
 msgid "GPU Benchmarking..."
 msgstr "GPU Benchmarkado..."

@@ -690,6 +690,9 @@ msgstr "Хадгалах/Унших хурд"
 msgid "Cache/Memory"
 msgstr "Кэш/Санах ой"
 
+msgid "Cache/Memory (16 MiB)"
+msgstr "Cache/Санах ой (16 MiB)"
+
 msgid "Results in events/second. Higher is better."
 msgstr "Үр дүн нь үйл явдал/секунд. Илүү өндөр байх нь дээр."
 
@@ -709,11 +712,23 @@ msgstr ""
 "HIMarks-д үр дүн. Өндөр байх тусам сайн.\n"
 "Олон десктоп орчин зөвхөн програм хангамж ашигладаг."
 
+msgid "Smaller working set. Compare only with other 16 MiB runs."
+msgstr "Бага ажиллах багц. Зөвхөн бусад 16 MiB гүйлгээтэй харьцуул."
+
 msgid "Results in MB/s. Higher is better."
 msgstr "Үр дүн MB/с-ээр илэрнэ. Их байх тусам сайн."
 
 msgid "Results in FPS. Higher is better."
 msgstr "Үр дүн FPS-ээр илэрнэ. Их байх тусам сайн."
+
+msgid "Insufficient available memory. Try Cache/Memory (16 MiB)."
+msgstr "Сул санах ой хангалтгүй. Cache/Санах ой (16 MiB)-г оролдоно уу."
+
+msgid "Insufficient available memory for Cache/Memory (16 MiB)."
+msgstr "Cache/Санах ой (16 MiB)-д хангалттай сул санах ой алга."
+
+msgid "Performing Cache/Memory Benchmark (16 MiB)..."
+msgstr "Cache/Санах ойны бенчмарк гүйцэтгэж байна (16 MiB)..."
 
 msgid "GPU Benchmarking..."
 msgstr "GPU-ийн бенчмаркинг..."

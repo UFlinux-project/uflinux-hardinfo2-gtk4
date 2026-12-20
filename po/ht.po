@@ -681,6 +681,9 @@ msgstr "Vitès Lekti/Eskriti Depo"
 msgid "Cache/Memory"
 msgstr "Cache/Memwa"
 
+msgid "Cache/Memory (16 MiB)"
+msgstr "Kach/Memwa (16 MiB)"
+
 msgid "Results in events/second. Higher is better."
 msgstr "Rezilta an evènman/pousan dezyèm. Plis se pi bon."
 
@@ -700,11 +703,23 @@ msgstr ""
 "Rezilta nan HIMarks. Plis se pi bon.\n"
 "Anpil Anviwònman Desktop sèlman itilize lojisyèl."
 
+msgid "Smaller working set. Compare only with other 16 MiB runs."
+msgstr "Gwosè travay ki pi piti. Konpare sèlman ak lòt tès 16 MiB yo."
+
 msgid "Results in MB/s. Higher is better."
 msgstr "Rezilta an MB/s. Plis se pi bon."
 
 msgid "Results in FPS. Higher is better."
 msgstr "Rezilta an FPS. Plis se pi bon."
+
+msgid "Insufficient available memory. Try Cache/Memory (16 MiB)."
+msgstr "Pa gen ase memwa disponib. Eseye Kach/Memwa (16 MiB)."
+
+msgid "Insufficient available memory for Cache/Memory (16 MiB)."
+msgstr "Pa gen ase memwa disponib pou Kach/Memwa (16 MiB)."
+
+msgid "Performing Cache/Memory Benchmark (16 MiB)..."
+msgstr "N ap fè tès Kach/Memwa (16 MiB)..."
 
 msgid "GPU Benchmarking..."
 msgstr "Benchmarking GPU..."

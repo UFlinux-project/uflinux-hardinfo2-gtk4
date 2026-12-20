@@ -680,6 +680,9 @@ msgstr "저장 장치 읽기/쓰기 속도"
 msgid "Cache/Memory"
 msgstr "캐시/메모리"
 
+msgid "Cache/Memory (16 MiB)"
+msgstr "캐시/메모리(16 MiB)"
+
 msgid "Results in events/second. Higher is better."
 msgstr "결과는 초당 이벤트 수로 표시됩니다. 값이 높을수록 좋습니다."
 
@@ -699,11 +702,23 @@ msgstr ""
 "HIMarks 결과: 점수가 높을수록 좋습니다.\n"
 "대부분의 데스크톱 환경은 소프트웨어만 사용합니다."
 
+msgid "Smaller working set. Compare only with other 16 MiB runs."
+msgstr "작업 세트가 더 작습니다. 다른 16 MiB 실행 결과와만 비교하세요."
+
 msgid "Results in MB/s. Higher is better."
 msgstr "결과는 MB/s 단위로 표시됩니다. 값이 클수록 좋습니다."
 
 msgid "Results in FPS. Higher is better."
 msgstr "결과는 FPS 단위로 표시됩니다. 값이 높을수록 좋습니다."
+
+msgid "Insufficient available memory. Try Cache/Memory (16 MiB)."
+msgstr "사용 가능한 메모리가 부족합니다. 캐시/메모리(16 MiB)를 시도해 보세요."
+
+msgid "Insufficient available memory for Cache/Memory (16 MiB)."
+msgstr "캐시/메모리(16 MiB)에 사용할 메모리가 부족합니다."
+
+msgid "Performing Cache/Memory Benchmark (16 MiB)..."
+msgstr "캐시/메모리 벤치마크 실행 중(16 MiB)..."
 
 msgid "GPU Benchmarking..."
 msgstr "GPU 벤치마크 실행 중..."

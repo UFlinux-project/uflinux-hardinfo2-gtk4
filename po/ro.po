@@ -712,6 +712,9 @@ msgstr "Viteză de citire/scriere stocare"
 msgid "Cache/Memory"
 msgstr "Cache/Memorie"
 
+msgid "Cache/Memory (16 MiB)"
+msgstr "Cache/Memorie (16 MiB)"
+
 msgid "Results in events/second. Higher is better."
 msgstr "Rezultate în evenimente/secundă. Cu cât mai mare, cu atât mai bine."
 
@@ -731,11 +734,23 @@ msgstr ""
 "Rezultate în HIMarks. Cu cât este mai mare, cu atât este mai bine.\n"
 "Multe medii desktop folosesc doar software."
 
+msgid "Smaller working set. Compare only with other 16 MiB runs."
+msgstr "Set de lucru mai mic. Comparați doar cu alte rulări de 16 MiB."
+
 msgid "Results in MB/s. Higher is better."
 msgstr "Rezultate în MB/s. Cu cât este mai mare, cu atât este mai bine."
 
 msgid "Results in FPS. Higher is better."
 msgstr "Rezultate în FPS. Cu cât este mai mare, cu atât este mai bine."
+
+msgid "Insufficient available memory. Try Cache/Memory (16 MiB)."
+msgstr "Memorie disponibilă insuficientă. Încercați Cache/Memorie (16 MiB)."
+
+msgid "Insufficient available memory for Cache/Memory (16 MiB)."
+msgstr "Memorie disponibilă insuficientă pentru Cache/Memorie (16 MiB)."
+
+msgid "Performing Cache/Memory Benchmark (16 MiB)..."
+msgstr "Se efectuează testul Cache/Memorie (16 MiB)..."
 
 msgid "GPU Benchmarking..."
 msgstr "Benchmarking GPU..."

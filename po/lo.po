@@ -470,7 +470,7 @@ msgid "This Machine"
 msgstr "ເຄື່ອງນີ້"
 
 msgid "Results"
-msgstr "���ນໄດ້ຮັບ"
+msgstr "ຜົນໄດ້ຮັບ"
 
 msgid "GPU"
 msgstr "GPU"
@@ -685,6 +685,9 @@ msgstr "ຄວາມໄວ R/W ຂອງ Storage"
 msgid "Cache/Memory"
 msgstr "Cache/ໜ່ວຍຄວາມຈຳ"
 
+msgid "Cache/Memory (16 MiB)"
+msgstr "ແຄຊ໌/ໜ່ວຍຄວາມຈຳ (16 MiB)"
+
 msgid "Results in events/second. Higher is better."
 msgstr "ຜົນໄດ້ຮັບໃນ events/ວິນາທີ. ຍິ່ງສູງຍິ່ງດີ."
 
@@ -704,11 +707,23 @@ msgstr ""
 "ຜົນໄດ້ຮັບໃນ HIMarks. ຍິ່ງສູງກໍ່ຍິ່ງດີ.\n"
 "ສະພາບ"
 
+msgid "Smaller working set. Compare only with other 16 MiB runs."
+msgstr "ຊຸດຂໍ້ມູນເຮັດວຽກນ້ອຍລົງ. ປຽບທຽບກັບການທົດສອບ 16 MiB ອື່ນເທົ່ານັ້ນ."
+
 msgid "Results in MB/s. Higher is better."
 msgstr "ຜົນໄດ້ຮັບເປັນ MB/s. ຍິ່ງສູງກໍຍິ່ງດີ."
 
 msgid "Results in FPS. Higher is better."
 msgstr "ຜົນໄດ້ຮັບເປັນ FPS. ຍິ່ງສູງກໍຍິ່ງດີ."
+
+msgid "Insufficient available memory. Try Cache/Memory (16 MiB)."
+msgstr "ໜ່ວຍຄວາມຈຳທີ່ມີໃຫ້ໃຊ້ບໍ່ພຽງພໍ. ລອງ ແຄຊ໌/ໜ່ວຍຄວາມຈຳ (16 MiB)."
+
+msgid "Insufficient available memory for Cache/Memory (16 MiB)."
+msgstr "ໜ່ວຍຄວາມຈຳທີ່ມີໃຫ້ໃຊ້ບໍ່ພຽງພໍສຳລັບ ແຄຊ໌/ໜ່ວຍຄວາມຈຳ (16 MiB)."
+
+msgid "Performing Cache/Memory Benchmark (16 MiB)..."
+msgstr "ກຳລັງທົດສອບປະສິດທິພາບ ແຄຊ໌/ໜ່ວຍຄວາມຈຳ (16 MiB)..."
 
 msgid "GPU Benchmarking..."
 msgstr "ການທົດສອບ GPU..."
@@ -1162,7 +1177,7 @@ msgid "Screens"
 msgstr "ຈໍ"
 
 msgid "Disconnected"
-msgstr "�ັດການເຊື່ອມຕໍ່"
+msgstr "ຕັດການເຊື່ອມຕໍ່"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Connected"

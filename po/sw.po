@@ -691,6 +691,9 @@ msgstr "Kasi ya Kusoma/Kuandika kwa Hifadhi"
 msgid "Cache/Memory"
 msgstr "Cache/Kumbukumbu"
 
+msgid "Cache/Memory (16 MiB)"
+msgstr "Keshi/Kumbukumbu (16 MiB)"
+
 msgid "Results in events/second. Higher is better."
 msgstr "Matokeo katika matukio kwa sekunde. Kiwango cha juu ni bora."
 
@@ -710,11 +713,23 @@ msgstr ""
 "Matokeo katika HIMarks. Kiwango kikubwa ni bora.\n"
 "Mazingira mengi ya Desktop hutumia programu tu."
 
+msgid "Smaller working set. Compare only with other 16 MiB runs."
+msgstr "Kikundi kidogo cha kazi. Linganisha na miendeleo mingine ya 16 MiB pekee."
+
 msgid "Results in MB/s. Higher is better."
 msgstr "Matokeo kwa MB/s. Kiasi kikubwa ni bora."
 
 msgid "Results in FPS. Higher is better."
 msgstr "Matokeo kwa FPS. Kiasi kikubwa ni bora."
+
+msgid "Insufficient available memory. Try Cache/Memory (16 MiB)."
+msgstr "Kumbukumbu inayopatikana haitoshi. Jaribu Keshi/Kumbukumbu (16 MiB)."
+
+msgid "Insufficient available memory for Cache/Memory (16 MiB)."
+msgstr "Kumbukumbu inayopatikana haitoshi kwa Keshi/Kumbukumbu (16 MiB)."
+
+msgid "Performing Cache/Memory Benchmark (16 MiB)..."
+msgstr "Inafanya kipimo cha Keshi/Kumbukumbu (16 MiB)..."
 
 msgid "GPU Benchmarking..."
 msgstr "Upimaji wa GPU..."

@@ -701,6 +701,9 @@ msgstr "Ταχύτητα αποθήκευσης/επεξεργασίας"
 msgid "Cache/Memory"
 msgstr "Κέσε/Μνήμη"
 
+msgid "Cache/Memory (16 MiB)"
+msgstr "Cache/Μνήμη (16 MiB)"
+
 msgid "Results in events/second. Higher is better."
 msgstr "Αποτελέσματα ανά συμβάν/δευτερόλεπτο. Το υψηλότερο είναι καλύτερο."
 
@@ -720,11 +723,23 @@ msgstr ""
 "Αποτελέσματα σε HIMarks. Το υψηλότερο είναι καλύτερο.\n"
 "Πολλά περιβάλλοντα επίπεδους εργασιών χρησιμοποιούν μόνο λο"
 
+msgid "Smaller working set. Compare only with other 16 MiB runs."
+msgstr "Μικρότερο σύνολο εργασίας. Συγκρίνετε μόνο με άλλες εκτελέσεις 16 MiB."
+
 msgid "Results in MB/s. Higher is better."
 msgstr "Αποτελέσματα σε MB/s. Τα υψηλότερα είναι καλύτερα."
 
 msgid "Results in FPS. Higher is better."
 msgstr "Αποτελέσματα σε FPS. Τα υψηλότερα είναι καλύτερα."
+
+msgid "Insufficient available memory. Try Cache/Memory (16 MiB)."
+msgstr "Ανεπαρκής διαθέσιμη μνήμη. Δοκιμάστε Cache/Μνήμη (16 MiB)."
+
+msgid "Insufficient available memory for Cache/Memory (16 MiB)."
+msgstr "Ανεπαρκής διαθέσιμη μνήμη για Cache/Μνήμη (16 MiB)."
+
+msgid "Performing Cache/Memory Benchmark (16 MiB)..."
+msgstr "Εκτέλεση δοκιμής απόδοσης Cache/Μνήμης (16 MiB)..."
 
 msgid "GPU Benchmarking..."
 msgstr "Μετρήματα GPU..."

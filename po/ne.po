@@ -697,6 +697,9 @@ msgstr "सङ्ग्रहण R/W गति"
 msgid "Cache/Memory"
 msgstr "क्यास/मेमोरी"
 
+msgid "Cache/Memory (16 MiB)"
+msgstr "क्यास/स्मृती (16 MiB)"
+
 msgid "Results in events/second. Higher is better."
 msgstr "परिणामहरू इभेन्ट/सेकेन्डमा। बढी हुनु राम्रो।"
 
@@ -716,11 +719,23 @@ msgstr ""
 "HIMarks मा नतिजाहरू। बढी हुनु राम्रो।\n"
 "धेरै डेस्कटप वातावरणहरूले केवल सफ्टवेय"
 
+msgid "Smaller working set. Compare only with other 16 MiB runs."
+msgstr "सानो कार्य सेट। अन्य 16 MiB परीक्षणहरूसँग मात्र तुलना गर्नुहोस्।"
+
 msgid "Results in MB/s. Higher is better."
 msgstr "परिणाम MB/s मा। बढी हुनु राम्रो।"
 
 msgid "Results in FPS. Higher is better."
 msgstr "परिणाम FPS मा। बढी हुनु राम्रो।"
+
+msgid "Insufficient available memory. Try Cache/Memory (16 MiB)."
+msgstr "पर्याप्त उपलब्ध स्मृती छैन। क्यास/स्मृती (16 MiB) प्रयास गर्नुहोस्।"
+
+msgid "Insufficient available memory for Cache/Memory (16 MiB)."
+msgstr "क्यास/स्मृती (16 MiB) का लागि पर्याप्त उपलब्ध स्मृती छैन।"
+
+msgid "Performing Cache/Memory Benchmark (16 MiB)..."
+msgstr "क्यास/स्मृती बेंचमार्क (16 MiB) चलिरहेको छ..."
 
 msgid "GPU Benchmarking..."
 msgstr "GPU बेन्चमार्किङ..."

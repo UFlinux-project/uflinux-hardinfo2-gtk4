@@ -701,6 +701,9 @@ msgstr "خێرایی نووسین/خوێندنەوەی هەڵگرتن"
 msgid "Cache/Memory"
 msgstr "کەش/بیرگە"
 
+msgid "Cache/Memory (16 MiB)"
+msgstr "کاش/بیرگە (16 MiB)"
+
 msgid "Results in events/second. Higher is better."
 msgstr "ئەنجامەکان بە ڕووداو لە چرکەیەکدا. هەرچی بەرزتر باشترە."
 
@@ -720,11 +723,23 @@ msgstr ""
 "ئەنجامەکان لە HIMarks. هەرچی بەرزتر باشترە.\n"
 " زۆرێک لە ژینگەکانی دەسکتۆپ تەنها سۆفتوێر بەکارد"
 
+msgid "Smaller working set. Compare only with other 16 MiB runs."
+msgstr "کۆمەڵە کارکردنێکی بچووکتر. تەنها لەگەڵ تاقیکردنەوەکانی تری 16 MiB بەراورد بکە."
+
 msgid "Results in MB/s. Higher is better."
 msgstr "ئەنجامەکان بە MB/s. هەرچی بەرزتر باشترە."
 
 msgid "Results in FPS. Higher is better."
 msgstr "ئەنجامەکان بە FPS. هەرچی بەرزتر باشترە."
+
+msgid "Insufficient available memory. Try Cache/Memory (16 MiB)."
+msgstr "بیرگەی بەردەست بەس نییە. کاش/بیرگە (16 MiB) تاقی بکەرەوە."
+
+msgid "Insufficient available memory for Cache/Memory (16 MiB)."
+msgstr "بیرگەی بەردەست بەس نییە بۆ کاش/بیرگە (16 MiB)."
+
+msgid "Performing Cache/Memory Benchmark (16 MiB)..."
+msgstr "ئەنجامدانی تاقیکردنەوەی کارایی بۆ کاش/بیرگە (16 MiB)..."
 
 msgid "GPU Benchmarking..."
 msgstr "تاقیکردنەوەی GPU..."

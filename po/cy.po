@@ -729,6 +729,9 @@ msgstr "Cyflymder R/W Storio"
 msgid "Cache/Memory"
 msgstr "Cache/Cof"
 
+msgid "Cache/Memory (16 MiB)"
+msgstr "Storfa gwim/Cof (16 MiB)"
+
 msgid "Results in events/second. Higher is better."
 msgstr "Canlyniadau mewn digwyddiadau/eiliad. Po uwch, gorau."
 
@@ -748,11 +751,23 @@ msgstr ""
 "Canlyniadau yn HIMarks. Po uwch, gorau.\n"
 "Mae llawer o Amgylcheddau Desg yn defnyddio meddalwedd yn unig."
 
+msgid "Smaller working set. Compare only with other 16 MiB runs."
+msgstr "Set waith llai. Cymharwch â rhediadau 16 MiB eraill yn unig."
+
 msgid "Results in MB/s. Higher is better."
 msgstr "Canlyniadau mewn MB/s. Po uwchaf, gorau."
 
 msgid "Results in FPS. Higher is better."
 msgstr "Canlyniadau mewn FPS. Po uwchaf, gorau."
+
+msgid "Insufficient available memory. Try Cache/Memory (16 MiB)."
+msgstr "Dim digon o gof ar gael. Rhowch gynnig ar Storfa gwim/Cof (16 MiB)."
+
+msgid "Insufficient available memory for Cache/Memory (16 MiB)."
+msgstr "Dim digon o gof ar gael ar gyfer Storfa gwim/Cof (16 MiB)."
+
+msgid "Performing Cache/Memory Benchmark (16 MiB)..."
+msgstr "Yn rhedeg meincnod Storfa gwim/Cof (16 MiB)..."
 
 msgid "GPU Benchmarking..."
 msgstr "Profion Perfformiad GPU..."

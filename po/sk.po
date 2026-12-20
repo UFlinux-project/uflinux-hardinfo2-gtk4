@@ -706,6 +706,9 @@ msgstr "Rýchlosť čítania/zápisu úložiska"
 msgid "Cache/Memory"
 msgstr "Cache/pamäť"
 
+msgid "Cache/Memory (16 MiB)"
+msgstr "Cache/Pamäť (16 MiB)"
+
 msgid "Results in events/second. Higher is better."
 msgstr "Výsledky v udalostiach za sekundu. Čím vyšší, tým lepšie."
 
@@ -725,11 +728,23 @@ msgstr ""
 "Výsledky v HIMarks. Čím vyšší, tým lepšie.\n"
 "Mnohé desktopové prostredia používajú iba softvér."
 
+msgid "Smaller working set. Compare only with other 16 MiB runs."
+msgstr "Menšia pracovná množina. Porovnávajte len s ďalšími behmi na 16 MiB."
+
 msgid "Results in MB/s. Higher is better."
 msgstr "Výsledky v MB/s. Čím vyšší, tým lepšie."
 
 msgid "Results in FPS. Higher is better."
 msgstr "Výsledky v FPS. Čím vyšší, tým lepšie."
+
+msgid "Insufficient available memory. Try Cache/Memory (16 MiB)."
+msgstr "Nedostatok dostupnej pamäte. Skúste Cache/Pamäť (16 MiB)."
+
+msgid "Insufficient available memory for Cache/Memory (16 MiB)."
+msgstr "Nedostatok dostupnej pamäte pre Cache/Pamäť (16 MiB)."
+
+msgid "Performing Cache/Memory Benchmark (16 MiB)..."
+msgstr "Prebieha test výkonu Cache/Pamäť (16 MiB)..."
 
 msgid "GPU Benchmarking..."
 msgstr "Benchmarkovanie GPU..."

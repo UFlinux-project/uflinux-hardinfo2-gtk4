@@ -697,6 +697,9 @@ msgstr "Leza Nivîsandin/Xwendinê ya Hilanînê"
 msgid "Cache/Memory"
 msgstr "Cache/Bîr"
 
+msgid "Cache/Memory (16 MiB)"
+msgstr "Cache/Bîr (16 MiB)"
+
 msgid "Results in events/second. Higher is better."
 msgstr "Encam bi bûyeran di çirkeyê de. Çiqas bilindtir be, ewqas çêtir e."
 
@@ -716,11 +719,23 @@ msgstr ""
 "Encam di HIMarks de. Çiqas bilindtir, ewqas çêtir.\n"
 "Gelek Jîngehên Maseyê tenê nermalavê bikar tînin."
 
+msgid "Smaller working set. Compare only with other 16 MiB runs."
+msgstr "Komeke xebatê ya biçûktir. Tenê bi kojiyên 16 MiB yên din re berawird bike."
+
 msgid "Results in MB/s. Higher is better."
 msgstr "Encam bi MB/s têne nîşandan. Çiqas bilindtir be, ewqas çêtir e."
 
 msgid "Results in FPS. Higher is better."
 msgstr "Encam bi FPS têne nîşandan. Çiqas bilindtir be, ewqas çêtir e."
+
+msgid "Insufficient available memory. Try Cache/Memory (16 MiB)."
+msgstr "Bîra berdest têrê nake. Cache/Bîr (16 MiB) biceribîne."
+
+msgid "Insufficient available memory for Cache/Memory (16 MiB)."
+msgstr "Ji Cache/Bîr (16 MiB) re bîra berdest têrê nake."
+
+msgid "Performing Cache/Memory Benchmark (16 MiB)..."
+msgstr "Pîvana Cache/Bîr tê meşandin (16 MiB)..."
 
 msgid "GPU Benchmarking..."
 msgstr "Benchmarkkirina GPU..."

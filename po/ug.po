@@ -700,6 +700,9 @@ msgstr "ساقلاش ئوقۇش/يېزىش تېزلىكى"
 msgid "Cache/Memory"
 msgstr "كاش/خاتىرە"
 
+msgid "Cache/Memory (16 MiB)"
+msgstr "كېش/ئەسلەك (16 MiB)"
+
 msgid "Results in events/second. Higher is better."
 msgstr "نەتىجىلەر ۋەقە/سېكۇنت دەپ ئىپادىلىنىدۇ. يۇقىرى بولغانى ياخشى."
 
@@ -719,11 +722,23 @@ msgstr ""
 "HIMarks دىكى نەتىجىلەر. قانچە يۇقىرى بولسا، شۇنچە ياخشى.\n"
 "نۇرغۇن ئېكران مۇھىتلىرى پەقەت يۇمشا"
 
+msgid "Smaller working set. Compare only with other 16 MiB runs."
+msgstr "كىچىكرەك خىزمەت توپلىمى. پەقەت يەنە بىر 16 MiB لىق سىناقلار بىلەن سېلىشتۇرۇڭ."
+
 msgid "Results in MB/s. Higher is better."
 msgstr "نەتىجىلەر MB/s بىلەن كۆرسىتىلىدۇ. يۇقىرى بولغانسېرى ياخشى."
 
 msgid "Results in FPS. Higher is better."
 msgstr "نەتىجىلەر FPS بىلەن كۆرسىتىلىدۇ. يۇقىرى بولغانسېرى ياخشى."
+
+msgid "Insufficient available memory. Try Cache/Memory (16 MiB)."
+msgstr "بوش ئەسلەك يېتىشمەيدۇ. كېش/ئەسلەك (16 MiB) نى سىناپ بېقىڭ."
+
+msgid "Insufficient available memory for Cache/Memory (16 MiB)."
+msgstr "كېش/ئەسلەك (16 MiB) ئۈچۈن بوش ئەسلەك يېتىشمەيدۇ."
+
+msgid "Performing Cache/Memory Benchmark (16 MiB)..."
+msgstr "كېش/ئەسلەك سىنىقى (16 MiB) ئېلىپ بېرىلىۋاتىدۇ..."
 
 msgid "GPU Benchmarking..."
 msgstr "GPU سىناق قىلىش..."

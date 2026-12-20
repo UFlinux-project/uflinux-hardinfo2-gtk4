@@ -702,6 +702,9 @@ msgstr "Saqlash o‘qish/yozish tezligi"
 msgid "Cache/Memory"
 msgstr "Kesh/xotira"
 
+msgid "Cache/Memory (16 MiB)"
+msgstr "Kesh/Xotira (16 MiB)"
+
 msgid "Results in events/second. Higher is better."
 msgstr "Natijalar voqealar/sekundda. Qanchalik yuqori bo‘lsa, shuncha yaxshi."
 
@@ -721,11 +724,23 @@ msgstr ""
 "HIMarksdagi natijalar. Qanchalik yuqori bo‘lsa, shuncha yaxshi.\n"
 "Ko‘plab stol muhitlari faqat dasturiy ta’minotdan foydalanadi."
 
+msgid "Smaller working set. Compare only with other 16 MiB runs."
+msgstr "Kichikroq ish toʻplami. Faqat boshqa 16 MiB sinovlari bilan solishtiring."
+
 msgid "Results in MB/s. Higher is better."
 msgstr "Natijalar MB/s da. Qanchalik yuqori bo‘lsa, shuncha yaxshi."
 
 msgid "Results in FPS. Higher is better."
 msgstr "Natijalar FPS da. Qanchalik yuqori bo‘lsa, shuncha yaxshi."
+
+msgid "Insufficient available memory. Try Cache/Memory (16 MiB)."
+msgstr "Mavjud xotira yetarli emas. Kesh/Xotira (16 MiB) variantini sinab koʻring."
+
+msgid "Insufficient available memory for Cache/Memory (16 MiB)."
+msgstr "Kesh/Xotira (16 MiB) uchun mavjud xotira yetarli emas."
+
+msgid "Performing Cache/Memory Benchmark (16 MiB)..."
+msgstr "Kesh/Xotira sinovi (16 MiB) bajarilmoqda..."
 
 msgid "GPU Benchmarking..."
 msgstr "GPU benchmarki..."

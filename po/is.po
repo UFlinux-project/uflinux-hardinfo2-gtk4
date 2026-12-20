@@ -701,6 +701,9 @@ msgstr "Hraði gagnasöfnunar/skrifunar"
 msgid "Cache/Memory"
 msgstr "Skyndiminni/Minni"
 
+msgid "Cache/Memory (16 MiB)"
+msgstr "Biðminni/Minni (16 MiB)"
+
 msgid "Results in events/second. Higher is better."
 msgstr "Niðurstöður í atburðum/sekúndu. Hærra er betra."
 
@@ -720,11 +723,23 @@ msgstr ""
 "Niðurstöður í HIMarks. Hærra er betra.\n"
 "Mörg skjáborðsumhverfi nota aðeins hugbúnað."
 
+msgid "Smaller working set. Compare only with other 16 MiB runs."
+msgstr "Minnra vinnumengi. Berðu aðeins saman við aðrar keyrslur á 16 MiB."
+
 msgid "Results in MB/s. Higher is better."
 msgstr "Niðurstöður í MB/s. Hærra er betra."
 
 msgid "Results in FPS. Higher is better."
 msgstr "Niðurstöður í FPS. Hærra er betra."
+
+msgid "Insufficient available memory. Try Cache/Memory (16 MiB)."
+msgstr "Ekki er nægt minni tiltækt. Prófaðu Biðminni/Minni (16 MiB)."
+
+msgid "Insufficient available memory for Cache/Memory (16 MiB)."
+msgstr "Ekki er nægt minni tiltækt fyrir Biðminni/Minni (16 MiB)."
+
+msgid "Performing Cache/Memory Benchmark (16 MiB)..."
+msgstr "Keyrir viðmiðunarpróf á Biðminni/Minni (16 MiB)..."
 
 msgid "GPU Benchmarking..."
 msgstr "GPU-benchmark..."

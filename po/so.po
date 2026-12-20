@@ -696,6 +696,9 @@ msgstr "Xawaaraha Qorista/Akhriska Kaydinta"
 msgid "Cache/Memory"
 msgstr "Cache/Xusuusta"
 
+msgid "Cache/Memory (16 MiB)"
+msgstr "Kaydka/Xusuusta (16 MiB)"
+
 msgid "Results in events/second. Higher is better."
 msgstr ""
 "Natiijooyinka dhacdooyinil sekondi. Inta ka sarreysa ayaa ka wanaagsan."
@@ -720,6 +723,9 @@ msgstr ""
 "Natiijooyinka HIMarks. Inta ka sarreysa ayaa wanaagsan.\n"
 "Deegaanno badan oo Desktop ah waxay kaliya isticmaalaan software."
 
+msgid "Smaller working set. Compare only with other 16 MiB runs."
+msgstr "Set shaqo oo ka yar. Isbarbardhig oo keliya kuwa kale ee 16 MiB ah."
+
 msgid "Results in MB/s. Higher is better."
 msgstr ""
 "Natiijooyinka waxaa lagu muujiyaa MB/s. Inta ka sarreysa way fiican tahay."
@@ -727,6 +733,15 @@ msgstr ""
 msgid "Results in FPS. Higher is better."
 msgstr ""
 "Natiijooyinka waxaa lagu muujiyaa FPS. Inta ka sarreysa way fiican tahay."
+
+msgid "Insufficient available memory. Try Cache/Memory (16 MiB)."
+msgstr "Xusuusta la heli karo oo ku filan ma jirto. Isku day Kaydka/Xusuusta (16 MiB)."
+
+msgid "Insufficient available memory for Cache/Memory (16 MiB)."
+msgstr "Xusuusta la heli karo oo ku filan Kaydka/Xusuusta (16 MiB) ma jirto."
+
+msgid "Performing Cache/Memory Benchmark (16 MiB)..."
+msgstr "Baaritaanka Kaydka/Xusuusta (16 MiB) ayaa socda..."
 
 msgid "GPU Benchmarking..."
 msgstr "Cabbirka GPU..."
