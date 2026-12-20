@@ -38,6 +38,7 @@ enum BenchmarkEntries {
 #endif
     BENCHMARK_STORAGE,
     BENCHMARK_CACHEMEM,
+    BENCHMARK_CACHEMEM_SMALL,
     BENCHMARK_N_ENTRIES
 };
 
@@ -69,6 +70,7 @@ void benchmark_opengl(void);
 void benchmark_vulkan(void);
 void benchmark_storage(void);
 void benchmark_cachemem(void);
+void benchmark_cachemem_small(void);
 
 typedef struct {
     double result;

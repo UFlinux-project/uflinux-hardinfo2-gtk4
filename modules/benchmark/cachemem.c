@@ -58,11 +58,30 @@ static bench_value cacchemem_runtest(unsigned long SZ){
     bench_value ret = EMPTY_BENCH_VALUE;
     char *buf;
     int i,cachespeed;
-    double res[30];
+    double res[30] = {0};
     unsigned long sz, l=0;
     clock_t start=clock();
 
-    buf=g_malloc(SZ+SZ+ALIGN);
+    // Keep room for the rest of the session while both buffers are touched.
+    FILE *info = fopen("/proc/meminfo", "r");
+    if (info) {
+        char line[128];
+        unsigned long available;
+        while (fgets(line, sizeof(line), info)) {
+            if (sscanf(line, "MemAvailable: %lu kB", &available) != 1)
+                continue;
+            if (available < (2 * SZ + ALIGN) / 1024 + 32 * 1024) {
+                fclose(info);
+                g_warning("%s", SZ > 16L * ALIGN
+                    ? _("Insufficient available memory. Try Cache/Memory (16 MiB).")
+                    : _("Insufficient available memory for Cache/Memory (16 MiB)."));
+                return ret;
+            }
+            break;
+        }
+        fclose(info);
+    }
+    buf=g_try_malloc(SZ+SZ+ALIGN);
     if(!buf) return ret;
     char *foo = (char*)((((unsigned long)buf) + (ALIGN-1)) & ~(ALIGN-1));
     char *bar = foo + SZ;
@@ -95,7 +114,7 @@ static bench_value cacchemem_runtest(unsigned long SZ){
     ret.elapsed_time = ((clock()-start)/(double)CLOCKS_PER_SEC);
     cachespeed=(res[8]+res[10]+res[12]+res[14])/4;
     ret.result = (cachespeed+((res[16]+res[18]+res[20]+res[22])/4-cachespeed)/2)*1024;
-    if(SZ<128L*1024*1024) {res[26]=res[24];res[25]=res[24];}
+    if(SZ==32L*1024*1024) {res[26]=res[24];res[25]=res[24];}
     snprintf(ret.extra, sizeof(ret.extra), "%0.1lf %0.1lf %0.1lf %0.1lf %0.1lf %0.1lf %0.1lf %0.1lf %0.1lf %0.1lf %0.1lf %0.1lf %0.1lf %0.1lf %0.1lf %0.1lf %0.1lf %0.1lf %0.1lf %0.1lf %0.1lf %0.1lf %0.1lf %0.1lf %0.1lf %0.1lf", res[1],res[2],res[3],res[4],res[5],res[6],res[7],res[8],res[9],res[10],res[11],res[12],res[13],res[14],res[15],res[16],res[17],res[18],res[19],res[20],res[21],res[22],res[23],res[24],res[25],res[26]);
     ret.threads_used = 1;
     ret.revision = BENCH_REVISION;
@@ -120,3 +139,8 @@ void benchmark_cachemem(void) {
     bench_results[BENCHMARK_CACHEMEM] = r;
 }
 
+void benchmark_cachemem_small(void) {
+    shell_view_set_enabled(FALSE);
+    shell_status_update(_("Performing Cache/Memory Benchmark (16 MiB)..."));
+    bench_results[BENCHMARK_CACHEMEM_SMALL] = cacchemem_runtest(16L * ALIGN);
+}

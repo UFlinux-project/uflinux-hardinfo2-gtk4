@@ -76,6 +76,7 @@ BENCH_SIMPLE(BENCHMARK_MEMORY_QUAD, "SysBench Memory (Quad threads)", benchmark_
 BENCH_SIMPLE(BENCHMARK_MEMORY_ALL, "SysBench Memory (Multi-thread)", benchmark_memory_all, 1);
 BENCH_SIMPLE(BENCHMARK_STORAGE, "Storage R/W Speed", benchmark_storage, 1);
 BENCH_SIMPLE(BENCHMARK_CACHEMEM, "Cache/Memory", benchmark_cachemem, 1);
+BENCH_SIMPLE(BENCHMARK_CACHEMEM_SMALL, "Cache/Memory (16 MiB)", benchmark_cachemem_small, 1);
 
 BENCH_CALLBACK(callback_benchmark_gui, "GPU Drawing", BENCHMARK_GUI, 1);
 void scan_benchmark_gui(gboolean reload)
@@ -292,6 +293,14 @@ static ModuleEntry entries[BENCHMARK_N_ENTRIES + 1] = {
             scan_benchmark_cachemem,
             MODULE_FLAG_BENCHMARK,
         },
+    [BENCHMARK_CACHEMEM_SMALL] =
+        {
+            N_("Cache/Memory (16 MiB)"),
+            "bolt.svg",
+            callback_benchmark_cachemem_small,
+            scan_benchmark_cachemem_small,
+            MODULE_FLAG_BENCHMARK | MODULE_FLAG_NO_REMOTE,
+        },
     {NULL}};
 
 const gchar *hi_note_func(gint entry)
@@ -321,6 +330,8 @@ const gchar *hi_note_func(gint entry)
     case BENCHMARK_GUI:
         return _("Results in HIMarks. Higher is better.\n"
 		 "Many Desktop Environments only uses software.");
+    case BENCHMARK_CACHEMEM_SMALL:
+        return _("Smaller working set. Compare only with other 16 MiB runs.");
     case BENCHMARK_STORAGE:
     case BENCHMARK_CACHEMEM:
         return _("Results in MB/s. Higher is better.");
