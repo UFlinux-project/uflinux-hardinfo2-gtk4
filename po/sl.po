@@ -611,7 +611,7 @@ msgid "CPU Description"
 msgstr "Opis CPU"
 
 msgid "Threads Available"
-msgstr "Razpoložljivi nitи"
+msgstr "Razpoložljivi niti"
 
 msgid "OpenGL Renderer"
 msgstr "OpenGL renderer"
@@ -685,7 +685,7 @@ msgid "SysBench CPU (Multi-thread)"
 msgstr "SysBench CPU (več nitmi)"
 
 msgid "SysBench CPU (Four threads)"
-msgstr "SysBench CPU (štiri nitи)"
+msgstr "SysBench CPU (štiri niti)"
 
 msgid "SysBench Memory (Single-thread)"
 msgstr "SysBench pomnilnik (ena nit)"
@@ -2006,11 +2006,11 @@ msgstr "Napredni SIMD/NEON na AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Atomic instructions on AArch64 (arch>=8)"
-msgstr "Atomskе instrukcije na AArch64 (arch>=8)"
+msgstr "Atomske instrukcije na AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Half precision floating point on AArch64 (arch>=8)"
-msgstr "Plavajočа točka z polovično natančnostjo na AArch64 (arch>=8)"
+msgstr "Plavajoča točka z polovično natančnostjo na AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Advanced SIMD with BFloat16 on AArch64 (arch>=8)"
@@ -2833,7 +2833,7 @@ msgstr "Hardversko množenje in deljenje z celimi števili"
 
 msgctxt "rv-ext"
 msgid "Atomic memory operations"
-msgstr "Atomskе operacije na pomnilniku"
+msgstr "Atomske operacije na pomnilniku"
 
 msgctxt "rv-ext"
 msgid "Compressed 16-bit instructions"
