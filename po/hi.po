@@ -352,26 +352,26 @@ msgstr "(कुछ नहीं)"
 #, c-format
 msgid "%d day"
 msgid_plural "%d days"
-msgstr[0] "(गिनती 0, 1) %d दिन"
-msgstr[1] "(गिनती 2, 3, 4, 5, 6, 7, 8, 9) %d दिन"
+msgstr[0] "%d दिन"
+msgstr[1] "%d दिन"
 
 #, c-format
 msgid "%d hour"
 msgid_plural "%d hours"
-msgstr[0] "(गिनती 0, 1) %d घंटे"
-msgstr[1] "(गिनती 2, 3, 4, 5, 6, 7, 8, 9) %d घंटे"
+msgstr[0] "%d घंटे"
+msgstr[1] "%d घंटे"
 
 #, c-format
 msgid "%d minute"
 msgid_plural "%d minutes"
-msgstr[0] "(गिनती 0, 1) %d मिनट"
-msgstr[1] "(गिनती 2, 3, 4, 5, 6, 7, 8, 9) %d मिनट"
+msgstr[0] "%d मिनट"
+msgstr[1] "%d मिनट"
 
 #, c-format
 msgid "%d second"
 msgid_plural "%d seconds"
-msgstr[0] "(गिनती 0, 1) %d सेकंड"
-msgstr[1] "(गिनती 2, 3, 4, 5, 6, 7, 8, 9) %d सेकंड"
+msgstr[0] "%d सेकंड"
+msgstr[1] "%d सेकंड"
 
 #, c-format
 msgid "%.1f B"
@@ -508,26 +508,26 @@ msgstr "MHz"
 #, c-format
 msgid "%d physical processor"
 msgid_plural "%d physical processors"
-msgstr[0] "(गिनती 0, 1) %d भौतिक प्रोसेसर"
-msgstr[1] "(गिनती 2, 3, 4, 5, 6, 7, 8, 9) %d भौतिक प्रोसेसर"
+msgstr[0] "%d भौतिक प्रोसेसर"
+msgstr[1] "%d भौतिक प्रोसेसर"
 
 #, c-format
 msgid "%d core"
 msgid_plural "%d cores"
-msgstr[0] "(गिनती 0, 1) %d कोर"
-msgstr[1] "(गिनती 2, 3, 4, 5, 6, 7, 8, 9) %d कोर"
+msgstr[0] "%d कोर"
+msgstr[1] "%d कोर"
 
 #, c-format
 msgid "%d thread"
 msgid_plural "%d threads"
-msgstr[0] "(गिनती 0, 1) %d थ्रेड्स"
-msgstr[1] "(गिनती 2, 3, 4, 5, 6, 7, 8, 9) %d थ्रेड्स"
+msgstr[0] "%d थ्रेड्स"
+msgstr[1] "%d थ्रेड्स"
 
 #, c-format
 msgid "%d NUMA node"
 msgid_plural "%d NUMA nodes"
-msgstr[0] "(गिनती 0, 1) %d NUMA नोड्स"
-msgstr[1] "(गिनती 2, 3, 4, 5, 6, 7, 8, 9) %d NUMA नोड्स"
+msgstr[0] "%d NUMA नोड्स"
+msgstr[1] "%d NUMA नोड्स"
 
 #, c-format
 msgid "%s; %s across %s; %s"
@@ -3328,8 +3328,8 @@ msgstr ""
 #, c-format
 msgid "%lld sector"
 msgid_plural "%lld sectors"
-msgstr[0] "(गिनती 0, 1) %lld क्षेत्र"
-msgstr[1] "(गिनती 2, 3, 4, 5, 6, 7, 8, 9) %lld क्षेत्र"
+msgstr[0] "%lld क्षेत्र"
+msgstr[1] "%lld क्षेत्र"
 
 #, c-format
 msgid "%s=<tt>%s</tt>\n"
@@ -5138,3 +5138,356 @@ msgid ""
 msgstr ""
 "HardInfo2 से डेटाबेस डाउनलोड करें। हार्डवेयर विवरण और बेंचमार्क परिणाम इस कंप्यूटर पर रहते "
 "हैं।"
+
+msgid "VESA EDID"
+msgstr "VESA EDID"
+
+msgid "VESA E-EDID"
+msgstr "VESA E-EDID"
+
+msgid "EIA/CEA-861"
+msgstr "EIA/CEA-861"
+
+msgid "VESA DisplayID"
+msgstr "VESA DisplayID"
+
+msgid "VESA DisplayID 2.0"
+msgstr "VESA DisplayID 2.0"
+
+msgid "unknown"
+msgstr "अज्ञात"
+
+msgid "VESA EDID ETB"
+msgstr "VESA EDID ETB"
+
+msgid "VESA EDID STD"
+msgstr "VESA EDID STD"
+
+msgid "VESA EDID DTD"
+msgstr "VESA EDID DTD"
+
+msgid "EIA/CEA-861 DTD"
+msgstr "EIA/CEA-861 DTD"
+
+msgid "EIA/CEA-861 SVD"
+msgstr "EIA/CEA-861 SVD"
+
+msgid "DisplayID Type I"
+msgstr "DisplayID प्रकार I"
+
+msgid "DisplayID Type VI"
+msgstr "DisplayID प्रकार VI"
+
+msgid "DisplayID Type VII"
+msgstr "DisplayID प्रकार VII"
+
+msgid "undefined"
+msgstr "अपरिभाषित"
+
+msgid "DVI"
+msgstr "DVI"
+
+msgid "HDMIa"
+msgstr "HDMIa"
+
+msgid "HDMIb"
+msgstr "HDMIb"
+
+msgid "MDDI"
+msgstr "MDDI"
+
+msgid "DisplayPort"
+msgstr "DisplayPort"
+
+msgid "DVI - Single Link"
+msgstr "DVI — एकल लिंक"
+
+msgid "DVI - Dual Link (Hi-Resolution)"
+msgstr "DVI — द्विहारी लिंक (उच्च रिज़ॉल्यूशन)"
+
+msgid "DVI - Dual Link (Hi-Color)"
+msgstr "DVI — द्विहारी लिंक (उच्च रंग गहराई)"
+
+msgid "DVI for Consumer Electronics"
+msgstr "DVI उपभोक्ता इलेक्ट्रॉनिक्स के लिए"
+
+msgid "PnD"
+msgstr "PnD"
+
+msgid "DFP"
+msgstr "DFP"
+
+msgid "OpenLDI - Single Link"
+msgstr "OpenLDI — एकल लिंक"
+
+msgid "OpenLDI - Dual Link"
+msgstr "OpenLDI — द्विहारी लिंक"
+
+msgid "OpenLDI for Consumer Electronics"
+msgstr "OpenLDI उपभोक्ता इलेक्ट्रॉनिक्स के लिए"
+
+msgid "reserved"
+msgstr "आरक्षित"
+
+msgid "LPCM"
+msgstr "LPCM"
+
+msgid "AC-3"
+msgstr "AC-3"
+
+msgid "MPEG1 (layers 1 and 2)"
+msgstr "MPEG1 (परत 1 और 2)"
+
+msgid "MPEG1 layer 3"
+msgstr "MPEG1 परत 3"
+
+msgid "MPEG2"
+msgstr "MPEG2"
+
+msgid "AAC"
+msgstr "AAC"
+
+msgid "DTS"
+msgstr "DTS"
+
+msgid "ATRAC"
+msgstr "ATRAC"
+
+msgid "DSD"
+msgstr "DSD"
+
+msgid "DD+"
+msgstr "DD+"
+
+msgid "DTS-HD"
+msgstr "DTS-HD"
+
+msgid "MLP/Dolby TrueHD"
+msgstr "MLP/Dolby TrueHD"
+
+msgid "DST Audio"
+msgstr "DST Audio"
+
+msgid "WMA Pro"
+msgstr "WMA Pro"
+
+msgid "unknown type"
+msgstr "अज्ञात प्रकार"
+
+msgid "audio"
+msgstr "ऑडियो"
+
+msgid "video"
+msgstr "वीडियो"
+
+msgid "vendor specific"
+msgstr "निर्माता-विशिष्ट"
+
+msgid "speaker allocation"
+msgstr "स्पीकर आवंटन"
+
+msgid "Product Identification (1.x)"
+msgstr "उत्पाद पहचान (1.x)"
+
+msgid "Display Parameters (1.x)"
+msgstr "प्रदर्शन प्राचल (1.x)"
+
+msgid "Color Characteristics (1.x)"
+msgstr "रंग विशेषताएँ (1.x)"
+
+msgid "Type I Timing - Detailed (1.x)"
+msgstr "प्रकार I विस्तृत टाइमिंग (1.x)"
+
+msgid "Type II Timing - Detailed (1.x)"
+msgstr "प्रकार II विस्तृत टाइमिंग (1.x)"
+
+msgid "Type III Timing - Short (1.x)"
+msgstr "प्रकार III संक्षिप्त टाइमिंग (1.x)"
+
+msgid "Type IV Timing - DMT ID Code (1.x)"
+msgstr "प्रकार IV टाइमिंग — DMT आईडी कोड (1.x)"
+
+msgid "VESA Timing Standard (1.x)"
+msgstr "VESA टाइमिंग मानक (1.x)"
+
+msgid "CEA Timing Standard (1.x)"
+msgstr "CEA टाइमिंग मानक (1.x)"
+
+msgid "Video Timing Range (1.x)"
+msgstr "वीडियो टाइमिंग परास (1.x)"
+
+msgid "Product Serial Number (1.x)"
+msgstr "उत्पाद क्रमांक (1.x)"
+
+msgid "General Purpose ASCII String (1.x)"
+msgstr "सामान्य उद्देश्य ASCII स्ट्रिंग (1.x)"
+
+msgid "Display Device Data (1.x)"
+msgstr "प्रदर्शन युक्ति आँकड़े (1.x)"
+
+msgid "Interface Power Sequencing (1.x)"
+msgstr "इंटरफ़ेस शक्ति अनुक्रम (1.x)"
+
+msgid "Transfer Characteristics (1.x)"
+msgstr "संप्रेषण विशेषताएँ (1.x)"
+
+msgid "Display Interface Data (1.x)"
+msgstr "प्रदर्शन इंटरफ़ेस आँकड़े (1.x)"
+
+msgid "Stereo Display Interface (1.x)"
+msgstr "त्रिमितिक प्रदर्शन इंटरफ़ेस (1.x)"
+
+msgid "Type V Timing - Short (1.x)"
+msgstr "प्रकार V संक्षिप्त टाइमिंग (1.x)"
+
+msgid "Tiled Display Topology (1.x)"
+msgstr "टाइल प्रदर्शन टोपोलॉजी (1.x)"
+
+msgid "Type VI Timing - Detailed (1.x)"
+msgstr "प्रकार VI विस्तृत टाइमिंग (1.x)"
+
+msgid "Vendor specific (1.x)"
+msgstr "निर्माता-विशिष्ट (1.x)"
+
+msgid "Product Identification"
+msgstr "उत्पाद पहचान"
+
+msgid "Display Parameters"
+msgstr "प्रदर्शन प्राचल"
+
+msgid "Type VII - Detailed Timing"
+msgstr "प्रकार VII — विस्तृत टाइमिंग"
+
+msgid "Type VIII - Enumerated Timing Code"
+msgstr "प्रकार VIII — क्रमित टाइमिंग कोड"
+
+msgid "Type IX - Formula-based Timing"
+msgstr "प्रकार IX — सूत्र-आधारित टाइमिंग"
+
+msgid "Dynamic Video Timing Range Limits"
+msgstr "वीडियो टाइमिंग की गतिशील परास की सीमाएँ"
+
+msgid "Display Interface Features"
+msgstr "प्रदर्शन इंटरफ़ेस विशेषताएँ"
+
+msgid "Stereo Display Interface"
+msgstr "त्रिमितिक प्रदर्शन इंटरफ़ेस"
+
+msgid "Tiled Display Topology"
+msgstr "टाइल प्रदर्शन टोपोलॉजी"
+
+msgid "ContainerID"
+msgstr "ContainerID"
+
+msgid "Vendor specific"
+msgstr "निर्माता-विशिष्ट"
+
+msgid "CTA DisplayID"
+msgstr "CTA DisplayID"
+
+msgid "timing extension"
+msgstr "टाइमिंग विस्तार"
+
+msgid "EIA/CEA-861 extension (CEA-EXT)"
+msgstr "EIA/CEA-861 विस्तार (CEA-EXT)"
+
+msgid "Video Timing Block extension (VTB-EXT)"
+msgstr "वीडियो टाइमिंग ब्लॉक विस्तार (VTB-EXT)"
+
+msgid "EDID 2.0 extension"
+msgstr "EDID 2.0 विस्तार"
+
+msgid "Display Information extension (DI-EXT)"
+msgstr "प्रदर्शन जानकारी विस्तार (DI-EXT)"
+
+msgid "Localized String extension (LS-EXT)"
+msgstr "स्थानीयकृत स्ट्रिंग विस्तार (LS-EXT)"
+
+msgid "Digital Packet Video Link extension (DPVL-EXT)"
+msgstr "अंकीय पैकेट वीडियो लिंक विस्तार (DPVL-EXT)"
+
+msgid "DisplayID"
+msgstr "DisplayID"
+
+msgid "display transfer characteristics data block"
+msgstr "प्रदर्शन संप्रेषण विशेषता आँकड़े ब्लॉक"
+
+msgid "extension block map"
+msgstr "विस्तार ब्लॉक मानचित्रण"
+
+msgid "manufacturer-defined extension/display device data block"
+msgstr "निर्माता-परिभाषित विस्तार/प्रदर्शन युक्ति आँकड़े ब्लॉक"
+
+msgid "unknown block type"
+msgstr "अज्ञात ब्लॉक प्रकार"
+
+msgid "display serial number"
+msgstr "प्रदर्शन क्रमांक"
+
+msgid "unspecified text"
+msgstr "अनिर्दिष्ट पाठ"
+
+msgid "display range limits"
+msgstr "प्रदर्शन परास सीमाएँ"
+
+msgid "display name"
+msgstr "प्रदर्शन नाम"
+
+msgid "additional white point"
+msgstr "अतिरिक्त श्वेत बिंदु"
+
+msgid "additional standard timing identifiers"
+msgstr "मानक टाइमिंग अतिरिक्त पहचानकर्ता"
+
+msgid "Display Color Management"
+msgstr "प्रदर्शन रंग प्रबंधन"
+
+msgid "CVT 3-byte timing codes"
+msgstr "3 बाइट CVT टाइमिंग कोड"
+
+msgid "additional standard timing"
+msgstr "अतिरिक्त मानक टाइमिंग"
+
+msgid "dummy"
+msgstr "भराव"
+
+msgid "manufacturer reserved descriptor"
+msgstr "निर्माता-आरक्षित वर्णक"
+
+msgid "detailed timing descriptor"
+msgstr "विस्तृत टाइमिंग वर्णक"
+
+msgid "-bit"
+msgstr "-bit"
+
+msgid "kbps"
+msgstr "kbit/s"
+
+msgid "Front left and right"
+msgstr "अग्र बाएँ और दाएँ"
+
+msgid "Low-frequency effects"
+msgstr "निम्न आवृत्ति प्रभाव"
+
+msgid "Front center"
+msgstr "अग्र केंद्र"
+
+msgid "Rear left and right"
+msgstr "पश्च बाएँ और दाएँ"
+
+msgid "Rear center"
+msgstr "पश्च केंद्र"
+
+msgid "Hz"
+msgstr "Hz"
+
+msgid "cm"
+msgstr "cm"
+
+#, c-format
+msgid "model year %d"
+msgstr "निर्माण वर्ष %d"
+
+#, c-format
+msgid "week %d of %d"
+msgstr "वर्ष %d का सप्ताह %d"

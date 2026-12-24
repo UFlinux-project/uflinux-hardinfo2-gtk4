@@ -1563,9 +1563,7 @@ msgstr ""
 "განთავსებული"
 
 msgid "Memory reserved for the Contiguous Memory Allocator (CMA)"
-msgstr ""
-"მეხსიერება, რომელიც დაрезერვებულია მიმდევრული მეხსიერების განმსაზღვრისთვის "
-"(CMA)"
+msgstr "მეხსიერება, რომელიც გადაკეტილია ზედიზედ მეხსიერების განმსაზღვრელისთვის (CMA)"
 
 msgid "Free remaining memory in the CMA reserves"
 msgstr "თავისუფალი მეხსიერების განთავისუფლება CMA-ს რეზერვებში"
@@ -2407,9 +2405,7 @@ msgstr ""
 "ყოველთვის გამოიყენეთ პროგრამის შესრულების ვერსია, და არა საწყისი პროგრამა"
 
 msgid "Install composite firmware on the parent before the child"
-msgstr ""
-"მშობელ მოწყობილობაზე დააინსტალირეთ კომპოზიტური პროგრამული обеспечение, სანამ "
-"ბავშვ მოწყობილობაზე დააინსტალირებთ"
+msgstr "მშობელ მოწყობილობაზე დააინსტალირეთ კომპოზიტური მიკროპროგრამა, სანამ შვილ მოწყობილობაზე დააინსტალირებთ"
 
 msgid "Is currently in bootloader mode"
 msgstr "ამჟამად ჩამტვირთავის რეჟიმშია"
@@ -3134,7 +3130,7 @@ msgid "Wear leveling Count"
 msgstr "დისკის ცვეთის დონე"
 
 msgid "Total Used Reserved Block Count"
-msgstr "მთლიანი გამოყენებული და დაрезერვებული ბლოკის რაოდენობა"
+msgstr "სულ გამოყენებული და გადაკეტილი ბლოკების რაოდენობა"
 
 msgid "Total Program Fail Count"
 msgstr "დაპროგრამების ჩავარდნების სრული ჯამი"
@@ -4301,7 +4297,7 @@ msgstr "ინსტრუქცია, რომელიც აღარ გ�
 
 msgctxt "x86-flag"
 msgid "Always save/restore FP error pointers"
-msgstr "ყოველთვის შეინახეთ/восტანოვეთ FP შეცდომების მაჩვენებლები"
+msgstr "ყოველთვის შეინახეთ/აღადგინეთ FP შეცდომების მაჩვენებლები"
 
 msgctxt "x86-flag"
 msgid "WBNOINVD instruction"
@@ -4856,7 +4852,7 @@ msgstr "ბადის ქსელი"
 
 msgctxt "net-if-type"
 msgid "Wireless Master Interface"
-msgstr "საბეჭდი მოწყობილობის беспроводული ინტერფეისი"
+msgstr "უსადენო მთავარი ინტერფეისი"
 
 msgctxt "net-if-type"
 msgid "VirtualBox Virtual Network Interface"
@@ -5151,296 +5147,355 @@ msgstr ""
 "HardInfo2-დან მონაცემთა ბაზების ჩამოტვირთვა. ჰარდვერის დეტალები და "
 "ბენჩმარკის შედეგები ამ კომპიუტერზე რჩება."
 
-#~ msgid "Error"
-#~ msgstr "შეცდომა"
+msgid "VESA EDID"
+msgstr "VESA EDID"
 
-#~ msgid "Warning"
-#~ msgstr "გაფრთხილება"
+msgid "VESA E-EDID"
+msgstr "VESA E-EDID"
 
-#~ msgid "Fatal Error"
-#~ msgstr "ფატალური შეცდომა"
+msgid "EIA/CEA-861"
+msgstr "EIA/CEA-861"
 
-#~ msgid "user note attached to benchmark results. Group-MachineName-ServerReq"
-#~ msgstr ""
-#~ "მომხმარებლის შენიშვნა, რომელიც დართულია შეფასების შედეგებს. ჯგუფი-"
-#~ "მექანიზმის სახელი-სერვერის მოთხოვნა"
+msgid "VESA DisplayID"
+msgstr "VESA DisplayID"
 
-#~ msgid ""
-#~ "User Note invalid (letters+numbers Group-MachineName-ServerReq)\n"
-#~ "User Note params are optional and usernote can be left blank.\n"
-#~ "Have only a group, group-MachineName and also a special request to server "
-#~ "for the return benchmark data from server\n"
-#~ msgstr ""
-#~ "მომხმარებლის შენიშვნა არასწორია (ასოები + ციფრები, ჯგუფი-მექანიზმის "
-#~ "სახელი-სერვერის მოთხოვნა).\n"
-#~ "მომხმარებლის შენიშვნის პარამეტრები არასავალდებულოა და მომხმარებლის "
-#~ "შენიშვნა შეიძლება არ შეივსოს.\n"
-#~ "უნდა იყოს მხოლოდ ჯგუფი, ჯგუფი-მექანიზმის სახელი და ასევე სპეციალური "
-#~ "მოთხოვნა სერვერთან, რათა სერვერიდან მიღებული იყოს შეფასების მონაცემები\n"
+msgid "VESA DisplayID 2.0"
+msgstr "VESA DisplayID 2.0"
 
-#~ msgid "Check Update Version"
-#~ msgstr "განახლების ვერსიის შემოწმება"
+msgid "unknown"
+msgstr "უცნობი"
 
-#~ msgid "System Information and Benchmark"
-#~ msgstr "ინფორმაცის სისტემის შესახებ და წარმადობის შემოწმება"
+msgid "VESA EDID ETB"
+msgstr "VESA EDID ETB"
 
-#~ msgid ""
-#~ "HardInfo2 is free software; you can redistribute it and/or modify it "
-#~ "under the terms of the GNU General Public License as published by the "
-#~ "Free Software Foundation, version 2 or later.\n"
-#~ "\n"
-#~ "This program is distributed in the hope that it will be useful, but "
-#~ "WITHOUT ANY WARRANTY; without even the implied warranty of "
-#~ "MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General "
-#~ "Public License for more details.\n"
-#~ "\n"
-#~ "You should have received a copy of the GNU General Public License along "
-#~ "with this program; if not, write to the Free Software Foundation, Inc., "
-#~ "51 Franklin St, Fifth Floor, Boston, MA  02110-1301 USA"
-#~ msgstr ""
-#~ "HardInfo2 უფასო პროგრამაა; თქვენ შეგიძლიათ განაახლოთ და/ან შეცვალოთ იგი "
-#~ "GNU General Public License-ის პირობების შესაბამისად, რომელიც გამოქვეყნდა "
-#~ "Free Software Foundation-ის მიერ, ვერსია 2 ან უფრო ახალი.\n"
-#~ "\n"
-#~ "ეს პროგრამა გავრცელებულია იმ იმედით, რომ ის სასარგებლო იქნება, მაგრამ "
-#~ "ყოველგვარი გარანტიის გარეშე; მათ შორის, გარკვეული მიზნისთვის "
-#~ "გამოსაყენებლობის ან კომერციული ღირებულების გარანტიის გარეშე. დამატებითი "
-#~ "ინფორმაციისთვის იხილეთ GNU General Public License.\n"
-#~ "\n"
-#~ "თქვენ უნდა მიიღოთ GNU General Public License-ის ასლი ამ პროგრამასთან "
-#~ "ერთად; თუ ეს არ მოხდა, დაუკავშირდით Free Software Foundation, Inc., 51 "
-#~ "Franklin St, Fifth Floor, Boston, MA 02110-1301 USA"
+msgid "VESA EDID STD"
+msgstr "VESA EDID STD"
 
-#~ msgid "_Synchronize"
-#~ msgstr "_სინქრონიზაცია"
+msgid "VESA EDID DTD"
+msgstr "VESA EDID DTD"
 
-#~ msgid "HardInfo2 _Web Site"
-#~ msgstr "HardInfo2-ის _ვებსაიტი"
+msgid "EIA/CEA-861 DTD"
+msgstr "EIA/CEA-861 DTD"
 
-#~ msgid "_Help - User Guide"
-#~ msgstr "_დახმარება - მომხმარებლის სახელმძღვანელო"
+msgid "EIA/CEA-861 SVD"
+msgstr "EIA/CEA-861 SVD"
 
-#~ msgid "_Update HardInfo2"
-#~ msgstr "_HardInfo2-ის განახლება"
+msgid "DisplayID Type I"
+msgstr "DisplayID ტიპი I"
 
-#~ msgid "_About HardInfo2"
-#~ msgstr "HardInfo2-ის შეს_ახებ"
+msgid "DisplayID Type VI"
+msgstr "DisplayID ტიპი VI"
 
-#~ msgid "Synchronize"
-#~ msgstr "სინქრონიზაცია"
+msgid "DisplayID Type VII"
+msgstr "DisplayID ტიპი VII"
 
-#~ msgid "Search"
-#~ msgstr "ძიება"
+msgid "undefined"
+msgstr "განუსაზღვრელი"
 
-#~ msgid "Save File"
-#~ msgstr "ფაილის შენახვა"
+msgid "DVI"
+msgstr "DVI"
 
-#~ msgid "Cannot create ReportContext. Programming bug?"
-#~ msgstr "ანგარიშის კონტექსტის შექმნა შეუძლებელია. შეცდომა პროგრამირებისას?"
+msgid "HDMIa"
+msgstr "HDMIa"
 
-#~ msgid "_No"
-#~ msgstr "_არა"
+msgid "HDMIb"
+msgstr "HDMIb"
 
-#~ msgid "_Open"
-#~ msgstr "_გახსნა"
+msgid "MDDI"
+msgstr "MDDI"
 
-#~ msgid "Open the report with your web browser?"
-#~ msgstr "გავხსნა ანგარიში თქვენი ბრაუზერით?"
+msgid "DisplayPort"
+msgstr "DisplayPort"
 
-#~ msgid "Generating report..."
-#~ msgstr "ანგარიშის გენერაცია..."
+msgid "DVI - Single Link"
+msgstr "DVI — ერთი არხი"
 
-#~ msgid "Report saved."
-#~ msgstr "ანგარიში შენახულია."
+msgid "DVI - Dual Link (Hi-Resolution)"
+msgstr "DVI — ორმაგი არხი (მაღალი გარჩევადობა)"
 
-#~ msgid "Error while creating the report."
-#~ msgstr "შეცდომა ანგარიშის შექმნისას."
+msgid "DVI - Dual Link (Hi-Color)"
+msgstr "DVI — ორმაგი არხი (ფერის მაღალი სიღრმე)"
 
-#~ msgid ""
-#~ "<big><b>Generate Report</b></big>\n"
-#~ "Please choose the information that you wish to view in your report:"
-#~ msgstr ""
-#~ "<big><b>გამოაქვენეთ ანგარიში</b></big>\n"
-#~ "აირჩიეთ ინფორმაცია, რომლის ნახვაც გსურთ თქვენს ანგარიშში:"
+msgid "DVI for Consumer Electronics"
+msgstr "DVI სამომხმარებლო ელექტრონიკისთვის"
 
-#~ msgid "Select _None"
-#~ msgstr "მონიშვნის _მოხსნა"
+msgid "PnD"
+msgstr "PnD"
 
-#~ msgid "Select _All"
-#~ msgstr "ყველაფრის მონიშვნა"
+msgid "DFP"
+msgstr "DFP"
 
-#~ msgid "_Cancel"
-#~ msgstr "გაუ_ქმება"
+msgid "OpenLDI - Single Link"
+msgstr "OpenLDI — ერთი არხი"
 
-#~ msgid "_Generate"
-#~ msgstr "_გენერაცია"
+msgid "OpenLDI - Dual Link"
+msgstr "OpenLDI — ორმაგი არხი"
 
-#~ msgid "Enter text to search, double-click to select all"
-#~ msgstr ""
-#~ "ჩაწერეთ ტექსტი, რომლითაც ძიებას დაიწყებთ, ორჯერ დააკლიკეთ, რომ ყველაფერი "
-#~ "აირჩიოთ"
+msgid "OpenLDI for Consumer Electronics"
+msgstr "OpenLDI სამომხმარებლო ელექტრონიკისთვის"
 
-#~ msgid "Search not available"
-#~ msgstr "ძიება არ არის ხელმისაწვდომი"
+msgid "reserved"
+msgstr "დაჯავშნილი"
+
+msgid "LPCM"
+msgstr "LPCM"
+
+msgid "AC-3"
+msgstr "AC-3"
+
+msgid "MPEG1 (layers 1 and 2)"
+msgstr "MPEG1 (ფენები 1 და 2)"
+
+msgid "MPEG1 layer 3"
+msgstr "MPEG1 ფენა 3"
+
+msgid "MPEG2"
+msgstr "MPEG2"
+
+msgid "AAC"
+msgstr "AAC"
+
+msgid "DTS"
+msgstr "DTS"
+
+msgid "ATRAC"
+msgstr "ATRAC"
+
+msgid "DSD"
+msgstr "DSD"
+
+msgid "DD+"
+msgstr "DD+"
+
+msgid "DTS-HD"
+msgstr "DTS-HD"
+
+msgid "MLP/Dolby TrueHD"
+msgstr "MLP/Dolby TrueHD"
+
+msgid "DST Audio"
+msgstr "DST Audio"
+
+msgid "WMA Pro"
+msgstr "WMA Pro"
+
+msgid "unknown type"
+msgstr "უცნობი ტიპი"
+
+msgid "audio"
+msgstr "აუდიო"
+
+msgid "video"
+msgstr "ვიდეო"
+
+msgid "vendor specific"
+msgstr "მწარმოებლის სპეციფიკური"
+
+msgid "speaker allocation"
+msgstr "დინამიკების განაწილება"
+
+msgid "Product Identification (1.x)"
+msgstr "პროდუქტის იდენტიფიკაცია (1.x)"
+
+msgid "Display Parameters (1.x)"
+msgstr "ეკრანის პარამეტრები (1.x)"
+
+msgid "Color Characteristics (1.x)"
+msgstr "ფერის მახასიათებლები (1.x)"
+
+msgid "Type I Timing - Detailed (1.x)"
+msgstr "I ტიპის დეტალური ტაიმინგი (1.x)"
+
+msgid "Type II Timing - Detailed (1.x)"
+msgstr "II ტიპის დეტალური ტაიმინგი (1.x)"
+
+msgid "Type III Timing - Short (1.x)"
+msgstr "III ტიპის შეკვეცილი ტაიმინგი (1.x)"
+
+msgid "Type IV Timing - DMT ID Code (1.x)"
+msgstr "IV ტიპის ტაიმინგი — DMT კოდი (1.x)"
+
+msgid "VESA Timing Standard (1.x)"
+msgstr "VESA ტაიმინგის სტანდარტი (1.x)"
+
+msgid "CEA Timing Standard (1.x)"
+msgstr "CEA ტაიმინგის სტანდარტი (1.x)"
+
+msgid "Video Timing Range (1.x)"
+msgstr "ვიდეო ტაიმინგების დიაპაზონი (1.x)"
+
+msgid "Product Serial Number (1.x)"
+msgstr "პროდუქტის სერიული ნომერი (1.x)"
+
+msgid "General Purpose ASCII String (1.x)"
+msgstr "ზოგადი დანიშნულების ASCII სტრიქონი (1.x)"
+
+msgid "Display Device Data (1.x)"
+msgstr "საჩვენებელი მოწყობილობის მონაცემები (1.x)"
+
+msgid "Interface Power Sequencing (1.x)"
+msgstr "ინტერფეისის კვების ჩართვის თანმიმდევრობა (1.x)"
+
+msgid "Transfer Characteristics (1.x)"
+msgstr "გადაცემის მახასიათებლები (1.x)"
+
+msgid "Display Interface Data (1.x)"
+msgstr "ეკრანის ინტერფეისის მონაცემები (1.x)"
+
+msgid "Stereo Display Interface (1.x)"
+msgstr "სტერეოსკოპული ეკრანის ინტერფეისი (1.x)"
+
+msgid "Type V Timing - Short (1.x)"
+msgstr "V ტიპის შეკვეცილი ტაიმინგი (1.x)"
+
+msgid "Tiled Display Topology (1.x)"
+msgstr "მოზაიკური ეკრანის ტოპოლოგია (1.x)"
+
+msgid "Type VI Timing - Detailed (1.x)"
+msgstr "VI ტიპის დეტალური ტაიმინგი (1.x)"
+
+msgid "Vendor specific (1.x)"
+msgstr "მწარმოებლის სპეციფიკური (1.x)"
+
+msgid "Product Identification"
+msgstr "პროდუქტის იდენტიფიკაცია"
+
+msgid "Display Parameters"
+msgstr "ეკრანის პარამეტრები"
+
+msgid "Type VII - Detailed Timing"
+msgstr "ტიპი VII — დეტალური ტაიმინგი"
+
+msgid "Type VIII - Enumerated Timing Code"
+msgstr "ტიპი VIII — ჩამოთვლილი ტაიმინგის კოდი"
+
+msgid "Type IX - Formula-based Timing"
+msgstr "ტიპი IX — ფორმულაზე დაფუძნებული ტაიმინგი"
+
+msgid "Dynamic Video Timing Range Limits"
+msgstr "ვიდეო ტაიმინგების დინამიკური დიაპაზონის ზღვრები"
+
+msgid "Display Interface Features"
+msgstr "ეკრანის ინტერფეისის შესაძლებლობები"
+
+msgid "Stereo Display Interface"
+msgstr "სტერეოსკოპული ეკრანის ინტერფეისი"
+
+msgid "Tiled Display Topology"
+msgstr "მოზაიკური ეკრანის ტოპოლოგია"
+
+msgid "ContainerID"
+msgstr "ContainerID"
+
+msgid "Vendor specific"
+msgstr "მწარმოებლის სპეციფიკური"
+
+msgid "CTA DisplayID"
+msgstr "CTA DisplayID"
+
+msgid "timing extension"
+msgstr "ტაიმინგის გაფართოება"
+
+msgid "EIA/CEA-861 extension (CEA-EXT)"
+msgstr "EIA/CEA-861 გაფართოება (CEA-EXT)"
+
+msgid "Video Timing Block extension (VTB-EXT)"
+msgstr "ვიდეო ტაიმინგების ბლოკის გაფართოება (VTB-EXT)"
+
+msgid "EDID 2.0 extension"
+msgstr "EDID 2.0 გაფართოება"
+
+msgid "Display Information extension (DI-EXT)"
+msgstr "ეკრანის ინფორმაციის გაფართოება (DI-EXT)"
+
+msgid "Localized String extension (LS-EXT)"
+msgstr "ლოკალიზებული სტრიქონების გაფართოება (LS-EXT)"
+
+msgid "Digital Packet Video Link extension (DPVL-EXT)"
+msgstr "ციფრული პაკეტური ვიდეო არხის გაფართოება (DPVL-EXT)"
+
+msgid "DisplayID"
+msgstr "DisplayID"
+
+msgid "display transfer characteristics data block"
+msgstr "ეკრანის გადაცემის მახასიათებლების მონაცემთა ბლოკი"
+
+msgid "extension block map"
+msgstr "გაფართოების ბლოკების რუკა"
+
+msgid "manufacturer-defined extension/display device data block"
+msgstr "მწარმოებლის მიერ განსაზღვრული გაფართოების/საჩვენებელი მოწყობილობის მონაცემთა ბლოკი"
+
+msgid "unknown block type"
+msgstr "ბლოკის უცნობი ტიპი"
+
+msgid "display serial number"
+msgstr "ეკრანის სერიული ნომერი"
+
+msgid "unspecified text"
+msgstr "მითითებული არ არის ტექსტი"
+
+msgid "display range limits"
+msgstr "ეკრანის დიაპაზონის ზღვრები"
+
+msgid "display name"
+msgstr "ეკრანის სახელი"
+
+msgid "additional white point"
+msgstr "დამატებითი თეთრი წერტილი"
+
+msgid "additional standard timing identifiers"
+msgstr "სტანდარტული ტაიმინგების დამატებითი იდენტიფიკატორები"
+
+msgid "Display Color Management"
+msgstr "ეკრანის ფერის მართვა"
+
+msgid "CVT 3-byte timing codes"
+msgstr "3 ბაიტიანი CVT ტაიმინგის კოდები"
+
+msgid "additional standard timing"
+msgstr "დამატებითი სტანდარტული ტაიმინგი"
+
+msgid "dummy"
+msgstr "შემავსებელი"
+
+msgid "manufacturer reserved descriptor"
+msgstr "მწარმოებლის მიერ დაჯავშნილი დესკრიპტორი"
+
+msgid "detailed timing descriptor"
+msgstr "დეტალური ტაიმინგის დესკრიპტორი"
+
+msgid "-bit"
+msgstr "-bit"
+
+msgid "kbps"
+msgstr "კბიტ/წმ"
+
+msgid "Front left and right"
+msgstr "წინა მარცხენა და მარჯვენა"
+
+msgid "Low-frequency effects"
+msgstr "დაბალი სიხშირის ეფექტები"
+
+msgid "Front center"
+msgstr "წინა ცენტრალური"
+
+msgid "Rear left and right"
+msgstr "უკანა მარცხენა და მარჯვენა"
+
+msgid "Rear center"
+msgstr "უკანა ცენტრალური"
+
+msgid "Hz"
+msgstr "ჰც"
+
+msgid "cm"
+msgstr "სმ"
 
 #, c-format
-#~ msgid "%s - System Information and Benchmark"
-#~ msgstr "%s - სისტემის ინფორმაცია და ტესტირება"
+msgid "model year %d"
+msgstr "წარმოების წელი %d"
 
 #, c-format
-#~ msgid ""
-#~ "<b>Hardinfo2 not packaged correctly</b>\n"
-#~ "\n"
-#~ "Missing packages:\n"
-#~ "\n"
-#~ "%s\n"
-#~ "\n"
-#~ "Please fix by installing manually"
-#~ msgstr ""
-#~ "<b>Hardinfo2 სწორად არ არის შეფუთული</b>\n"
-#~ "\n"
-#~ "დაკარგული პაკეტები:\n"
-#~ "\n"
-#~ "%s\n"
-#~ "\n"
-#~ "გთხოვთ, შეასწორეთ, ხელით დააინსტალიროთ"
-
-#~ msgid "Copy selected row"
-#~ msgstr "შერჩეული რიგის კოპირება"
-
-#~ msgid "Copy all rows"
-#~ msgstr "ყველა რიგის კოპირება"
-
-#~ msgid "Copy all text"
-#~ msgstr "ყველა ტექსტის კოპირება"
-
-#, c-format
-#~ msgid "<b>%s → Summary</b>"
-#~ msgstr "<b>%s → შეჯამება</b>"
-
-#~ msgid "Updating..."
-#~ msgstr "განახლება..."
-
-#~ msgid ""
-#~ "<big><b>Synchronize with Central Database</b></big>\n"
-#~ "The following information may be synchronized\n"
-#~ "with the HardInfo2 central database."
-#~ msgstr ""
-#~ "<big><b>ცენტრალურ ბაზასთან სინქრონიზაცია</b></big>\n"
-#~ "შემდეგი ინფორმაცია შეიძლება სინქრონიზებული იყოს HardInfo2-ის ცენტრალურ "
-#~ "ბაზასთან."
-
-#~ msgid ""
-#~ "<big><b>Synchronizing</b></big>\n"
-#~ "This may take some time."
-#~ msgstr ""
-#~ "<big><b>სინქრონიზება</b></big>\n"
-#~ "ეს გარკვეულ დროს მოითხოვს."
-
-#~ msgid "(canceled)"
-#~ msgstr "(გაუქმებულია)"
-
-#~ msgid "(failed)"
-#~ msgstr "(ჩავარდა)"
-
-#~ msgid "Send benchmark results"
-#~ msgstr "წარმადობის ტესტის შედეგების გაგზავნა"
-
-#~ msgid "User Note "
-#~ msgstr "მომხმარებლის შენიშვნა "
-
-#~ msgid "Leave it default/blank or see "
-#~ msgstr "დატოვეთ ნაგულისხმევი/ცარიელი, ან იხილეთ "
-
-#~ msgid "User Guide"
-#~ msgstr "მომხმარებლის სახელმძღვანელო"
-
-#~ msgid "Privacy Policy"
-#~ msgstr "კონფიდენციალობის პოლიტიკა"
-
-#, c-format
-#~ msgid "Synchronizing: %s"
-#~ msgstr "სინქრონიზაცია: %s"
-
-#, c-format
-#~ msgid "Benchmarking: <b>%s</b>."
-#~ msgstr "წარმადობის შემოწმება: <b>%s</b>."
-
-#, c-format
-#~ msgid "Benchmarking: %s"
-#~ msgstr "წარმადობის შემოწმება: %s"
-
-#~ msgid ""
-#~ "Please do not move your mouse\n"
-#~ "or press any keys."
-#~ msgstr ""
-#~ "გთხოვთ, არ გადაადგილოთ თქვენი თაგვი და არ დააწკაპუნოთ არც ერთ ღილაზე."
-
-#~ msgid "Receive benchmark results"
-#~ msgstr "წარმადობის ტესტის შედეგების მიღება"
-
-#~ msgid "Generate _Report"
-#~ msgstr "ანგარიშის გენე_რაცია"
-
-#~ msgid "Synchronize on startup"
-#~ msgstr "სინქრონიზაცია გაშვებისას"
-
-#~ msgid "_Side Panel"
-#~ msgstr "გვერდითი პანელი"
-
-#~ msgid "_Toolbar"
-#~ msgstr "ხელსაწყოთა _პანელი"
-
-#~ msgid "_Theme"
-#~ msgstr "_თემა"
-
-#~ msgid "Disable Theme"
-#~ msgstr "თემის გამორთვა"
-
-#~ msgid "Theme Motherboard"
-#~ msgstr "მთავარი დაფის თემა"
-
-#~ msgid "Theme Graffiti"
-#~ msgstr "გრაფიტის თემა"
-
-#~ msgid "Theme Anime PC"
-#~ msgstr "ანიმე კომპიუტერის თემა"
-
-#~ msgid "Theme Tux Star"
-#~ msgstr "პინგვინი ვარსკვლავის თემა"
-
-#~ msgid "Theme PixArt"
-#~ msgstr "PixArt-ის თემა"
-
-#~ msgid "Theme Silicon"
-#~ msgstr "სილიციუმის თემა"
-
-#~ msgid "_Information"
-#~ msgstr "_ინფორმაცია"
-
-#~ msgid "_View"
-#~ msgstr "_ხედი"
-
-#~ msgid "_Help"
-#~ msgstr "_დახმარება"
-
-#~ msgid "Report"
-#~ msgstr "ანგარიში"
-
-#~ msgid "Update"
-#~ msgstr "ახალი ვერსია"
-
-#~ msgid "_Save"
-#~ msgstr "_შენახვა"
-
-#~ msgid "Picture copied to clipboard"
-#~ msgstr "სურათი კოპირებულია და ჩასმულია ბუფერში"
-
-#~ msgid "Could not capture picture"
-#~ msgstr "სურათის გადაღება ვერ მოხერხდა"
-
-#~ msgid "Copy as picture"
-#~ msgstr "კოპირება როგორც სურათი"
-
-#~ msgid "Stop"
-#~ msgstr "გაჩერება"
+msgid "week %d of %d"
+msgstr "%d წლის %d-ე კვირა"

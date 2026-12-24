@@ -353,30 +353,30 @@ msgstr "(ללא)"
 #, c-format
 msgid "%d day"
 msgid_plural "%d days"
-msgstr[0] "(מספרים 1) %d יום"
-msgstr[1] "(מספרים 2) %d ימים"
-msgstr[2] "(מספרים 0, 3, 4, 5, 6, 7, 8, 9) %d ימים"
+msgstr[0] "%d יום"
+msgstr[1] "%d יומיים"
+msgstr[2] "%d ימים"
 
 #, c-format
 msgid "%d hour"
 msgid_plural "%d hours"
-msgstr[0] "(מספרים 1) %d שעה"
-msgstr[1] "(מספרים 2) %d שעות"
-msgstr[2] "(מספרים 0, 3, 4, 5, 6, 7, 8, 9) %d שעות"
+msgstr[0] "%d שעה"
+msgstr[1] "%d שעות"
+msgstr[2] "%d שעות"
 
 #, c-format
 msgid "%d minute"
 msgid_plural "%d minutes"
-msgstr[0] "(מספרים 1) %d דקה"
-msgstr[1] "(מספרים 2) %d דקות"
-msgstr[2] "(מספרים 0, 3, 4, 5, 6, 7, 8, 9) %d דקות"
+msgstr[0] "%d דקה"
+msgstr[1] "%d דקות"
+msgstr[2] "%d דקות"
 
 #, c-format
 msgid "%d second"
 msgid_plural "%d seconds"
-msgstr[0] "(מספרים 1) %d שנייה"
-msgstr[1] "(מספרים 2) %d שניות"
-msgstr[2] "(מספרים 0, 3, 4, 5, 6, 7, 8, 9) %d שניות"
+msgstr[0] "%d שנייה"
+msgstr[1] "%d שניות"
+msgstr[2] "%d שניות"
 
 #, c-format
 msgid "%.1f B"
@@ -512,30 +512,30 @@ msgstr "MHz"
 #, c-format
 msgid "%d physical processor"
 msgid_plural "%d physical processors"
-msgstr[0] "(מספרים 1) %d מעבד פיזי"
-msgstr[1] "(מספרים 2) %d מעבדים פיזיים"
-msgstr[2] "(מספרים 0, 3, 4, 5, 6, 7, 8, 9) %d מעבדים פיזיים"
+msgstr[0] "%d מעבד פיזי"
+msgstr[1] "%d מעבדים פיזיים"
+msgstr[2] "%d מעבדים פיזיים"
 
 #, c-format
 msgid "%d core"
 msgid_plural "%d cores"
-msgstr[0] "(מספרים 1) %d ליבה"
-msgstr[1] "(מספרים 2) %d ליבות"
-msgstr[2] "(מספרים 0, 3, 4, 5, 6, 7, 8, 9) %d ליבות"
+msgstr[0] "%d ליבה"
+msgstr[1] "%d ליבות"
+msgstr[2] "%d ליבות"
 
 #, c-format
 msgid "%d thread"
 msgid_plural "%d threads"
-msgstr[0] "(מספרים 1) %d סיבית"
-msgstr[1] "(מספרים 2) %d סיביות"
-msgstr[2] "(מספרים 0, 3, 4, 5, 6, 7, 8, 9) %d סיביות"
+msgstr[0] "%d סיבית"
+msgstr[1] "%d סיביות"
+msgstr[2] "%d סיביות"
 
 #, c-format
 msgid "%d NUMA node"
 msgid_plural "%d NUMA nodes"
-msgstr[0] "(מספרים 1) %d צומת NUMA"
-msgstr[1] "(מספרים 2) %d צמתי NUMA"
-msgstr[2] "(מספרים 0, 3, 4, 5, 6, 7, 8, 9) %d צמתי NUMA"
+msgstr[0] "%d צומת NUMA"
+msgstr[1] "%d צמתים NUMA"
+msgstr[2] "%d צמתים NUMA"
 
 #, c-format
 msgid "%s; %s across %s; %s"
@@ -1807,12 +1807,8 @@ msgstr "עותק של <i><b>pci.ids</b></i> אינו זמין במערכת."
 msgid "A full <i><b>pci.ids</b></i> is not available on the system."
 msgstr "עותק מלא של <i><b>pci.ids</b></i> אינו זמין במערכת."
 
-msgid ""
-"Ensure hardinfo2 service is enabled+started: sudo systemctl enable hardinfo2 "
-"--now (systemd distro)"
-msgstr ""
-"ודא שהשירות hardinfo2 מופעל והתחיל: sudo systemctl enable hardinfo2 --now "
-"(דистר systemd)"
+msgid "Ensure hardinfo2 service is enabled+started: sudo systemctl enable hardinfo2 --now (systemd distro)"
+msgstr "ודא שהשירות hardinfo2 מופעל ופועל: sudo systemctl enable hardinfo2 --now (הפצת systemd)"
 
 msgid ""
 "Add yourself to hardinfo2 group:\n"
@@ -3338,9 +3334,9 @@ msgstr ""
 #, c-format
 msgid "%lld sector"
 msgid_plural "%lld sectors"
-msgstr[0] "(מספרים 1) %lld מגזר"
-msgstr[1] "(מספרים 2) %lld מגזרים"
-msgstr[2] "(מספרים 0, 3, 4, 5, 6, 7, 8, 9) %lld מגזרים"
+msgstr[0] "%lld מגזר"
+msgstr[1] "%lld מגזרים"
+msgstr[2] "%lld מגזרים"
 
 #, c-format
 msgid "%s=<tt>%s</tt>\n"
@@ -4845,7 +4841,7 @@ msgstr "רשת Mesh"
 
 msgctxt "net-if-type"
 msgid "Wireless Master Interface"
-msgstr "ממשק מастר אלחוטי"
+msgstr "ממשק ראשי אלחוטי"
 
 msgctxt "net-if-type"
 msgid "VirtualBox Virtual Network Interface"
@@ -5145,3 +5141,356 @@ msgid ""
 msgstr ""
 "הורדת מסדי נתונים מ-HardInfo2. פרטי המכשיר והתוצאות של מבחני ביצוע נשארים "
 "במחשב הזה."
+
+msgid "VESA EDID"
+msgstr "VESA EDID"
+
+msgid "VESA E-EDID"
+msgstr "VESA E-EDID"
+
+msgid "EIA/CEA-861"
+msgstr "EIA/CEA-861"
+
+msgid "VESA DisplayID"
+msgstr "VESA DisplayID"
+
+msgid "VESA DisplayID 2.0"
+msgstr "VESA DisplayID 2.0"
+
+msgid "unknown"
+msgstr "לא ידוע"
+
+msgid "VESA EDID ETB"
+msgstr "VESA EDID ETB"
+
+msgid "VESA EDID STD"
+msgstr "VESA EDID STD"
+
+msgid "VESA EDID DTD"
+msgstr "VESA EDID DTD"
+
+msgid "EIA/CEA-861 DTD"
+msgstr "EIA/CEA-861 DTD"
+
+msgid "EIA/CEA-861 SVD"
+msgstr "EIA/CEA-861 SVD"
+
+msgid "DisplayID Type I"
+msgstr "סוג DisplayID‏ I"
+
+msgid "DisplayID Type VI"
+msgstr "סוג DisplayID‏ VI"
+
+msgid "DisplayID Type VII"
+msgstr "סוג DisplayID‏ VII"
+
+msgid "undefined"
+msgstr "מוגדר למחצה"
+
+msgid "DVI"
+msgstr "DVI"
+
+msgid "HDMIa"
+msgstr "HDMIa"
+
+msgid "HDMIb"
+msgstr "HDMIb"
+
+msgid "MDDI"
+msgstr "MDDI"
+
+msgid "DisplayPort"
+msgstr "DisplayPort"
+
+msgid "DVI - Single Link"
+msgstr "DVI — קישור יחיד"
+
+msgid "DVI - Dual Link (Hi-Resolution)"
+msgstr "DVI — כפול קישור (רזולוציה גבוהה)"
+
+msgid "DVI - Dual Link (Hi-Color)"
+msgstr "DVI — כפול קישור (עומק צבע גבוה)"
+
+msgid "DVI for Consumer Electronics"
+msgstr "DVI לאלקטרוניקה ביתית"
+
+msgid "PnD"
+msgstr "PnD"
+
+msgid "DFP"
+msgstr "DFP"
+
+msgid "OpenLDI - Single Link"
+msgstr "OpenLDI — קישור יחיד"
+
+msgid "OpenLDI - Dual Link"
+msgstr "OpenLDI — כפול קישור"
+
+msgid "OpenLDI for Consumer Electronics"
+msgstr "OpenLDI לאלקטרוניקה ביתית"
+
+msgid "reserved"
+msgstr "שמור"
+
+msgid "LPCM"
+msgstr "LPCM"
+
+msgid "AC-3"
+msgstr "AC-3"
+
+msgid "MPEG1 (layers 1 and 2)"
+msgstr "MPEG1 (שכבות 1 ו־2)"
+
+msgid "MPEG1 layer 3"
+msgstr "MPEG1 שכבה 3"
+
+msgid "MPEG2"
+msgstr "MPEG2"
+
+msgid "AAC"
+msgstr "AAC"
+
+msgid "DTS"
+msgstr "DTS"
+
+msgid "ATRAC"
+msgstr "ATRAC"
+
+msgid "DSD"
+msgstr "DSD"
+
+msgid "DD+"
+msgstr "DD+"
+
+msgid "DTS-HD"
+msgstr "DTS-HD"
+
+msgid "MLP/Dolby TrueHD"
+msgstr "MLP/Dolby TrueHD"
+
+msgid "DST Audio"
+msgstr "DST Audio"
+
+msgid "WMA Pro"
+msgstr "WMA Pro"
+
+msgid "unknown type"
+msgstr "סוג לא ידוע"
+
+msgid "audio"
+msgstr "שמע"
+
+msgid "video"
+msgstr "וידאו"
+
+msgid "vendor specific"
+msgstr "ייעודי ליצרן"
+
+msgid "speaker allocation"
+msgstr "פריסת רמקולים"
+
+msgid "Product Identification (1.x)"
+msgstr "זיהוי מוצר (1.x)"
+
+msgid "Display Parameters (1.x)"
+msgstr "פרמטרי תצוגה (1.x)"
+
+msgid "Color Characteristics (1.x)"
+msgstr "מאפייני צבע (1.x)"
+
+msgid "Type I Timing - Detailed (1.x)"
+msgstr "תזמור מפורט מסוג I‏ (1.x)"
+
+msgid "Type II Timing - Detailed (1.x)"
+msgstr "תזמור מפורט מסוג II‏ (1.x)"
+
+msgid "Type III Timing - Short (1.x)"
+msgstr "תזמור מקוצר מסוג III‏ (1.x)"
+
+msgid "Type IV Timing - DMT ID Code (1.x)"
+msgstr "תזמור מסוג IV — קוד DMT‏ (1.x)"
+
+msgid "VESA Timing Standard (1.x)"
+msgstr "תקן תזמור VESA‏ (1.x)"
+
+msgid "CEA Timing Standard (1.x)"
+msgstr "תקן תזמור CEA‏ (1.x)"
+
+msgid "Video Timing Range (1.x)"
+msgstr "טווח תזמורי וידאו (1.x)"
+
+msgid "Product Serial Number (1.x)"
+msgstr "מספר סידורי של המוצר (1.x)"
+
+msgid "General Purpose ASCII String (1.x)"
+msgstr "מחרוזת ASCII לשימוש כללי (1.x)"
+
+msgid "Display Device Data (1.x)"
+msgstr "נתוני התקן התצוגה (1.x)"
+
+msgid "Interface Power Sequencing (1.x)"
+msgstr "רצף הזנת הממשק (1.x)"
+
+msgid "Transfer Characteristics (1.x)"
+msgstr "מאפייני העברה (1.x)"
+
+msgid "Display Interface Data (1.x)"
+msgstr "נתוני ממשק התצוגה (1.x)"
+
+msgid "Stereo Display Interface (1.x)"
+msgstr "ממשק תצוגה סטריאוסקופית (1.x)"
+
+msgid "Type V Timing - Short (1.x)"
+msgstr "תזמור מקוצר מסוג V‏ (1.x)"
+
+msgid "Tiled Display Topology (1.x)"
+msgstr "טופולוגיה של תצוגת רסיסים (1.x)"
+
+msgid "Type VI Timing - Detailed (1.x)"
+msgstr "תזמור מפורט מסוג VI‏ (1.x)"
+
+msgid "Vendor specific (1.x)"
+msgstr "ייעודי ליצרן (1.x)"
+
+msgid "Product Identification"
+msgstr "זיהוי מוצר"
+
+msgid "Display Parameters"
+msgstr "פרמטרי תצוגה"
+
+msgid "Type VII - Detailed Timing"
+msgstr "סוג VII — תזמור מפורט"
+
+msgid "Type VIII - Enumerated Timing Code"
+msgstr "סוג VIII — קוד תזמור מוספר"
+
+msgid "Type IX - Formula-based Timing"
+msgstr "סוג IX — תזמור מבוסס נוסחה"
+
+msgid "Dynamic Video Timing Range Limits"
+msgstr "גבולות טווח דינמי של תזמורי וידאו"
+
+msgid "Display Interface Features"
+msgstr "יכולות ממשק התצוגה"
+
+msgid "Stereo Display Interface"
+msgstr "ממשק תצוגה סטריאוסקופית"
+
+msgid "Tiled Display Topology"
+msgstr "טופולוגיה של תצוגת רסיסים"
+
+msgid "ContainerID"
+msgstr "ContainerID"
+
+msgid "Vendor specific"
+msgstr "ייעודי ליצרן"
+
+msgid "CTA DisplayID"
+msgstr "CTA DisplayID"
+
+msgid "timing extension"
+msgstr "הרחבת תזמור"
+
+msgid "EIA/CEA-861 extension (CEA-EXT)"
+msgstr "הרחבת EIA/CEA-861‏ (CEA-EXT)"
+
+msgid "Video Timing Block extension (VTB-EXT)"
+msgstr "הרחבת מקטע תזמורי וידאו (VTB-EXT)"
+
+msgid "EDID 2.0 extension"
+msgstr "הרחבת EDID 2.0"
+
+msgid "Display Information extension (DI-EXT)"
+msgstr "הרחבת פרטי התצוגה (DI-EXT)"
+
+msgid "Localized String extension (LS-EXT)"
+msgstr "הרחבת מחרוזות מתורגמות (LS-EXT)"
+
+msgid "Digital Packet Video Link extension (DPVL-EXT)"
+msgstr "הרחבת קישור וידאו דיגיטלי במאגרים (DPVL-EXT)"
+
+msgid "DisplayID"
+msgstr "DisplayID"
+
+msgid "display transfer characteristics data block"
+msgstr "מקטע נתוני מאפייני ההעברה של התצוגה"
+
+msgid "extension block map"
+msgstr "מיפוי מקטעי ההרחבה"
+
+msgid "manufacturer-defined extension/display device data block"
+msgstr "מקטע נתונים מוגדר יצרן להרחבה/התקן תצוגה"
+
+msgid "unknown block type"
+msgstr "סוג מקטע לא ידוע"
+
+msgid "display serial number"
+msgstr "מספר סידורי של התצוגה"
+
+msgid "unspecified text"
+msgstr "טקסט לא מוגדר"
+
+msgid "display range limits"
+msgstr "גבולות טווח התצוגה"
+
+msgid "display name"
+msgstr "שם התצוגה"
+
+msgid "additional white point"
+msgstr "נקודה לבנה נוספת"
+
+msgid "additional standard timing identifiers"
+msgstr "מזהי תזמור סטנדרטי נוספים"
+
+msgid "Display Color Management"
+msgstr "ניהול צבעי התצוגה"
+
+msgid "CVT 3-byte timing codes"
+msgstr "קודי תזמור CVT באורך 3 בתים"
+
+msgid "additional standard timing"
+msgstr "תזמור סטנדרטי נוסף"
+
+msgid "dummy"
+msgstr "ממלא"
+
+msgid "manufacturer reserved descriptor"
+msgstr "מתאר שמור ליצרן"
+
+msgid "detailed timing descriptor"
+msgstr "מתאר תזמור מפורט"
+
+msgid "-bit"
+msgstr "-bit"
+
+msgid "kbps"
+msgstr "ק״ב/ש"
+
+msgid "Front left and right"
+msgstr "קדמיים שמאל וימין"
+
+msgid "Low-frequency effects"
+msgstr "אפקטים בתדר נמוך"
+
+msgid "Front center"
+msgstr "קדמי מרכז"
+
+msgid "Rear left and right"
+msgstr "אחוריים שמאל וימין"
+
+msgid "Rear center"
+msgstr "אחורי מרכז"
+
+msgid "Hz"
+msgstr "הרץ"
+
+msgid "cm"
+msgstr "ס״מ"
+
+#, c-format
+msgid "model year %d"
+msgstr "שנת ייצור %d"
+
+#, c-format
+msgid "week %d of %d"
+msgstr "שבוע %d בשנת %d"

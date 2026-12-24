@@ -5124,3 +5124,356 @@ msgid ""
 msgstr ""
 "HardInfo2 からデータベースをダウンロードします。ハードウェアの詳細とベンチ"
 "マークの結果はこのコンピューターに保存されます。"
+
+msgid "VESA EDID"
+msgstr "VESA EDID"
+
+msgid "VESA E-EDID"
+msgstr "VESA E-EDID"
+
+msgid "EIA/CEA-861"
+msgstr "EIA/CEA-861"
+
+msgid "VESA DisplayID"
+msgstr "VESA DisplayID"
+
+msgid "VESA DisplayID 2.0"
+msgstr "VESA DisplayID 2.0"
+
+msgid "unknown"
+msgstr "不明"
+
+msgid "VESA EDID ETB"
+msgstr "VESA EDID ETB"
+
+msgid "VESA EDID STD"
+msgstr "VESA EDID STD"
+
+msgid "VESA EDID DTD"
+msgstr "VESA EDID DTD"
+
+msgid "EIA/CEA-861 DTD"
+msgstr "EIA/CEA-861 DTD"
+
+msgid "EIA/CEA-861 SVD"
+msgstr "EIA/CEA-861 SVD"
+
+msgid "DisplayID Type I"
+msgstr "DisplayID タイプ I"
+
+msgid "DisplayID Type VI"
+msgstr "DisplayID タイプ VI"
+
+msgid "DisplayID Type VII"
+msgstr "DisplayID タイプ VII"
+
+msgid "undefined"
+msgstr "未定義"
+
+msgid "DVI"
+msgstr "DVI"
+
+msgid "HDMIa"
+msgstr "HDMIa"
+
+msgid "HDMIb"
+msgstr "HDMIb"
+
+msgid "MDDI"
+msgstr "MDDI"
+
+msgid "DisplayPort"
+msgstr "DisplayPort"
+
+msgid "DVI - Single Link"
+msgstr "DVI — シングルリンク"
+
+msgid "DVI - Dual Link (Hi-Resolution)"
+msgstr "DVI — デュアルリンク (高解像度)"
+
+msgid "DVI - Dual Link (Hi-Color)"
+msgstr "DVI — デュアルリンク (ハイカラー)"
+
+msgid "DVI for Consumer Electronics"
+msgstr "DVI 民生機用"
+
+msgid "PnD"
+msgstr "PnD"
+
+msgid "DFP"
+msgstr "DFP"
+
+msgid "OpenLDI - Single Link"
+msgstr "OpenLDI — シングルリンク"
+
+msgid "OpenLDI - Dual Link"
+msgstr "OpenLDI — デュアルリンク"
+
+msgid "OpenLDI for Consumer Electronics"
+msgstr "OpenLDI 民生機用"
+
+msgid "reserved"
+msgstr "予約済み"
+
+msgid "LPCM"
+msgstr "LPCM"
+
+msgid "AC-3"
+msgstr "AC-3"
+
+msgid "MPEG1 (layers 1 and 2)"
+msgstr "MPEG1 (レイヤー 1 および 2)"
+
+msgid "MPEG1 layer 3"
+msgstr "MPEG1 レイヤー 3"
+
+msgid "MPEG2"
+msgstr "MPEG2"
+
+msgid "AAC"
+msgstr "AAC"
+
+msgid "DTS"
+msgstr "DTS"
+
+msgid "ATRAC"
+msgstr "ATRAC"
+
+msgid "DSD"
+msgstr "DSD"
+
+msgid "DD+"
+msgstr "DD+"
+
+msgid "DTS-HD"
+msgstr "DTS-HD"
+
+msgid "MLP/Dolby TrueHD"
+msgstr "MLP/Dolby TrueHD"
+
+msgid "DST Audio"
+msgstr "DST Audio"
+
+msgid "WMA Pro"
+msgstr "WMA Pro"
+
+msgid "unknown type"
+msgstr "不明なタイプ"
+
+msgid "audio"
+msgstr "音声"
+
+msgid "video"
+msgstr "動画"
+
+msgid "vendor specific"
+msgstr "ベンダー独自"
+
+msgid "speaker allocation"
+msgstr "スピーカー配置"
+
+msgid "Product Identification (1.x)"
+msgstr "製品識別子 (1.x)"
+
+msgid "Display Parameters (1.x)"
+msgstr "ディスプレイパラメーター (1.x)"
+
+msgid "Color Characteristics (1.x)"
+msgstr "色特性 (1.x)"
+
+msgid "Type I Timing - Detailed (1.x)"
+msgstr "タイプ I タイミング — 詳細 (1.x)"
+
+msgid "Type II Timing - Detailed (1.x)"
+msgstr "タイプ II タイミング — 詳細 (1.x)"
+
+msgid "Type III Timing - Short (1.x)"
+msgstr "タイプ III タイミング — 短縮 (1.x)"
+
+msgid "Type IV Timing - DMT ID Code (1.x)"
+msgstr "タイプ IV タイミング — DMT ID コード (1.x)"
+
+msgid "VESA Timing Standard (1.x)"
+msgstr "VESA タイミング規格 (1.x)"
+
+msgid "CEA Timing Standard (1.x)"
+msgstr "CEA タイミング規格 (1.x)"
+
+msgid "Video Timing Range (1.x)"
+msgstr "ビデオタイミング範囲 (1.x)"
+
+msgid "Product Serial Number (1.x)"
+msgstr "製品シリアル番号 (1.x)"
+
+msgid "General Purpose ASCII String (1.x)"
+msgstr "汎用 ASCII 文字列 (1.x)"
+
+msgid "Display Device Data (1.x)"
+msgstr "ディスプレイ機器データ (1.x)"
+
+msgid "Interface Power Sequencing (1.x)"
+msgstr "インターフェース電源シーケンス (1.x)"
+
+msgid "Transfer Characteristics (1.x)"
+msgstr "伝送特性 (1.x)"
+
+msgid "Display Interface Data (1.x)"
+msgstr "ディスプレイインターフェースデータ (1.x)"
+
+msgid "Stereo Display Interface (1.x)"
+msgstr "ステレオディスプレイインターフェース (1.x)"
+
+msgid "Type V Timing - Short (1.x)"
+msgstr "タイプ V タイミング — 短縮 (1.x)"
+
+msgid "Tiled Display Topology (1.x)"
+msgstr "タイルドディスプレイトポロジー (1.x)"
+
+msgid "Type VI Timing - Detailed (1.x)"
+msgstr "タイプ VI タイミング — 詳細 (1.x)"
+
+msgid "Vendor specific (1.x)"
+msgstr "ベンダー独自 (1.x)"
+
+msgid "Product Identification"
+msgstr "製品識別子"
+
+msgid "Display Parameters"
+msgstr "ディスプレイパラメーター"
+
+msgid "Type VII - Detailed Timing"
+msgstr "タイプ VII — 詳細タイミング"
+
+msgid "Type VIII - Enumerated Timing Code"
+msgstr "タイプ VIII — 列挙タイミングコード"
+
+msgid "Type IX - Formula-based Timing"
+msgstr "タイプ IX — 数式ベースタイミング"
+
+msgid "Dynamic Video Timing Range Limits"
+msgstr "ダイナミックビデオタイミング範囲制限"
+
+msgid "Display Interface Features"
+msgstr "ディスプレイインターフェース機能"
+
+msgid "Stereo Display Interface"
+msgstr "ステレオディスプレイインターフェース"
+
+msgid "Tiled Display Topology"
+msgstr "タイルドディスプレイトポロジー"
+
+msgid "ContainerID"
+msgstr "ContainerID"
+
+msgid "Vendor specific"
+msgstr "ベンダー独自"
+
+msgid "CTA DisplayID"
+msgstr "CTA DisplayID"
+
+msgid "timing extension"
+msgstr "タイミング拡張"
+
+msgid "EIA/CEA-861 extension (CEA-EXT)"
+msgstr "EIA/CEA-861 拡張 (CEA-EXT)"
+
+msgid "Video Timing Block extension (VTB-EXT)"
+msgstr "ビデオタイミングブロック拡張 (VTB-EXT)"
+
+msgid "EDID 2.0 extension"
+msgstr "EDID 2.0 拡張"
+
+msgid "Display Information extension (DI-EXT)"
+msgstr "ディスプレイ情報拡張 (DI-EXT)"
+
+msgid "Localized String extension (LS-EXT)"
+msgstr "局所化文字列拡張 (LS-EXT)"
+
+msgid "Digital Packet Video Link extension (DPVL-EXT)"
+msgstr "デジタルパケットビデオリンク拡張 (DPVL-EXT)"
+
+msgid "DisplayID"
+msgstr "DisplayID"
+
+msgid "display transfer characteristics data block"
+msgstr "ディスプレイ伝送特性データブロック"
+
+msgid "extension block map"
+msgstr "拡張ブロックマップ"
+
+msgid "manufacturer-defined extension/display device data block"
+msgstr "メーカー定義の拡張/ディスプレイ機器データブロック"
+
+msgid "unknown block type"
+msgstr "不明なブロックタイプ"
+
+msgid "display serial number"
+msgstr "ディスプレイシリアル番号"
+
+msgid "unspecified text"
+msgstr "未指定のテキスト"
+
+msgid "display range limits"
+msgstr "ディスプレイ範囲制限"
+
+msgid "display name"
+msgstr "ディスプレイ名"
+
+msgid "additional white point"
+msgstr "追加のホワイトポイント"
+
+msgid "additional standard timing identifiers"
+msgstr "追加の標準タイミング識別子"
+
+msgid "Display Color Management"
+msgstr "ディスプレイカラーマネジメント"
+
+msgid "CVT 3-byte timing codes"
+msgstr "CVT 3 バイトタイミングコード"
+
+msgid "additional standard timing"
+msgstr "追加の標準タイミング"
+
+msgid "dummy"
+msgstr "ダミー"
+
+msgid "manufacturer reserved descriptor"
+msgstr "メーカー予約済みディスクリプター"
+
+msgid "detailed timing descriptor"
+msgstr "詳細タイミングディスクリプター"
+
+msgid "-bit"
+msgstr "-bit"
+
+msgid "kbps"
+msgstr "kbit/s"
+
+msgid "Front left and right"
+msgstr "フロント左および右"
+
+msgid "Low-frequency effects"
+msgstr "低周波効果"
+
+msgid "Front center"
+msgstr "フロント中央"
+
+msgid "Rear left and right"
+msgstr "リア左および右"
+
+msgid "Rear center"
+msgstr "リア中央"
+
+msgid "Hz"
+msgstr "Hz"
+
+msgid "cm"
+msgstr "cm"
+
+#, c-format
+msgid "model year %d"
+msgstr "年式 %d"
+
+#, c-format
+msgid "week %d of %d"
+msgstr "%d 年第 %d 週"

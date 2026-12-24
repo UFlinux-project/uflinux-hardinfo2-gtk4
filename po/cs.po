@@ -5057,3 +5057,356 @@ msgid ""
 msgstr ""
 "Stáhnout databáze z HardInfo2. Informace o hardwaru a výsledky testů "
 "zůstanou v tomto počítači."
+
+msgid "VESA EDID"
+msgstr "VESA EDID"
+
+msgid "VESA E-EDID"
+msgstr "VESA E-EDID"
+
+msgid "EIA/CEA-861"
+msgstr "EIA/CEA-861"
+
+msgid "VESA DisplayID"
+msgstr "VESA DisplayID"
+
+msgid "VESA DisplayID 2.0"
+msgstr "VESA DisplayID 2.0"
+
+msgid "unknown"
+msgstr "neznámé"
+
+msgid "VESA EDID ETB"
+msgstr "VESA EDID ETB"
+
+msgid "VESA EDID STD"
+msgstr "VESA EDID STD"
+
+msgid "VESA EDID DTD"
+msgstr "VESA EDID DTD"
+
+msgid "EIA/CEA-861 DTD"
+msgstr "EIA/CEA-861 DTD"
+
+msgid "EIA/CEA-861 SVD"
+msgstr "EIA/CEA-861 SVD"
+
+msgid "DisplayID Type I"
+msgstr "Typ DisplayID I"
+
+msgid "DisplayID Type VI"
+msgstr "Typ DisplayID VI"
+
+msgid "DisplayID Type VII"
+msgstr "Typ DisplayID VII"
+
+msgid "undefined"
+msgstr "nedefinováno"
+
+msgid "DVI"
+msgstr "DVI"
+
+msgid "HDMIa"
+msgstr "HDMIa"
+
+msgid "HDMIb"
+msgstr "HDMIb"
+
+msgid "MDDI"
+msgstr "MDDI"
+
+msgid "DisplayPort"
+msgstr "DisplayPort"
+
+msgid "DVI - Single Link"
+msgstr "DVI — jeden link"
+
+msgid "DVI - Dual Link (Hi-Resolution)"
+msgstr "DVI — dvoulink (vysoké rozlišení)"
+
+msgid "DVI - Dual Link (Hi-Color)"
+msgstr "DVI — dvoulink (vysoká barevná hloubka)"
+
+msgid "DVI for Consumer Electronics"
+msgstr "DVI pro spotřební elektroniku"
+
+msgid "PnD"
+msgstr "PnD"
+
+msgid "DFP"
+msgstr "DFP"
+
+msgid "OpenLDI - Single Link"
+msgstr "OpenLDI — jeden link"
+
+msgid "OpenLDI - Dual Link"
+msgstr "OpenLDI — dvoulink"
+
+msgid "OpenLDI for Consumer Electronics"
+msgstr "OpenLDI pro spotřební elektroniku"
+
+msgid "reserved"
+msgstr "vyhrazeno"
+
+msgid "LPCM"
+msgstr "LPCM"
+
+msgid "AC-3"
+msgstr "AC-3"
+
+msgid "MPEG1 (layers 1 and 2)"
+msgstr "MPEG1 (vrstvy 1 a 2)"
+
+msgid "MPEG1 layer 3"
+msgstr "MPEG1 vrstva 3"
+
+msgid "MPEG2"
+msgstr "MPEG2"
+
+msgid "AAC"
+msgstr "AAC"
+
+msgid "DTS"
+msgstr "DTS"
+
+msgid "ATRAC"
+msgstr "ATRAC"
+
+msgid "DSD"
+msgstr "DSD"
+
+msgid "DD+"
+msgstr "DD+"
+
+msgid "DTS-HD"
+msgstr "DTS-HD"
+
+msgid "MLP/Dolby TrueHD"
+msgstr "MLP/Dolby TrueHD"
+
+msgid "DST Audio"
+msgstr "DST Audio"
+
+msgid "WMA Pro"
+msgstr "WMA Pro"
+
+msgid "unknown type"
+msgstr "neznámý typ"
+
+msgid "audio"
+msgstr "audio"
+
+msgid "video"
+msgstr "video"
+
+msgid "vendor specific"
+msgstr "specifické pro výrobce"
+
+msgid "speaker allocation"
+msgstr "rozložení reproduktorů"
+
+msgid "Product Identification (1.x)"
+msgstr "Identifikace produktu (1.x)"
+
+msgid "Display Parameters (1.x)"
+msgstr "Parametry displeje (1.x)"
+
+msgid "Color Characteristics (1.x)"
+msgstr "Barevné charakteristiky (1.x)"
+
+msgid "Type I Timing - Detailed (1.x)"
+msgstr "Podrobné časování typu I (1.x)"
+
+msgid "Type II Timing - Detailed (1.x)"
+msgstr "Podrobné časování typu II (1.x)"
+
+msgid "Type III Timing - Short (1.x)"
+msgstr "Zkrácené časování typu III (1.x)"
+
+msgid "Type IV Timing - DMT ID Code (1.x)"
+msgstr "Časování typu IV — kód ID DMT (1.x)"
+
+msgid "VESA Timing Standard (1.x)"
+msgstr "Standard časování VESA (1.x)"
+
+msgid "CEA Timing Standard (1.x)"
+msgstr "Standard časování CEA (1.x)"
+
+msgid "Video Timing Range (1.x)"
+msgstr "Rozsah video časování (1.x)"
+
+msgid "Product Serial Number (1.x)"
+msgstr "Sériové číslo produktu (1.x)"
+
+msgid "General Purpose ASCII String (1.x)"
+msgstr "Řetězec ASCII obecného účelu (1.x)"
+
+msgid "Display Device Data (1.x)"
+msgstr "Údaje o zobrazovacím zařízení (1.x)"
+
+msgid "Interface Power Sequencing (1.x)"
+msgstr "Pořadí zapínání napájení rozhraní (1.x)"
+
+msgid "Transfer Characteristics (1.x)"
+msgstr "Přenosové charakteristiky (1.x)"
+
+msgid "Display Interface Data (1.x)"
+msgstr "Údaje o rozhraní displeje (1.x)"
+
+msgid "Stereo Display Interface (1.x)"
+msgstr "Rozhraní stereo displeje (1.x)"
+
+msgid "Type V Timing - Short (1.x)"
+msgstr "Zkrácené časování typu V (1.x)"
+
+msgid "Tiled Display Topology (1.x)"
+msgstr "Topologie dlaždicového displeje (1.x)"
+
+msgid "Type VI Timing - Detailed (1.x)"
+msgstr "Podrobné časování typu VI (1.x)"
+
+msgid "Vendor specific (1.x)"
+msgstr "Specifické pro výrobce (1.x)"
+
+msgid "Product Identification"
+msgstr "Identifikace produktu"
+
+msgid "Display Parameters"
+msgstr "Parametry displeje"
+
+msgid "Type VII - Detailed Timing"
+msgstr "Typ VII — podrobné časování"
+
+msgid "Type VIII - Enumerated Timing Code"
+msgstr "Typ VIII — enumerační kód časování"
+
+msgid "Type IX - Formula-based Timing"
+msgstr "Typ IX — časování založené na vzorci"
+
+msgid "Dynamic Video Timing Range Limits"
+msgstr "Meze dynamického rozsahu video časování"
+
+msgid "Display Interface Features"
+msgstr "Vlastnosti rozhraní displeje"
+
+msgid "Stereo Display Interface"
+msgstr "Rozhraní stereo displeje"
+
+msgid "Tiled Display Topology"
+msgstr "Topologie dlaždicového displeje"
+
+msgid "ContainerID"
+msgstr "ContainerID"
+
+msgid "Vendor specific"
+msgstr "Specifické pro výrobce"
+
+msgid "CTA DisplayID"
+msgstr "CTA DisplayID"
+
+msgid "timing extension"
+msgstr "rozšíření časování"
+
+msgid "EIA/CEA-861 extension (CEA-EXT)"
+msgstr "Rozšíření EIA/CEA-861 (CEA-EXT)"
+
+msgid "Video Timing Block extension (VTB-EXT)"
+msgstr "Rozšíření bloku video časování (VTB-EXT)"
+
+msgid "EDID 2.0 extension"
+msgstr "Rozšíření EDID 2.0"
+
+msgid "Display Information extension (DI-EXT)"
+msgstr "Rozšíření informací o displeji (DI-EXT)"
+
+msgid "Localized String extension (LS-EXT)"
+msgstr "Rozšíření lokalizovaných řetězců (LS-EXT)"
+
+msgid "Digital Packet Video Link extension (DPVL-EXT)"
+msgstr "Rozšíření digitálního paketového video spoje (DPVL-EXT)"
+
+msgid "DisplayID"
+msgstr "DisplayID"
+
+msgid "display transfer characteristics data block"
+msgstr "blok dat přenosových charakteristik displeje"
+
+msgid "extension block map"
+msgstr "mapa bloků rozšíření"
+
+msgid "manufacturer-defined extension/display device data block"
+msgstr "výrobcem definovaný blok dat rozšíření/zobrazovacího zařízení"
+
+msgid "unknown block type"
+msgstr "neznámý typ bloku"
+
+msgid "display serial number"
+msgstr "sériové číslo displeje"
+
+msgid "unspecified text"
+msgstr "nespecifikovaný text"
+
+msgid "display range limits"
+msgstr "meze rozsahu displeje"
+
+msgid "display name"
+msgstr "název displeje"
+
+msgid "additional white point"
+msgstr "dodatečný bod bílé"
+
+msgid "additional standard timing identifiers"
+msgstr "dodatečné identifikátory standardního časování"
+
+msgid "Display Color Management"
+msgstr "Správa barev displeje"
+
+msgid "CVT 3-byte timing codes"
+msgstr "Kódy časování CVT o 3 bajtech"
+
+msgid "additional standard timing"
+msgstr "dodatečné standardní časování"
+
+msgid "dummy"
+msgstr "výplň"
+
+msgid "manufacturer reserved descriptor"
+msgstr "výrobcem vyhrazený popisač"
+
+msgid "detailed timing descriptor"
+msgstr "podrobný popisač časování"
+
+msgid "-bit"
+msgstr "-bit"
+
+msgid "kbps"
+msgstr "kbit/s"
+
+msgid "Front left and right"
+msgstr "Přední levý a pravý"
+
+msgid "Low-frequency effects"
+msgstr "Nízkofrekvenční efekty"
+
+msgid "Front center"
+msgstr "Přední středový"
+
+msgid "Rear left and right"
+msgstr "Zadní levý a pravý"
+
+msgid "Rear center"
+msgstr "Zadní středový"
+
+msgid "Hz"
+msgstr "Hz"
+
+msgid "cm"
+msgstr "cm"
+
+#, c-format
+msgid "model year %d"
+msgstr "rok výroby %d"
+
+#, c-format
+msgid "week %d of %d"
+msgstr "%d. týden roku %d"

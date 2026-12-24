@@ -353,26 +353,26 @@ msgstr "(bat ere ez)"
 #, c-format
 msgid "%d day"
 msgid_plural "%d days"
-msgstr[0] "(kopuru 1) %d eguna"
-msgstr[1] "(kopuru 0, 2, 3, 4, 5, 6, 7, 8) %d egun"
+msgstr[0] "%d egun"
+msgstr[1] "%d egun"
 
 #, c-format
 msgid "%d hour"
 msgid_plural "%d hours"
-msgstr[0] "(kopuru 1) %d ordua"
-msgstr[1] "(kopuru 0, 2, 3, 4, 5, 6, 7, 8) %d orduak"
+msgstr[0] "%d ordu"
+msgstr[1] "%d ordu"
 
 #, c-format
 msgid "%d minute"
 msgid_plural "%d minutes"
-msgstr[0] "(kopuru 1) %d minutu"
-msgstr[1] "(kopuru 0, 2, 3, 4, 5, 6, 7, 8) %d minutu"
+msgstr[0] "%d minutu"
+msgstr[1] "%d minutu"
 
 #, c-format
 msgid "%d second"
 msgid_plural "%d seconds"
-msgstr[0] "(kopuru 1) %d segundo"
-msgstr[1] "(kopuru 0, 2, 3, 4, 5, 6, 7, 8) %d segundoko"
+msgstr[0] "%d segundo"
+msgstr[1] "%d segundo"
 
 #, c-format
 msgid "%.1f B"
@@ -514,26 +514,26 @@ msgstr "MHz"
 #, c-format
 msgid "%d physical processor"
 msgid_plural "%d physical processors"
-msgstr[0] "(kopuru 1) %d prozesadore fisikoa"
-msgstr[1] "(kopuru 0, 2, 3, 4, 5, 6, 7, 8) %d prozesadore fisikoak"
+msgstr[0] "%d prozesadore fisiko"
+msgstr[1] "%d prozesadore fisiko"
 
 #, c-format
 msgid "%d core"
 msgid_plural "%d cores"
-msgstr[0] "(kopuru 1) %d zutabe nagusia"
-msgstr[1] "(kopuru 0, 2, 3, 4, 5, 6, 7, 8) %d zutabe nagusiak"
+msgstr[0] "%d nukleo"
+msgstr[1] "%d nukleo"
 
 #, c-format
 msgid "%d thread"
 msgid_plural "%d threads"
-msgstr[0] "(kopuru 1) %d hari"
-msgstr[1] "(kopuru 0, 2, 3, 4, 5, 6, 7, 8) %d hariak"
+msgstr[0] "%d hari"
+msgstr[1] "%d hari"
 
 #, c-format
 msgid "%d NUMA node"
 msgid_plural "%d NUMA nodes"
-msgstr[0] "(kopuru 1) %d NUMA nodo"
-msgstr[1] "(kopuru 0, 2, 3, 4, 5, 6, 7, 8) %d NUMA nodoak"
+msgstr[0] "%d NUMA nodo"
+msgstr[1] "%d NUMA nodo"
 
 #, c-format
 msgid "%s; %s across %s; %s"
@@ -3375,8 +3375,8 @@ msgstr ""
 #, c-format
 msgid "%lld sector"
 msgid_plural "%lld sectors"
-msgstr[0] "(kopuru 1) %lld sektorea"
-msgstr[1] "(kopuru 0, 2, 3, 4, 5, 6, 7, 8) %lld sektoreak"
+msgstr[0] "%lld sektore"
+msgstr[1] "%lld sektore"
 
 #, c-format
 msgid "%s=<tt>%s</tt>\n"
@@ -5212,3 +5212,356 @@ msgid ""
 msgstr ""
 "Datu-baseak HardInfo2tik deskargatzea. Hardwarearen xehetasunak eta "
 "benchmark-emaitzak ordenagailu honetan geratzen dira."
+
+msgid "VESA EDID"
+msgstr "VESA EDID"
+
+msgid "VESA E-EDID"
+msgstr "VESA E-EDID"
+
+msgid "EIA/CEA-861"
+msgstr "EIA/CEA-861"
+
+msgid "VESA DisplayID"
+msgstr "VESA DisplayID"
+
+msgid "VESA DisplayID 2.0"
+msgstr "VESA DisplayID 2.0"
+
+msgid "unknown"
+msgstr "ezezaguna"
+
+msgid "VESA EDID ETB"
+msgstr "VESA EDID ETB"
+
+msgid "VESA EDID STD"
+msgstr "VESA EDID STD"
+
+msgid "VESA EDID DTD"
+msgstr "VESA EDID DTD"
+
+msgid "EIA/CEA-861 DTD"
+msgstr "EIA/CEA-861 DTD"
+
+msgid "EIA/CEA-861 SVD"
+msgstr "EIA/CEA-861 SVD"
+
+msgid "DisplayID Type I"
+msgstr "DisplayID mota I"
+
+msgid "DisplayID Type VI"
+msgstr "DisplayID mota VI"
+
+msgid "DisplayID Type VII"
+msgstr "DisplayID mota VII"
+
+msgid "undefined"
+msgstr "zehaztu gabea"
+
+msgid "DVI"
+msgstr "DVI"
+
+msgid "HDMIa"
+msgstr "HDMIa"
+
+msgid "HDMIb"
+msgstr "HDMIb"
+
+msgid "MDDI"
+msgstr "MDDI"
+
+msgid "DisplayPort"
+msgstr "DisplayPort"
+
+msgid "DVI - Single Link"
+msgstr "DVI — esteka bakuna"
+
+msgid "DVI - Dual Link (Hi-Resolution)"
+msgstr "DVI — esteka bikoitza (bereizmen handia)"
+
+msgid "DVI - Dual Link (Hi-Color)"
+msgstr "DVI — esteka bikoitza (kolore-sakonera handia)"
+
+msgid "DVI for Consumer Electronics"
+msgstr "DVI kontsumorako elektronikan"
+
+msgid "PnD"
+msgstr "PnD"
+
+msgid "DFP"
+msgstr "DFP"
+
+msgid "OpenLDI - Single Link"
+msgstr "OpenLDI — esteka bakuna"
+
+msgid "OpenLDI - Dual Link"
+msgstr "OpenLDI — esteka bikoitza"
+
+msgid "OpenLDI for Consumer Electronics"
+msgstr "OpenLDI kontsumorako elektronikan"
+
+msgid "reserved"
+msgstr "erreseratuta"
+
+msgid "LPCM"
+msgstr "LPCM"
+
+msgid "AC-3"
+msgstr "AC-3"
+
+msgid "MPEG1 (layers 1 and 2)"
+msgstr "MPEG1 (1. eta 2. geruzak)"
+
+msgid "MPEG1 layer 3"
+msgstr "MPEG1 3. geruza"
+
+msgid "MPEG2"
+msgstr "MPEG2"
+
+msgid "AAC"
+msgstr "AAC"
+
+msgid "DTS"
+msgstr "DTS"
+
+msgid "ATRAC"
+msgstr "ATRAC"
+
+msgid "DSD"
+msgstr "DSD"
+
+msgid "DD+"
+msgstr "DD+"
+
+msgid "DTS-HD"
+msgstr "DTS-HD"
+
+msgid "MLP/Dolby TrueHD"
+msgstr "MLP/Dolby TrueHD"
+
+msgid "DST Audio"
+msgstr "DST Audio"
+
+msgid "WMA Pro"
+msgstr "WMA Pro"
+
+msgid "unknown type"
+msgstr "mota ezezaguna"
+
+msgid "audio"
+msgstr "audioa"
+
+msgid "video"
+msgstr "bideoa"
+
+msgid "vendor specific"
+msgstr "fabrikatzailearen espezifikoa"
+
+msgid "speaker allocation"
+msgstr "bozgorailuen esleipena"
+
+msgid "Product Identification (1.x)"
+msgstr "Produktuaren identifikazioa (1.x)"
+
+msgid "Display Parameters (1.x)"
+msgstr "Pantailaren parametroak (1.x)"
+
+msgid "Color Characteristics (1.x)"
+msgstr "Kolore-ezaugarriak (1.x)"
+
+msgid "Type I Timing - Detailed (1.x)"
+msgstr "I motako denboratze xehatua (1.x)"
+
+msgid "Type II Timing - Detailed (1.x)"
+msgstr "II motako denboratze xehatua (1.x)"
+
+msgid "Type III Timing - Short (1.x)"
+msgstr "III motako denboratze laburtua (1.x)"
+
+msgid "Type IV Timing - DMT ID Code (1.x)"
+msgstr "IV motako denboratzea — DMT kodea (1.x)"
+
+msgid "VESA Timing Standard (1.x)"
+msgstr "VESA denboratze-estandarra (1.x)"
+
+msgid "CEA Timing Standard (1.x)"
+msgstr "CEA denboratze-estandarra (1.x)"
+
+msgid "Video Timing Range (1.x)"
+msgstr "Bideo-denboratzeen tartea (1.x)"
+
+msgid "Product Serial Number (1.x)"
+msgstr "Produktuaren zenbaki seriala (1.x)"
+
+msgid "General Purpose ASCII String (1.x)"
+msgstr "Erabilera orokorreko ASCII katea (1.x)"
+
+msgid "Display Device Data (1.x)"
+msgstr "Bistaratze-gailuaren datuak (1.x)"
+
+msgid "Interface Power Sequencing (1.x)"
+msgstr "Interfazearen elikadura-segida (1.x)"
+
+msgid "Transfer Characteristics (1.x)"
+msgstr "Transferentzia-ezaugarriak (1.x)"
+
+msgid "Display Interface Data (1.x)"
+msgstr "Pantailaren interfazearen datuak (1.x)"
+
+msgid "Stereo Display Interface (1.x)"
+msgstr "Estereoskopiko pantailaren interfazea (1.x)"
+
+msgid "Type V Timing - Short (1.x)"
+msgstr "V motako denboratze laburtua (1.x)"
+
+msgid "Tiled Display Topology (1.x)"
+msgstr "Pantaila mosaikoaren topologia (1.x)"
+
+msgid "Type VI Timing - Detailed (1.x)"
+msgstr "VI motako denboratze xehatua (1.x)"
+
+msgid "Vendor specific (1.x)"
+msgstr "Fabrikatzailearen espezifikoa (1.x)"
+
+msgid "Product Identification"
+msgstr "Produktuaren identifikazioa"
+
+msgid "Display Parameters"
+msgstr "Pantailaren parametroak"
+
+msgid "Type VII - Detailed Timing"
+msgstr "VII mota — denboratze xehatua"
+
+msgid "Type VIII - Enumerated Timing Code"
+msgstr "VIII mota — zenbatutako denboratze-kodea"
+
+msgid "Type IX - Formula-based Timing"
+msgstr "IX mota — formula oinarritutako denboratzea"
+
+msgid "Dynamic Video Timing Range Limits"
+msgstr "Bideo-denboratzeen tarte dinamikoaren mugak"
+
+msgid "Display Interface Features"
+msgstr "Pantailaren interfazearen eginbideak"
+
+msgid "Stereo Display Interface"
+msgstr "Estereoskopiko pantailaren interfazea"
+
+msgid "Tiled Display Topology"
+msgstr "Pantaila mosaikoaren topologia"
+
+msgid "ContainerID"
+msgstr "ContainerID"
+
+msgid "Vendor specific"
+msgstr "Fabrikatzailearen espezifikoa"
+
+msgid "CTA DisplayID"
+msgstr "CTA DisplayID"
+
+msgid "timing extension"
+msgstr "denboratze-luzapena"
+
+msgid "EIA/CEA-861 extension (CEA-EXT)"
+msgstr "EIA/CEA-861 luzapena (CEA-EXT)"
+
+msgid "Video Timing Block extension (VTB-EXT)"
+msgstr "Bideo-denboratze blokearen luzapena (VTB-EXT)"
+
+msgid "EDID 2.0 extension"
+msgstr "EDID 2.0 luzapena"
+
+msgid "Display Information extension (DI-EXT)"
+msgstr "Pantaila-informazioaren luzapena (DI-EXT)"
+
+msgid "Localized String extension (LS-EXT)"
+msgstr "Kokatutako kateen luzapena (LS-EXT)"
+
+msgid "Digital Packet Video Link extension (DPVL-EXT)"
+msgstr "Paketedun bideo-konexio digitalaren luzapena (DPVL-EXT)"
+
+msgid "DisplayID"
+msgstr "DisplayID"
+
+msgid "display transfer characteristics data block"
+msgstr "pantailaren transferentzia-ezaugarrien datu-blokea"
+
+msgid "extension block map"
+msgstr "luzapen-blokeen mapa"
+
+msgid "manufacturer-defined extension/display device data block"
+msgstr "fabrikatzaileak zehaztutako luzapenaren/bistaratze-gailuaren datu-blokea"
+
+msgid "unknown block type"
+msgstr "bloke mota ezezaguna"
+
+msgid "display serial number"
+msgstr "pantailaren zenbaki seriala"
+
+msgid "unspecified text"
+msgstr "zehaztu gabeko testua"
+
+msgid "display range limits"
+msgstr "pantailaren tartearen mugak"
+
+msgid "display name"
+msgstr "pantailaren izena"
+
+msgid "additional white point"
+msgstr "zuri-puntu gehigarria"
+
+msgid "additional standard timing identifiers"
+msgstr "denboratze estandarren identifikatzaile gehigarriak"
+
+msgid "Display Color Management"
+msgstr "Pantailaren kolore-kudeaketa"
+
+msgid "CVT 3-byte timing codes"
+msgstr "3 byte-ko CVT denboratze-kodeak"
+
+msgid "additional standard timing"
+msgstr "denboratze estandar gehigarria"
+
+msgid "dummy"
+msgstr "betegailua"
+
+msgid "manufacturer reserved descriptor"
+msgstr "fabrikatzaileak erreseratutako deskriptorea"
+
+msgid "detailed timing descriptor"
+msgstr "denboratze deskriptore xehatua"
+
+msgid "-bit"
+msgstr "-bit"
+
+msgid "kbps"
+msgstr "kbit/s"
+
+msgid "Front left and right"
+msgstr "Aurreko ezkerra eta eskuina"
+
+msgid "Low-frequency effects"
+msgstr "Maiztasun baxuko efektuak"
+
+msgid "Front center"
+msgstr "Aurreko erdikoa"
+
+msgid "Rear left and right"
+msgstr "Atzeko ezkerra eta eskuina"
+
+msgid "Rear center"
+msgstr "Atzeko erdikoa"
+
+msgid "Hz"
+msgstr "Hz"
+
+msgid "cm"
+msgstr "cm"
+
+#, c-format
+msgid "model year %d"
+msgstr "%d urteko ekoizpena"
+
+#, c-format
+msgid "week %d of %d"
+msgstr "%d. astea, %d"

@@ -5142,3 +5142,356 @@ msgid ""
 msgstr ""
 "Ներբեռնեք տվյալների բազաները HardInfo2-ից։ Սարքավորումների մանրամասները և "
 "բենչմարկի արդյունքները մնում են այս համակարգչում։"
+
+msgid "VESA EDID"
+msgstr "VESA EDID"
+
+msgid "VESA E-EDID"
+msgstr "VESA E-EDID"
+
+msgid "EIA/CEA-861"
+msgstr "EIA/CEA-861"
+
+msgid "VESA DisplayID"
+msgstr "VESA DisplayID"
+
+msgid "VESA DisplayID 2.0"
+msgstr "VESA DisplayID 2.0"
+
+msgid "unknown"
+msgstr "անհայտ"
+
+msgid "VESA EDID ETB"
+msgstr "VESA EDID ETB"
+
+msgid "VESA EDID STD"
+msgstr "VESA EDID STD"
+
+msgid "VESA EDID DTD"
+msgstr "VESA EDID DTD"
+
+msgid "EIA/CEA-861 DTD"
+msgstr "EIA/CEA-861 DTD"
+
+msgid "EIA/CEA-861 SVD"
+msgstr "EIA/CEA-861 SVD"
+
+msgid "DisplayID Type I"
+msgstr "DisplayID տեսակ I"
+
+msgid "DisplayID Type VI"
+msgstr "DisplayID տեսակ VI"
+
+msgid "DisplayID Type VII"
+msgstr "DisplayID տեսակ VII"
+
+msgid "undefined"
+msgstr "չսահմանված"
+
+msgid "DVI"
+msgstr "DVI"
+
+msgid "HDMIa"
+msgstr "HDMIa"
+
+msgid "HDMIb"
+msgstr "HDMIb"
+
+msgid "MDDI"
+msgstr "MDDI"
+
+msgid "DisplayPort"
+msgstr "DisplayPort"
+
+msgid "DVI - Single Link"
+msgstr "DVI — միակապ"
+
+msgid "DVI - Dual Link (Hi-Resolution)"
+msgstr "DVI — կրկնակապ (բարձր լուծաչափ)"
+
+msgid "DVI - Dual Link (Hi-Color)"
+msgstr "DVI — կրկնակապ (գույնի բարձր խորություն)"
+
+msgid "DVI for Consumer Electronics"
+msgstr "DVI սպառողական էլեկտրոնիկայի"
+
+msgid "PnD"
+msgstr "PnD"
+
+msgid "DFP"
+msgstr "DFP"
+
+msgid "OpenLDI - Single Link"
+msgstr "OpenLDI — միակապ"
+
+msgid "OpenLDI - Dual Link"
+msgstr "OpenLDI — կրկնակապ"
+
+msgid "OpenLDI for Consumer Electronics"
+msgstr "OpenLDI սպառողական էլեկտրոնիկայի"
+
+msgid "reserved"
+msgstr "զբաղված"
+
+msgid "LPCM"
+msgstr "LPCM"
+
+msgid "AC-3"
+msgstr "AC-3"
+
+msgid "MPEG1 (layers 1 and 2)"
+msgstr "MPEG1 (1 և 2 շերտ)"
+
+msgid "MPEG1 layer 3"
+msgstr "MPEG1 3 շերտ"
+
+msgid "MPEG2"
+msgstr "MPEG2"
+
+msgid "AAC"
+msgstr "AAC"
+
+msgid "DTS"
+msgstr "DTS"
+
+msgid "ATRAC"
+msgstr "ATRAC"
+
+msgid "DSD"
+msgstr "DSD"
+
+msgid "DD+"
+msgstr "DD+"
+
+msgid "DTS-HD"
+msgstr "DTS-HD"
+
+msgid "MLP/Dolby TrueHD"
+msgstr "MLP/Dolby TrueHD"
+
+msgid "DST Audio"
+msgstr "DST Audio"
+
+msgid "WMA Pro"
+msgstr "WMA Pro"
+
+msgid "unknown type"
+msgstr "անհայտ տեսակ"
+
+msgid "audio"
+msgstr "ձայն"
+
+msgid "video"
+msgstr "տեսանյութ"
+
+msgid "vendor specific"
+msgstr "արտադրողին վերաբերող"
+
+msgid "speaker allocation"
+msgstr "բարձրախոսների բաշխում"
+
+msgid "Product Identification (1.x)"
+msgstr "Ապրանքի նույնականացում (1.x)"
+
+msgid "Display Parameters (1.x)"
+msgstr "Էկրանի պարամետրեր (1.x)"
+
+msgid "Color Characteristics (1.x)"
+msgstr "Գույնի բնութագրեր (1.x)"
+
+msgid "Type I Timing - Detailed (1.x)"
+msgstr "I տիպի մանրամասն ժամանակացույց (1.x)"
+
+msgid "Type II Timing - Detailed (1.x)"
+msgstr "II տիպի մանրամասն ժամանակացույց (1.x)"
+
+msgid "Type III Timing - Short (1.x)"
+msgstr "III տիպի կրճատ ժամանակացույց (1.x)"
+
+msgid "Type IV Timing - DMT ID Code (1.x)"
+msgstr "IV տիպի ժամանակացույց — DMT կոդ (1.x)"
+
+msgid "VESA Timing Standard (1.x)"
+msgstr "VESA ժամանակացույցի ստանդարտ (1.x)"
+
+msgid "CEA Timing Standard (1.x)"
+msgstr "CEA ժամանակացույցի ստանդարտ (1.x)"
+
+msgid "Video Timing Range (1.x)"
+msgstr "Տեսանյութի ժամանակացույցերի միջակայք (1.x)"
+
+msgid "Product Serial Number (1.x)"
+msgstr "Ապրանքի հաջորդական համար (1.x)"
+
+msgid "General Purpose ASCII String (1.x)"
+msgstr "Ընդհանուր նշանակության ASCII տող (1.x)"
+
+msgid "Display Device Data (1.x)"
+msgstr "Ցուցադրման սարքի տվյալներ (1.x)"
+
+msgid "Interface Power Sequencing (1.x)"
+msgstr "Ինտերֆեյսի սնուցման հաջորդականություն (1.x)"
+
+msgid "Transfer Characteristics (1.x)"
+msgstr "Փոխանցման բնութագրեր (1.x)"
+
+msgid "Display Interface Data (1.x)"
+msgstr "Էկրանի ինտերֆեյսի տվյալներ (1.x)"
+
+msgid "Stereo Display Interface (1.x)"
+msgstr "Ստերեո էկրանի ինտերֆեյս (1.x)"
+
+msgid "Type V Timing - Short (1.x)"
+msgstr "V տիպի կրճատ ժամանակացույց (1.x)"
+
+msgid "Tiled Display Topology (1.x)"
+msgstr "Խճանկար էկրանի տոպոլոգիա (1.x)"
+
+msgid "Type VI Timing - Detailed (1.x)"
+msgstr "VI տիպի մանրամասն ժամանակացույց (1.x)"
+
+msgid "Vendor specific (1.x)"
+msgstr "Արտադրողին վերաբերող (1.x)"
+
+msgid "Product Identification"
+msgstr "Ապրանքի նույնականացում"
+
+msgid "Display Parameters"
+msgstr "Էկրանի պարամետրեր"
+
+msgid "Type VII - Detailed Timing"
+msgstr "VII տիպ — մանրամասն ժամանակացույց"
+
+msgid "Type VIII - Enumerated Timing Code"
+msgstr "VIII տիպ — հաշվարկված ժամանակացույցի կոդ"
+
+msgid "Type IX - Formula-based Timing"
+msgstr "IX տիպ — բանաձևի հիման վրա ժամանակացույց"
+
+msgid "Dynamic Video Timing Range Limits"
+msgstr "Տեսանյութի ժամանակացույցերի դինամիկ միջակայքի սահմաններ"
+
+msgid "Display Interface Features"
+msgstr "Էկրանի ինտերֆեյսի հնարավորություններ"
+
+msgid "Stereo Display Interface"
+msgstr "Ստերեո էկրանի ինտերֆեյս"
+
+msgid "Tiled Display Topology"
+msgstr "Խճանկար էկրանի տոպոլոգիա"
+
+msgid "ContainerID"
+msgstr "ContainerID"
+
+msgid "Vendor specific"
+msgstr "Արտադրողին վերաբերող"
+
+msgid "CTA DisplayID"
+msgstr "CTA DisplayID"
+
+msgid "timing extension"
+msgstr "ժամանակացույցի ընդլայնում"
+
+msgid "EIA/CEA-861 extension (CEA-EXT)"
+msgstr "EIA/CEA-861 ընդլայնում (CEA-EXT)"
+
+msgid "Video Timing Block extension (VTB-EXT)"
+msgstr "Տեսանյութի ժամանակացույցի բլոկի ընդլայնում (VTB-EXT)"
+
+msgid "EDID 2.0 extension"
+msgstr "EDID 2.0 ընդլայնում"
+
+msgid "Display Information extension (DI-EXT)"
+msgstr "Էկրանի տվյալների ընդլայնում (DI-EXT)"
+
+msgid "Localized String extension (LS-EXT)"
+msgstr "Տեղայնացված տողերի ընդլայնում (LS-EXT)"
+
+msgid "Digital Packet Video Link extension (DPVL-EXT)"
+msgstr "Թվային փաթեթային տեսաալիքի ընդլայնում (DPVL-EXT)"
+
+msgid "DisplayID"
+msgstr "DisplayID"
+
+msgid "display transfer characteristics data block"
+msgstr "էկրանի փոխանցման բնութագրերի տվյալների բլոկ"
+
+msgid "extension block map"
+msgstr "ընդլայնումների բլոկների քարտեզ"
+
+msgid "manufacturer-defined extension/display device data block"
+msgstr "արտադրողի սահմանած ընդլայնման/ցուցադրման սարքի տվյալների բլոկ"
+
+msgid "unknown block type"
+msgstr "բլոկի անհայտ տեսակ"
+
+msgid "display serial number"
+msgstr "էկրանի հաջորդական համար"
+
+msgid "unspecified text"
+msgstr "չնշված տեքստ"
+
+msgid "display range limits"
+msgstr "էկրանի միջակայքի սահմաններ"
+
+msgid "display name"
+msgstr "էկրանի անուն"
+
+msgid "additional white point"
+msgstr "լրացուցիչ սպիտակ կետ"
+
+msgid "additional standard timing identifiers"
+msgstr "ստանդարտ ժամանակացույցերի լրացուցիչ ծածկագրեր"
+
+msgid "Display Color Management"
+msgstr "Էկրանի գույնի կառավարում"
+
+msgid "CVT 3-byte timing codes"
+msgstr "3 բայթանոց CVT ժամանակացույցի կոդեր"
+
+msgid "additional standard timing"
+msgstr "լրացուցիչ ստանդարտ ժամանակացույց"
+
+msgid "dummy"
+msgstr "լրիչ"
+
+msgid "manufacturer reserved descriptor"
+msgstr "արտադրողի զբաղեցրած նկարագրիչ"
+
+msgid "detailed timing descriptor"
+msgstr "մանրամասն ժամանակացույցի նկարագրիչ"
+
+msgid "-bit"
+msgstr "-bit"
+
+msgid "kbps"
+msgstr "կբիտ/վ"
+
+msgid "Front left and right"
+msgstr "Առջևի ձախ և աջ"
+
+msgid "Low-frequency effects"
+msgstr "Ցածր հաճախականության էֆեկտներ"
+
+msgid "Front center"
+msgstr "Առջևի կենտրոնական"
+
+msgid "Rear left and right"
+msgstr "Հետևի ձախ և աջ"
+
+msgid "Rear center"
+msgstr "Հետևի կենտրոնական"
+
+msgid "Hz"
+msgstr "Հց"
+
+msgid "cm"
+msgstr "սմ"
+
+#, c-format
+msgid "model year %d"
+msgstr "արտադրության տարին %d"
+
+#, c-format
+msgid "week %d of %d"
+msgstr "%d թվականի %d-րդ շաբաթ"

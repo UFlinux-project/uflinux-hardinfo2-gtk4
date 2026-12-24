@@ -5083,293 +5083,355 @@ msgstr ""
 "Veritabanlarını HardInfo2'den indirin. Donanım ayrıntıları ve referans test "
 "sonuçları bu bilgisayarda kalır."
 
-#~ msgid "Error"
-#~ msgstr "Hata"
+msgid "VESA EDID"
+msgstr "VESA EDID"
 
-#~ msgid "Warning"
-#~ msgstr "Uyarı"
+msgid "VESA E-EDID"
+msgstr "VESA E-EDID"
 
-#~ msgid "Fatal Error"
-#~ msgstr "Ölümcül Hata"
+msgid "EIA/CEA-861"
+msgstr "EIA/CEA-861"
 
-#~ msgid "user note attached to benchmark results. Group-MachineName-ServerReq"
-#~ msgstr ""
-#~ "karşılaştırma sonuçlarına eklenmiş kullanıcı notu. Grup-MakineAdı-"
-#~ "Sunucuİsteği"
+msgid "VESA DisplayID"
+msgstr "VESA DisplayID"
 
-#~ msgid ""
-#~ "User Note invalid (letters+numbers Group-MachineName-ServerReq)\n"
-#~ "User Note params are optional and usernote can be left blank.\n"
-#~ "Have only a group, group-MachineName and also a special request to server "
-#~ "for the return benchmark data from server\n"
-#~ msgstr ""
-#~ "Kullanıcı Notu geçersiz (harfler+rakamlar Grup-MakineAdı-Sunucuİsteği)\n"
-#~ "Kullanıcı Notu parametreleri isteğe bağlıdır ve kullanıcı notu boş "
-#~ "bırakılabilir.\n"
-#~ "Sadece bir grup, grup-makine adı ve sunucudan kıyaslama verilerinin "
-#~ "döndürülmesi için sunucuya özel bir istek ekleyin\n"
+msgid "VESA DisplayID 2.0"
+msgstr "VESA DisplayID 2.0"
 
-#~ msgid "Check Update Version"
-#~ msgstr "Güncelleme Sürümünü Kontrol Edin"
+msgid "unknown"
+msgstr "bilinmeyen"
 
-#~ msgid "System Information and Benchmark"
-#~ msgstr "Sistem Bilgileri ve Karşılaştırma"
+msgid "VESA EDID ETB"
+msgstr "VESA EDID ETB"
 
-#~ msgid ""
-#~ "HardInfo2 is free software; you can redistribute it and/or modify it "
-#~ "under the terms of the GNU General Public License as published by the "
-#~ "Free Software Foundation, version 2 or later.\n"
-#~ "\n"
-#~ "This program is distributed in the hope that it will be useful, but "
-#~ "WITHOUT ANY WARRANTY; without even the implied warranty of "
-#~ "MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General "
-#~ "Public License for more details.\n"
-#~ "\n"
-#~ "You should have received a copy of the GNU General Public License along "
-#~ "with this program; if not, write to the Free Software Foundation, Inc., "
-#~ "51 Franklin St, Fifth Floor, Boston, MA  02110-1301 USA"
-#~ msgstr ""
-#~ "HardInfo2 özgür bir yazılımdır; onu, Özgür Yazılım Vakfı tarafından "
-#~ "yayınlanan GNU Genel Kamu Lisansı'nın 2. veya sonraki sürümlerindeki "
-#~ "koşullar uyarınca yeniden dağıtabilir ve/veya değiştirebilirsiniz.\n"
-#~ "\n"
-#~ "Bu program yararlı olacağı umuduyla dağıtılmaktadır, ancak HERHANGİ BİR "
-#~ "GARANTİ OLMADAN; hatta TİCARİ ELVERİŞLİLİK veya BELİRLİ BİR AMACA "
-#~ "UYGUNLUK konusunda ima edilen bir garanti bile olmadan. Daha fazla "
-#~ "ayrıntı için GNU Genel Kamu Lisansı'na bakın.\n"
-#~ "\n"
-#~ "Bu programla birlikte GNU Genel Kamu Lisansı'nın bir kopyasını almış "
-#~ "olmanız gerekir; eğer almadıysanız, Free Software Foundation, Inc., 51 "
-#~ "Franklin St, Fifth Floor, Boston, MA 02110-1301 USA adresine yazın"
+msgid "VESA EDID STD"
+msgstr "VESA EDID STD"
 
-#~ msgid "_Synchronize"
-#~ msgstr "_Eşzamanla"
+msgid "VESA EDID DTD"
+msgstr "VESA EDID DTD"
 
-#~ msgid "HardInfo2 _Web Site"
-#~ msgstr "HardInfo2 _Web Sitesi"
+msgid "EIA/CEA-861 DTD"
+msgstr "EIA/CEA-861 DTD"
 
-#~ msgid "_Help - User Guide"
-#~ msgstr "_Yardım - Kullanıcı Kılavuzu"
+msgid "EIA/CEA-861 SVD"
+msgstr "EIA/CEA-861 SVD"
 
-#~ msgid "_Update HardInfo2"
-#~ msgstr "_HardInfo2'yi Güncelle"
+msgid "DisplayID Type I"
+msgstr "DisplayID Türü I"
 
-#~ msgid "_About HardInfo2"
-#~ msgstr "HardInfo2 _Hakkında"
+msgid "DisplayID Type VI"
+msgstr "DisplayID Türü VI"
 
-#~ msgid "Synchronize"
-#~ msgstr "Eşzamanla"
+msgid "DisplayID Type VII"
+msgstr "DisplayID Türü VII"
 
-#~ msgid "Search"
-#~ msgstr "Ara"
+msgid "undefined"
+msgstr "tanımsız"
 
-#~ msgid "Save File"
-#~ msgstr "Dosya Kaydet"
+msgid "DVI"
+msgstr "DVI"
 
-#~ msgid "Cannot create ReportContext. Programming bug?"
-#~ msgstr "ReportContext oluşturulamıyor. Hatalı programlama mı?"
+msgid "HDMIa"
+msgstr "HDMIa"
 
-#~ msgid "_No"
-#~ msgstr "_Hayır"
+msgid "HDMIb"
+msgstr "HDMIb"
 
-#~ msgid "_Open"
-#~ msgstr "_Aç"
+msgid "MDDI"
+msgstr "MDDI"
 
-#~ msgid "Open the report with your web browser?"
-#~ msgstr "Raporu web tarayıcınızla açın?"
+msgid "DisplayPort"
+msgstr "DisplayPort"
 
-#~ msgid "Generating report..."
-#~ msgstr "Rapor üretiliyor ..."
+msgid "DVI - Single Link"
+msgstr "DVI — tek bağlantı"
 
-#~ msgid "Report saved."
-#~ msgstr "Rapor kaydedildi."
+msgid "DVI - Dual Link (Hi-Resolution)"
+msgstr "DVI — çift bağlantı (yüksek çözünürlük)"
 
-#~ msgid "Error while creating the report."
-#~ msgstr "Rapor oluşturulurken hata oluştu."
+msgid "DVI - Dual Link (Hi-Color)"
+msgstr "DVI — çift bağlantı (yüksek renk derinliği)"
 
-#~ msgid ""
-#~ "<big><b>Generate Report</b></big>\n"
-#~ "Please choose the information that you wish to view in your report:"
-#~ msgstr ""
-#~ "<big><b>Rapor Oluştur</b></big>\n"
-#~ "Lütfen raporunuzda görmek istediğiniz bilgileri seçin:"
+msgid "DVI for Consumer Electronics"
+msgstr "DVI tüketici elektroniği için"
 
-#~ msgid "Select _None"
-#~ msgstr "Seçim _Yok"
+msgid "PnD"
+msgstr "PnD"
 
-#~ msgid "Select _All"
-#~ msgstr "_Tümünü Seç"
+msgid "DFP"
+msgstr "DFP"
 
-#~ msgid "_Cancel"
-#~ msgstr "İ_ptal"
+msgid "OpenLDI - Single Link"
+msgstr "OpenLDI — tek bağlantı"
 
-#~ msgid "_Generate"
-#~ msgstr "_Oluştur"
+msgid "OpenLDI - Dual Link"
+msgstr "OpenLDI — çift bağlantı"
 
-#~ msgid "Enter text to search, double-click to select all"
-#~ msgstr "Aramak istediğiniz metni girin, tümünü seçmek için çift tıklayın"
+msgid "OpenLDI for Consumer Electronics"
+msgstr "OpenLDI tüketici elektroniği için"
 
-#~ msgid "Search not available"
-#~ msgstr "Arama özelliği kullanılamıyor"
+msgid "reserved"
+msgstr "ayrılmış"
+
+msgid "LPCM"
+msgstr "LPCM"
+
+msgid "AC-3"
+msgstr "AC-3"
+
+msgid "MPEG1 (layers 1 and 2)"
+msgstr "MPEG1 (katman 1 ve 2)"
+
+msgid "MPEG1 layer 3"
+msgstr "MPEG1 katman 3"
+
+msgid "MPEG2"
+msgstr "MPEG2"
+
+msgid "AAC"
+msgstr "AAC"
+
+msgid "DTS"
+msgstr "DTS"
+
+msgid "ATRAC"
+msgstr "ATRAC"
+
+msgid "DSD"
+msgstr "DSD"
+
+msgid "DD+"
+msgstr "DD+"
+
+msgid "DTS-HD"
+msgstr "DTS-HD"
+
+msgid "MLP/Dolby TrueHD"
+msgstr "MLP/Dolby TrueHD"
+
+msgid "DST Audio"
+msgstr "DST Audio"
+
+msgid "WMA Pro"
+msgstr "WMA Pro"
+
+msgid "unknown type"
+msgstr "bilinmeyen tür"
+
+msgid "audio"
+msgstr "ses"
+
+msgid "video"
+msgstr "görüntü"
+
+msgid "vendor specific"
+msgstr "üreticiye özgü"
+
+msgid "speaker allocation"
+msgstr "hoparlör dağılımı"
+
+msgid "Product Identification (1.x)"
+msgstr "Ürün Kimliği (1.x)"
+
+msgid "Display Parameters (1.x)"
+msgstr "Ekran Parametreleri (1.x)"
+
+msgid "Color Characteristics (1.x)"
+msgstr "Renk Özellikleri (1.x)"
+
+msgid "Type I Timing - Detailed (1.x)"
+msgstr "Ayrıntılı Zamanlama Türü I (1.x)"
+
+msgid "Type II Timing - Detailed (1.x)"
+msgstr "Ayrıntılı Zamanlama Türü II (1.x)"
+
+msgid "Type III Timing - Short (1.x)"
+msgstr "Kısa Zamanlama Türü III (1.x)"
+
+msgid "Type IV Timing - DMT ID Code (1.x)"
+msgstr "Zamanlama Türü IV — DMT Kimlik Kodu (1.x)"
+
+msgid "VESA Timing Standard (1.x)"
+msgstr "VESA Zamanlama Standardı (1.x)"
+
+msgid "CEA Timing Standard (1.x)"
+msgstr "CEA Zamanlama Standardı (1.x)"
+
+msgid "Video Timing Range (1.x)"
+msgstr "Görüntü Zamanlama Aralığı (1.x)"
+
+msgid "Product Serial Number (1.x)"
+msgstr "Ürün Seri Numarası (1.x)"
+
+msgid "General Purpose ASCII String (1.x)"
+msgstr "Genel Amaçlı ASCII Dizgisi (1.x)"
+
+msgid "Display Device Data (1.x)"
+msgstr "Görüntü Aygıtı Verileri (1.x)"
+
+msgid "Interface Power Sequencing (1.x)"
+msgstr "Arayüz Güç Sıralaması (1.x)"
+
+msgid "Transfer Characteristics (1.x)"
+msgstr "Aktarım Özellikleri (1.x)"
+
+msgid "Display Interface Data (1.x)"
+msgstr "Ekran Arayüzü Verileri (1.x)"
+
+msgid "Stereo Display Interface (1.x)"
+msgstr "Stereoskopik Ekran Arayüzü (1.x)"
+
+msgid "Type V Timing - Short (1.x)"
+msgstr "Kısa Zamanlama Türü V (1.x)"
+
+msgid "Tiled Display Topology (1.x)"
+msgstr "Döşeme Ekran Topolojisi (1.x)"
+
+msgid "Type VI Timing - Detailed (1.x)"
+msgstr "Ayrıntılı Zamanlama Türü VI (1.x)"
+
+msgid "Vendor specific (1.x)"
+msgstr "Üreticiye Özgü (1.x)"
+
+msgid "Product Identification"
+msgstr "Ürün Kimliği"
+
+msgid "Display Parameters"
+msgstr "Ekran Parametreleri"
+
+msgid "Type VII - Detailed Timing"
+msgstr "Tür VII — ayrıntılı zamanlama"
+
+msgid "Type VIII - Enumerated Timing Code"
+msgstr "Tür VIII — numaralanmış zamanlama kodu"
+
+msgid "Type IX - Formula-based Timing"
+msgstr "Tür IX — formüle dayalı zamanlama"
+
+msgid "Dynamic Video Timing Range Limits"
+msgstr "Görüntü Zamanlama Dinamik Aralığı Sınırları"
+
+msgid "Display Interface Features"
+msgstr "Ekran Arayüzü Özellikleri"
+
+msgid "Stereo Display Interface"
+msgstr "Stereoskopik Ekran Arayüzü"
+
+msgid "Tiled Display Topology"
+msgstr "Döşeme Ekran Topolojisi"
+
+msgid "ContainerID"
+msgstr "ContainerID"
+
+msgid "Vendor specific"
+msgstr "Üreticiye Özgü"
+
+msgid "CTA DisplayID"
+msgstr "CTA DisplayID"
+
+msgid "timing extension"
+msgstr "zamanlama genişletmesi"
+
+msgid "EIA/CEA-861 extension (CEA-EXT)"
+msgstr "EIA/CEA-861 Genişletmesi (CEA-EXT)"
+
+msgid "Video Timing Block extension (VTB-EXT)"
+msgstr "Görüntü Zamanlama Bloğu Genişletmesi (VTB-EXT)"
+
+msgid "EDID 2.0 extension"
+msgstr "EDID 2.0 Genişletmesi"
+
+msgid "Display Information extension (DI-EXT)"
+msgstr "Ekran Bilgisi Genişletmesi (DI-EXT)"
+
+msgid "Localized String extension (LS-EXT)"
+msgstr "Yerelleştirilmiş Dizgi Genişletmesi (LS-EXT)"
+
+msgid "Digital Packet Video Link extension (DPVL-EXT)"
+msgstr "Sayısal Paketli Görüntü Bağlantısı Genişletmesi (DPVL-EXT)"
+
+msgid "DisplayID"
+msgstr "DisplayID"
+
+msgid "display transfer characteristics data block"
+msgstr "ekran aktarım özellikleri veri bloğu"
+
+msgid "extension block map"
+msgstr "genişletme bloğu eşlemi"
+
+msgid "manufacturer-defined extension/display device data block"
+msgstr "üretici tanımlı genişletme/görüntü aygıtı veri bloğu"
+
+msgid "unknown block type"
+msgstr "bilinmeyen blok türü"
+
+msgid "display serial number"
+msgstr "ekran seri numarası"
+
+msgid "unspecified text"
+msgstr "belirtilmemiş metin"
+
+msgid "display range limits"
+msgstr "ekran aralık sınırları"
+
+msgid "display name"
+msgstr "ekran adı"
+
+msgid "additional white point"
+msgstr "ek beyaz noktası"
+
+msgid "additional standard timing identifiers"
+msgstr "standart zamanlama ek tanımlayıcıları"
+
+msgid "Display Color Management"
+msgstr "Ekran Yönetimi"
+
+msgid "CVT 3-byte timing codes"
+msgstr "3 Baytlık CVT Zamanlama Kodları"
+
+msgid "additional standard timing"
+msgstr "ek standart zamanlama"
+
+msgid "dummy"
+msgstr "doldurma"
+
+msgid "manufacturer reserved descriptor"
+msgstr "üretici tarafından ayrılmış tanımlayıcı"
+
+msgid "detailed timing descriptor"
+msgstr "ayrıntılı zamanlama tanımlayıcısı"
+
+msgid "-bit"
+msgstr "-bit"
+
+msgid "kbps"
+msgstr "kbit/s"
+
+msgid "Front left and right"
+msgstr "Ön Sol ve Sağ"
+
+msgid "Low-frequency effects"
+msgstr "Düşük Frekans Etkileri"
+
+msgid "Front center"
+msgstr "Ön Orta"
+
+msgid "Rear left and right"
+msgstr "Arka Sol ve Sağ"
+
+msgid "Rear center"
+msgstr "Arka Orta"
+
+msgid "Hz"
+msgstr "Hz"
+
+msgid "cm"
+msgstr "cm"
 
 #, c-format
-#~ msgid "%s - System Information and Benchmark"
-#~ msgstr "%s - Sistem Bilgileri ve Karşılaştırma"
+msgid "model year %d"
+msgstr "üretim yılı %d"
 
 #, c-format
-#~ msgid ""
-#~ "<b>Hardinfo2 not packaged correctly</b>\n"
-#~ "\n"
-#~ "Missing packages:\n"
-#~ "\n"
-#~ "%s\n"
-#~ "\n"
-#~ "Please fix by installing manually"
-#~ msgstr ""
-#~ "<b>Hardinfo2 doğru şekilde paketlenmemiş</b>\n"
-#~ "\n"
-#~ "Eksik paketler:\n"
-#~ "\n"
-#~ "%s\n"
-#~ "\n"
-#~ "Lütfen manuel olarak yükleyerek düzeltin"
-
-#~ msgid "Copy selected row"
-#~ msgstr "Seçili satırı kopyala"
-
-#~ msgid "Copy all rows"
-#~ msgstr "Tüm satırları kopyala"
-
-#~ msgid "Copy all text"
-#~ msgstr "Tüm metni kopyala"
-
-#, c-format
-#~ msgid "<b>%s → Summary</b>"
-#~ msgstr "<b>%s → Özet</b>"
-
-#~ msgid "Updating..."
-#~ msgstr "Güncelleniyor..."
-
-#~ msgid ""
-#~ "<big><b>Synchronize with Central Database</b></big>\n"
-#~ "The following information may be synchronized\n"
-#~ "with the HardInfo2 central database."
-#~ msgstr ""
-#~ "<big><b>Merkez Veritabanı ile Eşzamanla</b></big>\n"
-#~ "Aşağıdaki bilgiler HardInfo2 merkezi veri tabanı ile eşzamanlanır."
-
-#~ msgid ""
-#~ "<big><b>Synchronizing</b></big>\n"
-#~ "This may take some time."
-#~ msgstr ""
-#~ "<big><b>Eşzamanlanıyor</b></big>\n"
-#~ "Bu biraz zaman alabilir."
-
-#~ msgid "(canceled)"
-#~ msgstr "(iptal edildi)"
-
-#~ msgid "(failed)"
-#~ msgstr "(hatalı)"
-
-#~ msgid "Send benchmark results"
-#~ msgstr "Karşılaştırma sonucunu gönder"
-
-#~ msgid "User Note "
-#~ msgstr "Kullanıcı Notu "
-
-#~ msgid "Leave it default/blank or see "
-#~ msgstr "Varsayılan/boş bırakın veya bakın "
-
-#~ msgid "User Guide"
-#~ msgstr "Kullanıcı Kılavuzu"
-
-#~ msgid "Privacy Policy"
-#~ msgstr "Gizlilik İlkesi"
-
-#, c-format
-#~ msgid "Synchronizing: %s"
-#~ msgstr "Eşitleniyor: %s"
-
-#, c-format
-#~ msgid "Benchmarking: <b>%s</b>."
-#~ msgstr "Karşılaştırılıyor: <b>%s</b>."
-
-#, c-format
-#~ msgid "Benchmarking: %s"
-#~ msgstr "Karşılaştırma: %s"
-
-#~ msgid ""
-#~ "Please do not move your mouse\n"
-#~ "or press any keys."
-#~ msgstr ""
-#~ "Lütfen farenizi hareket ettirmeyin\n"
-#~ "veya herhangi bir tuşa basmayın."
-
-#~ msgid "Receive benchmark results"
-#~ msgstr "Karşılaştırma sonuçlarını al"
-
-#~ msgid "Generate _Report"
-#~ msgstr "_Rapor Oluştur"
-
-#~ msgid "Synchronize on startup"
-#~ msgstr "Başlangıçta senkronize et"
-
-#~ msgid "_Side Panel"
-#~ msgstr "Yan Panel"
-
-#~ msgid "_Toolbar"
-#~ msgstr "_Araç Çubuğu"
-
-#~ msgid "_Theme"
-#~ msgstr "_Tema"
-
-#~ msgid "Disable Theme"
-#~ msgstr "Temayı Devre Dışı Bırak"
-
-#~ msgid "Theme Motherboard"
-#~ msgstr "Tema Anakart"
-
-#~ msgid "Theme Graffiti"
-#~ msgstr "Tema Grafiti"
-
-#~ msgid "Theme Anime PC"
-#~ msgstr "Tema Anime Bilgisayar"
-
-#~ msgid "Theme Tux Star"
-#~ msgstr "Tema Tux Yıldızı"
-
-#~ msgid "Theme PixArt"
-#~ msgstr "Tema PixArt"
-
-#~ msgid "Theme Silicon"
-#~ msgstr "Tema Silikon"
-
-#~ msgid "_Information"
-#~ msgstr "_Bilgi"
-
-#~ msgid "_View"
-#~ msgstr "_Görünüm"
-
-#~ msgid "_Help"
-#~ msgstr "_Yardım"
-
-#~ msgid "Report"
-#~ msgstr "Rapor"
-
-#~ msgid "Update"
-#~ msgstr "Güncelleme"
-
-#~ msgid "_Save"
-#~ msgstr "_Kaydet"
-
-#~ msgid "Picture copied to clipboard"
-#~ msgstr "Resim panoya kopyalandı"
-
-#~ msgid "Could not capture picture"
-#~ msgstr "Fotoğraf çekilemedi"
-
-#~ msgid "Copy as picture"
-#~ msgstr "Resim olarak kopyala"
-
-#~ msgid "Stop"
-#~ msgstr "Durdur"
+msgid "week %d of %d"
+msgstr "%d/%d haftası"

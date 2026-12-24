@@ -5128,3 +5128,356 @@ msgid ""
 msgstr ""
 "Soo deji keydka xogta ee HardInfo2. Faahfaahinta qalabka iyo natiijooyinka "
 "benchmark waxay ku sii jiraan kombuyuutarkan."
+
+msgid "VESA EDID"
+msgstr "VESA EDID"
+
+msgid "VESA E-EDID"
+msgstr "VESA E-EDID"
+
+msgid "EIA/CEA-861"
+msgstr "EIA/CEA-861"
+
+msgid "VESA DisplayID"
+msgstr "VESA DisplayID"
+
+msgid "VESA DisplayID 2.0"
+msgstr "VESA DisplayID 2.0"
+
+msgid "unknown"
+msgstr "aan la aqoon"
+
+msgid "VESA EDID ETB"
+msgstr "VESA EDID ETB"
+
+msgid "VESA EDID STD"
+msgstr "VESA EDID STD"
+
+msgid "VESA EDID DTD"
+msgstr "VESA EDID DTD"
+
+msgid "EIA/CEA-861 DTD"
+msgstr "EIA/CEA-861 DTD"
+
+msgid "EIA/CEA-861 SVD"
+msgstr "EIA/CEA-861 SVD"
+
+msgid "DisplayID Type I"
+msgstr "Nooca DisplayID I"
+
+msgid "DisplayID Type VI"
+msgstr "Nooca DisplayID VI"
+
+msgid "DisplayID Type VII"
+msgstr "Nooca DisplayID VII"
+
+msgid "undefined"
+msgstr "aan la cayimin"
+
+msgid "DVI"
+msgstr "DVI"
+
+msgid "HDMIa"
+msgstr "HDMIa"
+
+msgid "HDMIb"
+msgstr "HDMIb"
+
+msgid "MDDI"
+msgstr "MDDI"
+
+msgid "DisplayPort"
+msgstr "DisplayPort"
+
+msgid "DVI - Single Link"
+msgstr "DVI — xiriir keliya"
+
+msgid "DVI - Dual Link (Hi-Resolution)"
+msgstr "DVI — xiriir laba jibaaran (miiran sare)"
+
+msgid "DVI - Dual Link (Hi-Color)"
+msgstr "DVI — xiriir laba jibaaran (qoto dheer oo midab)"
+
+msgid "DVI for Consumer Electronics"
+msgstr "DVI ee elektaroonigga isticmaalaha"
+
+msgid "PnD"
+msgstr "PnD"
+
+msgid "DFP"
+msgstr "DFP"
+
+msgid "OpenLDI - Single Link"
+msgstr "OpenLDI — xiriir keliya"
+
+msgid "OpenLDI - Dual Link"
+msgstr "OpenLDI — xiriir laba jibaaran"
+
+msgid "OpenLDI for Consumer Electronics"
+msgstr "OpenLDI ee elektaroonigga isticmaalaha"
+
+msgid "reserved"
+msgstr "la keydiyay"
+
+msgid "LPCM"
+msgstr "LPCM"
+
+msgid "AC-3"
+msgstr "AC-3"
+
+msgid "MPEG1 (layers 1 and 2)"
+msgstr "MPEG1 ( lakabyada 1 iyo 2)"
+
+msgid "MPEG1 layer 3"
+msgstr "MPEG1 lakabka 3"
+
+msgid "MPEG2"
+msgstr "MPEG2"
+
+msgid "AAC"
+msgstr "AAC"
+
+msgid "DTS"
+msgstr "DTS"
+
+msgid "ATRAC"
+msgstr "ATRAC"
+
+msgid "DSD"
+msgstr "DSD"
+
+msgid "DD+"
+msgstr "DD+"
+
+msgid "DTS-HD"
+msgstr "DTS-HD"
+
+msgid "MLP/Dolby TrueHD"
+msgstr "MLP/Dolby TrueHD"
+
+msgid "DST Audio"
+msgstr "DST Audio"
+
+msgid "WMA Pro"
+msgstr "WMA Pro"
+
+msgid "unknown type"
+msgstr "nooc aan la aqoon"
+
+msgid "audio"
+msgstr "cod"
+
+msgid "video"
+msgstr "fiidiyow"
+
+msgid "vendor specific"
+msgstr "gaar ah soo saaraha"
+
+msgid "speaker allocation"
+msgstr "qaybinta ku hadaaqa"
+
+msgid "Product Identification (1.x)"
+msgstr "Aqoonsiga badeecada (1.x)"
+
+msgid "Display Parameters (1.x)"
+msgstr "Habaynta shaashadda (1.x)"
+
+msgid "Color Characteristics (1.x)"
+msgstr "Sifooyinka midabka (1.x)"
+
+msgid "Type I Timing - Detailed (1.x)"
+msgstr "Waqti faahfaahsan nooca I (1.x)"
+
+msgid "Type II Timing - Detailed (1.x)"
+msgstr "Waqti faahfaahsan nooca II (1.x)"
+
+msgid "Type III Timing - Short (1.x)"
+msgstr "Waqti la soo koobay nooca III (1.x)"
+
+msgid "Type IV Timing - DMT ID Code (1.x)"
+msgstr "Waqti nooca IV — koodh DMT (1.x)"
+
+msgid "VESA Timing Standard (1.x)"
+msgstr "Heerka waqtiga VESA (1.x)"
+
+msgid "CEA Timing Standard (1.x)"
+msgstr "Heerka waqtiga CEA (1.x)"
+
+msgid "Video Timing Range (1.x)"
+msgstr "Baaxadda waqtiyada fiidiyowga (1.x)"
+
+msgid "Product Serial Number (1.x)"
+msgstr "Lambarka taxanaha badeecada (1.x)"
+
+msgid "General Purpose ASCII String (1.x)"
+msgstr "Xariiq ASCII oo isticmaal guud (1.x)"
+
+msgid "Display Device Data (1.x)"
+msgstr "Xogta aaladda muujinta (1.x)"
+
+msgid "Interface Power Sequencing (1.x)"
+msgstr "Hordhaca quwada wejiga (1.x)"
+
+msgid "Transfer Characteristics (1.x)"
+msgstr "Sifooyinka gudbinta (1.x)"
+
+msgid "Display Interface Data (1.x)"
+msgstr "Xogta wejiga shaashadda (1.x)"
+
+msgid "Stereo Display Interface (1.x)"
+msgstr "Wejiga shaashadda stereoscopic (1.x)"
+
+msgid "Type V Timing - Short (1.x)"
+msgstr "Waqti la soo koobay nooca V (1.x)"
+
+msgid "Tiled Display Topology (1.x)"
+msgstr "Qaabdhismeedka shaashadda qaababka (1.x)"
+
+msgid "Type VI Timing - Detailed (1.x)"
+msgstr "Waqti faahfaahsan nooca VI (1.x)"
+
+msgid "Vendor specific (1.x)"
+msgstr "Gaar ah soo saaraha (1.x)"
+
+msgid "Product Identification"
+msgstr "Aqoonsiga badeecada"
+
+msgid "Display Parameters"
+msgstr "Habaynta shaashadda"
+
+msgid "Type VII - Detailed Timing"
+msgstr "Nooca VII — waqti faahfaahsan"
+
+msgid "Type VIII - Enumerated Timing Code"
+msgstr "Nooca VIII — koodh waqti la tiriyay"
+
+msgid "Type IX - Formula-based Timing"
+msgstr "Nooca IX — waqti ku salaysan formula"
+
+msgid "Dynamic Video Timing Range Limits"
+msgstr "Xadka baaxadda dhaqdhaqaaqa ee waqtiyada fiidiyowga"
+
+msgid "Display Interface Features"
+msgstr "Astaamaha wejiga shaashadda"
+
+msgid "Stereo Display Interface"
+msgstr "Wejiga shaashadda stereoscopic"
+
+msgid "Tiled Display Topology"
+msgstr "Qaabdhismeedka shaashadda qaababka"
+
+msgid "ContainerID"
+msgstr "ContainerID"
+
+msgid "Vendor specific"
+msgstr "Gaar ah soo saaraha"
+
+msgid "CTA DisplayID"
+msgstr "CTA DisplayID"
+
+msgid "timing extension"
+msgstr "balaadhinta waqtiga"
+
+msgid "EIA/CEA-861 extension (CEA-EXT)"
+msgstr "Balaadhinta EIA/CEA-861 (CEA-EXT)"
+
+msgid "Video Timing Block extension (VTB-EXT)"
+msgstr "Balaadhinta xirmada waqtiyada fiidiyowga (VTB-EXT)"
+
+msgid "EDID 2.0 extension"
+msgstr "Balaadhinta EDID 2.0"
+
+msgid "Display Information extension (DI-EXT)"
+msgstr "Balaadhinta macluumaadka shaashadda (DI-EXT)"
+
+msgid "Localized String extension (LS-EXT)"
+msgstr "Balaadhinta xarigga la dejiyay (LS-EXT)"
+
+msgid "Digital Packet Video Link extension (DPVL-EXT)"
+msgstr "Balaadhinta xiriirka fiidiyowga dhijitaalka ah (DPVL-EXT)"
+
+msgid "DisplayID"
+msgstr "DisplayID"
+
+msgid "display transfer characteristics data block"
+msgstr "xirmada xogta sifooyinka gudbinta shaashadda"
+
+msgid "extension block map"
+msgstr "khariidaynta xirmooyinka balaadhinta"
+
+msgid "manufacturer-defined extension/display device data block"
+msgstr "xirmada xogta uu soo saaruhu cayimay ee balaadhinta/aaladda muujinta"
+
+msgid "unknown block type"
+msgstr "nooc xirmo aan la aqoon"
+
+msgid "display serial number"
+msgstr "lambarka taxanaha shaashadda"
+
+msgid "unspecified text"
+msgstr "qoraal aan la cayimin"
+
+msgid "display range limits"
+msgstr "xadka baaxadda shaashadda"
+
+msgid "display name"
+msgstr "magaca shaashadda"
+
+msgid "additional white point"
+msgstr "dhibic caddaan ah oo dheeraad ah"
+
+msgid "additional standard timing identifiers"
+msgstr "aqoonsiyayaal dheeraad ah ee waqtiyada caadiga ah"
+
+msgid "Display Color Management"
+msgstr "Maaraynta midabka shaashadda"
+
+msgid "CVT 3-byte timing codes"
+msgstr "Koodhka waqtiga CVT ee 3 byte"
+
+msgid "additional standard timing"
+msgstr "waqti caadi ah oo dheeraad ah"
+
+msgid "dummy"
+msgstr "buuxin"
+
+msgid "manufacturer reserved descriptor"
+msgstr "sharraxaadda uu soo saaruhu keydiyay"
+
+msgid "detailed timing descriptor"
+msgstr "sharraxaadda waqtiga faahfaahsan"
+
+msgid "-bit"
+msgstr "-bit"
+
+msgid "kbps"
+msgstr "kbit/s"
+
+msgid "Front left and right"
+msgstr "Hore bidix iyo midig"
+
+msgid "Low-frequency effects"
+msgstr "Saamaynta inta hoose"
+
+msgid "Front center"
+msgstr "Hore dhexe"
+
+msgid "Rear left and right"
+msgstr "Dambe bidix iyo midig"
+
+msgid "Rear center"
+msgstr "Dambe dhexe"
+
+msgid "Hz"
+msgstr "Hz"
+
+msgid "cm"
+msgstr "cm"
+
+#, c-format
+msgid "model year %d"
+msgstr "sanadka soo saarista %d"
+
+#, c-format
+msgid "week %d of %d"
+msgstr "todobaadka %d ee %d"

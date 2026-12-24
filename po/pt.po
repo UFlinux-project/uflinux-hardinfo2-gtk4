@@ -5130,294 +5130,355 @@ msgstr ""
 "Descarregar bases de dados do HardInfo2. Os detalhes de hardware e os "
 "resultados de benchmark permanecem neste computador."
 
-#~ msgid "Error"
-#~ msgstr "Erro"
+msgid "VESA EDID"
+msgstr "VESA EDID"
 
-#~ msgid "Warning"
-#~ msgstr "Aviso"
+msgid "VESA E-EDID"
+msgstr "VESA E-EDID"
 
-#~ msgid "Fatal Error"
-#~ msgstr "Erro fatal"
+msgid "EIA/CEA-861"
+msgstr "EIA/CEA-861"
 
-#~ msgid "user note attached to benchmark results. Group-MachineName-ServerReq"
-#~ msgstr ""
-#~ "Nota do utilizador anexada aos resultados do teste de referência. Grupo-"
-#~ "NomeDaMáquina-RequisitosDoServidor"
+msgid "VESA DisplayID"
+msgstr "VESA DisplayID"
 
-#~ msgid ""
-#~ "User Note invalid (letters+numbers Group-MachineName-ServerReq)\n"
-#~ "User Note params are optional and usernote can be left blank.\n"
-#~ "Have only a group, group-MachineName and also a special request to server "
-#~ "for the return benchmark data from server\n"
-#~ msgstr ""
-#~ "Observação do usuário: inválida (letras+números, Grupo-NomeDaMáquina-"
-#~ "SolicitaçãoAoServidor)\n"
-#~ "Os parâmetros da observação do usuário são opcionais e o campo de "
-#~ "observação pode ser deixado em branco.\n"
-#~ "Pode conter apenas um grupo, Grupo-NomeDaMáquina e também uma solicitação "
-#~ "especial ao servidor para obter os dados de referência do servidor\n"
+msgid "VESA DisplayID 2.0"
+msgstr "VESA DisplayID 2.0"
 
-#~ msgid "Check Update Version"
-#~ msgstr "Verificar versão de atualização"
+msgid "unknown"
+msgstr "desconhecido"
 
-#~ msgid "System Information and Benchmark"
-#~ msgstr "Informações do Sistema e Testes de Desempenho"
+msgid "VESA EDID ETB"
+msgstr "VESA EDID ETB"
 
-#~ msgid ""
-#~ "HardInfo2 is free software; you can redistribute it and/or modify it "
-#~ "under the terms of the GNU General Public License as published by the "
-#~ "Free Software Foundation, version 2 or later.\n"
-#~ "\n"
-#~ "This program is distributed in the hope that it will be useful, but "
-#~ "WITHOUT ANY WARRANTY; without even the implied warranty of "
-#~ "MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General "
-#~ "Public License for more details.\n"
-#~ "\n"
-#~ "You should have received a copy of the GNU General Public License along "
-#~ "with this program; if not, write to the Free Software Foundation, Inc., "
-#~ "51 Franklin St, Fifth Floor, Boston, MA  02110-1301 USA"
-#~ msgstr ""
-#~ "O HardInfo2 é um software livre; você pode redistribuí-lo e/ou modificá-"
-#~ "lo sob os termos da GNU General Public License, conforme publicada pela "
-#~ "Free Software Foundation, versão 2 ou posterior.\n"
-#~ "\n"
-#~ "Este programa é distribuído com a esperança de que seja útil, mas SEM "
-#~ "NENHUMA GARANTIA; nem mesmo a garantia implícita de COMERCIALIZAÇÃO ou "
-#~ "ADEQUAÇÃO A UM FIM ESPECÍFICO. Consulte a GNU General Public License para "
-#~ "obter mais detalhes.\n"
-#~ "\n"
-#~ "Você deve ter recebido uma cópia da GNU General Public License juntamente "
-#~ "com este programa; caso contrário, escreva para a Free Software "
-#~ "Foundation, Inc., 51 Franklin St, Fifth Floor, Boston, MA 02110-1301 USA"
+msgid "VESA EDID STD"
+msgstr "VESA EDID STD"
 
-#~ msgid "_Synchronize"
-#~ msgstr "_Sincronizar"
+msgid "VESA EDID DTD"
+msgstr "VESA EDID DTD"
 
-#~ msgid "HardInfo2 _Web Site"
-#~ msgstr "HardInfo2 – Site na Web"
+msgid "EIA/CEA-861 DTD"
+msgstr "EIA/CEA-861 DTD"
 
-#~ msgid "_Help - User Guide"
-#~ msgstr "Ajuda - Guia do utilizador"
+msgid "EIA/CEA-861 SVD"
+msgstr "EIA/CEA-861 SVD"
 
-#~ msgid "_Update HardInfo2"
-#~ msgstr "Atualizar o HardInfo2"
+msgid "DisplayID Type I"
+msgstr "Tipo de DisplayID I"
 
-#~ msgid "_About HardInfo2"
-#~ msgstr "_Acerca do Hardinfo"
+msgid "DisplayID Type VI"
+msgstr "Tipo de DisplayID VI"
 
-#~ msgid "Synchronize"
-#~ msgstr "Sincronizar"
+msgid "DisplayID Type VII"
+msgstr "Tipo de DisplayID VII"
 
-#~ msgid "Search"
-#~ msgstr "Pesquisar"
+msgid "undefined"
+msgstr "não definido"
 
-#~ msgid "Save File"
-#~ msgstr "Guardar ficheiro"
+msgid "DVI"
+msgstr "DVI"
 
-#~ msgid "Cannot create ReportContext. Programming bug?"
-#~ msgstr "Não é possível criar ReportContext. Erro de programação?"
+msgid "HDMIa"
+msgstr "HDMIa"
 
-#~ msgid "_No"
-#~ msgstr "_Não"
+msgid "HDMIb"
+msgstr "HDMIb"
 
-#~ msgid "_Open"
-#~ msgstr "_Abrir"
+msgid "MDDI"
+msgstr "MDDI"
 
-#~ msgid "Open the report with your web browser?"
-#~ msgstr "Abrir o relatório com o seu navegador da web?"
+msgid "DisplayPort"
+msgstr "DisplayPort"
 
-#~ msgid "Generating report..."
-#~ msgstr "A gerar relatório ..."
+msgid "DVI - Single Link"
+msgstr "DVI — ligação única"
 
-#~ msgid "Report saved."
-#~ msgstr "Relatório guardado."
+msgid "DVI - Dual Link (Hi-Resolution)"
+msgstr "DVI — ligação dupla (alta resolução)"
 
-#~ msgid "Error while creating the report."
-#~ msgstr "Erro ao criar o relatório."
+msgid "DVI - Dual Link (Hi-Color)"
+msgstr "DVI — ligação dupla (alta profundidade de cor)"
 
-#~ msgid ""
-#~ "<big><b>Generate Report</b></big>\n"
-#~ "Please choose the information that you wish to view in your report:"
-#~ msgstr ""
-#~ "<big><b>Gerar relatório</big>\n"
-#~ "Escolha a informação que quer visualizar no seu relatório:"
+msgid "DVI for Consumer Electronics"
+msgstr "DVI para eletrónica de consumo"
 
-#~ msgid "Select _None"
-#~ msgstr "Selecionar_Nenhuma"
+msgid "PnD"
+msgstr "PnD"
 
-#~ msgid "Select _All"
-#~ msgstr "Selecionar_tudo"
+msgid "DFP"
+msgstr "DFP"
 
-#~ msgid "_Cancel"
-#~ msgstr "_Cancelar"
+msgid "OpenLDI - Single Link"
+msgstr "OpenLDI — ligação única"
 
-#~ msgid "_Generate"
-#~ msgstr "_Gerar"
+msgid "OpenLDI - Dual Link"
+msgstr "OpenLDI — ligação dupla"
 
-#~ msgid "Enter text to search, double-click to select all"
-#~ msgstr ""
-#~ "Digite o texto para pesquisar, clique duas vezes para selecionar tudo"
+msgid "OpenLDI for Consumer Electronics"
+msgstr "OpenLDI para eletrónica de consumo"
 
-#~ msgid "Search not available"
-#~ msgstr "Pesquisa indisponível"
+msgid "reserved"
+msgstr "reservado"
+
+msgid "LPCM"
+msgstr "LPCM"
+
+msgid "AC-3"
+msgstr "AC-3"
+
+msgid "MPEG1 (layers 1 and 2)"
+msgstr "MPEG1 (camadas 1 e 2)"
+
+msgid "MPEG1 layer 3"
+msgstr "MPEG1 camada 3"
+
+msgid "MPEG2"
+msgstr "MPEG2"
+
+msgid "AAC"
+msgstr "AAC"
+
+msgid "DTS"
+msgstr "DTS"
+
+msgid "ATRAC"
+msgstr "ATRAC"
+
+msgid "DSD"
+msgstr "DSD"
+
+msgid "DD+"
+msgstr "DD+"
+
+msgid "DTS-HD"
+msgstr "DTS-HD"
+
+msgid "MLP/Dolby TrueHD"
+msgstr "MLP/Dolby TrueHD"
+
+msgid "DST Audio"
+msgstr "DST Audio"
+
+msgid "WMA Pro"
+msgstr "WMA Pro"
+
+msgid "unknown type"
+msgstr "tipo desconhecido"
+
+msgid "audio"
+msgstr "áudio"
+
+msgid "video"
+msgstr "vídeo"
+
+msgid "vendor specific"
+msgstr "específico do fabricante"
+
+msgid "speaker allocation"
+msgstr "afetação de colunas"
+
+msgid "Product Identification (1.x)"
+msgstr "Identificação do produto (1.x)"
+
+msgid "Display Parameters (1.x)"
+msgstr "Parâmetros do ecrã (1.x)"
+
+msgid "Color Characteristics (1.x)"
+msgstr "Características de cor (1.x)"
+
+msgid "Type I Timing - Detailed (1.x)"
+msgstr "Temporização detalhada do tipo I (1.x)"
+
+msgid "Type II Timing - Detailed (1.x)"
+msgstr "Temporização detalhada do tipo II (1.x)"
+
+msgid "Type III Timing - Short (1.x)"
+msgstr "Temporização resumida do tipo III (1.x)"
+
+msgid "Type IV Timing - DMT ID Code (1.x)"
+msgstr "Temporização do tipo IV — código DMT (1.x)"
+
+msgid "VESA Timing Standard (1.x)"
+msgstr "Norma de temporização VESA (1.x)"
+
+msgid "CEA Timing Standard (1.x)"
+msgstr "Norma de temporização CEA (1.x)"
+
+msgid "Video Timing Range (1.x)"
+msgstr "Intervalo de temporizações de vídeo (1.x)"
+
+msgid "Product Serial Number (1.x)"
+msgstr "Número de série do produto (1.x)"
+
+msgid "General Purpose ASCII String (1.x)"
+msgstr "Cadeia de caracteres ASCII de uso geral (1.x)"
+
+msgid "Display Device Data (1.x)"
+msgstr "Dados do dispositivo de visualização (1.x)"
+
+msgid "Interface Power Sequencing (1.x)"
+msgstr "Sequência de alimentação da interface (1.x)"
+
+msgid "Transfer Characteristics (1.x)"
+msgstr "Características de transferência (1.x)"
+
+msgid "Display Interface Data (1.x)"
+msgstr "Dados da interface do ecrã (1.x)"
+
+msgid "Stereo Display Interface (1.x)"
+msgstr "Interface do ecrã estéreo (1.x)"
+
+msgid "Type V Timing - Short (1.x)"
+msgstr "Temporização resumida do tipo V (1.x)"
+
+msgid "Tiled Display Topology (1.x)"
+msgstr "Topologia do ecrã em mosaico (1.x)"
+
+msgid "Type VI Timing - Detailed (1.x)"
+msgstr "Temporização detalhada do tipo VI (1.x)"
+
+msgid "Vendor specific (1.x)"
+msgstr "Específico do fabricante (1.x)"
+
+msgid "Product Identification"
+msgstr "Identificação do produto"
+
+msgid "Display Parameters"
+msgstr "Parâmetros do ecrã"
+
+msgid "Type VII - Detailed Timing"
+msgstr "Tipo VII — temporização detalhada"
+
+msgid "Type VIII - Enumerated Timing Code"
+msgstr "Tipo VIII — código de temporização enumerado"
+
+msgid "Type IX - Formula-based Timing"
+msgstr "Tipo IX — temporização baseada em fórmula"
+
+msgid "Dynamic Video Timing Range Limits"
+msgstr "Limites do intervalo dinâmico de temporizações de vídeo"
+
+msgid "Display Interface Features"
+msgstr "Funcionalidades da interface do ecrã"
+
+msgid "Stereo Display Interface"
+msgstr "Interface do ecrã estéreo"
+
+msgid "Tiled Display Topology"
+msgstr "Topologia do ecrã em mosaico"
+
+msgid "ContainerID"
+msgstr "ContainerID"
+
+msgid "Vendor specific"
+msgstr "Específico do fabricante"
+
+msgid "CTA DisplayID"
+msgstr "CTA DisplayID"
+
+msgid "timing extension"
+msgstr "extensão de temporização"
+
+msgid "EIA/CEA-861 extension (CEA-EXT)"
+msgstr "Extensão EIA/CEA-861 (CEA-EXT)"
+
+msgid "Video Timing Block extension (VTB-EXT)"
+msgstr "Extensão do bloco de temporizações de vídeo (VTB-EXT)"
+
+msgid "EDID 2.0 extension"
+msgstr "Extensão EDID 2.0"
+
+msgid "Display Information extension (DI-EXT)"
+msgstr "Extensão de informações do ecrã (DI-EXT)"
+
+msgid "Localized String extension (LS-EXT)"
+msgstr "Extensão de cadeias de caracteres localizadas (LS-EXT)"
+
+msgid "Digital Packet Video Link extension (DPVL-EXT)"
+msgstr "Extensão da ligação de vídeo digital por pacotes (DPVL-EXT)"
+
+msgid "DisplayID"
+msgstr "DisplayID"
+
+msgid "display transfer characteristics data block"
+msgstr "bloco de dados das características de transferência do ecrã"
+
+msgid "extension block map"
+msgstr "mapa dos blocos de extensão"
+
+msgid "manufacturer-defined extension/display device data block"
+msgstr "bloco de dados definido pelo fabricante para extensão/dispositivo de visualização"
+
+msgid "unknown block type"
+msgstr "tipo de bloco desconhecido"
+
+msgid "display serial number"
+msgstr "número de série do ecrã"
+
+msgid "unspecified text"
+msgstr "texto não especificado"
+
+msgid "display range limits"
+msgstr "limites do intervalo do ecrã"
+
+msgid "display name"
+msgstr "nome do ecrã"
+
+msgid "additional white point"
+msgstr "ponto de branco adicional"
+
+msgid "additional standard timing identifiers"
+msgstr "identificadores adicionais de temporizações padrão"
+
+msgid "Display Color Management"
+msgstr "gestão de cor do ecrã"
+
+msgid "CVT 3-byte timing codes"
+msgstr "códigos de temporização CVT de 3 bytes"
+
+msgid "additional standard timing"
+msgstr "temporização padrão adicional"
+
+msgid "dummy"
+msgstr "marcador de posição"
+
+msgid "manufacturer reserved descriptor"
+msgstr "descritor reservado pelo fabricante"
+
+msgid "detailed timing descriptor"
+msgstr "descritor de temporização detalhado"
+
+msgid "-bit"
+msgstr "-bit"
+
+msgid "kbps"
+msgstr "kbit/s"
+
+msgid "Front left and right"
+msgstr "Frontal esquerdo e direito"
+
+msgid "Low-frequency effects"
+msgstr "Efeitos de baixa frequência"
+
+msgid "Front center"
+msgstr "Frontal central"
+
+msgid "Rear left and right"
+msgstr "Traseiro esquerdo e direito"
+
+msgid "Rear center"
+msgstr "Traseiro central"
+
+msgid "Hz"
+msgstr "Hz"
+
+msgid "cm"
+msgstr "cm"
 
 #, c-format
-#~ msgid "%s - System Information and Benchmark"
-#~ msgstr "%s – Informações do sistema e teste de desempenho"
+msgid "model year %d"
+msgstr "ano de fabrico %d"
 
 #, c-format
-#~ msgid ""
-#~ "<b>Hardinfo2 not packaged correctly</b>\n"
-#~ "\n"
-#~ "Missing packages:\n"
-#~ "\n"
-#~ "%s\n"
-#~ "\n"
-#~ "Please fix by installing manually"
-#~ msgstr ""
-#~ "<b>O pacote Hardinfo2 não foi empacotado corretamente</b>\n"
-#~ "\n"
-#~ "Pacotes ausentes:\n"
-#~ "\n"
-#~ "%s\n"
-#~ "\n"
-#~ "Por favor, corrija instalando-os manualmente"
-
-#~ msgid "Copy selected row"
-#~ msgstr "Copiar linha selecionada"
-
-#~ msgid "Copy all rows"
-#~ msgstr "Copiar todas as linhas"
-
-#~ msgid "Copy all text"
-#~ msgstr "Copie todo o texto"
-
-#, c-format
-#~ msgid "<b>%s → Summary</b>"
-#~ msgstr "<b>%s → Resumo</b>"
-
-#~ msgid "Updating..."
-#~ msgstr "A atualizar..."
-
-#~ msgid ""
-#~ "<big><b>Synchronize with Central Database</b></big>\n"
-#~ "The following information may be synchronized\n"
-#~ "with the HardInfo2 central database."
-#~ msgstr ""
-#~ "<big><b>Sincronizar com o Banco de Dados Central</b></big>\n"
-#~ "As seguintes informações podem ser sincronizadas com o banco de dados "
-#~ "central do HardInfo2."
-
-#~ msgid ""
-#~ "<big><b>Synchronizing</b></big>\n"
-#~ "This may take some time."
-#~ msgstr ""
-#~ "<big><b>A sincronizar</b></big>\n"
-#~ "Isto pode demorar um pouco."
-
-#~ msgid "(canceled)"
-#~ msgstr "(cancelado)"
-
-#~ msgid "(failed)"
-#~ msgstr "(falhou)"
-
-#~ msgid "Send benchmark results"
-#~ msgstr "Enviar resultados de benchmark"
-
-#~ msgid "User Note "
-#~ msgstr "Observação do usuário"
-
-#~ msgid "Leave it default/blank or see "
-#~ msgstr "Deixe como está/em branco ou consulte"
-
-#~ msgid "User Guide"
-#~ msgstr "Manual do usuário"
-
-#~ msgid "Privacy Policy"
-#~ msgstr "Política de Privacidade"
-
-#, c-format
-#~ msgid "Synchronizing: %s"
-#~ msgstr "Sincronizando: %s"
-
-#, c-format
-#~ msgid "Benchmarking: <b>%s</b>."
-#~ msgstr "Benchmarking: <b>%s</b>."
-
-#, c-format
-#~ msgid "Benchmarking: %s"
-#~ msgstr "Comparativo de desempenho: %s"
-
-#~ msgid ""
-#~ "Please do not move your mouse\n"
-#~ "or press any keys."
-#~ msgstr "Por favor, não mova o cursor do mouse nem pressione nenhuma tecla."
-
-#~ msgid "Receive benchmark results"
-#~ msgstr "Receber resultados de benchmark"
-
-#~ msgid "Generate _Report"
-#~ msgstr "Gerar_relatório"
-
-#~ msgid "Synchronize on startup"
-#~ msgstr "Sincronizar ao iniciar"
-
-#~ msgid "_Side Panel"
-#~ msgstr "_Painel Lateral"
-
-#~ msgid "_Toolbar"
-#~ msgstr "_Barra de ferramentas"
-
-#~ msgid "_Theme"
-#~ msgstr "Tema"
-
-#~ msgid "Disable Theme"
-#~ msgstr "Desativar tema"
-
-#~ msgid "Theme Motherboard"
-#~ msgstr "Placa-mãe com tema específico"
-
-#~ msgid "Theme Graffiti"
-#~ msgstr "Tema: Grafite"
-
-#~ msgid "Theme Anime PC"
-#~ msgstr "Tema Anime para PC"
-
-#~ msgid "Theme Tux Star"
-#~ msgstr "Tema: Tux Star"
-
-#~ msgid "Theme PixArt"
-#~ msgstr "Tema PixArt"
-
-#~ msgid "Theme Silicon"
-#~ msgstr "Tema: Silício"
-
-#~ msgid "_Information"
-#~ msgstr "_Informação"
-
-#~ msgid "_View"
-#~ msgstr "_Vista View"
-
-#~ msgid "_Help"
-#~ msgstr "_Ajuda"
-
-#~ msgid "Report"
-#~ msgstr "Relatório"
-
-#~ msgid "Update"
-#~ msgstr "Atualizar"
-
-#~ msgid "_Save"
-#~ msgstr "_Guardar"
-
-#~ msgid "Picture copied to clipboard"
-#~ msgstr "Imagem copiada para a área de transferência"
-
-#~ msgid "Could not capture picture"
-#~ msgstr "Não foi possível capturar a imagem"
-
-#~ msgid "Copy as picture"
-#~ msgstr "Copiar como imagem"
-
-#~ msgid "Stop"
-#~ msgstr "Pare"
+msgid "week %d of %d"
+msgstr "semana %d de %d"

@@ -244,7 +244,7 @@ msgid "Space-saving"
 msgstr "Yekkemm d space"
 
 msgid "Lunch Box"
-msgstr "ሳጥን የምሳ"
+msgstr "Bexxist n uṭaṭ"
 
 msgid "Main Server Chassis"
 msgstr "Châssis tas-server ewleni"
@@ -354,14 +354,14 @@ msgstr "(Ula yiwen)"
 #, c-format
 msgid "%d day"
 msgid_plural "%d days"
-msgstr[0] "%d يوم"
-msgstr[1] "%d يوم"
+msgstr[0] "%d n wass"
+msgstr[1] "%d n wussan"
 
 #, c-format
 msgid "%d hour"
 msgid_plural "%d hours"
-msgstr[0] "%d ساعة"
-msgstr[1] "%d ساعة"
+msgstr[0] "%d saɛa"
+msgstr[1] "%d saɛat"
 
 #, c-format
 msgid "%d minute"
@@ -2995,7 +2995,7 @@ msgstr "Kontrollur NVMe"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Read Error Rate"
-msgstr "Γeṛ aktum n tuccḍa"
+msgstr "Ɛeṛ uktum n tuccḍa"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Throughput Performance"
@@ -3014,7 +3014,7 @@ msgstr "Asmiḍen n yigzumen at usenfel n wadg"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Read Channel Margin"
-msgstr "Γeṛ tama n ubadu"
+msgstr "Ɛeṛ tama n ubadu"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Seek Error Rate"
@@ -3132,7 +3132,7 @@ msgstr "Isragen n usali"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Load/Unload Retry Count"
-msgstr "Asmiḍen n uneεruḍ Sali/Ur ssalay ara"
+msgstr "Amḍan n useɛreḍ n usali/uffɣa"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Load Friction"
@@ -5185,3 +5185,356 @@ msgid ""
 msgstr ""
 "Télécharger les bases de données depuis HardInfo2. Détails du matériel et "
 "résultats des benchmarks restent sur cet ordinateur."
+
+msgid "VESA EDID"
+msgstr "VESA EDID"
+
+msgid "VESA E-EDID"
+msgstr "VESA E-EDID"
+
+msgid "EIA/CEA-861"
+msgstr "EIA/CEA-861"
+
+msgid "VESA DisplayID"
+msgstr "VESA DisplayID"
+
+msgid "VESA DisplayID 2.0"
+msgstr "VESA DisplayID 2.0"
+
+msgid "unknown"
+msgstr "war gin aṣen"
+
+msgid "VESA EDID ETB"
+msgstr "VESA EDID ETB"
+
+msgid "VESA EDID STD"
+msgstr "VESA EDID STD"
+
+msgid "VESA EDID DTD"
+msgstr "VESA EDID DTD"
+
+msgid "EIA/CEA-861 DTD"
+msgstr "EIA/CEA-861 DTD"
+
+msgid "EIA/CEA-861 SVD"
+msgstr "EIA/CEA-861 SVD"
+
+msgid "DisplayID Type I"
+msgstr "Anaw n DisplayID I"
+
+msgid "DisplayID Type VI"
+msgstr "Anaw n DisplayID VI"
+
+msgid "DisplayID Type VII"
+msgstr "Anaw n DisplayID VII"
+
+msgid "undefined"
+msgstr "yugi yettwasbadlen"
+
+msgid "DVI"
+msgstr "DVI"
+
+msgid "HDMIa"
+msgstr "HDMIa"
+
+msgid "HDMIb"
+msgstr "HDMIb"
+
+msgid "MDDI"
+msgstr "MDDI"
+
+msgid "DisplayPort"
+msgstr "DisplayPort"
+
+msgid "DVI - Single Link"
+msgstr "DVI — aselkim yiwen"
+
+msgid "DVI - Dual Link (Hi-Resolution)"
+msgstr "DVI — aselkim uflaw (tifrat tameqqrant)"
+
+msgid "DVI - Dual Link (Hi-Color)"
+msgstr "DVI — aselkim uflaw (ameknu n yini ameqqran)"
+
+msgid "DVI for Consumer Electronics"
+msgstr "DVI i tilsan n wseqdac"
+
+msgid "PnD"
+msgstr "PnD"
+
+msgid "DFP"
+msgstr "DFP"
+
+msgid "OpenLDI - Single Link"
+msgstr "OpenLDI — aselkim yiwen"
+
+msgid "OpenLDI - Dual Link"
+msgstr "OpenLDI — aselkim uflaw"
+
+msgid "OpenLDI for Consumer Electronics"
+msgstr "OpenLDI i tilsan n wseqdac"
+
+msgid "reserved"
+msgstr "yettwḥerres"
+
+msgid "LPCM"
+msgstr "LPCM"
+
+msgid "AC-3"
+msgstr "AC-3"
+
+msgid "MPEG1 (layers 1 and 2)"
+msgstr "MPEG1 (iswaten 1 d 2)"
+
+msgid "MPEG1 layer 3"
+msgstr "MPEG1 awezzi 3"
+
+msgid "MPEG2"
+msgstr "MPEG2"
+
+msgid "AAC"
+msgstr "AAC"
+
+msgid "DTS"
+msgstr "DTS"
+
+msgid "ATRAC"
+msgstr "ATRAC"
+
+msgid "DSD"
+msgstr "DSD"
+
+msgid "DD+"
+msgstr "DD+"
+
+msgid "DTS-HD"
+msgstr "DTS-HD"
+
+msgid "MLP/Dolby TrueHD"
+msgstr "MLP/Dolby TrueHD"
+
+msgid "DST Audio"
+msgstr "DST Audio"
+
+msgid "WMA Pro"
+msgstr "WMA Pro"
+
+msgid "unknown type"
+msgstr "anaw war gin aṣen"
+
+msgid "audio"
+msgstr "amsefray"
+
+msgid "video"
+msgstr "viyḍyu"
+
+msgid "vendor specific"
+msgstr "udem n muḍrib"
+
+msgid "speaker allocation"
+msgstr "abdid n yimeslayen"
+
+msgid "Product Identification (1.x)"
+msgstr "Asenqed n uzref (1.x)"
+
+msgid "Display Parameters (1.x)"
+msgstr "Iɣewwaren n wallal (1.x)"
+
+msgid "Color Characteristics (1.x)"
+msgstr "Isenghalen n yini (1.x)"
+
+msgid "Type I Timing - Detailed (1.x)"
+msgstr "Amirwer idetulen n unaw I (1.x)"
+
+msgid "Type II Timing - Detailed (1.x)"
+msgstr "Amirwer idetulen n unaw II (1.x)"
+
+msgid "Type III Timing - Short (1.x)"
+msgstr "Amirwer azelani n unaw III (1.x)"
+
+msgid "Type IV Timing - DMT ID Code (1.x)"
+msgstr "Amirwer n unaw IV — tangalt DMT (1.x)"
+
+msgid "VESA Timing Standard (1.x)"
+msgstr "Alugen n umirwer VESA (1.x)"
+
+msgid "CEA Timing Standard (1.x)"
+msgstr "Alugen n umirwer CEA (1.x)"
+
+msgid "Video Timing Range (1.x)"
+msgstr "Azgen n yimirwen n viḍyu (1.x)"
+
+msgid "Product Serial Number (1.x)"
+msgstr "Uḍmir azriri n uzref (1.x)"
+
+msgid "General Purpose ASCII String (1.x)"
+msgstr "Azrir ASCII n useqdac aylan (1.x)"
+
+msgid "Display Device Data (1.x)"
+msgstr "Ismelsen n yibar n uskan (1.x)"
+
+msgid "Interface Power Sequencing (1.x)"
+msgstr "Amizwar n tfukna n wufmir (1.x)"
+
+msgid "Transfer Characteristics (1.x)"
+msgstr "Isenghalen n uɛeddi (1.x)"
+
+msgid "Display Interface Data (1.x)"
+msgstr "Ismelsen n wufmir n wallal (1.x)"
+
+msgid "Stereo Display Interface (1.x)"
+msgstr "Afus n wallal ustimyud (1.x)"
+
+msgid "Type V Timing - Short (1.x)"
+msgstr "Amirwer azelani n unaw V (1.x)"
+
+msgid "Tiled Display Topology (1.x)"
+msgstr "Tupulujit n wallal amza (1.x)"
+
+msgid "Type VI Timing - Detailed (1.x)"
+msgstr "Amirwer idetulen n unaw VI (1.x)"
+
+msgid "Vendor specific (1.x)"
+msgstr "Udem n muḍrib (1.x)"
+
+msgid "Product Identification"
+msgstr "Asenqed n uzref"
+
+msgid "Display Parameters"
+msgstr "Iɣewwaren n wallal"
+
+msgid "Type VII - Detailed Timing"
+msgstr "Anaw VII — amirwer idetulen"
+
+msgid "Type VIII - Enumerated Timing Code"
+msgstr "Anaw VIII — tangalt n umirwer yettwamlen"
+
+msgid "Type IX - Formula-based Timing"
+msgstr "Anaw IX — amirwer yebnan ɣef tformula"
+
+msgid "Dynamic Video Timing Range Limits"
+msgstr "Tilas n uzgen amadday n yimirwen n viḍyu"
+
+msgid "Display Interface Features"
+msgstr "Tisukal n wufmir n wallal"
+
+msgid "Stereo Display Interface"
+msgstr "Afus n wallal ustimyud"
+
+msgid "Tiled Display Topology"
+msgstr "Tupulujit n wallal amza"
+
+msgid "ContainerID"
+msgstr "ContainerID"
+
+msgid "Vendor specific"
+msgstr "Udem n muḍrib"
+
+msgid "CTA DisplayID"
+msgstr "CTA DisplayID"
+
+msgid "timing extension"
+msgstr "asiɣer n umirwer"
+
+msgid "EIA/CEA-861 extension (CEA-EXT)"
+msgstr "Asiɣer n EIA/CEA-861 (CEA-EXT)"
+
+msgid "Video Timing Block extension (VTB-EXT)"
+msgstr "Asiɣer n uḥric n yimirwen n viḍyu (VTB-EXT)"
+
+msgid "EDID 2.0 extension"
+msgstr "Asiɣer n EDID 2.0"
+
+msgid "Display Information extension (DI-EXT)"
+msgstr "Asiɣer n telɣut n wallal (DI-EXT)"
+
+msgid "Localized String extension (LS-EXT)"
+msgstr "Asiɣer n yizriren idamsanen (LS-EXT)"
+
+msgid "Digital Packet Video Link extension (DPVL-EXT)"
+msgstr "Asiɣer n tuqqna n viḍyu umḍan s yipakisen (DPVL-EXT)"
+
+msgid "DisplayID"
+msgstr "DisplayID"
+
+msgid "display transfer characteristics data block"
+msgstr "aḥric n yismelsen n isenghalen n uɛeddi n wallal"
+
+msgid "extension block map"
+msgstr "asebter n yizeḍ n usiɣer"
+
+msgid "manufacturer-defined extension/display device data block"
+msgstr "aḥric n yismelsen yettwasbadlen sɣur muḍrib i usiɣer/yibar n uskan"
+
+msgid "unknown block type"
+msgstr "anaw n uḥric war gin aṣen"
+
+msgid "display serial number"
+msgstr "uḍmir azriri n wallal"
+
+msgid "unspecified text"
+msgstr "aḍris ur netsin"
+
+msgid "display range limits"
+msgstr "tilas n uzgen n wallal"
+
+msgid "display name"
+msgstr "ism n wallal"
+
+msgid "additional white point"
+msgstr "taneqqiḍt tazurant-nni-nniḍen"
+
+msgid "additional standard timing identifiers"
+msgstr "inasen idamsanen n yimirwen alugen"
+
+msgid "Display Color Management"
+msgstr "Asenfal n yini n wallal"
+
+msgid "CVT 3-byte timing codes"
+msgstr "Tingal n umirwer CVT n 3 itunen"
+
+msgid "additional standard timing"
+msgstr "amirwer alugen idamsan"
+
+msgid "dummy"
+msgstr "aseqqer"
+
+msgid "manufacturer reserved descriptor"
+msgstr "amasal yettwḥerres sɣur muḍrib"
+
+msgid "detailed timing descriptor"
+msgstr "amasal idetulen n umirwer"
+
+msgid "-bit"
+msgstr "-bit"
+
+msgid "kbps"
+msgstr "kbit/s"
+
+msgid "Front left and right"
+msgstr "Ammem azerbi d ayeffus"
+
+msgid "Low-frequency effects"
+msgstr "Ismektayen n tinsit n widdir"
+
+msgid "Front center"
+msgstr "Ammem talemas"
+
+msgid "Rear left and right"
+msgstr "Deffir azerbi d ayeffus"
+
+msgid "Rear center"
+msgstr "Deffir talemas"
+
+msgid "Hz"
+msgstr "Hz"
+
+msgid "cm"
+msgstr "cm"
+
+#, c-format
+msgid "model year %d"
+msgstr "Azegzef n ufaras %d"
+
+#, c-format
+msgid "week %d of %d"
+msgstr "ummad %d n %d"

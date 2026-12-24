@@ -5100,293 +5100,355 @@ msgstr ""
 "Скачать базы данных из HardInfo2. Детали оборудования и результаты тестов "
 "производительности остаются на этом компьютере."
 
-#~ msgid "Error"
-#~ msgstr "Ошибка"
+msgid "VESA EDID"
+msgstr "VESA EDID"
 
-#~ msgid "Warning"
-#~ msgstr "Предупреждение"
+msgid "VESA E-EDID"
+msgstr "VESA E-EDID"
 
-#~ msgid "Fatal Error"
-#~ msgstr "Фатальная ошибка"
+msgid "EIA/CEA-861"
+msgstr "EIA/CEA-861"
 
-#~ msgid "user note attached to benchmark results. Group-MachineName-ServerReq"
-#~ msgstr ""
-#~ "Примечание пользователя, прикрепленное к результатам теста. Group-"
-#~ "MachineName-ServerReq"
+msgid "VESA DisplayID"
+msgstr "VESA DisplayID"
 
-#~ msgid ""
-#~ "User Note invalid (letters+numbers Group-MachineName-ServerReq)\n"
-#~ "User Note params are optional and usernote can be left blank.\n"
-#~ "Have only a group, group-MachineName and also a special request to server "
-#~ "for the return benchmark data from server\n"
-#~ msgstr ""
-#~ "Недопустимая заметка пользователя (буквы+цифры Group-MachineName-"
-#~ "ServerReq)\n"
-#~ "Параметры заметки пользователя необязательны, ее можно оставить пустой.\n"
-#~ "Имеете только группу group-MachineName, а также специальный запрос к "
-#~ "серверу для возврата данных теста\n"
+msgid "VESA DisplayID 2.0"
+msgstr "VESA DisplayID 2.0"
 
-#~ msgid "Check Update Version"
-#~ msgstr "Проверить обновления"
+msgid "unknown"
+msgstr "неизвестно"
 
-#~ msgid "System Information and Benchmark"
-#~ msgstr "Информация о системе и тесты"
+msgid "VESA EDID ETB"
+msgstr "VESA EDID ETB"
 
-#~ msgid ""
-#~ "HardInfo2 is free software; you can redistribute it and/or modify it "
-#~ "under the terms of the GNU General Public License as published by the "
-#~ "Free Software Foundation, version 2 or later.\n"
-#~ "\n"
-#~ "This program is distributed in the hope that it will be useful, but "
-#~ "WITHOUT ANY WARRANTY; without even the implied warranty of "
-#~ "MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General "
-#~ "Public License for more details.\n"
-#~ "\n"
-#~ "You should have received a copy of the GNU General Public License along "
-#~ "with this program; if not, write to the Free Software Foundation, Inc., "
-#~ "51 Franklin St, Fifth Floor, Boston, MA  02110-1301 USA"
-#~ msgstr ""
-#~ "HardInfo2 — это свободное программное обеспечение. Вы можете "
-#~ "распространять и (или) изменять его в соответствии с Универсальной "
-#~ "общественной лицензией (GNU), опубликованной Фондом свободного "
-#~ "программного обеспечения (FSF), версии 2 или более поздней.\n"
-#~ "\n"
-#~ "Эта программа распространяется в надежде, что она будет полезна, но БЕЗ "
-#~ "КАКОЙ-ЛИБО ГАРАНТИИ! Даже без подразумеваемой гарантии ТОВАРНОЙ "
-#~ "ПРИГОДНОСТИ или ПРИГОДНОСТИ ДЛЯ КОНКРЕТНОЙ ЦЕЛИ. См. GNU лицензию для "
-#~ "более подробной информации.\n"
-#~ "\n"
-#~ "Вы должны были получить копию GNU лицензии вместе с этой программой, если "
-#~ "нет, напишите в FSF, Inc., 51 Franklin St, Fifth Floor, Boston, MA "
-#~ "02110-1301 USA"
+msgid "VESA EDID STD"
+msgstr "VESA EDID STD"
 
-#~ msgid "_Synchronize"
-#~ msgstr "_Синхронизировать"
+msgid "VESA EDID DTD"
+msgstr "VESA EDID DTD"
 
-#~ msgid "HardInfo2 _Web Site"
-#~ msgstr "Домашняя страница"
+msgid "EIA/CEA-861 DTD"
+msgstr "EIA/CEA-861 DTD"
 
-#~ msgid "_Help - User Guide"
-#~ msgstr "Руководство пользователя"
+msgid "EIA/CEA-861 SVD"
+msgstr "EIA/CEA-861 SVD"
 
-#~ msgid "_Update HardInfo2"
-#~ msgstr "Обновить HardInfo2"
+msgid "DisplayID Type I"
+msgstr "Тип DisplayID I"
 
-#~ msgid "_About HardInfo2"
-#~ msgstr "О приложении"
+msgid "DisplayID Type VI"
+msgstr "Тип DisplayID VI"
 
-#~ msgid "Synchronize"
-#~ msgstr "Синхронизировать"
+msgid "DisplayID Type VII"
+msgstr "Тип DisplayID VII"
 
-#~ msgid "Search"
-#~ msgstr "Поиск"
+msgid "undefined"
+msgstr "не определено"
 
-#~ msgid "Save File"
-#~ msgstr "Сохранить файл"
+msgid "DVI"
+msgstr "DVI"
 
-#~ msgid "Cannot create ReportContext. Programming bug?"
-#~ msgstr "Не могу создать отчет. Программная ошибка?"
+msgid "HDMIa"
+msgstr "HDMIa"
 
-#~ msgid "_No"
-#~ msgstr "_Нет"
+msgid "HDMIb"
+msgstr "HDMIb"
 
-#~ msgid "_Open"
-#~ msgstr "_Открыть"
+msgid "MDDI"
+msgstr "MDDI"
 
-#~ msgid "Open the report with your web browser?"
-#~ msgstr "Открыть отчет в веб-браузере?"
+msgid "DisplayPort"
+msgstr "DisplayPort"
 
-#~ msgid "Generating report..."
-#~ msgstr "Создается отчет..."
+msgid "DVI - Single Link"
+msgstr "DVI — одинарный канал"
 
-#~ msgid "Report saved."
-#~ msgstr "Отчет сохранен."
+msgid "DVI - Dual Link (Hi-Resolution)"
+msgstr "DVI — двойной канал (высокое разрешение)"
 
-#~ msgid "Error while creating the report."
-#~ msgstr "Ошибка во время создания отчета."
+msgid "DVI - Dual Link (Hi-Color)"
+msgstr "DVI — двойной канал (высокая разрядность цвета)"
 
-#~ msgid ""
-#~ "<big><b>Generate Report</b></big>\n"
-#~ "Please choose the information that you wish to view in your report:"
-#~ msgstr ""
-#~ "<big><b>Создать отчет</b></big>\n"
-#~ "Пожалуйста, выберите информацию для отображения в отчете:"
+msgid "DVI for Consumer Electronics"
+msgstr "DVI для потребительской электроники"
 
-#~ msgid "Select _None"
-#~ msgstr "Выбор: нет"
+msgid "PnD"
+msgstr "PnD"
 
-#~ msgid "Select _All"
-#~ msgstr "Выбор: все"
+msgid "DFP"
+msgstr "DFP"
 
-#~ msgid "_Cancel"
-#~ msgstr "_Отмена"
+msgid "OpenLDI - Single Link"
+msgstr "OpenLDI — одинарный канал"
 
-#~ msgid "_Generate"
-#~ msgstr "_Сгенерировать"
+msgid "OpenLDI - Dual Link"
+msgstr "OpenLDI — двойной канал"
 
-#~ msgid "Enter text to search, double-click to select all"
-#~ msgstr "Введите текст для поиска, двойной клик - выделить все"
+msgid "OpenLDI for Consumer Electronics"
+msgstr "OpenLDI для потребительской электроники"
 
-#~ msgid "Search not available"
-#~ msgstr "Поиск недоступен"
+msgid "reserved"
+msgstr "зарезервировано"
+
+msgid "LPCM"
+msgstr "LPCM"
+
+msgid "AC-3"
+msgstr "AC-3"
+
+msgid "MPEG1 (layers 1 and 2)"
+msgstr "MPEG1 (уровни 1 и 2)"
+
+msgid "MPEG1 layer 3"
+msgstr "MPEG1 уровень 3"
+
+msgid "MPEG2"
+msgstr "MPEG2"
+
+msgid "AAC"
+msgstr "AAC"
+
+msgid "DTS"
+msgstr "DTS"
+
+msgid "ATRAC"
+msgstr "ATRAC"
+
+msgid "DSD"
+msgstr "DSD"
+
+msgid "DD+"
+msgstr "DD+"
+
+msgid "DTS-HD"
+msgstr "DTS-HD"
+
+msgid "MLP/Dolby TrueHD"
+msgstr "MLP/Dolby TrueHD"
+
+msgid "DST Audio"
+msgstr "DST Audio"
+
+msgid "WMA Pro"
+msgstr "WMA Pro"
+
+msgid "unknown type"
+msgstr "неизвестный тип"
+
+msgid "audio"
+msgstr "аудио"
+
+msgid "video"
+msgstr "видео"
+
+msgid "vendor specific"
+msgstr "специфично для производителя"
+
+msgid "speaker allocation"
+msgstr "распределение аудиоканалов"
+
+msgid "Product Identification (1.x)"
+msgstr "Идентификация продукта (1.x)"
+
+msgid "Display Parameters (1.x)"
+msgstr "Параметры дисплея (1.x)"
+
+msgid "Color Characteristics (1.x)"
+msgstr "Цветовые характеристики (1.x)"
+
+msgid "Type I Timing - Detailed (1.x)"
+msgstr "Подробный тайминг типа I (1.x)"
+
+msgid "Type II Timing - Detailed (1.x)"
+msgstr "Подробный тайминг типа II (1.x)"
+
+msgid "Type III Timing - Short (1.x)"
+msgstr "Краткий тайминг типа III (1.x)"
+
+msgid "Type IV Timing - DMT ID Code (1.x)"
+msgstr "Тайминг типа IV — код ID DMT (1.x)"
+
+msgid "VESA Timing Standard (1.x)"
+msgstr "Стандарт таймингов VESA (1.x)"
+
+msgid "CEA Timing Standard (1.x)"
+msgstr "Стандарт таймингов CEA (1.x)"
+
+msgid "Video Timing Range (1.x)"
+msgstr "Диапазон таймингов видео (1.x)"
+
+msgid "Product Serial Number (1.x)"
+msgstr "Серийный номер продукта (1.x)"
+
+msgid "General Purpose ASCII String (1.x)"
+msgstr "Строка ASCII общего назначения (1.x)"
+
+msgid "Display Device Data (1.x)"
+msgstr "Данные устройства отображения (1.x)"
+
+msgid "Interface Power Sequencing (1.x)"
+msgstr "Последовательность включения питания интерфейса (1.x)"
+
+msgid "Transfer Characteristics (1.x)"
+msgstr "Передаточные характеристики (1.x)"
+
+msgid "Display Interface Data (1.x)"
+msgstr "Данные интерфейса дисплея (1.x)"
+
+msgid "Stereo Display Interface (1.x)"
+msgstr "Интерфейс стереоскопического дисплея (1.x)"
+
+msgid "Type V Timing - Short (1.x)"
+msgstr "Краткий тайминг типа V (1.x)"
+
+msgid "Tiled Display Topology (1.x)"
+msgstr "Топология мозаичного дисплея (1.x)"
+
+msgid "Type VI Timing - Detailed (1.x)"
+msgstr "Подробный тайминг типа VI (1.x)"
+
+msgid "Vendor specific (1.x)"
+msgstr "Специфично для производителя (1.x)"
+
+msgid "Product Identification"
+msgstr "Идентификация продукта"
+
+msgid "Display Parameters"
+msgstr "Параметры дисплея"
+
+msgid "Type VII - Detailed Timing"
+msgstr "Тип VII — подробный тайминг"
+
+msgid "Type VIII - Enumerated Timing Code"
+msgstr "Тип VIII — код перечисляемых таймингов"
+
+msgid "Type IX - Formula-based Timing"
+msgstr "Тип IX — тайминг на основе формулы"
+
+msgid "Dynamic Video Timing Range Limits"
+msgstr "Границы динамического диапазона таймингов видео"
+
+msgid "Display Interface Features"
+msgstr "Возможности интерфейса дисплея"
+
+msgid "Stereo Display Interface"
+msgstr "Интерфейс стереоскопического дисплея"
+
+msgid "Tiled Display Topology"
+msgstr "Топология мозаичного дисплея"
+
+msgid "ContainerID"
+msgstr "ContainerID"
+
+msgid "Vendor specific"
+msgstr "Специфично для производителя"
+
+msgid "CTA DisplayID"
+msgstr "CTA DisplayID"
+
+msgid "timing extension"
+msgstr "расширение таймингов"
+
+msgid "EIA/CEA-861 extension (CEA-EXT)"
+msgstr "Расширение EIA/CEA-861 (CEA-EXT)"
+
+msgid "Video Timing Block extension (VTB-EXT)"
+msgstr "Расширение блока таймингов видео (VTB-EXT)"
+
+msgid "EDID 2.0 extension"
+msgstr "Расширение EDID 2.0"
+
+msgid "Display Information extension (DI-EXT)"
+msgstr "Расширение сведений о дисплее (DI-EXT)"
+
+msgid "Localized String extension (LS-EXT)"
+msgstr "Расширение локализованных строк (LS-EXT)"
+
+msgid "Digital Packet Video Link extension (DPVL-EXT)"
+msgstr "Расширение цифрового пакетного видеоканала (DPVL-EXT)"
+
+msgid "DisplayID"
+msgstr "DisplayID"
+
+msgid "display transfer characteristics data block"
+msgstr "блок данных передаточных характеристик дисплея"
+
+msgid "extension block map"
+msgstr "карта блоков расширения"
+
+msgid "manufacturer-defined extension/display device data block"
+msgstr "определённый производителем блок данных расширения/устройства отображения"
+
+msgid "unknown block type"
+msgstr "неизвестный тип блока"
+
+msgid "display serial number"
+msgstr "серийный номер дисплея"
+
+msgid "unspecified text"
+msgstr "неопределённый текст"
+
+msgid "display range limits"
+msgstr "границы диапазона дисплея"
+
+msgid "display name"
+msgstr "имя дисплея"
+
+msgid "additional white point"
+msgstr "дополнительная точка белого"
+
+msgid "additional standard timing identifiers"
+msgstr "дополнительные идентификаторы стандартных таймингов"
+
+msgid "Display Color Management"
+msgstr "Управление цветом дисплея"
+
+msgid "CVT 3-byte timing codes"
+msgstr "Коды таймингов CVT длиной 3 байта"
+
+msgid "additional standard timing"
+msgstr "дополнительный стандартный тайминг"
+
+msgid "dummy"
+msgstr "заполнитель"
+
+msgid "manufacturer reserved descriptor"
+msgstr "зарезервированный производителем дескриптор"
+
+msgid "detailed timing descriptor"
+msgstr "подробный дескриптор тайминга"
+
+msgid "-bit"
+msgstr "-bit"
+
+msgid "kbps"
+msgstr "кбит/с"
+
+msgid "Front left and right"
+msgstr "Передние левый и правый"
+
+msgid "Low-frequency effects"
+msgstr "Низкочастотные эффекты"
+
+msgid "Front center"
+msgstr "Передний центральный"
+
+msgid "Rear left and right"
+msgstr "Задние левый и правый"
+
+msgid "Rear center"
+msgstr "Задний центральный"
+
+msgid "Hz"
+msgstr "Гц"
+
+msgid "cm"
+msgstr "см"
 
 #, c-format
-#~ msgid "%s - System Information and Benchmark"
-#~ msgstr "%s — Системная информация и тесты"
+msgid "model year %d"
+msgstr "год выпуска %d"
 
 #, c-format
-#~ msgid ""
-#~ "<b>Hardinfo2 not packaged correctly</b>\n"
-#~ "\n"
-#~ "Missing packages:\n"
-#~ "\n"
-#~ "%s\n"
-#~ "\n"
-#~ "Please fix by installing manually"
-#~ msgstr ""
-#~ "<b>Hardinfo2 неправильно упакован</b>\n"
-#~ "\n"
-#~ "Отсутствуют пакеты:\n"
-#~ "\n"
-#~ "%s\n"
-#~ "\n"
-#~ "Пожалуйста, исправьте ручной установкой"
-
-#~ msgid "Copy selected row"
-#~ msgstr "Копировать выбранную строку"
-
-#~ msgid "Copy all rows"
-#~ msgstr "Копировать все строки"
-
-#~ msgid "Copy all text"
-#~ msgstr "Копировать весь текст"
-
-#, c-format
-#~ msgid "<b>%s → Summary</b>"
-#~ msgstr "<b>%s → Сводка</b>"
-
-#~ msgid "Updating..."
-#~ msgstr "Обновление..."
-
-#~ msgid ""
-#~ "<big><b>Synchronize with Central Database</b></big>\n"
-#~ "The following information may be synchronized\n"
-#~ "with the HardInfo2 central database."
-#~ msgstr ""
-#~ "<big><b>Синхронизировать с центральной базой данных</b></big>\n"
-#~ "Следующая информация может быть синхронизирована\n"
-#~ "с центральной базой данных HardInfo2."
-
-#~ msgid ""
-#~ "<big><b>Synchronizing</b></big>\n"
-#~ "This may take some time."
-#~ msgstr ""
-#~ "<big><b>Синхронизация</b></big>\n"
-#~ "Это может занять какое-то время."
-
-#~ msgid "(canceled)"
-#~ msgstr "(отменен)"
-
-#~ msgid "(failed)"
-#~ msgstr "(ошибка)"
-
-#~ msgid "Send benchmark results"
-#~ msgstr "Отправить результаты тестирования"
-
-#~ msgid "User Note "
-#~ msgstr "Примечание пользователя "
-
-#~ msgid "Leave it default/blank or see "
-#~ msgstr "Оставьте поле по умолчанию/пустым или смотрите "
-
-#~ msgid "User Guide"
-#~ msgstr "Руководство пользователя"
-
-#~ msgid "Privacy Policy"
-#~ msgstr "Политика конфиденциальности"
-
-#, c-format
-#~ msgid "Synchronizing: %s"
-#~ msgstr "Синхронизация: %s"
-
-#, c-format
-#~ msgid "Benchmarking: <b>%s</b>."
-#~ msgstr "Тестирование: <b>%s</b>."
-
-#, c-format
-#~ msgid "Benchmarking: %s"
-#~ msgstr "Тестирование: %s"
-
-#~ msgid ""
-#~ "Please do not move your mouse\n"
-#~ "or press any keys."
-#~ msgstr "Пожалуйста, не двигайте мышью и не нажимайте клавиши."
-
-#~ msgid "Receive benchmark results"
-#~ msgstr "Принять результаты тестирования"
-
-#~ msgid "Generate _Report"
-#~ msgstr "Создать отчет"
-
-#~ msgid "Synchronize on startup"
-#~ msgstr "Синхронизировать при запуске"
-
-#~ msgid "_Side Panel"
-#~ msgstr "Боковая панель"
-
-#~ msgid "_Toolbar"
-#~ msgstr "Панель инструментов"
-
-#~ msgid "_Theme"
-#~ msgstr "Тема"
-
-#~ msgid "Disable Theme"
-#~ msgstr "Отключена"
-
-#~ msgid "Theme Motherboard"
-#~ msgstr "Motherboard"
-
-#~ msgid "Theme Graffiti"
-#~ msgstr "Graffiti"
-
-#~ msgid "Theme Anime PC"
-#~ msgstr "Anime PC"
-
-#~ msgid "Theme Tux Star"
-#~ msgstr "Tux Star"
-
-#~ msgid "Theme PixArt"
-#~ msgstr "PixArt"
-
-#~ msgid "Theme Silicon"
-#~ msgstr "Silicon"
-
-#~ msgid "_Information"
-#~ msgstr "_Информация"
-
-#~ msgid "_View"
-#~ msgstr "_Вид"
-
-#~ msgid "_Help"
-#~ msgstr "_Справка"
-
-#~ msgid "Report"
-#~ msgstr "Отчёт"
-
-#~ msgid "Update"
-#~ msgstr "Обновить"
-
-#~ msgid "_Save"
-#~ msgstr "_Сохранить"
-
-#~ msgid "Picture copied to clipboard"
-#~ msgstr "Изображение скопировано в буфер обмена"
-
-#~ msgid "Could not capture picture"
-#~ msgstr "Не удалось сделать снимок"
-
-#~ msgid "Copy as picture"
-#~ msgstr "Скопировать как изображение"
-
-#~ msgid "Stop"
-#~ msgstr "Стоп"
+msgid "week %d of %d"
+msgstr "неделя %d года %d"

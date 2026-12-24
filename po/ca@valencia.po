@@ -5105,3 +5105,356 @@ msgid ""
 "Download databases from HardInfo2. Hardware details and benchmark results "
 "stay on this computer."
 msgstr "Descarregar bases de dades de HardInfo2. Les dades tècniques del hardware i els resultats de proves de rendiment es mantenen en aquest ordinador."
+
+msgid "VESA EDID"
+msgstr "VESA EDID"
+
+msgid "VESA E-EDID"
+msgstr "VESA E-EDID"
+
+msgid "EIA/CEA-861"
+msgstr "EIA/CEA-861"
+
+msgid "VESA DisplayID"
+msgstr "VESA DisplayID"
+
+msgid "VESA DisplayID 2.0"
+msgstr "VESA DisplayID 2.0"
+
+msgid "unknown"
+msgstr "desconegut"
+
+msgid "VESA EDID ETB"
+msgstr "VESA EDID ETB"
+
+msgid "VESA EDID STD"
+msgstr "VESA EDID STD"
+
+msgid "VESA EDID DTD"
+msgstr "VESA EDID DTD"
+
+msgid "EIA/CEA-861 DTD"
+msgstr "EIA/CEA-861 DTD"
+
+msgid "EIA/CEA-861 SVD"
+msgstr "EIA/CEA-861 SVD"
+
+msgid "DisplayID Type I"
+msgstr "Tipus de DisplayID I"
+
+msgid "DisplayID Type VI"
+msgstr "Tipus de DisplayID VI"
+
+msgid "DisplayID Type VII"
+msgstr "Tipus de DisplayID VII"
+
+msgid "undefined"
+msgstr "no definit"
+
+msgid "DVI"
+msgstr "DVI"
+
+msgid "HDMIa"
+msgstr "HDMIa"
+
+msgid "HDMIb"
+msgstr "HDMIb"
+
+msgid "MDDI"
+msgstr "MDDI"
+
+msgid "DisplayPort"
+msgstr "DisplayPort"
+
+msgid "DVI - Single Link"
+msgstr "DVI — enllaç simple"
+
+msgid "DVI - Dual Link (Hi-Resolution)"
+msgstr "DVI — enllaç dual (alta resolució)"
+
+msgid "DVI - Dual Link (Hi-Color)"
+msgstr "DVI — enllaç dual (alta profunditat de color)"
+
+msgid "DVI for Consumer Electronics"
+msgstr "DVI per a electrònica de consum"
+
+msgid "PnD"
+msgstr "PnD"
+
+msgid "DFP"
+msgstr "DFP"
+
+msgid "OpenLDI - Single Link"
+msgstr "OpenLDI — enllaç simple"
+
+msgid "OpenLDI - Dual Link"
+msgstr "OpenLDI — enllaç dual"
+
+msgid "OpenLDI for Consumer Electronics"
+msgstr "OpenLDI per a electrònica de consum"
+
+msgid "reserved"
+msgstr "reservat"
+
+msgid "LPCM"
+msgstr "LPCM"
+
+msgid "AC-3"
+msgstr "AC-3"
+
+msgid "MPEG1 (layers 1 and 2)"
+msgstr "MPEG1 (capes 1 i 2)"
+
+msgid "MPEG1 layer 3"
+msgstr "MPEG1 capa 3"
+
+msgid "MPEG2"
+msgstr "MPEG2"
+
+msgid "AAC"
+msgstr "AAC"
+
+msgid "DTS"
+msgstr "DTS"
+
+msgid "ATRAC"
+msgstr "ATRAC"
+
+msgid "DSD"
+msgstr "DSD"
+
+msgid "DD+"
+msgstr "DD+"
+
+msgid "DTS-HD"
+msgstr "DTS-HD"
+
+msgid "MLP/Dolby TrueHD"
+msgstr "MLP/Dolby TrueHD"
+
+msgid "DST Audio"
+msgstr "DST Audio"
+
+msgid "WMA Pro"
+msgstr "WMA Pro"
+
+msgid "unknown type"
+msgstr "tipus desconegut"
+
+msgid "audio"
+msgstr "àudio"
+
+msgid "video"
+msgstr "vídeo"
+
+msgid "vendor specific"
+msgstr "específic del fabricant"
+
+msgid "speaker allocation"
+msgstr "assignació d’altaveus"
+
+msgid "Product Identification (1.x)"
+msgstr "Identificació del producte (1.x)"
+
+msgid "Display Parameters (1.x)"
+msgstr "Paràmetres de la pantalla (1.x)"
+
+msgid "Color Characteristics (1.x)"
+msgstr "Característiques de color (1.x)"
+
+msgid "Type I Timing - Detailed (1.x)"
+msgstr "Temporització detallada del tipus I (1.x)"
+
+msgid "Type II Timing - Detailed (1.x)"
+msgstr "Temporització detallada del tipus II (1.x)"
+
+msgid "Type III Timing - Short (1.x)"
+msgstr "Temporització abreujada del tipus III (1.x)"
+
+msgid "Type IV Timing - DMT ID Code (1.x)"
+msgstr "Temporització del tipus IV — codi DMT (1.x)"
+
+msgid "VESA Timing Standard (1.x)"
+msgstr "Estàndard de temporització VESA (1.x)"
+
+msgid "CEA Timing Standard (1.x)"
+msgstr "Estàndard de temporització CEA (1.x)"
+
+msgid "Video Timing Range (1.x)"
+msgstr "Rang de temporitzacions de vídeo (1.x)"
+
+msgid "Product Serial Number (1.x)"
+msgstr "Número de sèrie del producte (1.x)"
+
+msgid "General Purpose ASCII String (1.x)"
+msgstr "Cadena ASCII d’ús general (1.x)"
+
+msgid "Display Device Data (1.x)"
+msgstr "Dades del dispositiu de visualització (1.x)"
+
+msgid "Interface Power Sequencing (1.x)"
+msgstr "Seqüència d’alimentació de la interfície (1.x)"
+
+msgid "Transfer Characteristics (1.x)"
+msgstr "Característiques de transferència (1.x)"
+
+msgid "Display Interface Data (1.x)"
+msgstr "Dades de la interfície de la pantalla (1.x)"
+
+msgid "Stereo Display Interface (1.x)"
+msgstr "Interfície de pantalla estèreo (1.x)"
+
+msgid "Type V Timing - Short (1.x)"
+msgstr "Temporització abreujada del tipus V (1.x)"
+
+msgid "Tiled Display Topology (1.x)"
+msgstr "Topologia de pantalla mosaica (1.x)"
+
+msgid "Type VI Timing - Detailed (1.x)"
+msgstr "Temporització detallada del tipus VI (1.x)"
+
+msgid "Vendor specific (1.x)"
+msgstr "Específic del fabricant (1.x)"
+
+msgid "Product Identification"
+msgstr "Identificació del producte"
+
+msgid "Display Parameters"
+msgstr "Paràmetres de la pantalla"
+
+msgid "Type VII - Detailed Timing"
+msgstr "Tipus VII — temporització detallada"
+
+msgid "Type VIII - Enumerated Timing Code"
+msgstr "Tipus VIII — codi de temporització enumerat"
+
+msgid "Type IX - Formula-based Timing"
+msgstr "Tipus IX — temporització basada en fórmula"
+
+msgid "Dynamic Video Timing Range Limits"
+msgstr "Límits del rang dinàmic de temporitzacions de vídeo"
+
+msgid "Display Interface Features"
+msgstr "Característiques de la interfície de la pantalla"
+
+msgid "Stereo Display Interface"
+msgstr "Interfície de pantalla estèreo"
+
+msgid "Tiled Display Topology"
+msgstr "Topologia de pantalla mosaica"
+
+msgid "ContainerID"
+msgstr "ContainerID"
+
+msgid "Vendor specific"
+msgstr "Específic del fabricant"
+
+msgid "CTA DisplayID"
+msgstr "CTA DisplayID"
+
+msgid "timing extension"
+msgstr "extensió de temporització"
+
+msgid "EIA/CEA-861 extension (CEA-EXT)"
+msgstr "Extensió EIA/CEA-861 (CEA-EXT)"
+
+msgid "Video Timing Block extension (VTB-EXT)"
+msgstr "Extensió del bloc de temporitzacions de vídeo (VTB-EXT)"
+
+msgid "EDID 2.0 extension"
+msgstr "Extensió EDID 2.0"
+
+msgid "Display Information extension (DI-EXT)"
+msgstr "Extensió d’informació de la pantalla (DI-EXT)"
+
+msgid "Localized String extension (LS-EXT)"
+msgstr "Extensió de cadenes localitzades (LS-EXT)"
+
+msgid "Digital Packet Video Link extension (DPVL-EXT)"
+msgstr "Extensió d’enllaç de vídeo digital per paquets (DPVL-EXT)"
+
+msgid "DisplayID"
+msgstr "DisplayID"
+
+msgid "display transfer characteristics data block"
+msgstr "bloc de dades de característiques de transferència de la pantalla"
+
+msgid "extension block map"
+msgstr "mapa de blocs d’extensió"
+
+msgid "manufacturer-defined extension/display device data block"
+msgstr "bloc de dades definit pel fabricant per a extensió/dispositiu de visualització"
+
+msgid "unknown block type"
+msgstr "tipus de bloc desconegut"
+
+msgid "display serial number"
+msgstr "número de sèrie de la pantalla"
+
+msgid "unspecified text"
+msgstr "text sense especificar"
+
+msgid "display range limits"
+msgstr "límits de rang de la pantalla"
+
+msgid "display name"
+msgstr "nom de la pantalla"
+
+msgid "additional white point"
+msgstr "punt de blanc addicional"
+
+msgid "additional standard timing identifiers"
+msgstr "identificadors addicionals de temporitzacions estàndard"
+
+msgid "Display Color Management"
+msgstr "Gestió de color de la pantalla"
+
+msgid "CVT 3-byte timing codes"
+msgstr "Codis de temporització CVT de 3 bytes"
+
+msgid "additional standard timing"
+msgstr "temporització estàndard addicional"
+
+msgid "dummy"
+msgstr "marcador de posició"
+
+msgid "manufacturer reserved descriptor"
+msgstr "descriptor reservat pel fabricant"
+
+msgid "detailed timing descriptor"
+msgstr "descriptor de temporització detallat"
+
+msgid "-bit"
+msgstr "-bit"
+
+msgid "kbps"
+msgstr "kbit/s"
+
+msgid "Front left and right"
+msgstr "Delanter esquerre i dret"
+
+msgid "Low-frequency effects"
+msgstr "Efectes de baixa freqüència"
+
+msgid "Front center"
+msgstr "Delanter central"
+
+msgid "Rear left and right"
+msgstr "Darrere esquerre i dret"
+
+msgid "Rear center"
+msgstr "Darrere central"
+
+msgid "Hz"
+msgstr "Hz"
+
+msgid "cm"
+msgstr "cm"
+
+#, c-format
+msgid "model year %d"
+msgstr "any de fabricació %d"
+
+#, c-format
+msgid "week %d of %d"
+msgstr "setmana %d del %d"

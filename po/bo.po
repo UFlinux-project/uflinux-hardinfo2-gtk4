@@ -61,7 +61,7 @@ msgid "Drawer"
 msgstr "ཁྱེར་སྒམ།"
 
 msgid "Topology"
-msgstr "ཏོཔོལොජි།"
+msgstr "ཏོཔོལོཇི།"
 
 msgid "ID"
 msgstr "ID"
@@ -85,10 +85,10 @@ msgid "Memory Controller"
 msgstr "རྟེན་རྫས་ཚོད་འཛིན་ཆས།"
 
 msgid "Memory Module"
-msgstr "རྟེན་རྫས་མოዱዊል།"
+msgstr "དྲན་འཛིན་གྱི་སྡེ་ཚན"
 
 msgid "Cache"
-msgstr "ཁැෂ།"
+msgstr "ཁེཤ།"
 
 msgid "Port Connector"
 msgstr "སྒོའི་མཐུད་ཆས"
@@ -121,7 +121,7 @@ msgid "Memory Device"
 msgstr "དྲན་ཤེས་སྒྲིག་ཆས།"
 
 msgid "32-bit Memory Error"
-msgstr "32-བིට་དྲན་ཤེས་ནོར་འཁྲུལ།"
+msgstr "32-བིཊ་དྲན་ཤེས་ནོར་འཁྲུལ།"
 
 msgid "Memory Array Mapped Address"
 msgstr "དྲན་ཤེས་རིམ་གྲངས་ཀྱི་མཐོང་ཡུལ་སྟེགས་གནས།"
@@ -160,13 +160,13 @@ msgid "Out-of-band Remote Access"
 msgstr "་པན་ལས་འདས་པའི་རྒྱང་རིང་ཐོབ་ཐང།"
 
 msgid "Boot Integrity Services"
-msgstr "་བུත་གཏོང་གཙང་བཟོའི་ཞབས་ཞུ།"
+msgstr "་བུཏ་གཏོང་གཙང་བཟོའི་ཞབས་ཞུ།"
 
 msgid "System Boot"
-msgstr "་མ་ལག་བུත་གཏོང་།"
+msgstr "་མ་ལག་བུཏ་གཏོང་།"
 
 msgid "64-bit Memory Error"
-msgstr "་64-བིට་གྲ་སྒྲིག་ནོར་འཁྲུལ།"
+msgstr "་64-བིཊ་གྲ་སྒྲིག་ནོར་འཁྲུལ།"
 
 msgid "Management Device"
 msgstr "དོ་དམ་སྒྲིག་ཆས།"
@@ -218,7 +218,7 @@ msgid "Portable"
 msgstr "་འཁྱེར་སྐྱོད་ཆོག"
 
 msgid "Laptop"
-msgstr "་ལ্যাপ་ཏོབ"
+msgstr "་ལ྄ཡཱཔ་ཏོབ"
 
 msgid "Notebook"
 msgstr "་ཟིན་བྲིས་དེབ"
@@ -245,22 +245,22 @@ msgid "Main Server Chassis"
 msgstr "་གཙོ་འཕྲུལ་ཞབས་ཀྱི་ཀླད་སྒྲོམ"
 
 msgid "Expansion Chassis"
-msgstr "་རྒྱ་བསྐྱེད་ཀྲැ་སིའུ།"
+msgstr "་རྒྱ་བསྐྱེད་ཀྲེ་སིའུ།"
 
 msgid "Sub Chassis"
-msgstr "་ཚན་ཀྲැ་སིའུ།"
+msgstr "་ཚན་ཀྲེ་སིའུ།"
 
 msgid "Bus Expansion Chassis"
-msgstr "་པัส་རྒྱ་བསྐྱེད་ཀྲැ་སིའུ།"
+msgstr "་པས་རྒྱ་བསྐྱེད་ཀྲེ་སིའུ།"
 
 msgid "Peripheral Chassis"
-msgstr "་འཁོར་ཡུག་ཀྲැ་སིའུ།"
+msgstr "་འཁོར་ཡུག་ཀྲེ་སིའུ།"
 
 msgid "RAID Chassis"
-msgstr "་RAID་ཀྲැ་སིའུ།"
+msgstr "་RAID་ཀྲེ་སིའུ།"
 
 msgid "Rack Mount Chassis"
-msgstr "་ར‍ཀ་སྦྱར་བཀལ་ཀྲැ་སིའུ།"
+msgstr "་ར‍ཀ་སྦྱར་བཀལ་ཀྲེ་སིའུ།"
 
 msgid "Sealed-case PC"
 msgstr "་སྒོ་བརྒྱབ་སྒམ་གྱི་PC།"
@@ -275,13 +275,13 @@ msgid "AdvancedTCA"
 msgstr "AdvancedTCA"
 
 msgid "Blade"
-msgstr "་པ്ലेड།"
+msgstr "་པ྄ལེད།"
 
 msgid "Blade Enclosing"
-msgstr "་པ്ലेड་སྒྲོམ།"
+msgstr "་པ྄ལེད་སྒྲོམ།"
 
 msgid "Tablet"
-msgstr "་ཐེ་པ্লེට්།"
+msgstr "་ཐེ་པ྄ལེཊ྄།"
 
 msgid "Convertible"
 msgstr "་བརྗེ་སྒྱུར་ཆོག"
@@ -296,7 +296,7 @@ msgid "Embedded PC"
 msgstr "མངགས་སྦྱོར་PC"
 
 msgid "Mini PC"
-msgstr "མིན་ནི ཕི་සී"
+msgstr "མིན་ནི ཕི་སཱི"
 
 msgid "Stick PC"
 msgstr "སི་ཅི་པི་སི"
@@ -409,7 +409,7 @@ msgid "Deprecated. Benchmark uploads have been removed."
 msgstr "བེད་མེད་དུ་བཏང་། ཚད་ལེན་འཕྲིན་འཇུག་རྣམས་ཕྱིར་འདོར་བྱས་ཟིན།"
 
 msgid "benchmark result format ([short], conf, shell)"
-msgstr "benchmark ውጤት་རྣམ་པ། ([short], conf, shell)"
+msgstr "benchmark འབྲས་བུའི་རྣམ་པ ([short], conf, shell)"
 
 msgid ""
 "maximum number of benchmark results to include (-1 for no limit, default is "
@@ -444,10 +444,10 @@ msgid "Scanning: %s..."
 msgstr "སུར་བརྒྱུད་བྱེད་བཞིན།%s..."
 
 msgid "Done."
-msgstr "ཕြྲོགས་སོང་།"
+msgstr "ཕརྲོགས་སོང་།"
 
 msgid "Update vendor list"
-msgstr "ཕ្គུར་མཁན་གྱི་གསལ་ཐོ་གསར་བསྒྱུར་བྱེད་པ།"
+msgstr "ཕ྄ཀུར་མཁན་གྱི་གསལ་ཐོ་གསར་བསྒྱུར་བྱེད་པ།"
 
 msgid "Unknown"
 msgstr "མི་ཤེས།"
@@ -539,7 +539,7 @@ msgid "Elapsed Time"
 msgstr "འཕོད་པའི་དུས་ཚོད།"
 
 msgid "seconds"
-msgstr "หྭ་སི་"
+msgstr "ཧྭ་སི་"
 
 msgid "Revision"
 msgstr "གསོ་བཅོས།"
@@ -573,7 +573,7 @@ msgid "CPU Description"
 msgstr "CPU ཀྱི་ཞིབ་བརྗོད།"
 
 msgid "Threads Available"
-msgstr "ཉपलບ່ອນໄດ້ຢູ່ Threads"
+msgstr "ཉཔལབཨནེདཡཱུ Threads"
 
 msgid "OpenGL Renderer"
 msgstr "OpenGL་རེན་ཨར་པ།"
@@ -621,7 +621,7 @@ msgid "CPU Zlib"
 msgstr "CPU Zlib"
 
 msgid "CPU CryptoHash"
-msgstr "CPU་ཁྲི་ཕོ་ཧැཱཧི"
+msgstr "CPU་ཁྲི་ཕོ་ཧཱེཧི"
 
 msgid "CPU Fibonacci"
 msgstr "CPU Fibonacci"
@@ -730,7 +730,7 @@ msgid "Security"
 msgstr "࠰ྒྱལ་སྲུང་"
 
 msgid "Kernel Modules"
-msgstr "ཁོར་ནུས་མಾಡ್ಯೂಲ್‌ཨི"
+msgstr "ཁོར་ནུས་མཱད྄ཡཱུལ྄‌ཨི"
 
 msgid "Boots"
 msgstr "ལྷམ།"
@@ -950,7 +950,7 @@ msgid "Session Display Server"
 msgstr "སུམ་དུས་སྟོན་ཞབས་ཞུའི་ཆས།"
 
 msgid "Audio Devices"
-msgstr "ශබ්ද་ཡོ་བྱད།"
+msgstr "ཤབ྄ད་ཡོ་བྱད།"
 
 msgid "Input Devices"
 msgstr "ནང་འཇུག་སྒྲིག་ཆས།"
@@ -980,10 +980,10 @@ msgid "Home Directory"
 msgstr "ཁྱིམ་ཐོག་ཁང་སྐོར་ཁུག"
 
 msgid "Desktop Environment"
-msgstr "වැඩ་སྟེགས་ཁོར་ཡུག"
+msgstr "ཝེད་སྟེགས་ཁོར་ཡུག"
 
 msgid "Misc"
-msgstr "༄ෙན་པའི་བྱ་བ།"
+msgstr "༄ེན་པའི་བྱ་བ།"
 
 msgid "Memory Compression (ZRam)"
 msgstr "རྔམ་སྙིགས་གཅུན་པ (ZRam)"
@@ -1046,7 +1046,7 @@ msgid "Single User System"
 msgstr "སྤྱོད་མཁན་གཅིག་གི་མ་ལག"
 
 msgid "Multi User System"
-msgstr "ཉପଯୋକ୍ତା ଅନେକ ཡིན་པའི་མ་ལ"
+msgstr "ཉཔཡོཀ྄ཏཱ ཨནེཀ ཡིན་པའི་མ་ལ"
 
 msgid "HardInfo2"
 msgstr "HardInfo2"
@@ -1091,10 +1091,10 @@ msgid "dmesg"
 msgstr "dmesg"
 
 msgid "Linux Security Modules"
-msgstr "Linuxབདེ་འཇགས་མॉड्यूल།"
+msgstr "Linuxབདེ་འཇགས་མོད྄ཡཱུལ།"
 
 msgid "Modules available"
-msgstr "ཉपलब्ध་མॉड्यूल།"
+msgstr "ཉཔལབ྄དྷ་མོད྄ཡཱུལ།"
 
 msgid "SELinux status"
 msgstr "SELinux ཀྱི་གནས་ཚུལ"
@@ -1106,14 +1106,14 @@ msgid "CPU Vulnerabilities"
 msgstr "CPU ཀྱི་ཉེན་ཞན་རང་བཞིན།"
 
 msgid "Loaded Modules"
-msgstr "མཁོ་སྤྲོད་བྱས་པའི་མዱል་"
+msgstr "འཁོར་བཞིན་པའི་སྡེ་ཚན"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Name"
 msgstr "མིང"
 
 msgid "Date & Time"
-msgstr "ཀວລາ ແລະ ນາທີ"
+msgstr "ཀཝལཱ ེལ ནཱཐཱི"
 
 msgid "Kernel Version"
 msgstr "Kernel ཀྱི་རིམ་པ།"
@@ -1137,7 +1137,7 @@ msgid "Device"
 msgstr "སྒྲིག་ཆས།"
 
 msgid "Session"
-msgstr "སེෂන"
+msgstr "སེཤན"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Type"
@@ -1168,7 +1168,7 @@ msgid "Connected"
 msgstr "མཐུད་ཡོད།"
 
 msgid "Unused"
-msgstr "ବ্যবহার་མ་བྱས།"
+msgstr "བ྄ཡབཧཱར་མ་བྱས།"
 
 #, c-format
 msgid "%dx%d pixels, offset (%d, %d)"
@@ -1229,7 +1229,7 @@ msgid "Driver Name"
 msgstr "Driver མིང"
 
 msgid "Driver Info"
-msgstr "ཊི་ເວເຣའི་"
+msgstr "ཊི་ེཝེལའི་"
 
 msgid "Conformance Version"
 msgstr "རྒྱུན་འཚམ་པའི་གཞི་རྒྱུགས"
@@ -1264,13 +1264,13 @@ msgid "Graphics"
 msgstr "རི་མོ་ལས་རིགས།"
 
 msgid "Printers"
-msgstr "ཕིན་ཐර་མ་གྲངས་"
+msgstr "ཕིན་ཐར་མ་གྲངས་"
 
 msgid "Audio"
 msgstr "སྒྲ།"
 
 msgid "Gathers high-level computer information"
-msgstr "ཀර්ධ་རིམ་མཐོ་བའི་གློག་ཀླད་ཆ་འཕྲིན་འཚོལ་བསྡུ་བྱེད།"
+msgstr "ཀར྄ད་རིམ་མཐོ་བའི་གློག་ཀླད་ཆ་འཕྲིན་འཚོལ་བསྡུ་བྱེད།"
 
 msgid "<i><b>lsmod</b></i> is required."
 msgstr "<i><b>lsmod</b></i> དགོས།"
@@ -1290,7 +1290,7 @@ msgid ""
 msgstr "Vulkan-ཡི <i><b>vulkaninfo</b></i> ངོ་ལས་ཆས་ནི Vulkan ཆ་འཕྲིན་གཏོང་བར་དགོས།"
 
 msgid "Audio Adapter"
-msgstr "ශබ්ද་སྙོམས་ཆས"
+msgstr "ཤབ྄ད་སྙོམས་ཆས"
 
 msgid "Variable"
 msgstr "མི་རྒྱུན་གཞི།"
@@ -1299,7 +1299,7 @@ msgid "Filesystem"
 msgstr "ངོ་མ་མ་ལག"
 
 msgid "Mounted As"
-msgstr "සྦྱར་བའི་རྣམ་པ།"
+msgstr "སྦྱར་བའི་རྣམ་པ།"
 
 msgid "Read-Write"
 msgstr "ཀློག་འབྲི།"
@@ -1346,7 +1346,7 @@ msgid "Territory"
 msgstr "པབས་ཁོངས།"
 
 msgid "Date"
-msgstr "ཀວລາ།"
+msgstr "ཀཝལཱ།"
 
 msgid "Codeset"
 msgstr "པར་གཞི།"
@@ -1355,7 +1355,7 @@ msgid "Couldn't obtain load average"
 msgstr "འགན་གྱི་ཆ་སྙོམས་རྙེད་མ་ཐུབ།"
 
 msgid "Total physical memory usable by the system"
-msgstr "ລະບົບ་ཀྱིས་ໃຊ້ໄດ້ພັນລະນາຍຄວາມທາງກາຍະພາບ ທັງໝົດ"
+msgstr "ལབོབ་ཀྱིས་ེཤེདཕཱནལནཱཉཁཝཱམཐཱངཀཱཉཕཱབ ཐཱངམོད"
 
 msgid "Free memory which is not used for anything"
 msgstr "སྤྱོད་སར་མི་བཀོལ་བའི་རིན་མེད་གསོག་སྟོང"
@@ -1391,10 +1391,10 @@ msgid "Memory in the page cache (diskcache, shared memory, tmpfs and shmem)"
 msgstr "page cacheནང་གི་རྩིས་ཆོས། (diskcache, shared memory, tmpfs སྟེ་shmem)"
 
 msgid "Memory used more recently and not swapped out or reclaimed"
-msgstr "ཉེ་ལམ་བཀོལ་སྤྱོད་བྱས་པའི་རྩིས་ཆོས་ཡིན་ལ་swapཕྱིར་གཏོང་བའམ་ཕြན་སློག་བྱས་མེད།"
+msgstr "ཉེ་ལམ་བཀོལ་སྤྱོད་བྱས་པའི་རྩིས་ཆོས་ཡིན་ལ་swapཕྱིར་གཏོང་བའམ་ཕརན་སློག་བྱས་མེད།"
 
 msgid "Memory not been used recently and can be swapped out or reclaimed"
-msgstr "ཉེ་ལམ་བཀོལ་སྤྱོད་མ་བྱས་པའི་རྩིས་ཆོས་ཡིན་ལ་swapཕྱིར་གཏོང་བའམ་ཕြན་སློག་བྱེད་ཆོག"
+msgstr "ཉེ་ལམ་བཀོལ་སྤྱོད་མ་བྱས་པའི་རྩིས་ཆོས་ཡིན་ལ་swapཕྱིར་གཏོང་བའམ་ཕརན་སློག་བྱེད་ཆོག"
 
 msgid "Anonymous memory used more recently and not swapped out"
 msgstr "ཨན་ནུས་མེད་རྩིས་ཆོས་ཉེ་ལམ་བཀོལ་སྤྱོད་བྱས་པ་དང་swapཕྱིར་གཏོང་མ་བྱས།"
@@ -1403,7 +1403,7 @@ msgid "Anonymous memory not been used and can be swapped out"
 msgstr "ཨན་ནུས་མེད་རྩིས་ཆོས་ཉེ་ལམ་བཀོལ་སྤྱོད་མ་བྱས་པས་swapཕྱིར་གཏོང་ཆོག"
 
 msgid "Pagecache memory been used more recently and not reclaimed"
-msgstr "pagecacheནང་གི་རྩིས་ཆོས་ཉེ་ལམ་བཀོལ་སྤྱོད་བྱས་པ་དང་ཕြན་སློག་མ་བྱས།"
+msgstr "pagecacheནང་གི་རྩིས་ཆོས་ཉེ་ལམ་བཀོལ་སྤྱོད་བྱས་པ་དང་ཕརན་སློག་མ་བྱས།"
 
 msgid "Pagecache memory reclaimable without huge performance impact"
 msgstr "ཤོག་ངོས་ཁག་ཆེའི་དྲན་ཤུགས་བསྐྱར་བླངས་ཆོག་པ་དང་།འཁྲུལ་སྦྱོང་གི་ཤུགས་རྐྱེན་ཧ་ཅང་ཆེན་པོ་མི་ཡོང་བ།"
@@ -1430,13 +1430,13 @@ msgid "Non-file backed pages mapped into userspace page tables"
 msgstr "ཡིག་ཆ་ལ་མ་བརྟེན་པའི་ཤོག་ངོས་རྣམས་སྤྱོད་མཁན་ས་ཁུལ་གྱི་ཤོག་ཐིག་ཏུ་བསྒྱུར་བཀོད་བྱས་པ"
 
 msgid "Files which have been mmapped, such as libraries"
-msgstr "mmapped བྱས་པའི ངོ་མ་དག፣ དཔེར་ན་ཉམས་མྱོང་དཔེ་ཆ་ཁང་།"
+msgstr "mmapped བྱས་པའི ངོ་མ་དག། དཔེར་ན་ཉམས་མྱོང་དཔེ་ཆ་ཁང་།"
 
 msgid "Total memory used by shared memory (shmem) and tmpfs"
-msgstr "shared memory (shmem) ແລະ tmpfs ཀྱིས་སྤྱོད་པའི བརྟགས་བསྡོམས།"
+msgstr "shared memory (shmem) ེལ tmpfs ཀྱིས་སྤྱོད་པའི བརྟགས་བསྡོམས།"
 
 msgid "Kernel allocations reclaimable under memory pressure"
-msgstr "བརྟགས་གནོན་ཤུགས་འོག་ཕြན་ཆོག་པའི ེྷེ་ཁུ་ལེའི་བགོས་བཀོད།"
+msgstr "བརྟགས་གནོན་ཤུགས་འོག་ཕརན་ཆོག་པའི ེྷེ་ཁུ་ལེའི་བགོས་བཀོད།"
 
 msgid "In-kernel data structures cache"
 msgstr "ཁོར་ནང་གི་གཞི་གྲངས་གྲུབ་ཚུལ་ཁེཧེ"
@@ -1525,7 +1525,7 @@ msgid "Number of huge pages surplus"
 msgstr "དྲྭངས་པོའི་ཤོག་ངོས་གྲངས་ཀ་ལྷག་མ།"
 
 msgid "Huge page size, used in conjunction with hugepages parameter"
-msgstr "དྲྭངས་པོའི་ཤོག་ངོས་གཞི་ཁྱོན། hugepages ཕརාམེ་ཐར་དང་མཉམ་དུ་བཀོལ་བ།"
+msgstr "དྲྭངས་པོའི་ཤོག་ངོས་གཞི་ཁྱོན། hugepages ཕརཱམེ་ཐར་དང་མཉམ་དུ་བཀོལ་བ།"
 
 msgid "Total amount of memory consumed by huge pages of all sizes"
 msgstr "གཞི་ཁྱོན་ཁག་གི་དྲྭངས་པོའི་ཤོག་ངོས་ཀྱིས་སྤྱོད་པའི་རྙེད་ཆའི་བསྡོམས་འབོར།"
@@ -1549,7 +1549,7 @@ msgid "(Not available)"
 msgstr "(བཀོལ་མི་རུང་)"
 
 msgid "Module Information"
-msgstr "མོジュール་ཆ་འཕྲིན"
+msgstr "མོཛིཡཱུརུ་ཆ་འཕྲིན"
 
 msgid "Path"
 msgstr "ལམ"
@@ -1598,7 +1598,7 @@ msgid "Version: "
 msgstr "པར་གཞི། "
 
 msgid "MATE Desktop Environment "
-msgstr "MATE ഡེസ്ക്ടോപ് പརིസരི "
+msgstr "MATE དེས྄ཀ྄ཊོཔ྄ པརིསརི "
 
 #, c-format
 msgid "Unknown (Window Manager: %s)"
@@ -1634,15 +1634,15 @@ msgstr "(གཅིག་ཀྱང་མེད་པའམ་བཀོལ་མ�
 
 #, c-format
 msgid "%d bits (low)"
-msgstr "%d བິට (དམའ་)"
+msgstr "%d བིཊ (དམའ་)"
 
 #, c-format
 msgid "%d bits (medium)"
-msgstr "%d བິට (འབྲིང་)"
+msgstr "%d བིཊ (འབྲིང་)"
 
 #, c-format
 msgid "%d bits (healthy)"
-msgstr "%d བິට (བདེ་ཐང་)"
+msgstr "%d བིཊ (བདེ་ཐང་)"
 
 msgid "Not installed"
 msgstr "བཀོད་སྒྲིག་མ་བྱས་པ"
@@ -1661,13 +1661,13 @@ msgid "User Information"
 msgstr "སྤྱོད་མཁན་གྱི་ཆ་འཕྲིན"
 
 msgid "Default Shell"
-msgstr "ཀිකල්ප Shell"
+msgstr "ཀིཀལ྄པ Shell"
 
 msgid "Graphics Processors"
 msgstr "རི་མོ་སྒྲུབ་ཆས།"
 
 msgid "Monitors"
-msgstr "མོནිཏོར་"
+msgstr "མོནིཏོར་"
 
 msgid "PCI Devices"
 msgstr "PCI ཆས་འཁོར"
@@ -1676,7 +1676,7 @@ msgid "USB Devices"
 msgstr "USB་སྒྲིག་ཆས།"
 
 msgid "Firmware"
-msgstr "ཧྥර්ୱේර්"
+msgstr "ཧྥར྄ཝེར྄"
 
 msgid "Battery"
 msgstr "བཀག་སྟོབས།"
@@ -1688,7 +1688,7 @@ msgid "System DMI"
 msgstr "མ་ལག་གི་ DMI"
 
 msgid "Memory Devices"
-msgstr "මතක සྒྲིག་ཆས།"
+msgstr "མཏཀ སྒྲིག་ཆས།"
 
 msgid "Device Tree"
 msgstr "སྒྲིག་ཆས་སྡོང་རིགས།"
@@ -1715,7 +1715,7 @@ msgid "Serial Number"
 msgstr "རིམ་ཨང་"
 
 msgid "Model"
-msgstr "ਡེ་ལྟ།"
+msgstr "དེ་ལྟ།"
 
 msgid "Devices"
 msgstr "སྒྲིག་ཆས་རྣམས།"
@@ -1771,7 +1771,7 @@ msgstr ""
 "<b><i>udisks2</i></b>་ནི NVMe་ཆས་རྣམས་ལ་དགོས"
 
 msgid "Platform String"
-msgstr "ཕ್ಲැට්ෆෝම් སིང"
+msgstr "ཕ྄ལེཊ྄ཕོམ྄ སིང"
 
 msgid "Frequency"
 msgstr "འགོད་ཚད"
@@ -1796,11 +1796,11 @@ msgstr "ཐུམ (16-bit བཀའ་ལམ་ཚོགས)"
 
 msgctxt "arm-flag"
 msgid "26-Bit Model (Processor status register folded into program counter)"
-msgstr "26-བིට් ஆකෘතිය (ප්‍රොසෙසර තත්ත්ව රෙජිස්ටරය වැඩසටහන් කවුන්ටරයට ඒකාබද්ධ කර ඇත)"
+msgstr "26-bit དཔེ་རྣམ་ (ཆོད་འཕྲུལ་གྱི་གནས་སྟངས་ཐོ་འགོད་པ་ལས་རིམ་གྲངས་འཁོར་ལོའི་ནང་བསྡུར་ཡོད)"
 
 msgctxt "arm-flag"
 msgid "32x32->64-bit multiplication"
-msgstr "32x32->64-བིට් ගුණනය"
+msgstr "32x32->64-བིཊ྄ གུཎནཡ"
 
 msgctxt "arm-flag"
 msgid "Floating point accelerator"
@@ -2233,10 +2233,10 @@ msgid "Rated Speed"
 msgstr "གཏན་འབེབས་མགྱོགས་ཚད"
 
 msgid "Configured Speed"
-msgstr "ቅንብር་བྱས་པའི་མྱུར་ཚད།"
+msgstr "བཀོད་ཟིན་པའི་མགྱོགས་ཚད"
 
 msgid "Data Width/Total Width"
-msgstr "ውሂብ་ཀျບ/བསྡོམས་ཀျບ"
+msgstr "གཞི་གྲངས་ཀྱི་ཆེ་ཚད / བསྡོམས་ཆེ་ཚད"
 
 msgid "Rank"
 msgstr "རིམ་པ།"
@@ -2304,7 +2304,7 @@ msgid "Update can only be done from offline mode"
 msgstr "གསར་སྒྱུར་ནི་འཕྲིན་སྦྲེལ་མེད་པའི་རྣམ་པ་ནས་མ་གཏོགས་བྱེད་མི་ཐུབ།"
 
 msgid "Requires AC power"
-msgstr "AC විදුලි་ཤུགས་དགོས།"
+msgstr "AC ཝིདུལི་ཤུགས་དགོས།"
 
 msgid "Is locked and can be unlocked"
 msgstr "འཆང་བཞག་ཡོད་པ་དང་འཆང་ཕྱེ་ཐུབ།"
@@ -2380,7 +2380,7 @@ msgid "VendorId"
 msgstr "ཕྱིར་འཚོང་པའི་རྟགས་ཨང"
 
 msgid "VersionBootloader"
-msgstr "བརྒྱུད་བསྒྱུར་པུට་ལོའུ་ཏེར"
+msgstr "བརྒྱུད་བསྒྱུར་པུཊ་ལོའུ་ཏེར"
 
 msgid "Icon"
 msgstr "ལྟགས་རྟགས།"
@@ -2450,7 +2450,7 @@ msgid "In Use"
 msgstr "བེད་སྤྱོད་བཞིན།"
 
 msgid "Unknown integrated GPU"
-msgstr "ያልታወቀ GPU་གཞི་འདུས"
+msgstr "མི་ཤེས་པའི་ནང་འདུས་GPU"
 
 msgid "clock-frequency property"
 msgstr "ཆོག་ཏུག་སློབ་ཚད་ཁྱད་ཆོས།"
@@ -2538,7 +2538,7 @@ msgid "Interface"
 msgstr "ཕྱོགས་མཐུད།"
 
 msgid "Bits per Color Channel"
-msgstr "བཀོལ་ཁ་རྒྱ་ཁག་རེའི་པིට්"
+msgstr "བཀོལ་ཁ་རྒྱ་ཁག་རེའི་པིཊ྄"
 
 msgid "Speaker Allocation"
 msgstr "སྐད་བཤད་པའི་བགོ་བཤའ།"
@@ -2568,19 +2568,19 @@ msgid "Extended to"
 msgstr "རྒྱ་བསྐྱེད་ནས"
 
 msgid "EDID Descriptors"
-msgstr "EDID ൻིག་བརྗོད་རྣམ་གྲངས།"
+msgstr "EDID ནིག་བརྗོད་རྣམ་གྲངས།"
 
 msgid "Detailed Timing Descriptors (DTD)"
 msgstr "ཞིབ་ཕྲའི་དུས་ཚོད་མཚོན་བྱེད (DTD)"
 
 msgid "Established Timings Bitmap (ETB)"
-msgstr "བཙུགས་པའི་དུས་ཚོད་པིට්མැප්(ETB)"
+msgstr "བཙུགས་པའི་དུས་ཚོད་པིཊ྄མེཔ྄(ETB)"
 
 msgid "Standard Timings (STD)"
 msgstr "ཚད་ལྡན་དུས་ཡུན (STD)"
 
 msgid "E-EDID Extension Blocks"
-msgstr "E-EDID ਨརྒྱ་བསྐྱེད་པུක්"
+msgstr "E-EDID ནརྒྱ་བསྐྱེད་པུཀ྄"
 
 msgid "EIA/CEA-861 Data Blocks"
 msgstr "EIA/CEA-861 གཞི་གྲངས་སྡེབ་ཚན།"
@@ -2639,8 +2639,10 @@ msgstr "POWER ཆས་སྒྲུབ་ཆས།"
 msgid "⚬ Can do black and white printing=\n"
 msgstr "⚬ དམར་པོ་སྔོན་པོ་མེད་པའི་པར་འདྲེན་བྱེད་ཐུབ།=\n"
 
-msgid "⚬ Can do color printing=\n"
-msgstr "⚬ ବಣ್ಣ་པར་འདེབས་ཐུབ་པ་=\n"
+msgid ""
+"⚬ Can do color printing=\n"
+msgstr ""
+"⚬ བཎ྄ཎ་པར་འདེབས་ཐུབ་པ་=\n"
 
 msgid "⚬ Can do duplexing=\n"
 msgstr "⚬ ཤོག་ངོས་གཉིས་པར་འདྲེན་བྱེད་ཐུབ།=\n"
@@ -2691,15 +2693,15 @@ msgstr "བོད་སྐད་ལ་རྒྱུན་ལྡན་གྱི་
 
 msgctxt "rv-ext"
 msgid "RISC-V 32-bit"
-msgstr "RISC-V 32-བིต"
+msgstr "RISC-V 32-བིཏ"
 
 msgctxt "rv-ext"
 msgid "RISC-V 64-bit"
-msgstr "RISC-V 64-བིต"
+msgstr "RISC-V 64-བིཏ"
 
 msgctxt "rv-ext"
 msgid "RISC-V 128-bit"
-msgstr "RISC-V 128-བིต"
+msgstr "RISC-V 128-བིཏ"
 
 msgctxt "rv-ext"
 msgid "Base embedded integer instructions (15 registers)"
@@ -2711,7 +2713,7 @@ msgstr "གཞི་རྩའི་གྲངས་ཀྱི་བཀའ་རྒ
 
 msgctxt "rv-ext"
 msgid "Hardware integer multiply and divide"
-msgstr "ཡ་ཧාර්ඩ්වේර් ගණ་ගැනීම සහ බෙදීම"
+msgstr "ཡ་ཧཱར྄ད྄ཝེར྄ གཎ་གེནཱིམ སཧ བེདཱིམ"
 
 msgctxt "rv-ext"
 msgid "Atomic memory operations"
@@ -2719,23 +2721,23 @@ msgstr "རྡུལ་རྗེས་དྲན་ཤེས་བྱ་འགུ
 
 msgctxt "rv-ext"
 msgid "Compressed 16-bit instructions"
-msgstr "සම්පීඩිත 16-བིට බཀའ་རྒྱ"
+msgstr "སམ྄པཱིདིཏ 16-བིཊ བཀའ་རྒྱ"
 
 msgctxt "rv-ext"
 msgid "Floating-point instructions, single-precision"
-msgstr "ප්ලව්ටිං-පොයින්ට් බཀའ་རྒྱ, සින්ගල්-ප්‍රිසිෂන්"
+msgstr "པ྄ལཝ྄ཊིཾ-པོཡིན྄ཊ྄ བཀའ་རྒྱ, སིན྄གལ྄-པ྄‍རིསིཤན྄"
 
 msgctxt "rv-ext"
 msgid "Floating-point instructions, double-precision"
-msgstr "ප්ලව්ටිං-පොයින්ට් බཀའ་རྒྱ, ඩබල්-ප්‍රිසිෂන්"
+msgstr "པ྄ལཝ྄ཊིཾ-པོཡིན྄ཊ྄ བཀའ་རྒྱ, དབལ྄-པ྄‍རིསིཤན྄"
 
 msgctxt "rv-ext"
 msgid "Floating-point instructions, quad-precision"
-msgstr "ཧྥ್ಲೋട്ടിംഗ്-പോയിന്റ് നিർദ്ദേശങ്ങൾ, ക്വാഡ്-പ്രിസിഷൻ"
+msgstr "ཧྥ྄ལོཊ྄ཊིཾག྄-པོཡིན྄ར྄ ནིརད྄དེཤང྄ངལ, ཀ྄ཝཱད྄-པ྄རིསིསན"
 
 msgctxt "rv-ext"
 msgid "Bit manipulation instructions"
-msgstr "བිට་བཀོལ་སྤྱོད་བཀའ་རྒྱ།"
+msgstr "བིཊ་བཀོལ་སྤྱོད་བཀའ་རྒྱ།"
 
 msgctxt "rv-ext"
 msgid "Vector operations"
@@ -2743,11 +2745,11 @@ msgstr "ཕྱོགས་བསྟན་བཀོད་སྒྲིག"
 
 msgctxt "rv-ext"
 msgid "Scalar Cryptography"
-msgstr "ସ්කෙලර් ගුප්ත་ཡིག་རིག་པ།"
+msgstr "ས྄ཀེལར྄ གུཔ྄ཏ་ཡིག་རིག་པ།"
 
 msgctxt "rv-ext"
 msgid "Base Counters and Timers"
-msgstr "මූල་རྩིས་འཛིན་ཆས་དང་དུས་ཚོད་འཛིན་ཆས།"
+msgstr "མཱུལ་རྩིས་འཛིན་ཆས་དང་དུས་ཚོད་འཛིན་ཆས།"
 
 msgctxt "rv-ext"
 msgid "Control and Status Register"
@@ -2767,7 +2769,7 @@ msgstr "Accell ལྟེ་ཐོའི་ཁ་བྱང་"
 
 msgctxt "rv-ext"
 msgid "Basic bit-manipulation"
-msgstr "මූලික ඖිට་བཀོལ་སྤྱོད"
+msgstr "རྩ་བའི་bit བེད་སྤྱོད"
 
 msgctxt "rv-ext"
 msgid "Supervisor-level Instructions"
@@ -2807,10 +2809,10 @@ msgid "SuperH Processor"
 msgstr "་SuperHའཕྲུལ་འཁོར།"
 
 msgid "Bus Frequency"
-msgstr "་པัส་སློབ་ཚད"
+msgstr "་པས་སློབ་ཚད"
 
 msgid "Module Frequency"
-msgstr "་མॉड्यूल་སློབ་ཚད"
+msgstr "་མོད྄ཡཱུལ་སློབ་ཚད"
 
 msgid "Unspecified"
 msgstr "་གཏན་འཁེལ་མེད།"
@@ -2819,16 +2821,16 @@ msgid "Invalid"
 msgstr "་མི་བདེན།"
 
 msgid "Row address bits"
-msgstr "་སྟོངས་གནས་ཀྱི་སྣེ་སྟོན་པིට"
+msgstr "་སྟོངས་གནས་ཀྱི་སྣེ་སྟོན་པིཊ"
 
 msgid "Column address bits"
-msgstr "ཀ෱ල་གྱི་སྡོད་གནས་པིට್‌ཚོ།"
+msgstr "ཐིག་གྲངས་ཀྱི་གནས་ཡུལ་bit"
 
 msgid "Number of rows"
 msgstr "ཥུབ་གྲངས།"
 
 msgid "Data width"
-msgstr "දත්ත་ཀྱི་རྒྱ་ཆེད།"
+msgstr "དཏ྄ཏ་ཀྱི་རྒྱ་ཆེད།"
 
 msgid "Interface signal levels"
 msgstr "འབྲེལ་མཐུད་སྟོན་རྟགས་ཆུ་ཚད།"
@@ -2852,7 +2854,7 @@ msgid "Ranks"
 msgstr "ཊན་རིམ།"
 
 msgid "IO Pins per Chip"
-msgstr "ཆིප් ຕିଏ අයිඕ පින්‌:"
+msgstr "ཆིཕ་རེར་ཡོད་པའི IO སྦྱོར་སྒོ"
 
 msgid "Die count"
 msgstr "ཐིག་གྲངས།"
@@ -2891,7 +2893,7 @@ msgid "SPD Revision"
 msgstr "SPD་བཟོ་བཅོས།"
 
 msgid "Module Vendor"
-msgstr "མዱལ་མཁོ་འདོན་པ།"
+msgstr "སྡེ་ཚན་འདོན་མཁན"
 
 msgid "DRAM Vendor"
 msgstr "DRAM་མཁོ་འདོན་པ།"
@@ -2915,10 +2917,10 @@ msgid "Start/Stop Count"
 msgstr "་འགོ་ཚུགས་/མཚམས་བཞག་གྲངས།"
 
 msgid "Reallocated Sector Count"
-msgstr "་བསྐྱར་བགོས་བྱས་པའི་སེก்டর་གྲངས།"
+msgstr "་བསྐྱར་བགོས་བྱས་པའི་སེཀ྄ཊར་གྲངས།"
 
 msgid "Read Channel Margin"
-msgstr "་ཀློག་པའི་ཆན་ལ་མར्जིན།"
+msgstr "་ཀློག་པའི་ཆན་ལ་མར྄ཇིན།"
 
 msgid "Seek Error Rate"
 msgstr "་འཚོལ་བའི་ནོར་འཁྲུལ་བྱུང་ཚད།"
@@ -2972,10 +2974,10 @@ msgid "Temperature"
 msgstr "དྲོད་ཚད།"
 
 msgid "Hardware ECC Recovered"
-msgstr "ངར་སྒྲིག་ECC ແກ້ໄຂ་ཐུབ་པ།"
+msgstr "ངར་སྒྲིག་ECC ེཀེཁ་ཐུབ་པ།"
 
 msgid "Reallocation Event Count"
-msgstr "ངිས་བསྐྱར་བཀོད་དོན་རྐྱེན་གྲངས།"
+msgstr "ངིས་བསྐྱར་བཀོད་དོན་རྐྱེན་གྲངས།"
 
 msgid "Current Pending Sector Count"
 msgstr "ད་ལྟའི་སྒུག་བཞིན་པའི་ཆ་ཁག་གི་གྲངས།"
@@ -3188,7 +3190,7 @@ msgid ""
 "Pre EOL Status=%s\n"
 msgstr ""
 "[རང་ཚོད་འཛིན ExtCSD]\n"
-"ཐོན་སྐྱེད་ཀាល་ཚོད=%s\n"
+"ཐོན་སྐྱེད་ཀཱལ་ཚོད=%s\n"
 "SLC Flash འཇུག་རྣམ་=%s\n"
 "MLC Flash འཇུག་རྣམ་=%s\n"
 "EOL-གོང་གི་འཇུག་རྣམ་=%s\n"
@@ -3230,7 +3232,7 @@ msgstr ""
 #, c-format
 msgid "%lld sector"
 msgid_plural "%lld sectors"
-msgstr[0] "%lld སེක්ටර"
+msgstr[0] "%lld སེཀ྄ཊར"
 
 #, c-format
 msgid "%s=<tt>%s</tt>\n"
@@ -3357,7 +3359,7 @@ msgid "No USB devices found."
 msgstr "USB ཆས་འཁོར་གང་ཡང་མ་རྙེད།"
 
 msgid "Model Name"
-msgstr "ਡོ་ལྟའི་མིང་"
+msgstr "དོ་ལྟའི་མིང་"
 
 msgid "Family, model, stepping"
 msgstr "རིགས། དཔེ་རྣམ། བརྒྱུད་རིམ།"
@@ -3378,10 +3380,10 @@ msgid "Bug Workarounds"
 msgstr "པ་གུའི་ཐབས་ལམ་གྱི་ཐག་གཅོད་།"
 
 msgid "Socket Information"
-msgstr "སོ་ཁེට් ़ྒྱུ་འཕྲིན།"
+msgstr "སོ་ཁེཊ྄ ྒྱུ་འཕྲིན།"
 
 msgid "CPU Socket"
-msgstr "CPU སོ་ཁེට්"
+msgstr "CPU སོ་ཁེཊ྄"
 
 msgid "External Clock"
 msgstr "ཕྱི་རོལ་གྱི་དུས་ཚོད"
@@ -3390,7 +3392,7 @@ msgid "Max Frequency"
 msgstr "མཐོ་ཤོས་སློབ་ཆེན།"
 
 msgid "Package Information"
-msgstr "පැකේජ ़ྒྱུ་འཕྲིན"
+msgstr "པེཀེཇ ྒྱུ་འཕྲིན"
 
 msgctxt "x86-flag"
 msgid "Onboard FPU (floating point support)"
@@ -3398,7 +3400,7 @@ msgstr "Onboard FPU (རྒྱུད་འཕྲོའི་གྲངས་ཀ�
 
 msgctxt "x86-flag"
 msgid "Virtual 8086 mode enhancements"
-msgstr "རྟོག་བཟོའི 8086 ਡོ་མུའུ་ལེགས་བཅོས།"
+msgstr "རྟོག་བཟོའི 8086 དོ་མུའུ་ལེགས་བཅོས།"
 
 msgctxt "x86-flag"
 msgid "Debugging Extensions (CR4.DE)"
@@ -3414,7 +3416,7 @@ msgstr "དུས་ཚོད་དཔར་རྟགས་བསྡོམས་
 
 msgctxt "x86-flag"
 msgid "Model-Specific Registers (RDMSR, WRMSR)"
-msgstr "ਡོ་ལྟར་དམིགས་བསལ་གྱི་རེཅི་སི་(RDMSR, WRMSR)"
+msgstr "དོ་ལྟར་དམིགས་བསལ་གྱི་རེཅི་སི་(RDMSR, WRMSR)"
 
 msgctxt "x86-flag"
 msgid "Physical Address Extensions (support for more than 4GB of RAM)"
@@ -3446,7 +3448,7 @@ msgstr "Page Global Enable (PDEs སྟེང་གི་global bit སྟེ PT
 
 msgctxt "x86-flag"
 msgid "Machine Check Architecture"
-msgstr "ເครื่องจักร་ཞིབ་བཤེར་སྒྲིག་གཞི།"
+msgstr "ེཁརུཨངཅཀར་ཞིབ་བཤེར་སྒྲིག་གཞི།"
 
 msgctxt "x86-flag"
 msgid "CMOV instructions (conditional move) (also FCMOV)"
@@ -3458,7 +3460,7 @@ msgstr "ཤོག་ངོས་ཁྱད་ཆོས་ཐིག་ཕྲེང
 
 msgctxt "x86-flag"
 msgid "36-bit PSEs (huge pages)"
-msgstr "36-བིට් PSEs (huge pages)"
+msgstr "36-བིཊ྄ PSEs (huge pages)"
 
 msgctxt "x86-flag"
 msgid "Processor serial number"
@@ -3469,12 +3471,8 @@ msgid "Cache Line Flush instruction"
 msgstr "Cache Line Flushབཀའ་རྒྱ།"
 
 msgctxt "x86-flag"
-msgid ""
-"Debug Store (buffer for debugging and profiling instructions), or "
-"alternately: digital thermal sensor"
-msgstr ""
-"Debug Store (བཀའ་རྒྱ་བཟོག་བཅོས་དང་ཕུར್ಫೈಲಿಂಗ་བྱེད་པའི་buffer), ຫམ་ཡང་ན་གཞན་ཡིན་ན། "
-"digital thermal sensor"
+msgid "Debug Store (buffer for debugging and profiling instructions), or alternately: digital thermal sensor"
+msgstr "Debug Store (བཀའ་རྒྱ་བཟོག་བཅོས་དང་ཕུར྄ཕེལིཾག་བྱེད་པའི་buffer), ཧམ་ཡང་ན་གཞན་ཡིན་ན། digital thermal sensor"
 
 msgctxt "x86-flag"
 msgid "ACPI via MSR (temperature monitoring and clock speed modulation)"
@@ -3549,11 +3547,11 @@ msgstr "སྐོར་བཀོལ་དུས་མིང་རྟགས་ག
 
 msgctxt "x86-flag"
 msgid "Long Mode (x86-64: amd64, also known as Intel 64, i.e. 64-bit capable)"
-msgstr "ལུང་རྣམ་པ།(x86-64: amd64, Intel 64་ཞེས་ཀྱང་འབོད་པ།དེ་ནི་64-བིට་རྒྱུན་སྤྱོད་ཐུབ་པ་)"
+msgstr "ལུང་རྣམ་པ།(x86-64: amd64, Intel 64་ཞེས་ཀྱང་འབོད་པ།དེ་ནི་64-བིཊ་རྒྱུན་སྤྱོད་ཐུབ་པ་)"
 
 msgctxt "x86-flag"
 msgid "3DNow! (AMD vector instructions, competing with Intel's SSE1)"
-msgstr "3DNow! (AMD་ཝེก്ടර්་བཀའ་རྒྱ།Intel་གི་SSE1་དང་འགྲན་རྩོད་བྱེད་པ།)"
+msgstr "3DNow! (AMD་ཝེཀ྄ཊར྄་བཀའ་རྒྱ།Intel་གི་SSE1་དང་འགྲན་རྩོད་བྱེད་པ།)"
 
 msgctxt "x86-flag"
 msgid "AMD 3DNow! extensions"
@@ -3641,7 +3639,7 @@ msgstr "CPUལ་CPUIDབཀའ་རྒྱ་རང་ཉིད་ཡོད།"
 
 msgctxt "x86-flag"
 msgid "has extended APICID (8 bits)"
-msgstr "APICIDརྒྱས་བཏང་བ་ཡོད (8པིට්)"
+msgstr "APICIDརྒྱས་བཏང་བ་ཡོད (8པིཊ྄)"
 
 msgctxt "x86-flag"
 msgid "multi-node processor"
@@ -3679,7 +3677,7 @@ msgstr "Quadwordབཀའ་རྒྱའི་Carry-Lessསྙོམས་སྒ
 
 msgctxt "x86-flag"
 msgid "64-bit Debug Store"
-msgstr "64-པིට් Debug Store"
+msgstr "64-པིཊ྄ Debug Store"
 
 msgctxt "x86-flag"
 msgid "Monitor/Mwait support (Intel SSE3 supplements)"
@@ -3715,7 +3713,7 @@ msgstr "ཆིངས་རྒྱུད་ID"
 
 msgctxt "x86-flag"
 msgid "silicon debug"
-msgstr "ସིལิ콘་ཞིབ་བཤེར"
+msgstr "silicon ཞིབ་བཤེར"
 
 msgctxt "x86-flag"
 msgid "Fused multiply-add"
@@ -3739,7 +3737,7 @@ msgstr "གོ་རིམ་སྐོར་གྱི་ཐོབ་ཐང་འ
 
 msgctxt "x86-flag"
 msgid "Direct Cache Access"
-msgstr "ཐད་ཀར་ཁැཱཧི་ལ་ཕྱིན་པ།"
+msgstr "ཐད་ཀར་ཁཱེཧི་ལ་ཕྱིན་པ།"
 
 msgctxt "x86-flag"
 msgid "SSE-4.1"
@@ -3758,11 +3756,8 @@ msgid "Move Data After Swapping Bytes instruction"
 msgstr "Byteབརྗེས་རྗེས་གཞི་གྲངས་སྤོ་བའི་བཀའ་རྒྱ།"
 
 msgctxt "x86-flag"
-msgid ""
-"Return the Count of Number of Bits Set to 1 instruction (Hamming weight, "
-"i.e. bit count)"
-msgstr ""
-"1ལ་བཀོད་པའི་པिट་གྲངས་ཀྱི་གྲངས་འབོར་ཕྱིར་སློག་བའི་བཀའ་རྒྱ། (Hamming weight, དེ་ནི་པिट་གྲངས་)"
+msgid "Return the Count of Number of Bits Set to 1 instruction (Hamming weight, i.e. bit count)"
+msgstr "1ལ་བཀོད་པའི་པིཊ་གྲངས་ཀྱི་གྲངས་འབོར་ཕྱིར་སློག་བའི་བཀའ་རྒྱ། (Hamming weight, དེ་ནི་པིཊ་གྲངས་)"
 
 msgctxt "x86-flag"
 msgid "Tsc deadline timer"
@@ -3783,7 +3778,7 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "Advanced Vector Extensions"
-msgstr "ཁྱད་ཆོས་མཐོ་བའི་ཝེก്ടර්་རྒྱ་བསྐ"
+msgstr "ཁྱད་ཆོས་མཐོ་བའི་ཝེཀ྄ཊར྄་རྒྱ་བསྐ"
 
 msgctxt "x86-flag"
 msgid "16-bit fp conversions (CVT16)"
@@ -3815,7 +3810,7 @@ msgstr "འཁོར་ཐོག་གསང་རྡོ་ཁ་ཕྱེ་ཟ
 
 msgctxt "x86-flag"
 msgid "Advanced Cryptography Engine v2"
-msgstr "ཡར་ཐོན་ཁྲིπτογραφික එන්ජිම v2"
+msgstr "ཡར་རྒྱས་གསང་རྟགས་བཟོ་ནུས་ཁང v2"
 
 msgctxt "x86-flag"
 msgid "ACE v2 enabled"
@@ -3831,7 +3826,7 @@ msgstr "PHE འཕྲུལ་འཁོར་བཀོལ་བཞིན་ཡ�
 
 msgctxt "x86-flag"
 msgid "PadLock Montgomery Multiplier"
-msgstr "PadLock Montgomery ගුණ་གཏོང་ཆས"
+msgstr "PadLock Montgomery གུཎ་གཏོང་ཆས"
 
 msgctxt "x86-flag"
 msgid "PMM enabled"
@@ -3855,11 +3850,11 @@ msgstr "Extended APIC འབྲེལ་བའི་བར་སྟོང"
 
 msgctxt "x86-flag"
 msgid "CR8 in 32-bit mode"
-msgstr "CR8 32-བིට් මාදිලියේ"
+msgstr "CR8 32-བིཊ྄ མཱདིལིཡེ"
 
 msgctxt "x86-flag"
 msgid "Advanced Bit Manipulation"
-msgstr "འཕེལ་རྒྱས་ཆེ་བའི་པིට්་དོ་དམ།"
+msgstr "འཕེལ་རྒྱས་ཆེ་བའི་པིཊ྄་དོ་དམ།"
 
 msgctxt "x86-flag"
 msgid "SSE-4A"
@@ -3899,7 +3894,7 @@ msgstr "Watchdog མཚོན་དུས།"
 
 msgctxt "x86-flag"
 msgid "Light Weight Profiling"
-msgstr "ཡང་བསྐྱར་ལྗིད་ཚད་དམའ་བའི ཕྲོ파འི་དཔྱད་ཞིབ"
+msgstr "ཡང་པོའི་སྤྱོད་ཚུལ་ཞིབ་འབྲི"
 
 msgctxt "x86-flag"
 msgid "4 operands MAC instructions"
@@ -3907,7 +3902,7 @@ msgstr "འཁོར་རྒྱུ་༤་ལྡན་པའི MAC ངངས�
 
 msgctxt "x86-flag"
 msgid "translation cache extension"
-msgstr "མཚོན་བསྒྱུར་ཁැཱཧི་རྒྱ་བསྐྱེད་པ།"
+msgstr "མཚོན་བསྒྱུར་ཁཱེཧི་རྒྱ་བསྐྱེད་པ།"
 
 msgctxt "x86-flag"
 msgid "NodeId MSR"
@@ -3915,7 +3910,7 @@ msgstr "NodeId MSR"
 
 msgctxt "x86-flag"
 msgid "Trailing Bit Manipulation"
-msgstr "ཕྱི་མའི་པིට් කළමනාකරණය"
+msgstr "ཕྱི་མའི་པིཊ྄ ཀལམནཱཀརཎཡ"
 
 msgctxt "x86-flag"
 msgid "Topology Extensions CPUID leafs"
@@ -4059,7 +4054,7 @@ msgstr "་ལྟ་སྐུལ་པའི་རྣམ་པའི་ལག་
 
 msgctxt "x86-flag"
 msgid "2nd group bit manipulation extensions"
-msgstr "་ཚོགས་པ་གཉིས་པའི་པིට්་དོ་དམ་རྒྱ་བསྐྱེད་རྣམ་གྲངས།"
+msgstr "་ཚོགས་པ་གཉིས་པའི་པིཊ྄་དོ་དམ་རྒྱ་བསྐྱེད་རྣམ་གྲངས།"
 
 msgctxt "x86-flag"
 msgid "Enhanced REP MOVSB/STOSB"
@@ -4067,15 +4062,15 @@ msgstr "་ལེགས་བཅོས་བྱས་པའི REP MOVSB/STOSB"
 
 msgctxt "x86-flag"
 msgid "Invalidate Processor Context ID"
-msgstr "་འཆུལ་འཁོར་སྒྲོམ་གཞིའི ID අක්‍රීය་དུ་གཏོང་བ།"
+msgstr "་འཆུལ་འཁོར་སྒྲོམ་གཞིའི ID ཨཀ྄‍རཱིཡ་དུ་གཏོང་བ།"
 
 msgctxt "x86-flag"
 msgid "Invalidate Processor Context ID (Single)"
-msgstr "་འཆུལ་འཁོར་སྒྲོམ་གཞིའི ID අක්‍රීය་དུ་གཏོང་བ (གཅིག)"
+msgstr "་འཆུལ་འཁོར་སྒྲོམ་གཞིའི ID ཨཀ྄‍རཱིཡ་དུ་གཏོང་བ (གཅིག)"
 
 msgctxt "x86-flag"
 msgid "Restricted Transactional Memory"
-msgstr "་ཚོད་འཛིན་བྱས་པའི ಘ୍ରାନ୍ସାକ୍ସନାଲ୍ ସ୍ମୃତି"
+msgstr "ཚོད་འཛིན་ཅན་གྱི་དྲན་འཛིན"
 
 msgctxt "x86-flag"
 msgid "Cache QoS Monitoring"
@@ -4083,7 +4078,7 @@ msgstr "ཁེ་ཤ QoS ལྟ་ཞིབ།"
 
 msgctxt "x86-flag"
 msgid "Memory Protection Extension"
-msgstr "་སྒྲོམ་གཞིའི ସྲུང་སྐྱོབ་རྒྱ་བསྐྱེད་རྣམ་གྲངས"
+msgstr "་སྒྲོམ་གཞིའི སྲུང་སྐྱོབ་རྒྱ་བསྐྱེད་རྣམ་གྲངས"
 
 msgctxt "x86-flag"
 msgid "AVX-512 foundation"
@@ -4143,7 +4138,7 @@ msgstr "AVX-512 128/256 Vector Lengthརྒྱ་བསྐྱེད་རྣམ�
 
 msgctxt "x86-flag"
 msgid "VERW clears CPU buffers"
-msgstr "VERWཀྲུའུ་ཕུའུ་པัฟเฟอร์་གཙང་སྦྲ་བྱེད།"
+msgstr "VERWཀྲུའུ་ཕུའུ་པཕེཕཨར྄་གཙང་སྦྲ་བྱེད།"
 
 msgctxt "x86-flag"
 msgid "Flush L1D cache"
@@ -4155,7 +4150,7 @@ msgstr "IA32_ARCH_CAPABILITIES MSR (Intel)"
 
 msgctxt "x86-flag"
 msgid "Optimized XSAVE"
-msgstr "൜적་ཅན་དུ་བཏང་བའི XSAVE"
+msgstr "ལེགས་བཅོས་ཅན་གྱི་XSAVE"
 
 msgctxt "x86-flag"
 msgid "XSAVEC"
@@ -4247,7 +4242,7 @@ msgstr "HWP་ཨར་བགོས་རིམ་པའི་རེ་འདུ
 
 msgctxt "x86-flag"
 msgid "AMD Nested Page Table support"
-msgstr "AMD་ནෙස්ටඩ್ રପେଜ್ ଟੇਬਲ್ ସमर्थन།"
+msgstr "AMD་ནེས྄ཊད྄ རཔེཇ྄ ཊེབལ྄ སམར྄ཐན།"
 
 msgctxt "x86-flag"
 msgid "AMD LBR Virtualization support"
@@ -4267,7 +4262,7 @@ msgstr "AMD TSC་གཞི་ཁྱོན་སྙོམས་སྒྲིག�
 
 msgctxt "x86-flag"
 msgid "AMD VMCB clean bits support"
-msgstr "AMD VMCB་གཙང་སྦྲའི་པིට්‌ལ་རྒྱབ་སྐྱོར།"
+msgstr "AMD VMCB་གཙང་སྦྲའི་པིཊ྄‌ལ་རྒྱབ་སྐྱོར།"
 
 msgctxt "x86-flag"
 msgid "AMD flush-by-ASID support"
@@ -4315,19 +4310,19 @@ msgstr "AVX512་ཕྱོགས་རྟགས་བིན་དོ་དམ་
 
 msgctxt "x86-flag"
 msgid "Galois Field New instructions"
-msgstr "གཱལෝའི་སྒྱུར་ཁོངས་བཀའ་རྒྱ་གསར་པ།"
+msgstr "གཱལོའི་སྒྱུར་ཁོངས་བཀའ་རྒྱ་གསར་པ།"
 
 msgctxt "x86-flag"
 msgid "Vector AES"
-msgstr "ཕེක്ടර් AES"
+msgstr "ཕེཀ྄ཊར྄ AES"
 
 msgctxt "x86-flag"
 msgid "Carry-Less Multiplication Double QuadWord"
-msgstr "කැරි་མེད་སྙོམས་སྒྲིག་ ඩබල් ක්වාඩ්වර්ඩ්"
+msgstr "ཀེརི་མེད་སྙོམས་སྒྲིག་ དབལ྄ ཀ྄ཝཱད྄ཝར྄ད྄"
 
 msgctxt "x86-flag"
 msgid "Vector Neural Network Instructions"
-msgstr "ཝེག்டර් ਱്യூரல்་དྲ་རྒྱའི་མཛུབ་ཁྲིད།"
+msgstr "ཐིག་ཕྲེང་མཐུད་སྦྱོར་དྲ་རྒྱའི་བརྡ་ལམ"
 
 msgctxt "x86-flag"
 msgid "Support for VPOPCNT[B,W] and VPSHUF-BITQMB instructions"
@@ -4343,7 +4338,7 @@ msgstr "RDPIDབཀའ་རྒྱ།"
 
 msgctxt "x86-flag"
 msgid "Software Guard Extensions Launch Control"
-msgstr "སོ་ཧྥི་ཝེར་ཀོ་ཀར་ཏ் ཨིན་སིན་ལན་ཀྲུའུ་ཁོན་ཐུར"
+msgstr "སོ་ཧྥི་ཝེར་ཀོ་ཀར་ཏ྄ ཨིན་སིན་ལན་ཀྲུའུ་ཁོན་ཐུར"
 
 msgctxt "x86-flag"
 msgid "MCA overflow recovery support"
@@ -4375,7 +4370,7 @@ msgstr "Cyrix 6x86 ཁོམ།"
 
 msgctxt "x86-flag"
 msgid "AMD Erratum 383"
-msgstr "AMD දෝག་བཟོ་བཟོ་བ། 383"
+msgstr "AMD དོག་བཟོ་བཟོ་བ། 383"
 
 msgctxt "x86-flag"
 msgid "AMD Erratum 400"
@@ -4399,7 +4394,7 @@ msgstr "SYSRET ཀྱིས SS ཀྱི་ཁྱད་ཆོས་ཡོ་བ�
 
 msgctxt "x86-flag"
 msgid "IRET to 16-bit SS corrupts ESP/RSP high bits"
-msgstr "16-བིට SS ເུན་གྱི IRET ཀྱིས ESP/RSP ཀྱི་མཐོའི་བིට་བརླག"
+msgstr "16-བིཊ SS ེུན་གྱི IRET ཀྱིས ESP/RSP ཀྱི་མཐོའི་བིཊ་བརླག"
 
 msgctxt "x86-flag"
 msgid "Nulling a selector preserves the base"
@@ -4420,13 +4415,11 @@ msgstr "CPU་ལ་མེ་སྐྱོན་འཇབ་རྒོལ་གྱ
 
 msgctxt "x86-flag"
 msgid "CPU is affected by Spectre variant 1 attack with conditional branches"
-msgstr ""
-"CPU་ནི་ཆ་རྐྱེན་ལྡན་པའི་ཡན་ལག་དང་བཅས་པའི Spectre མ་འདྲ་གཟུགས་༡ ໂจมตี་ཀྱི་ཤུགས་རྐྱེན་འཕྲོད་པ།"
+msgstr "CPU་ནི་ཆ་རྐྱེན་ལྡན་པའི་ཡན་ལག་དང་བཅས་པའི Spectre མ་འདྲ་གཟུགས་༡ ོཅམཏཱི་ཀྱི་ཤུགས་རྐྱེན་འཕྲོད་པ།"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by Spectre variant 2 attack with indirect branches"
-msgstr ""
-"CPU་ནི་ཞབས་ཕྲེང་ལྡོག་པའི་ཡན་ལག་དང་བཅས་པའི Spectre མ་འདྲ་གཟུགས་༢ ໂจมตี་ཀྱི་ཤུགས་རྐྱེན་འཕྲོད་པ།"
+msgstr "CPU་ནི་ཞབས་ཕྲེང་ལྡོག་པའི་ཡན་ལག་དང་བཅས་པའི Spectre མ་འདྲ་གཟུགས་༢ ོཅམཏཱི་ཀྱི་ཤུགས་རྐྱེན་འཕྲོད་པ།"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by speculative store bypass attack"
@@ -4450,7 +4443,7 @@ msgstr "CPU་ལ་ཤོག་ངོས་ཁྱད་ཆོས་ཁ་ཤས
 
 msgctxt "x86-flag"
 msgid "CPU may leak RNG bits if not mitigated"
-msgstr "CPU་ལ་RNG་པིට್‌ཆ་ཕྱིར་འཕྱུར་སྲིད། བཅོས་སྒྲིག་མ་བྱས་ན།"
+msgstr "CPU་ལ་RNG་པིཊ྄‌ཆ་ཕྱིར་འཕྱུར་སྲིད། བཅོས་སྒྲིག་མ་བྱས་ན།"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by Proccesor MMIO Stale Data vulnerbilities"
@@ -4613,14 +4606,14 @@ msgid "Destination/Gateway"
 msgstr "གནས་མཐར་འབྱོར་ས་/འགག་སྒོ།"
 
 msgid "Mask"
-msgstr "མැག"
+msgstr "མེག"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Network"
 msgstr "དྲ་བ"
 
 msgid "Gathers information about this computer's network connection"
-msgstr "ཀරྭྮྨའི་རྩིས་འཁོར་འདིའི་དྲ་རྒྱའི་སྦྲེལ་མཐུད་སྐོར་གྱི་ཆ་འཕྲིན་འཚོལ་བསྡུ།"
+msgstr "ཀརྭྮྨའི་རྩིས་འཁོར་འདིའི་དྲ་རྒྱའི་སྦྲེལ་མཐུད་སྐོར་གྱི་ཆ་འཕྲིན་འཚོལ་བསྡུ།"
 
 msgctxt "wi-op-mode"
 msgid "Auto"
@@ -4644,7 +4637,7 @@ msgstr "དངོས་སྐྱེལ་བ།"
 
 msgctxt "wi-op-mode"
 msgid "Secondary"
-msgstr "ଦ্঵ितীয়་རིམ།"
+msgstr "གཉིས་པའི་རིམ"
 
 msgctxt "wi-op-mode"
 msgid "(Unknown)"
@@ -4656,7 +4649,7 @@ msgstr "ཨེ་ཤུ་ལན།"
 
 msgctxt "net-if-type"
 msgid "Loopback"
-msgstr "ལූප්པැක"
+msgstr "ལཱུཔ྄པེཀ"
 
 msgctxt "net-if-type"
 msgid "Point-to-Point"
@@ -4716,7 +4709,7 @@ msgstr "འཐག་སྦྲེལ་མཐུད་ཁ།"
 
 msgctxt "net-if-type"
 msgid "Hamachi Virtual Personal Network"
-msgstr "Hamachi ལྟོས་བཅས་്පශ්‍ය་ཁྱབ་ཁོངས་དྲ་རྒྱ།"
+msgstr "Hamachi ལྟོས་བཅས་྄པཤ྄‍ཡ་ཁྱབ་ཁོངས་དྲ་རྒྱ།"
 
 msgctxt "net-if-type"
 msgid "Intermediate Functional Block"
@@ -4724,11 +4717,11 @@ msgstr "བར་མའི་ལས་འགན་སྡེ་ཚན།"
 
 msgctxt "net-if-type"
 msgid "GRE Network Tunnel"
-msgstr "GRE དྲ་རྒྱའི་ཉོན་널།"
+msgstr "GRE དྲ་རྒྱའི་སོ་ཁ"
 
 msgctxt "net-if-type"
 msgid "Mesh Network"
-msgstr "མෙෂ් དྲ་རྒྱ།"
+msgstr "མེཤ྄ དྲ་རྒྱ།"
 
 msgctxt "net-if-type"
 msgid "Wireless Master Interface"
@@ -4740,20 +4733,20 @@ msgstr "VirtualBox ལྟོས་བཅས་དྲ་རྒྱའི་མཐ�
 
 msgctxt "net-if-type"
 msgid "Wireless (WAN)"
-msgstr "ངිས་མེད་(WAN)"
+msgstr "ངིས་མེད་(WAN)"
 
 msgctxt "net-if-type"
 msgid "(Unknown)"
 msgstr "(མི་ཤེས)"
 
 msgid "Network Interfaces"
-msgstr "਀ླད་དྲའི་མཐུད་རྒྱུ།"
+msgstr "དྲ་རྒྱའི་མཐུད་ངོས"
 
 msgid "None Found"
 msgstr "མ་རྙེད།"
 
 msgid "Network Adapter Properties"
-msgstr "਀ླད་དྲའི་སྦྱོར་ཆས་ཀྱི་ཁྱད་ཆོས།"
+msgstr "དྲ་རྒྱའི་སྦྱོར་ཆས་ཀྱི་ཁྱད་ཆོས"
 
 msgid "Interface Type"
 msgstr "མཐུད་རྒྱུའི་རིགས།"
@@ -4768,10 +4761,10 @@ msgid "Transfer Details"
 msgstr "ཕྱིར་སྤྲོད་ཞིབ་ཕྲ།"
 
 msgid "Bytes Received"
-msgstr "བླངས་པའི་པයිට්"
+msgstr "བླངས་པའི་པཡིཊ྄"
 
 msgid "Bytes Sent"
-msgstr "ཕུལ་བའི་པයිට්"
+msgstr "ཕུལ་བའི་པཡིཊ྄"
 
 msgid "dBm"
 msgstr "dBm"
@@ -4780,16 +4773,16 @@ msgid "mW"
 msgstr "mW"
 
 msgid "Wireless Properties"
-msgstr "ངිས་མེད་ཀྱི་ཁྱད་ཆོས།"
+msgstr "ངིས་མེད་ཀྱི་ཁྱད་ཆོས།"
 
 msgid "Network Name (SSID)"
-msgstr "਀ླད་དྲའི་མིང་ (SSID)"
+msgstr "དྲ་རྒྱའི་མིང་ (SSID)"
 
 msgid "Bit Rate"
-msgstr "བිට་གོམས་"
+msgstr "བིཊ་གོམས་"
 
 msgid "Transmission Power"
-msgstr "전송་ནུས་ཤུགས།"
+msgstr "སྐུར་ནུས་ཤུགས"
 
 msgid "Link Quality"
 msgstr "ལིངྭ་སྤུས་ཚད།"
@@ -4835,7 +4828,7 @@ msgid "_Download Data…"
 msgstr "_གཞི་གྲངས་དུ་ལྷུང་བ།…"
 
 msgid "_Copy to Clipboard"
-msgstr "_ཁ्लिप보드་ལ་རྒྱུགས་བཤུ་བ།"
+msgstr "_དྲན་སྡེར་འདྲ་བཤུ"
 
 msgid "Search _Pages"
 msgstr "_ཤོག་ངོས་འཚོལ་བ།"
@@ -4850,10 +4843,10 @@ msgid "_Search"
 msgstr "_འཚོལ་བ།"
 
 msgid "Download Data on _Startup"
-msgstr "_འགོ་ཚུགས་སྐབས་གཞི་གྲངས་དウンロード་བ།"
+msgstr "_འགོ་ཚུགས་སྐབས་གཞི་གྲངས་དཨུནརཱོདོ་བ།"
 
 msgid "Project _Website"
-msgstr "_ཝེブサイト་རྣམ་གྲངས།"
+msgstr "_ཝེབུསཨིཏོ་རྣམ་གྲངས།"
 
 msgid "HardInfo2 User _Guide"
 msgstr "HardInfo2 སྤྱོད་མཁན་ལག་དེབ"
@@ -4880,10 +4873,10 @@ msgid "Main Menu"
 msgstr "གཙོ་དཀར་ཆག"
 
 msgid "Find in Table"
-msgstr "වගුའི་ནང་ནས་འཚོལ།"
+msgstr "ཝགུའི་ནང་ནས་འཚོལ།"
 
 msgid "Find in table"
-msgstr "වගුའི་ནང་ནས་འཚོལ།"
+msgstr "ཝགུའི་ནང་ནས་འཚོལ།"
 
 msgid "Search pages"
 msgstr "ཤོག་ངོས་འཚོལ་བཤེར"
@@ -4949,7 +4942,7 @@ msgid "Copy All Text"
 msgstr "ཡི་གེ་ཚང་མ་འདྲ་བཤུས།"
 
 msgid "Copy Selected Row"
-msgstr "የተመረጠ་སྟོངས་ཁ་ཕྱེར་བ།"
+msgstr "འདེམས་ཟིན་པའི་ཐིག་འདྲ་བཤུ"
 
 msgid "Copy All Rows"
 msgstr "ཐིག་ཚང་མ་འདྲ་བཤུས།"
@@ -5015,7 +5008,7 @@ msgid "Cancel"
 msgstr "རྩིས་མེད་གཏོང"
 
 msgid "Download Data"
-msgstr "ውතුර་གཞི་དངོས་འབུལ།"
+msgstr "གཞི་གྲངས་མར་ཕབ"
 
 msgid "Download"
 msgstr "ཕབ་འཇུག"
@@ -5026,3 +5019,356 @@ msgid ""
 msgstr ""
 "HardInfo2་ནས་གཞི་གྲངས་མཛོད་དབང་བུར་འཇོག་རོགས།སྒྲིག་ཆས་ཀྱི་ཞིབ་ཕྲའི་གནས་ཚུལ་དང་པེན་ཀྲུག་མཇུག་འབྲས་"
 "འདིའི་རྩིས་འཁོར་ན་ཡོད་པ་རེད།"
+
+msgid "VESA EDID"
+msgstr "VESA EDID"
+
+msgid "VESA E-EDID"
+msgstr "VESA E-EDID"
+
+msgid "EIA/CEA-861"
+msgstr "EIA/CEA-861"
+
+msgid "VESA DisplayID"
+msgstr "VESA DisplayID"
+
+msgid "VESA DisplayID 2.0"
+msgstr "VESA DisplayID 2.0"
+
+msgid "unknown"
+msgstr "མི་ཤེས།"
+
+msgid "VESA EDID ETB"
+msgstr "VESA EDID ETB"
+
+msgid "VESA EDID STD"
+msgstr "VESA EDID STD"
+
+msgid "VESA EDID DTD"
+msgstr "VESA EDID DTD"
+
+msgid "EIA/CEA-861 DTD"
+msgstr "EIA/CEA-861 DTD"
+
+msgid "EIA/CEA-861 SVD"
+msgstr "EIA/CEA-861 SVD"
+
+msgid "DisplayID Type I"
+msgstr "DisplayID རིགས་ I"
+
+msgid "DisplayID Type VI"
+msgstr "DisplayID རིགས་ VI"
+
+msgid "DisplayID Type VII"
+msgstr "DisplayID རིགས་ VII"
+
+msgid "undefined"
+msgstr "གོ་བརྡ་མེད་པ།"
+
+msgid "DVI"
+msgstr "DVI"
+
+msgid "HDMIa"
+msgstr "HDMIa"
+
+msgid "HDMIb"
+msgstr "HDMIb"
+
+msgid "MDDI"
+msgstr "MDDI"
+
+msgid "DisplayPort"
+msgstr "DisplayPort"
+
+msgid "DVI - Single Link"
+msgstr "DVI — སྦྲེལ་ཐག་གཅིག"
+
+msgid "DVI - Dual Link (Hi-Resolution)"
+msgstr "DVI — སྦྲེལ་ཐག་གཉིས (ཁ་ཚ་མཐོ)"
+
+msgid "DVI - Dual Link (Hi-Color)"
+msgstr "DVI — སྦྲེལ་ཐག་གཉིས (ཁ་དོག་ཟབ་མཐོ)"
+
+msgid "DVI for Consumer Electronics"
+msgstr "DVI སྤྱོད་ཆས་གློག་འཕྲུལ་ལ་"
+
+msgid "PnD"
+msgstr "PnD"
+
+msgid "DFP"
+msgstr "DFP"
+
+msgid "OpenLDI - Single Link"
+msgstr "OpenLDI — སྦྲེལ་ཐག་གཅིག"
+
+msgid "OpenLDI - Dual Link"
+msgstr "OpenLDI — སྦྲེལ་ཐག་གཉིས"
+
+msgid "OpenLDI for Consumer Electronics"
+msgstr "OpenLDI སྤྱོད་ཆས་གློག་འཕྲུལ་ལ་"
+
+msgid "reserved"
+msgstr "བཀག་སྡོམ་བྱས་པ།"
+
+msgid "LPCM"
+msgstr "LPCM"
+
+msgid "AC-3"
+msgstr "AC-3"
+
+msgid "MPEG1 (layers 1 and 2)"
+msgstr "MPEG1 (རིམ་པ་ 1 དང་ 2)"
+
+msgid "MPEG1 layer 3"
+msgstr "MPEG1 རིམ་པ་ 3"
+
+msgid "MPEG2"
+msgstr "MPEG2"
+
+msgid "AAC"
+msgstr "AAC"
+
+msgid "DTS"
+msgstr "DTS"
+
+msgid "ATRAC"
+msgstr "ATRAC"
+
+msgid "DSD"
+msgstr "DSD"
+
+msgid "DD+"
+msgstr "DD+"
+
+msgid "DTS-HD"
+msgstr "DTS-HD"
+
+msgid "MLP/Dolby TrueHD"
+msgstr "MLP/Dolby TrueHD"
+
+msgid "DST Audio"
+msgstr "DST Audio"
+
+msgid "WMA Pro"
+msgstr "WMA Pro"
+
+msgid "unknown type"
+msgstr "རིགས་མི་ཤེས།"
+
+msgid "audio"
+msgstr "སྒྲ"
+
+msgid "video"
+msgstr "བརྙན་གཟུགས"
+
+msgid "vendor specific"
+msgstr "ཕྱིར་འཚོང་པའི་ཁྱད་རྟགས།"
+
+msgid "speaker allocation"
+msgstr "སྒྲ་སྤེལ་བགོ་འགྱེར།"
+
+msgid "Product Identification (1.x)"
+msgstr "ཐོན་རྫས་ངོས་འཛིན། (1.x)"
+
+msgid "Display Parameters (1.x)"
+msgstr "མངོན་འཆར་གྱི་གཞི་ཁྱོན། (1.x)"
+
+msgid "Color Characteristics (1.x)"
+msgstr "ཁ་དོག་གི་ཁྱད་ཆོས། (1.x)"
+
+msgid "Type I Timing - Detailed (1.x)"
+msgstr "དུས་སྦྱོར་རིགས་ I — ཞིབ་ཕྲ། (1.x)"
+
+msgid "Type II Timing - Detailed (1.x)"
+msgstr "དུས་སྦྱོར་རིགས་ II — ཞིབ་ཕྲ། (1.x)"
+
+msgid "Type III Timing - Short (1.x)"
+msgstr "དུས་སྦྱོར་རིགས་ III — བསྡུས་མ། (1.x)"
+
+msgid "Type IV Timing - DMT ID Code (1.x)"
+msgstr "དུས་སྦྱོར་རིགས་ IV — DMT ཨང་ཀི (1.x)"
+
+msgid "VESA Timing Standard (1.x)"
+msgstr "VESA དུས་སྦྱོར་ཚད་གཞི། (1.x)"
+
+msgid "CEA Timing Standard (1.x)"
+msgstr "CEA དུས་སྦྱོར་ཚད་གཞི། (1.x)"
+
+msgid "Video Timing Range (1.x)"
+msgstr "བརྙན་གཟུགས་དུས་སྦྱོར་ཁྱབ་རྒྱ། (1.x)"
+
+msgid "Product Serial Number (1.x)"
+msgstr "ཐོན་རྫས་རིམ་ཨང་། (1.x)"
+
+msgid "General Purpose ASCII String (1.x)"
+msgstr "སྤྱི་སྤྱོད་ ASCII ཡི་གེ་ཐིག (1.x)"
+
+msgid "Display Device Data (1.x)"
+msgstr "མངོན་འཆར་ཆས་ཀྱི་གཞི་གྲངས། (1.x)"
+
+msgid "Interface Power Sequencing (1.x)"
+msgstr "ཕྱོགས་མཐུད་ཀྱི་གློག་ཁ་རིམ་པ། (1.x)"
+
+msgid "Transfer Characteristics (1.x)"
+msgstr "འགྲེམས་ཀྱི་ཁྱད་ཆོས། (1.x)"
+
+msgid "Display Interface Data (1.x)"
+msgstr "མངོན་འཆར་ཕྱོགས་མཐུད་ཀྱི་གཞི་གྲངས། (1.x)"
+
+msgid "Stereo Display Interface (1.x)"
+msgstr "གཉིས་མཐོང་མངོན་འཆར་ཕྱོགས་མཐུད། (1.x)"
+
+msgid "Type V Timing - Short (1.x)"
+msgstr "དུས་སྦྱོར་རིགས་ V — བསྡུས་མ། (1.x)"
+
+msgid "Tiled Display Topology (1.x)"
+msgstr "ཨང་ཀི་མངོན་འཆར་གྱི་བསྒྲིགས་སྟངས། (1.x)"
+
+msgid "Type VI Timing - Detailed (1.x)"
+msgstr "དུས་སྦྱོར་རིགས་ VI — ཞིབ་ཕྲ། (1.x)"
+
+msgid "Vendor specific (1.x)"
+msgstr "ཕྱིར་འཚོང་པའི་ཁྱད་རྟགས། (1.x)"
+
+msgid "Product Identification"
+msgstr "ཐོན་རྫས་ངོས་འཛིན།"
+
+msgid "Display Parameters"
+msgstr "མངོན་འཆར་གྱི་གཞི་ཁྱོན།"
+
+msgid "Type VII - Detailed Timing"
+msgstr "རིགས་ VII — དུས་སྦྱོར་ཞིབ་ཕྲ།"
+
+msgid "Type VIII - Enumerated Timing Code"
+msgstr "རིགས་ VIII — གྲངས་འཛུལ་དུས་སྦྱོར་ཨང་ཀི"
+
+msgid "Type IX - Formula-based Timing"
+msgstr "རིགས་ IX — རྟགས་དོན་ལ་བརྟེན་པའི་དུས་སྦྱོར"
+
+msgid "Dynamic Video Timing Range Limits"
+msgstr "བརྙན་གཟུགས་དུས་སྦྱོར་གྱི་གནས་སྐབས་ཁྱབ་རྒྱའི་མཐའ་མཚམས།"
+
+msgid "Display Interface Features"
+msgstr "མངོན་འཆར་ཕྱོགས་མཐུད་ཀྱི་ནུས་པ།"
+
+msgid "Stereo Display Interface"
+msgstr "གཉིས་མཐོང་མངོན་འཆར་ཕྱོགས་མཐུད།"
+
+msgid "Tiled Display Topology"
+msgstr "ཨང་ཀི་མངོན་འཆར་གྱི་བསྒྲིགས་སྟངས།"
+
+msgid "ContainerID"
+msgstr "ContainerID"
+
+msgid "Vendor specific"
+msgstr "ཕྱིར་འཚོང་པའི་ཁྱད་རྟགས།"
+
+msgid "CTA DisplayID"
+msgstr "CTA DisplayID"
+
+msgid "timing extension"
+msgstr "དུས་སྦྱོར་རྒྱ་བསྐྱེད།"
+
+msgid "EIA/CEA-861 extension (CEA-EXT)"
+msgstr "EIA/CEA-861 རྒྱ་བསྐྱེད། (CEA-EXT)"
+
+msgid "Video Timing Block extension (VTB-EXT)"
+msgstr "བརྙན་གཟུགས་དུས་སྦྱོར་ཚན་པའི་རྒྱ་བསྐྱེད། (VTB-EXT)"
+
+msgid "EDID 2.0 extension"
+msgstr "EDID 2.0 རྒྱ་བསྐྱེད།"
+
+msgid "Display Information extension (DI-EXT)"
+msgstr "མངོན་འཆར་གྱི་སྐོར་གླེང་རྒྱ་བསྐྱེད། (DI-EXT)"
+
+msgid "Localized String extension (LS-EXT)"
+msgstr "ས་གནས་བསྒྱུར་བའི་ཡི་གེ་ཐིག་རྒྱ་བསྐྱེད། (LS-EXT)"
+
+msgid "Digital Packet Video Link extension (DPVL-EXT)"
+msgstr "གློག་ཀླད་ཐུམ་བརྙན་སྦྲེལ་ཐག་རྒྱ་བསྐྱེད། (DPVL-EXT)"
+
+msgid "DisplayID"
+msgstr "DisplayID"
+
+msgid "display transfer characteristics data block"
+msgstr "མངོན་འཆར་འགྲེམས་ཁྱད་ཆོས་ཀྱི་གཞི་གྲངས་ཚན་པ།"
+
+msgid "extension block map"
+msgstr "རྒྱ་བསྐྱེད་ཚན་པའི་ས་ཁྲ།"
+
+msgid "manufacturer-defined extension/display device data block"
+msgstr "ཐོན་སྐྱེད་མཁན་གྱིས་ངོས་བཟུང་རྒྱ་བསྐྱེད/མངོན་འཆར་ཆས་ཀྱི་གཞི་གྲངས་ཚན་པ།"
+
+msgid "unknown block type"
+msgstr "ཚན་པའི་རིགས་མི་ཤེས།"
+
+msgid "display serial number"
+msgstr "མངོན་འཆར་རིམ་ཨང་།"
+
+msgid "unspecified text"
+msgstr "ངོས་མ་བཟུང་ཡི་གེ"
+
+msgid "display range limits"
+msgstr "མངོན་འཆར་ཁྱབ་རྒྱའི་མཐའ་མཚམས།"
+
+msgid "display name"
+msgstr "མངོན་འཆར་གྱི་མིང་།"
+
+msgid "additional white point"
+msgstr "དཀར་ཚུར་ཁ་སྐོང་།"
+
+msgid "additional standard timing identifiers"
+msgstr "ཚད་ལྡན་དུས་སྦྱོར་གྱི་ངོས་བྱེད་ཁ་སྐོང་།"
+
+msgid "Display Color Management"
+msgstr "མངོན་འཆར་ཁ་དོག་དོ་དམ།"
+
+msgid "CVT 3-byte timing codes"
+msgstr "CVT བྱེ་ཀ་ 3 གྱི་དུས་སྦྱོར་ཨང་ཀི།"
+
+msgid "additional standard timing"
+msgstr "ཚད་ལྡན་དུས་སྦྱོར་ཁ་སྐོང་།"
+
+msgid "dummy"
+msgstr "སྟོང་སྦྱར།"
+
+msgid "manufacturer reserved descriptor"
+msgstr "ཐོན་སྐྱེད་མཁན་གྱིས་བཀག་སྡོམ་མཚོན་བྱེད།"
+
+msgid "detailed timing descriptor"
+msgstr "དུས་སྦྱོར་ཞིབ་ཕྲའི་མཚོན་བྱེད།"
+
+msgid "-bit"
+msgstr "-bit"
+
+msgid "kbps"
+msgstr "kbit/s"
+
+msgid "Front left and right"
+msgstr "སྔོན་ཕྱོགས་གཡོན་དང་གཡས།"
+
+msgid "Low-frequency effects"
+msgstr "དབྱུང་རླུང་དམའ་མོའི་ནུས་འགྱུར།"
+
+msgid "Front center"
+msgstr "སྔོན་ཕྱོགས་དཀྱིལ།"
+
+msgid "Rear left and right"
+msgstr "ཕྱི་ཕྱོགས་གཡོན་དང་གཡས།"
+
+msgid "Rear center"
+msgstr "ཕྱི་ཕྱོགས་དཀྱིལ།"
+
+msgid "Hz"
+msgstr "Hz"
+
+msgid "cm"
+msgstr "cm"
+
+#, c-format
+msgid "model year %d"
+msgstr "བཟོ་ལོ %d"
+
+#, c-format
+msgid "week %d of %d"
+msgstr "ལོ་རབས་ %d ནང་ %d པའི་བདུན་ཕྲག"

@@ -5030,290 +5030,355 @@ msgstr ""
 "HardInfo2에서 데이터베이스를 다운로드합니다. 하드웨어 세부 정보 및 벤치마크 "
 "결과는 이 컴퓨터에 유지됩니다."
 
-#~ msgid "Error"
-#~ msgstr "오류"
+msgid "VESA EDID"
+msgstr "VESA EDID"
 
-#~ msgid "Warning"
-#~ msgstr "경고"
+msgid "VESA E-EDID"
+msgstr "VESA E-EDID"
 
-#~ msgid "Fatal Error"
-#~ msgstr "치명적 오류"
+msgid "EIA/CEA-861"
+msgstr "EIA/CEA-861"
 
-#~ msgid "user note attached to benchmark results. Group-MachineName-ServerReq"
-#~ msgstr ""
-#~ "벤치마크 결과에 첨부된 사용자 메모입니다. 그룹-머신 이름-서버 요구 사항"
+msgid "VESA DisplayID"
+msgstr "VESA DisplayID"
 
-#~ msgid ""
-#~ "User Note invalid (letters+numbers Group-MachineName-ServerReq)\n"
-#~ "User Note params are optional and usernote can be left blank.\n"
-#~ "Have only a group, group-MachineName and also a special request to server "
-#~ "for the return benchmark data from server\n"
-#~ msgstr ""
-#~ "사용자 메모는 유효하지 않습니다（문자+숫자, 그룹-머신 이름-서버 요청 형"
-#~ "식）.\n"
-#~ "사용자 메모 매개변수는 선택 사항이며, 비워둘 수 있습니다.\n"
-#~ "그룹, 그룹-머신 이름만 있거나, 서버에서 반환되는 벤치마크 데이터를 요청하"
-#~ "는 특별 요청이 있을 수 있습니다\n"
+msgid "VESA DisplayID 2.0"
+msgstr "VESA DisplayID 2.0"
 
-#~ msgid "Check Update Version"
-#~ msgstr "업데이트 버전 확인"
+msgid "unknown"
+msgstr "알 수 없음"
 
-#~ msgid "System Information and Benchmark"
-#~ msgstr "시스템 정보 및 성능 테스트"
+msgid "VESA EDID ETB"
+msgstr "VESA EDID ETB"
 
-#~ msgid ""
-#~ "HardInfo2 is free software; you can redistribute it and/or modify it "
-#~ "under the terms of the GNU General Public License as published by the "
-#~ "Free Software Foundation, version 2 or later.\n"
-#~ "\n"
-#~ "This program is distributed in the hope that it will be useful, but "
-#~ "WITHOUT ANY WARRANTY; without even the implied warranty of "
-#~ "MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General "
-#~ "Public License for more details.\n"
-#~ "\n"
-#~ "You should have received a copy of the GNU General Public License along "
-#~ "with this program; if not, write to the Free Software Foundation, Inc., "
-#~ "51 Franklin St, Fifth Floor, Boston, MA  02110-1301 USA"
-#~ msgstr ""
-#~ "HardInfo2는 자유 소프트웨어이며, 자유 소프트웨어 재단에서 게시한 GNU 일반 "
-#~ "공중 사용 허가서 버전 2 또는 이후 버전에 따라 재배포 및/또는 수정할 수 있"
-#~ "습니다.\n"
-#~ "\n"
-#~ "이 프로그램은 유용할 것이라는 희망으로 배포되지만, 어떠한 보증도 제공되지 "
-#~ "않습니다. 특히 상품성 또는 특정 목적에 대한 적합성에 대한 묵시적 보증도 제"
-#~ "공되지 않습니다. 자세한 내용은 GNU 일반 공중 사용 허가서를 참조하십시오.\n"
-#~ "\n"
-#~ "이 프로그램과 함께 GNU 일반 공중 사용 허가서 사본을 받으셨어야 합니다. 그"
-#~ "렇지 않은 경우, 자유 소프트웨어 재단（Free Software Foundation, Inc., 51 "
-#~ "Franklin St, Fifth Floor, Boston, MA 02110-1301 USA）으로 문의하십시오"
+msgid "VESA EDID STD"
+msgstr "VESA EDID STD"
 
-#~ msgid "_Synchronize"
-#~ msgstr "동기화（_S）"
+msgid "VESA EDID DTD"
+msgstr "VESA EDID DTD"
 
-#~ msgid "HardInfo2 _Web Site"
-#~ msgstr "HardInfo2 _웹사이트"
+msgid "EIA/CEA-861 DTD"
+msgstr "EIA/CEA-861 DTD"
 
-#~ msgid "_Help - User Guide"
-#~ msgstr "도움말 - 사용자 가이드"
+msgid "EIA/CEA-861 SVD"
+msgstr "EIA/CEA-861 SVD"
 
-#~ msgid "_Update HardInfo2"
-#~ msgstr "하드인포2 업데이트"
+msgid "DisplayID Type I"
+msgstr "DisplayID 유형 I"
 
-#~ msgid "_About HardInfo2"
-#~ msgstr "Hardinfo 정보（_A）"
+msgid "DisplayID Type VI"
+msgstr "DisplayID 유형 VI"
 
-#~ msgid "Synchronize"
-#~ msgstr "동기화"
+msgid "DisplayID Type VII"
+msgstr "DisplayID 유형 VII"
 
-#~ msgid "Search"
-#~ msgstr "검색"
+msgid "undefined"
+msgstr "정의되지 않음"
 
-#~ msgid "Save File"
-#~ msgstr "파일을 저장"
+msgid "DVI"
+msgstr "DVI"
 
-#~ msgid "Cannot create ReportContext. Programming bug?"
-#~ msgstr "ReportContext를 생성할 수 없습니다. 프로그래밍 버그?"
+msgid "HDMIa"
+msgstr "HDMIa"
 
-#~ msgid "_No"
-#~ msgstr "아니오（_N）"
+msgid "HDMIb"
+msgstr "HDMIb"
 
-#~ msgid "_Open"
-#~ msgstr "열기（_O）"
+msgid "MDDI"
+msgstr "MDDI"
 
-#~ msgid "Open the report with your web browser?"
-#~ msgstr "웹 브라우저로 보고서를 여시겠습니까?"
+msgid "DisplayPort"
+msgstr "DisplayPort"
 
-#~ msgid "Generating report..."
-#~ msgstr "보고서 생성 중..."
+msgid "DVI - Single Link"
+msgstr "DVI — 싱글 링크"
 
-#~ msgid "Report saved."
-#~ msgstr "보고서가 저장되었습니다."
+msgid "DVI - Dual Link (Hi-Resolution)"
+msgstr "DVI — 듀얼 링크 (고해상도)"
 
-#~ msgid "Error while creating the report."
-#~ msgstr "보고서를 만드는 동안 오류가 발생했습니다."
+msgid "DVI - Dual Link (Hi-Color)"
+msgstr "DVI — 듀얼 링크 (고색심)"
 
-#~ msgid ""
-#~ "<big><b>Generate Report</b></big>\n"
-#~ "Please choose the information that you wish to view in your report:"
-#~ msgstr ""
-#~ "<big><b>보고서 생성</b></big>\n"
-#~ "보고서에서 보고 싶은 정보를 선택하십시오:"
+msgid "DVI for Consumer Electronics"
+msgstr "DVI 가전제품용"
 
-#~ msgid "Select _None"
-#~ msgstr "선택 안함（_N）"
+msgid "PnD"
+msgstr "PnD"
 
-#~ msgid "Select _All"
-#~ msgstr "모두 선택（_A）"
+msgid "DFP"
+msgstr "DFP"
 
-#~ msgid "_Cancel"
-#~ msgstr "취소（_C）"
+msgid "OpenLDI - Single Link"
+msgstr "OpenLDI — 싱글 링크"
 
-#~ msgid "_Generate"
-#~ msgstr "생성（_G）"
+msgid "OpenLDI - Dual Link"
+msgstr "OpenLDI — 듀얼 링크"
 
-#~ msgid "Enter text to search, double-click to select all"
-#~ msgstr "검색할 텍스트를 입력하고, 전체 선택하려면 두 번 클릭하세요"
+msgid "OpenLDI for Consumer Electronics"
+msgstr "OpenLDI 가전제품용"
 
-#~ msgid "Search not available"
-#~ msgstr "검색 기능이 없습니다"
+msgid "reserved"
+msgstr "예약됨"
+
+msgid "LPCM"
+msgstr "LPCM"
+
+msgid "AC-3"
+msgstr "AC-3"
+
+msgid "MPEG1 (layers 1 and 2)"
+msgstr "MPEG1 (레이어 1 및 2)"
+
+msgid "MPEG1 layer 3"
+msgstr "MPEG1 레이어 3"
+
+msgid "MPEG2"
+msgstr "MPEG2"
+
+msgid "AAC"
+msgstr "AAC"
+
+msgid "DTS"
+msgstr "DTS"
+
+msgid "ATRAC"
+msgstr "ATRAC"
+
+msgid "DSD"
+msgstr "DSD"
+
+msgid "DD+"
+msgstr "DD+"
+
+msgid "DTS-HD"
+msgstr "DTS-HD"
+
+msgid "MLP/Dolby TrueHD"
+msgstr "MLP/Dolby TrueHD"
+
+msgid "DST Audio"
+msgstr "DST Audio"
+
+msgid "WMA Pro"
+msgstr "WMA Pro"
+
+msgid "unknown type"
+msgstr "알 수 없는 유형"
+
+msgid "audio"
+msgstr "오디오"
+
+msgid "video"
+msgstr "비디오"
+
+msgid "vendor specific"
+msgstr "제조사 고유"
+
+msgid "speaker allocation"
+msgstr "스피커 할당"
+
+msgid "Product Identification (1.x)"
+msgstr "제품 식별 (1.x)"
+
+msgid "Display Parameters (1.x)"
+msgstr "디스플레이 매개변수 (1.x)"
+
+msgid "Color Characteristics (1.x)"
+msgstr "색 특성 (1.x)"
+
+msgid "Type I Timing - Detailed (1.x)"
+msgstr "유형 I 타이밍 — 상세 (1.x)"
+
+msgid "Type II Timing - Detailed (1.x)"
+msgstr "유형 II 타이밍 — 상세 (1.x)"
+
+msgid "Type III Timing - Short (1.x)"
+msgstr "유형 III 타이밍 — 약식 (1.x)"
+
+msgid "Type IV Timing - DMT ID Code (1.x)"
+msgstr "유형 IV 타이밍 — DMT ID 코드 (1.x)"
+
+msgid "VESA Timing Standard (1.x)"
+msgstr "VESA 타이밍 표준 (1.x)"
+
+msgid "CEA Timing Standard (1.x)"
+msgstr "CEA 타이밍 표준 (1.x)"
+
+msgid "Video Timing Range (1.x)"
+msgstr "비디오 타이밍 범위 (1.x)"
+
+msgid "Product Serial Number (1.x)"
+msgstr "제품 일련 번호 (1.x)"
+
+msgid "General Purpose ASCII String (1.x)"
+msgstr "범용 ASCII 문자열 (1.x)"
+
+msgid "Display Device Data (1.x)"
+msgstr "디스플레이 장치 데이터 (1.x)"
+
+msgid "Interface Power Sequencing (1.x)"
+msgstr "인터페이스 전원 순서 (1.x)"
+
+msgid "Transfer Characteristics (1.x)"
+msgstr "전송 특성 (1.x)"
+
+msgid "Display Interface Data (1.x)"
+msgstr "디스플레이 인터페이스 데이터 (1.x)"
+
+msgid "Stereo Display Interface (1.x)"
+msgstr "입체 디스플레이 인터페이스 (1.x)"
+
+msgid "Type V Timing - Short (1.x)"
+msgstr "유형 V 타이밍 — 약식 (1.x)"
+
+msgid "Tiled Display Topology (1.x)"
+msgstr "타일드 디스플레이 위상 구조 (1.x)"
+
+msgid "Type VI Timing - Detailed (1.x)"
+msgstr "유형 VI 타이밍 — 상세 (1.x)"
+
+msgid "Vendor specific (1.x)"
+msgstr "제조사 고유 (1.x)"
+
+msgid "Product Identification"
+msgstr "제품 식별"
+
+msgid "Display Parameters"
+msgstr "디스플레이 매개변수"
+
+msgid "Type VII - Detailed Timing"
+msgstr "유형 VII — 상세 타이밍"
+
+msgid "Type VIII - Enumerated Timing Code"
+msgstr "유형 VIII — 열거 타이밍 코드"
+
+msgid "Type IX - Formula-based Timing"
+msgstr "유형 IX — 수식 기반 타이밍"
+
+msgid "Dynamic Video Timing Range Limits"
+msgstr "동적 비디오 타이밍 범위 제한"
+
+msgid "Display Interface Features"
+msgstr "디스플레이 인터페이스 기능"
+
+msgid "Stereo Display Interface"
+msgstr "입체 디스플레이 인터페이스"
+
+msgid "Tiled Display Topology"
+msgstr "타일드 디스플레이 위상 구조"
+
+msgid "ContainerID"
+msgstr "ContainerID"
+
+msgid "Vendor specific"
+msgstr "제조사 고유"
+
+msgid "CTA DisplayID"
+msgstr "CTA DisplayID"
+
+msgid "timing extension"
+msgstr "타이밍 확장"
+
+msgid "EIA/CEA-861 extension (CEA-EXT)"
+msgstr "EIA/CEA-861 확장 (CEA-EXT)"
+
+msgid "Video Timing Block extension (VTB-EXT)"
+msgstr "비디오 타이밍 블록 확장 (VTB-EXT)"
+
+msgid "EDID 2.0 extension"
+msgstr "EDID 2.0 확장"
+
+msgid "Display Information extension (DI-EXT)"
+msgstr "디스플레이 정보 확장 (DI-EXT)"
+
+msgid "Localized String extension (LS-EXT)"
+msgstr "현지화된 문자열 확장 (LS-EXT)"
+
+msgid "Digital Packet Video Link extension (DPVL-EXT)"
+msgstr "디지털 패킷 비디오 링크 확장 (DPVL-EXT)"
+
+msgid "DisplayID"
+msgstr "DisplayID"
+
+msgid "display transfer characteristics data block"
+msgstr "디스플레이 전송 특성 데이터 블록"
+
+msgid "extension block map"
+msgstr "확장 블록 맵"
+
+msgid "manufacturer-defined extension/display device data block"
+msgstr "제조사 정의 확장/디스플레이 장치 데이터 블록"
+
+msgid "unknown block type"
+msgstr "알 수 없는 블록 유형"
+
+msgid "display serial number"
+msgstr "디스플레이 일련 번호"
+
+msgid "unspecified text"
+msgstr "지정되지 않은 텍스트"
+
+msgid "display range limits"
+msgstr "디스플레이 범위 제한"
+
+msgid "display name"
+msgstr "디스플레이 이름"
+
+msgid "additional white point"
+msgstr "추가 백색점"
+
+msgid "additional standard timing identifiers"
+msgstr "추가 표준 타이밍 식별자"
+
+msgid "Display Color Management"
+msgstr "디스플레이 색 관리"
+
+msgid "CVT 3-byte timing codes"
+msgstr "CVT 3바이트 타이밍 코드"
+
+msgid "additional standard timing"
+msgstr "추가 표준 타이밍"
+
+msgid "dummy"
+msgstr "더미"
+
+msgid "manufacturer reserved descriptor"
+msgstr "제조사 예약 서술자"
+
+msgid "detailed timing descriptor"
+msgstr "상세 타이밍 서술자"
+
+msgid "-bit"
+msgstr "-bit"
+
+msgid "kbps"
+msgstr "kbit/s"
+
+msgid "Front left and right"
+msgstr "전면 좌우"
+
+msgid "Low-frequency effects"
+msgstr "저주파 효과"
+
+msgid "Front center"
+msgstr "전면 중앙"
+
+msgid "Rear left and right"
+msgstr "후면 좌우"
+
+msgid "Rear center"
+msgstr "후면 중앙"
+
+msgid "Hz"
+msgstr "Hz"
+
+msgid "cm"
+msgstr "cm"
 
 #, c-format
-#~ msgid "%s - System Information and Benchmark"
-#~ msgstr "%s - 시스템 정보 및 성능 테스트"
+msgid "model year %d"
+msgstr "모델 연도 %d"
 
 #, c-format
-#~ msgid ""
-#~ "<b>Hardinfo2 not packaged correctly</b>\n"
-#~ "\n"
-#~ "Missing packages:\n"
-#~ "\n"
-#~ "%s\n"
-#~ "\n"
-#~ "Please fix by installing manually"
-#~ msgstr ""
-#~ "<b>Hardinfo2가 제대로 패키징되지 않았습니다.</b>\n"
-#~ "\n"
-#~ "누락된 패키지:\n"
-#~ "\n"
-#~ "%s\n"
-#~ "\n"
-#~ "수동으로 설치하여 문제를 해결해 주세요"
-
-#~ msgid "Copy selected row"
-#~ msgstr "선택한 행 복사"
-
-#~ msgid "Copy all rows"
-#~ msgstr "모든 행 복사"
-
-#~ msgid "Copy all text"
-#~ msgstr "모든 텍스트를 복사합니다"
-
-#, c-format
-#~ msgid "<b>%s → Summary</b>"
-#~ msgstr "<b>%s → 요약</b>"
-
-#~ msgid "Updating..."
-#~ msgstr "업데이트 중..."
-
-#~ msgid ""
-#~ "<big><b>Synchronize with Central Database</b></big>\n"
-#~ "The following information may be synchronized\n"
-#~ "with the HardInfo2 central database."
-#~ msgstr ""
-#~ "<big><b>중앙 데이터베이스와 동기화</b></big>\n"
-#~ "다음 정보가 동기화될 수 있습니다.\n"
-#~ "HardInfo2 중앙 데이터베이스와 함께."
-
-#~ msgid ""
-#~ "<big><b>Synchronizing</b></big>\n"
-#~ "This may take some time."
-#~ msgstr ""
-#~ "<big><b>동기화 중</b></big>\n"
-#~ "시간이 다소 걸릴 수 있습니다."
-
-#~ msgid "(canceled)"
-#~ msgstr "（취소 된）"
-
-#~ msgid "(failed)"
-#~ msgstr "（실패한）"
-
-#~ msgid "Send benchmark results"
-#~ msgstr "벤치마크 결과 보내기"
-
-#~ msgid "User Note "
-#~ msgstr "사용자 참고 사항"
-
-#~ msgid "Leave it default/blank or see "
-#~ msgstr "기본 설정 그대로 두거나, 또는 아래 내용을 참고하세요"
-
-#~ msgid "User Guide"
-#~ msgstr "사용자 설명서"
-
-#~ msgid "Privacy Policy"
-#~ msgstr "개인 정보 정책"
-
-#, c-format
-#~ msgid "Synchronizing: %s"
-#~ msgstr "동기화 중: %s"
-
-#, c-format
-#~ msgid "Benchmarking: <b>%s</b>."
-#~ msgstr "벤치마킹: <b>%s</b>."
-
-#, c-format
-#~ msgid "Benchmarking: %s"
-#~ msgstr "벤치마킹: %s"
-
-#~ msgid ""
-#~ "Please do not move your mouse\n"
-#~ "or press any keys."
-#~ msgstr "마우스 움직임이나 키 입력을 삼가 주십시오."
-
-#~ msgid "Receive benchmark results"
-#~ msgstr "벤치마크 결과 수신"
-
-#~ msgid "Generate _Report"
-#~ msgstr "보고서 생성（_R）"
-
-#~ msgid "Synchronize on startup"
-#~ msgstr "시작 시 동기화"
-
-#~ msgid "_Side Panel"
-#~ msgstr "측면 패널"
-
-#~ msgid "_Toolbar"
-#~ msgstr "도구모음（_T）"
-
-#~ msgid "_Theme"
-#~ msgstr "테마"
-
-#~ msgid "Disable Theme"
-#~ msgstr "테마 비활성화"
-
-#~ msgid "Theme Motherboard"
-#~ msgstr "테마 메인보드"
-
-#~ msgid "Theme Graffiti"
-#~ msgstr "테마: 그래피티"
-
-#~ msgid "Theme Anime PC"
-#~ msgstr "테마 애니메이션 PC"
-
-#~ msgid "Theme Tux Star"
-#~ msgstr "테마: 턱시도 스타"
-
-#~ msgid "Theme PixArt"
-#~ msgstr "테마: 픽스아트"
-
-#~ msgid "Theme Silicon"
-#~ msgstr "테마: 실리콘"
-
-#~ msgid "_Information"
-#~ msgstr "정보（_I）"
-
-#~ msgid "_View"
-#~ msgstr "보기（_V）"
-
-#~ msgid "_Help"
-#~ msgstr "도움말（_H）"
-
-#~ msgid "Report"
-#~ msgstr "보고서"
-
-#~ msgid "Update"
-#~ msgstr "업데이트"
-
-#~ msgid "_Save"
-#~ msgstr "저장（_S）"
-
-#~ msgid "Picture copied to clipboard"
-#~ msgstr "이미지가 클립보드에 복사되었습니다"
-
-#~ msgid "Could not capture picture"
-#~ msgstr "사진을 촬영할 수 없습니다"
-
-#~ msgid "Copy as picture"
-#~ msgstr "이미지처럼 복사"
-
-#~ msgid "Stop"
-#~ msgstr "멈춰"
+msgid "week %d of %d"
+msgstr "%d년 %d주차"

@@ -348,12 +348,12 @@ msgstr "(Dim)"
 #, c-format
 msgid "%d day"
 msgid_plural "%d days"
-msgstr[0] "%d diwrnodau"
-msgstr[1] "%d diwrnod"
-msgstr[2] "%d diwrnodau"
-msgstr[3] "%d diwrnodau"
-msgstr[4] "%d diwrnodau"
-msgstr[5] "%d diwrnodau"
+msgstr[0] "%d diwrnod"
+msgstr[1] "%d ddiwrnod"
+msgstr[2] "%d ddiwrnod"
+msgstr[3] "%d o ddiwrnodau"
+msgstr[4] "%d o ddiwrnodau"
+msgstr[5] "%d o ddiwrnodau"
 
 #, c-format
 msgid "%d hour"
@@ -369,11 +369,11 @@ msgstr[5] "%d oriau"
 msgid "%d minute"
 msgid_plural "%d minutes"
 msgstr[0] "%d munud"
-msgstr[1] "%d munud"
-msgstr[2] "%d munud"
-msgstr[3] "%d munud"
-msgstr[4] "%d munud"
-msgstr[5] "%d munud"
+msgstr[1] "%d funud"
+msgstr[2] "%d funud"
+msgstr[3] "%d o funudoedd"
+msgstr[4] "%d o funudoedd"
+msgstr[5] "%d o funudoedd"
 
 #, c-format
 msgid "%d second"
@@ -538,19 +538,19 @@ msgid_plural "%d cores"
 msgstr[0] "%d craidd"
 msgstr[1] "%d craidd"
 msgstr[2] "%d craidd"
-msgstr[3] "%d craidd"
-msgstr[4] "%d craidd"
-msgstr[5] "%d craidd"
+msgstr[3] "%d cneuaidd"
+msgstr[4] "%d cneuaidd"
+msgstr[5] "%d cneuaidd"
 
 #, c-format
 msgid "%d thread"
 msgid_plural "%d threads"
-msgstr[0] "%d edafedd"
-msgstr[1] "%d edafedd"
-msgstr[2] "%d edafedd"
-msgstr[3] "%d edafedd"
-msgstr[4] "%d edafedd"
-msgstr[5] "%d edafedd"
+msgstr[0] "%d edyn"
+msgstr[1] "%d edyn"
+msgstr[2] "%d edyn"
+msgstr[3] "%d o edau"
+msgstr[4] "%d o edau"
+msgstr[5] "%d o edau"
 
 #, c-format
 msgid "%d NUMA node"
@@ -5151,3 +5151,356 @@ msgid ""
 msgstr ""
 "Lawrlwytho cronfeydd data o HardInfo2. Mae manylion caledwedd a chanlyniadau "
 "meincnod yn aros ar y cyfrifiadur hwn."
+
+msgid "VESA EDID"
+msgstr "VESA EDID"
+
+msgid "VESA E-EDID"
+msgstr "VESA E-EDID"
+
+msgid "EIA/CEA-861"
+msgstr "EIA/CEA-861"
+
+msgid "VESA DisplayID"
+msgstr "VESA DisplayID"
+
+msgid "VESA DisplayID 2.0"
+msgstr "VESA DisplayID 2.0"
+
+msgid "unknown"
+msgstr "anhysbys"
+
+msgid "VESA EDID ETB"
+msgstr "VESA EDID ETB"
+
+msgid "VESA EDID STD"
+msgstr "VESA EDID STD"
+
+msgid "VESA EDID DTD"
+msgstr "VESA EDID DTD"
+
+msgid "EIA/CEA-861 DTD"
+msgstr "EIA/CEA-861 DTD"
+
+msgid "EIA/CEA-861 SVD"
+msgstr "EIA/CEA-861 SVD"
+
+msgid "DisplayID Type I"
+msgstr "Math DisplayID I"
+
+msgid "DisplayID Type VI"
+msgstr "Math DisplayID VI"
+
+msgid "DisplayID Type VII"
+msgstr "Math DisplayID VII"
+
+msgid "undefined"
+msgstr "heb ei ddiffinio"
+
+msgid "DVI"
+msgstr "DVI"
+
+msgid "HDMIa"
+msgstr "HDMIa"
+
+msgid "HDMIb"
+msgstr "HDMIb"
+
+msgid "MDDI"
+msgstr "MDDI"
+
+msgid "DisplayPort"
+msgstr "DisplayPort"
+
+msgid "DVI - Single Link"
+msgstr "DVI — cysylltiad sengl"
+
+msgid "DVI - Dual Link (Hi-Resolution)"
+msgstr "DVI — cysylltiad dwbl (cydraniad uchel)"
+
+msgid "DVI - Dual Link (Hi-Color)"
+msgstr "DVI — cysylltiad dwbl (dyfnder lliw uchel)"
+
+msgid "DVI for Consumer Electronics"
+msgstr "DVI ar gyfer electroneg defnyddwyr"
+
+msgid "PnD"
+msgstr "PnD"
+
+msgid "DFP"
+msgstr "DFP"
+
+msgid "OpenLDI - Single Link"
+msgstr "OpenLDI — cysylltiad sengl"
+
+msgid "OpenLDI - Dual Link"
+msgstr "OpenLDI — cysylltiad dwbl"
+
+msgid "OpenLDI for Consumer Electronics"
+msgstr "OpenLDI ar gyfer electroneg defnyddwyr"
+
+msgid "reserved"
+msgstr "wedi cadw"
+
+msgid "LPCM"
+msgstr "LPCM"
+
+msgid "AC-3"
+msgstr "AC-3"
+
+msgid "MPEG1 (layers 1 and 2)"
+msgstr "MPEG1 (haenau 1 a 2)"
+
+msgid "MPEG1 layer 3"
+msgstr "MPEG1 haen 3"
+
+msgid "MPEG2"
+msgstr "MPEG2"
+
+msgid "AAC"
+msgstr "AAC"
+
+msgid "DTS"
+msgstr "DTS"
+
+msgid "ATRAC"
+msgstr "ATRAC"
+
+msgid "DSD"
+msgstr "DSD"
+
+msgid "DD+"
+msgstr "DD+"
+
+msgid "DTS-HD"
+msgstr "DTS-HD"
+
+msgid "MLP/Dolby TrueHD"
+msgstr "MLP/Dolby TrueHD"
+
+msgid "DST Audio"
+msgstr "DST Audio"
+
+msgid "WMA Pro"
+msgstr "WMA Pro"
+
+msgid "unknown type"
+msgstr "math anhysbys"
+
+msgid "audio"
+msgstr "sain"
+
+msgid "video"
+msgstr "fideo"
+
+msgid "vendor specific"
+msgstr "yn benodol i'r gweinyddwr"
+
+msgid "speaker allocation"
+msgstr "neilltuo siaradwyr"
+
+msgid "Product Identification (1.x)"
+msgstr "Adnabod y cynnyrch (1.x)"
+
+msgid "Display Parameters (1.x)"
+msgstr "Paramedrau'r sgrin (1.x)"
+
+msgid "Color Characteristics (1.x)"
+msgstr "Nodweddion lliw (1.x)"
+
+msgid "Type I Timing - Detailed (1.x)"
+msgstr "Amseru manwl math I (1.x)"
+
+msgid "Type II Timing - Detailed (1.x)"
+msgstr "Amseru manwl math II (1.x)"
+
+msgid "Type III Timing - Short (1.x)"
+msgstr "Amseru crynhawn math III (1.x)"
+
+msgid "Type IV Timing - DMT ID Code (1.x)"
+msgstr "Amseru math IV — côd DMT (1.x)"
+
+msgid "VESA Timing Standard (1.x)"
+msgstr "Safon amseru VESA (1.x)"
+
+msgid "CEA Timing Standard (1.x)"
+msgstr "Safon amseru CEA (1.x)"
+
+msgid "Video Timing Range (1.x)"
+msgstr "Ystod amseru fideo (1.x)"
+
+msgid "Product Serial Number (1.x)"
+msgstr "Rhif cyfres y cynnyrch (1.x)"
+
+msgid "General Purpose ASCII String (1.x)"
+msgstr "Llinyn ASCII defnydd cyffredinol (1.x)"
+
+msgid "Display Device Data (1.x)"
+msgstr "Data'r ddyfais arddangos (1.x)"
+
+msgid "Interface Power Sequencing (1.x)"
+msgstr "Dilyniant pŵer y rhyngwyneb (1.x)"
+
+msgid "Transfer Characteristics (1.x)"
+msgstr "Nodweddion trosglwyddo (1.x)"
+
+msgid "Display Interface Data (1.x)"
+msgstr "Data rhyngwyneb y sgrin (1.x)"
+
+msgid "Stereo Display Interface (1.x)"
+msgstr "Rhyngwyneb sgrin stereosgopig (1.x)"
+
+msgid "Type V Timing - Short (1.x)"
+msgstr "Amseru crynhawn math V (1.x)"
+
+msgid "Tiled Display Topology (1.x)"
+msgstr "Topoleg sgrin teilsen (1.x)"
+
+msgid "Type VI Timing - Detailed (1.x)"
+msgstr "Amseru manwl math VI (1.x)"
+
+msgid "Vendor specific (1.x)"
+msgstr "Yn benodol i'r gweinyddwr (1.x)"
+
+msgid "Product Identification"
+msgstr "Adnabod y cynnyrch"
+
+msgid "Display Parameters"
+msgstr "Paramedrau'r sgrin"
+
+msgid "Type VII - Detailed Timing"
+msgstr "Math VII — amseru manwl"
+
+msgid "Type VIII - Enumerated Timing Code"
+msgstr "Math VIII — côd amseru wedi'i restru"
+
+msgid "Type IX - Formula-based Timing"
+msgstr "Math IX — amseru yn seiliedig ar fformiwla"
+
+msgid "Dynamic Video Timing Range Limits"
+msgstr "Terfynau ystod ddeinamig amseru fideo"
+
+msgid "Display Interface Features"
+msgstr "Nodweddion rhyngwyneb y sgrin"
+
+msgid "Stereo Display Interface"
+msgstr "Rhyngwyneb sgrin stereosgopig"
+
+msgid "Tiled Display Topology"
+msgstr "Topoleg sgrin teilsen"
+
+msgid "ContainerID"
+msgstr "ContainerID"
+
+msgid "Vendor specific"
+msgstr "Yn benodol i'r gweinyddwr"
+
+msgid "CTA DisplayID"
+msgstr "CTA DisplayID"
+
+msgid "timing extension"
+msgstr "estyniad amseru"
+
+msgid "EIA/CEA-861 extension (CEA-EXT)"
+msgstr "Estyniad EIA/CEA-861 (CEA-EXT)"
+
+msgid "Video Timing Block extension (VTB-EXT)"
+msgstr "Estyniad bloc amseru fideo (VTB-EXT)"
+
+msgid "EDID 2.0 extension"
+msgstr "Estyniad EDID 2.0"
+
+msgid "Display Information extension (DI-EXT)"
+msgstr "Estyniad gwybodaeth sgrin (DI-EXT)"
+
+msgid "Localized String extension (LS-EXT)"
+msgstr "Estyniad llinynnau wedi'u lleoli (LS-EXT)"
+
+msgid "Digital Packet Video Link extension (DPVL-EXT)"
+msgstr "Estyniad cysylltiad fideo digidol pecynnedig (DPVL-EXT)"
+
+msgid "DisplayID"
+msgstr "DisplayID"
+
+msgid "display transfer characteristics data block"
+msgstr "bloc data nodweddion trosglwyddo'r sgrin"
+
+msgid "extension block map"
+msgstr "mapio blociau estyniad"
+
+msgid "manufacturer-defined extension/display device data block"
+msgstr "bloc data wedi'i ddiffinio gan y gweinyddwr ar gyfer estyniad/ddyfais arddangos"
+
+msgid "unknown block type"
+msgstr "math bloc anhysbys"
+
+msgid "display serial number"
+msgstr "rhif cyfres y sgrin"
+
+msgid "unspecified text"
+msgstr "testun heb ei nodi"
+
+msgid "display range limits"
+msgstr "terfynau ystod y sgrin"
+
+msgid "display name"
+msgstr "enw'r sgrin"
+
+msgid "additional white point"
+msgstr "pwynt gwyn ychwanegol"
+
+msgid "additional standard timing identifiers"
+msgstr "adnabodyddion amseru safonol ychwanegol"
+
+msgid "Display Color Management"
+msgstr "Rheoli lliwiau'r sgrin"
+
+msgid "CVT 3-byte timing codes"
+msgstr "Côdau amseru CVT o 3 fet"
+
+msgid "additional standard timing"
+msgstr "amseru safonol ychwanegol"
+
+msgid "dummy"
+msgstr "llenwi"
+
+msgid "manufacturer reserved descriptor"
+msgstr "disgrifydd wedi'i gadw gan y gweinyddwr"
+
+msgid "detailed timing descriptor"
+msgstr "disgrifydd amseru manwl"
+
+msgid "-bit"
+msgstr "-bit"
+
+msgid "kbps"
+msgstr "kbit/s"
+
+msgid "Front left and right"
+msgstr "Blaen chwith a dde"
+
+msgid "Low-frequency effects"
+msgstr "Effeithiau amledd isel"
+
+msgid "Front center"
+msgstr "Blaen canol"
+
+msgid "Rear left and right"
+msgstr "Cefn chwith a dde"
+
+msgid "Rear center"
+msgstr "Cefn canol"
+
+msgid "Hz"
+msgstr "Hz"
+
+msgid "cm"
+msgstr "cm"
+
+#, c-format
+msgid "model year %d"
+msgstr "blwyddyn gweithgynhyrchu %d"
+
+#, c-format
+msgid "week %d of %d"
+msgstr "wythnos %d o %d"

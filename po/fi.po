@@ -352,26 +352,26 @@ msgstr "(Ei mitään)"
 #, c-format
 msgid "%d day"
 msgid_plural "%d days"
-msgstr[0] "(kertaa 1) %d päivä"
-msgstr[1] "(kertaa 0, 2, 3, 4, 5, 6, 7, 8) %d päivää"
+msgstr[0] "%d päivä"
+msgstr[1] "%d päivää"
 
 #, c-format
 msgid "%d hour"
 msgid_plural "%d hours"
-msgstr[0] "(kertaa 1) %d tunti"
-msgstr[1] "(kertaa 0, 2, 3, 4, 5, 6, 7, 8) %d tuntia"
+msgstr[0] "%d tunti"
+msgstr[1] "%d tuntia"
 
 #, c-format
 msgid "%d minute"
 msgid_plural "%d minutes"
-msgstr[0] "(kertaa 1) %d minuutti"
-msgstr[1] "(kertaa 0, 2, 3, 4, 5, 6, 7, 8) %d minuutti"
+msgstr[0] "%d minuutti"
+msgstr[1] "%d minuuttia"
 
 #, c-format
 msgid "%d second"
 msgid_plural "%d seconds"
-msgstr[0] "(kertaa 1) %d sekunti"
-msgstr[1] "(kertaa 0, 2, 3, 4, 5, 6, 7, 8) %d sekuntia"
+msgstr[0] "%d sekunti"
+msgstr[1] "%d sekuntia"
 
 #, c-format
 msgid "%.1f B"
@@ -511,26 +511,26 @@ msgstr "MHz"
 #, c-format
 msgid "%d physical processor"
 msgid_plural "%d physical processors"
-msgstr[0] "(kertaa 1) %d fyysinen prosessori"
-msgstr[1] "(kertaa 0, 2, 3, 4, 5, 6, 7, 8) %d fyysisiä prosessoreita"
+msgstr[0] "%d fyysinen prosessori"
+msgstr[1] "%d fyysisiä prosessoreita"
 
 #, c-format
 msgid "%d core"
 msgid_plural "%d cores"
-msgstr[0] "(kertaa 1) %d ydin"
-msgstr[1] "(kertaa 0, 2, 3, 4, 5, 6, 7, 8) %d ytimiä"
+msgstr[0] "%d ydin"
+msgstr[1] "%d ydintä"
 
 #, c-format
 msgid "%d thread"
 msgid_plural "%d threads"
-msgstr[0] "(kertaa 1) %d ketju"
-msgstr[1] "(kertaa 0, 2, 3, 4, 5, 6, 7, 8) %d ketjuja"
+msgstr[0] "%d ketju"
+msgstr[1] "%d ketjuja"
 
 #, c-format
 msgid "%d NUMA node"
 msgid_plural "%d NUMA nodes"
-msgstr[0] "(kertaa 1) %d NUMA -solmu"
-msgstr[1] "(kertaa 0, 2, 3, 4, 5, 6, 7, 8) %d NUMA-solmut"
+msgstr[0] "%d NUMA-solmu"
+msgstr[1] "%d NUMA-solmua"
 
 #, c-format
 msgid "%s; %s across %s; %s"
@@ -3369,8 +3369,8 @@ msgstr ""
 #, c-format
 msgid "%lld sector"
 msgid_plural "%lld sectors"
-msgstr[0] "(kertaa 1) %lld sektori"
-msgstr[1] "(kertaa 0, 2, 3, 4, 5, 6, 7, 8) %lld sektorit"
+msgstr[0] "%lld sektori"
+msgstr[1] "%lld sektoria"
 
 #, c-format
 msgid "%s=<tt>%s</tt>\n"
@@ -5202,3 +5202,356 @@ msgid ""
 msgstr ""
 "Lataa tietokannat HardInfo2:stä. Koneen kuvaus- ja laitteistodet sekä "
 "vertailutulokset säilyvät tässä tietokoneessa."
+
+msgid "VESA EDID"
+msgstr "VESA EDID"
+
+msgid "VESA E-EDID"
+msgstr "VESA E-EDID"
+
+msgid "EIA/CEA-861"
+msgstr "EIA/CEA-861"
+
+msgid "VESA DisplayID"
+msgstr "VESA DisplayID"
+
+msgid "VESA DisplayID 2.0"
+msgstr "VESA DisplayID 2.0"
+
+msgid "unknown"
+msgstr "tuntematon"
+
+msgid "VESA EDID ETB"
+msgstr "VESA EDID ETB"
+
+msgid "VESA EDID STD"
+msgstr "VESA EDID STD"
+
+msgid "VESA EDID DTD"
+msgstr "VESA EDID DTD"
+
+msgid "EIA/CEA-861 DTD"
+msgstr "EIA/CEA-861 DTD"
+
+msgid "EIA/CEA-861 SVD"
+msgstr "EIA/CEA-861 SVD"
+
+msgid "DisplayID Type I"
+msgstr "DisplayID-tyyppi I"
+
+msgid "DisplayID Type VI"
+msgstr "DisplayID-tyyppi VI"
+
+msgid "DisplayID Type VII"
+msgstr "DisplayID-tyyppi VII"
+
+msgid "undefined"
+msgstr "määrittämätön"
+
+msgid "DVI"
+msgstr "DVI"
+
+msgid "HDMIa"
+msgstr "HDMIa"
+
+msgid "HDMIb"
+msgstr "HDMIb"
+
+msgid "MDDI"
+msgstr "MDDI"
+
+msgid "DisplayPort"
+msgstr "DisplayPort"
+
+msgid "DVI - Single Link"
+msgstr "DVI — yksittäislinkki"
+
+msgid "DVI - Dual Link (Hi-Resolution)"
+msgstr "DVI — kaksoislinkki (korkea resoluutio)"
+
+msgid "DVI - Dual Link (Hi-Color)"
+msgstr "DVI — kaksoislinkki (korkea värisyvyys)"
+
+msgid "DVI for Consumer Electronics"
+msgstr "DVI kulutuselektroniikkaan"
+
+msgid "PnD"
+msgstr "PnD"
+
+msgid "DFP"
+msgstr "DFP"
+
+msgid "OpenLDI - Single Link"
+msgstr "OpenLDI — yksittäislinkki"
+
+msgid "OpenLDI - Dual Link"
+msgstr "OpenLDI — kaksoislinkki"
+
+msgid "OpenLDI for Consumer Electronics"
+msgstr "OpenLDI kulutuselektroniikkaan"
+
+msgid "reserved"
+msgstr "varattu"
+
+msgid "LPCM"
+msgstr "LPCM"
+
+msgid "AC-3"
+msgstr "AC-3"
+
+msgid "MPEG1 (layers 1 and 2)"
+msgstr "MPEG1 (tasot 1 ja 2)"
+
+msgid "MPEG1 layer 3"
+msgstr "MPEG1 taso 3"
+
+msgid "MPEG2"
+msgstr "MPEG2"
+
+msgid "AAC"
+msgstr "AAC"
+
+msgid "DTS"
+msgstr "DTS"
+
+msgid "ATRAC"
+msgstr "ATRAC"
+
+msgid "DSD"
+msgstr "DSD"
+
+msgid "DD+"
+msgstr "DD+"
+
+msgid "DTS-HD"
+msgstr "DTS-HD"
+
+msgid "MLP/Dolby TrueHD"
+msgstr "MLP/Dolby TrueHD"
+
+msgid "DST Audio"
+msgstr "DST Audio"
+
+msgid "WMA Pro"
+msgstr "WMA Pro"
+
+msgid "unknown type"
+msgstr "tuntematon tyyppi"
+
+msgid "audio"
+msgstr "ääni"
+
+msgid "video"
+msgstr "video"
+
+msgid "vendor specific"
+msgstr "laitekohtainen"
+
+msgid "speaker allocation"
+msgstr "Kaiuttimien jako"
+
+msgid "Product Identification (1.x)"
+msgstr "Tuotetunniste (1.x)"
+
+msgid "Display Parameters (1.x)"
+msgstr "Näytön parametrit (1.x)"
+
+msgid "Color Characteristics (1.x)"
+msgstr "Väriominaisuudet (1.x)"
+
+msgid "Type I Timing - Detailed (1.x)"
+msgstr "Yksityiskohtainen aikitus, tyyppi I (1.x)"
+
+msgid "Type II Timing - Detailed (1.x)"
+msgstr "Yksityiskohtainen aikitus, tyyppi II (1.x)"
+
+msgid "Type III Timing - Short (1.x)"
+msgstr "Lyhennetty aikitus, tyyppi III (1.x)"
+
+msgid "Type IV Timing - DMT ID Code (1.x)"
+msgstr "Aikitus, tyyppi IV — DMT-tunnuskoodi (1.x)"
+
+msgid "VESA Timing Standard (1.x)"
+msgstr "VESA-aikitusstandardi (1.x)"
+
+msgid "CEA Timing Standard (1.x)"
+msgstr "CEA-aikitusstandardi (1.x)"
+
+msgid "Video Timing Range (1.x)"
+msgstr "Videoaikituksen alue (1.x)"
+
+msgid "Product Serial Number (1.x)"
+msgstr "Tuotteen sarjanumero (1.x)"
+
+msgid "General Purpose ASCII String (1.x)"
+msgstr "Yleiskäyttöinen ASCII-merkkijono (1.x)"
+
+msgid "Display Device Data (1.x)"
+msgstr "Näyttölaitteen tiedot (1.x)"
+
+msgid "Interface Power Sequencing (1.x)"
+msgstr "Liitännän virtajärjestys (1.x)"
+
+msgid "Transfer Characteristics (1.x)"
+msgstr "Siirto-ominaisuudet (1.x)"
+
+msgid "Display Interface Data (1.x)"
+msgstr "Näytön liitännän tiedot (1.x)"
+
+msgid "Stereo Display Interface (1.x)"
+msgstr "Stereonäytön liitäntä (1.x)"
+
+msgid "Type V Timing - Short (1.x)"
+msgstr "Lyhennetty aikitus, tyyppi V (1.x)"
+
+msgid "Tiled Display Topology (1.x)"
+msgstr "Laattanäytön topologia (1.x)"
+
+msgid "Type VI Timing - Detailed (1.x)"
+msgstr "Yksityiskohtainen aikitus, tyyppi VI (1.x)"
+
+msgid "Vendor specific (1.x)"
+msgstr "Laitekohtainen (1.x)"
+
+msgid "Product Identification"
+msgstr "Tuotetunniste"
+
+msgid "Display Parameters"
+msgstr "Näytön parametrit"
+
+msgid "Type VII - Detailed Timing"
+msgstr "Tyyppi VII — yksityiskohtainen aikitus"
+
+msgid "Type VIII - Enumerated Timing Code"
+msgstr "Tyyppi VIII — lueteltu aikituskoodi"
+
+msgid "Type IX - Formula-based Timing"
+msgstr "Tyyppi IX — kaavaan perustuva aikitus"
+
+msgid "Dynamic Video Timing Range Limits"
+msgstr "Videoaikituksen dynaamisen alueen rajat"
+
+msgid "Display Interface Features"
+msgstr "Näytön liitännän ominaisuudet"
+
+msgid "Stereo Display Interface"
+msgstr "Stereonäytön liitäntä"
+
+msgid "Tiled Display Topology"
+msgstr "Laattanäytön topologia"
+
+msgid "ContainerID"
+msgstr "ContainerID"
+
+msgid "Vendor specific"
+msgstr "Laitekohtainen"
+
+msgid "CTA DisplayID"
+msgstr "CTA DisplayID"
+
+msgid "timing extension"
+msgstr "aikituslaajennos"
+
+msgid "EIA/CEA-861 extension (CEA-EXT)"
+msgstr "EIA/CEA-861-laajennos (CEA-EXT)"
+
+msgid "Video Timing Block extension (VTB-EXT)"
+msgstr "Videoaikituslohkon laajennos (VTB-EXT)"
+
+msgid "EDID 2.0 extension"
+msgstr "EDID 2.0 -laajennos"
+
+msgid "Display Information extension (DI-EXT)"
+msgstr "Näyttöä koskevien tietojen laajennos (DI-EXT)"
+
+msgid "Localized String extension (LS-EXT)"
+msgstr "Lokalisoitujen merkkijonojen laajennos (LS-EXT)"
+
+msgid "Digital Packet Video Link extension (DPVL-EXT)"
+msgstr "Digitaalisen paketoitun videoyhteyden laajennos (DPVL-EXT)"
+
+msgid "DisplayID"
+msgstr "DisplayID"
+
+msgid "display transfer characteristics data block"
+msgstr "näytön siirto-ominaisuuksien tietolohko"
+
+msgid "extension block map"
+msgstr "laajennoslohkojen kartoitus"
+
+msgid "manufacturer-defined extension/display device data block"
+msgstr "laitevalmistajan määrittelemä laajennoksen/näyttölaitteen tietolohko"
+
+msgid "unknown block type"
+msgstr "tuntematon lohkotyyppi"
+
+msgid "display serial number"
+msgstr "näytön sarjanumero"
+
+msgid "unspecified text"
+msgstr "määrittämätön teksti"
+
+msgid "display range limits"
+msgstr "näytön alueen rajat"
+
+msgid "display name"
+msgstr "näytön nimi"
+
+msgid "additional white point"
+msgstr "lisävalkopiste"
+
+msgid "additional standard timing identifiers"
+msgstr "standardiaikitusten lisätunnisteet"
+
+msgid "Display Color Management"
+msgstr "Näytön värienhallinta"
+
+msgid "CVT 3-byte timing codes"
+msgstr "3-tavuiset CVT-aikituskoodit"
+
+msgid "additional standard timing"
+msgstr "lisästandardiaikitus"
+
+msgid "dummy"
+msgstr "täyte"
+
+msgid "manufacturer reserved descriptor"
+msgstr "laitevalmistajan varaama kuvain"
+
+msgid "detailed timing descriptor"
+msgstr "yksityiskohtainen aikituskuvain"
+
+msgid "-bit"
+msgstr "-bit"
+
+msgid "kbps"
+msgstr "kbit/s"
+
+msgid "Front left and right"
+msgstr "Esi, vasen ja oikea"
+
+msgid "Low-frequency effects"
+msgstr "Matalataajuusvaikutukset"
+
+msgid "Front center"
+msgstr "Esi, keski"
+
+msgid "Rear left and right"
+msgstr "Taka, vasen ja oikea"
+
+msgid "Rear center"
+msgstr "Taka, keski"
+
+msgid "Hz"
+msgstr "Hz"
+
+msgid "cm"
+msgstr "cm"
+
+#, c-format
+msgid "model year %d"
+msgstr "valmistusvuosi %d"
+
+#, c-format
+msgid "week %d of %d"
+msgstr "viikko %d vuonna %d"

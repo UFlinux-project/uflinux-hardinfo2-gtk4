@@ -5161,3 +5161,356 @@ msgid ""
 msgstr ""
 "HardInfo2 dan ma’lumotlar bazalarini yuklab oling. Qurilma tafsilotlari va "
 "benchmark natijalari shu kompyuterdan saqlanib qoladi."
+
+msgid "VESA EDID"
+msgstr "VESA EDID"
+
+msgid "VESA E-EDID"
+msgstr "VESA E-EDID"
+
+msgid "EIA/CEA-861"
+msgstr "EIA/CEA-861"
+
+msgid "VESA DisplayID"
+msgstr "VESA DisplayID"
+
+msgid "VESA DisplayID 2.0"
+msgstr "VESA DisplayID 2.0"
+
+msgid "unknown"
+msgstr "nomaʼlum"
+
+msgid "VESA EDID ETB"
+msgstr "VESA EDID ETB"
+
+msgid "VESA EDID STD"
+msgstr "VESA EDID STD"
+
+msgid "VESA EDID DTD"
+msgstr "VESA EDID DTD"
+
+msgid "EIA/CEA-861 DTD"
+msgstr "EIA/CEA-861 DTD"
+
+msgid "EIA/CEA-861 SVD"
+msgstr "EIA/CEA-861 SVD"
+
+msgid "DisplayID Type I"
+msgstr "DisplayID turi I"
+
+msgid "DisplayID Type VI"
+msgstr "DisplayID turi VI"
+
+msgid "DisplayID Type VII"
+msgstr "DisplayID turi VII"
+
+msgid "undefined"
+msgstr "notanlangan"
+
+msgid "DVI"
+msgstr "DVI"
+
+msgid "HDMIa"
+msgstr "HDMIa"
+
+msgid "HDMIb"
+msgstr "HDMIb"
+
+msgid "MDDI"
+msgstr "MDDI"
+
+msgid "DisplayPort"
+msgstr "DisplayPort"
+
+msgid "DVI - Single Link"
+msgstr "DVI — yagona kanal"
+
+msgid "DVI - Dual Link (Hi-Resolution)"
+msgstr "DVI — ikki kanal (yuqori aniqlik)"
+
+msgid "DVI - Dual Link (Hi-Color)"
+msgstr "DVI — ikki kanal (yuqori rang chuqurligi)"
+
+msgid "DVI for Consumer Electronics"
+msgstr "DVI isteʼmol elektronikasi uchun"
+
+msgid "PnD"
+msgstr "PnD"
+
+msgid "DFP"
+msgstr "DFP"
+
+msgid "OpenLDI - Single Link"
+msgstr "OpenLDI — yagona kanal"
+
+msgid "OpenLDI - Dual Link"
+msgstr "OpenLDI — ikki kanal"
+
+msgid "OpenLDI for Consumer Electronics"
+msgstr "OpenLDI isteʼmol elektronikasi uchun"
+
+msgid "reserved"
+msgstr "ajratilgan"
+
+msgid "LPCM"
+msgstr "LPCM"
+
+msgid "AC-3"
+msgstr "AC-3"
+
+msgid "MPEG1 (layers 1 and 2)"
+msgstr "MPEG1 (1 va 2 qatlam)"
+
+msgid "MPEG1 layer 3"
+msgstr "MPEG1 3 qatlam"
+
+msgid "MPEG2"
+msgstr "MPEG2"
+
+msgid "AAC"
+msgstr "AAC"
+
+msgid "DTS"
+msgstr "DTS"
+
+msgid "ATRAC"
+msgstr "ATRAC"
+
+msgid "DSD"
+msgstr "DSD"
+
+msgid "DD+"
+msgstr "DD+"
+
+msgid "DTS-HD"
+msgstr "DTS-HD"
+
+msgid "MLP/Dolby TrueHD"
+msgstr "MLP/Dolby TrueHD"
+
+msgid "DST Audio"
+msgstr "DST Audio"
+
+msgid "WMA Pro"
+msgstr "WMA Pro"
+
+msgid "unknown type"
+msgstr "nomaʼlum tur"
+
+msgid "audio"
+msgstr "audio"
+
+msgid "video"
+msgstr "video"
+
+msgid "vendor specific"
+msgstr "ishlab chiqaruvchiga xos"
+
+msgid "speaker allocation"
+msgstr "dinamiklarni taqsimlash"
+
+msgid "Product Identification (1.x)"
+msgstr "Mahsulot identifikatsiyasi (1.x)"
+
+msgid "Display Parameters (1.x)"
+msgstr "Ekran parametrlari (1.x)"
+
+msgid "Color Characteristics (1.x)"
+msgstr "Rang xususiyatlari (1.x)"
+
+msgid "Type I Timing - Detailed (1.x)"
+msgstr "I turdagi batafsil tayming (1.x)"
+
+msgid "Type II Timing - Detailed (1.x)"
+msgstr "II turdagi batafsil tayming (1.x)"
+
+msgid "Type III Timing - Short (1.x)"
+msgstr "III turdagi qisqartirilgan tayming (1.x)"
+
+msgid "Type IV Timing - DMT ID Code (1.x)"
+msgstr "IV turdagi tayming — DMT kodi (1.x)"
+
+msgid "VESA Timing Standard (1.x)"
+msgstr "VESA tayming standarti (1.x)"
+
+msgid "CEA Timing Standard (1.x)"
+msgstr "CEA tayming standarti (1.x)"
+
+msgid "Video Timing Range (1.x)"
+msgstr "Video tayming oraligʻi (1.x)"
+
+msgid "Product Serial Number (1.x)"
+msgstr "Mahsulot seriya raqami (1.x)"
+
+msgid "General Purpose ASCII String (1.x)"
+msgstr "Umumiy maqsadli ASCII satr (1.x)"
+
+msgid "Display Device Data (1.x)"
+msgstr "Koʻrsatuvchi qurilma maʼlumotlari (1.x)"
+
+msgid "Interface Power Sequencing (1.x)"
+msgstr "Interfeys quvvatini yoqish tartibi (1.x)"
+
+msgid "Transfer Characteristics (1.x)"
+msgstr "Uzatish xususiyatlari (1.x)"
+
+msgid "Display Interface Data (1.x)"
+msgstr "Ekran interfeysi maʼlumotlari (1.x)"
+
+msgid "Stereo Display Interface (1.x)"
+msgstr "Stereoskopik ekran interfeysi (1.x)"
+
+msgid "Type V Timing - Short (1.x)"
+msgstr "V turdagi qisqartirilgan tayming (1.x)"
+
+msgid "Tiled Display Topology (1.x)"
+msgstr "Mozaikali ekran topologiyasi (1.x)"
+
+msgid "Type VI Timing - Detailed (1.x)"
+msgstr "VI turdagi batafsil tayming (1.x)"
+
+msgid "Vendor specific (1.x)"
+msgstr "Ishlab chiqaruvchiga xos (1.x)"
+
+msgid "Product Identification"
+msgstr "Mahsulot identifikatsiyasi"
+
+msgid "Display Parameters"
+msgstr "Ekran parametrlari"
+
+msgid "Type VII - Detailed Timing"
+msgstr "VII turi — batafsil tayming"
+
+msgid "Type VIII - Enumerated Timing Code"
+msgstr "VIII turi — sanalgan tayming kodi"
+
+msgid "Type IX - Formula-based Timing"
+msgstr "IX turi — formulaga asoslangan tayming"
+
+msgid "Dynamic Video Timing Range Limits"
+msgstr "Video tayminglar dinamik diapazoni chegaralari"
+
+msgid "Display Interface Features"
+msgstr "Ekran interfeysi imkoniyatlari"
+
+msgid "Stereo Display Interface"
+msgstr "Stereoskopik ekran interfeysi"
+
+msgid "Tiled Display Topology"
+msgstr "Mozaikali ekran topologiyasi"
+
+msgid "ContainerID"
+msgstr "ContainerID"
+
+msgid "Vendor specific"
+msgstr "Ishlab chiqaruvchiga xos"
+
+msgid "CTA DisplayID"
+msgstr "CTA DisplayID"
+
+msgid "timing extension"
+msgstr "tayming kengaytmasi"
+
+msgid "EIA/CEA-861 extension (CEA-EXT)"
+msgstr "EIA/CEA-861 kengaytmasi (CEA-EXT)"
+
+msgid "Video Timing Block extension (VTB-EXT)"
+msgstr "Video tayming bloki kengaytmasi (VTB-EXT)"
+
+msgid "EDID 2.0 extension"
+msgstr "EDID 2.0 kengaytmasi"
+
+msgid "Display Information extension (DI-EXT)"
+msgstr "Ekran maʼlumotlari kengaytmasi (DI-EXT)"
+
+msgid "Localized String extension (LS-EXT)"
+msgstr "Lokallashtirilgan satrlar kengaytmasi (LS-EXT)"
+
+msgid "Digital Packet Video Link extension (DPVL-EXT)"
+msgstr "Raqamli paketli video kanal kengaytmasi (DPVL-EXT)"
+
+msgid "DisplayID"
+msgstr "DisplayID"
+
+msgid "display transfer characteristics data block"
+msgstr "ekran uzatish xususiyatlari maʼlumotlar bloki"
+
+msgid "extension block map"
+msgstr "kengaytma bloklari xaritasi"
+
+msgid "manufacturer-defined extension/display device data block"
+msgstr "ishlab chiqaruvchi belgilagan kengaytma/koʻrsatuvchi qurilma maʼlumotlar bloki"
+
+msgid "unknown block type"
+msgstr "nomaʼlum blok turi"
+
+msgid "display serial number"
+msgstr "ekran seriya raqami"
+
+msgid "unspecified text"
+msgstr "koʻrsatilmagan matn"
+
+msgid "display range limits"
+msgstr "ekran diapazoni chegaralari"
+
+msgid "display name"
+msgstr "ekran nomi"
+
+msgid "additional white point"
+msgstr "qoʻshimcha oq nuqta"
+
+msgid "additional standard timing identifiers"
+msgstr "standart tayminglar qoʻshimcha identifikatorlari"
+
+msgid "Display Color Management"
+msgstr "Ekran rangini boshqarish"
+
+msgid "CVT 3-byte timing codes"
+msgstr "3 baytli CVT tayming kodlari"
+
+msgid "additional standard timing"
+msgstr "qoʻshimcha standart tayming"
+
+msgid "dummy"
+msgstr "toʻldiruvchi"
+
+msgid "manufacturer reserved descriptor"
+msgstr "ishlab chiqaruvchi ajratgan tavsiflagich"
+
+msgid "detailed timing descriptor"
+msgstr "batafsil tayming tavsiflagichi"
+
+msgid "-bit"
+msgstr "-bit"
+
+msgid "kbps"
+msgstr "kbit/s"
+
+msgid "Front left and right"
+msgstr "Oldingi chap va oʻng"
+
+msgid "Low-frequency effects"
+msgstr "Past chastotali effektlar"
+
+msgid "Front center"
+msgstr "Oldingi markaziy"
+
+msgid "Rear left and right"
+msgstr "Orqa chap va oʻng"
+
+msgid "Rear center"
+msgstr "Orqa markaziy"
+
+msgid "Hz"
+msgstr "Hz"
+
+msgid "cm"
+msgstr "cm"
+
+#, c-format
+msgid "model year %d"
+msgstr "ishlab chiqarilgan yili %d"
+
+#, c-format
+msgid "week %d of %d"
+msgstr "%d-yilning %d-haftasi"

@@ -5203,3 +5203,356 @@ msgid ""
 msgstr ""
 "Завантажте бази даних з HardInfo2. Деталі апаратного забезпечення та "
 "результати тестів залишаються на цьому комп'ютері."
+
+msgid "VESA EDID"
+msgstr "VESA EDID"
+
+msgid "VESA E-EDID"
+msgstr "VESA E-EDID"
+
+msgid "EIA/CEA-861"
+msgstr "EIA/CEA-861"
+
+msgid "VESA DisplayID"
+msgstr "VESA DisplayID"
+
+msgid "VESA DisplayID 2.0"
+msgstr "VESA DisplayID 2.0"
+
+msgid "unknown"
+msgstr "невідомо"
+
+msgid "VESA EDID ETB"
+msgstr "VESA EDID ETB"
+
+msgid "VESA EDID STD"
+msgstr "VESA EDID STD"
+
+msgid "VESA EDID DTD"
+msgstr "VESA EDID DTD"
+
+msgid "EIA/CEA-861 DTD"
+msgstr "EIA/CEA-861 DTD"
+
+msgid "EIA/CEA-861 SVD"
+msgstr "EIA/CEA-861 SVD"
+
+msgid "DisplayID Type I"
+msgstr "Тип DisplayID I"
+
+msgid "DisplayID Type VI"
+msgstr "Тип DisplayID VI"
+
+msgid "DisplayID Type VII"
+msgstr "Тип DisplayID VII"
+
+msgid "undefined"
+msgstr "не визначено"
+
+msgid "DVI"
+msgstr "DVI"
+
+msgid "HDMIa"
+msgstr "HDMIa"
+
+msgid "HDMIb"
+msgstr "HDMIb"
+
+msgid "MDDI"
+msgstr "MDDI"
+
+msgid "DisplayPort"
+msgstr "DisplayPort"
+
+msgid "DVI - Single Link"
+msgstr "DVI — одинарний канал"
+
+msgid "DVI - Dual Link (Hi-Resolution)"
+msgstr "DVI — подвійний канал (висока роздільна здатність)"
+
+msgid "DVI - Dual Link (Hi-Color)"
+msgstr "DVI — подвійний канал (висока глибина кольору)"
+
+msgid "DVI for Consumer Electronics"
+msgstr "DVI для побутової електроніки"
+
+msgid "PnD"
+msgstr "PnD"
+
+msgid "DFP"
+msgstr "DFP"
+
+msgid "OpenLDI - Single Link"
+msgstr "OpenLDI — одинарний канал"
+
+msgid "OpenLDI - Dual Link"
+msgstr "OpenLDI — подвійний канал"
+
+msgid "OpenLDI for Consumer Electronics"
+msgstr "OpenLDI для побутової електроніки"
+
+msgid "reserved"
+msgstr "зарезервовано"
+
+msgid "LPCM"
+msgstr "LPCM"
+
+msgid "AC-3"
+msgstr "AC-3"
+
+msgid "MPEG1 (layers 1 and 2)"
+msgstr "MPEG1 (рівні 1 і 2)"
+
+msgid "MPEG1 layer 3"
+msgstr "MPEG1 рівень 3"
+
+msgid "MPEG2"
+msgstr "MPEG2"
+
+msgid "AAC"
+msgstr "AAC"
+
+msgid "DTS"
+msgstr "DTS"
+
+msgid "ATRAC"
+msgstr "ATRAC"
+
+msgid "DSD"
+msgstr "DSD"
+
+msgid "DD+"
+msgstr "DD+"
+
+msgid "DTS-HD"
+msgstr "DTS-HD"
+
+msgid "MLP/Dolby TrueHD"
+msgstr "MLP/Dolby TrueHD"
+
+msgid "DST Audio"
+msgstr "DST Audio"
+
+msgid "WMA Pro"
+msgstr "WMA Pro"
+
+msgid "unknown type"
+msgstr "невідомий тип"
+
+msgid "audio"
+msgstr "аудіо"
+
+msgid "video"
+msgstr "відео"
+
+msgid "vendor specific"
+msgstr "специфічно для виробника"
+
+msgid "speaker allocation"
+msgstr "розподіл каналів"
+
+msgid "Product Identification (1.x)"
+msgstr "Ідентифікація продукту (1.x)"
+
+msgid "Display Parameters (1.x)"
+msgstr "Параметри дисплея (1.x)"
+
+msgid "Color Characteristics (1.x)"
+msgstr "Колірні характеристики (1.x)"
+
+msgid "Type I Timing - Detailed (1.x)"
+msgstr "Детальний таймінг типу I (1.x)"
+
+msgid "Type II Timing - Detailed (1.x)"
+msgstr "Детальний таймінг типу II (1.x)"
+
+msgid "Type III Timing - Short (1.x)"
+msgstr "Короткий таймінг типу III (1.x)"
+
+msgid "Type IV Timing - DMT ID Code (1.x)"
+msgstr "Таймінг типу IV — код ID DMT (1.x)"
+
+msgid "VESA Timing Standard (1.x)"
+msgstr "Стандарт таймінгів VESA (1.x)"
+
+msgid "CEA Timing Standard (1.x)"
+msgstr "Стандарт таймінгів CEA (1.x)"
+
+msgid "Video Timing Range (1.x)"
+msgstr "Діапазон таймінгів відео (1.x)"
+
+msgid "Product Serial Number (1.x)"
+msgstr "Серійний номер продукту (1.x)"
+
+msgid "General Purpose ASCII String (1.x)"
+msgstr "Рядок ASCII загального призначення (1.x)"
+
+msgid "Display Device Data (1.x)"
+msgstr "Дані пристрою відображення (1.x)"
+
+msgid "Interface Power Sequencing (1.x)"
+msgstr "Послідовність увімкнення живлення інтерфейсу (1.x)"
+
+msgid "Transfer Characteristics (1.x)"
+msgstr "Передаточні характеристики (1.x)"
+
+msgid "Display Interface Data (1.x)"
+msgstr "Дані інтерфейсу дисплея (1.x)"
+
+msgid "Stereo Display Interface (1.x)"
+msgstr "Інтерфейс стереоскопічного дисплея (1.x)"
+
+msgid "Type V Timing - Short (1.x)"
+msgstr "Короткий таймінг типу V (1.x)"
+
+msgid "Tiled Display Topology (1.x)"
+msgstr "Топологія мозаїчного дисплея (1.x)"
+
+msgid "Type VI Timing - Detailed (1.x)"
+msgstr "Детальний таймінг типу VI (1.x)"
+
+msgid "Vendor specific (1.x)"
+msgstr "Специфічно для виробника (1.x)"
+
+msgid "Product Identification"
+msgstr "Ідентифікація продукту"
+
+msgid "Display Parameters"
+msgstr "Параметри дисплея"
+
+msgid "Type VII - Detailed Timing"
+msgstr "Тип VII — детальний таймінг"
+
+msgid "Type VIII - Enumerated Timing Code"
+msgstr "Тип VIII — код переліку таймінгів"
+
+msgid "Type IX - Formula-based Timing"
+msgstr "Тип IX — таймінг на основі формули"
+
+msgid "Dynamic Video Timing Range Limits"
+msgstr "Межі динамічного діапазону таймінгів відео"
+
+msgid "Display Interface Features"
+msgstr "Можливості інтерфейсу дисплея"
+
+msgid "Stereo Display Interface"
+msgstr "Інтерфейс стереоскопічного дисплея"
+
+msgid "Tiled Display Topology"
+msgstr "Топологія мозаїчного дисплея"
+
+msgid "ContainerID"
+msgstr "ContainerID"
+
+msgid "Vendor specific"
+msgstr "Специфічно для виробника"
+
+msgid "CTA DisplayID"
+msgstr "CTA DisplayID"
+
+msgid "timing extension"
+msgstr "розширення таймінгів"
+
+msgid "EIA/CEA-861 extension (CEA-EXT)"
+msgstr "Розширення EIA/CEA-861 (CEA-EXT)"
+
+msgid "Video Timing Block extension (VTB-EXT)"
+msgstr "Розширення блоку таймінгів відео (VTB-EXT)"
+
+msgid "EDID 2.0 extension"
+msgstr "Розширення EDID 2.0"
+
+msgid "Display Information extension (DI-EXT)"
+msgstr "Розширення відомостей про дисплей (DI-EXT)"
+
+msgid "Localized String extension (LS-EXT)"
+msgstr "Розширення локалізованих рядків (LS-EXT)"
+
+msgid "Digital Packet Video Link extension (DPVL-EXT)"
+msgstr "Розширення цифрового пакетного відеоканалу (DPVL-EXT)"
+
+msgid "DisplayID"
+msgstr "DisplayID"
+
+msgid "display transfer characteristics data block"
+msgstr "блок даних передаточних характеристик дисплея"
+
+msgid "extension block map"
+msgstr "карта блоків розширень"
+
+msgid "manufacturer-defined extension/display device data block"
+msgstr "визначений виробником блок даних розширення/пристрою відображення"
+
+msgid "unknown block type"
+msgstr "невідомий тип блоку"
+
+msgid "display serial number"
+msgstr "серійний номер дисплея"
+
+msgid "unspecified text"
+msgstr "невизначений текст"
+
+msgid "display range limits"
+msgstr "межі діапазону дисплея"
+
+msgid "display name"
+msgstr "назва дисплея"
+
+msgid "additional white point"
+msgstr "додаткова точка білого"
+
+msgid "additional standard timing identifiers"
+msgstr "додаткові ідентифікатори стандартних таймінгів"
+
+msgid "Display Color Management"
+msgstr "Керування кольором дисплея"
+
+msgid "CVT 3-byte timing codes"
+msgstr "Коди таймінгів CVT завдовжки 3 байти"
+
+msgid "additional standard timing"
+msgstr "додатковий стандартний таймінг"
+
+msgid "dummy"
+msgstr "заповнювач"
+
+msgid "manufacturer reserved descriptor"
+msgstr "зарезервований виробником дескриптор"
+
+msgid "detailed timing descriptor"
+msgstr "детальний дескриптор таймінга"
+
+msgid "-bit"
+msgstr "-bit"
+
+msgid "kbps"
+msgstr "кбіт/с"
+
+msgid "Front left and right"
+msgstr "Передні лівий і правий"
+
+msgid "Low-frequency effects"
+msgstr "Низькочастотні ефекти"
+
+msgid "Front center"
+msgstr "Передній центральний"
+
+msgid "Rear left and right"
+msgstr "Задні лівий і правий"
+
+msgid "Rear center"
+msgstr "Задній центральний"
+
+msgid "Hz"
+msgstr "Гц"
+
+msgid "cm"
+msgstr "см"
+
+#, c-format
+msgid "model year %d"
+msgstr "рік випуску %d"
+
+#, c-format
+msgid "week %d of %d"
+msgstr "тиждень %d року %d"

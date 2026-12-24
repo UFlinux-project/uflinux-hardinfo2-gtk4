@@ -5009,284 +5009,355 @@ msgid ""
 "stay on this computer."
 msgstr "从 HardInfo2 下载数据库。硬件详情和基准测试结果将保留在此计算机上。"
 
-#~ msgid "Error"
-#~ msgstr "错误"
+msgid "VESA EDID"
+msgstr "VESA EDID"
 
-#~ msgid "Warning"
-#~ msgstr "警告"
+msgid "VESA E-EDID"
+msgstr "VESA E-EDID"
 
-#~ msgid "Fatal Error"
-#~ msgstr "严重错误"
+msgid "EIA/CEA-861"
+msgstr "EIA/CEA-861"
 
-#~ msgid "user note attached to benchmark results. Group-MachineName-ServerReq"
-#~ msgstr "附加到基准测试结果的用户注释。组-机器名-服务器请求"
+msgid "VESA DisplayID"
+msgstr "VESA DisplayID"
 
-#~ msgid ""
-#~ "User Note invalid (letters+numbers Group-MachineName-ServerReq)\n"
-#~ "User Note params are optional and usernote can be left blank.\n"
-#~ "Have only a group, group-MachineName and also a special request to server "
-#~ "for the return benchmark data from server\n"
-#~ msgstr ""
-#~ "用户注释无效 （字母+数字 组-机器名-服务器请求）\n"
-#~ "用户注释参数是可选的，可以留空。\n"
-#~ "只有一个组、组-机器名，以及向服务器发出特殊请求以返回来自服务器的基准测试"
-#~ "数据\n"
+msgid "VESA DisplayID 2.0"
+msgstr "VESA DisplayID 2.0"
 
-#~ msgid "Check Update Version"
-#~ msgstr "检查版本更新"
+msgid "unknown"
+msgstr "未知"
 
-#~ msgid "System Information and Benchmark"
-#~ msgstr "系统信息和基准测试"
+msgid "VESA EDID ETB"
+msgstr "VESA EDID ETB"
 
-#~ msgid ""
-#~ "HardInfo2 is free software; you can redistribute it and/or modify it "
-#~ "under the terms of the GNU General Public License as published by the "
-#~ "Free Software Foundation, version 2 or later.\n"
-#~ "\n"
-#~ "This program is distributed in the hope that it will be useful, but "
-#~ "WITHOUT ANY WARRANTY; without even the implied warranty of "
-#~ "MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General "
-#~ "Public License for more details.\n"
-#~ "\n"
-#~ "You should have received a copy of the GNU General Public License along "
-#~ "with this program; if not, write to the Free Software Foundation, Inc., "
-#~ "51 Franklin St, Fifth Floor, Boston, MA  02110-1301 USA"
-#~ msgstr ""
-#~ "HardInfo2 是自由软件；您可以按照自由软件基金会发布的 GNU 通用公共许可证的"
-#~ "条款重新分发和/或修改它，许可证版本为第 2 版或更高版本。\n"
-#~ "\n"
-#~ "这个程序的发布是希望它能有用，但没有任何担保；甚至没有适销性或针对特定用途"
-#~ "的隐含保证。有关更多详细信息，请参阅 GNU 通用公共许可证。\n"
-#~ "\n"
-#~ "您应该随同本程序收到一份 GNU 通用公共许可证的副本；如果没有，请写信给自由"
-#~ "软件基金会，地址为 51 Franklin St, Fifth Floor, Boston, MA 02110-1301 USA"
+msgid "VESA EDID STD"
+msgstr "VESA EDID STD"
 
-#~ msgid "_Synchronize"
-#~ msgstr "同步（_S）"
+msgid "VESA EDID DTD"
+msgstr "VESA EDID DTD"
 
-#~ msgid "HardInfo2 _Web Site"
-#~ msgstr "HardInfo2 网站（_W）"
+msgid "EIA/CEA-861 DTD"
+msgstr "EIA/CEA-861 DTD"
 
-#~ msgid "_Help - User Guide"
-#~ msgstr "用户手册（_H）"
+msgid "EIA/CEA-861 SVD"
+msgstr "EIA/CEA-861 SVD"
 
-#~ msgid "_Update HardInfo2"
-#~ msgstr "升级 HardInfo2（_U）"
+msgid "DisplayID Type I"
+msgstr "DisplayID 类型 I"
 
-#~ msgid "_About HardInfo2"
-#~ msgstr "关于 HardInfo2（_A）"
+msgid "DisplayID Type VI"
+msgstr "DisplayID 类型 VI"
 
-#~ msgid "Synchronize"
-#~ msgstr "同步"
+msgid "DisplayID Type VII"
+msgstr "DisplayID 类型 VII"
 
-#~ msgid "Search"
-#~ msgstr "搜索"
+msgid "undefined"
+msgstr "未定义"
 
-#~ msgid "Save File"
-#~ msgstr "保存文件"
+msgid "DVI"
+msgstr "DVI"
 
-#~ msgid "Cannot create ReportContext. Programming bug?"
-#~ msgstr "无法创建报告内容，或许是程序错误？"
+msgid "HDMIa"
+msgstr "HDMIa"
 
-#~ msgid "_No"
-#~ msgstr "否（_N）"
+msgid "HDMIb"
+msgstr "HDMIb"
 
-#~ msgid "_Open"
-#~ msgstr "打开（_O）"
+msgid "MDDI"
+msgstr "MDDI"
 
-#~ msgid "Open the report with your web browser?"
-#~ msgstr "在默认浏览器中打开报告吗？"
+msgid "DisplayPort"
+msgstr "DisplayPort"
 
-#~ msgid "Generating report..."
-#~ msgstr "生成报告..."
+msgid "DVI - Single Link"
+msgstr "DVI — 单链路"
 
-#~ msgid "Report saved."
-#~ msgstr "报告已保存。"
+msgid "DVI - Dual Link (Hi-Resolution)"
+msgstr "DVI — 双链路（高分辨率）"
 
-#~ msgid "Error while creating the report."
-#~ msgstr "在创建报告时出错。"
+msgid "DVI - Dual Link (Hi-Color)"
+msgstr "DVI — 双链路（高色深）"
 
-#~ msgid ""
-#~ "<big><b>Generate Report</b></big>\n"
-#~ "Please choose the information that you wish to view in your report:"
-#~ msgstr ""
-#~ "<big><b>生成报告</b></big>\n"
-#~ "请选择您希望在报告中查看的信息："
+msgid "DVI for Consumer Electronics"
+msgstr "DVI 消费类电子"
 
-#~ msgid "Select _None"
-#~ msgstr "不选择（_N）"
+msgid "PnD"
+msgstr "PnD"
 
-#~ msgid "Select _All"
-#~ msgstr "选中全部（_A）"
+msgid "DFP"
+msgstr "DFP"
 
-#~ msgid "_Cancel"
-#~ msgstr "取消（_C）"
+msgid "OpenLDI - Single Link"
+msgstr "OpenLDI — 单链路"
 
-#~ msgid "_Generate"
-#~ msgstr "生成（_G）"
+msgid "OpenLDI - Dual Link"
+msgstr "OpenLDI — 双链路"
 
-#~ msgid "Enter text to search, double-click to select all"
-#~ msgstr "输入文本以搜索，双击以全选"
+msgid "OpenLDI for Consumer Electronics"
+msgstr "OpenLDI 消费类电子"
 
-#~ msgid "Search not available"
-#~ msgstr "搜索不可用"
+msgid "reserved"
+msgstr "保留"
+
+msgid "LPCM"
+msgstr "LPCM"
+
+msgid "AC-3"
+msgstr "AC-3"
+
+msgid "MPEG1 (layers 1 and 2)"
+msgstr "MPEG1（层 1 和 2）"
+
+msgid "MPEG1 layer 3"
+msgstr "MPEG1 层 3"
+
+msgid "MPEG2"
+msgstr "MPEG2"
+
+msgid "AAC"
+msgstr "AAC"
+
+msgid "DTS"
+msgstr "DTS"
+
+msgid "ATRAC"
+msgstr "ATRAC"
+
+msgid "DSD"
+msgstr "DSD"
+
+msgid "DD+"
+msgstr "DD+"
+
+msgid "DTS-HD"
+msgstr "DTS-HD"
+
+msgid "MLP/Dolby TrueHD"
+msgstr "MLP/Dolby TrueHD"
+
+msgid "DST Audio"
+msgstr "DST Audio"
+
+msgid "WMA Pro"
+msgstr "WMA Pro"
+
+msgid "unknown type"
+msgstr "未知类型"
+
+msgid "audio"
+msgstr "音频"
+
+msgid "video"
+msgstr "视频"
+
+msgid "vendor specific"
+msgstr "厂商自定义"
+
+msgid "speaker allocation"
+msgstr "扬声器分配"
+
+msgid "Product Identification (1.x)"
+msgstr "产品标识（1.x）"
+
+msgid "Display Parameters (1.x)"
+msgstr "显示参数（1.x）"
+
+msgid "Color Characteristics (1.x)"
+msgstr "颜色特性（1.x）"
+
+msgid "Type I Timing - Detailed (1.x)"
+msgstr "类型 I 时序 — 详细（1.x）"
+
+msgid "Type II Timing - Detailed (1.x)"
+msgstr "类型 II 时序 — 详细（1.x）"
+
+msgid "Type III Timing - Short (1.x)"
+msgstr "类型 III 时序 — 简化（1.x）"
+
+msgid "Type IV Timing - DMT ID Code (1.x)"
+msgstr "类型 IV 时序 — DMT 标识码（1.x）"
+
+msgid "VESA Timing Standard (1.x)"
+msgstr "VESA 时序标准（1.x）"
+
+msgid "CEA Timing Standard (1.x)"
+msgstr "CEA 时序标准（1.x）"
+
+msgid "Video Timing Range (1.x)"
+msgstr "视频时序范围（1.x）"
+
+msgid "Product Serial Number (1.x)"
+msgstr "产品序列号（1.x）"
+
+msgid "General Purpose ASCII String (1.x)"
+msgstr "通用 ASCII 字符串（1.x）"
+
+msgid "Display Device Data (1.x)"
+msgstr "显示设备数据（1.x）"
+
+msgid "Interface Power Sequencing (1.x)"
+msgstr "接口电源时序（1.x）"
+
+msgid "Transfer Characteristics (1.x)"
+msgstr "传输特性（1.x）"
+
+msgid "Display Interface Data (1.x)"
+msgstr "显示接口数据（1.x）"
+
+msgid "Stereo Display Interface (1.x)"
+msgstr "立体显示接口（1.x）"
+
+msgid "Type V Timing - Short (1.x)"
+msgstr "类型 V 时序 — 简化（1.x）"
+
+msgid "Tiled Display Topology (1.x)"
+msgstr "拼接显示拓扑（1.x）"
+
+msgid "Type VI Timing - Detailed (1.x)"
+msgstr "类型 VI 时序 — 详细（1.x）"
+
+msgid "Vendor specific (1.x)"
+msgstr "厂商自定义（1.x）"
+
+msgid "Product Identification"
+msgstr "产品标识"
+
+msgid "Display Parameters"
+msgstr "显示参数"
+
+msgid "Type VII - Detailed Timing"
+msgstr "类型 VII — 详细时序"
+
+msgid "Type VIII - Enumerated Timing Code"
+msgstr "类型 VIII — 枚举时序代码"
+
+msgid "Type IX - Formula-based Timing"
+msgstr "类型 IX — 基于公式的时序"
+
+msgid "Dynamic Video Timing Range Limits"
+msgstr "动态视频时序范围限制"
+
+msgid "Display Interface Features"
+msgstr "显示接口特性"
+
+msgid "Stereo Display Interface"
+msgstr "立体显示接口"
+
+msgid "Tiled Display Topology"
+msgstr "拼接显示拓扑"
+
+msgid "ContainerID"
+msgstr "ContainerID"
+
+msgid "Vendor specific"
+msgstr "厂商自定义"
+
+msgid "CTA DisplayID"
+msgstr "CTA DisplayID"
+
+msgid "timing extension"
+msgstr "时序扩展"
+
+msgid "EIA/CEA-861 extension (CEA-EXT)"
+msgstr "EIA/CEA-861 扩展（CEA-EXT）"
+
+msgid "Video Timing Block extension (VTB-EXT)"
+msgstr "视频时序块扩展（VTB-EXT）"
+
+msgid "EDID 2.0 extension"
+msgstr "EDID 2.0 扩展"
+
+msgid "Display Information extension (DI-EXT)"
+msgstr "显示信息扩展（DI-EXT）"
+
+msgid "Localized String extension (LS-EXT)"
+msgstr "本地化字符串扩展（LS-EXT）"
+
+msgid "Digital Packet Video Link extension (DPVL-EXT)"
+msgstr "数字分组视频链路扩展（DPVL-EXT）"
+
+msgid "DisplayID"
+msgstr "DisplayID"
+
+msgid "display transfer characteristics data block"
+msgstr "显示传输特性数据块"
+
+msgid "extension block map"
+msgstr "扩展块映射"
+
+msgid "manufacturer-defined extension/display device data block"
+msgstr "制造商定义的扩展/显示设备数据块"
+
+msgid "unknown block type"
+msgstr "未知块类型"
+
+msgid "display serial number"
+msgstr "显示器序列号"
+
+msgid "unspecified text"
+msgstr "未指定文本"
+
+msgid "display range limits"
+msgstr "显示器范围限制"
+
+msgid "display name"
+msgstr "显示器名称"
+
+msgid "additional white point"
+msgstr "附加白点"
+
+msgid "additional standard timing identifiers"
+msgstr "附加标准时序标识符"
+
+msgid "Display Color Management"
+msgstr "显示颜色管理"
+
+msgid "CVT 3-byte timing codes"
+msgstr "CVT 3 字节时序代码"
+
+msgid "additional standard timing"
+msgstr "附加标准时序"
+
+msgid "dummy"
+msgstr "填充"
+
+msgid "manufacturer reserved descriptor"
+msgstr "制造商保留描述符"
+
+msgid "detailed timing descriptor"
+msgstr "详细时序描述符"
+
+msgid "-bit"
+msgstr "-bit"
+
+msgid "kbps"
+msgstr "kbit/s"
+
+msgid "Front left and right"
+msgstr "前置左与右"
+
+msgid "Low-frequency effects"
+msgstr "低频效果"
+
+msgid "Front center"
+msgstr "前置中置"
+
+msgid "Rear left and right"
+msgstr "后置左与右"
+
+msgid "Rear center"
+msgstr "后置中置"
+
+msgid "Hz"
+msgstr "Hz"
+
+msgid "cm"
+msgstr "cm"
 
 #, c-format
-#~ msgid "%s - System Information and Benchmark"
-#~ msgstr "%s - 系统信息和基准测试"
+msgid "model year %d"
+msgstr "型号年份 %d"
 
 #, c-format
-#~ msgid ""
-#~ "<b>Hardinfo2 not packaged correctly</b>\n"
-#~ "\n"
-#~ "Missing packages:\n"
-#~ "\n"
-#~ "%s\n"
-#~ "\n"
-#~ "Please fix by installing manually"
-#~ msgstr ""
-#~ "<b>Hardinfo2 打包不正确</b>\n"
-#~ "\n"
-#~ "缺少软件包：\n"
-#~ "\n"
-#~ "%s\n"
-#~ "\n"
-#~ "请通过手动安装修复"
-
-#~ msgid "Copy selected row"
-#~ msgstr "复制所选行"
-
-#~ msgid "Copy all rows"
-#~ msgstr "复制全部行"
-
-#~ msgid "Copy all text"
-#~ msgstr "复制全部文本"
-
-#, c-format
-#~ msgid "<b>%s → Summary</b>"
-#~ msgstr "<b>%s → 概要</b>"
-
-#~ msgid "Updating..."
-#~ msgstr "正在更新..."
-
-#~ msgid ""
-#~ "<big><b>Synchronize with Central Database</b></big>\n"
-#~ "The following information may be synchronized\n"
-#~ "with the HardInfo2 central database."
-#~ msgstr ""
-#~ "<big><b>与中央数据库同步</b></big>\n"
-#~ "以下信息可能会同步到 HardInfo2 中央数据库。"
-
-#~ msgid ""
-#~ "<big><b>Synchronizing</b></big>\n"
-#~ "This may take some time."
-#~ msgstr ""
-#~ "<big><b>同步中</b></big>\n"
-#~ "请等待一段时间。"
-
-#~ msgid "(canceled)"
-#~ msgstr "（已取消）"
-
-#~ msgid "(failed)"
-#~ msgstr "（失败）"
-
-#~ msgid "Send benchmark results"
-#~ msgstr "发送基准测试结果"
-
-#~ msgid "User Note "
-#~ msgstr "用户注释 "
-
-#~ msgid "Leave it default/blank or see "
-#~ msgstr "保持默认、空白或查看 "
-
-#~ msgid "User Guide"
-#~ msgstr "用户指南"
-
-#~ msgid "Privacy Policy"
-#~ msgstr "隐私政策"
-
-#, c-format
-#~ msgid "Synchronizing: %s"
-#~ msgstr "同步中：%s"
-
-#, c-format
-#~ msgid "Benchmarking: <b>%s</b>."
-#~ msgstr "基准测试：<b>%s</b>。"
-
-#, c-format
-#~ msgid "Benchmarking: %s"
-#~ msgstr "正在运行基准测试：%s"
-
-#~ msgid ""
-#~ "Please do not move your mouse\n"
-#~ "or press any keys."
-#~ msgstr "请不要移动鼠标或按任何键。"
-
-#~ msgid "Receive benchmark results"
-#~ msgstr "接收基准测试结果"
-
-#~ msgid "Generate _Report"
-#~ msgstr "生成报表（_R）"
-
-#~ msgid "Synchronize on startup"
-#~ msgstr "启动时同步"
-
-#~ msgid "_Side Panel"
-#~ msgstr "侧边栏（_S）"
-
-#~ msgid "_Toolbar"
-#~ msgstr "工具栏（_T）"
-
-#~ msgid "_Theme"
-#~ msgstr "主题（_T）"
-
-#~ msgid "Disable Theme"
-#~ msgstr "禁用主题"
-
-#~ msgid "Theme Motherboard"
-#~ msgstr "Motherboard 主题"
-
-#~ msgid "Theme Graffiti"
-#~ msgstr "Graffiti 主题"
-
-#~ msgid "Theme Anime PC"
-#~ msgstr "Anime PC 主题"
-
-#~ msgid "Theme Tux Star"
-#~ msgstr "Tux Star 主题"
-
-#~ msgid "Theme PixArt"
-#~ msgstr "PixArt 主题"
-
-#~ msgid "Theme Silicon"
-#~ msgstr "Silicon 主题"
-
-#~ msgid "_Information"
-#~ msgstr "信息（_I）"
-
-#~ msgid "_View"
-#~ msgstr "查看（_V）"
-
-#~ msgid "_Help"
-#~ msgstr "帮助（_H）"
-
-#~ msgid "Report"
-#~ msgstr "报告"
-
-#~ msgid "Update"
-#~ msgstr "更新"
-
-#~ msgid "_Save"
-#~ msgstr "保存（_S）"
-
-#~ msgid "Picture copied to clipboard"
-#~ msgstr "图片已复制到剪贴板。"
-
-#~ msgid "Could not capture picture"
-#~ msgstr "无法截图"
-
-#~ msgid "Copy as picture"
-#~ msgstr "复制为图片"
-
-#~ msgid "Stop"
-#~ msgstr "停止"
+msgid "week %d of %d"
+msgstr "%d 年第 %d 周"

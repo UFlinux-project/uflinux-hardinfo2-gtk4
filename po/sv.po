@@ -5066,294 +5066,355 @@ msgstr ""
 "Ladda ner databaser från HardInfo2. Hardwaredetaljer och benchmarkresultat "
 "förblir på denna dator."
 
-#~ msgid "Error"
-#~ msgstr "Fel"
+msgid "VESA EDID"
+msgstr "VESA EDID"
 
-#~ msgid "Warning"
-#~ msgstr "Varning"
+msgid "VESA E-EDID"
+msgstr "VESA E-EDID"
 
-#~ msgid "Fatal Error"
-#~ msgstr "Allvarligt fel"
+msgid "EIA/CEA-861"
+msgstr "EIA/CEA-861"
 
-#~ msgid "user note attached to benchmark results. Group-MachineName-ServerReq"
-#~ msgstr ""
-#~ "användaranteckning bifogad till benchmarkresultat. Group-MachineName-"
-#~ "ServerReq"
+msgid "VESA DisplayID"
+msgstr "VESA DisplayID"
 
-#~ msgid ""
-#~ "User Note invalid (letters+numbers Group-MachineName-ServerReq)\n"
-#~ "User Note params are optional and usernote can be left blank.\n"
-#~ "Have only a group, group-MachineName and also a special request to server "
-#~ "for the return benchmark data from server\n"
-#~ msgstr ""
-#~ "Användaranteckning ogiltig (bokstäver+siffror Grupp-Maskinnamn-"
-#~ "ServerReq)\n"
-#~ "Parametrarna för User Note är valfria och usernote kan lämnas tomt.\n"
-#~ "Har endast en grupp, group-MachineName och även en särskild begäran till "
-#~ "servern om returnering av benchmarkdata från servern\n"
+msgid "VESA DisplayID 2.0"
+msgstr "VESA DisplayID 2.0"
 
-#~ msgid "Check Update Version"
-#~ msgstr "Leta efter uppdateringsversion"
+msgid "unknown"
+msgstr "okänt"
 
-#~ msgid "System Information and Benchmark"
-#~ msgstr "Systeminformation och benchmark"
+msgid "VESA EDID ETB"
+msgstr "VESA EDID ETB"
 
-#~ msgid ""
-#~ "HardInfo2 is free software; you can redistribute it and/or modify it "
-#~ "under the terms of the GNU General Public License as published by the "
-#~ "Free Software Foundation, version 2 or later.\n"
-#~ "\n"
-#~ "This program is distributed in the hope that it will be useful, but "
-#~ "WITHOUT ANY WARRANTY; without even the implied warranty of "
-#~ "MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General "
-#~ "Public License for more details.\n"
-#~ "\n"
-#~ "You should have received a copy of the GNU General Public License along "
-#~ "with this program; if not, write to the Free Software Foundation, Inc., "
-#~ "51 Franklin St, Fifth Floor, Boston, MA  02110-1301 USA"
-#~ msgstr ""
-#~ "HardInfo2 är fri programvara; du kan vidaredistribuera den och/eller "
-#~ "modifiera den enligt villkoren i GNU General Public License som "
-#~ "publiceras av Free Software Foundation, version 2 eller senare.\n"
-#~ "\n"
-#~ "Detta program distribueras i hopp om att det ska vara användbart, men "
-#~ "UTAN NÅGON GARANTI; inte ens den underförstådda garantin om SÄLJBARHET "
-#~ "eller LÄMPLIGHET FÖR ETT SÄRSKILT SYFTE.  Se GNU General Public License "
-#~ "för mer information.\n"
-#~ "\n"
-#~ "Du bör ha fått en kopia av GNU General Public License tillsammans med det "
-#~ "här programmet; om inte, skriv till Free Software Foundation, Inc, 51 "
-#~ "Franklin St, Fifth Floor, Boston, MA 02110-1301 USA"
+msgid "VESA EDID STD"
+msgstr "VESA EDID STD"
 
-#~ msgid "_Synchronize"
-#~ msgstr "_Synkronisera"
+msgid "VESA EDID DTD"
+msgstr "VESA EDID DTD"
 
-#~ msgid "HardInfo2 _Web Site"
-#~ msgstr "_Webbplats för HardInfo2"
+msgid "EIA/CEA-861 DTD"
+msgstr "EIA/CEA-861 DTD"
 
-#~ msgid "_Help - User Guide"
-#~ msgstr "_Hjälp - Användarhandbok"
+msgid "EIA/CEA-861 SVD"
+msgstr "EIA/CEA-861 SVD"
 
-#~ msgid "_Update HardInfo2"
-#~ msgstr "_Uppdatera HardInfo2"
+msgid "DisplayID Type I"
+msgstr "DisplayID-typ I"
 
-#~ msgid "_About HardInfo2"
-#~ msgstr "_Om HardInfo2"
+msgid "DisplayID Type VI"
+msgstr "DisplayID-typ VI"
 
-#~ msgid "Synchronize"
-#~ msgstr "Synkronisera"
+msgid "DisplayID Type VII"
+msgstr "DisplayID-typ VII"
 
-#~ msgid "Search"
-#~ msgstr "Sök"
+msgid "undefined"
+msgstr "inte definierad"
 
-#~ msgid "Save File"
-#~ msgstr "Spara fil"
+msgid "DVI"
+msgstr "DVI"
 
-#~ msgid "Cannot create ReportContext. Programming bug?"
-#~ msgstr "Det går inte att skapa ReportContext. Programmeringsbugg?"
+msgid "HDMIa"
+msgstr "HDMIa"
 
-#~ msgid "_No"
-#~ msgstr "_Nej"
+msgid "HDMIb"
+msgstr "HDMIb"
 
-#~ msgid "_Open"
-#~ msgstr "Ö_ppna"
+msgid "MDDI"
+msgstr "MDDI"
 
-#~ msgid "Open the report with your web browser?"
-#~ msgstr "Öppna rapporten med din webbläsare?"
+msgid "DisplayPort"
+msgstr "DisplayPort"
 
-#~ msgid "Generating report..."
-#~ msgstr "Genererar rapport..."
+msgid "DVI - Single Link"
+msgstr "DVI – enkel länk"
 
-#~ msgid "Report saved."
-#~ msgstr "Rapporten har sparats."
+msgid "DVI - Dual Link (Hi-Resolution)"
+msgstr "DVI – dubbel länk (hög upplösning)"
 
-#~ msgid "Error while creating the report."
-#~ msgstr "Fel vid skapandet av rapporten."
+msgid "DVI - Dual Link (Hi-Color)"
+msgstr "DVI – dubbel länk (högt färdjup)"
 
-#~ msgid ""
-#~ "<big><b>Generate Report</b></big>\n"
-#~ "Please choose the information that you wish to view in your report:"
-#~ msgstr ""
-#~ "<big><b>Generera rapport</b></big>\n"
-#~ "Välj den information som du vill visa i din rapport:"
+msgid "DVI for Consumer Electronics"
+msgstr "DVI för konsumentelektronik"
 
-#~ msgid "Select _None"
-#~ msgstr "Välj _inga"
+msgid "PnD"
+msgstr "PnD"
 
-#~ msgid "Select _All"
-#~ msgstr "Välj _alla"
+msgid "DFP"
+msgstr "DFP"
 
-#~ msgid "_Cancel"
-#~ msgstr "_Avbryt"
+msgid "OpenLDI - Single Link"
+msgstr "OpenLDI – enkel länk"
 
-#~ msgid "_Generate"
-#~ msgstr "_Generera"
+msgid "OpenLDI - Dual Link"
+msgstr "OpenLDI – dubbel länk"
 
-#~ msgid "Enter text to search, double-click to select all"
-#~ msgstr "Ange text för sökning, dubbelklicka för att markera allt"
+msgid "OpenLDI for Consumer Electronics"
+msgstr "OpenLDI för konsumentelektronik"
 
-#~ msgid "Search not available"
-#~ msgstr "Sökfunktionen är inte tillgänglig"
+msgid "reserved"
+msgstr "reserverad"
+
+msgid "LPCM"
+msgstr "LPCM"
+
+msgid "AC-3"
+msgstr "AC-3"
+
+msgid "MPEG1 (layers 1 and 2)"
+msgstr "MPEG1 (lager 1 och 2)"
+
+msgid "MPEG1 layer 3"
+msgstr "MPEG1 lager 3"
+
+msgid "MPEG2"
+msgstr "MPEG2"
+
+msgid "AAC"
+msgstr "AAC"
+
+msgid "DTS"
+msgstr "DTS"
+
+msgid "ATRAC"
+msgstr "ATRAC"
+
+msgid "DSD"
+msgstr "DSD"
+
+msgid "DD+"
+msgstr "DD+"
+
+msgid "DTS-HD"
+msgstr "DTS-HD"
+
+msgid "MLP/Dolby TrueHD"
+msgstr "MLP/Dolby TrueHD"
+
+msgid "DST Audio"
+msgstr "DST Audio"
+
+msgid "WMA Pro"
+msgstr "WMA Pro"
+
+msgid "unknown type"
+msgstr "okänd typ"
+
+msgid "audio"
+msgstr "ljud"
+
+msgid "video"
+msgstr "video"
+
+msgid "vendor specific"
+msgstr "tillverkarspecifik"
+
+msgid "speaker allocation"
+msgstr "högtalarfördelning"
+
+msgid "Product Identification (1.x)"
+msgstr "Produktidentifikation (1.x)"
+
+msgid "Display Parameters (1.x)"
+msgstr "Parametrar för skärm (1.x)"
+
+msgid "Color Characteristics (1.x)"
+msgstr "Egenskaper hos färger (1.x)"
+
+msgid "Type I Timing - Detailed (1.x)"
+msgstr "Detaljerad timing typ I (1.x)"
+
+msgid "Type II Timing - Detailed (1.x)"
+msgstr "Detaljerad timing typ II (1.x)"
+
+msgid "Type III Timing - Short (1.x)"
+msgstr "Kort timing typ III (1.x)"
+
+msgid "Type IV Timing - DMT ID Code (1.x)"
+msgstr "Timing typ IV – DMT-kod (1.x)"
+
+msgid "VESA Timing Standard (1.x)"
+msgstr "VESA-timingstandard (1.x)"
+
+msgid "CEA Timing Standard (1.x)"
+msgstr "CEA-timingstandard (1.x)"
+
+msgid "Video Timing Range (1.x)"
+msgstr "Intervall för videotimings (1.x)"
+
+msgid "Product Serial Number (1.x)"
+msgstr "Produktets serienummer (1.x)"
+
+msgid "General Purpose ASCII String (1.x)"
+msgstr "ASCII-sträng med allmän användning (1.x)"
+
+msgid "Display Device Data (1.x)"
+msgstr "Data för visningsenheten (1.x)"
+
+msgid "Interface Power Sequencing (1.x)"
+msgstr "Strömsekvens för gränssnittet (1.x)"
+
+msgid "Transfer Characteristics (1.x)"
+msgstr "Överföringsegenskaper (1.x)"
+
+msgid "Display Interface Data (1.x)"
+msgstr "Data för skärmgränssnittet (1.x)"
+
+msgid "Stereo Display Interface (1.x)"
+msgstr "Gränssnitt för stereoskärm (1.x)"
+
+msgid "Type V Timing - Short (1.x)"
+msgstr "Kort timing typ V (1.x)"
+
+msgid "Tiled Display Topology (1.x)"
+msgstr "Topologi för kakelskärm (1.x)"
+
+msgid "Type VI Timing - Detailed (1.x)"
+msgstr "Detaljerad timing typ VI (1.x)"
+
+msgid "Vendor specific (1.x)"
+msgstr "Tillverkarspecifik (1.x)"
+
+msgid "Product Identification"
+msgstr "Produktidentifikation"
+
+msgid "Display Parameters"
+msgstr "Parametrar för skärm"
+
+msgid "Type VII - Detailed Timing"
+msgstr "Typ VII – detaljerad timing"
+
+msgid "Type VIII - Enumerated Timing Code"
+msgstr "Typ VIII – uppräknad timingkod"
+
+msgid "Type IX - Formula-based Timing"
+msgstr "Typ IX – formelbaserad timing"
+
+msgid "Dynamic Video Timing Range Limits"
+msgstr "Gränser för dynamiskt intervall för videotimings"
+
+msgid "Display Interface Features"
+msgstr "Egenskaper hos skärmgränssnittet"
+
+msgid "Stereo Display Interface"
+msgstr "Gränssnitt för stereoskärm"
+
+msgid "Tiled Display Topology"
+msgstr "Topologi för kakelskärm"
+
+msgid "ContainerID"
+msgstr "ContainerID"
+
+msgid "Vendor specific"
+msgstr "Tillverkarspecifik"
+
+msgid "CTA DisplayID"
+msgstr "CTA DisplayID"
+
+msgid "timing extension"
+msgstr "timingtillägg"
+
+msgid "EIA/CEA-861 extension (CEA-EXT)"
+msgstr "EIA/CEA-861-tillägg (CEA-EXT)"
+
+msgid "Video Timing Block extension (VTB-EXT)"
+msgstr "Tillägg för videotimingblock (VTB-EXT)"
+
+msgid "EDID 2.0 extension"
+msgstr "EDID 2.0-tillägg"
+
+msgid "Display Information extension (DI-EXT)"
+msgstr "Tillägg för skärminformation (DI-EXT)"
+
+msgid "Localized String extension (LS-EXT)"
+msgstr "Tillägg för lokaliserade strängar (LS-EXT)"
+
+msgid "Digital Packet Video Link extension (DPVL-EXT)"
+msgstr "Tillägg för digital paketvideolänk (DPVL-EXT)"
+
+msgid "DisplayID"
+msgstr "DisplayID"
+
+msgid "display transfer characteristics data block"
+msgstr "datablock med överföringsegenskaper för skärmen"
+
+msgid "extension block map"
+msgstr "karta över utökningsblock"
+
+msgid "manufacturer-defined extension/display device data block"
+msgstr "tillverkardefinierat datablock för utökning/visningsenhet"
+
+msgid "unknown block type"
+msgstr "okänd blocktyp"
+
+msgid "display serial number"
+msgstr "skärmens serienummer"
+
+msgid "unspecified text"
+msgstr "ospecificerad text"
+
+msgid "display range limits"
+msgstr "gränser för skärmens intervall"
+
+msgid "display name"
+msgstr "skärmens namn"
+
+msgid "additional white point"
+msgstr "extra vitpunkt"
+
+msgid "additional standard timing identifiers"
+msgstr "extra identifierare för standardtimings"
+
+msgid "Display Color Management"
+msgstr "Färghantering för skärmen"
+
+msgid "CVT 3-byte timing codes"
+msgstr "CVT-timingkoder på 3 byte"
+
+msgid "additional standard timing"
+msgstr "extra standardtiming"
+
+msgid "dummy"
+msgstr "platshållare"
+
+msgid "manufacturer reserved descriptor"
+msgstr "av tillverkaren reserverad deskriptor"
+
+msgid "detailed timing descriptor"
+msgstr "detaljerad timingdeskriptor"
+
+msgid "-bit"
+msgstr "-bit"
+
+msgid "kbps"
+msgstr "kbit/s"
+
+msgid "Front left and right"
+msgstr "Fram höger och vänster"
+
+msgid "Low-frequency effects"
+msgstr "Lågfrekventa effekter"
+
+msgid "Front center"
+msgstr "Fram mitten"
+
+msgid "Rear left and right"
+msgstr "Bak höger och vänster"
+
+msgid "Rear center"
+msgstr "Bak mitten"
+
+msgid "Hz"
+msgstr "Hz"
+
+msgid "cm"
+msgstr "cm"
 
 #, c-format
-#~ msgid "%s - System Information and Benchmark"
-#~ msgstr "%s - Systeminformation och benchmark"
+msgid "model year %d"
+msgstr "modellår %d"
 
 #, c-format
-#~ msgid ""
-#~ "<b>Hardinfo2 not packaged correctly</b>\n"
-#~ "\n"
-#~ "Missing packages:\n"
-#~ "\n"
-#~ "%s\n"
-#~ "\n"
-#~ "Please fix by installing manually"
-#~ msgstr ""
-#~ "<b>Hardinfo2 inte korrekt paketerad</b>\n"
-#~ "\n"
-#~ "Saknade paket:\n"
-#~ "\n"
-#~ "%s\n"
-#~ "\n"
-#~ "Åtgärda genom att installera manuellt"
-
-#~ msgid "Copy selected row"
-#~ msgstr "Kopiera den valda raden"
-
-#~ msgid "Copy all rows"
-#~ msgstr "Kopiera alla rader"
-
-#~ msgid "Copy all text"
-#~ msgstr "Kopiera all text"
-
-#, c-format
-#~ msgid "<b>%s → Summary</b>"
-#~ msgstr "<b>%s → Sammanfattning</b>"
-
-#~ msgid "Updating..."
-#~ msgstr "Uppdaterar..."
-
-#~ msgid ""
-#~ "<big><b>Synchronize with Central Database</b></big>\n"
-#~ "The following information may be synchronized\n"
-#~ "with the HardInfo2 central database."
-#~ msgstr ""
-#~ "<big><b>Synkronisera med central databas</b></big>\n"
-#~ "Följande information kan synkroniseras\n"
-#~ "med den centrala databasen HardInfo2."
-
-#~ msgid ""
-#~ "<big><b>Synchronizing</b></big>\n"
-#~ "This may take some time."
-#~ msgstr ""
-#~ "<big><b>Synkronisering</b></big>\n"
-#~ "Detta kan ta lite tid."
-
-#~ msgid "(canceled)"
-#~ msgstr "(avbruten)"
-
-#~ msgid "(failed)"
-#~ msgstr "(misslyckades)"
-
-#~ msgid "Send benchmark results"
-#~ msgstr "Skicka benchmark-resultat"
-
-#~ msgid "User Note "
-#~ msgstr "Användaranteckning "
-
-#~ msgid "Leave it default/blank or see "
-#~ msgstr "Lämna den som standard/blank eller se "
-
-#~ msgid "User Guide"
-#~ msgstr "Användarhandbok"
-
-#~ msgid "Privacy Policy"
-#~ msgstr "Integritetspolicy"
-
-#, c-format
-#~ msgid "Synchronizing: %s"
-#~ msgstr "Synkroniserar: %s"
-
-#, c-format
-#~ msgid "Benchmarking: <b>%s</b>."
-#~ msgstr "Benchmarking: <b>%s</b>."
-
-#, c-format
-#~ msgid "Benchmarking: %s"
-#~ msgstr "Benchmarking: %s"
-
-#~ msgid ""
-#~ "Please do not move your mouse\n"
-#~ "or press any keys."
-#~ msgstr ""
-#~ "Vänligen flytta inte musen\n"
-#~ "eller tryck på några tangenter."
-
-#~ msgid "Receive benchmark results"
-#~ msgstr "Ta emot benchmarkresultat"
-
-#~ msgid "Generate _Report"
-#~ msgstr "Generera _rapport"
-
-#~ msgid "Synchronize on startup"
-#~ msgstr "Synkronisera vid start"
-
-#~ msgid "_Side Panel"
-#~ msgstr "Sidopanel"
-
-#~ msgid "_Toolbar"
-#~ msgstr "Ver_ktygsfält"
-
-#~ msgid "_Theme"
-#~ msgstr "_Tema"
-
-#~ msgid "Disable Theme"
-#~ msgstr "Inaktivera tema"
-
-#~ msgid "Theme Motherboard"
-#~ msgstr "Tema moderkort"
-
-#~ msgid "Theme Graffiti"
-#~ msgstr "Tema graffiti"
-
-#~ msgid "Theme Anime PC"
-#~ msgstr "Tema animedator"
-
-#~ msgid "Theme Tux Star"
-#~ msgstr "Tema rykande stjärna"
-
-#~ msgid "Theme PixArt"
-#~ msgstr "Tema PixArt"
-
-#~ msgid "Theme Silicon"
-#~ msgstr "Tema kisel"
-
-#~ msgid "_Information"
-#~ msgstr "_Information"
-
-#~ msgid "_View"
-#~ msgstr "_Visa"
-
-#~ msgid "_Help"
-#~ msgstr "_Hjälp"
-
-#~ msgid "Report"
-#~ msgstr "Rapport"
-
-#~ msgid "Update"
-#~ msgstr "Uppdatera"
-
-#~ msgid "_Save"
-#~ msgstr "_Spara"
-
-#~ msgid "Picture copied to clipboard"
-#~ msgstr "Bilden kopierad till urklipp"
-
-#~ msgid "Could not capture picture"
-#~ msgstr "Kunde inte ta ett foto"
-
-#~ msgid "Copy as picture"
-#~ msgstr "Kopiera som bild"
-
-#~ msgid "Stop"
-#~ msgstr "Stoppa"
+msgid "week %d of %d"
+msgstr "vecka %d år %d"

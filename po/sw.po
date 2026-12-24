@@ -5110,3 +5110,356 @@ msgid ""
 msgstr ""
 "Pakua hifadhidata kutoka HardInfo2. Maelezo ya vifaa na matokeo ya benchmark "
 "yabaki kwenye kompyuta hii."
+
+msgid "VESA EDID"
+msgstr "VESA EDID"
+
+msgid "VESA E-EDID"
+msgstr "VESA E-EDID"
+
+msgid "EIA/CEA-861"
+msgstr "EIA/CEA-861"
+
+msgid "VESA DisplayID"
+msgstr "VESA DisplayID"
+
+msgid "VESA DisplayID 2.0"
+msgstr "VESA DisplayID 2.0"
+
+msgid "unknown"
+msgstr "haijulikani"
+
+msgid "VESA EDID ETB"
+msgstr "VESA EDID ETB"
+
+msgid "VESA EDID STD"
+msgstr "VESA EDID STD"
+
+msgid "VESA EDID DTD"
+msgstr "VESA EDID DTD"
+
+msgid "EIA/CEA-861 DTD"
+msgstr "EIA/CEA-861 DTD"
+
+msgid "EIA/CEA-861 SVD"
+msgstr "EIA/CEA-861 SVD"
+
+msgid "DisplayID Type I"
+msgstr "Aina ya DisplayID I"
+
+msgid "DisplayID Type VI"
+msgstr "Aina ya DisplayID VI"
+
+msgid "DisplayID Type VII"
+msgstr "Aina ya DisplayID VII"
+
+msgid "undefined"
+msgstr "haijabainishwa"
+
+msgid "DVI"
+msgstr "DVI"
+
+msgid "HDMIa"
+msgstr "HDMIa"
+
+msgid "HDMIb"
+msgstr "HDMIb"
+
+msgid "MDDI"
+msgstr "MDDI"
+
+msgid "DisplayPort"
+msgstr "DisplayPort"
+
+msgid "DVI - Single Link"
+msgstr "DVI — kiungo kimoja"
+
+msgid "DVI - Dual Link (Hi-Resolution)"
+msgstr "DVI — kiungo cha mara mbili (azimu ya juu)"
+
+msgid "DVI - Dual Link (Hi-Color)"
+msgstr "DVI — kiungo cha mara mbili (kina cha rangi cha juu)"
+
+msgid "DVI for Consumer Electronics"
+msgstr "DVI kwa elektroniki ya watumiaji"
+
+msgid "PnD"
+msgstr "PnD"
+
+msgid "DFP"
+msgstr "DFP"
+
+msgid "OpenLDI - Single Link"
+msgstr "OpenLDI — kiungo kimoja"
+
+msgid "OpenLDI - Dual Link"
+msgstr "OpenLDI — kiungo cha mara mbili"
+
+msgid "OpenLDI for Consumer Electronics"
+msgstr "OpenLDI kwa elektroniki ya watumiaji"
+
+msgid "reserved"
+msgstr "imehifadhiwa"
+
+msgid "LPCM"
+msgstr "LPCM"
+
+msgid "AC-3"
+msgstr "AC-3"
+
+msgid "MPEG1 (layers 1 and 2)"
+msgstr "MPEG1 (tabaka 1 na 2)"
+
+msgid "MPEG1 layer 3"
+msgstr "MPEG1 tabaka 3"
+
+msgid "MPEG2"
+msgstr "MPEG2"
+
+msgid "AAC"
+msgstr "AAC"
+
+msgid "DTS"
+msgstr "DTS"
+
+msgid "ATRAC"
+msgstr "ATRAC"
+
+msgid "DSD"
+msgstr "DSD"
+
+msgid "DD+"
+msgstr "DD+"
+
+msgid "DTS-HD"
+msgstr "DTS-HD"
+
+msgid "MLP/Dolby TrueHD"
+msgstr "MLP/Dolby TrueHD"
+
+msgid "DST Audio"
+msgstr "DST Audio"
+
+msgid "WMA Pro"
+msgstr "WMA Pro"
+
+msgid "unknown type"
+msgstr "aina haijulikani"
+
+msgid "audio"
+msgstr "sauti"
+
+msgid "video"
+msgstr "video"
+
+msgid "vendor specific"
+msgstr "maalum kwa mtengenezaji"
+
+msgid "speaker allocation"
+msgstr "ugawaji wa spika"
+
+msgid "Product Identification (1.x)"
+msgstr "Utambulisho wa Bidhaa (1.x)"
+
+msgid "Display Parameters (1.x)"
+msgstr "Vigezo vya Onyesho (1.x)"
+
+msgid "Color Characteristics (1.x)"
+msgstr "Sifa za Rangi (1.x)"
+
+msgid "Type I Timing - Detailed (1.x)"
+msgstr "Upangaji wa Kina Aina I (1.x)"
+
+msgid "Type II Timing - Detailed (1.x)"
+msgstr "Upangaji wa Kina Aina II (1.x)"
+
+msgid "Type III Timing - Short (1.x)"
+msgstr "Upangaji Ufupisho Aina III (1.x)"
+
+msgid "Type IV Timing - DMT ID Code (1.x)"
+msgstr "Upangaji Aina IV — msimbo DMT (1.x)"
+
+msgid "VESA Timing Standard (1.x)"
+msgstr "Kiwango cha Upangaji VESA (1.x)"
+
+msgid "CEA Timing Standard (1.x)"
+msgstr "Kiwango cha Upangaji CEA (1.x)"
+
+msgid "Video Timing Range (1.x)"
+msgstr "Masafa ya Upangaji wa Video (1.x)"
+
+msgid "Product Serial Number (1.x)"
+msgstr "Nambari ya Mfululizo ya Bidhaa (1.x)"
+
+msgid "General Purpose ASCII String (1.x)"
+msgstr "Mfuatano wa ASCII wa Matumizi ya Jumla (1.x)"
+
+msgid "Display Device Data (1.x)"
+msgstr "Data ya Kifaa cha Onyesho (1.x)"
+
+msgid "Interface Power Sequencing (1.x)"
+msgstr "Mpangilio wa Nguvu ya Kiolesura (1.x)"
+
+msgid "Transfer Characteristics (1.x)"
+msgstr "Sifa za Uwasilishaji (1.x)"
+
+msgid "Display Interface Data (1.x)"
+msgstr "Data ya Kiolesura cha Onyesho (1.x)"
+
+msgid "Stereo Display Interface (1.x)"
+msgstr "Kiolesura cha Onyesho la Stereo (1.x)"
+
+msgid "Type V Timing - Short (1.x)"
+msgstr "Upangaji Ufupisho Aina V (1.x)"
+
+msgid "Tiled Display Topology (1.x)"
+msgstr "Topolojia ya Onyesho la Vigawanyo (1.x)"
+
+msgid "Type VI Timing - Detailed (1.x)"
+msgstr "Upangaji wa Kina Aina VI (1.x)"
+
+msgid "Vendor specific (1.x)"
+msgstr "Maalum kwa Mtengenezaji (1.x)"
+
+msgid "Product Identification"
+msgstr "Utambulisho wa Bidhaa"
+
+msgid "Display Parameters"
+msgstr "Vigezo vya Onyesho"
+
+msgid "Type VII - Detailed Timing"
+msgstr "Aina VII — upangaji wa kina"
+
+msgid "Type VIII - Enumerated Timing Code"
+msgstr "Aina VIII — msimbo wa upangaji ulioorodheshwa"
+
+msgid "Type IX - Formula-based Timing"
+msgstr "Aina IX — upangaji unaoegemea fomula"
+
+msgid "Dynamic Video Timing Range Limits"
+msgstr "Mipaka ya Masafa ya Dinamiki ya Upangaji wa Video"
+
+msgid "Display Interface Features"
+msgstr "Uwezo wa Kiolesura cha Onyesho"
+
+msgid "Stereo Display Interface"
+msgstr "Kiolesura cha Onyesho la Stereo"
+
+msgid "Tiled Display Topology"
+msgstr "Topolojia ya Onyesho la Vigawanyo"
+
+msgid "ContainerID"
+msgstr "ContainerID"
+
+msgid "Vendor specific"
+msgstr "Maalum kwa Mtengenezaji"
+
+msgid "CTA DisplayID"
+msgstr "CTA DisplayID"
+
+msgid "timing extension"
+msgstr "upanuzi wa upangaji"
+
+msgid "EIA/CEA-861 extension (CEA-EXT)"
+msgstr "Upanuzi wa EIA/CEA-861 (CEA-EXT)"
+
+msgid "Video Timing Block extension (VTB-EXT)"
+msgstr "Upanuzi wa Kizuizi cha Upangaji wa Video (VTB-EXT)"
+
+msgid "EDID 2.0 extension"
+msgstr "Upanuzi wa EDID 2.0"
+
+msgid "Display Information extension (DI-EXT)"
+msgstr "Upanuzi wa Taarifa za Onyesho (DI-EXT)"
+
+msgid "Localized String extension (LS-EXT)"
+msgstr "Upanuzi wa Mifuatano Iliyowekwa (LS-EXT)"
+
+msgid "Digital Packet Video Link extension (DPVL-EXT)"
+msgstr "Upanuzi wa Kiungo cha Video cha Kidijitali cha Pakiti (DPVL-EXT)"
+
+msgid "DisplayID"
+msgstr "DisplayID"
+
+msgid "display transfer characteristics data block"
+msgstr "kizuizi cha data za sifa za uwasilishaji wa onyesho"
+
+msgid "extension block map"
+msgstr "mpangilio wa vizuizi vya upanuzi"
+
+msgid "manufacturer-defined extension/display device data block"
+msgstr "kizuizi cha data kilichobainishwa na mtengenezaji kwa upanuzi/kifaa cha onyesho"
+
+msgid "unknown block type"
+msgstr "aina ya kizuizi haijulikani"
+
+msgid "display serial number"
+msgstr "nambari ya mfululizo ya onyesho"
+
+msgid "unspecified text"
+msgstr "maandishi yasiyobainishwa"
+
+msgid "display range limits"
+msgstr "mipaka ya masafa ya onyesho"
+
+msgid "display name"
+msgstr "jina la onyesho"
+
+msgid "additional white point"
+msgstr "nukta nyeupe ya nyongeza"
+
+msgid "additional standard timing identifiers"
+msgstr "vitambulisho vya nyongeza vya upangaji wa kawaida"
+
+msgid "Display Color Management"
+msgstr "Usimamizi wa Rangi ya Onyesho"
+
+msgid "CVT 3-byte timing codes"
+msgstr "Misimbo ya Upangaji wa CVT ya Baiti 3"
+
+msgid "additional standard timing"
+msgstr "upangaji wa kawaida wa nyongeza"
+
+msgid "dummy"
+msgstr "ujazaji"
+
+msgid "manufacturer reserved descriptor"
+msgstr "maelezo yaliyohifadhiwa na mtengenezaji"
+
+msgid "detailed timing descriptor"
+msgstr "maelezo ya kina ya upangaji"
+
+msgid "-bit"
+msgstr "-bit"
+
+msgid "kbps"
+msgstr "kbit/s"
+
+msgid "Front left and right"
+msgstr "Mbele Kushoto na Kulia"
+
+msgid "Low-frequency effects"
+msgstr "Athari za Marudio ya Chini"
+
+msgid "Front center"
+msgstr "Mbele Kati"
+
+msgid "Rear left and right"
+msgstr "Nyuma Kushoto na Kulia"
+
+msgid "Rear center"
+msgstr "Nyuma Kati"
+
+msgid "Hz"
+msgstr "Hz"
+
+msgid "cm"
+msgstr "cm"
+
+#, c-format
+msgid "model year %d"
+msgstr "mwaka wa utengenezaji %d"
+
+#, c-format
+msgid "week %d of %d"
+msgstr "wiki %d ya %d"

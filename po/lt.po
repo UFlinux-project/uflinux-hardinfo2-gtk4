@@ -352,30 +352,30 @@ msgstr "(Nėra)"
 #, c-format
 msgid "%d day"
 msgid_plural "%d days"
-msgstr[0] "(skaičiuojama 1, 21, 31, 41, 51, 61, 71, 81) %d dienos"
-msgstr[1] "(skaičiuojama 2, 3, 4, 5, 6, 7, 8, 9) %d dienos"
-msgstr[2] "(skaičiuojama 0, 10, 11, 12, 13, 14, 15, 16) %d dienos"
+msgstr[0] "%d diena"
+msgstr[1] "%d dienos"
+msgstr[2] "%d dienų"
 
 #, c-format
 msgid "%d hour"
 msgid_plural "%d hours"
-msgstr[0] "(skaičiuojama 1, 21, 31, 41, 51, 61, 71, 81) %d valandos"
-msgstr[1] "(skaičiuojama 2, 3, 4, 5, 6, 7, 8, 9) %d valandos"
-msgstr[2] "(skaičiuojama 0, 10, 11, 12, 13, 14, 15, 16) %d valandos"
+msgstr[0] "%d valanda"
+msgstr[1] "%d valandos"
+msgstr[2] "%d valandų"
 
 #, c-format
 msgid "%d minute"
 msgid_plural "%d minutes"
-msgstr[0] "(skaičiuojama 1, 21, 31, 41, 51, 61, 71, 81) %d minutės"
-msgstr[1] "(skaičiuojama 2, 3, 4, 5, 6, 7, 8, 9) %d minutės"
-msgstr[2] "(skaičiuojama 0, 10, 11, 12, 13, 14, 15, 16) %d minutės"
+msgstr[0] "%d minutė"
+msgstr[1] "%d minutės"
+msgstr[2] "%d minučių"
 
 #, c-format
 msgid "%d second"
 msgid_plural "%d seconds"
-msgstr[0] "(skaičiuojama 1, 21, 31, 41, 51, 61, 71, 81) %d sekundės"
-msgstr[1] "(skaičiuojama 2, 3, 4, 5, 6, 7, 8, 9) %d sekundės"
-msgstr[2] "(skaičiuojama 0, 10, 11, 12, 13, 14, 15, 16) %d sekundės"
+msgstr[0] "%d sekundė"
+msgstr[1] "%d sekundės"
+msgstr[2] "%d sekundžių"
 
 #, c-format
 msgid "%.1f B"
@@ -514,32 +514,30 @@ msgstr "MHz"
 #, c-format
 msgid "%d physical processor"
 msgid_plural "%d physical processors"
-msgstr[0] ""
-"(skaičiuojama 1, 21, 31, 41, 51, 61, 71, 81) %d fiziniai procesoriai"
-msgstr[1] "(skaičiuojama 2, 3, 4, 5, 6, 7, 8, 9) %d fiziniai procesoriai"
-msgstr[2] ""
-"(skaičiuojama 0, 10, 11, 12, 13, 14, 15, 16) %d fiziniai procesoriai"
+msgstr[0] "%d fizinis procesorius"
+msgstr[1] "%d fiziniai procesoriai"
+msgstr[2] "%d fizinių procesorių"
 
 #, c-format
 msgid "%d core"
 msgid_plural "%d cores"
-msgstr[0] "(skaičiuojama 1, 21, 31, 41, 51, 61, 71, 81) %d branduoliai"
-msgstr[1] "(skaičiuojama 2, 3, 4, 5, 6, 7, 8, 9) %d branduoliai"
-msgstr[2] "(skaičiuojama 0, 10, 11, 12, 13, 14, 15, 16) %d branduoliai"
+msgstr[0] "%d branduolys"
+msgstr[1] "%d branduoliai"
+msgstr[2] "%d branduolių"
 
 #, c-format
 msgid "%d thread"
 msgid_plural "%d threads"
-msgstr[0] "(skaičiuojama 1, 21, 31, 41, 51, 61, 71, 81) %d adatos"
-msgstr[1] "(skaičiuojama 2, 3, 4, 5, 6, 7, 8, 9) %d adatos"
-msgstr[2] "(skaičiuojama 0, 10, 11, 12, 13, 14, 15, 16) %d adatos"
+msgstr[0] "%d gija"
+msgstr[1] "%d gijos"
+msgstr[2] "%d gijų"
 
 #, c-format
 msgid "%d NUMA node"
 msgid_plural "%d NUMA nodes"
-msgstr[0] "(skaičiuojama 1, 21, 31, 41, 51, 61, 71, 81) %d NUMA mazgai"
-msgstr[1] "(skaičiuojama 2, 3, 4, 5, 6, 7, 8, 9) %d NUMA mazgai"
-msgstr[2] "(skaičiuojama 0, 10, 11, 12, 13, 14, 15, 16) %d NUMA mazgai"
+msgstr[0] "%d NUMA mazgas"
+msgstr[1] "%d NUMA mazgai"
+msgstr[2] "%d NUMA mazgų"
 
 #, c-format
 msgid "%s; %s across %s; %s"
@@ -3372,9 +3370,9 @@ msgstr ""
 #, c-format
 msgid "%lld sector"
 msgid_plural "%lld sectors"
-msgstr[0] "(skaičiuojama 1, 21, 31, 41, 51, 61, 71, 81) %lld sektoriai"
-msgstr[1] "(skaičiuojama 2, 3, 4, 5, 6, 7, 8, 9) %lld sektoriai"
-msgstr[2] "(skaičiuojama 0, 10, 11, 12, 13, 14, 15, 16) %lld sektoriai"
+msgstr[0] "%lld sektorius"
+msgstr[1] "%lld sektoriai"
+msgstr[2] "%lld sektorių"
 
 #, c-format
 msgid "%s=<tt>%s</tt>\n"
@@ -5196,3 +5194,356 @@ msgid ""
 msgstr ""
 "Atsisiųsti duomenų bazes iš HardInfo2. Techninės įrangos detalės ir testo "
 "rezultatai lieka šiame kompiuteryje."
+
+msgid "VESA EDID"
+msgstr "VESA EDID"
+
+msgid "VESA E-EDID"
+msgstr "VESA E-EDID"
+
+msgid "EIA/CEA-861"
+msgstr "EIA/CEA-861"
+
+msgid "VESA DisplayID"
+msgstr "VESA DisplayID"
+
+msgid "VESA DisplayID 2.0"
+msgstr "VESA DisplayID 2.0"
+
+msgid "unknown"
+msgstr "nežinoma"
+
+msgid "VESA EDID ETB"
+msgstr "VESA EDID ETB"
+
+msgid "VESA EDID STD"
+msgstr "VESA EDID STD"
+
+msgid "VESA EDID DTD"
+msgstr "VESA EDID DTD"
+
+msgid "EIA/CEA-861 DTD"
+msgstr "EIA/CEA-861 DTD"
+
+msgid "EIA/CEA-861 SVD"
+msgstr "EIA/CEA-861 SVD"
+
+msgid "DisplayID Type I"
+msgstr "DisplayID tipas I"
+
+msgid "DisplayID Type VI"
+msgstr "DisplayID tipas VI"
+
+msgid "DisplayID Type VII"
+msgstr "DisplayID tipas VII"
+
+msgid "undefined"
+msgstr "neapibrėžta"
+
+msgid "DVI"
+msgstr "DVI"
+
+msgid "HDMIa"
+msgstr "HDMIa"
+
+msgid "HDMIb"
+msgstr "HDMIb"
+
+msgid "MDDI"
+msgstr "MDDI"
+
+msgid "DisplayPort"
+msgstr "DisplayPort"
+
+msgid "DVI - Single Link"
+msgstr "DVI — viena grandinė"
+
+msgid "DVI - Dual Link (Hi-Resolution)"
+msgstr "DVI — dvi grandinės (alta raiška)"
+
+msgid "DVI - Dual Link (Hi-Color)"
+msgstr "DVI — dvi grandinės (didelė spalvų gylis)"
+
+msgid "DVI for Consumer Electronics"
+msgstr "DVI buitinė elektronika"
+
+msgid "PnD"
+msgstr "PnD"
+
+msgid "DFP"
+msgstr "DFP"
+
+msgid "OpenLDI - Single Link"
+msgstr "OpenLDI — viena grandinė"
+
+msgid "OpenLDI - Dual Link"
+msgstr "OpenLDI — dvi grandinės"
+
+msgid "OpenLDI for Consumer Electronics"
+msgstr "OpenLDI buitinė elektronika"
+
+msgid "reserved"
+msgstr "rezervuota"
+
+msgid "LPCM"
+msgstr "LPCM"
+
+msgid "AC-3"
+msgstr "AC-3"
+
+msgid "MPEG1 (layers 1 and 2)"
+msgstr "MPEG1 (1 ir 2 sluoksniai)"
+
+msgid "MPEG1 layer 3"
+msgstr "MPEG1 3 sluoksnis"
+
+msgid "MPEG2"
+msgstr "MPEG2"
+
+msgid "AAC"
+msgstr "AAC"
+
+msgid "DTS"
+msgstr "DTS"
+
+msgid "ATRAC"
+msgstr "ATRAC"
+
+msgid "DSD"
+msgstr "DSD"
+
+msgid "DD+"
+msgstr "DD+"
+
+msgid "DTS-HD"
+msgstr "DTS-HD"
+
+msgid "MLP/Dolby TrueHD"
+msgstr "MLP/Dolby TrueHD"
+
+msgid "DST Audio"
+msgstr "DST Audio"
+
+msgid "WMA Pro"
+msgstr "WMA Pro"
+
+msgid "unknown type"
+msgstr "nežinomas tipas"
+
+msgid "audio"
+msgstr "garsas"
+
+msgid "video"
+msgstr "vaizdas"
+
+msgid "vendor specific"
+msgstr "gamintojo specifinis"
+
+msgid "speaker allocation"
+msgstr "garsiakalbių paskirstymas"
+
+msgid "Product Identification (1.x)"
+msgstr "Gaminio identifikavimas (1.x)"
+
+msgid "Display Parameters (1.x)"
+msgstr "Ekrano parametrai (1.x)"
+
+msgid "Color Characteristics (1.x)"
+msgstr "Spalvų savybės (1.x)"
+
+msgid "Type I Timing - Detailed (1.x)"
+msgstr "I tipo išsami laiko tvarka (1.x)"
+
+msgid "Type II Timing - Detailed (1.x)"
+msgstr "II tipo išsami laiko tvarka (1.x)"
+
+msgid "Type III Timing - Short (1.x)"
+msgstr "III tipo sutrumpinta laiko tvarka (1.x)"
+
+msgid "Type IV Timing - DMT ID Code (1.x)"
+msgstr "IV tipo laiko tvarka — DMT kodas (1.x)"
+
+msgid "VESA Timing Standard (1.x)"
+msgstr "VESA laiko tvarkos standardas (1.x)"
+
+msgid "CEA Timing Standard (1.x)"
+msgstr "CEA laiko tvarkos standardas (1.x)"
+
+msgid "Video Timing Range (1.x)"
+msgstr "Vaizdo laiko tvarkų diapazonas (1.x)"
+
+msgid "Product Serial Number (1.x)"
+msgstr "Gaminio serijos numeris (1.x)"
+
+msgid "General Purpose ASCII String (1.x)"
+msgstr "Bendros paskirties ASCII eilutė (1.x)"
+
+msgid "Display Device Data (1.x)"
+msgstr "Vaizdo įrenginio duomenys (1.x)"
+
+msgid "Interface Power Sequencing (1.x)"
+msgstr "Sąsajos maitinimo seka (1.x)"
+
+msgid "Transfer Characteristics (1.x)"
+msgstr "Perdavimo savybės (1.x)"
+
+msgid "Display Interface Data (1.x)"
+msgstr "Ekrano sąsajos duomenys (1.x)"
+
+msgid "Stereo Display Interface (1.x)"
+msgstr "Stereo ekrano sąsaja (1.x)"
+
+msgid "Type V Timing - Short (1.x)"
+msgstr "V tipo sutrumpinta laiko tvarka (1.x)"
+
+msgid "Tiled Display Topology (1.x)"
+msgstr "Mozaiškinio ekrano topologija (1.x)"
+
+msgid "Type VI Timing - Detailed (1.x)"
+msgstr "VI tipo išsami laiko tvarka (1.x)"
+
+msgid "Vendor specific (1.x)"
+msgstr "Gamintojo specifinis (1.x)"
+
+msgid "Product Identification"
+msgstr "Gaminio identifikavimas"
+
+msgid "Display Parameters"
+msgstr "Ekrano parametrai"
+
+msgid "Type VII - Detailed Timing"
+msgstr "VII tipas — išsami laiko tvarka"
+
+msgid "Type VIII - Enumerated Timing Code"
+msgstr "VIII tipas — išvardytos laiko tvarkos kodas"
+
+msgid "Type IX - Formula-based Timing"
+msgstr "IX tipas — formule pagrįsta laiko tvarka"
+
+msgid "Dynamic Video Timing Range Limits"
+msgstr "Vaizdo laiko tvarkų dinaminio diapazono ribos"
+
+msgid "Display Interface Features"
+msgstr "Ekrano sąsajos galimybės"
+
+msgid "Stereo Display Interface"
+msgstr "Stereo ekrano sąsaja"
+
+msgid "Tiled Display Topology"
+msgstr "Mozaiškinio ekrano topologija"
+
+msgid "ContainerID"
+msgstr "ContainerID"
+
+msgid "Vendor specific"
+msgstr "Gamintojo specifinis"
+
+msgid "CTA DisplayID"
+msgstr "CTA DisplayID"
+
+msgid "timing extension"
+msgstr "laiko tvarkos plėtinys"
+
+msgid "EIA/CEA-861 extension (CEA-EXT)"
+msgstr "EIA/CEA-861 plėtinys (CEA-EXT)"
+
+msgid "Video Timing Block extension (VTB-EXT)"
+msgstr "Vaizdo laiko tvarkų bloko plėtinys (VTB-EXT)"
+
+msgid "EDID 2.0 extension"
+msgstr "EDID 2.0 plėtinys"
+
+msgid "Display Information extension (DI-EXT)"
+msgstr "Ekrano informacijos plėtinys (DI-EXT)"
+
+msgid "Localized String extension (LS-EXT)"
+msgstr "Lokalizuotų eilučių plėtinys (LS-EXT)"
+
+msgid "Digital Packet Video Link extension (DPVL-EXT)"
+msgstr "Skaitmeninio paketinio vaizdo ryšio plėtinys (DPVL-EXT)"
+
+msgid "DisplayID"
+msgstr "DisplayID"
+
+msgid "display transfer characteristics data block"
+msgstr "ekrano perdavimo savybių duomenų blokas"
+
+msgid "extension block map"
+msgstr "plėtinių blokų žemėlapis"
+
+msgid "manufacturer-defined extension/display device data block"
+msgstr "gamintojo apibrėžtas plėtinio/vaizdo įrenginio duomenų blokas"
+
+msgid "unknown block type"
+msgstr "nežinomas bloko tipas"
+
+msgid "display serial number"
+msgstr "ekrano serijos numeris"
+
+msgid "unspecified text"
+msgstr "nenurodytas tekstas"
+
+msgid "display range limits"
+msgstr "ekrano diapazono ribos"
+
+msgid "display name"
+msgstr "ekrano pavadinimas"
+
+msgid "additional white point"
+msgstr "papildomas baltos taškas"
+
+msgid "additional standard timing identifiers"
+msgstr "papildomi standartinių laiko tvarkų identifikatoriai"
+
+msgid "Display Color Management"
+msgstr "Ekrano spalvų valdymas"
+
+msgid "CVT 3-byte timing codes"
+msgstr "3 baitų CVT laiko tvarkų kodai"
+
+msgid "additional standard timing"
+msgstr "papildoma standartinė laiko tvarka"
+
+msgid "dummy"
+msgstr "užpildas"
+
+msgid "manufacturer reserved descriptor"
+msgstr "gamintojo rezervuotas aprašiklis"
+
+msgid "detailed timing descriptor"
+msgstr "išsamus laiko tvarkos aprašiklis"
+
+msgid "-bit"
+msgstr "-bit"
+
+msgid "kbps"
+msgstr "kbit/s"
+
+msgid "Front left and right"
+msgstr "Priekinis kairysis ir dešinysis"
+
+msgid "Low-frequency effects"
+msgstr "Žemo dažnio efektai"
+
+msgid "Front center"
+msgstr "Priekinis centrinis"
+
+msgid "Rear left and right"
+msgstr "Galinis kairysis ir dešinysis"
+
+msgid "Rear center"
+msgstr "Galinis centrinis"
+
+msgid "Hz"
+msgstr "Hz"
+
+msgid "cm"
+msgstr "cm"
+
+#, c-format
+msgid "model year %d"
+msgstr "gamybos metai %d"
+
+#, c-format
+msgid "week %d of %d"
+msgstr "%d savaitė %d metais"

@@ -25,6 +25,14 @@ do
     cd "$DER"
 done;
 
+    # The EDID and DisplayID descriptions the monitor panel prints are the only translatable
+    # text inside deps/, so that one file is named rather than the whole tree; po/Makefile
+    # extracts the same file. Skipping it drops 117 strings from the template.
+    cd ..
+    echo -n `pwd`; echo "/deps/sysobj_early/src/util_edid.c ..."
+    xgettext -j -d hardinfo2 -o "$DER/hardinfo2.pot" -k_ -kN_ -kC_:1c,2 -kNC_:1c,2 -c!/ --from-code=UTF-8 deps/sysobj_early/src/util_edid.c
+    cd "$DER"
+
 MSGTOTAL=`msgattrib --untranslated hardinfo2.pot | grep -E "^msgstr \"\"" | wc -l`
 CMSG=`msgattrib --untranslated hardinfo2.pot | grep -E "^#,.*c-format" | wc -l`
 

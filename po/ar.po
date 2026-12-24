@@ -5151,3 +5151,356 @@ msgid ""
 msgstr ""
 "تنزيل قواعد البيانات من HardInfo2. تبقى تفاصيل العتاد ونتائج الاختبارات على "
 "هذا الحاسوب."
+
+msgid "VESA EDID"
+msgstr "VESA EDID"
+
+msgid "VESA E-EDID"
+msgstr "VESA E-EDID"
+
+msgid "EIA/CEA-861"
+msgstr "EIA/CEA-861"
+
+msgid "VESA DisplayID"
+msgstr "VESA DisplayID"
+
+msgid "VESA DisplayID 2.0"
+msgstr "VESA DisplayID 2.0"
+
+msgid "unknown"
+msgstr "غير معروف"
+
+msgid "VESA EDID ETB"
+msgstr "VESA EDID ETB"
+
+msgid "VESA EDID STD"
+msgstr "VESA EDID STD"
+
+msgid "VESA EDID DTD"
+msgstr "VESA EDID DTD"
+
+msgid "EIA/CEA-861 DTD"
+msgstr "EIA/CEA-861 DTD"
+
+msgid "EIA/CEA-861 SVD"
+msgstr "EIA/CEA-861 SVD"
+
+msgid "DisplayID Type I"
+msgstr "نوع DisplayID I"
+
+msgid "DisplayID Type VI"
+msgstr "نوع DisplayID VI"
+
+msgid "DisplayID Type VII"
+msgstr "نوع DisplayID VII"
+
+msgid "undefined"
+msgstr "غير معرَّف"
+
+msgid "DVI"
+msgstr "DVI"
+
+msgid "HDMIa"
+msgstr "HDMIa"
+
+msgid "HDMIb"
+msgstr "HDMIb"
+
+msgid "MDDI"
+msgstr "MDDI"
+
+msgid "DisplayPort"
+msgstr "DisplayPort"
+
+msgid "DVI - Single Link"
+msgstr "DVI — رابط مفرد"
+
+msgid "DVI - Dual Link (Hi-Resolution)"
+msgstr "DVI — رابط مزدوج (دقة عالية)"
+
+msgid "DVI - Dual Link (Hi-Color)"
+msgstr "DVI — رابط مزدوج (عمق لوني عالٍ)"
+
+msgid "DVI for Consumer Electronics"
+msgstr "DVI للإلكترونيات الاستهلاكية"
+
+msgid "PnD"
+msgstr "PnD"
+
+msgid "DFP"
+msgstr "DFP"
+
+msgid "OpenLDI - Single Link"
+msgstr "OpenLDI — رابط مفرد"
+
+msgid "OpenLDI - Dual Link"
+msgstr "OpenLDI — رابط مزدوج"
+
+msgid "OpenLDI for Consumer Electronics"
+msgstr "OpenLDI للإلكترونيات الاستهلاكية"
+
+msgid "reserved"
+msgstr "محجوز"
+
+msgid "LPCM"
+msgstr "LPCM"
+
+msgid "AC-3"
+msgstr "AC-3"
+
+msgid "MPEG1 (layers 1 and 2)"
+msgstr "MPEG1 (الطبقتان 1 و2)"
+
+msgid "MPEG1 layer 3"
+msgstr "MPEG1 الطبقة 3"
+
+msgid "MPEG2"
+msgstr "MPEG2"
+
+msgid "AAC"
+msgstr "AAC"
+
+msgid "DTS"
+msgstr "DTS"
+
+msgid "ATRAC"
+msgstr "ATRAC"
+
+msgid "DSD"
+msgstr "DSD"
+
+msgid "DD+"
+msgstr "DD+"
+
+msgid "DTS-HD"
+msgstr "DTS-HD"
+
+msgid "MLP/Dolby TrueHD"
+msgstr "MLP/Dolby TrueHD"
+
+msgid "DST Audio"
+msgstr "DST Audio"
+
+msgid "WMA Pro"
+msgstr "WMA Pro"
+
+msgid "unknown type"
+msgstr "نوع غير معروف"
+
+msgid "audio"
+msgstr "صوت"
+
+msgid "video"
+msgstr "فيديو"
+
+msgid "vendor specific"
+msgstr "خاص بالمصنّع"
+
+msgid "speaker allocation"
+msgstr "توزيع المكبرات"
+
+msgid "Product Identification (1.x)"
+msgstr "تعريف المنتج (1.x)"
+
+msgid "Display Parameters (1.x)"
+msgstr "معاملات العرض (1.x)"
+
+msgid "Color Characteristics (1.x)"
+msgstr "خصائص اللون (1.x)"
+
+msgid "Type I Timing - Detailed (1.x)"
+msgstr "توقيت النوع I — مفصّل (1.x)"
+
+msgid "Type II Timing - Detailed (1.x)"
+msgstr "توقيت النوع II — مفصّل (1.x)"
+
+msgid "Type III Timing - Short (1.x)"
+msgstr "توقيت النوع III — مختصر (1.x)"
+
+msgid "Type IV Timing - DMT ID Code (1.x)"
+msgstr "توقيت النوع IV — رمز DMT (1.x)"
+
+msgid "VESA Timing Standard (1.x)"
+msgstr "معيار التوقيت VESA (1.x)"
+
+msgid "CEA Timing Standard (1.x)"
+msgstr "معيار التوقيت CEA (1.x)"
+
+msgid "Video Timing Range (1.x)"
+msgstr "نطاق توقيت الفيديو (1.x)"
+
+msgid "Product Serial Number (1.x)"
+msgstr "الرقم التسلسلي للمنتج (1.x)"
+
+msgid "General Purpose ASCII String (1.x)"
+msgstr "سلسلة ASCII عامة الاستخدام (1.x)"
+
+msgid "Display Device Data (1.x)"
+msgstr "بيانات جهاز العرض (1.x)"
+
+msgid "Interface Power Sequencing (1.x)"
+msgstr "تسلسل طاقة الواجهة (1.x)"
+
+msgid "Transfer Characteristics (1.x)"
+msgstr "خصائص النقل (1.x)"
+
+msgid "Display Interface Data (1.x)"
+msgstr "بيانات واجهة العرض (1.x)"
+
+msgid "Stereo Display Interface (1.x)"
+msgstr "واجهة العرض المجسم (1.x)"
+
+msgid "Type V Timing - Short (1.x)"
+msgstr "توقيت النوع V — مختصر (1.x)"
+
+msgid "Tiled Display Topology (1.x)"
+msgstr "طوبولوجيا العرض البلاطي (1.x)"
+
+msgid "Type VI Timing - Detailed (1.x)"
+msgstr "توقيت النوع VI — مفصّل (1.x)"
+
+msgid "Vendor specific (1.x)"
+msgstr "خاص بالمصنّع (1.x)"
+
+msgid "Product Identification"
+msgstr "تعريف المنتج"
+
+msgid "Display Parameters"
+msgstr "معاملات العرض"
+
+msgid "Type VII - Detailed Timing"
+msgstr "النوع VII — توقيت مفصّل"
+
+msgid "Type VIII - Enumerated Timing Code"
+msgstr "النوع VIII — رمز توقيت معدّد"
+
+msgid "Type IX - Formula-based Timing"
+msgstr "النوع IX — توقيت قائم على صيغة"
+
+msgid "Dynamic Video Timing Range Limits"
+msgstr "حدود النطاق الديناميكي لتوقيت الفيديو"
+
+msgid "Display Interface Features"
+msgstr "مزايا واجهة العرض"
+
+msgid "Stereo Display Interface"
+msgstr "واجهة العرض المجسم"
+
+msgid "Tiled Display Topology"
+msgstr "طوبولوجيا العرض البلاطي"
+
+msgid "ContainerID"
+msgstr "ContainerID"
+
+msgid "Vendor specific"
+msgstr "خاص بالمصنّع"
+
+msgid "CTA DisplayID"
+msgstr "CTA DisplayID"
+
+msgid "timing extension"
+msgstr "امتداد التوقيت"
+
+msgid "EIA/CEA-861 extension (CEA-EXT)"
+msgstr "امتداد EIA/CEA-861 (CEA-EXT)"
+
+msgid "Video Timing Block extension (VTB-EXT)"
+msgstr "امتداد كتلة توقيت الفيديو (VTB-EXT)"
+
+msgid "EDID 2.0 extension"
+msgstr "امتداد EDID 2.0"
+
+msgid "Display Information extension (DI-EXT)"
+msgstr "امتداد معلومات العرض (DI-EXT)"
+
+msgid "Localized String extension (LS-EXT)"
+msgstr "امتداد السلاسل المحلية (LS-EXT)"
+
+msgid "Digital Packet Video Link extension (DPVL-EXT)"
+msgstr "امتداد رابط الفيديو الرقمي المغلّف (DPVL-EXT)"
+
+msgid "DisplayID"
+msgstr "DisplayID"
+
+msgid "display transfer characteristics data block"
+msgstr "كتلة بيانات خصائص نقل العرض"
+
+msgid "extension block map"
+msgstr "خريطة كتل الامتداد"
+
+msgid "manufacturer-defined extension/display device data block"
+msgstr "كتلة بيانات عرّفها المصنّع للامتداد/جهاز العرض"
+
+msgid "unknown block type"
+msgstr "نوع كتلة غير معروف"
+
+msgid "display serial number"
+msgstr "الرقم التسلسلي للعرض"
+
+msgid "unspecified text"
+msgstr "نص غير محدد"
+
+msgid "display range limits"
+msgstr "حدود نطاق العرض"
+
+msgid "display name"
+msgstr "اسم العرض"
+
+msgid "additional white point"
+msgstr "نقطة بيضاء إضافية"
+
+msgid "additional standard timing identifiers"
+msgstr "معرّفات توقيت قياسية إضافية"
+
+msgid "Display Color Management"
+msgstr "إدارة ألوان العرض"
+
+msgid "CVT 3-byte timing codes"
+msgstr "رموز توقيت CVT ثلاثية البايت"
+
+msgid "additional standard timing"
+msgstr "توقيت قياسي إضافي"
+
+msgid "dummy"
+msgstr "عنصر وهمي"
+
+msgid "manufacturer reserved descriptor"
+msgstr "واصف محجوز للمصنّع"
+
+msgid "detailed timing descriptor"
+msgstr "واصف التوقيت المفصّل"
+
+msgid "-bit"
+msgstr "-bit"
+
+msgid "kbps"
+msgstr "kbit/s"
+
+msgid "Front left and right"
+msgstr "أمامي أيسر وأيمن"
+
+msgid "Low-frequency effects"
+msgstr "تأثيرات التردد المنخفض"
+
+msgid "Front center"
+msgstr "أمامي وسطي"
+
+msgid "Rear left and right"
+msgstr "خلفي أيسر وأيمن"
+
+msgid "Rear center"
+msgstr "خلفي وسطي"
+
+msgid "Hz"
+msgstr "Hz"
+
+msgid "cm"
+msgstr "cm"
+
+#, c-format
+msgid "model year %d"
+msgstr "سنة الطراز %d"
+
+#, c-format
+msgid "week %d of %d"
+msgstr "الأسبوع %d من %d"

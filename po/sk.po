@@ -350,30 +350,30 @@ msgstr "(Žiadne)"
 #, c-format
 msgid "%d day"
 msgid_plural "%d days"
-msgstr[0] "(počítá 1) %d deň"
-msgstr[1] "(počítá 2, 3, 4) %d dní"
-msgstr[2] "(počítá 0, 5, 6, 7, 8, 9, 10, 11) %d dní"
+msgstr[0] "%d deň"
+msgstr[1] "%d dni"
+msgstr[2] "%d dní"
 
 #, c-format
 msgid "%d hour"
 msgid_plural "%d hours"
-msgstr[0] "(počítá 1) %d hodina"
-msgstr[1] "(počítá 2, 3, 4) %d hodiny"
-msgstr[2] "(počítá 0, 5, 6, 7, 8, 9, 10, 11) %d hodiny"
+msgstr[0] "%d hodina"
+msgstr[1] "%d hodiny"
+msgstr[2] "%d hodín"
 
 #, c-format
 msgid "%d minute"
 msgid_plural "%d minutes"
-msgstr[0] "(počítá 1) %d minúta"
-msgstr[1] "(počítá 2, 3, 4) %d minúty"
-msgstr[2] "(počítá 0, 5, 6, 7, 8, 9, 10, 11) %d minúty"
+msgstr[0] "%d minúta"
+msgstr[1] "%d minúty"
+msgstr[2] "%d minút"
 
 #, c-format
 msgid "%d second"
 msgid_plural "%d seconds"
-msgstr[0] "(počítame 1) %d sekunda"
-msgstr[1] "(počítame 2, 3, 4) %d sekundy"
-msgstr[2] "(počítame 0, 5, 6, 7, 8, 9, 10, 11) %d sekundy"
+msgstr[0] "%d sekunda"
+msgstr[1] "%d sekundy"
+msgstr[2] "%d sekúnd"
 
 #, c-format
 msgid "%.1f B"
@@ -512,30 +512,30 @@ msgstr "MHz"
 #, c-format
 msgid "%d physical processor"
 msgid_plural "%d physical processors"
-msgstr[0] "(počet 1) %d fyzický procesor"
-msgstr[1] "(počet 2, 3, 4) %d fyzické procesory"
-msgstr[2] "(počet 0, 5, 6, 7, 8, 9, 10, 11) %d fyzické procesory"
+msgstr[0] "%d fyzický procesor"
+msgstr[1] "%d fyzické procesory"
+msgstr[2] "%d fyzických procesorov"
 
 #, c-format
 msgid "%d core"
 msgid_plural "%d cores"
-msgstr[0] "(počet 1) %d jadro"
-msgstr[1] "(počet 2, 3, 4) %d jadier"
-msgstr[2] "(počet 0, 5, 6, 7, 8, 9, 10, 11) %d jadier"
+msgstr[0] "%d jadro"
+msgstr[1] "%d jadrá"
+msgstr[2] "%d jadier"
 
 #, c-format
 msgid "%d thread"
 msgid_plural "%d threads"
-msgstr[0] "(počet 1) %d nit"
-msgstr[1] "(počet 2, 3, 4) %d nití"
-msgstr[2] "(počet 0, 5, 6, 7, 8, 9, 10, 11) %d nití"
+msgstr[0] "%d vlákno"
+msgstr[1] "%d vlákna"
+msgstr[2] "%d vlákien"
 
 #, c-format
 msgid "%d NUMA node"
 msgid_plural "%d NUMA nodes"
-msgstr[0] "(počet 1) %d NUMA uzol"
-msgstr[1] "(počet 2, 3, 4) %d NUMA uzly"
-msgstr[2] "(počet 0, 5, 6, 7, 8, 9, 10, 11) %d NUMA uzly"
+msgstr[0] "%d uzol NUMA"
+msgstr[1] "%d uzly NUMA"
+msgstr[2] "%d uzlov NUMA"
 
 #, c-format
 msgid "%s; %s across %s; %s"
@@ -3354,9 +3354,9 @@ msgstr ""
 #, c-format
 msgid "%lld sector"
 msgid_plural "%lld sectors"
-msgstr[0] "(počet 1) %lld sektor"
-msgstr[1] "(počet 2, 3, 4) %lld sektory"
-msgstr[2] "(počet 0, 5, 6, 7, 8, 9, 10, 11) %lld sektory"
+msgstr[0] "%lld sektor"
+msgstr[1] "%lld sektory"
+msgstr[2] "%lld sektorov"
 
 #, c-format
 msgid "%s=<tt>%s</tt>\n"
@@ -5180,3 +5180,356 @@ msgid ""
 msgstr ""
 "Stiahnutie databáz z HardInfo2. Technické údaje hardvéru a výsledky "
 "benchmarkov zostávajú na tomto počítači."
+
+msgid "VESA EDID"
+msgstr "VESA EDID"
+
+msgid "VESA E-EDID"
+msgstr "VESA E-EDID"
+
+msgid "EIA/CEA-861"
+msgstr "EIA/CEA-861"
+
+msgid "VESA DisplayID"
+msgstr "VESA DisplayID"
+
+msgid "VESA DisplayID 2.0"
+msgstr "VESA DisplayID 2.0"
+
+msgid "unknown"
+msgstr "neznáme"
+
+msgid "VESA EDID ETB"
+msgstr "VESA EDID ETB"
+
+msgid "VESA EDID STD"
+msgstr "VESA EDID STD"
+
+msgid "VESA EDID DTD"
+msgstr "VESA EDID DTD"
+
+msgid "EIA/CEA-861 DTD"
+msgstr "EIA/CEA-861 DTD"
+
+msgid "EIA/CEA-861 SVD"
+msgstr "EIA/CEA-861 SVD"
+
+msgid "DisplayID Type I"
+msgstr "Typ DisplayID I"
+
+msgid "DisplayID Type VI"
+msgstr "Typ DisplayID VI"
+
+msgid "DisplayID Type VII"
+msgstr "Typ DisplayID VII"
+
+msgid "undefined"
+msgstr "nedefinované"
+
+msgid "DVI"
+msgstr "DVI"
+
+msgid "HDMIa"
+msgstr "HDMIa"
+
+msgid "HDMIb"
+msgstr "HDMIb"
+
+msgid "MDDI"
+msgstr "MDDI"
+
+msgid "DisplayPort"
+msgstr "DisplayPort"
+
+msgid "DVI - Single Link"
+msgstr "DVI — jeden link"
+
+msgid "DVI - Dual Link (Hi-Resolution)"
+msgstr "DVI — dvojlink (vysoké rozlíšenie)"
+
+msgid "DVI - Dual Link (Hi-Color)"
+msgstr "DVI — dvojlink (vysoká farebná hĺbka)"
+
+msgid "DVI for Consumer Electronics"
+msgstr "DVI pre spotrebnú elektroniku"
+
+msgid "PnD"
+msgstr "PnD"
+
+msgid "DFP"
+msgstr "DFP"
+
+msgid "OpenLDI - Single Link"
+msgstr "OpenLDI — jeden link"
+
+msgid "OpenLDI - Dual Link"
+msgstr "OpenLDI — dvojlink"
+
+msgid "OpenLDI for Consumer Electronics"
+msgstr "OpenLDI pre spotrebnú elektroniku"
+
+msgid "reserved"
+msgstr "vyhradené"
+
+msgid "LPCM"
+msgstr "LPCM"
+
+msgid "AC-3"
+msgstr "AC-3"
+
+msgid "MPEG1 (layers 1 and 2)"
+msgstr "MPEG1 (vrstvy 1 a 2)"
+
+msgid "MPEG1 layer 3"
+msgstr "MPEG1 vrstva 3"
+
+msgid "MPEG2"
+msgstr "MPEG2"
+
+msgid "AAC"
+msgstr "AAC"
+
+msgid "DTS"
+msgstr "DTS"
+
+msgid "ATRAC"
+msgstr "ATRAC"
+
+msgid "DSD"
+msgstr "DSD"
+
+msgid "DD+"
+msgstr "DD+"
+
+msgid "DTS-HD"
+msgstr "DTS-HD"
+
+msgid "MLP/Dolby TrueHD"
+msgstr "MLP/Dolby TrueHD"
+
+msgid "DST Audio"
+msgstr "DST Audio"
+
+msgid "WMA Pro"
+msgstr "WMA Pro"
+
+msgid "unknown type"
+msgstr "neznámy typ"
+
+msgid "audio"
+msgstr "audio"
+
+msgid "video"
+msgstr "video"
+
+msgid "vendor specific"
+msgstr "špecifické pre výrobcu"
+
+msgid "speaker allocation"
+msgstr "rozmiestnenie reproduktorov"
+
+msgid "Product Identification (1.x)"
+msgstr "Identifikácia produktu (1.x)"
+
+msgid "Display Parameters (1.x)"
+msgstr "Parametre displeja (1.x)"
+
+msgid "Color Characteristics (1.x)"
+msgstr "Farebné charakteristiky (1.x)"
+
+msgid "Type I Timing - Detailed (1.x)"
+msgstr "Podrobné časovanie typu I (1.x)"
+
+msgid "Type II Timing - Detailed (1.x)"
+msgstr "Podrobné časovanie typu II (1.x)"
+
+msgid "Type III Timing - Short (1.x)"
+msgstr "Skrátené časovanie typu III (1.x)"
+
+msgid "Type IV Timing - DMT ID Code (1.x)"
+msgstr "Časovanie typu IV — kód ID DMT (1.x)"
+
+msgid "VESA Timing Standard (1.x)"
+msgstr "Štandard časovania VESA (1.x)"
+
+msgid "CEA Timing Standard (1.x)"
+msgstr "Štandard časovania CEA (1.x)"
+
+msgid "Video Timing Range (1.x)"
+msgstr "Rozsah video časovania (1.x)"
+
+msgid "Product Serial Number (1.x)"
+msgstr "Sériové číslo produktu (1.x)"
+
+msgid "General Purpose ASCII String (1.x)"
+msgstr "Reťazec ASCII všeobecného účelu (1.x)"
+
+msgid "Display Device Data (1.x)"
+msgstr "Údaje o zobrazovacom zariadení (1.x)"
+
+msgid "Interface Power Sequencing (1.x)"
+msgstr "Poradie zapínania napájania rozhrania (1.x)"
+
+msgid "Transfer Characteristics (1.x)"
+msgstr "Prenosové charakteristiky (1.x)"
+
+msgid "Display Interface Data (1.x)"
+msgstr "Údaje o rozhraní displeja (1.x)"
+
+msgid "Stereo Display Interface (1.x)"
+msgstr "Rozhranie stereo displeja (1.x)"
+
+msgid "Type V Timing - Short (1.x)"
+msgstr "Skrátené časovanie typu V (1.x)"
+
+msgid "Tiled Display Topology (1.x)"
+msgstr "Topológia dlaždicového displeja (1.x)"
+
+msgid "Type VI Timing - Detailed (1.x)"
+msgstr "Podrobné časovanie typu VI (1.x)"
+
+msgid "Vendor specific (1.x)"
+msgstr "Špecifické pre výrobcu (1.x)"
+
+msgid "Product Identification"
+msgstr "Identifikácia produktu"
+
+msgid "Display Parameters"
+msgstr "Parametre displeja"
+
+msgid "Type VII - Detailed Timing"
+msgstr "Typ VII — podrobné časovanie"
+
+msgid "Type VIII - Enumerated Timing Code"
+msgstr "Typ VIII — enumeračný kód časovania"
+
+msgid "Type IX - Formula-based Timing"
+msgstr "Typ IX — časovanie založené na vzorci"
+
+msgid "Dynamic Video Timing Range Limits"
+msgstr "Medze dynamického rozsahu video časovania"
+
+msgid "Display Interface Features"
+msgstr "Vlastnosti rozhrania displeja"
+
+msgid "Stereo Display Interface"
+msgstr "Rozhranie stereo displeja"
+
+msgid "Tiled Display Topology"
+msgstr "Topológia dlaždicového displeja"
+
+msgid "ContainerID"
+msgstr "ContainerID"
+
+msgid "Vendor specific"
+msgstr "Špecifické pre výrobcu"
+
+msgid "CTA DisplayID"
+msgstr "CTA DisplayID"
+
+msgid "timing extension"
+msgstr "rozšírenie časovania"
+
+msgid "EIA/CEA-861 extension (CEA-EXT)"
+msgstr "Rozšírenie EIA/CEA-861 (CEA-EXT)"
+
+msgid "Video Timing Block extension (VTB-EXT)"
+msgstr "Rozšírenie bloku video časovania (VTB-EXT)"
+
+msgid "EDID 2.0 extension"
+msgstr "Rozšírenie EDID 2.0"
+
+msgid "Display Information extension (DI-EXT)"
+msgstr "Rozšírenie informácií o displeji (DI-EXT)"
+
+msgid "Localized String extension (LS-EXT)"
+msgstr "Rozšírenie lokalizovaných reťazcov (LS-EXT)"
+
+msgid "Digital Packet Video Link extension (DPVL-EXT)"
+msgstr "Rozšírenie digitálneho paketového video spoja (DPVL-EXT)"
+
+msgid "DisplayID"
+msgstr "DisplayID"
+
+msgid "display transfer characteristics data block"
+msgstr "blok dát prenosových charakteristík displeja"
+
+msgid "extension block map"
+msgstr "mapa blokov rozšírenia"
+
+msgid "manufacturer-defined extension/display device data block"
+msgstr "výrobcom definovaný blok dát rozšírenia/zobrazovacieho zariadenia"
+
+msgid "unknown block type"
+msgstr "neznámy typ bloku"
+
+msgid "display serial number"
+msgstr "sériové číslo displeja"
+
+msgid "unspecified text"
+msgstr "nešpecifikovaný text"
+
+msgid "display range limits"
+msgstr "medze rozsahu displeja"
+
+msgid "display name"
+msgstr "názov displeja"
+
+msgid "additional white point"
+msgstr "dodatocný bod bielej"
+
+msgid "additional standard timing identifiers"
+msgstr "dodatocné identifikátory štandardného časovania"
+
+msgid "Display Color Management"
+msgstr "Správa farieb displeja"
+
+msgid "CVT 3-byte timing codes"
+msgstr "Kódy časovania CVT o 3 bajtoch"
+
+msgid "additional standard timing"
+msgstr "dodatocné štandardné časovanie"
+
+msgid "dummy"
+msgstr "výplň"
+
+msgid "manufacturer reserved descriptor"
+msgstr "výrobcom vyhradený popisovač"
+
+msgid "detailed timing descriptor"
+msgstr "podrobný popisovač časovania"
+
+msgid "-bit"
+msgstr "-bit"
+
+msgid "kbps"
+msgstr "kbit/s"
+
+msgid "Front left and right"
+msgstr "Predný ľavý a pravý"
+
+msgid "Low-frequency effects"
+msgstr "Nízkofrekvenčné efekty"
+
+msgid "Front center"
+msgstr "Predný stredový"
+
+msgid "Rear left and right"
+msgstr "Zadný ľavý a pravý"
+
+msgid "Rear center"
+msgstr "Zadný stredový"
+
+msgid "Hz"
+msgstr "Hz"
+
+msgid "cm"
+msgstr "cm"
+
+#, c-format
+msgid "model year %d"
+msgstr "rok výroby %d"
+
+#, c-format
+msgid "week %d of %d"
+msgstr "%d. týden roka %d"

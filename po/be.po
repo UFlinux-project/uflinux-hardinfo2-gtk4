@@ -353,30 +353,30 @@ msgstr "(Нічога)"
 #, c-format
 msgid "%d day"
 msgid_plural "%d days"
-msgstr[0] "(колькасць 1, 21, 31, 41, 51, 61, 71, 81) %d дзень"
-msgstr[1] "(колькасць 2, 3, 4, 22, 23, 24, 32, 33) %d дзень"
-msgstr[2] "(колькасць 0, 5, 6, 7, 8, 9, 10, 11) %d дзень"
+msgstr[0] "%d дзень"
+msgstr[1] "%d дні"
+msgstr[2] "%d дзён"
 
 #, c-format
 msgid "%d hour"
 msgid_plural "%d hours"
-msgstr[0] "%d гадзін"
-msgstr[1] "%d гадзін"
+msgstr[0] "%d гадзіна"
+msgstr[1] "%d гадзіны"
 msgstr[2] "%d гадзін"
 
 #, c-format
 msgid "%d minute"
 msgid_plural "%d minutes"
-msgstr[0] "(колькасць 1, 21, 31, 41, 51, 61, 71, 81) %d хвіліны"
-msgstr[1] "(колькасць 2, 3, 4, 22, 23, 24, 32, 33) %d хвіліны"
-msgstr[2] "(колькасць 0, 5, 6, 7, 8, 9, 10, 11) %d хвіліны"
+msgstr[0] "%d хвіліна"
+msgstr[1] "%d хвіліны"
+msgstr[2] "%d хвілін"
 
 #, c-format
 msgid "%d second"
 msgid_plural "%d seconds"
-msgstr[0] "(колькасць 1, 21, 31, 41, 51, 61, 71, 81) %d секунды"
-msgstr[1] "(колькасць 2, 3, 4, 22, 23, 24, 32, 33) %d секунды"
-msgstr[2] "(колькасць 0, 5, 6, 7, 8, 9, 10, 11) %d секунды"
+msgstr[0] "%d секунда"
+msgstr[1] "%d секунды"
+msgstr[2] "%d секунд"
 
 #, c-format
 msgid "%.1f B"
@@ -515,30 +515,30 @@ msgstr "MHz"
 #, c-format
 msgid "%d physical processor"
 msgid_plural "%d physical processors"
-msgstr[0] "(колькасць 1, 21, 31, 41, 51, 61, 71, 81) %d фізічныя працэсары"
-msgstr[1] "(колькасць 2, 3, 4, 22, 23, 24, 32, 33) %d фізічныя працэсары"
-msgstr[2] "(колькасць 0, 5, 6, 7, 8, 9, 10, 11) %d фізічныя працэсары"
+msgstr[0] "%d фізічны працэсар"
+msgstr[1] "%d фізічныя працэсары"
+msgstr[2] "%d фізічных працэсараў"
 
 #, c-format
 msgid "%d core"
 msgid_plural "%d cores"
-msgstr[0] "(колькасць 1, 21, 31, 41, 51, 61, 71, 81) %d ядраў"
-msgstr[1] "(колькасць 2, 3, 4, 22, 23, 24, 32, 33) %d ядраў"
-msgstr[2] "(колькасць 0, 5, 6, 7, 8, 9, 10, 11) %d ядраў"
+msgstr[0] "%d ядро"
+msgstr[1] "%d ядры"
+msgstr[2] "%d ядраў"
 
 #, c-format
 msgid "%d thread"
 msgid_plural "%d threads"
-msgstr[0] "(колькасць 1, 21, 31, 41, 51, 61, 71, 81) %d працэсы"
-msgstr[1] "(колькасць 2, 3, 4, 22, 23, 24, 32, 33) %d працэсы"
-msgstr[2] "(колькасць 0, 5, 6, 7, 8, 9, 10, 11) %d працэсы"
+msgstr[0] "%d паток"
+msgstr[1] "%d патокі"
+msgstr[2] "%d патакаў"
 
 #, c-format
 msgid "%d NUMA node"
 msgid_plural "%d NUMA nodes"
-msgstr[0] "(колькасць 1, 21, 31, 41, 51, 61, 71, 81) %d NUMA узелі"
-msgstr[1] "(колькасць 2, 3, 4, 22, 23, 24, 32, 33) %d NUMA узелі"
-msgstr[2] "(колькасць 0, 5, 6, 7, 8, 9, 10, 11) %d NUMA узелі"
+msgstr[0] "%d вузел NUMA"
+msgstr[1] "%d вузлы NUMA"
+msgstr[2] "%d вузлоў NUMA"
 
 #, c-format
 msgid "%s; %s across %s; %s"
@@ -3376,9 +3376,9 @@ msgstr ""
 #, c-format
 msgid "%lld sector"
 msgid_plural "%lld sectors"
-msgstr[0] "(колькасць 1, 21, 31, 41, 51, 61, 71, 81) %lld секторы"
-msgstr[1] "(колькасць 2, 3, 4, 22, 23, 24, 32, 33) %lld секторы"
-msgstr[2] "(колькасць 0, 5, 6, 7, 8, 9, 10, 11) %lld секторы"
+msgstr[0] "%lld сектар"
+msgstr[1] "%lld сектары"
+msgstr[2] "%lld сектараў"
 
 #, c-format
 msgid "%s=<tt>%s</tt>\n"
@@ -5206,3 +5206,356 @@ msgid ""
 msgstr ""
 "Здабыццё баз даных з HardInfo2. Тэхнічныя дэталі і вынікі бенчмаркування "
 "застаюцца на гэтым камп'ютары."
+
+msgid "VESA EDID"
+msgstr "VESA EDID"
+
+msgid "VESA E-EDID"
+msgstr "VESA E-EDID"
+
+msgid "EIA/CEA-861"
+msgstr "EIA/CEA-861"
+
+msgid "VESA DisplayID"
+msgstr "VESA DisplayID"
+
+msgid "VESA DisplayID 2.0"
+msgstr "VESA DisplayID 2.0"
+
+msgid "unknown"
+msgstr "невядома"
+
+msgid "VESA EDID ETB"
+msgstr "VESA EDID ETB"
+
+msgid "VESA EDID STD"
+msgstr "VESA EDID STD"
+
+msgid "VESA EDID DTD"
+msgstr "VESA EDID DTD"
+
+msgid "EIA/CEA-861 DTD"
+msgstr "EIA/CEA-861 DTD"
+
+msgid "EIA/CEA-861 SVD"
+msgstr "EIA/CEA-861 SVD"
+
+msgid "DisplayID Type I"
+msgstr "Тып DisplayID I"
+
+msgid "DisplayID Type VI"
+msgstr "Тып DisplayID VI"
+
+msgid "DisplayID Type VII"
+msgstr "Тып DisplayID VII"
+
+msgid "undefined"
+msgstr "не вызначана"
+
+msgid "DVI"
+msgstr "DVI"
+
+msgid "HDMIa"
+msgstr "HDMIa"
+
+msgid "HDMIb"
+msgstr "HDMIb"
+
+msgid "MDDI"
+msgstr "MDDI"
+
+msgid "DisplayPort"
+msgstr "DisplayPort"
+
+msgid "DVI - Single Link"
+msgstr "DVI — адзіночны канал"
+
+msgid "DVI - Dual Link (Hi-Resolution)"
+msgstr "DVI — падвойны канал (высокая раздзяляльная здольнасць)"
+
+msgid "DVI - Dual Link (Hi-Color)"
+msgstr "DVI — падвойны канал (высокая глыбіня колеру)"
+
+msgid "DVI for Consumer Electronics"
+msgstr "DVI для спажывецкай электронікі"
+
+msgid "PnD"
+msgstr "PnD"
+
+msgid "DFP"
+msgstr "DFP"
+
+msgid "OpenLDI - Single Link"
+msgstr "OpenLDI — адзіночны канал"
+
+msgid "OpenLDI - Dual Link"
+msgstr "OpenLDI — падвойны канал"
+
+msgid "OpenLDI for Consumer Electronics"
+msgstr "OpenLDI для спажывецкай электронікі"
+
+msgid "reserved"
+msgstr "зарэзервавана"
+
+msgid "LPCM"
+msgstr "LPCM"
+
+msgid "AC-3"
+msgstr "AC-3"
+
+msgid "MPEG1 (layers 1 and 2)"
+msgstr "MPEG1 (узроўні 1 і 2)"
+
+msgid "MPEG1 layer 3"
+msgstr "MPEG1 узровень 3"
+
+msgid "MPEG2"
+msgstr "MPEG2"
+
+msgid "AAC"
+msgstr "AAC"
+
+msgid "DTS"
+msgstr "DTS"
+
+msgid "ATRAC"
+msgstr "ATRAC"
+
+msgid "DSD"
+msgstr "DSD"
+
+msgid "DD+"
+msgstr "DD+"
+
+msgid "DTS-HD"
+msgstr "DTS-HD"
+
+msgid "MLP/Dolby TrueHD"
+msgstr "MLP/Dolby TrueHD"
+
+msgid "DST Audio"
+msgstr "DST Audio"
+
+msgid "WMA Pro"
+msgstr "WMA Pro"
+
+msgid "unknown type"
+msgstr "невядомы тып"
+
+msgid "audio"
+msgstr "аўдыя"
+
+msgid "video"
+msgstr "відэа"
+
+msgid "vendor specific"
+msgstr "спецыфічна для вытворцы"
+
+msgid "speaker allocation"
+msgstr "размеркаванне каналаў"
+
+msgid "Product Identification (1.x)"
+msgstr "Ідэнтыфікацыя прадукту (1.x)"
+
+msgid "Display Parameters (1.x)"
+msgstr "Параметры дысплея (1.x)"
+
+msgid "Color Characteristics (1.x)"
+msgstr "Каляровыя характарыстыкі (1.x)"
+
+msgid "Type I Timing - Detailed (1.x)"
+msgstr "Падрабязны таймінг тыпу I (1.x)"
+
+msgid "Type II Timing - Detailed (1.x)"
+msgstr "Падрабязны таймінг тыпу II (1.x)"
+
+msgid "Type III Timing - Short (1.x)"
+msgstr "Кароткі таймінг тыпу III (1.x)"
+
+msgid "Type IV Timing - DMT ID Code (1.x)"
+msgstr "Таймінг тыпу IV — код ID DMT (1.x)"
+
+msgid "VESA Timing Standard (1.x)"
+msgstr "Стандарт таймінгаў VESA (1.x)"
+
+msgid "CEA Timing Standard (1.x)"
+msgstr "Стандарт таймінгаў CEA (1.x)"
+
+msgid "Video Timing Range (1.x)"
+msgstr "Дыяпазон таймінгаў відэа (1.x)"
+
+msgid "Product Serial Number (1.x)"
+msgstr "Серыйны нумар прадукту (1.x)"
+
+msgid "General Purpose ASCII String (1.x)"
+msgstr "Радок ASCII агульнага прызначэння (1.x)"
+
+msgid "Display Device Data (1.x)"
+msgstr "Дадзеныя прылады адлюстравання (1.x)"
+
+msgid "Interface Power Sequencing (1.x)"
+msgstr "Паслядоўнасць уключэння сілкавання інтэрфейсу (1.x)"
+
+msgid "Transfer Characteristics (1.x)"
+msgstr "Перадатачныя характарыстыкі (1.x)"
+
+msgid "Display Interface Data (1.x)"
+msgstr "Дадзеныя інтэрфейсу дысплея (1.x)"
+
+msgid "Stereo Display Interface (1.x)"
+msgstr "Інтэрфейс стэрэаскапічнага дысплея (1.x)"
+
+msgid "Type V Timing - Short (1.x)"
+msgstr "Кароткі таймінг тыпу V (1.x)"
+
+msgid "Tiled Display Topology (1.x)"
+msgstr "Тапалогія мазаічнага дысплея (1.x)"
+
+msgid "Type VI Timing - Detailed (1.x)"
+msgstr "Падрабязны таймінг тыпу VI (1.x)"
+
+msgid "Vendor specific (1.x)"
+msgstr "Спецыфічна для вытворцы (1.x)"
+
+msgid "Product Identification"
+msgstr "Ідэнтыфікацыя прадукту"
+
+msgid "Display Parameters"
+msgstr "Параметры дысплея"
+
+msgid "Type VII - Detailed Timing"
+msgstr "Тып VII — падрабязны таймінг"
+
+msgid "Type VIII - Enumerated Timing Code"
+msgstr "Тып VIII — код пераліку таймінгаў"
+
+msgid "Type IX - Formula-based Timing"
+msgstr "Тып IX — таймінг на аснове формулы"
+
+msgid "Dynamic Video Timing Range Limits"
+msgstr "Мяжы дынамічнага дыяпазону таймінгаў відэа"
+
+msgid "Display Interface Features"
+msgstr "Магчымасці інтэрфейсу дысплея"
+
+msgid "Stereo Display Interface"
+msgstr "Інтэрфейс стэрэаскапічнага дысплея"
+
+msgid "Tiled Display Topology"
+msgstr "Тапалогія мазаічнага дысплея"
+
+msgid "ContainerID"
+msgstr "ContainerID"
+
+msgid "Vendor specific"
+msgstr "Спецыфічна для вытворцы"
+
+msgid "CTA DisplayID"
+msgstr "CTA DisplayID"
+
+msgid "timing extension"
+msgstr "пашырэнне таймінгаў"
+
+msgid "EIA/CEA-861 extension (CEA-EXT)"
+msgstr "Пашырэнне EIA/CEA-861 (CEA-EXT)"
+
+msgid "Video Timing Block extension (VTB-EXT)"
+msgstr "Пашырэнне блока таймінгаў відэа (VTB-EXT)"
+
+msgid "EDID 2.0 extension"
+msgstr "Пашырэнне EDID 2.0"
+
+msgid "Display Information extension (DI-EXT)"
+msgstr "Пашырэнне звестак пра дысплей (DI-EXT)"
+
+msgid "Localized String extension (LS-EXT)"
+msgstr "Пашырэнне лакалізаваных радкоў (LS-EXT)"
+
+msgid "Digital Packet Video Link extension (DPVL-EXT)"
+msgstr "Пашырэнне лічбавага пакетнага відэаканала (DPVL-EXT)"
+
+msgid "DisplayID"
+msgstr "DisplayID"
+
+msgid "display transfer characteristics data block"
+msgstr "блок даных перадатачных характарыстык дысплея"
+
+msgid "extension block map"
+msgstr "карта блокаў пашырэнняў"
+
+msgid "manufacturer-defined extension/display device data block"
+msgstr "вызначаны вытворцам блок даных пашырэння/прылады адлюстравання"
+
+msgid "unknown block type"
+msgstr "невядомы тып блока"
+
+msgid "display serial number"
+msgstr "серыйны нумар дысплея"
+
+msgid "unspecified text"
+msgstr "не вызначаны тэкст"
+
+msgid "display range limits"
+msgstr "мяжы дыяпазону дысплея"
+
+msgid "display name"
+msgstr "назва дысплея"
+
+msgid "additional white point"
+msgstr "дадатковая кропка белага"
+
+msgid "additional standard timing identifiers"
+msgstr "дадатковыя ідэнтыфікатары стандартных таймінгаў"
+
+msgid "Display Color Management"
+msgstr "Кіраванне колерам дысплея"
+
+msgid "CVT 3-byte timing codes"
+msgstr "Коды таймінгаў CVT даўжынёй 3 байты"
+
+msgid "additional standard timing"
+msgstr "дадатковы стандартны таймінг"
+
+msgid "dummy"
+msgstr "запаўняльнік"
+
+msgid "manufacturer reserved descriptor"
+msgstr "зарэзерваваны вытворцам дэскрыптар"
+
+msgid "detailed timing descriptor"
+msgstr "падрабязны дэскрыптар таймінгу"
+
+msgid "-bit"
+msgstr "-bit"
+
+msgid "kbps"
+msgstr "кбіт/с"
+
+msgid "Front left and right"
+msgstr "Пярэднія левы і правы"
+
+msgid "Low-frequency effects"
+msgstr "Нізкачастотныя эфекты"
+
+msgid "Front center"
+msgstr "Пярэдні цэнтральны"
+
+msgid "Rear left and right"
+msgstr "Заднія левы і правы"
+
+msgid "Rear center"
+msgstr "Задні цэнтральны"
+
+msgid "Hz"
+msgstr "Гц"
+
+msgid "cm"
+msgstr "см"
+
+#, c-format
+msgid "model year %d"
+msgstr "год выпуску %d"
+
+#, c-format
+msgid "week %d of %d"
+msgstr "тыдзень %d года %d"

@@ -4879,3 +4879,356 @@ msgid ""
 "Download databases from HardInfo2. Hardware details and benchmark results "
 "stay on this computer."
 msgstr ""
+
+msgid "VESA EDID"
+msgstr ""
+
+msgid "VESA E-EDID"
+msgstr ""
+
+msgid "EIA/CEA-861"
+msgstr ""
+
+msgid "VESA DisplayID"
+msgstr ""
+
+msgid "VESA DisplayID 2.0"
+msgstr ""
+
+msgid "unknown"
+msgstr ""
+
+msgid "VESA EDID ETB"
+msgstr ""
+
+msgid "VESA EDID STD"
+msgstr ""
+
+msgid "VESA EDID DTD"
+msgstr ""
+
+msgid "EIA/CEA-861 DTD"
+msgstr ""
+
+msgid "EIA/CEA-861 SVD"
+msgstr ""
+
+msgid "DisplayID Type I"
+msgstr ""
+
+msgid "DisplayID Type VI"
+msgstr ""
+
+msgid "DisplayID Type VII"
+msgstr ""
+
+msgid "undefined"
+msgstr ""
+
+msgid "DVI"
+msgstr ""
+
+msgid "HDMIa"
+msgstr ""
+
+msgid "HDMIb"
+msgstr ""
+
+msgid "MDDI"
+msgstr ""
+
+msgid "DisplayPort"
+msgstr ""
+
+msgid "DVI - Single Link"
+msgstr ""
+
+msgid "DVI - Dual Link (Hi-Resolution)"
+msgstr ""
+
+msgid "DVI - Dual Link (Hi-Color)"
+msgstr ""
+
+msgid "DVI for Consumer Electronics"
+msgstr ""
+
+msgid "PnD"
+msgstr ""
+
+msgid "DFP"
+msgstr ""
+
+msgid "OpenLDI - Single Link"
+msgstr ""
+
+msgid "OpenLDI - Dual Link"
+msgstr ""
+
+msgid "OpenLDI for Consumer Electronics"
+msgstr ""
+
+msgid "reserved"
+msgstr ""
+
+msgid "LPCM"
+msgstr ""
+
+msgid "AC-3"
+msgstr ""
+
+msgid "MPEG1 (layers 1 and 2)"
+msgstr ""
+
+msgid "MPEG1 layer 3"
+msgstr ""
+
+msgid "MPEG2"
+msgstr ""
+
+msgid "AAC"
+msgstr ""
+
+msgid "DTS"
+msgstr ""
+
+msgid "ATRAC"
+msgstr ""
+
+msgid "DSD"
+msgstr ""
+
+msgid "DD+"
+msgstr ""
+
+msgid "DTS-HD"
+msgstr ""
+
+msgid "MLP/Dolby TrueHD"
+msgstr ""
+
+msgid "DST Audio"
+msgstr ""
+
+msgid "WMA Pro"
+msgstr ""
+
+msgid "unknown type"
+msgstr ""
+
+msgid "audio"
+msgstr ""
+
+msgid "video"
+msgstr ""
+
+msgid "vendor specific"
+msgstr ""
+
+msgid "speaker allocation"
+msgstr ""
+
+msgid "Product Identification (1.x)"
+msgstr ""
+
+msgid "Display Parameters (1.x)"
+msgstr ""
+
+msgid "Color Characteristics (1.x)"
+msgstr ""
+
+msgid "Type I Timing - Detailed (1.x)"
+msgstr ""
+
+msgid "Type II Timing - Detailed (1.x)"
+msgstr ""
+
+msgid "Type III Timing - Short (1.x)"
+msgstr ""
+
+msgid "Type IV Timing - DMT ID Code (1.x)"
+msgstr ""
+
+msgid "VESA Timing Standard (1.x)"
+msgstr ""
+
+msgid "CEA Timing Standard (1.x)"
+msgstr ""
+
+msgid "Video Timing Range (1.x)"
+msgstr ""
+
+msgid "Product Serial Number (1.x)"
+msgstr ""
+
+msgid "General Purpose ASCII String (1.x)"
+msgstr ""
+
+msgid "Display Device Data (1.x)"
+msgstr ""
+
+msgid "Interface Power Sequencing (1.x)"
+msgstr ""
+
+msgid "Transfer Characteristics (1.x)"
+msgstr ""
+
+msgid "Display Interface Data (1.x)"
+msgstr ""
+
+msgid "Stereo Display Interface (1.x)"
+msgstr ""
+
+msgid "Type V Timing - Short (1.x)"
+msgstr ""
+
+msgid "Tiled Display Topology (1.x)"
+msgstr ""
+
+msgid "Type VI Timing - Detailed (1.x)"
+msgstr ""
+
+msgid "Vendor specific (1.x)"
+msgstr ""
+
+msgid "Product Identification"
+msgstr ""
+
+msgid "Display Parameters"
+msgstr ""
+
+msgid "Type VII - Detailed Timing"
+msgstr ""
+
+msgid "Type VIII - Enumerated Timing Code"
+msgstr ""
+
+msgid "Type IX - Formula-based Timing"
+msgstr ""
+
+msgid "Dynamic Video Timing Range Limits"
+msgstr ""
+
+msgid "Display Interface Features"
+msgstr ""
+
+msgid "Stereo Display Interface"
+msgstr ""
+
+msgid "Tiled Display Topology"
+msgstr ""
+
+msgid "ContainerID"
+msgstr ""
+
+msgid "Vendor specific"
+msgstr ""
+
+msgid "CTA DisplayID"
+msgstr ""
+
+msgid "timing extension"
+msgstr ""
+
+msgid "EIA/CEA-861 extension (CEA-EXT)"
+msgstr ""
+
+msgid "Video Timing Block extension (VTB-EXT)"
+msgstr ""
+
+msgid "EDID 2.0 extension"
+msgstr ""
+
+msgid "Display Information extension (DI-EXT)"
+msgstr ""
+
+msgid "Localized String extension (LS-EXT)"
+msgstr ""
+
+msgid "Digital Packet Video Link extension (DPVL-EXT)"
+msgstr ""
+
+msgid "DisplayID"
+msgstr ""
+
+msgid "display transfer characteristics data block"
+msgstr ""
+
+msgid "extension block map"
+msgstr ""
+
+msgid "manufacturer-defined extension/display device data block"
+msgstr ""
+
+msgid "unknown block type"
+msgstr ""
+
+msgid "display serial number"
+msgstr ""
+
+msgid "unspecified text"
+msgstr ""
+
+msgid "display range limits"
+msgstr ""
+
+msgid "display name"
+msgstr ""
+
+msgid "additional white point"
+msgstr ""
+
+msgid "additional standard timing identifiers"
+msgstr ""
+
+msgid "Display Color Management"
+msgstr ""
+
+msgid "CVT 3-byte timing codes"
+msgstr ""
+
+msgid "additional standard timing"
+msgstr ""
+
+msgid "dummy"
+msgstr ""
+
+msgid "manufacturer reserved descriptor"
+msgstr ""
+
+msgid "detailed timing descriptor"
+msgstr ""
+
+msgid "-bit"
+msgstr ""
+
+msgid "kbps"
+msgstr ""
+
+msgid "Front left and right"
+msgstr ""
+
+msgid "Low-frequency effects"
+msgstr ""
+
+msgid "Front center"
+msgstr ""
+
+msgid "Rear left and right"
+msgstr ""
+
+msgid "Rear center"
+msgstr ""
+
+msgid "Hz"
+msgstr ""
+
+msgid "cm"
+msgstr ""
+
+#, c-format
+msgid "model year %d"
+msgstr ""
+
+#, c-format
+msgid "week %d of %d"
+msgstr ""

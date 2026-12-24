@@ -350,8 +350,8 @@ msgstr "(Няма)"
 #, c-format
 msgid "%d day"
 msgid_plural "%d days"
-msgstr[0] "(счита 1) %d ден"
-msgstr[1] "(счита 0, 2, 3, 4, 5, 6, 7, 8) %d дни"
+msgstr[0] "%d ден"
+msgstr[1] "%d дни"
 
 #, c-format
 msgid "%d hour"
@@ -362,14 +362,14 @@ msgstr[1] "%d часове"
 #, c-format
 msgid "%d minute"
 msgid_plural "%d minutes"
-msgstr[0] "(счита 1) %d минута"
-msgstr[1] "(счита 0, 2, 3, 4, 5, 6, 7, 8) %d минути"
+msgstr[0] "%d минута"
+msgstr[1] "%d минути"
 
 #, c-format
 msgid "%d second"
 msgid_plural "%d seconds"
-msgstr[0] "(счита 1) %d секунда"
-msgstr[1] "(счита 0, 2, 3, 4, 5, 6, 7, 8) %d секунди"
+msgstr[0] "%d секунда"
+msgstr[1] "%d секунди"
 
 #, c-format
 msgid "%.1f B"
@@ -508,26 +508,26 @@ msgstr "MHz"
 #, c-format
 msgid "%d physical processor"
 msgid_plural "%d physical processors"
-msgstr[0] "(брои 1) %d физически процесор"
-msgstr[1] "(брои 0, 2, 3, 4, 5, 6, 7, 8) %d физически процесори"
+msgstr[0] "%d физически процесор"
+msgstr[1] "%d физически процесори"
 
 #, c-format
 msgid "%d core"
 msgid_plural "%d cores"
-msgstr[0] "(брои 1) %d ядро"
-msgstr[1] "(брои 0, 2, 3, 4, 5, 6, 7, 8) %d ядра"
+msgstr[0] "%d ядро"
+msgstr[1] "%d ядра"
 
 #, c-format
 msgid "%d thread"
 msgid_plural "%d threads"
-msgstr[0] "(счита 1) %d нишка"
-msgstr[1] "(счита 0, 2, 3, 4, 5, 6, 7, 8) %d нишки"
+msgstr[0] "%d нишка"
+msgstr[1] "%d нишки"
 
 #, c-format
 msgid "%d NUMA node"
 msgid_plural "%d NUMA nodes"
-msgstr[0] "(брои 1) %d NUMA узел"
-msgstr[1] "(брои 0, 2, 3, 4, 5, 6, 7, 8) %d NUMA узела"
+msgstr[0] "%d NUMA узел"
+msgstr[1] "%d NUMA узела"
 
 #, c-format
 msgid "%s; %s across %s; %s"
@@ -5203,3 +5203,356 @@ msgid ""
 msgstr ""
 "Добавяне на бази данни от HardInfo2. Подробности за апаратурата и "
 "резултатите от тестовете остават на този компютър."
+
+msgid "VESA EDID"
+msgstr "VESA EDID"
+
+msgid "VESA E-EDID"
+msgstr "VESA E-EDID"
+
+msgid "EIA/CEA-861"
+msgstr "EIA/CEA-861"
+
+msgid "VESA DisplayID"
+msgstr "VESA DisplayID"
+
+msgid "VESA DisplayID 2.0"
+msgstr "VESA DisplayID 2.0"
+
+msgid "unknown"
+msgstr "неизвестно"
+
+msgid "VESA EDID ETB"
+msgstr "VESA EDID ETB"
+
+msgid "VESA EDID STD"
+msgstr "VESA EDID STD"
+
+msgid "VESA EDID DTD"
+msgstr "VESA EDID DTD"
+
+msgid "EIA/CEA-861 DTD"
+msgstr "EIA/CEA-861 DTD"
+
+msgid "EIA/CEA-861 SVD"
+msgstr "EIA/CEA-861 SVD"
+
+msgid "DisplayID Type I"
+msgstr "Тип DisplayID I"
+
+msgid "DisplayID Type VI"
+msgstr "Тип DisplayID VI"
+
+msgid "DisplayID Type VII"
+msgstr "Тип DisplayID VII"
+
+msgid "undefined"
+msgstr "недефинирано"
+
+msgid "DVI"
+msgstr "DVI"
+
+msgid "HDMIa"
+msgstr "HDMIa"
+
+msgid "HDMIb"
+msgstr "HDMIb"
+
+msgid "MDDI"
+msgstr "MDDI"
+
+msgid "DisplayPort"
+msgstr "DisplayPort"
+
+msgid "DVI - Single Link"
+msgstr "DVI — единична връзка"
+
+msgid "DVI - Dual Link (Hi-Resolution)"
+msgstr "DVI — двойна връзка (висока разделителна способност)"
+
+msgid "DVI - Dual Link (Hi-Color)"
+msgstr "DVI — двойна връзка (висока дълбочина на цвета)"
+
+msgid "DVI for Consumer Electronics"
+msgstr "DVI за потребителска електроника"
+
+msgid "PnD"
+msgstr "PnD"
+
+msgid "DFP"
+msgstr "DFP"
+
+msgid "OpenLDI - Single Link"
+msgstr "OpenLDI — единична връзка"
+
+msgid "OpenLDI - Dual Link"
+msgstr "OpenLDI — двойна връзка"
+
+msgid "OpenLDI for Consumer Electronics"
+msgstr "OpenLDI за потребителска електроника"
+
+msgid "reserved"
+msgstr "резервирано"
+
+msgid "LPCM"
+msgstr "LPCM"
+
+msgid "AC-3"
+msgstr "AC-3"
+
+msgid "MPEG1 (layers 1 and 2)"
+msgstr "MPEG1 (слоеве 1 и 2)"
+
+msgid "MPEG1 layer 3"
+msgstr "MPEG1 слой 3"
+
+msgid "MPEG2"
+msgstr "MPEG2"
+
+msgid "AAC"
+msgstr "AAC"
+
+msgid "DTS"
+msgstr "DTS"
+
+msgid "ATRAC"
+msgstr "ATRAC"
+
+msgid "DSD"
+msgstr "DSD"
+
+msgid "DD+"
+msgstr "DD+"
+
+msgid "DTS-HD"
+msgstr "DTS-HD"
+
+msgid "MLP/Dolby TrueHD"
+msgstr "MLP/Dolby TrueHD"
+
+msgid "DST Audio"
+msgstr "DST Audio"
+
+msgid "WMA Pro"
+msgstr "WMA Pro"
+
+msgid "unknown type"
+msgstr "неизвестен тип"
+
+msgid "audio"
+msgstr "аудио"
+
+msgid "video"
+msgstr "видео"
+
+msgid "vendor specific"
+msgstr "специфично за производителя"
+
+msgid "speaker allocation"
+msgstr "разпределение на високоговорителите"
+
+msgid "Product Identification (1.x)"
+msgstr "Идентификация на продукта (1.x)"
+
+msgid "Display Parameters (1.x)"
+msgstr "Параметри на дисплея (1.x)"
+
+msgid "Color Characteristics (1.x)"
+msgstr "Цветови характеристики (1.x)"
+
+msgid "Type I Timing - Detailed (1.x)"
+msgstr "Подробен тайминг от тип I (1.x)"
+
+msgid "Type II Timing - Detailed (1.x)"
+msgstr "Подробен тайминг от тип II (1.x)"
+
+msgid "Type III Timing - Short (1.x)"
+msgstr "Кратък тайминг от тип III (1.x)"
+
+msgid "Type IV Timing - DMT ID Code (1.x)"
+msgstr "Тайминг от тип IV — код на DMT (1.x)"
+
+msgid "VESA Timing Standard (1.x)"
+msgstr "Стандарт на таймингите VESA (1.x)"
+
+msgid "CEA Timing Standard (1.x)"
+msgstr "Стандарт на таймингите CEA (1.x)"
+
+msgid "Video Timing Range (1.x)"
+msgstr "Обхват на видео таймингите (1.x)"
+
+msgid "Product Serial Number (1.x)"
+msgstr "Сериен номер на продукта (1.x)"
+
+msgid "General Purpose ASCII String (1.x)"
+msgstr "ASCII низ с общо предназначение (1.x)"
+
+msgid "Display Device Data (1.x)"
+msgstr "Данни за устройството за показване (1.x)"
+
+msgid "Interface Power Sequencing (1.x)"
+msgstr "Последователност на включване на захранването на интерфейса (1.x)"
+
+msgid "Transfer Characteristics (1.x)"
+msgstr "Преносни характеристики (1.x)"
+
+msgid "Display Interface Data (1.x)"
+msgstr "Данни за интерфейса на дисплея (1.x)"
+
+msgid "Stereo Display Interface (1.x)"
+msgstr "Интерфейс на стереоскопичен дисплей (1.x)"
+
+msgid "Type V Timing - Short (1.x)"
+msgstr "Кратък тайминг от тип V (1.x)"
+
+msgid "Tiled Display Topology (1.x)"
+msgstr "Топология на мозаечен дисплей (1.x)"
+
+msgid "Type VI Timing - Detailed (1.x)"
+msgstr "Подробен тайминг от тип VI (1.x)"
+
+msgid "Vendor specific (1.x)"
+msgstr "Специфично за производителя (1.x)"
+
+msgid "Product Identification"
+msgstr "Идентификация на продукта"
+
+msgid "Display Parameters"
+msgstr "Параметри на дисплея"
+
+msgid "Type VII - Detailed Timing"
+msgstr "Тип VII — подробен тайминг"
+
+msgid "Type VIII - Enumerated Timing Code"
+msgstr "Тип VIII — код на изброени тайминги"
+
+msgid "Type IX - Formula-based Timing"
+msgstr "Тип IX — тайминг, основан на формула"
+
+msgid "Dynamic Video Timing Range Limits"
+msgstr "Граници на динамичния обхват на видео таймингите"
+
+msgid "Display Interface Features"
+msgstr "Възможности на интерфейса на дисплея"
+
+msgid "Stereo Display Interface"
+msgstr "Интерфейс на стереоскопичен дисплей"
+
+msgid "Tiled Display Topology"
+msgstr "Топология на мозаечен дисплей"
+
+msgid "ContainerID"
+msgstr "ContainerID"
+
+msgid "Vendor specific"
+msgstr "Специфично за производителя"
+
+msgid "CTA DisplayID"
+msgstr "CTA DisplayID"
+
+msgid "timing extension"
+msgstr "разширение на таймингите"
+
+msgid "EIA/CEA-861 extension (CEA-EXT)"
+msgstr "Разширение на EIA/CEA-861 (CEA-EXT)"
+
+msgid "Video Timing Block extension (VTB-EXT)"
+msgstr "Разширение на блок с видео тайминги (VTB-EXT)"
+
+msgid "EDID 2.0 extension"
+msgstr "Разширение на EDID 2.0"
+
+msgid "Display Information extension (DI-EXT)"
+msgstr "Разширение за информация за дисплея (DI-EXT)"
+
+msgid "Localized String extension (LS-EXT)"
+msgstr "Разширение за локализирани низове (LS-EXT)"
+
+msgid "Digital Packet Video Link extension (DPVL-EXT)"
+msgstr "Разширение на цифровия пакет видео канал (DPVL-EXT)"
+
+msgid "DisplayID"
+msgstr "DisplayID"
+
+msgid "display transfer characteristics data block"
+msgstr "блок с данни за преносните характеристики на дисплея"
+
+msgid "extension block map"
+msgstr "карта на блоковете за разширение"
+
+msgid "manufacturer-defined extension/display device data block"
+msgstr "дефиниран от производителя блок с данни за разширение/устройство за показване"
+
+msgid "unknown block type"
+msgstr "неизвестен тип блок"
+
+msgid "display serial number"
+msgstr "сериен номер на дисплея"
+
+msgid "unspecified text"
+msgstr "неопределен текст"
+
+msgid "display range limits"
+msgstr "граници на обхвата на дисплея"
+
+msgid "display name"
+msgstr "име на дисплея"
+
+msgid "additional white point"
+msgstr "допълнителна точка на бялото"
+
+msgid "additional standard timing identifiers"
+msgstr "допълнителни идентификатори на стандартни тайминги"
+
+msgid "Display Color Management"
+msgstr "Управление на цветовете на дисплея"
+
+msgid "CVT 3-byte timing codes"
+msgstr "Кодове на CVT тайминги с 3 байта"
+
+msgid "additional standard timing"
+msgstr "допълнителен стандартен тайминг"
+
+msgid "dummy"
+msgstr "запълване"
+
+msgid "manufacturer reserved descriptor"
+msgstr "резервиран от производителя дескриптор"
+
+msgid "detailed timing descriptor"
+msgstr "подробен дескриптор на тайминг"
+
+msgid "-bit"
+msgstr "-bit"
+
+msgid "kbps"
+msgstr "кбит/с"
+
+msgid "Front left and right"
+msgstr "Предни ляв и десен"
+
+msgid "Low-frequency effects"
+msgstr "Нискочестотни ефекти"
+
+msgid "Front center"
+msgstr "Преден централен"
+
+msgid "Rear left and right"
+msgstr "Задни ляв и десен"
+
+msgid "Rear center"
+msgstr "Заден централен"
+
+msgid "Hz"
+msgstr "Hz"
+
+msgid "cm"
+msgstr "см"
+
+#, c-format
+msgid "model year %d"
+msgstr "година на производство %d"
+
+#, c-format
+msgid "week %d of %d"
+msgstr "седмица %d от %d г."

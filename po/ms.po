@@ -5172,3 +5172,356 @@ msgid ""
 msgstr ""
 "Muat turun pangkalan data daripada HardInfo2. Butiran perkakasan dan "
 "keputusan penanda aras kekal pada komputer ini."
+
+msgid "VESA EDID"
+msgstr "VESA EDID"
+
+msgid "VESA E-EDID"
+msgstr "VESA E-EDID"
+
+msgid "EIA/CEA-861"
+msgstr "EIA/CEA-861"
+
+msgid "VESA DisplayID"
+msgstr "VESA DisplayID"
+
+msgid "VESA DisplayID 2.0"
+msgstr "VESA DisplayID 2.0"
+
+msgid "unknown"
+msgstr "tidak diketahui"
+
+msgid "VESA EDID ETB"
+msgstr "VESA EDID ETB"
+
+msgid "VESA EDID STD"
+msgstr "VESA EDID STD"
+
+msgid "VESA EDID DTD"
+msgstr "VESA EDID DTD"
+
+msgid "EIA/CEA-861 DTD"
+msgstr "EIA/CEA-861 DTD"
+
+msgid "EIA/CEA-861 SVD"
+msgstr "EIA/CEA-861 SVD"
+
+msgid "DisplayID Type I"
+msgstr "Jenis DisplayID I"
+
+msgid "DisplayID Type VI"
+msgstr "Jenis DisplayID VI"
+
+msgid "DisplayID Type VII"
+msgstr "Jenis DisplayID VII"
+
+msgid "undefined"
+msgstr "tidak tertakrif"
+
+msgid "DVI"
+msgstr "DVI"
+
+msgid "HDMIa"
+msgstr "HDMIa"
+
+msgid "HDMIb"
+msgstr "HDMIb"
+
+msgid "MDDI"
+msgstr "MDDI"
+
+msgid "DisplayPort"
+msgstr "DisplayPort"
+
+msgid "DVI - Single Link"
+msgstr "DVI — pautan tunggal"
+
+msgid "DVI - Dual Link (Hi-Resolution)"
+msgstr "DVI — pautan berganda (resolusi tinggi)"
+
+msgid "DVI - Dual Link (Hi-Color)"
+msgstr "DVI — pautan berganda (kedalaman warna tinggi)"
+
+msgid "DVI for Consumer Electronics"
+msgstr "DVI untuk elektronik pengguna"
+
+msgid "PnD"
+msgstr "PnD"
+
+msgid "DFP"
+msgstr "DFP"
+
+msgid "OpenLDI - Single Link"
+msgstr "OpenLDI — pautan tunggal"
+
+msgid "OpenLDI - Dual Link"
+msgstr "OpenLDI — pautan berganda"
+
+msgid "OpenLDI for Consumer Electronics"
+msgstr "OpenLDI untuk elektronik pengguna"
+
+msgid "reserved"
+msgstr "dikhaskan"
+
+msgid "LPCM"
+msgstr "LPCM"
+
+msgid "AC-3"
+msgstr "AC-3"
+
+msgid "MPEG1 (layers 1 and 2)"
+msgstr "MPEG1 (lapisan 1 dan 2)"
+
+msgid "MPEG1 layer 3"
+msgstr "MPEG1 lapisan 3"
+
+msgid "MPEG2"
+msgstr "MPEG2"
+
+msgid "AAC"
+msgstr "AAC"
+
+msgid "DTS"
+msgstr "DTS"
+
+msgid "ATRAC"
+msgstr "ATRAC"
+
+msgid "DSD"
+msgstr "DSD"
+
+msgid "DD+"
+msgstr "DD+"
+
+msgid "DTS-HD"
+msgstr "DTS-HD"
+
+msgid "MLP/Dolby TrueHD"
+msgstr "MLP/Dolby TrueHD"
+
+msgid "DST Audio"
+msgstr "DST Audio"
+
+msgid "WMA Pro"
+msgstr "WMA Pro"
+
+msgid "unknown type"
+msgstr "jenis tidak diketahui"
+
+msgid "audio"
+msgstr "audio"
+
+msgid "video"
+msgstr "video"
+
+msgid "vendor specific"
+msgstr "spesifik pengeluar"
+
+msgid "speaker allocation"
+msgstr "peruntukan pembesar suara"
+
+msgid "Product Identification (1.x)"
+msgstr "Pengenalan Produk (1.x)"
+
+msgid "Display Parameters (1.x)"
+msgstr "Parameter Paparan (1.x)"
+
+msgid "Color Characteristics (1.x)"
+msgstr "Ciri-ciri Warna (1.x)"
+
+msgid "Type I Timing - Detailed (1.x)"
+msgstr "Pemasaan Terperinci Jenis I (1.x)"
+
+msgid "Type II Timing - Detailed (1.x)"
+msgstr "Pemasaan Terperinci Jenis II (1.x)"
+
+msgid "Type III Timing - Short (1.x)"
+msgstr "Pemasaan Ringkas Jenis III (1.x)"
+
+msgid "Type IV Timing - DMT ID Code (1.x)"
+msgstr "Pemasaan Jenis IV — Kod ID DMT (1.x)"
+
+msgid "VESA Timing Standard (1.x)"
+msgstr "Standard Pemasaan VESA (1.x)"
+
+msgid "CEA Timing Standard (1.x)"
+msgstr "Standard Pemasaan CEA (1.x)"
+
+msgid "Video Timing Range (1.x)"
+msgstr "Julat Pemasaan Video (1.x)"
+
+msgid "Product Serial Number (1.x)"
+msgstr "Nombor Siri Produk (1.x)"
+
+msgid "General Purpose ASCII String (1.x)"
+msgstr "Rentetan ASCII Kegunaan Am (1.x)"
+
+msgid "Display Device Data (1.x)"
+msgstr "Data Peranti Paparan (1.x)"
+
+msgid "Interface Power Sequencing (1.x)"
+msgstr "Susunan Kuasa Antaramuka (1.x)"
+
+msgid "Transfer Characteristics (1.x)"
+msgstr "Ciri-ciri Pemindahan (1.x)"
+
+msgid "Display Interface Data (1.x)"
+msgstr "Data Antaramuka Paparan (1.x)"
+
+msgid "Stereo Display Interface (1.x)"
+msgstr "Antaramuka Paparan Stereoskopik (1.x)"
+
+msgid "Type V Timing - Short (1.x)"
+msgstr "Pemasaan Ringkas Jenis V (1.x)"
+
+msgid "Tiled Display Topology (1.x)"
+msgstr "Topologi Paparan Jubin (1.x)"
+
+msgid "Type VI Timing - Detailed (1.x)"
+msgstr "Pemasaan Terperinci Jenis VI (1.x)"
+
+msgid "Vendor specific (1.x)"
+msgstr "Spesifik Pengeluar (1.x)"
+
+msgid "Product Identification"
+msgstr "Pengenalan Produk"
+
+msgid "Display Parameters"
+msgstr "Parameter Paparan"
+
+msgid "Type VII - Detailed Timing"
+msgstr "Jenis VII — pemasaan terperinci"
+
+msgid "Type VIII - Enumerated Timing Code"
+msgstr "Jenis VIII — kod pemasaan tersenarai"
+
+msgid "Type IX - Formula-based Timing"
+msgstr "Jenis IX — pemasaan berasaskan rumus"
+
+msgid "Dynamic Video Timing Range Limits"
+msgstr "Had Julat Dinamik Pemasaan Video"
+
+msgid "Display Interface Features"
+msgstr "Keupayaan Antaramuka Paparan"
+
+msgid "Stereo Display Interface"
+msgstr "Antaramuka Paparan Stereoskopik"
+
+msgid "Tiled Display Topology"
+msgstr "Topologi Paparan Jubin"
+
+msgid "ContainerID"
+msgstr "ContainerID"
+
+msgid "Vendor specific"
+msgstr "Spesifik Pengeluar"
+
+msgid "CTA DisplayID"
+msgstr "CTA DisplayID"
+
+msgid "timing extension"
+msgstr "sambungan pemasaan"
+
+msgid "EIA/CEA-861 extension (CEA-EXT)"
+msgstr "Sambungan EIA/CEA-861 (CEA-EXT)"
+
+msgid "Video Timing Block extension (VTB-EXT)"
+msgstr "Sambungan Blok Pemasaan Video (VTB-EXT)"
+
+msgid "EDID 2.0 extension"
+msgstr "Sambungan EDID 2.0"
+
+msgid "Display Information extension (DI-EXT)"
+msgstr "Sambungan Maklumat Paparan (DI-EXT)"
+
+msgid "Localized String extension (LS-EXT)"
+msgstr "Sambungan Rentetan Tersetempat (LS-EXT)"
+
+msgid "Digital Packet Video Link extension (DPVL-EXT)"
+msgstr "Sambungan Sambungan Video Digital Berpaket (DPVL-EXT)"
+
+msgid "DisplayID"
+msgstr "DisplayID"
+
+msgid "display transfer characteristics data block"
+msgstr "blok data ciri-ciri pemindahan paparan"
+
+msgid "extension block map"
+msgstr "pemetaan blok sambungan"
+
+msgid "manufacturer-defined extension/display device data block"
+msgstr "blok data tertentu pengeluar untuk sambungan/peranti paparan"
+
+msgid "unknown block type"
+msgstr "jenis blok tidak diketahui"
+
+msgid "display serial number"
+msgstr "nombor siri paparan"
+
+msgid "unspecified text"
+msgstr "teks tidak dinyatakan"
+
+msgid "display range limits"
+msgstr "had julat paparan"
+
+msgid "display name"
+msgstr "nama paparan"
+
+msgid "additional white point"
+msgstr "titik putih tambahan"
+
+msgid "additional standard timing identifiers"
+msgstr "pengenal pasti pemasaan standard tambahan"
+
+msgid "Display Color Management"
+msgstr "Pengurusan Warna Paparan"
+
+msgid "CVT 3-byte timing codes"
+msgstr "Kod Pemasaan CVT 3 Bait"
+
+msgid "additional standard timing"
+msgstr "pemasaan standard tambahan"
+
+msgid "dummy"
+msgstr "isian"
+
+msgid "manufacturer reserved descriptor"
+msgstr "pendeskriptor dikhaskan pengeluar"
+
+msgid "detailed timing descriptor"
+msgstr "pendeskriptor pemasaan terperinci"
+
+msgid "-bit"
+msgstr "-bit"
+
+msgid "kbps"
+msgstr "kbit/s"
+
+msgid "Front left and right"
+msgstr "Depan Kiri dan Kanan"
+
+msgid "Low-frequency effects"
+msgstr "Kesan Frekuensi Rendah"
+
+msgid "Front center"
+msgstr "Depan Tengah"
+
+msgid "Rear left and right"
+msgstr "Belakang Kiri dan Kanan"
+
+msgid "Rear center"
+msgstr "Belakang Tengah"
+
+msgid "Hz"
+msgstr "Hz"
+
+msgid "cm"
+msgstr "cm"
+
+#, c-format
+msgid "model year %d"
+msgstr "tahun pembuatan %d"
+
+#, c-format
+msgid "week %d of %d"
+msgstr "minggu ke-%d tahun %d"

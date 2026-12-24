@@ -350,30 +350,30 @@ msgstr "(Nessuno)"
 #, c-format
 msgid "%d day"
 msgid_plural "%d days"
-msgstr[0] "(contatore 1) %d giorno"
-msgstr[1] "(contatori 1000000, 2000000) %d giorni"
-msgstr[2] "(contatori 0, 2, 3, 4, 5, 6, 7, 8) %d giorni"
+msgstr[0] "%d giorno"
+msgstr[1] "%d giorni"
+msgstr[2] "%d giorni"
 
 #, c-format
 msgid "%d hour"
 msgid_plural "%d hours"
-msgstr[0] "(contatore 1) %d ora"
-msgstr[1] "(contatori 1000000, 2000000) %d ore"
-msgstr[2] "(contatori 0, 2, 3, 4, 5, 6, 7, 8) %d ore"
+msgstr[0] "%d ora"
+msgstr[1] "%d ore"
+msgstr[2] "%d ore"
 
 #, c-format
 msgid "%d minute"
 msgid_plural "%d minutes"
-msgstr[0] "(contatore 1) %d minuto"
-msgstr[1] "(contatori 1000000, 2000000) %d minuti"
-msgstr[2] "(contatori 0, 2, 3, 4, 5, 6, 7, 8) %d minuti"
+msgstr[0] "%d minuto"
+msgstr[1] "%d minuti"
+msgstr[2] "%d minuti"
 
 #, c-format
 msgid "%d second"
 msgid_plural "%d seconds"
-msgstr[0] "(contatore 1) %d secondo"
-msgstr[1] "(contatori 1000000, 2000000) %d secondi"
-msgstr[2] "(contatori 0, 2, 3, 4, 5, 6, 7, 8) %d secondi"
+msgstr[0] "%d secondo"
+msgstr[1] "%d secondi"
+msgstr[2] "%d secondi"
 
 #, c-format
 msgid "%.1f B"
@@ -518,30 +518,30 @@ msgstr "MHz"
 #, c-format
 msgid "%d physical processor"
 msgid_plural "%d physical processors"
-msgstr[0] "(contatore 1) %d processore fisico"
-msgstr[1] "(contatori 1000000, 2000000) %d processori fisici"
-msgstr[2] "(contatori 0, 2, 3, 4, 5, 6, 7, 8) %d processori fisici"
+msgstr[0] "%d processore fisico"
+msgstr[1] "%d processori fisici"
+msgstr[2] "%d processori fisici"
 
 #, c-format
 msgid "%d core"
 msgid_plural "%d cores"
-msgstr[0] "(contatore 1) %d core"
-msgstr[1] "(contatori 1000000, 2000000) %d core"
-msgstr[2] "(contatori 0, 2, 3, 4, 5, 6, 7, 8) %d core"
+msgstr[0] "%d core"
+msgstr[1] "%d core"
+msgstr[2] "%d core"
 
 #, c-format
 msgid "%d thread"
 msgid_plural "%d threads"
-msgstr[0] "(contatore 1) %d filo"
-msgstr[1] "(contatori 1000000, 2000000) %d fili"
-msgstr[2] "(contatori 0, 2, 3, 4, 5, 6, 7, 8) %d fili"
+msgstr[0] "%d filo"
+msgstr[1] "%d fili"
+msgstr[2] "%d fili"
 
 #, c-format
 msgid "%d NUMA node"
 msgid_plural "%d NUMA nodes"
-msgstr[0] "(contatore 1) %d nodo NUMA"
-msgstr[1] "(contatori 1000000, 2000000) %d nodi NUMA"
-msgstr[2] "(contatori 0, 2, 3, 4, 5, 6, 7, 8) %d nodi NUMA"
+msgstr[0] "%d nodo NUMA"
+msgstr[1] "%d nodi NUMA"
+msgstr[2] "%d nodi NUMA"
 
 #, c-format
 msgid "%s; %s across %s; %s"
@@ -3375,9 +3375,9 @@ msgstr ""
 #, c-format
 msgid "%lld sector"
 msgid_plural "%lld sectors"
-msgstr[0] "(contatore 1) %lld settore"
-msgstr[1] "(contatori 1000000, 2000000) %lld settori"
-msgstr[2] "(contatori 0, 2, 3, 4, 5, 6, 7, 8) %lld settori"
+msgstr[0] "%lld settore"
+msgstr[1] "%lld settori"
+msgstr[2] "%lld settori"
 
 #, c-format
 msgid "%s=<tt>%s</tt>\n"
@@ -5208,3 +5208,356 @@ msgid ""
 msgstr ""
 "Scarica i database da HardInfo2. I dettagli hardware e i risultati dei "
 "benchmark rimangono su questo computer."
+
+msgid "VESA EDID"
+msgstr "VESA EDID"
+
+msgid "VESA E-EDID"
+msgstr "VESA E-EDID"
+
+msgid "EIA/CEA-861"
+msgstr "EIA/CEA-861"
+
+msgid "VESA DisplayID"
+msgstr "VESA DisplayID"
+
+msgid "VESA DisplayID 2.0"
+msgstr "VESA DisplayID 2.0"
+
+msgid "unknown"
+msgstr "sconosciuto"
+
+msgid "VESA EDID ETB"
+msgstr "VESA EDID ETB"
+
+msgid "VESA EDID STD"
+msgstr "VESA EDID STD"
+
+msgid "VESA EDID DTD"
+msgstr "VESA EDID DTD"
+
+msgid "EIA/CEA-861 DTD"
+msgstr "EIA/CEA-861 DTD"
+
+msgid "EIA/CEA-861 SVD"
+msgstr "EIA/CEA-861 SVD"
+
+msgid "DisplayID Type I"
+msgstr "Tipo DisplayID I"
+
+msgid "DisplayID Type VI"
+msgstr "Tipo DisplayID VI"
+
+msgid "DisplayID Type VII"
+msgstr "Tipo DisplayID VII"
+
+msgid "undefined"
+msgstr "non definito"
+
+msgid "DVI"
+msgstr "DVI"
+
+msgid "HDMIa"
+msgstr "HDMIa"
+
+msgid "HDMIb"
+msgstr "HDMIb"
+
+msgid "MDDI"
+msgstr "MDDI"
+
+msgid "DisplayPort"
+msgstr "DisplayPort"
+
+msgid "DVI - Single Link"
+msgstr "DVI — collegamento singolo"
+
+msgid "DVI - Dual Link (Hi-Resolution)"
+msgstr "DVI — doppio collegamento (alta risoluzione)"
+
+msgid "DVI - Dual Link (Hi-Color)"
+msgstr "DVI — doppio collegamento (profondità di colore elevata)"
+
+msgid "DVI for Consumer Electronics"
+msgstr "DVI per l’elettronica di consumo"
+
+msgid "PnD"
+msgstr "PnD"
+
+msgid "DFP"
+msgstr "DFP"
+
+msgid "OpenLDI - Single Link"
+msgstr "OpenLDI — collegamento singolo"
+
+msgid "OpenLDI - Dual Link"
+msgstr "OpenLDI — doppio collegamento"
+
+msgid "OpenLDI for Consumer Electronics"
+msgstr "OpenLDI per l’elettronica di consumo"
+
+msgid "reserved"
+msgstr "riservato"
+
+msgid "LPCM"
+msgstr "LPCM"
+
+msgid "AC-3"
+msgstr "AC-3"
+
+msgid "MPEG1 (layers 1 and 2)"
+msgstr "MPEG1 (livelli 1 e 2)"
+
+msgid "MPEG1 layer 3"
+msgstr "MPEG1 livello 3"
+
+msgid "MPEG2"
+msgstr "MPEG2"
+
+msgid "AAC"
+msgstr "AAC"
+
+msgid "DTS"
+msgstr "DTS"
+
+msgid "ATRAC"
+msgstr "ATRAC"
+
+msgid "DSD"
+msgstr "DSD"
+
+msgid "DD+"
+msgstr "DD+"
+
+msgid "DTS-HD"
+msgstr "DTS-HD"
+
+msgid "MLP/Dolby TrueHD"
+msgstr "MLP/Dolby TrueHD"
+
+msgid "DST Audio"
+msgstr "DST Audio"
+
+msgid "WMA Pro"
+msgstr "WMA Pro"
+
+msgid "unknown type"
+msgstr "tipo sconosciuto"
+
+msgid "audio"
+msgstr "audio"
+
+msgid "video"
+msgstr "video"
+
+msgid "vendor specific"
+msgstr "specifico del produttore"
+
+msgid "speaker allocation"
+msgstr "allocazione degli altoparlanti"
+
+msgid "Product Identification (1.x)"
+msgstr "Identificazione del prodotto (1.x)"
+
+msgid "Display Parameters (1.x)"
+msgstr "Parametri del display (1.x)"
+
+msgid "Color Characteristics (1.x)"
+msgstr "Caratteristiche del colore (1.x)"
+
+msgid "Type I Timing - Detailed (1.x)"
+msgstr "Timing dettagliato tipo I (1.x)"
+
+msgid "Type II Timing - Detailed (1.x)"
+msgstr "Timing dettagliato tipo II (1.x)"
+
+msgid "Type III Timing - Short (1.x)"
+msgstr "Timing breve tipo III (1.x)"
+
+msgid "Type IV Timing - DMT ID Code (1.x)"
+msgstr "Timing tipo IV — codice DMT (1.x)"
+
+msgid "VESA Timing Standard (1.x)"
+msgstr "Standard di timing VESA (1.x)"
+
+msgid "CEA Timing Standard (1.x)"
+msgstr "Standard di timing CEA (1.x)"
+
+msgid "Video Timing Range (1.x)"
+msgstr "Intervallo di timing video (1.x)"
+
+msgid "Product Serial Number (1.x)"
+msgstr "Numero di serie del prodotto (1.x)"
+
+msgid "General Purpose ASCII String (1.x)"
+msgstr "Stringa ASCII a uso generico (1.x)"
+
+msgid "Display Device Data (1.x)"
+msgstr "Dati del dispositivo di visualizzazione (1.x)"
+
+msgid "Interface Power Sequencing (1.x)"
+msgstr "Sequenza di alimentazione dell’interfaccia (1.x)"
+
+msgid "Transfer Characteristics (1.x)"
+msgstr "Caratteristiche di trasferimento (1.x)"
+
+msgid "Display Interface Data (1.x)"
+msgstr "Dati dell’interfaccia del display (1.x)"
+
+msgid "Stereo Display Interface (1.x)"
+msgstr "Interfaccia del display stereo (1.x)"
+
+msgid "Type V Timing - Short (1.x)"
+msgstr "Timing breve tipo V (1.x)"
+
+msgid "Tiled Display Topology (1.x)"
+msgstr "Topologia del display a mosaico (1.x)"
+
+msgid "Type VI Timing - Detailed (1.x)"
+msgstr "Timing dettagliato tipo VI (1.x)"
+
+msgid "Vendor specific (1.x)"
+msgstr "Specifico del produttore (1.x)"
+
+msgid "Product Identification"
+msgstr "Identificazione del prodotto"
+
+msgid "Display Parameters"
+msgstr "Parametri del display"
+
+msgid "Type VII - Detailed Timing"
+msgstr "Tipo VII — timing dettagliato"
+
+msgid "Type VIII - Enumerated Timing Code"
+msgstr "Tipo VIII — codice di timing enumerato"
+
+msgid "Type IX - Formula-based Timing"
+msgstr "Tipo IX — timing basato su formula"
+
+msgid "Dynamic Video Timing Range Limits"
+msgstr "Limiti dell’intervallo dinamico dei timing video"
+
+msgid "Display Interface Features"
+msgstr "Caratteristiche dell’interfaccia del display"
+
+msgid "Stereo Display Interface"
+msgstr "Interfaccia del display stereo"
+
+msgid "Tiled Display Topology"
+msgstr "Topologia del display a mosaico"
+
+msgid "ContainerID"
+msgstr "ContainerID"
+
+msgid "Vendor specific"
+msgstr "Specifico del produttore"
+
+msgid "CTA DisplayID"
+msgstr "CTA DisplayID"
+
+msgid "timing extension"
+msgstr "estensione dei timing"
+
+msgid "EIA/CEA-861 extension (CEA-EXT)"
+msgstr "Estensione EIA/CEA-861 (CEA-EXT)"
+
+msgid "Video Timing Block extension (VTB-EXT)"
+msgstr "Estensione del blocco dei timing video (VTB-EXT)"
+
+msgid "EDID 2.0 extension"
+msgstr "Estensione EDID 2.0"
+
+msgid "Display Information extension (DI-EXT)"
+msgstr "Estensione delle informazioni sul display (DI-EXT)"
+
+msgid "Localized String extension (LS-EXT)"
+msgstr "Estensione delle stringhe localizzate (LS-EXT)"
+
+msgid "Digital Packet Video Link extension (DPVL-EXT)"
+msgstr "Estensione del collegamento video digitale a pacchetti (DPVL-EXT)"
+
+msgid "DisplayID"
+msgstr "DisplayID"
+
+msgid "display transfer characteristics data block"
+msgstr "blocco di dati delle caratteristiche di trasferimento del display"
+
+msgid "extension block map"
+msgstr "mappa dei blocchi di estensione"
+
+msgid "manufacturer-defined extension/display device data block"
+msgstr "blocco di dati definito dal produttore per estensione/dispositivo di visualizzazione"
+
+msgid "unknown block type"
+msgstr "tipo di blocco sconosciuto"
+
+msgid "display serial number"
+msgstr "numero di serie del display"
+
+msgid "unspecified text"
+msgstr "testo non specificato"
+
+msgid "display range limits"
+msgstr "limiti dell’intervallo del display"
+
+msgid "display name"
+msgstr "nome del display"
+
+msgid "additional white point"
+msgstr "punto di bianco aggiuntivo"
+
+msgid "additional standard timing identifiers"
+msgstr "identificatori aggiuntivi dei timing standard"
+
+msgid "Display Color Management"
+msgstr "Gestione del colore del display"
+
+msgid "CVT 3-byte timing codes"
+msgstr "Codici di timing CVT a 3 byte"
+
+msgid "additional standard timing"
+msgstr "timing standard aggiuntivo"
+
+msgid "dummy"
+msgstr "segnaposto"
+
+msgid "manufacturer reserved descriptor"
+msgstr "descrittore riservato dal produttore"
+
+msgid "detailed timing descriptor"
+msgstr "descrittore di timing dettagliato"
+
+msgid "-bit"
+msgstr "-bit"
+
+msgid "kbps"
+msgstr "kbit/s"
+
+msgid "Front left and right"
+msgstr "Anteriore sinistro e destro"
+
+msgid "Low-frequency effects"
+msgstr "Effetti a bassa frequenza"
+
+msgid "Front center"
+msgstr "Anteriore centrale"
+
+msgid "Rear left and right"
+msgstr "Posteriore sinistro e destro"
+
+msgid "Rear center"
+msgstr "Posteriore centrale"
+
+msgid "Hz"
+msgstr "Hz"
+
+msgid "cm"
+msgstr "cm"
+
+#, c-format
+msgid "model year %d"
+msgstr "anno di produzione %d"
+
+#, c-format
+msgid "week %d of %d"
+msgstr "settimana %d del %d"

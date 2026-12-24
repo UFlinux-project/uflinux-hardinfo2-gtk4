@@ -5111,3 +5111,356 @@ msgid ""
 msgstr ""
 "I-download ang mga database mula sa HardInfo2. Ang mga detalye ng hardware "
 "at mga resulta ng benchmark ay nananatili sa computer na ito."
+
+msgid "VESA EDID"
+msgstr "VESA EDID"
+
+msgid "VESA E-EDID"
+msgstr "VESA E-EDID"
+
+msgid "EIA/CEA-861"
+msgstr "EIA/CEA-861"
+
+msgid "VESA DisplayID"
+msgstr "VESA DisplayID"
+
+msgid "VESA DisplayID 2.0"
+msgstr "VESA DisplayID 2.0"
+
+msgid "unknown"
+msgstr "hindi kilala"
+
+msgid "VESA EDID ETB"
+msgstr "VESA EDID ETB"
+
+msgid "VESA EDID STD"
+msgstr "VESA EDID STD"
+
+msgid "VESA EDID DTD"
+msgstr "VESA EDID DTD"
+
+msgid "EIA/CEA-861 DTD"
+msgstr "EIA/CEA-861 DTD"
+
+msgid "EIA/CEA-861 SVD"
+msgstr "EIA/CEA-861 SVD"
+
+msgid "DisplayID Type I"
+msgstr "Uri ng DisplayID I"
+
+msgid "DisplayID Type VI"
+msgstr "Uri ng DisplayID VI"
+
+msgid "DisplayID Type VII"
+msgstr "Uri ng DisplayID VII"
+
+msgid "undefined"
+msgstr "hindi tinukoy"
+
+msgid "DVI"
+msgstr "DVI"
+
+msgid "HDMIa"
+msgstr "HDMIa"
+
+msgid "HDMIb"
+msgstr "HDMIb"
+
+msgid "MDDI"
+msgstr "MDDI"
+
+msgid "DisplayPort"
+msgstr "DisplayPort"
+
+msgid "DVI - Single Link"
+msgstr "DVI — isang link"
+
+msgid "DVI - Dual Link (Hi-Resolution)"
+msgstr "DVI — doble na link (mataas na resolusyon)"
+
+msgid "DVI - Dual Link (Hi-Color)"
+msgstr "DVI — doble na link (mataas na lalim ng kulay)"
+
+msgid "DVI for Consumer Electronics"
+msgstr "DVI para sa consumer electronics"
+
+msgid "PnD"
+msgstr "PnD"
+
+msgid "DFP"
+msgstr "DFP"
+
+msgid "OpenLDI - Single Link"
+msgstr "OpenLDI — isang link"
+
+msgid "OpenLDI - Dual Link"
+msgstr "OpenLDI — doble na link"
+
+msgid "OpenLDI for Consumer Electronics"
+msgstr "OpenLDI para sa consumer electronics"
+
+msgid "reserved"
+msgstr "nakalaan"
+
+msgid "LPCM"
+msgstr "LPCM"
+
+msgid "AC-3"
+msgstr "AC-3"
+
+msgid "MPEG1 (layers 1 and 2)"
+msgstr "MPEG1 (patong 1 at 2)"
+
+msgid "MPEG1 layer 3"
+msgstr "MPEG1 patong 3"
+
+msgid "MPEG2"
+msgstr "MPEG2"
+
+msgid "AAC"
+msgstr "AAC"
+
+msgid "DTS"
+msgstr "DTS"
+
+msgid "ATRAC"
+msgstr "ATRAC"
+
+msgid "DSD"
+msgstr "DSD"
+
+msgid "DD+"
+msgstr "DD+"
+
+msgid "DTS-HD"
+msgstr "DTS-HD"
+
+msgid "MLP/Dolby TrueHD"
+msgstr "MLP/Dolby TrueHD"
+
+msgid "DST Audio"
+msgstr "DST Audio"
+
+msgid "WMA Pro"
+msgstr "WMA Pro"
+
+msgid "unknown type"
+msgstr "hindi kilalang uri"
+
+msgid "audio"
+msgstr "audio"
+
+msgid "video"
+msgstr "video"
+
+msgid "vendor specific"
+msgstr "partikular sa tagagawa"
+
+msgid "speaker allocation"
+msgstr "paglalaan ng speaker"
+
+msgid "Product Identification (1.x)"
+msgstr "Pagkakakilanlan ng Produkto (1.x)"
+
+msgid "Display Parameters (1.x)"
+msgstr "Mga Parametro ng Display (1.x)"
+
+msgid "Color Characteristics (1.x)"
+msgstr "Mga Katangian ng Kulay (1.x)"
+
+msgid "Type I Timing - Detailed (1.x)"
+msgstr "Detalyadong Timing Uri I (1.x)"
+
+msgid "Type II Timing - Detailed (1.x)"
+msgstr "Detalyadong Timing Uri II (1.x)"
+
+msgid "Type III Timing - Short (1.x)"
+msgstr "Pinaikling Timing Uri III (1.x)"
+
+msgid "Type IV Timing - DMT ID Code (1.x)"
+msgstr "Timing Uri IV — DMT ID Code (1.x)"
+
+msgid "VESA Timing Standard (1.x)"
+msgstr "Pamantayan ng Timing VESA (1.x)"
+
+msgid "CEA Timing Standard (1.x)"
+msgstr "Pamantayan ng Timing CEA (1.x)"
+
+msgid "Video Timing Range (1.x)"
+msgstr "Saklaw ng mga Timing ng Video (1.x)"
+
+msgid "Product Serial Number (1.x)"
+msgstr "Numero ng Serye ng Produkto (1.x)"
+
+msgid "General Purpose ASCII String (1.x)"
+msgstr "ASCII String ng Pangkalahatang Paggamit (1.x)"
+
+msgid "Display Device Data (1.x)"
+msgstr "Data ng Device ng Pagpapakita (1.x)"
+
+msgid "Interface Power Sequencing (1.x)"
+msgstr "Pagkakasunod ng Kapangyarihan ng Interface (1.x)"
+
+msgid "Transfer Characteristics (1.x)"
+msgstr "Mga Katangian ng Pagpapadala (1.x)"
+
+msgid "Display Interface Data (1.x)"
+msgstr "Data ng Interface ng Display (1.x)"
+
+msgid "Stereo Display Interface (1.x)"
+msgstr "Interface ng Stereoscopic na Display (1.x)"
+
+msgid "Type V Timing - Short (1.x)"
+msgstr "Pinaikling Timing Uri V (1.x)"
+
+msgid "Tiled Display Topology (1.x)"
+msgstr "Topolohiya ng Display na Tile (1.x)"
+
+msgid "Type VI Timing - Detailed (1.x)"
+msgstr "Detalyadong Timing Uri VI (1.x)"
+
+msgid "Vendor specific (1.x)"
+msgstr "Partikular sa Tagagawa (1.x)"
+
+msgid "Product Identification"
+msgstr "Pagkakakilanlan ng Produkto"
+
+msgid "Display Parameters"
+msgstr "Mga Parametro ng Display"
+
+msgid "Type VII - Detailed Timing"
+msgstr "Uri VII — detalyadong timing"
+
+msgid "Type VIII - Enumerated Timing Code"
+msgstr "Uri VIII — binilang na code ng timing"
+
+msgid "Type IX - Formula-based Timing"
+msgstr "Uri IX — timing na batay sa pormula"
+
+msgid "Dynamic Video Timing Range Limits"
+msgstr "Mga Hangganan ng Dinamiko na Saklaw ng mga Timing ng Video"
+
+msgid "Display Interface Features"
+msgstr "Mga Katangian ng Interface ng Display"
+
+msgid "Stereo Display Interface"
+msgstr "Interface ng Stereoscopic na Display"
+
+msgid "Tiled Display Topology"
+msgstr "Topolohiya ng Display na Tile"
+
+msgid "ContainerID"
+msgstr "ContainerID"
+
+msgid "Vendor specific"
+msgstr "Partikular sa Tagagawa"
+
+msgid "CTA DisplayID"
+msgstr "CTA DisplayID"
+
+msgid "timing extension"
+msgstr "pagpapalawak ng timing"
+
+msgid "EIA/CEA-861 extension (CEA-EXT)"
+msgstr "Pagpapalawak ng EIA/CEA-861 (CEA-EXT)"
+
+msgid "Video Timing Block extension (VTB-EXT)"
+msgstr "Pagpapalawak ng Bloke ng mga Timing ng Video (VTB-EXT)"
+
+msgid "EDID 2.0 extension"
+msgstr "Pagpapalawak ng EDID 2.0"
+
+msgid "Display Information extension (DI-EXT)"
+msgstr "Pagpapalawak ng Impormasyon ng Display (DI-EXT)"
+
+msgid "Localized String extension (LS-EXT)"
+msgstr "Pagpapalawak ng mga Naka-locate na String (LS-EXT)"
+
+msgid "Digital Packet Video Link extension (DPVL-EXT)"
+msgstr "Pagpapalawak ng Digital na Packet na Koneksyon ng Video (DPVL-EXT)"
+
+msgid "DisplayID"
+msgstr "DisplayID"
+
+msgid "display transfer characteristics data block"
+msgstr "bloke ng data ng mga katangian ng pagpapadala ng display"
+
+msgid "extension block map"
+msgstr "pagmamapa ng mga bloke ng pagpapalawak"
+
+msgid "manufacturer-defined extension/display device data block"
+msgstr "bloke ng data na tinukoy ng tagagawa para sa pagpapalawak/device ng pagpapakita"
+
+msgid "unknown block type"
+msgstr "hindi kilalang uri ng bloke"
+
+msgid "display serial number"
+msgstr "numero ng serye ng display"
+
+msgid "unspecified text"
+msgstr "hindi tinukoy na teksto"
+
+msgid "display range limits"
+msgstr "mga hangganan ng saklaw ng display"
+
+msgid "display name"
+msgstr "pangalan ng display"
+
+msgid "additional white point"
+msgstr "karagdagang puting punto"
+
+msgid "additional standard timing identifiers"
+msgstr "karagdagang pagkakakilanlan ng mga pamantayang timing"
+
+msgid "Display Color Management"
+msgstr "Pamamahala ng Kulay ng Display"
+
+msgid "CVT 3-byte timing codes"
+msgstr "Mga Code ng Timing CVT na 3 Byte"
+
+msgid "additional standard timing"
+msgstr "karagdagang pamantayang timing"
+
+msgid "dummy"
+msgstr "padding"
+
+msgid "manufacturer reserved descriptor"
+msgstr "deskriptor na nakalaan ng tagagawa"
+
+msgid "detailed timing descriptor"
+msgstr "detalyadong deskriptor ng timing"
+
+msgid "-bit"
+msgstr "-bit"
+
+msgid "kbps"
+msgstr "kbit/s"
+
+msgid "Front left and right"
+msgstr "Harap Kaliwa at Kanan"
+
+msgid "Low-frequency effects"
+msgstr "Mga Epekto ng Mababang Prekwensiya"
+
+msgid "Front center"
+msgstr "Harap Gitna"
+
+msgid "Rear left and right"
+msgstr "Likod Kaliwa at Kanan"
+
+msgid "Rear center"
+msgstr "Likod Gitna"
+
+msgid "Hz"
+msgstr "Hz"
+
+msgid "cm"
+msgstr "cm"
+
+#, c-format
+msgid "model year %d"
+msgstr "taon ng paggawa %d"
+
+#, c-format
+msgid "week %d of %d"
+msgstr "linggo %d ng %d"

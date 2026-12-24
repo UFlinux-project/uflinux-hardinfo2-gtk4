@@ -5164,297 +5164,355 @@ msgstr ""
 "Adatbázisok letöltése a HardInfo2 programból. A hardver részletei és a "
 "benchmark eredmények ezen a számítógépen maradnak."
 
-#~ msgid "Error"
-#~ msgstr "Hiba"
+msgid "VESA EDID"
+msgstr "VESA EDID"
 
-#~ msgid "Warning"
-#~ msgstr "Figyelem!"
+msgid "VESA E-EDID"
+msgstr "VESA E-EDID"
 
-#~ msgid "Fatal Error"
-#~ msgstr "Végzetes hiba"
+msgid "EIA/CEA-861"
+msgstr "EIA/CEA-861"
 
-#~ msgid "user note attached to benchmark results. Group-MachineName-ServerReq"
-#~ msgstr ""
-#~ "Felhasználói megjegyzés a teljesítményteszt eredményeihez csatolva. "
-#~ "Csoport-Gépenv-Szerverigény"
+msgid "VESA DisplayID"
+msgstr "VESA DisplayID"
 
-#~ msgid ""
-#~ "User Note invalid (letters+numbers Group-MachineName-ServerReq)\n"
-#~ "User Note params are optional and usernote can be left blank.\n"
-#~ "Have only a group, group-MachineName and also a special request to server "
-#~ "for the return benchmark data from server\n"
-#~ msgstr ""
-#~ "Felhasználói megjegyzés: érvénytelen (betűk+számok, csoport-gépenv-"
-#~ "szerverigény)\n"
-#~ "A felhasználói megjegyzés paraméterei opcionálisak, és a felhasználói "
-#~ "megjegyzés mező üresen is hagyható.\n"
-#~ "Csak egy csoport, egy csoport-gépenv, valamint egy különleges kérés a "
-#~ "szerver felé, hogy a szerver adja vissza a teljesítményadatokat\n"
+msgid "VESA DisplayID 2.0"
+msgstr "VESA DisplayID 2.0"
 
-#~ msgid "Check Update Version"
-#~ msgstr "Ellenőrizze a frissítés verzióját"
+msgid "unknown"
+msgstr "ismeretlen"
 
-#~ msgid "System Information and Benchmark"
-#~ msgstr "Rendszer-információ és teljesítménymérés"
+msgid "VESA EDID ETB"
+msgstr "VESA EDID ETB"
 
-#~ msgid ""
-#~ "HardInfo2 is free software; you can redistribute it and/or modify it "
-#~ "under the terms of the GNU General Public License as published by the "
-#~ "Free Software Foundation, version 2 or later.\n"
-#~ "\n"
-#~ "This program is distributed in the hope that it will be useful, but "
-#~ "WITHOUT ANY WARRANTY; without even the implied warranty of "
-#~ "MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General "
-#~ "Public License for more details.\n"
-#~ "\n"
-#~ "You should have received a copy of the GNU General Public License along "
-#~ "with this program; if not, write to the Free Software Foundation, Inc., "
-#~ "51 Franklin St, Fifth Floor, Boston, MA  02110-1301 USA"
-#~ msgstr ""
-#~ "A HardInfo2 ingyenes szoftver; terjesztheti és/vagy módosíthatja a GNU "
-#~ "általános nyilvános licenc feltételei szerint, amelyet a Free Software "
-#~ "Foundation tett közzé, 2. vagy újabb verzióban.\n"
-#~ "\n"
-#~ "Ez a program azzal a reménnyel kerül terjesztésre, hogy hasznos lesz, de "
-#~ "BÁRMILYEN GARANCIA NÉLKÜL; még a kereskedelmi forgalomra alkalmasságra "
-#~ "vagy egy adott célra való alkalmasságra vonatkozó hallgatólagos garancia "
-#~ "nélkül is. További részletekért tekintse meg a GNU általános nyilvános "
-#~ "licencet.\n"
-#~ "\n"
-#~ "A GNU általános nyilvános licenc egy példányát a programmal együtt "
-#~ "kellett volna kapnia; ha ez nem történt meg, írjon a Free Software "
-#~ "Foundation, Inc.-nek, 51 Franklin St, Fifth Floor, Boston, MA 02110-1301 "
-#~ "USA címre"
+msgid "VESA EDID STD"
+msgstr "VESA EDID STD"
 
-#~ msgid "_Synchronize"
-#~ msgstr "Fel_töltés"
+msgid "VESA EDID DTD"
+msgstr "VESA EDID DTD"
 
-#~ msgid "HardInfo2 _Web Site"
-#~ msgstr "HardInfo2 – weboldal"
+msgid "EIA/CEA-861 DTD"
+msgstr "EIA/CEA-861 DTD"
 
-#~ msgid "_Help - User Guide"
-#~ msgstr "Súgó – Felhasználói kézikönyv"
+msgid "EIA/CEA-861 SVD"
+msgstr "EIA/CEA-861 SVD"
 
-#~ msgid "_Update HardInfo2"
-#~ msgstr "_Frissítse a HardInfo2-t_"
+msgid "DisplayID Type I"
+msgstr "DisplayID típus I"
 
-#~ msgid "_About HardInfo2"
-#~ msgstr "_Névjegy"
+msgid "DisplayID Type VI"
+msgstr "DisplayID típus VI"
 
-#~ msgid "Synchronize"
-#~ msgstr "Feltöltés"
+msgid "DisplayID Type VII"
+msgstr "DisplayID típus VII"
 
-#~ msgid "Search"
-#~ msgstr "Keresés"
+msgid "undefined"
+msgstr "nem meghatározott"
 
-#~ msgid "Save File"
-#~ msgstr "Fájl mentése"
+msgid "DVI"
+msgstr "DVI"
 
-#~ msgid "Cannot create ReportContext. Programming bug?"
-#~ msgstr "Nem lehet létrehozni a ReportContext objektumot. Programozási hiba?"
+msgid "HDMIa"
+msgstr "HDMIa"
 
-#~ msgid "_No"
-#~ msgstr "_Nem"
+msgid "HDMIb"
+msgstr "HDMIb"
 
-#~ msgid "_Open"
-#~ msgstr "_Megnyitás"
+msgid "MDDI"
+msgstr "MDDI"
 
-#~ msgid "Open the report with your web browser?"
-#~ msgstr "Megnyitja a jelentést böngészőben?"
+msgid "DisplayPort"
+msgstr "DisplayPort"
 
-#~ msgid "Generating report..."
-#~ msgstr "Jelentés létrehozása..."
+msgid "DVI - Single Link"
+msgstr "DVI — egyes csatorna"
 
-#~ msgid "Report saved."
-#~ msgstr "A jelentés mentve."
+msgid "DVI - Dual Link (Hi-Resolution)"
+msgstr "DVI — dupla csatorna (magas felbontás)"
 
-#~ msgid "Error while creating the report."
-#~ msgstr "Hiba történt a jelentés létrehozása közben."
+msgid "DVI - Dual Link (Hi-Color)"
+msgstr "DVI — dupla csatorna (magas színmélység)"
 
-#~ msgid ""
-#~ "<big><b>Generate Report</b></big>\n"
-#~ "Please choose the information that you wish to view in your report:"
-#~ msgstr ""
-#~ "<big><b>Jelentés készítése a rendszerről</b></big>\n"
-#~ "Kérem, válassza ki mely elemek szerepeljenek a jelentésben:"
+msgid "DVI for Consumer Electronics"
+msgstr "DVI fogyasztói elektronikához"
 
-#~ msgid "Select _None"
-#~ msgstr "Egyik _sem"
+msgid "PnD"
+msgstr "PnD"
 
-#~ msgid "Select _All"
-#~ msgstr "_Összes"
+msgid "DFP"
+msgstr "DFP"
 
-#~ msgid "_Cancel"
-#~ msgstr "_Mégse"
+msgid "OpenLDI - Single Link"
+msgstr "OpenLDI — egyes csatorna"
 
-#~ msgid "_Generate"
-#~ msgstr "_Létrehozás"
+msgid "OpenLDI - Dual Link"
+msgstr "OpenLDI — dupla csatorna"
 
-#~ msgid "Enter text to search, double-click to select all"
-#~ msgstr ""
-#~ "Írja be a keresni kívánt szöveget, duplakattintással jelölheti ki az "
-#~ "összeset"
+msgid "OpenLDI for Consumer Electronics"
+msgstr "OpenLDI fogyasztói elektronikához"
 
-#~ msgid "Search not available"
-#~ msgstr "A keresés jelenleg nem elérhető"
+msgid "reserved"
+msgstr "lefogalt"
+
+msgid "LPCM"
+msgstr "LPCM"
+
+msgid "AC-3"
+msgstr "AC-3"
+
+msgid "MPEG1 (layers 1 and 2)"
+msgstr "MPEG1 (1. és 2. réteg)"
+
+msgid "MPEG1 layer 3"
+msgstr "MPEG1 3. réteg"
+
+msgid "MPEG2"
+msgstr "MPEG2"
+
+msgid "AAC"
+msgstr "AAC"
+
+msgid "DTS"
+msgstr "DTS"
+
+msgid "ATRAC"
+msgstr "ATRAC"
+
+msgid "DSD"
+msgstr "DSD"
+
+msgid "DD+"
+msgstr "DD+"
+
+msgid "DTS-HD"
+msgstr "DTS-HD"
+
+msgid "MLP/Dolby TrueHD"
+msgstr "MLP/Dolby TrueHD"
+
+msgid "DST Audio"
+msgstr "DST Audio"
+
+msgid "WMA Pro"
+msgstr "WMA Pro"
+
+msgid "unknown type"
+msgstr "ismeretlen típus"
+
+msgid "audio"
+msgstr "hang"
+
+msgid "video"
+msgstr "videó"
+
+msgid "vendor specific"
+msgstr "gyártóspecifikus"
+
+msgid "speaker allocation"
+msgstr "hangszórókiosztás"
+
+msgid "Product Identification (1.x)"
+msgstr "Termékazonosító (1.x)"
+
+msgid "Display Parameters (1.x)"
+msgstr "Megjelenítő paraméterei (1.x)"
+
+msgid "Color Characteristics (1.x)"
+msgstr "Színjellemzők (1.x)"
+
+msgid "Type I Timing - Detailed (1.x)"
+msgstr "Részletes időzítés I. típus (1.x)"
+
+msgid "Type II Timing - Detailed (1.x)"
+msgstr "Részletes időzítés II. típus (1.x)"
+
+msgid "Type III Timing - Short (1.x)"
+msgstr "Rövidített időzítés III. típus (1.x)"
+
+msgid "Type IV Timing - DMT ID Code (1.x)"
+msgstr "Időzítés IV. típus — DMT-kód (1.x)"
+
+msgid "VESA Timing Standard (1.x)"
+msgstr "VESA időzítési szabvány (1.x)"
+
+msgid "CEA Timing Standard (1.x)"
+msgstr "CEA időzítési szabvány (1.x)"
+
+msgid "Video Timing Range (1.x)"
+msgstr "Videó időzítési tartománya (1.x)"
+
+msgid "Product Serial Number (1.x)"
+msgstr "Termék sorozatszáma (1.x)"
+
+msgid "General Purpose ASCII String (1.x)"
+msgstr "Általános célú ASCII-karakterlánc (1.x)"
+
+msgid "Display Device Data (1.x)"
+msgstr "Megjelenítő eszköz adatai (1.x)"
+
+msgid "Interface Power Sequencing (1.x)"
+msgstr "Az interfész tápellátási sorrendje (1.x)"
+
+msgid "Transfer Characteristics (1.x)"
+msgstr "Átviteli jellemzők (1.x)"
+
+msgid "Display Interface Data (1.x)"
+msgstr "A megjelenítő interfész adatai (1.x)"
+
+msgid "Stereo Display Interface (1.x)"
+msgstr "Sztereoszkopikus megjelenítő interfésze (1.x)"
+
+msgid "Type V Timing - Short (1.x)"
+msgstr "Rövidített időzítés V. típus (1.x)"
+
+msgid "Tiled Display Topology (1.x)"
+msgstr "Mozaikos megjelenítő topológiája (1.x)"
+
+msgid "Type VI Timing - Detailed (1.x)"
+msgstr "Részletes időzítés VI. típus (1.x)"
+
+msgid "Vendor specific (1.x)"
+msgstr "Gyártóspecifikus (1.x)"
+
+msgid "Product Identification"
+msgstr "Termékazonosító"
+
+msgid "Display Parameters"
+msgstr "Megjelenítő paraméterei"
+
+msgid "Type VII - Detailed Timing"
+msgstr "VII. típus — részletes időzítés"
+
+msgid "Type VIII - Enumerated Timing Code"
+msgstr "VIII. típus — felsorolt időzítési kód"
+
+msgid "Type IX - Formula-based Timing"
+msgstr "IX. típus — képlet alapú időzítés"
+
+msgid "Dynamic Video Timing Range Limits"
+msgstr "A videó időzítések dinamikus tartományának korlátai"
+
+msgid "Display Interface Features"
+msgstr "A megjelenítő interfészének képességei"
+
+msgid "Stereo Display Interface"
+msgstr "Sztereoszkopikus megjelenítő interfésze"
+
+msgid "Tiled Display Topology"
+msgstr "Mozaikos megjelenítő topológiája"
+
+msgid "ContainerID"
+msgstr "ContainerID"
+
+msgid "Vendor specific"
+msgstr "Gyártóspecifikus"
+
+msgid "CTA DisplayID"
+msgstr "CTA DisplayID"
+
+msgid "timing extension"
+msgstr "időzítés-kiterjesztés"
+
+msgid "EIA/CEA-861 extension (CEA-EXT)"
+msgstr "EIA/CEA-861 kiterjesztés (CEA-EXT)"
+
+msgid "Video Timing Block extension (VTB-EXT)"
+msgstr "Videó időzítési blokk kiterjesztés (VTB-EXT)"
+
+msgid "EDID 2.0 extension"
+msgstr "EDID 2.0 kiterjesztés"
+
+msgid "Display Information extension (DI-EXT)"
+msgstr "Megjelenítési információk kiterjesztése (DI-EXT)"
+
+msgid "Localized String extension (LS-EXT)"
+msgstr "Lokalizált karakterláncok kiterjesztése (LS-EXT)"
+
+msgid "Digital Packet Video Link extension (DPVL-EXT)"
+msgstr "Digitális csomagolt videó kapcsolat kiterjesztés (DPVL-EXT)"
+
+msgid "DisplayID"
+msgstr "DisplayID"
+
+msgid "display transfer characteristics data block"
+msgstr "a megjelenítő átviteli jellemzőinek adatblokkja"
+
+msgid "extension block map"
+msgstr "kiterjesztési blokkok leképezése"
+
+msgid "manufacturer-defined extension/display device data block"
+msgstr "a gyártó által meghatározott kiterjesztési/megjelenítő eszköz adatblokk"
+
+msgid "unknown block type"
+msgstr "ismeretlen blokktípus"
+
+msgid "display serial number"
+msgstr "a megjelenítő sorozatszáma"
+
+msgid "unspecified text"
+msgstr "meg nem határozott szöveg"
+
+msgid "display range limits"
+msgstr "a megjelenítő tartományának korlátai"
+
+msgid "display name"
+msgstr "a megjelenítő neve"
+
+msgid "additional white point"
+msgstr "kiegészítő fehérpont"
+
+msgid "additional standard timing identifiers"
+msgstr "szabványos időzítések kiegészítő azonosítói"
+
+msgid "Display Color Management"
+msgstr "A megjelenítő színkezelése"
+
+msgid "CVT 3-byte timing codes"
+msgstr "3 bájtos CVT időzítési kódok"
+
+msgid "additional standard timing"
+msgstr "kiegészítő szabványos időzítés"
+
+msgid "dummy"
+msgstr "kitöltés"
+
+msgid "manufacturer reserved descriptor"
+msgstr "gyártó által lefoglalt leíró"
+
+msgid "detailed timing descriptor"
+msgstr "részletes időzítés leíró"
+
+msgid "-bit"
+msgstr "-bit"
+
+msgid "kbps"
+msgstr "kbit/s"
+
+msgid "Front left and right"
+msgstr "Első bal és jobb"
+
+msgid "Low-frequency effects"
+msgstr "Alacsony frekvenciás hatások"
+
+msgid "Front center"
+msgstr "Első középső"
+
+msgid "Rear left and right"
+msgstr "Hátsó bal és jobb"
+
+msgid "Rear center"
+msgstr "Hátsó középső"
+
+msgid "Hz"
+msgstr "Hz"
+
+msgid "cm"
+msgstr "cm"
 
 #, c-format
-#~ msgid "%s - System Information and Benchmark"
-#~ msgstr "%s – Rendszerinformációk és teljesítményteszt"
+msgid "model year %d"
+msgstr "gyártási év %d"
 
 #, c-format
-#~ msgid ""
-#~ "<b>Hardinfo2 not packaged correctly</b>\n"
-#~ "\n"
-#~ "Missing packages:\n"
-#~ "\n"
-#~ "%s\n"
-#~ "\n"
-#~ "Please fix by installing manually"
-#~ msgstr ""
-#~ "<b>A Hardinfo2 csomag nem lett megfelelően csomagolva</b>\n"
-#~ "\n"
-#~ "Hiányzó csomagok:\n"
-#~ "\n"
-#~ "%s\n"
-#~ "\n"
-#~ "Kérjük, javítsa a problémát manuális telepítéssel"
-
-#~ msgid "Copy selected row"
-#~ msgstr "Másold a kiválasztott sort"
-
-#~ msgid "Copy all rows"
-#~ msgstr "Másold ki az összes sort"
-
-#~ msgid "Copy all text"
-#~ msgstr "Másold ki az összes szöveget"
-
-#, c-format
-#~ msgid "<b>%s → Summary</b>"
-#~ msgstr "<b>%s → Összegzés</b>"
-
-#~ msgid "Updating..."
-#~ msgstr "Frissítés..."
-
-#~ msgid ""
-#~ "<big><b>Synchronize with Central Database</b></big>\n"
-#~ "The following information may be synchronized\n"
-#~ "with the HardInfo2 central database."
-#~ msgstr ""
-#~ "<big><b>Hardveradatok feltöltése központi adatbázisba</b></big>\n"
-#~ "Az alábbi adatok kerülnek feltöltésre a HardInfo2 adatbázisába."
-
-#~ msgid ""
-#~ "<big><b>Synchronizing</b></big>\n"
-#~ "This may take some time."
-#~ msgstr ""
-#~ "<big><b>Feltöltés</b></big>\n"
-#~ "Ez eltarthat egy ideig."
-
-#~ msgid "(canceled)"
-#~ msgstr "(megszakítva)"
-
-#~ msgid "(failed)"
-#~ msgstr "(sikertelen)"
-
-#~ msgid "Send benchmark results"
-#~ msgstr "Küldje el a teszteredményeket!"
-
-#~ msgid "User Note "
-#~ msgstr "Felhasználói megjegyzés"
-
-#~ msgid "Leave it default/blank or see "
-#~ msgstr "Hagyd az alapértelmezett/üres értéket, vagy nézd meg"
-
-#~ msgid "User Guide"
-#~ msgstr "Felhasználói kézikönyv"
-
-#~ msgid "Privacy Policy"
-#~ msgstr "Adatvédelmi irányelv"
-
-#, c-format
-#~ msgid "Synchronizing: %s"
-#~ msgstr "Szinkronizálás: %s"
-
-#, c-format
-#~ msgid "Benchmarking: <b>%s</b>."
-#~ msgstr "Összehasonlító elemzés: <b>%s</b>."
-
-#, c-format
-#~ msgid "Benchmarking: %s"
-#~ msgstr "Összehasonlító teszt: %s"
-
-#~ msgid ""
-#~ "Please do not move your mouse\n"
-#~ "or press any keys."
-#~ msgstr ""
-#~ "Kérjük, ne mozgassa az egeret, és ne nyomjon le semmilyen billentyűt."
-
-#~ msgid "Receive benchmark results"
-#~ msgstr "Érkeznek a teszteredmények"
-
-#~ msgid "Generate _Report"
-#~ msgstr "_Jelentés"
-
-#~ msgid "Synchronize on startup"
-#~ msgstr "Feltöltés indításkor"
-
-#~ msgid "_Side Panel"
-#~ msgstr "_Oldalsáv_"
-
-#~ msgid "_Toolbar"
-#~ msgstr "_Eszköztár"
-
-#~ msgid "_Theme"
-#~ msgstr "Téma"
-
-#~ msgid "Disable Theme"
-#~ msgstr "A téma kikapcsolása"
-
-#~ msgid "Theme Motherboard"
-#~ msgstr "Téma: Alaplap"
-
-#~ msgid "Theme Graffiti"
-#~ msgstr "Téma: Graffiti"
-
-#~ msgid "Theme Anime PC"
-#~ msgstr "Téma: Anime, Számítógép"
-
-#~ msgid "Theme Tux Star"
-#~ msgstr "Téma: Tux csillag"
-
-#~ msgid "Theme PixArt"
-#~ msgstr "Téma: PixArt"
-
-#~ msgid "Theme Silicon"
-#~ msgstr "Téma: Szilícium"
-
-#~ msgid "_Information"
-#~ msgstr "_Információ"
-
-#~ msgid "_View"
-#~ msgstr "_Nézet"
-
-#~ msgid "_Help"
-#~ msgstr "_Súgó"
-
-#~ msgid "Report"
-#~ msgstr "Jelentés"
-
-#~ msgid "Update"
-#~ msgstr "Frissítés"
-
-#~ msgid "_Save"
-#~ msgstr "_Mentés"
-
-#~ msgid "Picture copied to clipboard"
-#~ msgstr "A kép másolva a vágólapra"
-
-#~ msgid "Could not capture picture"
-#~ msgstr "A kép nem készült el"
-
-#~ msgid "Copy as picture"
-#~ msgstr "Másolás képként"
-
-#~ msgid "Stop"
-#~ msgstr "Megszakítás"
+msgid "week %d of %d"
+msgstr "%d. hét, %d"

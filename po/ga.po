@@ -5194,3 +5194,356 @@ msgid ""
 msgstr ""
 "Íoslódáil bunachair shonraí ó HardInfo2. Fanann sonraí crua-earraí agus "
 "torthaí tagarmharc ar an ríomhaire seo."
+
+msgid "VESA EDID"
+msgstr "VESA EDID"
+
+msgid "VESA E-EDID"
+msgstr "VESA E-EDID"
+
+msgid "EIA/CEA-861"
+msgstr "EIA/CEA-861"
+
+msgid "VESA DisplayID"
+msgstr "VESA DisplayID"
+
+msgid "VESA DisplayID 2.0"
+msgstr "VESA DisplayID 2.0"
+
+msgid "unknown"
+msgstr "anaithnid"
+
+msgid "VESA EDID ETB"
+msgstr "VESA EDID ETB"
+
+msgid "VESA EDID STD"
+msgstr "VESA EDID STD"
+
+msgid "VESA EDID DTD"
+msgstr "VESA EDID DTD"
+
+msgid "EIA/CEA-861 DTD"
+msgstr "EIA/CEA-861 DTD"
+
+msgid "EIA/CEA-861 SVD"
+msgstr "EIA/CEA-861 SVD"
+
+msgid "DisplayID Type I"
+msgstr "Cineál DisplayID I"
+
+msgid "DisplayID Type VI"
+msgstr "Cineál DisplayID VI"
+
+msgid "DisplayID Type VII"
+msgstr "Cineál DisplayID VII"
+
+msgid "undefined"
+msgstr "neamhaithe"
+
+msgid "DVI"
+msgstr "DVI"
+
+msgid "HDMIa"
+msgstr "HDMIa"
+
+msgid "HDMIb"
+msgstr "HDMIb"
+
+msgid "MDDI"
+msgstr "MDDI"
+
+msgid "DisplayPort"
+msgstr "DisplayPort"
+
+msgid "DVI - Single Link"
+msgstr "DVI — aon nasc"
+
+msgid "DVI - Dual Link (Hi-Resolution)"
+msgstr "DVI — dúbailte nasc (taifeach ard)"
+
+msgid "DVI - Dual Link (Hi-Color)"
+msgstr "DVI — dúbailte nasc (doimhneacht datha ard)"
+
+msgid "DVI for Consumer Electronics"
+msgstr "DVI le haghaidh leictreonaics tomhaltóra"
+
+msgid "PnD"
+msgstr "PnD"
+
+msgid "DFP"
+msgstr "DFP"
+
+msgid "OpenLDI - Single Link"
+msgstr "OpenLDI — aon nasc"
+
+msgid "OpenLDI - Dual Link"
+msgstr "OpenLDI — dúbailte nasc"
+
+msgid "OpenLDI for Consumer Electronics"
+msgstr "OpenLDI le haghaidh leictreonaics tomhaltóra"
+
+msgid "reserved"
+msgstr "coinnithe"
+
+msgid "LPCM"
+msgstr "LPCM"
+
+msgid "AC-3"
+msgstr "AC-3"
+
+msgid "MPEG1 (layers 1 and 2)"
+msgstr "MPEG1 (sraitheanna 1 agus 2)"
+
+msgid "MPEG1 layer 3"
+msgstr "MPEG1 sraith 3"
+
+msgid "MPEG2"
+msgstr "MPEG2"
+
+msgid "AAC"
+msgstr "AAC"
+
+msgid "DTS"
+msgstr "DTS"
+
+msgid "ATRAC"
+msgstr "ATRAC"
+
+msgid "DSD"
+msgstr "DSD"
+
+msgid "DD+"
+msgstr "DD+"
+
+msgid "DTS-HD"
+msgstr "DTS-HD"
+
+msgid "MLP/Dolby TrueHD"
+msgstr "MLP/Dolby TrueHD"
+
+msgid "DST Audio"
+msgstr "DST Audio"
+
+msgid "WMA Pro"
+msgstr "WMA Pro"
+
+msgid "unknown type"
+msgstr "cineál anaithnid"
+
+msgid "audio"
+msgstr "fuaim"
+
+msgid "video"
+msgstr "físeán"
+
+msgid "vendor specific"
+msgstr "sonrach don monaróir"
+
+msgid "speaker allocation"
+msgstr "leithdháileadh callairí"
+
+msgid "Product Identification (1.x)"
+msgstr "Aitheantas an táirge (1.x)"
+
+msgid "Display Parameters (1.x)"
+msgstr "Paraiméadair an scáileáin (1.x)"
+
+msgid "Color Characteristics (1.x)"
+msgstr "Tréithe datha (1.x)"
+
+msgid "Type I Timing - Detailed (1.x)"
+msgstr "Uainiú mionsonraithe cineál I (1.x)"
+
+msgid "Type II Timing - Detailed (1.x)"
+msgstr "Uainiú mionsonraithe cineál II (1.x)"
+
+msgid "Type III Timing - Short (1.x)"
+msgstr "Uainiú giorraithe cineál III (1.x)"
+
+msgid "Type IV Timing - DMT ID Code (1.x)"
+msgstr "Uainiú cineál IV — cód DMT (1.x)"
+
+msgid "VESA Timing Standard (1.x)"
+msgstr "Caighdeán uainithe VESA (1.x)"
+
+msgid "CEA Timing Standard (1.x)"
+msgstr "Caighdeán uainithe CEA (1.x)"
+
+msgid "Video Timing Range (1.x)"
+msgstr "Raon uainithe físe (1.x)"
+
+msgid "Product Serial Number (1.x)"
+msgstr "Uimhir shraith an táirge (1.x)"
+
+msgid "General Purpose ASCII String (1.x)"
+msgstr "Teaghrán ASCII úsáide ginearálta (1.x)"
+
+msgid "Display Device Data (1.x)"
+msgstr "Sonraí an ghléis taispeána (1.x)"
+
+msgid "Interface Power Sequencing (1.x)"
+msgstr "Seicheamh soláthair cumhachta an chomhéadain (1.x)"
+
+msgid "Transfer Characteristics (1.x)"
+msgstr "Tréithe tarchurtha (1.x)"
+
+msgid "Display Interface Data (1.x)"
+msgstr "Sonraí comhéadain an scáileáin (1.x)"
+
+msgid "Stereo Display Interface (1.x)"
+msgstr "Comhéadan scáileáin steiréascóipigh (1.x)"
+
+msgid "Type V Timing - Short (1.x)"
+msgstr "Uainiú giorraithe cineál V (1.x)"
+
+msgid "Tiled Display Topology (1.x)"
+msgstr "Topagrafaíocht scáileáin tílipéid (1.x)"
+
+msgid "Type VI Timing - Detailed (1.x)"
+msgstr "Uainiú mionsonraithe cineál VI (1.x)"
+
+msgid "Vendor specific (1.x)"
+msgstr "Sonrach don monaróir (1.x)"
+
+msgid "Product Identification"
+msgstr "Aitheantas an táirge"
+
+msgid "Display Parameters"
+msgstr "Paraiméadair an scáileáin"
+
+msgid "Type VII - Detailed Timing"
+msgstr "Cineál VII — uainiú mionsonraithe"
+
+msgid "Type VIII - Enumerated Timing Code"
+msgstr "Cineál VIII — cód uainithe enaimnithe"
+
+msgid "Type IX - Formula-based Timing"
+msgstr "Cineál IX — uainiú bunaithe ar fhoirmle"
+
+msgid "Dynamic Video Timing Range Limits"
+msgstr "Teorainneacha raon dinimiciúil uainithe físe"
+
+msgid "Display Interface Features"
+msgstr "Gnéithe comhéadain an scáileáin"
+
+msgid "Stereo Display Interface"
+msgstr "Comhéadan scáileáin steiréascóipigh"
+
+msgid "Tiled Display Topology"
+msgstr "Topagrafaíocht scáileáin tílipéid"
+
+msgid "ContainerID"
+msgstr "ContainerID"
+
+msgid "Vendor specific"
+msgstr "Sonrach don monaróir"
+
+msgid "CTA DisplayID"
+msgstr "CTA DisplayID"
+
+msgid "timing extension"
+msgstr "leathnú uainithe"
+
+msgid "EIA/CEA-861 extension (CEA-EXT)"
+msgstr "Leathnú EIA/CEA-861 (CEA-EXT)"
+
+msgid "Video Timing Block extension (VTB-EXT)"
+msgstr "Leathnú bloic uainithe físe (VTB-EXT)"
+
+msgid "EDID 2.0 extension"
+msgstr "Leathnú EDID 2.0"
+
+msgid "Display Information extension (DI-EXT)"
+msgstr "Leathnú faisnéise scáileáin (DI-EXT)"
+
+msgid "Localized String extension (LS-EXT)"
+msgstr "Leathnú teaghrán logánaithe (LS-EXT)"
+
+msgid "Digital Packet Video Link extension (DPVL-EXT)"
+msgstr "Leathnú nasc físe digitiúil pacáite (DPVL-EXT)"
+
+msgid "DisplayID"
+msgstr "DisplayID"
+
+msgid "display transfer characteristics data block"
+msgstr "bloc sonraí tréithe tarchurtha an scáileáin"
+
+msgid "extension block map"
+msgstr "léarscáil bloc leathnú"
+
+msgid "manufacturer-defined extension/display device data block"
+msgstr "bloc sonraí sainithe ag an monaróir le haghaidh leathnú/gléas taispeána"
+
+msgid "unknown block type"
+msgstr "cineál bloic anaithnid"
+
+msgid "display serial number"
+msgstr "uimhir shraith an scáileáin"
+
+msgid "unspecified text"
+msgstr "téacs neamhshainithe"
+
+msgid "display range limits"
+msgstr "teorainneacha raon an scáileáin"
+
+msgid "display name"
+msgstr "ainm an scáileáin"
+
+msgid "additional white point"
+msgstr "pointe bána breise"
+
+msgid "additional standard timing identifiers"
+msgstr "aitheantóirí breise uainithe caighdeánach"
+
+msgid "Display Color Management"
+msgstr "Bainistíocht datha an scáileáin"
+
+msgid "CVT 3-byte timing codes"
+msgstr "Cóid uainithe CVT 3 bheart"
+
+msgid "additional standard timing"
+msgstr "uainiú caighdeánach breise"
+
+msgid "dummy"
+msgstr "iontachair"
+
+msgid "manufacturer reserved descriptor"
+msgstr "tuairisceoir coinnithe ag an monaróir"
+
+msgid "detailed timing descriptor"
+msgstr "tuairisceoir uainithe mionsonraithe"
+
+msgid "-bit"
+msgstr "-bit"
+
+msgid "kbps"
+msgstr "kbit/s"
+
+msgid "Front left and right"
+msgstr "Tosaigh clé agus deas"
+
+msgid "Low-frequency effects"
+msgstr "Maisíochtaí minicíochta ísle"
+
+msgid "Front center"
+msgstr "Tosaigh lár"
+
+msgid "Rear left and right"
+msgstr "Cúl clé agus deas"
+
+msgid "Rear center"
+msgstr "Cúl lár"
+
+msgid "Hz"
+msgstr "Hz"
+
+msgid "cm"
+msgstr "cm"
+
+#, c-format
+msgid "model year %d"
+msgstr "bliantean táirgthe %d"
+
+#, c-format
+msgid "week %d of %d"
+msgstr "seachtain %d den bhliain %d"

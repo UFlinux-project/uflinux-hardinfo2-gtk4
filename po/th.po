@@ -5117,3 +5117,356 @@ msgid ""
 msgstr ""
 "ดาวน์โหลดฐานข้อมูลจาก HardInfo2 "
 "รายละเอียดฮาร์ดแวร์และผลการทดสอบประสิทธิภาพจะยังคงอยู่ในคอมพิวเตอร์เครื่องนี้"
+
+msgid "VESA EDID"
+msgstr "VESA EDID"
+
+msgid "VESA E-EDID"
+msgstr "VESA E-EDID"
+
+msgid "EIA/CEA-861"
+msgstr "EIA/CEA-861"
+
+msgid "VESA DisplayID"
+msgstr "VESA DisplayID"
+
+msgid "VESA DisplayID 2.0"
+msgstr "VESA DisplayID 2.0"
+
+msgid "unknown"
+msgstr "ไม่รู้จัก"
+
+msgid "VESA EDID ETB"
+msgstr "VESA EDID ETB"
+
+msgid "VESA EDID STD"
+msgstr "VESA EDID STD"
+
+msgid "VESA EDID DTD"
+msgstr "VESA EDID DTD"
+
+msgid "EIA/CEA-861 DTD"
+msgstr "EIA/CEA-861 DTD"
+
+msgid "EIA/CEA-861 SVD"
+msgstr "EIA/CEA-861 SVD"
+
+msgid "DisplayID Type I"
+msgstr "ชนิด DisplayID I"
+
+msgid "DisplayID Type VI"
+msgstr "ชนิด DisplayID VI"
+
+msgid "DisplayID Type VII"
+msgstr "ชนิด DisplayID VII"
+
+msgid "undefined"
+msgstr "ไม่ได้กำหนด"
+
+msgid "DVI"
+msgstr "DVI"
+
+msgid "HDMIa"
+msgstr "HDMIa"
+
+msgid "HDMIb"
+msgstr "HDMIb"
+
+msgid "MDDI"
+msgstr "MDDI"
+
+msgid "DisplayPort"
+msgstr "DisplayPort"
+
+msgid "DVI - Single Link"
+msgstr "DVI — ลิงก์เดี่ยว"
+
+msgid "DVI - Dual Link (Hi-Resolution)"
+msgstr "DVI — ลิงก์คู่ (ความละเอียดสูง)"
+
+msgid "DVI - Dual Link (Hi-Color)"
+msgstr "DVI — ลิงก์คู่ (ความลึกสีสูง)"
+
+msgid "DVI for Consumer Electronics"
+msgstr "DVI สำหรับเครื่องใช้ไฟฟ้า"
+
+msgid "PnD"
+msgstr "PnD"
+
+msgid "DFP"
+msgstr "DFP"
+
+msgid "OpenLDI - Single Link"
+msgstr "OpenLDI — ลิงก์เดี่ยว"
+
+msgid "OpenLDI - Dual Link"
+msgstr "OpenLDI — ลิงก์คู่"
+
+msgid "OpenLDI for Consumer Electronics"
+msgstr "OpenLDI สำหรับเครื่องใช้ไฟฟ้า"
+
+msgid "reserved"
+msgstr "สำรองไว้"
+
+msgid "LPCM"
+msgstr "LPCM"
+
+msgid "AC-3"
+msgstr "AC-3"
+
+msgid "MPEG1 (layers 1 and 2)"
+msgstr "MPEG1 (ชั้น 1 และ 2)"
+
+msgid "MPEG1 layer 3"
+msgstr "MPEG1 ชั้น 3"
+
+msgid "MPEG2"
+msgstr "MPEG2"
+
+msgid "AAC"
+msgstr "AAC"
+
+msgid "DTS"
+msgstr "DTS"
+
+msgid "ATRAC"
+msgstr "ATRAC"
+
+msgid "DSD"
+msgstr "DSD"
+
+msgid "DD+"
+msgstr "DD+"
+
+msgid "DTS-HD"
+msgstr "DTS-HD"
+
+msgid "MLP/Dolby TrueHD"
+msgstr "MLP/Dolby TrueHD"
+
+msgid "DST Audio"
+msgstr "DST Audio"
+
+msgid "WMA Pro"
+msgstr "WMA Pro"
+
+msgid "unknown type"
+msgstr "ชนิดไม่รู้จัก"
+
+msgid "audio"
+msgstr "เสียง"
+
+msgid "video"
+msgstr "วิดีโอ"
+
+msgid "vendor specific"
+msgstr "เฉพาะผู้ผลิต"
+
+msgid "speaker allocation"
+msgstr "การจัดสรรลำโพง"
+
+msgid "Product Identification (1.x)"
+msgstr "การระบุผลิตภัณฑ์ (1.x)"
+
+msgid "Display Parameters (1.x)"
+msgstr "พารามิเตอร์จอภาพ (1.x)"
+
+msgid "Color Characteristics (1.x)"
+msgstr "คุณสมบัติสี (1.x)"
+
+msgid "Type I Timing - Detailed (1.x)"
+msgstr "การกำหนดเวลาชนิด I — ละเอียด (1.x)"
+
+msgid "Type II Timing - Detailed (1.x)"
+msgstr "การกำหนดเวลาชนิด II — ละเอียด (1.x)"
+
+msgid "Type III Timing - Short (1.x)"
+msgstr "การกำหนดเวลาชนิด III — ย่อ (1.x)"
+
+msgid "Type IV Timing - DMT ID Code (1.x)"
+msgstr "การกำหนดเวลาชนิด IV — รหัส DMT (1.x)"
+
+msgid "VESA Timing Standard (1.x)"
+msgstr "มาตรฐานการกำหนดเวลา VESA (1.x)"
+
+msgid "CEA Timing Standard (1.x)"
+msgstr "มาตรฐานการกำหนดเวลา CEA (1.x)"
+
+msgid "Video Timing Range (1.x)"
+msgstr "ช่วงการกำหนดเวลาวิดีโอ (1.x)"
+
+msgid "Product Serial Number (1.x)"
+msgstr "หมายเลขซีเรียลผลิตภัณฑ์ (1.x)"
+
+msgid "General Purpose ASCII String (1.x)"
+msgstr "สตริง ASCII ใช้งานทั่วไป (1.x)"
+
+msgid "Display Device Data (1.x)"
+msgstr "ข้อมูลอุปกรณ์แสดงผล (1.x)"
+
+msgid "Interface Power Sequencing (1.x)"
+msgstr "ลำดับการจ่ายไฟของอินเทอร์เฟซ (1.x)"
+
+msgid "Transfer Characteristics (1.x)"
+msgstr "คุณสมบัติการส่งผ่าน (1.x)"
+
+msgid "Display Interface Data (1.x)"
+msgstr "ข้อมูลอินเทอร์เฟซจอภาพ (1.x)"
+
+msgid "Stereo Display Interface (1.x)"
+msgstr "อินเทอร์เฟซจอภาพสามมิติ (1.x)"
+
+msgid "Type V Timing - Short (1.x)"
+msgstr "การกำหนดเวลาชนิด V — ย่อ (1.x)"
+
+msgid "Tiled Display Topology (1.x)"
+msgstr "โทโพโลยีจอภาพแบบเรียงแผ่น (1.x)"
+
+msgid "Type VI Timing - Detailed (1.x)"
+msgstr "การกำหนดเวลาชนิด VI — ละเอียด (1.x)"
+
+msgid "Vendor specific (1.x)"
+msgstr "เฉพาะผู้ผลิต (1.x)"
+
+msgid "Product Identification"
+msgstr "การระบุผลิตภัณฑ์"
+
+msgid "Display Parameters"
+msgstr "พารามิเตอร์จอภาพ"
+
+msgid "Type VII - Detailed Timing"
+msgstr "ชนิด VII — การกำหนดเวลาละเอียด"
+
+msgid "Type VIII - Enumerated Timing Code"
+msgstr "ชนิด VIII — รหัสการกำหนดเวลาที่นับได้"
+
+msgid "Type IX - Formula-based Timing"
+msgstr "ชนิด IX — การกำหนดเวลาตามสูตร"
+
+msgid "Dynamic Video Timing Range Limits"
+msgstr "ขีดจำกัดช่วงพลวัตของการกำหนดเวลาวิดีโอ"
+
+msgid "Display Interface Features"
+msgstr "คุณสมบัติอินเทอร์เฟซจอภาพ"
+
+msgid "Stereo Display Interface"
+msgstr "อินเทอร์เฟซจอภาพสามมิติ"
+
+msgid "Tiled Display Topology"
+msgstr "โทโพโลยีจอภาพแบบเรียงแผ่น"
+
+msgid "ContainerID"
+msgstr "ContainerID"
+
+msgid "Vendor specific"
+msgstr "เฉพาะผู้ผลิต"
+
+msgid "CTA DisplayID"
+msgstr "CTA DisplayID"
+
+msgid "timing extension"
+msgstr "ส่วนขยายการกำหนดเวลา"
+
+msgid "EIA/CEA-861 extension (CEA-EXT)"
+msgstr "ส่วนขยาย EIA/CEA-861 (CEA-EXT)"
+
+msgid "Video Timing Block extension (VTB-EXT)"
+msgstr "ส่วนขยายบล็อกการกำหนดเวลาวิดีโอ (VTB-EXT)"
+
+msgid "EDID 2.0 extension"
+msgstr "ส่วนขยาย EDID 2.0"
+
+msgid "Display Information extension (DI-EXT)"
+msgstr "ส่วนขยายข้อมูลจอภาพ (DI-EXT)"
+
+msgid "Localized String extension (LS-EXT)"
+msgstr "ส่วนขยายสตริงเฉพาะที่ (LS-EXT)"
+
+msgid "Digital Packet Video Link extension (DPVL-EXT)"
+msgstr "ส่วนขยายลิงก์วิดีโอดิจิทัลแบบแพ็กเก็ต (DPVL-EXT)"
+
+msgid "DisplayID"
+msgstr "DisplayID"
+
+msgid "display transfer characteristics data block"
+msgstr "บล็อกข้อมูลคุณสมบัติการส่งผ่านของจอภาพ"
+
+msgid "extension block map"
+msgstr "แผนผังบล็อกส่วนขยาย"
+
+msgid "manufacturer-defined extension/display device data block"
+msgstr "บล็อกข้อมูลที่ผู้ผลิตกำหนดสำหรับส่วนขยาย/อุปกรณ์แสดงผล"
+
+msgid "unknown block type"
+msgstr "ชนิดบล็อกไม่รู้จัก"
+
+msgid "display serial number"
+msgstr "หมายเลขซีเรียลจอภาพ"
+
+msgid "unspecified text"
+msgstr "ข้อความไม่ได้ระบุ"
+
+msgid "display range limits"
+msgstr "ขีดจำกัดช่วงจอภาพ"
+
+msgid "display name"
+msgstr "ชื่อจอภาพ"
+
+msgid "additional white point"
+msgstr "จุดสีขาวเพิ่มเติม"
+
+msgid "additional standard timing identifiers"
+msgstr "ตัวระบุการกำหนดเวลามาตรฐานเพิ่มเติม"
+
+msgid "Display Color Management"
+msgstr "การจัดการสีจอภาพ"
+
+msgid "CVT 3-byte timing codes"
+msgstr "รหัสการกำหนดเวลา CVT แบบ 3 ไบต์"
+
+msgid "additional standard timing"
+msgstr "การกำหนดเวลามาตรฐานเพิ่มเติม"
+
+msgid "dummy"
+msgstr "ตัวเติม"
+
+msgid "manufacturer reserved descriptor"
+msgstr "ตัวอธิบายที่ผู้ผลิตสำรองไว้"
+
+msgid "detailed timing descriptor"
+msgstr "ตัวอธิบายการกำหนดเวลาละเอียด"
+
+msgid "-bit"
+msgstr "-bit"
+
+msgid "kbps"
+msgstr "kbit/s"
+
+msgid "Front left and right"
+msgstr "ด้านหน้าซ้ายและขวา"
+
+msgid "Low-frequency effects"
+msgstr "เอฟเฟกต์ความถี่ต่ำ"
+
+msgid "Front center"
+msgstr "ด้านหน้ากลาง"
+
+msgid "Rear left and right"
+msgstr "ด้านหลังซ้ายและขวา"
+
+msgid "Rear center"
+msgstr "ด้านหลังกลาง"
+
+msgid "Hz"
+msgstr "Hz"
+
+msgid "cm"
+msgstr "cm"
+
+#, c-format
+msgid "model year %d"
+msgstr "ปีที่ผลิต %d"
+
+#, c-format
+msgid "week %d of %d"
+msgstr "สัปดาห์ %d ของ %d"

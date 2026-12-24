@@ -5116,3 +5116,356 @@ msgid ""
 "stay on this computer."
 msgstr ""
 "從 HardInfo2 下載資料庫。硬體詳細資料和效能測試結果會保留在這部電腦上。"
+
+msgid "VESA EDID"
+msgstr "VESA EDID"
+
+msgid "VESA E-EDID"
+msgstr "VESA E-EDID"
+
+msgid "EIA/CEA-861"
+msgstr "EIA/CEA-861"
+
+msgid "VESA DisplayID"
+msgstr "VESA DisplayID"
+
+msgid "VESA DisplayID 2.0"
+msgstr "VESA DisplayID 2.0"
+
+msgid "unknown"
+msgstr "未知"
+
+msgid "VESA EDID ETB"
+msgstr "VESA EDID ETB"
+
+msgid "VESA EDID STD"
+msgstr "VESA EDID STD"
+
+msgid "VESA EDID DTD"
+msgstr "VESA EDID DTD"
+
+msgid "EIA/CEA-861 DTD"
+msgstr "EIA/CEA-861 DTD"
+
+msgid "EIA/CEA-861 SVD"
+msgstr "EIA/CEA-861 SVD"
+
+msgid "DisplayID Type I"
+msgstr "DisplayID 類型 I"
+
+msgid "DisplayID Type VI"
+msgstr "DisplayID 類型 VI"
+
+msgid "DisplayID Type VII"
+msgstr "DisplayID 類型 VII"
+
+msgid "undefined"
+msgstr "未定義"
+
+msgid "DVI"
+msgstr "DVI"
+
+msgid "HDMIa"
+msgstr "HDMIa"
+
+msgid "HDMIb"
+msgstr "HDMIb"
+
+msgid "MDDI"
+msgstr "MDDI"
+
+msgid "DisplayPort"
+msgstr "DisplayPort"
+
+msgid "DVI - Single Link"
+msgstr "DVI — 單一連結"
+
+msgid "DVI - Dual Link (Hi-Resolution)"
+msgstr "DVI — 雙重連結（高解析度）"
+
+msgid "DVI - Dual Link (Hi-Color)"
+msgstr "DVI — 雙重連結（高色彩深度）"
+
+msgid "DVI for Consumer Electronics"
+msgstr "DVI 消費性電子"
+
+msgid "PnD"
+msgstr "PnD"
+
+msgid "DFP"
+msgstr "DFP"
+
+msgid "OpenLDI - Single Link"
+msgstr "OpenLDI — 單一連結"
+
+msgid "OpenLDI - Dual Link"
+msgstr "OpenLDI — 雙重連結"
+
+msgid "OpenLDI for Consumer Electronics"
+msgstr "OpenLDI 消費性電子"
+
+msgid "reserved"
+msgstr "保留"
+
+msgid "LPCM"
+msgstr "LPCM"
+
+msgid "AC-3"
+msgstr "AC-3"
+
+msgid "MPEG1 (layers 1 and 2)"
+msgstr "MPEG1（層 1 與 2）"
+
+msgid "MPEG1 layer 3"
+msgstr "MPEG1 層 3"
+
+msgid "MPEG2"
+msgstr "MPEG2"
+
+msgid "AAC"
+msgstr "AAC"
+
+msgid "DTS"
+msgstr "DTS"
+
+msgid "ATRAC"
+msgstr "ATRAC"
+
+msgid "DSD"
+msgstr "DSD"
+
+msgid "DD+"
+msgstr "DD+"
+
+msgid "DTS-HD"
+msgstr "DTS-HD"
+
+msgid "MLP/Dolby TrueHD"
+msgstr "MLP/Dolby TrueHD"
+
+msgid "DST Audio"
+msgstr "DST Audio"
+
+msgid "WMA Pro"
+msgstr "WMA Pro"
+
+msgid "unknown type"
+msgstr "未知類型"
+
+msgid "audio"
+msgstr "音訊"
+
+msgid "video"
+msgstr "影片"
+
+msgid "vendor specific"
+msgstr "廠商專屬"
+
+msgid "speaker allocation"
+msgstr "喇叭分配"
+
+msgid "Product Identification (1.x)"
+msgstr "產品識別（1.x）"
+
+msgid "Display Parameters (1.x)"
+msgstr "顯示參數（1.x）"
+
+msgid "Color Characteristics (1.x)"
+msgstr "色彩特性（1.x）"
+
+msgid "Type I Timing - Detailed (1.x)"
+msgstr "類型 I 計時 — 詳細（1.x）"
+
+msgid "Type II Timing - Detailed (1.x)"
+msgstr "類型 II 計時 — 詳細（1.x）"
+
+msgid "Type III Timing - Short (1.x)"
+msgstr "類型 III 計時 — 簡短（1.x）"
+
+msgid "Type IV Timing - DMT ID Code (1.x)"
+msgstr "類型 IV 計時 — DMT 識別碼（1.x）"
+
+msgid "VESA Timing Standard (1.x)"
+msgstr "VESA 計時標準（1.x）"
+
+msgid "CEA Timing Standard (1.x)"
+msgstr "CEA 計時標準（1.x）"
+
+msgid "Video Timing Range (1.x)"
+msgstr "影片計時範圍（1.x）"
+
+msgid "Product Serial Number (1.x)"
+msgstr "產品序號（1.x）"
+
+msgid "General Purpose ASCII String (1.x)"
+msgstr "通用 ASCII 字串（1.x）"
+
+msgid "Display Device Data (1.x)"
+msgstr "顯示裝置資料（1.x）"
+
+msgid "Interface Power Sequencing (1.x)"
+msgstr "介面電源順序（1.x）"
+
+msgid "Transfer Characteristics (1.x)"
+msgstr "傳輸特性（1.x）"
+
+msgid "Display Interface Data (1.x)"
+msgstr "顯示介面資料（1.x）"
+
+msgid "Stereo Display Interface (1.x)"
+msgstr "立體顯示介面（1.x）"
+
+msgid "Type V Timing - Short (1.x)"
+msgstr "類型 V 計時 — 簡短（1.x）"
+
+msgid "Tiled Display Topology (1.x)"
+msgstr "拼接顯示拓撲（1.x）"
+
+msgid "Type VI Timing - Detailed (1.x)"
+msgstr "類型 VI 計時 — 詳細（1.x）"
+
+msgid "Vendor specific (1.x)"
+msgstr "廠商專屬（1.x）"
+
+msgid "Product Identification"
+msgstr "產品識別"
+
+msgid "Display Parameters"
+msgstr "顯示參數"
+
+msgid "Type VII - Detailed Timing"
+msgstr "類型 VII — 詳細計時"
+
+msgid "Type VIII - Enumerated Timing Code"
+msgstr "類型 VIII — 列舉計時碼"
+
+msgid "Type IX - Formula-based Timing"
+msgstr "類型 IX — 公式基礎計時"
+
+msgid "Dynamic Video Timing Range Limits"
+msgstr "動態影片計時範圍限制"
+
+msgid "Display Interface Features"
+msgstr "顯示介面功能"
+
+msgid "Stereo Display Interface"
+msgstr "立體顯示介面"
+
+msgid "Tiled Display Topology"
+msgstr "拼接顯示拓撲"
+
+msgid "ContainerID"
+msgstr "ContainerID"
+
+msgid "Vendor specific"
+msgstr "廠商專屬"
+
+msgid "CTA DisplayID"
+msgstr "CTA DisplayID"
+
+msgid "timing extension"
+msgstr "計時擴充"
+
+msgid "EIA/CEA-861 extension (CEA-EXT)"
+msgstr "EIA/CEA-861 擴充（CEA-EXT）"
+
+msgid "Video Timing Block extension (VTB-EXT)"
+msgstr "影片計時區塊擴充（VTB-EXT）"
+
+msgid "EDID 2.0 extension"
+msgstr "EDID 2.0 擴充"
+
+msgid "Display Information extension (DI-EXT)"
+msgstr "顯示資訊擴充（DI-EXT）"
+
+msgid "Localized String extension (LS-EXT)"
+msgstr "在地化字串擴充（LS-EXT）"
+
+msgid "Digital Packet Video Link extension (DPVL-EXT)"
+msgstr "數位封包影片連結擴充（DPVL-EXT）"
+
+msgid "DisplayID"
+msgstr "DisplayID"
+
+msgid "display transfer characteristics data block"
+msgstr "顯示傳輸特性資料區塊"
+
+msgid "extension block map"
+msgstr "擴充區塊對應表"
+
+msgid "manufacturer-defined extension/display device data block"
+msgstr "製造商定義的擴充/顯示裝置資料區塊"
+
+msgid "unknown block type"
+msgstr "未知區塊類型"
+
+msgid "display serial number"
+msgstr "顯示器序號"
+
+msgid "unspecified text"
+msgstr "未指定文字"
+
+msgid "display range limits"
+msgstr "顯示器範圍限制"
+
+msgid "display name"
+msgstr "顯示器名稱"
+
+msgid "additional white point"
+msgstr "額外白點"
+
+msgid "additional standard timing identifiers"
+msgstr "額外標準計時識別碼"
+
+msgid "Display Color Management"
+msgstr "顯示色彩管理"
+
+msgid "CVT 3-byte timing codes"
+msgstr "CVT 3 位元組計時碼"
+
+msgid "additional standard timing"
+msgstr "額外標準計時"
+
+msgid "dummy"
+msgstr "填充"
+
+msgid "manufacturer reserved descriptor"
+msgstr "製造商保留描述元"
+
+msgid "detailed timing descriptor"
+msgstr "詳細計時描述元"
+
+msgid "-bit"
+msgstr "-bit"
+
+msgid "kbps"
+msgstr "kbit/s"
+
+msgid "Front left and right"
+msgstr "前置左與右"
+
+msgid "Low-frequency effects"
+msgstr "低頻效果"
+
+msgid "Front center"
+msgstr "前置中央"
+
+msgid "Rear left and right"
+msgstr "後置左與右"
+
+msgid "Rear center"
+msgstr "後置中央"
+
+msgid "Hz"
+msgstr "Hz"
+
+msgid "cm"
+msgstr "cm"
+
+#, c-format
+msgid "model year %d"
+msgstr "機型年份 %d"
+
+#, c-format
+msgid "week %d of %d"
+msgstr "%d 年第 %d 週"

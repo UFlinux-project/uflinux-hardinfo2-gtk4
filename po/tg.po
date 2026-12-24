@@ -5201,3 +5201,356 @@ msgid ""
 msgstr ""
 "Пойгоҳҳои додаҳоро аз HardInfo2 зеркашӣ кунед. Тафсилоти таҷҳизот ва "
 "натиҷаҳои бенчмарк дар ин компютер мемонанд."
+
+msgid "VESA EDID"
+msgstr "VESA EDID"
+
+msgid "VESA E-EDID"
+msgstr "VESA E-EDID"
+
+msgid "EIA/CEA-861"
+msgstr "EIA/CEA-861"
+
+msgid "VESA DisplayID"
+msgstr "VESA DisplayID"
+
+msgid "VESA DisplayID 2.0"
+msgstr "VESA DisplayID 2.0"
+
+msgid "unknown"
+msgstr "номаълум"
+
+msgid "VESA EDID ETB"
+msgstr "VESA EDID ETB"
+
+msgid "VESA EDID STD"
+msgstr "VESA EDID STD"
+
+msgid "VESA EDID DTD"
+msgstr "VESA EDID DTD"
+
+msgid "EIA/CEA-861 DTD"
+msgstr "EIA/CEA-861 DTD"
+
+msgid "EIA/CEA-861 SVD"
+msgstr "EIA/CEA-861 SVD"
+
+msgid "DisplayID Type I"
+msgstr "Намуди DisplayID I"
+
+msgid "DisplayID Type VI"
+msgstr "Намуди DisplayID VI"
+
+msgid "DisplayID Type VII"
+msgstr "Намуди DisplayID VII"
+
+msgid "undefined"
+msgstr "муайяннашуда"
+
+msgid "DVI"
+msgstr "DVI"
+
+msgid "HDMIa"
+msgstr "HDMIa"
+
+msgid "HDMIb"
+msgstr "HDMIb"
+
+msgid "MDDI"
+msgstr "MDDI"
+
+msgid "DisplayPort"
+msgstr "DisplayPort"
+
+msgid "DVI - Single Link"
+msgstr "DVI — пайванди ягона"
+
+msgid "DVI - Dual Link (Hi-Resolution)"
+msgstr "DVI — пайванди дучанда (ҷудокунии баланд)"
+
+msgid "DVI - Dual Link (Hi-Color)"
+msgstr "DVI — пайванди дучанда (амиқии баланди ранг)"
+
+msgid "DVI for Consumer Electronics"
+msgstr "DVI барои электроникаи истиъмолӣ"
+
+msgid "PnD"
+msgstr "PnD"
+
+msgid "DFP"
+msgstr "DFP"
+
+msgid "OpenLDI - Single Link"
+msgstr "OpenLDI — пайванди ягона"
+
+msgid "OpenLDI - Dual Link"
+msgstr "OpenLDI — пайванди дучанда"
+
+msgid "OpenLDI for Consumer Electronics"
+msgstr "OpenLDI барои электроникаи истиъмолӣ"
+
+msgid "reserved"
+msgstr "ҷудошуда"
+
+msgid "LPCM"
+msgstr "LPCM"
+
+msgid "AC-3"
+msgstr "AC-3"
+
+msgid "MPEG1 (layers 1 and 2)"
+msgstr "MPEG1 (қабатҳои 1 ва 2)"
+
+msgid "MPEG1 layer 3"
+msgstr "MPEG1 қабати 3"
+
+msgid "MPEG2"
+msgstr "MPEG2"
+
+msgid "AAC"
+msgstr "AAC"
+
+msgid "DTS"
+msgstr "DTS"
+
+msgid "ATRAC"
+msgstr "ATRAC"
+
+msgid "DSD"
+msgstr "DSD"
+
+msgid "DD+"
+msgstr "DD+"
+
+msgid "DTS-HD"
+msgstr "DTS-HD"
+
+msgid "MLP/Dolby TrueHD"
+msgstr "MLP/Dolby TrueHD"
+
+msgid "DST Audio"
+msgstr "DST Audio"
+
+msgid "WMA Pro"
+msgstr "WMA Pro"
+
+msgid "unknown type"
+msgstr "намуди номаълум"
+
+msgid "audio"
+msgstr "аудио"
+
+msgid "video"
+msgstr "видео"
+
+msgid "vendor specific"
+msgstr "вобаста ба истеҳсолкунанда"
+
+msgid "speaker allocation"
+msgstr "тақсимоти динамикҳо"
+
+msgid "Product Identification (1.x)"
+msgstr "Муайянкунии маҳсулот (1.x)"
+
+msgid "Display Parameters (1.x)"
+msgstr "Параметрҳои экран (1.x)"
+
+msgid "Color Characteristics (1.x)"
+msgstr "Хусусиятҳои ранг (1.x)"
+
+msgid "Type I Timing - Detailed (1.x)"
+msgstr "Ҳамвақтсозии намуди I — муфассал (1.x)"
+
+msgid "Type II Timing - Detailed (1.x)"
+msgstr "Ҳамвақтсозии намуди II — муфассал (1.x)"
+
+msgid "Type III Timing - Short (1.x)"
+msgstr "Ҳамвақтсозии намуди III — кӯтоҳ (1.x)"
+
+msgid "Type IV Timing - DMT ID Code (1.x)"
+msgstr "Ҳамвақтсозии намуди IV — коди DMT (1.x)"
+
+msgid "VESA Timing Standard (1.x)"
+msgstr "Стандарти ҳамвақтсозии VESA (1.x)"
+
+msgid "CEA Timing Standard (1.x)"
+msgstr "Стандарти ҳамвақтсозии CEA (1.x)"
+
+msgid "Video Timing Range (1.x)"
+msgstr "Доменаи ҳамвақтсозии видео (1.x)"
+
+msgid "Product Serial Number (1.x)"
+msgstr "Рақами силсилавии маҳсулот (1.x)"
+
+msgid "General Purpose ASCII String (1.x)"
+msgstr "Сатри ASCII-и бисёрмақсад (1.x)"
+
+msgid "Display Device Data (1.x)"
+msgstr "Маълумоти дастгоҳи намоиш (1.x)"
+
+msgid "Interface Power Sequencing (1.x)"
+msgstr "Тартиби ғизои интерфейс (1.x)"
+
+msgid "Transfer Characteristics (1.x)"
+msgstr "Хусусиятҳои интиқол (1.x)"
+
+msgid "Display Interface Data (1.x)"
+msgstr "Маълумоти интерфейси экран (1.x)"
+
+msgid "Stereo Display Interface (1.x)"
+msgstr "Интерфейси намоиши стереоскопӣ (1.x)"
+
+msgid "Type V Timing - Short (1.x)"
+msgstr "Ҳамвақтсозии намуди V — кӯтоҳ (1.x)"
+
+msgid "Tiled Display Topology (1.x)"
+msgstr "Топологияи намоиши плиткагӣ (1.x)"
+
+msgid "Type VI Timing - Detailed (1.x)"
+msgstr "Ҳамвақтсозии намуди VI — муфассал (1.x)"
+
+msgid "Vendor specific (1.x)"
+msgstr "Вобаста ба истеҳсолкунанда (1.x)"
+
+msgid "Product Identification"
+msgstr "Муайянкунии маҳсулот"
+
+msgid "Display Parameters"
+msgstr "Параметрҳои экран"
+
+msgid "Type VII - Detailed Timing"
+msgstr "Намуди VII — ҳамвақтсозии муфассал"
+
+msgid "Type VIII - Enumerated Timing Code"
+msgstr "Намуди VIII — коди ҳамвақтсозии шуморидашуда"
+
+msgid "Type IX - Formula-based Timing"
+msgstr "Намуди IX — ҳамвақтсозии формулавӣ"
+
+msgid "Dynamic Video Timing Range Limits"
+msgstr "Ҳадҳои доменаи динамии ҳамвақтсозии видео"
+
+msgid "Display Interface Features"
+msgstr "Имкониятҳои интерфейси экран"
+
+msgid "Stereo Display Interface"
+msgstr "Интерфейси намоиши стереоскопӣ"
+
+msgid "Tiled Display Topology"
+msgstr "Топологияи намоиши плиткагӣ"
+
+msgid "ContainerID"
+msgstr "ContainerID"
+
+msgid "Vendor specific"
+msgstr "Вобаста ба истеҳсолкунанда"
+
+msgid "CTA DisplayID"
+msgstr "CTA DisplayID"
+
+msgid "timing extension"
+msgstr "васеъкунии ҳамвақтсозӣ"
+
+msgid "EIA/CEA-861 extension (CEA-EXT)"
+msgstr "васеъкунии EIA/CEA-861 (CEA-EXT)"
+
+msgid "Video Timing Block extension (VTB-EXT)"
+msgstr "васеъкунии блоки ҳамвақтсозии видео (VTB-EXT)"
+
+msgid "EDID 2.0 extension"
+msgstr "васеъкунии EDID 2.0"
+
+msgid "Display Information extension (DI-EXT)"
+msgstr "васеъкунии маълумоти экран (DI-EXT)"
+
+msgid "Localized String extension (LS-EXT)"
+msgstr "васеъкунии сатрҳои маҳаллӣ (LS-EXT)"
+
+msgid "Digital Packet Video Link extension (DPVL-EXT)"
+msgstr "васеъкунии пайванди видеоии рақамии бастабандишуда (DPVL-EXT)"
+
+msgid "DisplayID"
+msgstr "DisplayID"
+
+msgid "display transfer characteristics data block"
+msgstr "блоки маълумоти хусусиятҳои интиқоли экран"
+
+msgid "extension block map"
+msgstr "харитаи блоки васеъкуниҳо"
+
+msgid "manufacturer-defined extension/display device data block"
+msgstr "блоки маълумоти муайянкардаи истеҳсолкунанда барои васеъкунӣ/дастгоҳи намоиш"
+
+msgid "unknown block type"
+msgstr "намуди блоки номаълум"
+
+msgid "display serial number"
+msgstr "рақами силсилавии экран"
+
+msgid "unspecified text"
+msgstr "матни муайяннашуда"
+
+msgid "display range limits"
+msgstr "ҳадҳои доменаи экран"
+
+msgid "display name"
+msgstr "номи экран"
+
+msgid "additional white point"
+msgstr "нуқтаи сафеди иловагӣ"
+
+msgid "additional standard timing identifiers"
+msgstr "шиносоҳои иловагии ҳамвақтсозии стандартӣ"
+
+msgid "Display Color Management"
+msgstr "Идоракунии ранги экран"
+
+msgid "CVT 3-byte timing codes"
+msgstr "Кодҳои ҳамвақтсозии CVT-и 3-байта"
+
+msgid "additional standard timing"
+msgstr "ҳамвақтсозии стандартии иловагӣ"
+
+msgid "dummy"
+msgstr "пуркунанда"
+
+msgid "manufacturer reserved descriptor"
+msgstr "тавосифкунандаи ҷудокардаи истеҳсолкунанда"
+
+msgid "detailed timing descriptor"
+msgstr "тавосифкунандаи ҳамвақтсозии муфассал"
+
+msgid "-bit"
+msgstr "-bit"
+
+msgid "kbps"
+msgstr "кбит/с"
+
+msgid "Front left and right"
+msgstr "Пешин чап ва рост"
+
+msgid "Low-frequency effects"
+msgstr "Таъсирҳои басомади паст"
+
+msgid "Front center"
+msgstr "Пешин марказӣ"
+
+msgid "Rear left and right"
+msgstr "Ақиб чап ва рост"
+
+msgid "Rear center"
+msgstr "Ақиб марказӣ"
+
+msgid "Hz"
+msgstr "Гц"
+
+msgid "cm"
+msgstr "см"
+
+#, c-format
+msgid "model year %d"
+msgstr "соли истеҳсол %d"
+
+#, c-format
+msgid "week %d of %d"
+msgstr "ҳафтаи %d соли %d"

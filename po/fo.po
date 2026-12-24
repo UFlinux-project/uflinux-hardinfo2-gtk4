@@ -5104,3 +5104,356 @@ msgid ""
 msgstr ""
 "Niðurhal gagnagrunna frá HardInfo2. Tæknilegar upplýsingar og benchmark-"
 "úrslit verða á þessum tölva."
+
+msgid "VESA EDID"
+msgstr "VESA EDID"
+
+msgid "VESA E-EDID"
+msgstr "VESA E-EDID"
+
+msgid "EIA/CEA-861"
+msgstr "EIA/CEA-861"
+
+msgid "VESA DisplayID"
+msgstr "VESA DisplayID"
+
+msgid "VESA DisplayID 2.0"
+msgstr "VESA DisplayID 2.0"
+
+msgid "unknown"
+msgstr "ókent"
+
+msgid "VESA EDID ETB"
+msgstr "VESA EDID ETB"
+
+msgid "VESA EDID STD"
+msgstr "VESA EDID STD"
+
+msgid "VESA EDID DTD"
+msgstr "VESA EDID DTD"
+
+msgid "EIA/CEA-861 DTD"
+msgstr "EIA/CEA-861 DTD"
+
+msgid "EIA/CEA-861 SVD"
+msgstr "EIA/CEA-861 SVD"
+
+msgid "DisplayID Type I"
+msgstr "DisplayID-slag I"
+
+msgid "DisplayID Type VI"
+msgstr "DisplayID-slag VI"
+
+msgid "DisplayID Type VII"
+msgstr "DisplayID-slag VII"
+
+msgid "undefined"
+msgstr "ikki skilgreint"
+
+msgid "DVI"
+msgstr "DVI"
+
+msgid "HDMIa"
+msgstr "HDMIa"
+
+msgid "HDMIb"
+msgstr "HDMIb"
+
+msgid "MDDI"
+msgstr "MDDI"
+
+msgid "DisplayPort"
+msgstr "DisplayPort"
+
+msgid "DVI - Single Link"
+msgstr "DVI – einføld tilgongd"
+
+msgid "DVI - Dual Link (Hi-Resolution)"
+msgstr "DVI – tvíføld tilgongd (há uppløysing)"
+
+msgid "DVI - Dual Link (Hi-Color)"
+msgstr "DVI – tvíføld tilgongd (há litadjúp)"
+
+msgid "DVI for Consumer Electronics"
+msgstr "DVI fyri neytlutir"
+
+msgid "PnD"
+msgstr "PnD"
+
+msgid "DFP"
+msgstr "DFP"
+
+msgid "OpenLDI - Single Link"
+msgstr "OpenLDI – einføld tilgongd"
+
+msgid "OpenLDI - Dual Link"
+msgstr "OpenLDI – tvíføld tilgongd"
+
+msgid "OpenLDI for Consumer Electronics"
+msgstr "OpenLDI fyri neytlutir"
+
+msgid "reserved"
+msgstr "avsett"
+
+msgid "LPCM"
+msgstr "LPCM"
+
+msgid "AC-3"
+msgstr "AC-3"
+
+msgid "MPEG1 (layers 1 and 2)"
+msgstr "MPEG1 (løg 1 og 2)"
+
+msgid "MPEG1 layer 3"
+msgstr "MPEG1 løg 3"
+
+msgid "MPEG2"
+msgstr "MPEG2"
+
+msgid "AAC"
+msgstr "AAC"
+
+msgid "DTS"
+msgstr "DTS"
+
+msgid "ATRAC"
+msgstr "ATRAC"
+
+msgid "DSD"
+msgstr "DSD"
+
+msgid "DD+"
+msgstr "DD+"
+
+msgid "DTS-HD"
+msgstr "DTS-HD"
+
+msgid "MLP/Dolby TrueHD"
+msgstr "MLP/Dolby TrueHD"
+
+msgid "DST Audio"
+msgstr "DST Audio"
+
+msgid "WMA Pro"
+msgstr "WMA Pro"
+
+msgid "unknown type"
+msgstr "ókent slag"
+
+msgid "audio"
+msgstr "ljóð"
+
+msgid "video"
+msgstr "video"
+
+msgid "vendor specific"
+msgstr "serligt fyri framleiðaran"
+
+msgid "speaker allocation"
+msgstr "hátalaramiðbýtið"
+
+msgid "Product Identification (1.x)"
+msgstr "Varekennilsi (1.x)"
+
+msgid "Display Parameters (1.x)"
+msgstr "Skíggjastillingar (1.x)"
+
+msgid "Color Characteristics (1.x)"
+msgstr "Litaeyðkenni (1.x)"
+
+msgid "Type I Timing - Detailed (1.x)"
+msgstr "Nærri tíðseting av slag I (1.x)"
+
+msgid "Type II Timing - Detailed (1.x)"
+msgstr "Nærri tíðseting av slag II (1.x)"
+
+msgid "Type III Timing - Short (1.x)"
+msgstr "Stutt tíðseting av slag III (1.x)"
+
+msgid "Type IV Timing - DMT ID Code (1.x)"
+msgstr "Tíðseting av slag IV — DMT-kota (1.x)"
+
+msgid "VESA Timing Standard (1.x)"
+msgstr "VESA tíðsetingarstaðal (1.x)"
+
+msgid "CEA Timing Standard (1.x)"
+msgstr "CEA tíðsetingarstaðal (1.x)"
+
+msgid "Video Timing Range (1.x)"
+msgstr "Øki fyri video tíðsetingar (1.x)"
+
+msgid "Product Serial Number (1.x)"
+msgstr "Serienúmer vørunar (1.x)"
+
+msgid "General Purpose ASCII String (1.x)"
+msgstr "ASCII-streingur við alment brúk (1.x)"
+
+msgid "Display Device Data (1.x)"
+msgstr "Dáta um vísingartólið (1.x)"
+
+msgid "Interface Power Sequencing (1.x)"
+msgstr "Røð av straumveiting til markflötuna (1.x)"
+
+msgid "Transfer Characteristics (1.x)"
+msgstr "Yvirflytingareyðkenni (1.x)"
+
+msgid "Display Interface Data (1.x)"
+msgstr "Dáta um skíggjamarkflötuna (1.x)"
+
+msgid "Stereo Display Interface (1.x)"
+msgstr "Markfløta fyri stereoskíggja (1.x)"
+
+msgid "Type V Timing - Short (1.x)"
+msgstr "Stutt tíðseting av slag V (1.x)"
+
+msgid "Tiled Display Topology (1.x)"
+msgstr "Topologi fyri flísaskíggja (1.x)"
+
+msgid "Type VI Timing - Detailed (1.x)"
+msgstr "Nærri tíðseting av slag VI (1.x)"
+
+msgid "Vendor specific (1.x)"
+msgstr "Serligt fyri framleiðaran (1.x)"
+
+msgid "Product Identification"
+msgstr "Varekennilsi"
+
+msgid "Display Parameters"
+msgstr "Skíggjastillingar"
+
+msgid "Type VII - Detailed Timing"
+msgstr "Slag VII — nærri tíðseting"
+
+msgid "Type VIII - Enumerated Timing Code"
+msgstr "Slag VIII – upptaldir tíðsetingarkotar"
+
+msgid "Type IX - Formula-based Timing"
+msgstr "Slag IX – tíðseting bygdd á formli"
+
+msgid "Dynamic Video Timing Range Limits"
+msgstr "Mark fyri broytandi øki av video tíðsetingum"
+
+msgid "Display Interface Features"
+msgstr "Eyðkenni fyri skíggjamarkfløtuna"
+
+msgid "Stereo Display Interface"
+msgstr "Markfløta fyri stereoskíggja"
+
+msgid "Tiled Display Topology"
+msgstr "Topologi fyri flísaskíggja"
+
+msgid "ContainerID"
+msgstr "ContainerID"
+
+msgid "Vendor specific"
+msgstr "Serligt fyri framleiðaran"
+
+msgid "CTA DisplayID"
+msgstr "CTA DisplayID"
+
+msgid "timing extension"
+msgstr "tíðsetingarútvíðing"
+
+msgid "EIA/CEA-861 extension (CEA-EXT)"
+msgstr "EIA/CEA-861-útvíðing (CEA-EXT)"
+
+msgid "Video Timing Block extension (VTB-EXT)"
+msgstr "Útvíðing av video tíðsetingarblokkinum (VTB-EXT)"
+
+msgid "EDID 2.0 extension"
+msgstr "EDID 2.0-útvíðing"
+
+msgid "Display Information extension (DI-EXT)"
+msgstr "Útvíðing við skíggjakunning (DI-EXT)"
+
+msgid "Localized String extension (LS-EXT)"
+msgstr "Útvíðing av staðsettum strengjum (LS-EXT)"
+
+msgid "Digital Packet Video Link extension (DPVL-EXT)"
+msgstr "Útvíðing fyri talgilda pakka videosamband (DPVL-EXT)"
+
+msgid "DisplayID"
+msgstr "DisplayID"
+
+msgid "display transfer characteristics data block"
+msgstr "datablokkur við yvirflytingareyðkennum fyri skíggjan"
+
+msgid "extension block map"
+msgstr "skipan av útvíðingarblokkum"
+
+msgid "manufacturer-defined extension/display device data block"
+msgstr "framleiðaraskilgreindur datablokkur fyri útvíðing/vísingartól"
+
+msgid "unknown block type"
+msgstr "ókent blokkslag"
+
+msgid "display serial number"
+msgstr "serienúmer skíggjans"
+
+msgid "unspecified text"
+msgstr "ikki ávíst teksti"
+
+msgid "display range limits"
+msgstr "mark fyri økinum hjá skíggjanum"
+
+msgid "display name"
+msgstr "navn á skíggjanum"
+
+msgid "additional white point"
+msgstr "avtrat hvítpunkt"
+
+msgid "additional standard timing identifiers"
+msgstr "avtrat eyðkenning av vanliga tíðsetingum"
+
+msgid "Display Color Management"
+msgstr "Litstýring fyri skíggjan"
+
+msgid "CVT 3-byte timing codes"
+msgstr "CVT tíðsetingarkotar á 3 byte"
+
+msgid "additional standard timing"
+msgstr "avtrat vanliga tíðsetingin"
+
+msgid "dummy"
+msgstr "plássholdari"
+
+msgid "manufacturer reserved descriptor"
+msgstr "framleiðaraavsettur skrivari"
+
+msgid "detailed timing descriptor"
+msgstr "nágreiður tíðsetingarskrivari"
+
+msgid "-bit"
+msgstr "-bit"
+
+msgid "kbps"
+msgstr "kbit/s"
+
+msgid "Front left and right"
+msgstr "Framanfyri vinstra og høgra"
+
+msgid "Low-frequency effects"
+msgstr "Lágtíðniávirkanir"
+
+msgid "Front center"
+msgstr "Framanfyri miðja"
+
+msgid "Rear left and right"
+msgstr "Aftanfyri vinstra og høgra"
+
+msgid "Rear center"
+msgstr "Aftanfyri miðja"
+
+msgid "Hz"
+msgstr "Hz"
+
+msgid "cm"
+msgstr "cm"
+
+#, c-format
+msgid "model year %d"
+msgstr "modelár %d"
+
+#, c-format
+msgid "week %d of %d"
+msgstr "vika %d í %d"
