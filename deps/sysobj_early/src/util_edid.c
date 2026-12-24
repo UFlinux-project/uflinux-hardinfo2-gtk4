@@ -1244,8 +1244,11 @@ char *edid_cea_speaker_allocation_describe(int bitfield, int short_version) {
     appspk(2, "FC", _("Front center"));
     appspk(3, "RL+RR", _("Rear left and right"));
     appspk(4, "RC", _("Rear center"));
-    appspk(5, "???", _(""));
-    appspk(6, "???", _(""));
+    /* Not _(""): gettext keeps its header entry under the empty msgid, so asking to
+     * translate "" prints the catalog's metadata blob here instead of nothing. Bits 5
+     * and 6 are reserved speaker positions, which the short form above already says. */
+    appspk(5, "???", "");
+    appspk(6, "???", "");
 
     return spk_list;
 }
