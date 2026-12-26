@@ -1646,7 +1646,7 @@ static GList *ticks;
 static void tick_free(gpointer data)
 {
     Tick *tick = data;
-    g_source_remove(tick->source);
+    g_clear_handle_id(&tick->source, g_source_remove);
     g_ptr_array_unref(tick->keys);
     g_free(tick);
 }
@@ -1699,16 +1699,29 @@ static void batch_free(gpointer data)
     g_free(batch);
 }
 
+/* A minimized window can still be mapped. Suspending the sources also
+ * avoids waking the main loop just to test visibility at each interval. */
+static gboolean page_visible(void)
+{
+    if (shell->closing || !gtk_widget_get_mapped(shell->pages))
+        return FALSE;
+    GdkSurface *surface = gtk_native_get_surface(GTK_NATIVE(shell->window));
+    return GDK_IS_TOPLEVEL(surface) &&
+        !(gdk_toplevel_get_state(GDK_TOPLEVEL(surface)) &
+          (GDK_TOPLEVEL_STATE_MINIMIZED | GDK_TOPLEVEL_STATE_SUSPENDED));
+}
+
 static gboolean tick_cb(gpointer data)
 {
     Tick *tick = data;
     if (shell->closing || shell->loading || tick->pending ||
-        !gtk_widget_get_mapped(shell->pages) || shell->benchmark)
+        !page_visible() || shell->benchmark)
         return G_SOURCE_CONTINUE;
     if (tick->reload) {
         /* load_page() drops every tick through clear_updates(); clear first so a
          * tick that survives a closing shell does not reload on its next tick. */
         tick->reload = FALSE;
+        tick->source = 0;
         load_page(TRUE, TRUE);
         return G_SOURCE_REMOVE;
     }
@@ -1727,6 +1740,29 @@ static gboolean tick_cb(gpointer data)
     return G_SOURCE_CONTINUE;
 }
 
+static void update_visibility(GtkWidget *pages)
+{
+    gboolean active = page_visible();
+    for (GList *l = ticks; l; l = l->next) {
+        Tick *tick = l->data;
+        if (!active) {
+            g_clear_handle_id(&tick->source, g_source_remove);
+        } else if (!tick->source) {
+            tick->source = g_timeout_add(tick->interval, tick_cb, tick);
+            /* Dispatch after this loop. A reload can free the whole list. */
+            GSource *source = g_main_context_find_source_by_id(NULL, tick->source);
+            g_source_set_ready_time(source, 0);
+        }
+    }
+}
+
+static void watch_visibility(GtkWidget *window, gpointer pages)
+{
+    GdkSurface *surface = gtk_native_get_surface(GTK_NATIVE(window));
+    g_signal_connect_object(surface, "notify::state", G_CALLBACK(update_visibility),
+                            G_OBJECT(pages), G_CONNECT_SWAPPED);
+}
+
 static void schedule_update(guint ms, const char *key, gboolean reload, gboolean rescan)
 {
     if (!ms || !shell->selected)
@@ -1741,7 +1777,8 @@ static void schedule_update(guint ms, const char *key, gboolean reload, gboolean
         tick = g_new0(Tick, 1);
         tick->interval = ms;
         tick->keys = g_ptr_array_new_with_free_func(g_free);
-        tick->source = g_timeout_add(ms, tick_cb, tick);
+        if (page_visible())
+            tick->source = g_timeout_add(ms, tick_cb, tick);
         ticks = g_list_prepend(ticks, tick);
     }
     tick->rescan |= rescan;
@@ -2098,6 +2135,9 @@ void shell_init(void)
     shell_action_set_enabled(HI_ACT_REFRESH, FALSE);
     shell_action_set_enabled(HI_ACT_SEARCH, FALSE);
     shell->pages = gtk_stack_new();
+    g_signal_connect(shell->window, "realize", G_CALLBACK(watch_visibility), shell->pages);
+    g_signal_connect_after(shell->pages, "map", G_CALLBACK(update_visibility), NULL);
+    g_signal_connect_after(shell->pages, "unmap", G_CALLBACK(update_visibility), NULL);
     adw_toolbar_view_set_content(content, shell->pages);
     GtkWidget *spinner = adw_spinner_new();
     gtk_widget_set_halign(spinner, GTK_ALIGN_CENTER);
