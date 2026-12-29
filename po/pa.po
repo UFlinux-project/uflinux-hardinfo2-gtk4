@@ -143,7 +143,7 @@ msgid "System Reset"
 msgstr "ਸਿਸਟਮ ਰੀਸੈਟ"
 
 msgid "Hardware Security"
-msgstr "ਹਾਰ"
+msgstr "ਹਾਰਡਵੇਅਰ ਸੁਰੱਖਿਆ"
 
 msgid "System Power Controls"
 msgstr "ਸਿਸਟਮ ਪਾਵਰ ਕੰਟਰੋਲਜ਼"
@@ -179,7 +179,7 @@ msgid "Management Device Component"
 msgstr "ਮੈਨੇਜਮੈਂਟ ਡਿਵਾਈਸ ਕੰਪੋਨੈਂਟ"
 
 msgid "Management Device Threshold Data"
-msgstr "ਮੈਨੇ"
+msgstr "ਪ੍ਰਬੰਧਨ ਡਿਵਾਈਸ ਦੀ ਹੱਦ ਸੰਬੰਧੀ ਜਾਣਕਾਰੀ"
 
 msgid "Memory Channel"
 msgstr "ਮੈਮੋਰੀ ਚੈਨਲ"
@@ -1370,7 +1370,7 @@ msgid "Members"
 msgstr "ਮੈਂਬਰ"
 
 msgid "Locale Information"
-msgstr "ਲ"
+msgstr "ਲੋਕੇਲ ਜਾਣਕਾਰੀ"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Source"
@@ -1543,7 +1543,7 @@ msgid "Page cache mapped into userspace with huge pages"
 msgstr "ਪੇਜ ਕੈਸ਼ ਜੋ ਯੂਜ਼ਰਸਪੇਸ ਵਿੱਚ ਹਿਊਗ ਪੇਜਾਂ ਨਾਲ ਮੈਪ ਕੀਤਾ ਗਿਆ ਹੈ"
 
 msgid "Memory reserved for the Contiguous Memory Allocator (CMA)"
-msgstr "ਕੰ"
+msgstr "ਲਗਾਤਾਰ ਮੈਮੋਰੀ ਵੰਡਣ ਵਾਲੇ (CMA) ਲਈ ਰਾਖਵੀ ਮੈਮੋਰੀ"
 
 msgid "Free remaining memory in the CMA reserves"
 msgstr "CMA ਰਿਜ਼ਰਵਾਂ ਵਿੱਚ ਬਚੀ ਹੋਈ ਖਾਲੀ ਮੈਮੋਰੀ"
@@ -1916,7 +1916,7 @@ msgstr "Thumb ਮੋਡ 'ਤੇ SDIV ਅਤੇ UDIV ਹਾਰਡਵੇਅਰ ਡ
 
 msgctxt "arm-flag"
 msgid "40-bit Large Physical Address Extension"
-msgstr "40-ਬਿ"
+msgstr "40-ਬਿੱਟ ਵੱਡਾ ਭੌਤਿਕ ਪਤਾ ਵਾਧਾ"
 
 msgctxt "arm-flag"
 msgid "64x64->128-bit F2m multiplication (arch>=8)"
@@ -2394,7 +2394,7 @@ msgid "Ignore validation safety checks when flashing this device"
 msgstr "ਇਸ ਡਿਵਾਈਸ ਨੂੰ ਫਲੈਸ਼ ਕਰਦੇ ਸਮੇਂ ਵੈਲੀਡੇਸ਼ਨ ਸੁਰੱਖਿਆ ਜਾਂਚਾਂ ਨੂੰ ਨਜ਼ਰਅੰਦਾਜ਼ ਕਰੋ"
 
 msgid "Requires the update to be retried with a new plugin"
-msgstr "ਅਪਡ"
+msgstr "ਨਵੇਂ ਪਲੱਗਇਨ ਨਾਲ ਅੱਪਡੇਟ ਦੁਬਾਰਾ ਕਰਨਾ ਪਵੇਗਾ"
 
 msgid "Do not add instance IDs from the device baseclass"
 msgstr "ਡਿਵਾਈਸ ਬੇਸਕਲਾਸ ਤੋਂ ਇੰਸਟੈਂਸ ID ਨਾ ਜੋੜੋ"
@@ -2783,7 +2783,7 @@ msgstr "ਫਲੋਟਿੰਗ-ਪੁਆਇੰਟ ਨਿਰਦੇਸ਼, ਡਬ�
 
 msgctxt "rv-ext"
 msgid "Floating-point instructions, quad-precision"
-msgstr "ਫਲੋਟਿ"
+msgstr "ਫਲੋਟਿੰਗ-ਪੁਆਇੰਟ ਨਿਰਦੇਸ਼, ਚਤੁਰ-ਸ਼ੁੱਧਤਾ"
 
 msgctxt "rv-ext"
 msgid "Bit manipulation instructions"
@@ -3997,11 +3997,11 @@ msgstr "ਵਾਚਡੌਗ ਟਾਈਮਰ"
 
 msgctxt "x86-flag"
 msgid "Light Weight Profiling"
-msgstr "ਹਲਕ"
+msgstr "ਹਲਕਾ ਪ੍ਰੋਫਾਈਲਿੰਗ"
 
 msgctxt "x86-flag"
 msgid "4 operands MAC instructions"
-msgstr "4 ਆ"
+msgstr "4 ਓਪਰੈਂਡ MAC ਨਿਰਦੇਸ਼"
 
 msgctxt "x86-flag"
 msgid "translation cache extension"
@@ -4858,7 +4858,7 @@ msgid "Interface Type"
 msgstr "ਇੰਟਰਫੇਸ ਕਿਸਮ"
 
 msgid "Hardware Address (MAC)"
-msgstr "ਹਾਰ"
+msgstr "ਹਾਰਡਵੇਅਰ ਪਤਾ (MAC)"
 
 msgid "MTU"
 msgstr "MTU"

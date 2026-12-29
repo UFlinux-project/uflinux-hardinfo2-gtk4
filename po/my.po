@@ -179,7 +179,7 @@ msgid "Management Device Component"
 msgstr "စီမံခန့်ခွဲရေးကိရိယာ၏ အစိတ်အပိုင်း"
 
 msgid "Management Device Threshold Data"
-msgstr "စီ"
+msgstr "စီမံခန့်ခွဲသည့် စက်ပစ္စည်း၏ အနိမ့်ဆုံးအဆင့် အချက်အလက်"
 
 msgid "Memory Channel"
 msgstr "မန်မိုရီချန်နယ်"
@@ -490,7 +490,7 @@ msgid "Benchmarks"
 msgstr "Benchmark များ"
 
 msgid "Perform tasks and compare with other systems"
-msgstr "လု"
+msgstr "လုပ်ငန်းများ လုပ်ဆောင်ပြီး အခြားစနစ်များနှင့် နှိုင်းယှဉ်ပါ"
 
 msgid "Benchmark comparisons"
 msgstr "စံနှုန်းနှိုင်းယှဉ်ချက်များ"
@@ -686,7 +686,7 @@ msgid "Cache/Memory (16 MiB)"
 msgstr "Cache/မှတ်ဉာဏ် (16 MiB)"
 
 msgid "Results in events/second. Higher is better."
-msgstr "တစ်စက္ကန"
+msgstr "ရလဒ်ကို တစ်စက္ကန့်လျှင် ဖြစ်ရပ်အဖြစ် ပြသည်။ မြင့်လေ ပိုကောင်းလေ။"
 
 msgid "Results in MiB/second. Higher is better."
 msgstr "MiB/စက္ကန့်ဖြင့် ရလဒ်များ။ ပိုမြင့်လေ ပိုကောင်းသည်"
@@ -1007,7 +1007,7 @@ msgid "N/A"
 msgstr "N/A"
 
 msgid "Compression Ratio"
-msgstr "က"
+msgstr "သိပ်သည်းမှု အချိုး"
 
 msgid "Disk Size"
 msgstr "ဒစ်ခ်အရွယ်အစား"
@@ -1095,7 +1095,7 @@ msgid "Available entropy in /dev/random"
 msgstr "/dev/random တ"
 
 msgid "Hardening Features"
-msgstr "လ"
+msgstr "လုံခြုံရေး တင်းကျပ်မှု လုပ်ဆောင်ချက်များ"
 
 msgid "ASLR"
 msgstr "ASLR"
@@ -2284,7 +2284,7 @@ msgid "(Empty)"
 msgstr "(ဗလာ)"
 
 msgid "Serial Presence Detect (SPD) Summary"
-msgstr "ဆီးရီးယယ"
+msgstr "Serial Presence Detect (SPD) အကျဉ်းချုပ်"
 
 msgid "(Not available - See hint box below)"
 msgstr "(မရနိုင်ပါ - အောက်ပါ အရိပ်အမြွက်ဘောက်ကို ကြည့်ပါ)"
@@ -2342,7 +2342,7 @@ msgid "Is locked and can be unlocked"
 msgstr "လော့ခ်ချထားပြီး လော့ခ်ဖွင့်နိုင်သည်"
 
 msgid "Is found in current metadata"
-msgstr "လက်ရှ"
+msgstr "လက်ရှိ metadata တွင် တွေ့ရသည်"
 
 msgid "Requires a bootloader mode to be manually enabled by the user"
 msgstr "ဘူတလိုဒါမုဒ်ကို အသုံးပြုသူက လက်ဖြင့် ဖွင့်ထားရန် လိုအပ်သည်"
@@ -2888,7 +2888,7 @@ msgid "Ranks"
 msgstr "ရန့်ခ်များ"
 
 msgid "IO Pins per Chip"
-msgstr "ချစ"
+msgstr "ချစ်ပ်တစ်ခုလျှင် IO ပင်"
 
 msgid "Die count"
 msgstr "Die အရေအတွက်"
@@ -3033,7 +3033,7 @@ msgid "Flying Height"
 msgstr "ပျံသန်းအမြင့်"
 
 msgid "Spin High Current"
-msgstr "လည"
+msgstr "လည်ပတ်မှု မြင့်မားသော လျှပ်စီးကြောင်း"
 
 msgid "Spin Buzz"
 msgstr "စပင်ဘတ်ဇ်"
@@ -3078,7 +3078,7 @@ msgid "Good Block Rate"
 msgstr "ကောင်းမွန်သော ဘလော့ခ်နှုန်း"
 
 msgid "Head Flying Hours"
-msgstr "ခေါင"
+msgstr "ခေါင်းပျံသန်းချိန် (နာရီ)"
 
 msgid "Read Error Retry Rate"
 msgstr "ဖတ်ရှုမှုအမှား ပြန်လည်ကြိုးစားနှုန်း"
@@ -3441,7 +3441,7 @@ msgstr "Virtual 8086 mode တိုးတက်မှုများ"
 
 msgctxt "x86-flag"
 msgid "Debugging Extensions (CR4.DE)"
-msgstr "ဒီဘဂ"
+msgstr "ဒီဘတ်ဂ် လုပ်ဆောင်ချက်များ (CR4.DE)"
 
 msgctxt "x86-flag"
 msgid "Page Size Extensions (4MB memory pages)"
@@ -3763,7 +3763,7 @@ msgstr "ဆီလီကွန် ဒီဘဂ်"
 
 msgctxt "x86-flag"
 msgid "Fused multiply-add"
-msgstr "ပေါင"
+msgstr "ပေါင်းမြှောက် တစ်ပိုင်းတည်း"
 
 msgctxt "x86-flag"
 msgid "CMPXCHG16B"
@@ -3985,7 +3985,7 @@ msgstr "data breakpoint တိုးချဲ့မှု"
 
 msgctxt "x86-flag"
 msgid "performance time-stamp counter"
-msgstr "စွမ်း"
+msgstr "စွမ်းဆောင်ရည် အချိန်တံဆိပ် ရေတွက်ကိရိယာ"
 
 msgctxt "x86-flag"
 msgid "L2 Performance Counter Extensions"
@@ -4349,7 +4349,7 @@ msgstr "AVX512 ဗက်တာ ဘစ် ပြုပြင်မွမ်းမ
 
 msgctxt "x86-flag"
 msgid "User Mode Instruction Protection"
-msgstr "အသု"
+msgstr "အသုံးပြုသူ မုဒ် လမ်းညွှန်ကာကွယ်မှု"
 
 msgctxt "x86-flag"
 msgid "Protection Keys for Userspace"

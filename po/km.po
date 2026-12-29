@@ -428,7 +428,7 @@ msgid "shows program version and quit"
 msgstr "បង្ហាញកំណែកម្មវិធី និង quit"
 
 msgid "do not run benchmarks"
-msgstr "ក"
+msgstr "កុំដំណើរការការសាកល្បងល្បឿន"
 
 msgid "show all details"
 msgstr "បង្ហាញព័ត៌មានលម្អិតទាំងអស់"
@@ -1561,7 +1561,7 @@ msgid "Breakdown of page table sizes of 2M size"
 msgstr "ការបំបែកទំហំតារាងទំព័រដែលមានទំហំ 2M"
 
 msgid "Breakdown of page table sizes of 1G size"
-msgstr "ការប"
+msgstr "ការបែងចែកទំហំតារាងទំព័រ 1G"
 
 msgid "Update kernel module icon table"
 msgstr "ធ្វើបច្ចុប្បន្នភាពតារាងរូបតំណាងម៉ូឌុលខឺនិល"
@@ -3095,7 +3095,7 @@ msgid "Wear leveling Count"
 msgstr "ចំនួនការធ្វើឱ្យស្មើការសឹករេច"
 
 msgid "Total Used Reserved Block Count"
-msgstr "ចំន"
+msgstr "ចំនួនប្លុកដែលបានប្រើសរុប"
 
 msgid "Total Program Fail Count"
 msgstr "ចំនួនសរុបនៃការបរាជ័យកម្មវិធី"
@@ -3651,7 +3651,7 @@ msgstr "ការយកគំរូផ្អែកលើព្រឹត្តិ
 
 msgctxt "x86-flag"
 msgid "Branch Trace Store"
-msgstr "ឃ្ល"
+msgstr "កន្លែងរក្សាទុក Branch Trace"
 
 msgctxt "x86-flag"
 msgid "rep microcode works well"
@@ -3934,7 +3934,7 @@ msgstr "សេចក្តីណែនាំ AVX ពង្រីក"
 
 msgctxt "x86-flag"
 msgid "SKINIT/STGI instructions"
-msgstr "សេច"
+msgstr "ពាក្យបញ្ជា SKINIT/STGI"
 
 msgctxt "x86-flag"
 msgid "Watchdog timer"
@@ -4126,7 +4126,7 @@ msgstr "ការត្រួតពិនិត្យ QoS ឃ្លាំងទ�
 
 msgctxt "x86-flag"
 msgid "Memory Protection Extension"
-msgstr "ការព"
+msgstr "ការពង្រីកការការពារមេម៉ូរី"
 
 msgctxt "x86-flag"
 msgid "AVX-512 foundation"
@@ -4386,7 +4386,7 @@ msgstr "សេចក្តីណែនាំ RDPID"
 
 msgctxt "x86-flag"
 msgid "Software Guard Extensions Launch Control"
-msgstr "ក"
+msgstr "ការគ្រប់គ្រងការដំណើរការ Software Guard Extensions"
 
 msgctxt "x86-flag"
 msgid "MCA overflow recovery support"
@@ -4402,7 +4402,7 @@ msgstr "MCA ដែលអាចពង្រីកបាន"
 
 msgctxt "x86-flag"
 msgid "Fast Short Rep Mov"
-msgstr "ហ្"
+msgstr "ការផ្លាស់ទីខ្លីលឿន (Fast Short Rep Mov)"
 
 msgctxt "x86-flag"
 msgid "Intel F00F bug"

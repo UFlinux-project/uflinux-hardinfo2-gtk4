@@ -131,7 +131,7 @@ msgid "Memory Device Mapped Address"
 msgstr "මතක උපාංගය සම්බන්ධිත ලිපිනය"
 
 msgid "Built-in Pointing Device"
-msgstr "අ"
+msgstr "අභ්‍යන්තර සංකේත උපාංගය"
 
 msgid "Portable Battery"
 msgstr "ප්රවාහනය කළ හැකි බැටරි"
@@ -1438,7 +1438,7 @@ msgid "Memory which is actively being written back to disk"
 msgstr "ඩිස්කයට සක්‍රීයව නැවත ලියමින් පවතින මතකය"
 
 msgid "Non-file backed pages mapped into userspace page tables"
-msgstr "ගොන"
+msgstr "ගොනු පාදක නොවන පිටු පරිශීලක අවකාශ පිටු වගු වලට සැලසුම් කර ඇත"
 
 msgid "Files which have been mmapped, such as libraries"
 msgstr "mmapped කර ඇති ගොනු, උදාහරණයක් ලෙස ලයිබ්‍රරිවල්"
@@ -1447,7 +1447,7 @@ msgid "Total memory used by shared memory (shmem) and tmpfs"
 msgstr "shared memory (shmem) සහ tmpfs විසින් භාවිතා කරන මුළු මතකය"
 
 msgid "Kernel allocations reclaimable under memory pressure"
-msgstr "මතක පී"
+msgstr "මතක පීඩනය යටතේ ආපසු ලබාගත හැකි කර්නල් වෙන්කිරීම්"
 
 msgid "In-kernel data structures cache"
 msgstr "කර්නල් තුළ ඇති දත්ත ව්‍යුහවල කැෂ්"
@@ -2327,7 +2327,7 @@ msgid "Is found in current metadata"
 msgstr "වර්තමාන මෙටාදාතාවේ දක්නට ලැබේ"
 
 msgid "Requires a bootloader mode to be manually enabled by the user"
-msgstr "පරි"
+msgstr "පරිශීලකයා විසින් බූට්ලෝඩර් ප්‍රකාරය අත්කර සක්‍රිය කළ යුතුය"
 
 msgid "Has been registered with other plugins"
 msgstr "වෙනත් ප්ලගින්‌වල සමඟ ලියාපදිංචි කර ඇත"
@@ -2785,7 +2785,7 @@ msgstr "මූලික බිට්-හැසිරවීම"
 
 msgctxt "rv-ext"
 msgid "Supervisor-level Instructions"
-msgstr "සුපරි"
+msgstr "පරිවේක්ෂ මට්ටමේ උපදෙස්"
 
 msgctxt "rv-ext"
 msgid "User Mode"
@@ -2836,7 +2836,7 @@ msgid "Row address bits"
 msgstr "පේළි ලිපින බිටු"
 
 msgid "Column address bits"
-msgstr "කෝල"
+msgstr "තීරු ලිපින බිටු"
 
 msgid "Number of rows"
 msgstr "පේළි සංඛ්‍යාව"
@@ -3435,7 +3435,7 @@ msgstr "ආකෘති-විශේෂිත රෙජිස්ටර් (RDMSR
 
 msgctxt "x86-flag"
 msgid "Physical Address Extensions (support for more than 4GB of RAM)"
-msgstr "භෞතික"
+msgstr "භෞතික ලිපින දිගුවීම් (4GB ට වැඩි RAM සහාය)"
 
 msgctxt "x86-flag"
 msgid "Machine Check Exception"

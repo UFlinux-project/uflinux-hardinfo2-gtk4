@@ -1103,7 +1103,7 @@ msgid "Secure Boot State"
 msgstr "ಸುರಕ್ಷಿತ ಬೂಟ್ ಸ್ಥಿತಿ"
 
 msgid "Boot Certificates"
-msgstr "ಬ"
+msgstr "ಬೂಟ್ ಪ್ರಮಾಣಪತ್ರಗಳು"
 
 msgid "Health"
 msgstr "ಆರೋಗ್ಯ"
@@ -1179,7 +1179,7 @@ msgid "Wayland"
 msgstr "ವೇಲ್ಯಾಂಡ್"
 
 msgid "Current Display Name"
-msgstr "ಪ್ರ"
+msgstr "ಪ್ರಸ್ತುತ ಪ್ರದರ್ಶನ ಹೆಸರು"
 
 msgid "X Server"
 msgstr "X ಸರ್ವರ್"
@@ -1421,7 +1421,7 @@ msgid "Total and free memory directly mapped into kernel space"
 msgstr "ನೇರವಾಗಿ ಕರ್ನಲ್ ಸ್ಥಳಕ್ಕೆ ಮ್ಯಾಪ್ ಮಾಡಲಾದ ಒಟ್ಟು ಮತ್ತು ಮುಕ್ತ ಮೆಮೊರಿ"
 
 msgid "Available memory for allocation to any process, without swapping"
-msgstr "ಸ್ವಾಪ"
+msgstr "ಸ್ವಾಪಿಂಗಿಲ್ಲದೆ ಯಾವುದೇ ಪ್ರಕ್ರಿಯೆಗೆ ನಿಯೋಜಿಸಬಹುದಾದ ಲಭ್ಯ ನೆನಪು"
 
 msgid "Memory in buffer cache, temporary storage for raw disk blocks"
 msgstr "ಬಫರ್ ಕ್ಯಾಶ್‌ನಲ್ಲಿನ ಮೆಮೊರಿ, ಕಚ್ಚಾ ಡಿಸ್ಕ್ ಬ್ಲಾಕ್‌ಗಳಿಗಾಗಿ ತಾತ್ಕಾಲಿಕ ಸಂಗ್ರಹಣೆ"
@@ -1468,7 +1468,7 @@ msgid "Memory which is actively being written back to disk"
 msgstr "ಡಿಸ್ಕ್‌ಗೆ ಸಕ್ರಿಯವಾಗಿ ಹಿಂತಿರುಗಿ ಬರೆಯಲಾಗುತ್ತಿರುವ ಮೆಮೊರಿ"
 
 msgid "Non-file backed pages mapped into userspace page tables"
-msgstr "ಫೈಲ"
+msgstr "ಫೈಲ್ ಆಧಾರವಿಲ್ಲದ ಪುಟಗಳನ್ನು ಬಳಕೆದಾರ ಸ್ಥಳದ ಪುಟ ಕೋಷ್ಟಕಗಳಿಗೆ ಮ್ಯಾಪ್ ಮಾಡಲಾಗಿದೆ"
 
 msgid "Files which have been mmapped, such as libraries"
 msgstr "ಮ್ಯಾಪ್ ಮಾಡಲಾದ ಫೈಲ್‌ಗಳು, ಉದಾಹರಣೆಗೆ ಲೈಬ್ರರಿಗಳು"
@@ -1495,7 +1495,7 @@ msgid "Memory consumed by userspace page tables"
 msgstr "ಯೂಸರ್‌ಸ್ಪೇಸ್ ಪೇಜ್ ಟೇಬಲ್‌ಗಳು ಬಳಸುವ ಮೆಮೊರಿ"
 
 msgid "Memory consumed by secondary page tables"
-msgstr "ದ್"
+msgstr "ದ್ವಿತೀಯ ಪುಟ ಕೋಷ್ಟಕಗಳು ಬಳಸಿದ ನೆನಪು"
 
 msgid "Previous counted pages which had been written to the server"
 msgstr "ಸರ್ವರ್‌ಗೆ ಬರೆಯಲಾಗಿದ್ದ ಹಿಂದಿನ ಎಣಿಸಲಾದ ಪುಟಗಳು"
@@ -1567,7 +1567,7 @@ msgid "Huge page size, used in conjunction with hugepages parameter"
 msgstr "ಹ್ಯೂಗ್‌ಪೇಜೆಸ್ ಪ್ಯಾರಾಮೀಟರ್‌ನೊಂದಿಗೆ ಬಳಸಲಾಗುವ ಹ್ಯೂಗ್ ಪೇಜ್ ಗಾತ್ರ"
 
 msgid "Total amount of memory consumed by huge pages of all sizes"
-msgstr "ಎಲ್ಲಾ ಗ"
+msgstr "ಎಲ್ಲಾ ಗಾತ್ರದ ದೊಡ್ಡ ಪುಟಗಳು ಬಳಸಿದ ಒಟ್ಟು ನೆನಪು"
 
 msgid "Breakdown of page table sizes of 4k size"
 msgstr "4k ಗಾತ್ರದ ಪೇಜ್ ಟೇಬಲ್ ಗಾತ್ರಗಳ ವಿಭಜನೆ"
@@ -1910,7 +1910,7 @@ msgstr "TLS ರಿಜಿಸ್ಟರ್"
 
 msgctxt "arm-flag"
 msgid "SDIV and UDIV hardware division in ARM mode"
-msgstr "ARM ಮ"
+msgstr "ARM ಮೋಡ್‌ನಲ್ಲಿ SDIV ಮತ್ತು UDIV ಹಾರ್ಡ್‌ವೇರ್ ಭಾಗಾಕಾರ"
 
 msgctxt "arm-flag"
 msgid "SDIV and UDIV hardware division in Thumb mode"
@@ -2367,7 +2367,7 @@ msgid "Is found in current metadata"
 msgstr "ಪ್ರಸ್ತುತ ಮೆಟಾಡೇಟಾದಲ್ಲಿ ಕಂಡುಬರುತ್ತದೆ"
 
 msgid "Requires a bootloader mode to be manually enabled by the user"
-msgstr "ಫರ್ಮ್‌ವ"
+msgstr "ಬೂಟ್‌ಲೋಡರ್ ಮೋಡ್ ಅನ್ನು ಬಳಕೆದಾರರು ಸ್ವತಃ ಸಕ್ರಿಯಗೊಳಿಸಬೇಕು"
 
 msgid "Has been registered with other plugins"
 msgstr "ಇತರ ಪ್ಲಗಿನ್‌ಗಳೊಂದಿಗೆ ನೋಂದಾಯಿಸಲಾಗಿದೆ"
@@ -3516,7 +3516,7 @@ msgstr "ಮಾದರಿ-ನಿರ್ದಿಷ್ಟ ರಿಜಿಸ್ಟರ್�
 
 msgctxt "x86-flag"
 msgid "Physical Address Extensions (support for more than 4GB of RAM)"
-msgstr "ಭೌತಿ"
+msgstr "ಭೌತಿಕ ವಿಳಾಸ ವಿಸ್ತರಣೆಗಳು (4GB ಕ್ಕಿಂತ ಹೆಚ್ಚು RAM ಬೆಂಬಲ)"
 
 msgctxt "x86-flag"
 msgid "Machine Check Exception"
@@ -3668,7 +3668,7 @@ msgstr "ಲಾಂಗ್‌ರನ್ ವಿದ್ಯುತ್ ನಿಯಂತ್�
 
 msgctxt "x86-flag"
 msgid "LongRun table interface"
-msgstr "ಲ"
+msgstr "LongRun ಕೋಷ್ಟಕ ಸಂಪರ್ಕ"
 
 msgctxt "x86-flag"
 msgid "Cyrix MMX extensions"
@@ -3887,7 +3887,7 @@ msgstr "ಸುಧಾರಿತ ವೆಕ್ಟರ್ ವಿಸ್ತರಣೆಗ�
 
 msgctxt "x86-flag"
 msgid "16-bit fp conversions (CVT16)"
-msgstr "16-ಬ"
+msgstr "16-ಬಿಟ್ fp ಪರಿವರ್ತನೆಗಳು (CVT16)"
 
 msgctxt "x86-flag"
 msgid "Read Random Number from hardware random number generator instruction"
@@ -4147,7 +4147,7 @@ msgstr "ಸಾಫ್ಟ್‌ವೇರ್ ಗಾರ್ಡ್ ಎಕ್ಸ್‌�
 
 msgctxt "x86-flag"
 msgid "1st group bit manipulation extensions"
-msgstr "1ನೇ ಗ"
+msgstr "1ನೇ ಗುಂಪಿನ ಬಿಟ್ ಚಾಲನೆ ವಿಸ್ತರಣೆಗಳು"
 
 msgctxt "x86-flag"
 msgid "Hardware Lock Elision"

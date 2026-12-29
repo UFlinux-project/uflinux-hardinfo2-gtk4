@@ -106,7 +106,7 @@ msgid "OEM Strings"
 msgstr "ຊຸດ OEM"
 
 msgid "System Configuration Options"
-msgstr "ຕົວເລ"
+msgstr "ຕົວເລືອກການຕັ້ງຄ່າລະບົບ"
 
 msgid "BIOS Language"
 msgstr "BIOS ພາສາ"
@@ -169,7 +169,7 @@ msgid "System Boot"
 msgstr "ການບຸດລະບົບ"
 
 msgid "64-bit Memory Error"
-msgstr "ຄວາ"
+msgstr "ຂໍ້ຜິດພາດໜ່ວຍຄວາມຈຳ 64 ບິດ"
 
 msgid "Management Device"
 msgstr "ອຸປະກອນຈັດການ"
@@ -1233,7 +1233,7 @@ msgid "Api Version"
 msgstr "ເວີຊັນ API"
 
 msgid "Driver Version"
-msgstr "ເວ"
+msgstr "ເວີຊັນໂດຣເວີ"
 
 msgid "Device Type"
 msgstr "ປະເພດອຸ"
@@ -1391,7 +1391,7 @@ msgid "Amount of memory that is not directly mapped into kernel space"
 msgstr "ປະລິມານໜ່ວຍຄວາມຈຳທີ່ບໍ່ໄດ້ຖືກມາພ໌ເຂົ້າໃນພື້ນທີ່ຄີຣ໌ເນລໂດຍກົງ"
 
 msgid "LowTotal value can vary based on the type of kernel used"
-msgstr "ຄ"
+msgstr "ຄ່າ LowTotal ອາດແຕກຕ່າງກັນຕາມຊະນິດຂອງເຄີເນວທີ່ໃຊ້"
 
 msgid "Total and free memory directly mapped into kernel space"
 msgstr "ໜ່ວຍຄວາມຈຳທັງໝົດ ແລະ ໜ່ວຍຄວາມຈຳອິດສະຫຼະທີ່ຖືກມາພ້ອມໂດຍກົງເຂົ້າໃນພື້ນທີ່ເຄີເນນ"
@@ -1451,7 +1451,7 @@ msgid "Total memory used by shared memory (shmem) and tmpfs"
 msgstr "ໜ່ວຍຄວາມຈຳທັງໝົດທີ່ໃຊ້ໂດຍ shared memory (shmem) ແລະ tmpfs"
 
 msgid "Kernel allocations reclaimable under memory pressure"
-msgstr "ການ"
+msgstr "ການຈອງເນື້ອທີ່ຂອງເຄີເນວທີ່ກູ້ຄືນໄດ້ເມື່ອໜ່ວຍຄວາມຈຳເຕີມ"
 
 msgid "In-kernel data structures cache"
 msgstr "ຄັງໂຄງສ້າງຂໍ້ມູນໃນເຄີເນນ"
@@ -1499,7 +1499,7 @@ msgid "Memory allocated to the percpu allocator"
 msgstr "ໜ່ວຍຄວາມຈຳທີ່ຖືກຈັດສັນໃຫ້ຕົວຈັດສັນ percpu"
 
 msgid "Amount of memory the kernel identifies as corrupted"
-msgstr "ປະ"
+msgstr "ຈຳນວນໜ່ວຍຄວາມຈຳທີ່ເຄີເນວກຳນົດວ່າເສຢຫຼຸດ"
 
 msgid "Non-file backed huge pages mapped into userspace page tables"
 msgstr "ໜ້າຂະໜາດໃຫຍ່ທີ່ບໍ່ໄດ້ສະໜັບດ້ວຍໄຟລ໌ ຖືກມາພ໌ເຂົ້າໃນຕາຕະລາງໜ້າຂອງ userspace"
@@ -1553,7 +1553,7 @@ msgid "Breakdown of page table sizes of 1G size"
 msgstr "ການແຍກຂະໜາດຕາຕະລາງໜ້າສຳລັບຂະໜາດ 1G"
 
 msgid "Update kernel module icon table"
-msgstr "ອັບເດ"
+msgstr "ອັບເດດຕາຕະລາງໄອຄອນໂມດູນເຄີເນວ"
 
 msgid "[Parameters]\n"
 msgstr "[ພາລາມິເຕີ]\n"
@@ -1637,7 +1637,7 @@ msgid "Access forbidden? (running as superuser)"
 msgstr "ຫ້າມເຂົ້າເຖິງບໍ? (ກຳລັງດຳເນີນການໃນຖານະ superuser)"
 
 msgid "Partially enabled (mmap base+stack+VDSO base)"
-msgstr "ເປີດໃຊ້"
+msgstr "ເປີດໃຊ້ບາງສ່ວນ (mmap base+stack+VDSO base)"
 
 msgid "Fully enabled (mmap base+stack+VDSO base+heap)"
 msgstr "ເປີດໃຊ້ຢ່າງເຕັມທີ່ (mmap base+stack+VDSO base+heap)"
@@ -1881,7 +1881,7 @@ msgstr "ຣີຈິສເຕີ TLS"
 
 msgctxt "arm-flag"
 msgid "SDIV and UDIV hardware division in ARM mode"
-msgstr "ກາ"
+msgstr "ການຫານດ້ວຍຮາດແວ SDIV ແລະ UDIV ໃນໂໝດ ARM"
 
 msgctxt "arm-flag"
 msgid "SDIV and UDIV hardware division in Thumb mode"
@@ -2237,7 +2237,7 @@ msgid "Memory Socket"
 msgstr "ຊອກເຕີໜ່ວຍຄວາມຈຳ"
 
 msgid "DMI Handles (Array, Socket)"
-msgstr "ມື"
+msgstr "ດັມມື DMI (Array, Socket)"
 
 msgid "Bank Locator"
 msgstr "ຕົວກຳນົດບັນຊີບັນທຶກ"
@@ -2333,7 +2333,7 @@ msgid "Is found in current metadata"
 msgstr "ພົບຢູ່ໃນເມຕາຂໍ້ມູນປັດຈຸບັນ"
 
 msgid "Requires a bootloader mode to be manually enabled by the user"
-msgstr "ຕ້ອງການ"
+msgstr "ຕ້ອງໃຫ້ຜູ້ໃຊ້ເປີດໂໝດ bootloader ດ້ວຍມື"
 
 msgid "Has been registered with other plugins"
 msgstr "ໄດ້ລົງທະບຽນແລ້ວກັບພລັກອິນອື່ນໆ"
@@ -2369,7 +2369,7 @@ msgid "Requires the update to be retried with a new plugin"
 msgstr "ຕ້ອງລອງອັບເດດຄືນໃໝ່ດ້ວຍພລັກອິນໃໝ່"
 
 msgid "Do not add instance IDs from the device baseclass"
-msgstr "ຢ່າ"
+msgstr "ຢ່າເພີ່ມລະຫັດຕົວຢ່າງຈາກ baseclass ຂອງອຸປະກອນ"
 
 msgid "Device update needs to be separately activated"
 msgstr "ການອັບເດດອຸປະກອນຕ້ອງໄດ້ຮັບການເປີດໃຊ້ງານແຍກຕ່າງຫາກ"
@@ -2749,7 +2749,7 @@ msgstr "ຄຳສັ່ງຈຸດລອຍ, ຄວາມແມ່ນຍຳດ�
 
 msgctxt "rv-ext"
 msgid "Floating-point instructions, double-precision"
-msgstr "ຄຳສ"
+msgstr "ຄຳສັ່ງຈຸດລອຍຄວາມແມ່ນຍຳສອງຊັ້ນ"
 
 msgctxt "rv-ext"
 msgid "Floating-point instructions, quad-precision"
@@ -2793,7 +2793,7 @@ msgstr "ການຈັດການບິດພື້ນຖານ"
 
 msgctxt "rv-ext"
 msgid "Supervisor-level Instructions"
-msgstr "ຄ"
+msgstr "ຄຳສັ່ງລະດັບຜູ້ກຳກັບ"
 
 msgctxt "rv-ext"
 msgid "User Mode"
@@ -2956,7 +2956,7 @@ msgid "Spin Retry Count"
 msgstr "ຈຳນວນການລອງໝຸນຄືນ"
 
 msgid "Calibration Retry Count"
-msgstr "ຈ"
+msgstr "ຈຳນວນຄັ້ງພະຍາຍາມຈັດແນວ"
 
 msgid "Power Cycle Count"
 msgstr "ຈຳນວນການໝຸນພະລັງງານ"
@@ -3872,7 +3872,7 @@ msgstr "ຖ້າແມ່ນ HyperThreading ບໍ່ຖືກ"
 
 msgctxt "x86-flag"
 msgid "\"Secure virtual machine\": AMD-V"
-msgstr "\"ເຄ"
+msgstr "\"ເຄື່ອງຈຳລອງປອດໄພ\": AMD-V"
 
 msgctxt "x86-flag"
 msgid "Extended APIC space"
@@ -4321,7 +4321,7 @@ msgstr "VMSAVE ແບບເສມືນ VMLOAD"
 
 msgctxt "x86-flag"
 msgid "AVX512 Vector Bit Manipulation instructions"
-msgstr "ຄຳສັ"
+msgstr "ຄຳສັ່ງຈັດການບິດເວັກເຕີ AVX512"
 
 msgctxt "x86-flag"
 msgid "User Mode Instruction Protection"
@@ -4815,7 +4815,7 @@ msgid "Bit Rate"
 msgstr "ອັດຕາບິດ"
 
 msgid "Transmission Power"
-msgstr "ກຳ"
+msgstr "ກຳລັງສົ່ງ"
 
 msgid "Link Quality"
 msgstr "ຄຸນນະພາບການເຊື່ອມຕໍ່"

@@ -101,7 +101,7 @@ msgid "System Slots"
 msgstr "ସିଷ୍ଟମ୍ ସ୍ଲଟ୍‌ଗୁଡ଼ିକ"
 
 msgid "On Board Devices"
-msgstr "ଅ"
+msgstr "ବୋର୍ଡରେ ଥିବା ଉପକରଣ"
 
 msgid "OEM Strings"
 msgstr "OEM ସ୍ଟ୍ରିଂଗ୍ସ"
@@ -137,7 +137,7 @@ msgid "Built-in Pointing Device"
 msgstr "ଅନ୍ତର୍ନିର୍ମିତ ପଏଣ୍ଟିଂ ଡିଭାଇସ"
 
 msgid "Portable Battery"
-msgstr "ପୋର"
+msgstr "ବହନଯୋଗ୍ୟ ବ୍ୟାଟେରୀ"
 
 msgid "System Reset"
 msgstr "ସିଷ୍ଟମ ରିସେଟ୍"
@@ -179,7 +179,7 @@ msgid "Management Device Component"
 msgstr "ପରିଚାଳନା ଉପକରଣ ଉପାଦାନ"
 
 msgid "Management Device Threshold Data"
-msgstr "ପ"
+msgstr "ପରିଚାଳନା ଉପକରଣର ସୀମା ତଥ୍ୟ"
 
 msgid "Memory Channel"
 msgstr "ମେମୋରୀ ଚ୍ୟାନେଲ"
@@ -419,7 +419,7 @@ msgid "Deprecated. Benchmark uploads have been removed."
 msgstr "ଅପ୍ରଚଳିତ। ବେଞ୍ଚମାର୍କ ଆପଲୋଡ୍‌ଗୁଡ଼ିକ ହଟାଯାଇଛି।"
 
 msgid "benchmark result format ([short], conf, shell)"
-msgstr "ବ"
+msgstr "ବେଞ୍ଚମାର୍କ ଫଳାଫଳ ଶୈଳୀ ([short], conf, shell)"
 
 msgid ""
 "maximum number of benchmark results to include (-1 for no limit, default is "
@@ -770,7 +770,7 @@ msgid "Display"
 msgstr "ପ୍ରଦର୍ଶନ"
 
 msgid "Environment Variables"
-msgstr "ପରିବ"
+msgstr "ପରିବେଶ ଚଳ"
 
 msgid "Development"
 msgstr "ଡେଭଲପମେଣ୍ଟ"
@@ -2363,7 +2363,7 @@ msgid "Requires a bootloader mode to be manually enabled by the user"
 msgstr "ବ୍ୟବହାରକାରୀ ଦ୍ୱାରା ମ୍ୟାନୁଆଲି ବୁଟଲୋଡର ମୋଡ୍ ସକ୍ରିୟ କରିବା ଆବଶ୍ୟକ"
 
 msgid "Has been registered with other plugins"
-msgstr "ଅନ୍ୟ"
+msgstr "ଅନ୍ୟ ପ୍ଲାଗଇନ୍ ସହ ପଞ୍ଜୀକୃତ ହୋଇଛି"
 
 msgid "Requires a reboot to apply firmware or to reload hardware"
 msgstr "ଫର୍ମୱେୟାର ପ୍ରୟୋଗ କରିବା କିମ୍ବା ହାର୍ଡୱେୟାର ପୁନଃଲୋଡ୍ କରିବା ପାଇଁ ରିବୁଟ୍ ଆବଶ୍ୟକ।"
@@ -2384,7 +2384,7 @@ msgid "Install composite firmware on the parent before the child"
 msgstr "ଚାଇଲ୍ଡର ପୂର୍ବରୁ ପେରେଣ୍ଟରେ କମ୍ପୋଜିଟ ଫର୍ମୱେୟାର ଇନଷ୍ଟଲ କରନ୍ତୁ"
 
 msgid "Is currently in bootloader mode"
-msgstr "ବର୍ତ୍"
+msgstr "ବର୍ତ୍ତମାନ ବୁଟ୍‌ଲୋଡର୍ ଅବସ୍ଥାରେ ଅଛି"
 
 msgid "The hardware is waiting to be replugged"
 msgstr "ହାର୍ଡୱେର୍ ପୁନଃ ସଂଯୋଗ କରିବା ପାଇଁ ଅପେକ୍ଷା କରୁଛି।"
@@ -2769,7 +2769,7 @@ msgstr "ଆଟୋମିକ୍ ମେମୋରୀ କାର୍ଯ୍ୟ"
 
 msgctxt "rv-ext"
 msgid "Compressed 16-bit instructions"
-msgstr "ସଂ"
+msgstr "ସଙ୍କୁଚିତ 16-ବିଟ୍ ନିର୍ଦ୍ଦେଶ"
 
 msgctxt "rv-ext"
 msgid "Floating-point instructions, single-precision"
@@ -3154,7 +3154,7 @@ msgid "Available Reserved Space"
 msgstr "ଉପଲବ୍ଧ ସଂରକ୍ଷିତ ସ୍ଥାନ"
 
 msgid "Program Fail Count"
-msgstr "ପ୍"
+msgstr "ପ୍ରୋଗ୍ରାମ ବିଫଳତା ଗଣନା"
 
 msgid "Erase Fail Count"
 msgstr "ଇରେଜ୍ ବିଫଳ ଗଣନା"
@@ -4617,7 +4617,7 @@ msgstr "ହାର୍ଡୱେର ଥର୍ମାଲ ନିୟନ୍ତ୍ରଣ"
 
 msgctxt "x86-flag"
 msgid "software thermal control"
-msgstr "ସଫ"
+msgstr "ସଫ୍ଟୱେର ତାପ ନିୟନ୍ତ୍ରଣ"
 
 msgctxt "x86-flag"
 msgid "100 MHz multiplier control"

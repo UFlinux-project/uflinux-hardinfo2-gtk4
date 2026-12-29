@@ -1046,7 +1046,7 @@ msgid "Accept Threshold Percent"
 msgstr "Ընդունման շեմի տոկոսը"
 
 msgid "Memory Compression (ZSwap/ZRam)"
-msgstr "Հիշող"
+msgstr "Հուշողի սեղմում (ZSwap/ZRam)"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Disabled"
@@ -1352,7 +1352,7 @@ msgid "Members"
 msgstr "Անդամներ"
 
 msgid "Locale Information"
-msgstr "Լ"
+msgstr "Տեղական կարգի տվյալներ"
 
 msgid "Source"
 msgstr "Աղբյուր"
@@ -1670,7 +1670,7 @@ msgid "Partially enabled (mmap base+stack+VDSO base)"
 msgstr "Մասնակիորեն միացված (mmap base+stack+VDSO base)"
 
 msgid "Fully enabled (mmap base+stack+VDSO base+heap)"
-msgstr "Ամբ"
+msgstr "Ամբողջությամբ միացված (mmap բազա+ստեկ+VDSO բազա+հիփ)"
 
 msgid "(None or not available)"
 msgstr "(Չկա կամ հասանելի չէ)"
@@ -1853,7 +1853,7 @@ msgstr "32x32->64-բիթանոց բազմապատկում"
 
 msgctxt "arm-flag"
 msgid "Floating point accelerator"
-msgstr "Թեք"
+msgstr "Շարժական ստորակետի արագացուցիչ"
 
 msgctxt "arm-flag"
 msgid "VFP (early SIMD vector floating point instructions)"
@@ -2007,7 +2007,7 @@ msgstr "SHA512 հրահանգներ AArch64-ում (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Scalable Vector Extension on AArch64 (arch>=8)"
-msgstr "Մասշտաբ"
+msgstr "Ծավալվող վեկտորական ընդլայնում AArch64-ում (arch>=8)"
 
 msgid "Cache information not available=\n"
 msgstr "Պահոցի տեղեկատվությունը հասանելի չէ=\n"
@@ -2596,7 +2596,7 @@ msgid "Bits per Color Channel"
 msgstr "Բիթեր գունային ալիքի հաշվով"
 
 msgid "Speaker Allocation"
-msgstr "Բար"
+msgstr "Խոսափողների բաշխում"
 
 msgid "Output (Max)"
 msgstr "Ելք (Max)"
@@ -2778,7 +2778,7 @@ msgstr "Սեղմված 16-բիթ հրահանգներ"
 
 msgctxt "rv-ext"
 msgid "Floating-point instructions, single-precision"
-msgstr "Թռուցիկ"
+msgstr "Շարժական ստորակետի հրամաններ, միակարգելի ճշտությամբ"
 
 msgctxt "rv-ext"
 msgid "Floating-point instructions, double-precision"
@@ -3513,7 +3513,7 @@ msgstr "Մոդելին հատուկ ռեգիստրներ (RDMSR, WRMSR)"
 
 msgctxt "x86-flag"
 msgid "Physical Address Extensions (support for more than 4GB of RAM)"
-msgstr "Ֆ"
+msgstr "Ֆիզիկական հասցեների ընդլայնումներ (4GB-ից ավելի RAM-ի աջակցություն)"
 
 msgctxt "x86-flag"
 msgid "Machine Check Exception"
@@ -4097,7 +4097,7 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "Single Thread Indirect Branch Predictors"
-msgstr "Միաթելա"
+msgstr "Միաթել անուղղակի ճյուղավորման կանխատեսիչներ"
 
 msgctxt "x86-flag"
 msgid "Enhanced IBRS"
@@ -4636,7 +4636,7 @@ msgstr "ապարատային ջերմային կառավարում"
 
 msgctxt "x86-flag"
 msgid "software thermal control"
-msgstr "ծ"
+msgstr "ջերմային կառավարում ծրագրային միջոցով"
 
 msgctxt "x86-flag"
 msgid "100 MHz multiplier control"

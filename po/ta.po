@@ -179,7 +179,7 @@ msgid "Management Device Component"
 msgstr "மேலாண்மை சாதனத் துணைப்பகுதி"
 
 msgid "Management Device Threshold Data"
-msgstr "மேல"
+msgstr "நிர்வாக சாதன வரம்பு தரவு"
 
 msgid "Memory Channel"
 msgstr "நினைவக சேனல்"
@@ -1466,7 +1466,7 @@ msgid "Memory waiting to be written back to disk"
 msgstr "டிஸ்க்கிற்கு மீண்டும் எழுதப்படக் காத்திருக்கும் நினைவகம்"
 
 msgid "Memory which is actively being written back to disk"
-msgstr "டிஸ்க்"
+msgstr "டிஸ்க்கு திரும்ப எழுதப்படும் நினைவகம்"
 
 msgid "Non-file backed pages mapped into userspace page tables"
 msgstr "ஃபைல் ஆதரவற்ற பக்கங்கள் யூசர்ஸ்பேஸ் பக்க அட்டவணைகளுக்கு வரைபடமாக்கப்பட்டவை"
@@ -1570,7 +1570,7 @@ msgid "Huge page size, used in conjunction with hugepages parameter"
 msgstr "மிகப்பெரிய பக்க அளவு, hugepages பராமீட்டருடன் இணைந்து பயன்படுத்தப்படுகிறது"
 
 msgid "Total amount of memory consumed by huge pages of all sizes"
-msgstr "அனை"
+msgstr "அனைத்து அளவுகளின் பெரிய பக்கங்கள் பயன்படுத்திய மொத்த நினைவகம்"
 
 msgid "Breakdown of page table sizes of 4k size"
 msgstr "4k அளவு கொண்ட பக்க அட்டவணை அளவுகளின் பிரிவு"
@@ -1922,7 +1922,7 @@ msgstr "Thumb மோடில் SDIV மற்றும் UDIV வன்பொ
 
 msgctxt "arm-flag"
 msgid "40-bit Large Physical Address Extension"
-msgstr "40-பிட"
+msgstr "40-பிட் பெரிய இயற்பியல் முகவரி நீட்டிப்பு"
 
 msgctxt "arm-flag"
 msgid "64x64->128-bit F2m multiplication (arch>=8)"
@@ -4166,7 +4166,7 @@ msgstr "AVX2 கட்டளைகள்"
 
 msgctxt "x86-flag"
 msgid "Supervisor Mode Execution Protection"
-msgstr "மே"
+msgstr "மேற்பார்வை முறை இயக்க பாதுகாப்பு"
 
 msgctxt "x86-flag"
 msgid "2nd group bit manipulation extensions"
@@ -5011,7 +5011,7 @@ msgid "Could not generate the report"
 msgstr "அறிக்கையை உருவாக்க முடியவில்லை"
 
 msgid "Could not save report"
-msgstr "அற"
+msgstr "அறிக்கையை சேமிக்க முடியவில்லை"
 
 msgid "_Close"
 msgstr "மூடு (_C)"

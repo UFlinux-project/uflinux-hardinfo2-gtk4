@@ -1414,7 +1414,7 @@ msgid "LowTotal value can vary based on the type of kernel used"
 msgstr "LowTotal મૂલ્ય ઉપયોગમાં લેવાતા કર્નલના પ્રકારના આધારે બદલાઈ શકે છે"
 
 msgid "Total and free memory directly mapped into kernel space"
-msgstr "ક"
+msgstr "કર્નલ જગ્યામાં સીધું મેપ કરેલી કુલ અને ખાલી મેમરી"
 
 msgid "Available memory for allocation to any process, without swapping"
 msgstr "સ્વોપિંગ વિના કોઈપણ પ્રોસેસને ફાળવણી માટે ઉપલબ્ધ મેમરી"
@@ -1444,7 +1444,7 @@ msgid "Pagecache memory reclaimable without huge performance impact"
 msgstr "પેજકેશ મેમરી મોટા પ્રદર્શન પ્રભાવ વિના"
 
 msgid "Unevictable pages can't be swapped out for a variety of reasons"
-msgstr "અનઇવિક્"
+msgstr "કારણોસર અપસાર્ય પાનાં અદલાબદલી થઈ શકતાં નથી"
 
 msgid "Pages locked to memory using the mlock() system call"
 msgstr "mlock() સિસ્ટમ કોલનો ઉપયોગ કરીને મેમરી સાથે લૉક કરેલા પૃષ્ઠો"
@@ -1663,7 +1663,7 @@ msgid "Partially enabled (mmap base+stack+VDSO base)"
 msgstr "આંશિક રીતે સક્ષમ (mmap base+stack+VDSO base)"
 
 msgid "Fully enabled (mmap base+stack+VDSO base+heap)"
-msgstr "સંપૂ"
+msgstr "સંપૂર્ણ સક્રિય (mmap આધાર+સ્ટેક+VDSO આધાર+હીપ)"
 
 msgid "(None or not available)"
 msgstr "(કોઈ નહીં અથવા ઉપલબ્ધ નથી)"
@@ -3130,7 +3130,7 @@ msgid "Total Program Fail Count"
 msgstr "કુલ પ્રોગ્રામ ફેલ કાઉન્ટ"
 
 msgid "Total Erase Fail Count"
-msgstr "ક"
+msgstr "કુલ ભાંગફોડ કાઢવાના ઓળખ"
 
 msgid "Available Reserved Space"
 msgstr "ઉપલબ્ધ આરક્ષિત જગ્યા"
@@ -3806,7 +3806,7 @@ msgstr "પર્ફોર્મન્સ કેપેબિલિટીઝ"
 
 msgctxt "x86-flag"
 msgid "Process Context Identifiers"
-msgstr "પ્રો"
+msgstr "પ્રક્રિયા સંદર્ભ ઓળખકર્તાઓ"
 
 msgctxt "x86-flag"
 msgid "Direct Cache Access"
@@ -4827,7 +4827,7 @@ msgid "None Found"
 msgstr "કંઈ મળ્યું નથી"
 
 msgid "Network Adapter Properties"
-msgstr "નેટવ"
+msgstr "નેટવર્ક એડાપ્ટરના ગુણધર્મો"
 
 msgid "Interface Type"
 msgstr "ઇન્ટરફેસ પ્રકાર"
@@ -4967,7 +4967,7 @@ msgid "No matching pages"
 msgstr "કોઈ મેળ ખાતાં પૃષ્ઠો નથી"
 
 msgid "Could not generate the report"
-msgstr "રિપ"
+msgstr "રિપોર્ટ બનાવી શકાયો નથી"
 
 msgid "Could not save report"
 msgstr "રિપોર્ટ સાચવી શકાયો નહીં"

@@ -1263,7 +1263,7 @@ msgid "Driver Info"
 msgstr "డ్రైవర్ సమాచారం"
 
 msgid "Conformance Version"
-msgstr "అన"
+msgstr "అనుకూలత వెర్షన్"
 
 msgid "Login"
 msgstr "లాగిన్"
@@ -1424,7 +1424,7 @@ msgid "Memory in buffer cache, temporary storage for raw disk blocks"
 msgstr "బఫర్ క్యాష్‌లోని మెమరీ, రా డిస్క్ బ్లాక్‌ల కోసం తాత్కాలిక నిల్వ"
 
 msgid "Memory in the page cache (diskcache, shared memory, tmpfs and shmem)"
-msgstr "పేజ్"
+msgstr "పేజ్ కాష్‌లోని మెమరీ (diskcache, పంచుకునే మెమరీ, tmpfs, shmem)"
 
 msgid "Memory used more recently and not swapped out or reclaimed"
 msgstr "ఇటీవల ఉపయోగించబడిన, స్వాప్ చేయబడని లేదా తిరిగి స్వాధీనం చేసుకోబడని మెమరీ"
@@ -2907,7 +2907,7 @@ msgid "Die count"
 msgstr "డై లెక్క"
 
 msgid "Thermal Sensor"
-msgstr "థర"
+msgstr "థర్మల్ సెన్సార్"
 
 msgid "Present"
 msgstr "ప్రస్తుతం"
@@ -4170,7 +4170,7 @@ msgstr "క్యాష్ QoS మానిటరింగ్"
 
 msgctxt "x86-flag"
 msgid "Memory Protection Extension"
-msgstr "మెమర"
+msgstr "మెమరీ రక్షణ విస్తరణ"
 
 msgctxt "x86-flag"
 msgid "AVX-512 foundation"
@@ -4571,7 +4571,7 @@ msgstr "IBPB రిటర్న్ టార్గెట్ ప్రిడి�
 
 msgctxt "x86-flag"
 msgid "CPU is affected by Spectre variant 2 attack between user processes"
-msgstr "CPU యూజర"
+msgstr "CPU యూజర్ ప్రాసెస్‌ల మధ్య Spectre వేరియంట్ 2 దాడికి గురవుతుంది"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by Indirect Target Selection"
@@ -4885,7 +4885,7 @@ msgid "Signal / Noise"
 msgstr "సిగ్నల్ / నాయిస్"
 
 msgid "Internet Protocol (IPv4)"
-msgstr "ఇంట"
+msgstr "ఇంటర్నెట్ ప్రోటోకాల్ (IPv4)"
 
 msgid "(Not set)"
 msgstr "(సెట్ చేయబడలేదు)"
