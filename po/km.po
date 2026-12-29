@@ -1406,23 +1406,22 @@ msgid "Total and free memory directly mapped into kernel space"
 msgstr "អង្គចងចាំសរុប និងអង្គចងចាំទំនេរដែលត្រូវបាន"
 
 msgid "Available memory for allocation to any process, without swapping"
-msgstr ""
-"អង្គចង់ចាំដែលមានសម្រាប់បែងចែកទៅដល់ដំណើរការណាមួយ ដោយគ្មានការផ្លាស់ប្តូរទៅអង្គចង់ចាំខាងក្រៅ⟦1⟧"
+msgstr "អង្គចង់ចាំដែលមានសម្រាប់បែងចែកទៅដល់ដំណើរការណាមួយ ដោយគ្មានការផ្លាស់ប្តូរទៅអង្គចង់ចាំខាងក្រៅ"
 
 msgid "Memory in buffer cache, temporary storage for raw disk blocks"
-msgstr "អង្គចង់ចាំនៅក្នុងឃែសប៊ូហ្វឺ ជាកន្លែងផ្ទុកបណ្តោះអាសន្នសម្រាប់ប្លុកឌីសឆៅ⟦1⟧"
+msgstr "អង្គចង់ចាំនៅក្នុងឃែសប៊ូហ្វឺ ជាកន្លែងផ្ទុកបណ្តោះអាសន្នសម្រាប់ប្លុកឌីសឆៅ"
 
 msgid "Memory in the page cache (diskcache, shared memory, tmpfs and shmem)"
-msgstr "អង្គចង់ចាំនៅក្នុងឃែសទំព័រ (diskcache, shared memory, tmpfs និង shmem)⟦1⟧"
+msgstr "អង្គចង់ចាំនៅក្នុងឃែសទំព័រ (diskcache, shared memory, tmpfs និង shmem)"
 
 msgid "Memory used more recently and not swapped out or reclaimed"
-msgstr "អង្គចង់ចាំដែលបានប្រើថ្មីៗនេះ ហើយមិនត្រូវបានផ្លាស់ចេញ ឬដកយកមកវិញ⟦1⟧"
+msgstr "អង្គចង់ចាំដែលបានប្រើថ្មីៗនេះ ហើយមិនត្រូវបានផ្លាស់ចេញ ឬដកយកមកវិញ"
 
 msgid "Memory not been used recently and can be swapped out or reclaimed"
-msgstr "អង្គចង់ចាំដែលមិនបានប្រើថ្មីៗនេះ ហើយអាចត្រូវបានផ្លាស់ចេញ ឬដកយកមកវិញ⟦1⟧"
+msgstr "អង្គចង់ចាំដែលមិនបានប្រើថ្មីៗនេះ ហើយអាចត្រូវបានផ្លាស់ចេញ ឬដកយកមកវិញ"
 
 msgid "Anonymous memory used more recently and not swapped out"
-msgstr "អង្គចង់ចាំអាណូនីមដែលបានប្រើថ្មីៗនេះ ហើយមិនត្រូវបានផ្លាស់ចេញ⟦1⟧"
+msgstr "អង្គចង់ចាំអាណូនីមដែលបានប្រើថ្មីៗនេះ ហើយមិនត្រូវបានផ្លាស់ចេញ"
 
 msgid "Anonymous memory not been used and can be swapped out"
 msgstr "អង្គចង់ចាំអាណូនីមដែលមិនបានប្រើ ហើយអាចត"
@@ -1773,17 +1772,13 @@ msgid "Gathers information about hardware devices"
 msgstr "ប្រមូលព័ត៌មានអំពីឧបករណ៍ហាដវែរ"
 
 msgid "A copy of <i><b>pci.ids</b></i> is not available on the system."
-msgstr "⟦1⟧ ច្បាប់ចម្លងនៃ <i><b>pci.ids</b></i> មិនមាននៅលើប្រព័ន្ធទេ។"
+msgstr "ច្បាប់ចម្លងនៃ <i><b>pci.ids</b></i> មិនមាននៅលើប្រព័ន្ធទេ។"
 
 msgid "A full <i><b>pci.ids</b></i> is not available on the system."
-msgstr "⟦1⟧ <i><b>pci.ids</b></i> ពេញលេញ មិនមាននៅលើប្រព័ន្ធទេ។"
+msgstr "<i><b>pci.ids</b></i> ពេញលេញ មិនមាននៅលើប្រព័ន្ធទេ។"
 
-msgid ""
-"Ensure hardinfo2 service is enabled+started: sudo systemctl enable hardinfo2 "
-"--now (systemd distro)"
-msgstr ""
-"⟦1⟧ សូមធានាថាសេវា hardinfo2 ត្រូវបានបើកដំណើរការ និងចាប់ផ្តើម៖ sudo systemctl enable "
-"hardinfo2 --now (systemd distro)"
+msgid "Ensure hardinfo2 service is enabled+started: sudo systemctl enable hardinfo2 --now (systemd distro)"
+msgstr "សូមធានាថាសេវា hardinfo2 ត្រូវបានបើកដំណើរការ និងចាប់ផ្តើម៖ sudo systemctl enable hardinfo2 --now (systemd distro)"
 
 msgid ""
 "Add yourself to hardinfo2 group:\n"
@@ -3639,7 +3634,7 @@ msgstr "SMP kernel ដំណើរការលើ UP"
 
 msgctxt "x86-flag"
 msgid "Always-Running Timer"
-msgstr "តាមម៉ោងដែលដំណើរការជានិច្ច ⟦1⟧"
+msgstr "តាមម៉ោងដែលដំណើរការជានិច្ច"
 
 msgctxt "x86-flag"
 msgid "Intel Architectural PerfMon"
@@ -3647,7 +3642,7 @@ msgstr "Intel Architectural PerfMon"
 
 msgctxt "x86-flag"
 msgid "Precise-Event Based Sampling"
-msgstr "ការយកគំរូផ្អែកលើព្រឹត្តិការណ៍ដែលមានភាពជាក់លាក់ ⟦1⟧"
+msgstr "ការយកគំរូផ្អែកលើព្រឹត្តិការណ៍ដែលមានភាពជាក់លាក់"
 
 msgctxt "x86-flag"
 msgid "Branch Trace Store"
@@ -4589,39 +4584,39 @@ msgstr "អានតែ aperf/mperf"
 
 msgctxt "x86-flag"
 msgid "processor feedback interface"
-msgstr "⟦1⟧ ចំណុចប្រទាក់មតិត្រឡប់របស់ប្រូសេស័រ"
+msgstr "ចំណុចប្រទាក់មតិត្រឡប់របស់ប្រូសេស័រ"
 
 msgctxt "x86-flag"
 msgid "accumulated power mechanism"
-msgstr "⟦1⟧ យន្តការថាមពលប្រមូលផ្តុំ"
+msgstr "យន្តការថាមពលប្រមូលផ្តុំ"
 
 msgid "Interfaces"
-msgstr "⟦1⟧ ចំណុចប្រទាក់"
+msgstr "ចំណុចប្រទាក់"
 
 msgid "IP Connections"
-msgstr "⟦1⟧ ការតភ្ជាប់ IP"
+msgstr "ការតភ្ជាប់ IP"
 
 msgid "Routing Table"
 msgstr "តារាងបែងចែកផ្លូវ"
 
 msgid "ARP Table"
-msgstr "⟦1⟧ តារាង ARP"
+msgstr "តារាង ARP"
 
 msgid "DNS Servers"
-msgstr "⟦1⟧ ម៉ាស៊ីនមេ DNS"
+msgstr "ម៉ាស៊ីនមេ DNS"
 
 msgid "Statistics"
-msgstr "⟦1⟧ ស្ថិតិ"
+msgstr "ស្ថិតិ"
 
 msgid "Shared Directories"
-msgstr "⟦1⟧ ថតរួម"
+msgstr "ថតរួម"
 
 # Matched against installed GNOME translation catalogs.
 msgid "IP Address"
 msgstr "អាសយដ្ឋាន IP"
 
 msgid "MAC Address"
-msgstr "⟦1⟧ អាសយដ្ឋាន MAC"
+msgstr "អាសយដ្ឋាន MAC"
 
 msgid "SAMBA"
 msgstr "SAMBA"
@@ -4630,7 +4625,7 @@ msgid "NFS"
 msgstr "NFS"
 
 msgid "Name Servers"
-msgstr "⟦1⟧ ម៉ាស៊ីនមេឈ្មោះ"
+msgstr "ម៉ាស៊ីនមេឈ្មោះ"
 
 msgid "Connections"
 msgstr "ការតភ្ជាប់"
@@ -4900,7 +4895,7 @@ msgid "Project _Website"
 msgstr "គម្រោង _គេហទំព័រ"
 
 msgid "HardInfo2 User _Guide"
-msgstr "HardInfo2 សៀវភៅណែនាំអ្នកប្រើ _⟦1⟧ (_G)"
+msgstr "HardInfo2 _សៀវភៅណែនាំអ្នកប្រើ (_G)"
 
 msgid "Open in _Store"
 msgstr "បើកក្នុង _ហាង"

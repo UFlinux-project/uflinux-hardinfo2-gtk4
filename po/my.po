@@ -671,16 +671,16 @@ msgid "GPU OpenGL Drawing"
 msgstr "GPU OpenGL ပုံဆွဲခြင်း"
 
 msgid "GPU OpenGL Drawing2"
-msgstr "GPU OpenGL ပုံဆွဲခြင်း⟦1⟧"
+msgstr "GPU OpenGL ပုံဆွဲခြင်း"
 
 msgid "GPU Vulkan Drawing"
-msgstr "GPU Vulkan ပုံဆွဲခြင်း⟦1⟧"
+msgstr "GPU Vulkan ပုံဆွဲခြင်း"
 
 msgid "Storage R/W Speed"
-msgstr "သိုလှောင်မှု R/W အမြန်နှုန်း⟦1⟧"
+msgstr "သိုလှောင်မှု R/W အမြန်နှုန်း"
 
 msgid "Cache/Memory"
-msgstr "Cache/မမ်မိုရီ⟦1⟧"
+msgstr "Cache/မမ်မိုရီ"
 
 msgid "Cache/Memory (16 MiB)"
 msgstr "Cache/မှတ်ဉာဏ် (16 MiB)"
@@ -1065,7 +1065,7 @@ msgid "HardInfo2"
 msgstr "HardInfo2"
 
 msgid "HardInfo2 running as"
-msgstr "HardInfo2 ကို ⟦1⟧ အဖြစ် လည်ပတ်နေသည်"
+msgstr "HardInfo2 ကို အဖြစ် လည်ပတ်နေသည်"
 
 msgid "Superuser"
 msgstr "စူပါအသုံးပြုသူ"
@@ -1773,10 +1773,10 @@ msgid "Gathers information about hardware devices"
 msgstr "ဟာ့ဒ်ဝဲကိရိယာများဆိုင်ရာ အချက်"
 
 msgid "A copy of <i><b>pci.ids</b></i> is not available on the system."
-msgstr "⟦1⟧ <i><b>pci.ids</b></i> ၏ မိတ္တူသည် စနစ်ပေါ်တွင် မရရှိနိုင်ပါ။"
+msgstr "<i><b>pci.ids</b></i> ၏ မိတ္တူသည် စနစ်ပေါ်တွင် မရရှိနိုင်ပါ။"
 
 msgid "A full <i><b>pci.ids</b></i> is not available on the system."
-msgstr "⟦1⟧ <i><b>pci.ids</b></i> ၏ အပြည့်အစုံသည် စနစ်ပေါ်တွင် မရရှိနိုင်ပါ။"
+msgstr "<i><b>pci.ids</b></i> ၏ အပြည့်အစုံသည် စနစ်ပေါ်တွင် မရရှိနိုင်ပါ။"
 
 msgid ""
 "Ensure hardinfo2 service is enabled+started: sudo systemctl enable hardinfo2 "

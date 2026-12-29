@@ -1963,7 +1963,7 @@ msgstr "Cripto:SHA1 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Crypto:SHA2 (arch>=8)"
-msgstr "Crypto:SHA2 (arch>=8) ⟦1⟧"
+msgstr "Crypto:SHA2 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "CRC32 checksum instructions (arch>=8)"
@@ -3363,10 +3363,9 @@ msgstr ""
 "[Atributs S.M.A.R.T.]\n"
 "Attribut=<tt>Valor      / Normalizat / Mai mal / Pausa</tt>\n"
 
-#, c-format
 msgid "%lld sector"
 msgid_plural "%lld sectors"
-msgstr[0] "%lld sectors ⟦sectors⟧"
+msgstr[0] "%lld sector"
 
 #, c-format
 msgid "%s=<tt>%s</tt>\n"
@@ -4116,7 +4115,7 @@ msgstr "AMD HW-PState"
 
 msgctxt "x86-flag"
 msgid "AMD ProcFeedbackInterface"
-msgstr "AMD ProcFeedbackInterface ⟦1⟧"
+msgstr "AMD ProcFeedbackInterface"
 
 msgctxt "x86-flag"
 msgid "Intel Processor Tracing"
