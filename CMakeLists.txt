@@ -64,6 +64,26 @@ file(GLOB HARDINFO2_PO_CATALOGS RELATIVE "${CMAKE_CURRENT_SOURCE_DIR}/po" "${CMA
 set(HARDINFO2_APPSTREAM_LANGS "")
 foreach(catalog ${HARDINFO2_PO_CATALOGS})
     string(REGEX REPLACE "\\.po$" "" lang "${catalog}")
+    # AppStream wants a BCP 47 tag, and the same spelling the translations of this file
+    # already use, so the underscore and the @-variants are folded the way xml:lang does
+    # it: bn_IN is bn-IN, be@latin is be-Latn, ca@valencia is ca-ES-valencia, sr@ije is
+    # sr-Cyrl-ije. Languages whose default catalog is written in one alphabet say which
+    # one, because a consumer asking for sr-Cyrl would not find a bare sr. Uzbek is the
+    # odd one: its plain catalog is the Latin one and @cyrillic is the other.
+    string(REGEX REPLACE "@latin$" "-Latn" lang "${lang}")
+    string(REGEX REPLACE "@cyrillic$" "-Cyrl" lang "${lang}")
+    string(REGEX REPLACE "@valencia$" "-ES-valencia" lang "${lang}")
+    string(REGEX REPLACE "@ije$" "-Cyrl-ije" lang "${lang}")
+    string(REPLACE "_" "-" lang "${lang}")
+    if(lang STREQUAL "bs")
+        set(lang "bs-Latn")
+    elseif(lang STREQUAL "yi")
+        set(lang "yi-Hebr")
+    elseif(lang STREQUAL "uz")
+        set(lang "uz-Latn")
+    elseif(lang MATCHES "^(be|kk|mn|sr)$")
+        set(lang "${lang}-Cyrl")
+    endif()
     if(HARDINFO2_APPSTREAM_LANGS)
         string(APPEND HARDINFO2_APPSTREAM_LANGS "\n    ")
     endif()
