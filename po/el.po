@@ -1842,12 +1842,8 @@ msgstr ""
 msgid "A full <i><b>pci.ids</b></i> is not available on the system."
 msgstr "Μια πλήρης <i><b>pci.ids</b></i> δεν είναι διαθέσιμη στο σύστημα."
 
-msgid ""
-"Ensure hardinfo2 service is enabled+started: sudo systemctl enable hardinfo2 "
-"--now (systemd distro)"
-msgstr ""
-"Διασφαλίστε ότι η υπηρεσία hardinfo2 είναι ενεργοποιημένη και ξεκινημένη: "
-"sudo systemctl enable hardinfo2 --now (distribúció systemd)"
+msgid "Ensure hardinfo2 service is enabled+started: sudo systemctl enable hardinfo2 --now (systemd distro)"
+msgstr "Διασφαλίστε ότι η υπηρεσία hardinfo2 είναι ενεργοποιημένη και ξεκινημένη: sudo systemctl enable hardinfo2 --now (διανομή systemd)"
 
 msgid ""
 "Add yourself to hardinfo2 group:\n"
@@ -4161,12 +4157,11 @@ msgstr "Απενεργοποίηση διέλευσης από τον υπολο
 
 msgctxt "x86-flag"
 msgid "Indirect Branch Restricted Speculation"
-msgstr "Spekulazione με περιορισμένη έμμεση συνάρτηση βρόχου"
+msgstr "Εικονικοποίηση με περιορισμένη έμμεση συνάρτηση βρόχου"
 
 msgctxt "x86-flag"
 msgid "Indirect Branch Prediction Barrier without guaranteed RSB flush"
-msgstr ""
-"Barrière πρόβλεψης έμμεσης συνάρτησης βρόχου χωρίς εγγυημένο καθαρίσμα RSB"
+msgstr "Φράγμα πρόβλεψης έμμεσης συνάρτησης βρόχου χωρίς εγγυημένο καθαρίσμα RSB"
 
 msgctxt "x86-flag"
 msgid "Single Thread Indirect Branch Predictors"
