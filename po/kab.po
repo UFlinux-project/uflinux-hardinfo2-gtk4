@@ -13,7 +13,7 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
 msgid "Little Endian"
-msgstr "Endian żgħir"
+msgstr "Endian ameẓyan"
 
 msgid "Big Endian"
 msgstr "Big Endian"
@@ -47,7 +47,7 @@ msgid "Driver"
 msgstr "Anuḍaf"
 
 msgid "(Not Available)"
-msgstr "(Mhux Disponibbli)"
+msgstr "(Ulac)"
 
 msgid "Socket"
 msgstr "Soket"
@@ -76,7 +76,7 @@ msgid "System"
 msgstr "Anagraw"
 
 msgid "Base Board"
-msgstr "Bord bażi"
+msgstr "Taftast taẓurant"
 
 msgid "Chassis"
 msgstr "Chasi"
@@ -86,29 +86,29 @@ msgid "Processor"
 msgstr "Asasker"
 
 msgid "Memory Controller"
-msgstr "Kontrollur tal-memorja"
+msgstr "Asefrak n tsutelt"
 
 msgid "Memory Module"
-msgstr "Modulu tal-memorja"
+msgstr "Aferkay n tsutelt"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Cache"
 msgstr "Tuffirt"
 
 msgid "Port Connector"
-msgstr "Konnettur tal-port"
+msgstr "Aqqnaw n taffa"
 
 msgid "System Slots"
-msgstr "Slots tas-sistema"
+msgstr "Iskaḍen n unagraw"
 
 msgid "On Board Devices"
-msgstr "Aparati fuq il-bord"
+msgstr "Ibeknen ɣef teftast"
 
 msgid "OEM Strings"
 msgstr "Serje OEM"
 
 msgid "System Configuration Options"
-msgstr "Għażliet tal-konfigurazzjoni tas-sistema"
+msgstr "Iɣewwaren n useɛdeb n unagraw"
 
 msgid "BIOS Language"
 msgstr "BIOS Lengwa"
@@ -117,22 +117,22 @@ msgid "Group Associations"
 msgstr "Asosyasyonni n Tammurt"
 
 msgid "System Event Log"
-msgstr "Jurnal Evènman Sistèm"
+msgstr "Aɣmis n igmaḍ n unagraw"
 
 msgid "Physical Memory Array"
-msgstr "Array Mémori Fizik"
+msgstr "Agraw n tsutelt n tidet"
 
 msgid "Memory Device"
-msgstr "Dispozitif Mémori"
+msgstr "Abekk n tsutelt"
 
 msgid "32-bit Memory Error"
-msgstr "Erè Mémori 32-bit"
+msgstr "Tuccḍa n tsutelt n 32 n isekta"
 
 msgid "Memory Array Mapped Address"
-msgstr "Adrès Mapée ta Array Mémori"
+msgstr "Tansa n ugraw n tsutelt yettwamḍanen"
 
 msgid "Memory Device Mapped Address"
-msgstr "Adrès Mapée ta Dispozitif Mémori"
+msgstr "Tansa n ubekk n tsutelt yettwamḍanen"
 
 msgid "Built-in Pointing Device"
 msgstr "Dispozitif Pwentaj Integre"
@@ -141,77 +141,77 @@ msgid "Portable Battery"
 msgstr "Batri Portatif"
 
 msgid "System Reset"
-msgstr "Reinitializasyon Sistèm"
+msgstr "Asemmel n unagraw"
 
 msgid "Hardware Security"
 msgstr "Sekirite Hardware"
 
 msgid "System Power Controls"
-msgstr "Kontrolli tal-Enerġija tas-Sistema"
+msgstr "Isenyaken n tnezmert n unagraw"
 
 msgid "Voltage Probe"
-msgstr "Probe tal-Vultaġġ"
+msgstr "Aḥeqqaq n tavultaj"
 
 msgid "Cooling Device"
-msgstr "Apparat tat-Tkessiħ"
+msgstr "Ibenk n usemmiḍ"
 
 msgid "Temperature Probe"
 msgstr "Probe tat-Temperatura"
 
 msgid "Electrical Current Probe"
-msgstr "Probe tal-Kurrent Elettriku"
+msgstr "Amselken n umudran afriden"
 
 msgid "Out-of-band Remote Access"
-msgstr "Aċċess Remot Barra mill-Faxxa"
+msgstr "Azṛeḍ agarag n beṛṛa i tfasa"
 
 msgid "Boot Integrity Services"
-msgstr "Servizzi tal-Integrità tal-Boot"
+msgstr "Cciɛa n tmeɣlust n usebdu"
 
 msgid "System Boot"
-msgstr "Boot tas-Sistema"
+msgstr "Asebdu n unagraw"
 
 msgid "64-bit Memory Error"
-msgstr "Żball fil-Memorja 64-bit"
+msgstr "Tuccḍa n tsutelt n 64 n isekta"
 
 msgid "Management Device"
-msgstr "Apparat tal-Ġestjoni"
+msgstr "Ibenk n useḥbiber"
 
 msgid "Management Device Component"
-msgstr "Komponent tal-Apparat tal-Ġestjoni"
+msgstr "Aḥric n ubekk n useḥbiber"
 
 msgid "Management Device Threshold Data"
-msgstr "Data tal-Limit tal-Apparat tal-Ġestjoni"
+msgstr "Izumen n talast n ubekk n useḥbiber"
 
 msgid "Memory Channel"
-msgstr "Kanal tal-Memorja"
+msgstr "Abrid n tsutelt"
 
 msgid "IPMI Device"
 msgstr "Apparat IPMI"
 
 msgid "Power Supply"
-msgstr "Provvista tal-Enerġija"
+msgstr "Aɣbalu n tnezmert"
 
 msgid "Additional Information"
-msgstr "Informazzjoni Addizzjonali"
+msgstr "Talɣut nnigen"
 
 msgid "Onboard Device"
 msgstr "Apparat Onboard"
 
 msgid "Invalid chassis type (0)"
-msgstr "Tip ta' chassis mhux validu (0)"
+msgstr "Aṣenf n ugrum mačči d ameɣtu (0)"
 
 msgid "Unknown chassis type"
-msgstr "Tip ta' chassis mhux magħruf"
+msgstr "Tawsit n ukabter ur nettwissen"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Desktop"
 msgstr "Tanarit"
 
 msgid "Low-profile Desktop"
-msgstr "Desktop b'Profil Baxx"
+msgstr "Tanarit tamecṭuḥt"
 
 msgid "Pizza Box"
-msgstr "Kaxxa tal-pizza"
+msgstr "Arkwam n tapizza"
 
 msgid "Mini Tower"
 msgstr "Tur mini"
@@ -247,31 +247,31 @@ msgid "Lunch Box"
 msgstr "Bexxist n uṭaṭ"
 
 msgid "Main Server Chassis"
-msgstr "Châssis tas-server ewleni"
+msgstr "Agummu n uqeddac agejdan"
 
 msgid "Expansion Chassis"
-msgstr "Châssis tat-tkabbir"
+msgstr "Agummu n usisyu"
 
 msgid "Sub Chassis"
-msgstr "Soub-châssis"
+msgstr "Agumnu meẓyan"
 
 msgid "Bus Expansion Chassis"
-msgstr "Châssis ta' espansjoni tal-bus"
+msgstr "Agummu n usisyu n ubrid"
 
 msgid "Peripheral Chassis"
-msgstr "Châssis périphérique"
+msgstr "Agummu n yibeṛṛaniyen"
 
 msgid "RAID Chassis"
-msgstr "Châssis RAID"
+msgstr "Agummu RAID"
 
 msgid "Rack Mount Chassis"
-msgstr "Châssis pour montage en rack"
+msgstr "Agummu n usehrez ɣef uṛaq"
 
 msgid "Sealed-case PC"
-msgstr "PC boksié"
+msgstr "Asebyuct s ugrum iheqqen"
 
 msgid "Multi-system"
-msgstr "Multi-système"
+msgstr "Aṭas n yinagrawen"
 
 msgid "CompactPCI"
 msgstr "CompactPCI"
@@ -299,7 +299,7 @@ msgid "IoT Gateway"
 msgstr "Passerelle IoT"
 
 msgid "Embedded PC"
-msgstr "PC intégré"
+msgstr "Asebyuct yettwaxelqen"
 
 msgid "Mini PC"
 msgstr "Mini PC"
@@ -312,8 +312,7 @@ msgid ""
 "Copyright (C) 2003-2023 L. A. F. Pereira. 2024-%d Hardinfo2 Project.\n"
 "\n"
 msgstr ""
-"Drittijiet tal-awtur (C) 2003-2023 L. A. F. Pereira. 2024-%d Proġett "
-"Hardinfo2.\n"
+"Azwel (C) 2003-2023 L. A. F. Pereira. 2024-%d Asenfar n Hardinfo2.\n"
 "\n"
 
 #, c-format
@@ -329,20 +328,22 @@ msgid ""
 "  Locale         :  %s\n"
 "  Compiled for   :  %s\n"
 msgstr ""
-"Optiouni tat-tħejjija:\n"
-"  Verżjoni tal-ħruġ:  %s (%s)\n"
-"  Verżjoni ta' LibSoup:  %s\n"
-"  Verżjoni OpenGL :  %s\n"
-"  Verżjoni Vulkan :  %s\n"
-"  Verżjoni GTK    :  %s\n"
-"  Data           :  %s\n"
-"  Librerija        :  %s\n"
-"  Locale         :  %s\n"
-"  Ġie kkompilat għal   :  %s\n"
+"Iɣewwaren n usekkes:\n"
+"  Umzel n usebded:  %s (%s)\n"
+"  Umzel n LibSoup:  %s\n"
+"  Umzel OpenGL :  %s\n"
+"  Umzel Vulkan :  %s\n"
+"  Umzel GTK    :  %s\n"
+"  Isallen        :  %s\n"
+"  Tamdedt        :  %s\n"
+"  Adig           :  %s\n"
+"  Imedyacen   :  %s\n"
 
 #, c-format
-msgid "Unknown benchmark ``%s''\n"
-msgstr "Benchmark mhux maghruf «%s»\n"
+msgid ""
+"Unknown benchmark ``%s''\n"
+msgstr ""
+"Useɛreḍ ur nettwassin ``%s''\n"
 
 msgid "Don't know what to do. Exiting."
 msgstr "Ma nessewch m3a yedder. Nqala."
@@ -400,62 +401,54 @@ msgid "%.1f PiB"
 msgstr "%.1f PiB"
 
 msgid "do not print status messages to standard output"
-msgstr "ma tihderr mesajiyet tal-istat għall-output standard"
+msgstr "ur ttreǧǧu iznagen n uɣanib ɣef tuffɣa tagdast"
 
 msgid "creates a report and prints to standard output"
-msgstr "yinħoloq rapport u jihderr għall-output standard"
+msgstr "ixedmil aɣmis yerna tt-iber ɣef tuffɣa tagdast"
 
 msgid "chooses a report format ([text], html)"
-msgstr "jagħżel format tar-rapport ([text], html)"
+msgstr "ittafren talɣa n uɣmis ([text], html)"
 
 msgid "search for a topic in CLI report (-t getlist shows available)"
-msgstr "ifittex suġġett fir-rapport CLI (-t getlist juri dawk disponibbli)"
+msgstr "nadi amawal deg uɣmis n CLI (-t getlist d-ittini wid yellan)"
 
 msgid "search for a topic in Cached CLI report (-t getlist shows available)"
-msgstr ""
-"ifittex suġġett fir-rapport CLI maħżun (-t getlist juri dawk disponibbli)"
+msgstr "nadi amawal deg uɣmis n CLI yettwaḥraznen (-t getlist d-ittini wid yellan)"
 
 msgid "run single benchmark eg. -b 'FPU FFT' (Default all Benchmarks runs)"
-msgstr ""
-"ixegħel benchmark wieħed, pereżempju -b 'FPU FFT' (Default: ix-xegħil tal-"
-"benchmarks kollha)"
+msgstr "seddu yiwen n useɛreḍ am -b 'FPU FFT' (am ezwi akk iseqdacen)"
 
 msgid "Deprecated. Benchmark uploads have been removed."
-msgstr "Skadut. L-uploads tal-benchmark ġew imħassra."
+msgstr "Yettwaggul. Uzzni n iseqdacen yettwakkes."
 
 msgid "benchmark result format ([short], conf, shell)"
-msgstr "format tar-riżultat tal-benchmark ([short], conf, shell)"
+msgstr "talɣa n igmaḍ n useɛreḍ ([short], conf, shell)"
 
-msgid ""
-"maximum number of benchmark results to include (-1 for no limit, default is "
-"250)"
-msgstr ""
-"in-numru massimu ta' riżultati tal-benchmark li għandhom jiġu inklużi (-1 "
-"mingħajr limitu, id-default huwa 250)"
+msgid "maximum number of benchmark results to include (-1 for no limit, default is 250)"
+msgstr "amḍan ameqqran n igmaḍ n useɛreḍ i ttwaḥwaden (-1 war talast, am ezwi 250)"
 
 msgid "shows program version and quit"
-msgstr "juri l-verżjoni tal-programm u jitlaq"
+msgstr "d-yettini umzel n useɣẓan u ittekkes"
 
 msgid "do not run benchmarks"
-msgstr "ma ixegħilx il-benchmarks"
+msgstr "ur ttaked iseqdacen"
 
 msgid "show all details"
 msgstr "wera d tous detay"
 
 msgid "- System Information and Benchmark"
-msgstr "- Informasyon sistèm ak Benchmark"
+msgstr "- Talɣut n unagraw d useɛreḍ"
 
 #, c-format
 msgid ""
 "Unrecognized arguments.\n"
 "Try ``%s --help'' for more information.\n"
 msgstr ""
-"Argumenti mhux maqbulin.\n"
-"Ipprova ``%s --help'' biex tikseb aktar informazzjoni.\n"
+"Isugaren ur nettwissen.\n"
+"Ɛreḍ ``%s --help'' i talɣut nnigen.\n"
 
 msgid "The --user-note option is ignored. Benchmark uploads have been removed."
-msgstr ""
-"L-għażla --user-note tiġi injorata. Il-uploads tal-benchmarks ġew imħassra."
+msgstr "Aɣewwar --user-note ur yettwaḥsab ara. Uzzni n iseqdacen yettwakkes."
 
 #, c-format
 msgid "Scanning: %s..."
@@ -465,17 +458,17 @@ msgid "Done."
 msgstr "Tmiem."
 
 msgid "Update vendor list"
-msgstr "Aġġorna l-lista tal-fornituri"
+msgstr "Ales sebded tabdart n imeǧǧawen"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Unknown"
 msgstr "Arussin"
 
 msgid "(Unknown)"
-msgstr "(Mhux magħruf)"
+msgstr "(Arussin)"
 
 msgid "UFlinux System Information"
-msgstr "UFlinux Informazzjoni tas-Sistema"
+msgstr "Talɣut n Unagraw UFlinux"
 
 msgid "RAM"
 msgstr "RAM"
@@ -484,7 +477,7 @@ msgid "This Machine"
 msgstr "Din il-Magna"
 
 msgid "Results"
-msgstr "Riżultati"
+msgstr "Igmaḍ"
 
 msgid "GPU"
 msgstr "GPU"
@@ -494,7 +487,7 @@ msgid "Storage"
 msgstr "Asekles"
 
 msgid "CPU Config"
-msgstr "Konfigurazzjoni tal-CPU"
+msgstr "Aseɛdeb n umatu"
 
 msgid "CPU"
 msgstr "CPU"
@@ -503,10 +496,10 @@ msgid "Benchmarks"
 msgstr "Mibarek"
 
 msgid "Perform tasks and compare with other systems"
-msgstr "Wettaq kompiti u qabbel ma' sistemi oħra"
+msgstr "Seddu temahla, senafla akked inagrawen nniḍen"
 
 msgid "Benchmark comparisons"
-msgstr "Paraguni tal-benchmarks"
+msgstr "Askel n useɛreḍ"
 
 msgid "MHz"
 msgstr "MHz"
@@ -554,33 +547,29 @@ msgid "%d-bit"
 msgstr "%d-bit"
 
 msgid "Benchmark Result"
-msgstr "Result tal-Benchmark"
+msgstr "Agma n useɛreḍ"
 
 msgid "Threads"
 msgstr "Twidwit"
 
 msgid "Elapsed Time"
-msgstr "Ħin li għadda"
+msgstr "Akud i d-yuɛeddin"
 
 # Matched against installed GNOME translation catalogs.
 msgid "seconds"
 msgstr "tasinin"
 
 msgid "Revision"
-msgstr "Reviżjoni"
+msgstr "Alesfeḍ"
 
 msgid "Extra Information"
-msgstr "Informazzjoni addizzjonali"
+msgstr "Talɣut-nniḍen"
 
 msgid "Note"
 msgstr "Nota"
 
-msgid ""
-"This result is from an old version of HardInfo. Results might not be "
-"comparable to current version. Some details are missing."
-msgstr ""
-"Dan ir-riżultat huwa minn verżjoni antika ta' HardInfo. Ir-riżultati jistgħu "
-"ma jkunux komparabbli mal-verżjoni attwali. Xi dettalji huma nieqsa."
+msgid "This result is from an old version of HardInfo. Results might not be comparable to current version. Some details are missing."
+msgstr "Agmad-a seg umzel aqdim n HardInfo. Imigma ur zmiren ara ad ttwaflalen akked umzel amiran. Kra n yiferdisen nnqasen."
 
 msgid "Machine"
 msgstr "Machin"
@@ -592,10 +581,10 @@ msgid "Machine Type"
 msgstr "Tip ta' Machine"
 
 msgid "CPU Name"
-msgstr "Isem tal-CPU"
+msgstr "Isem n umatu"
 
 msgid "CPU Description"
-msgstr "Deskripsyon tal-CPU"
+msgstr "Aglam n umatu"
 
 msgid "Threads Available"
 msgstr "Thread disponib"
@@ -608,7 +597,7 @@ msgid "Memory"
 msgstr "Takatut"
 
 msgid "Pointer Size"
-msgstr "Tampon tal-pointer"
+msgstr "Tiddi n umasal"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Benchmark"
@@ -660,10 +649,10 @@ msgid "FPU FFT"
 msgstr "FPU FFT"
 
 msgid "FPU Raytracing (Single-thread)"
-msgstr "FPU Raytracing (Thread waħdani)"
+msgstr "FPU Raytracing (Yiwet n trilt)"
 
 msgid "Internal Network Speed"
-msgstr "Velocité tan-netwerk intern"
+msgstr "Tazzla n uẓeṭṭa agrigan"
 
 msgid "SysBench CPU (Single-thread)"
 msgstr "SysBench CPU (Thread wahid)"
@@ -687,19 +676,19 @@ msgid "SysBench Memory (Multi-thread)"
 msgstr "SysBench Memory (Thread multipli)"
 
 msgid "GPU Drawing"
-msgstr "Drawa b'GPU"
+msgstr "Asirew n GPU"
 
 msgid "GPU OpenGL Drawing"
-msgstr "Drawa OpenGL b'GPU"
+msgstr "Asirew OpenGL n GPU"
 
 msgid "GPU OpenGL Drawing2"
-msgstr "Drawa OpenGL b'GPU2"
+msgstr "Asirew OpenGL2 n GPU"
 
 msgid "GPU Vulkan Drawing"
-msgstr "Drawa Vulkan b'GPU"
+msgstr "Asirew Vulkan n GPU"
 
 msgid "Storage R/W Speed"
-msgstr "Speed R/W tal-Storage"
+msgstr "Tazzla n usekles (T/Q)"
 
 msgid "Cache/Memory"
 msgstr "Kach/Memori"
@@ -708,38 +697,38 @@ msgid "Cache/Memory (16 MiB)"
 msgstr "Kaš/Takatut (16 MiB)"
 
 msgid "Results in events/second. Higher is better."
-msgstr "Rezultati f'events/sekonda. Kif inqas, aħjar."
+msgstr "Imigma s yimeḥyaz/sdatin. Ugar yelha."
 
 msgid "Results in MiB/second. Higher is better."
-msgstr "Rezultati f'MiB/sekonda. Kif inqas, aħjar."
+msgstr "Imigma s MiB/sdatin. Ugar yelha."
 
 msgid "Results in Gbits/s. Higher is better."
-msgstr "Rezultati f'Gbits/s. Kif inqas, aħjar."
+msgstr "Imigma s Gbits/s. Ugar yelha."
 
 msgid "Results in HIMarks. Higher is better."
-msgstr "Rezultati f'HIMarks. Kif inqas, aħjar."
+msgstr "Imigma s HIMarks. Ugar yelha."
 
 msgid ""
 "Results in HIMarks. Higher is better.\n"
 "Many Desktop Environments only uses software."
 msgstr ""
-"Ntir n HImarks. Kif inqel, aqwa.\n"
-"Ħafna Mijiet tal-Ewwel għall-Desktop jistgħu biss jużaw software."
+"Imigma s HIMarks. Ugar yelha.\n"
+"Aṭas n tenvirin n tanarit ttseqdacent useɣẓan kan."
 
 msgid "Smaller working set. Compare only with other 16 MiB runs."
 msgstr "Agmar n umahil ameẓyan. Semgreḍ kan ɣef tirtin n 16 MiB."
 
 msgid "Results in MB/s. Higher is better."
-msgstr "Rezultat fi MB/s. Kif inqas, aqwa."
+msgstr "Igmaḍ s MB/s. Ugar yelha."
 
 msgid "Results in FPS. Higher is better."
-msgstr "Rezultat fi FPS. Kif inqas, aqwa."
+msgstr "Igmaḍ s FPS. Ugar yelha."
 
 msgid "Insufficient available memory. Try Cache/Memory (16 MiB)."
-msgstr "Ur tetwaguḍ ara takatut disponibbli. Ɛreḍ Kaš/Takatut (16 MiB)."
+msgstr "Tsutelt yellan ur tegguḍ ara. Ɛreḍ Akraz/Tsutelt (16 MiB)."
 
 msgid "Insufficient available memory for Cache/Memory (16 MiB)."
-msgstr "Ur tetwaguḍ ara takatut disponibbli i Kaš/Takatut (16 MiB)."
+msgstr "Tsutelt yellan ur tegguḍ ara i Ukraz/Tsutelt (16 MiB)."
 
 msgid "Performing Cache/Memory Benchmark (16 MiB)..."
 msgstr "Asenqed n Kaš/Takatut (16 MiB) la yeddu..."
@@ -769,16 +758,16 @@ msgid "Languages"
 msgstr "Llinguas"
 
 msgid "Memory Usage"
-msgstr "Użu tal-memorja"
+msgstr "Aseqdec n tsutelt"
 
 msgid "Filesystems"
-msgstr "Sistemi tal-fajls"
+msgstr "Inagrawen n yifuyla"
 
 msgid "Display"
 msgstr "Sken"
 
 msgid "Environment Variables"
-msgstr "Variabli tal-ambjent"
+msgstr "Izmamen n twennaḍt"
 
 msgid "Development"
 msgstr "Devlopman"
@@ -792,14 +781,14 @@ msgstr "Gruppi"
 
 #, c-format
 msgid "%dMB (%dMB used, %dMB compressed)"
-msgstr "%dMB (%dMB użati, %dMB kompressati)"
+msgstr "%dMB (%dMB yettwasqedcen, %dMB yettwaseḍfren)"
 
 #, c-format
 msgid "%dMB (%dMB used)"
-msgstr "%dMB (%dMB użati)"
+msgstr "%dMB (%dMB yettwasqedcen)"
 
 msgid "Uptime"
-msgstr "Dura d'aktivité"
+msgstr "Akud n useqqel"
 
 msgid "Date/Time"
 msgstr "Date/Heure"
@@ -814,7 +803,7 @@ msgid "Gambas3 (gbr3)"
 msgstr "Gambas3 (gbr3)"
 
 msgid "Python (default)"
-msgstr "Python (par défaut)"
+msgstr "Python (am amezwaru)"
 
 msgid "Python2"
 msgstr "Python2"
@@ -957,7 +946,7 @@ msgid "Virtual (WSL2)"
 msgstr "Virtuel (WSL2)"
 
 msgid "Single-board computer"
-msgstr "Computer b'board waħd"
+msgstr "Kompyuter n yiwet n tebdart"
 
 msgid "Unknown physical machine type"
 msgstr "Tip ta machin fizik inconnu"
@@ -974,7 +963,7 @@ msgstr "Rezoluzzjoni"
 
 #, c-format
 msgid "%dx%d pixels"
-msgstr "%dx%d piksèl"
+msgstr "%dx%d n yipiksilen"
 
 msgid "Display Adapter"
 msgstr "Adaptateur d'affichage"
@@ -986,7 +975,7 @@ msgid "Audio Devices"
 msgstr "Dispositifs audio"
 
 msgid "Input Devices"
-msgstr "Dispositifs d'entrée"
+msgstr "Ibeknen n unekcum"
 
 msgid "Kernel"
 msgstr "Kernel"
@@ -996,10 +985,10 @@ msgid "Command Line"
 msgstr "Izirig n inezḍayen"
 
 msgid "C Library"
-msgstr "Bibliothèque C"
+msgstr "Tamedyast C"
 
 msgid "Distribution"
-msgstr "Distribuzzjoni"
+msgstr "Asezter"
 
 msgid "Current Session"
 msgstr "Sesjoni Kurrenti"
@@ -1012,16 +1001,16 @@ msgid "Language"
 msgstr "Tutlayt"
 
 msgid "Home Directory"
-msgstr "Direttorju tad-Dar"
+msgstr "Akaram n Uxxam"
 
 msgid "Desktop Environment"
-msgstr "Ambjent tal-Iskrin tad-Dar"
+msgstr "Tennaḍt n tanarit"
 
 msgid "Misc"
-msgstr "Oħrajn"
+msgstr "Ayen nniḍen"
 
 msgid "Memory Compression (ZRam)"
-msgstr "Kompresjoni tal-Memorja (ZRam)"
+msgstr "Asiḍfel n tsutelt (ZRam)"
 
 msgid "Compression"
 msgstr "Kompresjoni"
@@ -1030,7 +1019,7 @@ msgid "N/A"
 msgstr "N/A"
 
 msgid "Compression Ratio"
-msgstr "Proporzjon tal-Kompresjoni"
+msgstr "Awgir n useḍfer"
 
 msgid "Disk Size"
 msgstr "Daqs id-Diska"
@@ -1045,7 +1034,7 @@ msgid "Total Size"
 msgstr "D-daqs total"
 
 msgid "Memory Compression (ZSwap)"
-msgstr "Kompresjoni tal-memorja (ZSwap)"
+msgstr "Asiḍfel n tsutelt (ZSwap)"
 
 msgid "Shrinker Enabled"
 msgstr "Shrinker aktif"
@@ -1059,13 +1048,13 @@ msgid "No"
 msgstr "Uhu"
 
 msgid "Maximum Pool Percent"
-msgstr "Perçentaj maksimu tal-pool"
+msgstr "Amyeṭṭaf ameqqran n ugraw"
 
 msgid "Accept Threshold Percent"
-msgstr "Perçentaj limitu ta' akseptazzjoni"
+msgstr "Amyeṭṭaf n talast n qbel"
 
 msgid "Memory Compression (ZSwap/ZRam)"
-msgstr "Kompresjoni tal-memorja (ZSwap/ZRam)"
+msgstr "Asiḍfel n tsutelt (ZSwap/ZRam)"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Disabled"
@@ -1075,22 +1064,22 @@ msgid "Logo"
 msgstr "Logo"
 
 msgid "belongs to distro and may be reg. trademark"
-msgstr "jappartjeni lid-distro u jista' jkun marka kummerċjali reġistrata"
+msgstr "naɣen i uḥric zemren ad yili d azamul yettwamudden"
 
 msgid "Root Only System"
 msgstr "Sistem biss Root"
 
 msgid "Single User System"
-msgstr "Sistem għal utent wieħed"
+msgstr "Anagraw n yiwen n useqdac"
 
 msgid "Multi User System"
-msgstr "Sistem għal utenti multipli"
+msgstr "Anagraw n aṭas n yiseqdacen"
 
 msgid "HardInfo2"
 msgstr "HardInfo2"
 
 msgid "HardInfo2 running as"
-msgstr "HardInfo2 qed jaħdem bħala"
+msgstr "HardInfo2 yetteddu am"
 
 msgid "Superuser"
 msgstr "Superuser"
@@ -1099,10 +1088,10 @@ msgid "User"
 msgstr "Utilisateur"
 
 msgid "User System Type"
-msgstr "Tip ta Sistemu tal-Utilisateur"
+msgstr "Aṣenf n unagraw n useqdac"
 
 msgid "Hardinfo2 Service not enabled/started"
-msgstr "Servisu Hardinfo2 mhux attivat/mhux ammexx"
+msgstr "Cciɛa Hardinfo2 ur yettwarmid/ur yettwassenker"
 
 msgid "Linux Boot"
 msgstr "Boot ta' Linux"
@@ -1111,16 +1100,16 @@ msgid "Secure Boot State"
 msgstr "Stat ta' Secure Boot"
 
 msgid "Boot Certificates"
-msgstr "Żertifikati tal-Boot"
+msgstr "Tcihadin n usebdu"
 
 msgid "Health"
-msgstr "Saħħa"
+msgstr "Addagi"
 
 msgid "Available entropy in /dev/random"
 msgstr "Entropi disponibli f /dev/random"
 
 msgid "Hardening Features"
-msgstr "Karatteristiċi ta' Hardening"
+msgstr "Timuɣlin n useḥbiber"
 
 msgid "ASLR"
 msgstr "ASLR"
@@ -1129,22 +1118,22 @@ msgid "dmesg"
 msgstr "dmesg"
 
 msgid "Linux Security Modules"
-msgstr "Moduli tas-Sigurtà ta' Linux"
+msgstr "Iḥricen n tmselḥit n Linux"
 
 msgid "Modules available"
-msgstr "Moduli disponibbli"
+msgstr "Iḥricen yellan"
 
 msgid "SELinux status"
 msgstr "Statu SELinux"
 
 msgid "Landlock ABI version"
-msgstr "Verżjoni Landlock ABI"
+msgstr "Umzel n Landlock ABI"
 
 msgid "CPU Vulnerabilities"
-msgstr "Vulnerabilitajiet tal-CPU"
+msgstr "Tuffra n umatu"
 
 msgid "Loaded Modules"
-msgstr "Moduli mgħobbija"
+msgstr "Iḥricen yettwasalben"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Name"
@@ -1159,19 +1148,19 @@ msgid "Kernel Version"
 msgstr "Lqem n yiɣes"
 
 msgid "Available Languages"
-msgstr "Lingwi disponibbli"
+msgstr "Tutlayin yellan"
 
 msgid "Language Code"
-msgstr "Kodiċi tal-lingwa"
+msgstr "Tagnit n tutlayt"
 
 msgid "Mounted File Systems"
-msgstr "Sistemi tal-fajls immontati"
+msgstr "Inagrawen n yifuyla yettwaserkben"
 
 msgid "Mount Point"
-msgstr "Punt ta' montaġġ"
+msgstr "Amkan n tsertit"
 
 msgid "Usage"
-msgstr "Użu"
+msgstr "Aseqdec"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Device"
@@ -1187,7 +1176,7 @@ msgid "Wayland"
 msgstr "Wayland"
 
 msgid "Current Display Name"
-msgstr "Isem tal-wiri attwali"
+msgstr "Isem n udlif amiran"
 
 msgid "X Server"
 msgstr "Server X"
@@ -1196,10 +1185,10 @@ msgid "Vendor"
 msgstr "Fornitur"
 
 msgid "Release Number"
-msgstr "Numru tal-Verżjoni"
+msgstr "Uḍmir n usefki"
 
 msgid "Screens"
-msgstr "Żwiemel"
+msgstr "Iskaniwen"
 
 msgid "Disconnected"
 msgstr "Mqayyad"
@@ -1208,14 +1197,14 @@ msgid "Connected"
 msgstr "Iqqen"
 
 msgid "Unused"
-msgstr "Mhux Użat"
+msgstr "Ur yettwasqedcen"
 
 #, c-format
 msgid "%dx%d pixels, offset (%d, %d)"
-msgstr "%dx%d piksèl, offset (%d, %d)"
+msgstr "%dx%d n yipiksilen, asemg (%d, %d)"
 
 msgid "Outputs (XRandR)"
-msgstr "Ħruġ (XRandR)"
+msgstr "Tuffɣiwin (XRandR)"
 
 msgid "OpenGL (GLX)"
 msgstr "OpenGL (GLX)"
@@ -1227,69 +1216,69 @@ msgid "Direct Rendering"
 msgstr "Rendering Dirett"
 
 msgid "Version (Compatibility)"
-msgstr "Verżjoni (Kompatibilità)"
+msgstr "Umzel (Umsaɛadan)"
 
 msgid "Shading Language Version (Compatibility)"
-msgstr "Verżjoni tal-Lingwa tal-Shading (Kompatibilità)"
+msgstr "Umzel n tutlayt n uẓlay (Umsaɛadan)"
 
 msgid "Version (Core)"
-msgstr "Verżjoni (Core)"
+msgstr "Umzel (Core)"
 
 msgid "Shading Language Version (Core)"
-msgstr "Verżjoni tal-Lingwa tal-Shading (Core)"
+msgstr "Umzel n tutlayt n uẓlay (Core)"
 
 msgid "Version (ES)"
-msgstr "Verżjoni (ES)"
+msgstr "Umzel (ES)"
 
 msgid "Shading Language Version (ES)"
-msgstr "Verżjoni tal-Lingwa Shading (ES)"
+msgstr "Umzel n tutlayt n uẓlay (ES)"
 
 msgid "GLX Version"
-msgstr "Verżjoni GLX"
+msgstr "Umzel GLX"
 
 msgid "Vulkan"
 msgstr "Vulkan"
 
 msgid "Instance Version"
-msgstr "Verżjoni tal-Instance"
+msgstr "Umzel n Instance"
 
 msgid "Api Version"
-msgstr "Verżjoni Api"
+msgstr "Umzel Api"
 
 msgid "Driver Version"
-msgstr "Verżjoni tad-Driver"
+msgstr "Umzel n unuḍaf"
 
 msgid "Device Type"
 msgstr "Tip ta' Apparat"
 
 msgid "Device Name"
-msgstr "Isem tal-Apparat"
+msgstr "Isem n ubekk"
 
 msgid "Driver Name"
-msgstr "Isem tad-Driver"
+msgstr "Isem n unuḍaf"
 
 msgid "Driver Info"
-msgstr "Informazzjoni dwar id-Driver"
+msgstr "Talɣut n unuḍaf"
 
 msgid "Conformance Version"
-msgstr "Verżjoni tal-Konformità"
+msgstr "Umzel n uḥraz n tneɣmant"
 
 msgid "Login"
 msgstr "Sijil"
 
 msgid "User ID"
-msgstr "ID tal-Utent"
+msgstr "Azamul n useqdac"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Group"
 msgstr "Agraw"
 
 msgid "Group ID"
-msgstr "ID tal-grupp"
+msgstr "Azamul n tagrawt"
 
 #, c-format
 msgid "%0.1f %s available to Linux"
-msgstr "%0.1f %s disponibl għal Linux"
+msgstr "%0.1f %s yella i Linux"
 
 msgid "GiB"
 msgstr "GiB"
@@ -1313,41 +1302,31 @@ msgid "Audio"
 msgstr "Imesli"
 
 msgid "Gathers high-level computer information"
-msgstr "Jiġbor informazzjoni tal-kompjuter ta' livell għoli"
+msgstr "D-ittali talɣut n unagraw n usebyect"
 
 msgid "<i><b>lsmod</b></i> is required."
-msgstr "<i><b>lsmod</b></i> huwa meħtieġ."
+msgstr "<i><b>lsmod</b></i> yettusutra."
 
-msgid ""
-"X.org's <i><b>xrandr</b></i> utility provides additional details when "
-"available."
-msgstr ""
-"L-utilità <i><b>xrandr</b></i> ta' X.org tipprovdi dettalji addizzjonali "
-"meta tkun disponibbli."
+msgid "X.org's <i><b>xrandr</b></i> utility provides additional details when available."
+msgstr "Afeck <i><b>xrandr</b></i> n X.org d-yettak isallen nnigen mi llan."
 
-msgid ""
-"Mesa's <i><b>glxinfo</b></i> utility is required for OpenGL information."
-msgstr ""
-"L-utilità <i><b>glxinfo</b></i> ta' Mesa hija meħtieġa għall-informazzjoni "
-"dwar OpenGL."
+msgid "Mesa's <i><b>glxinfo</b></i> utility is required for OpenGL information."
+msgstr "Afeck <i><b>glxinfo</b></i> n Mesa yettusutra i telɣut n OpenGL."
 
-msgid ""
-"Vulkan's <i><b>vulkaninfo</b></i> utility is required for Vulkan information."
-msgstr ""
-"L-utilità <i><b>vulkaninfo</b></i> ta' Vulkan hija meħtieġa għall-"
-"informazzjoni dwar Vulkan."
+msgid "Vulkan's <i><b>vulkaninfo</b></i> utility is required for Vulkan information."
+msgstr "Afeck <i><b>vulkaninfo</b></i> n Vulkan yettusutra i telɣut n Vulkan."
 
 msgid "Audio Adapter"
-msgstr "Adapter tal-awdjo"
+msgstr "Ammid n umesli"
 
 msgid "Variable"
 msgstr "Variab"
 
 msgid "Filesystem"
-msgstr "Système de fichiers"
+msgstr "Anagraw n yifuyla"
 
 msgid "Mounted As"
-msgstr "Immontat bħala"
+msgstr "Yettuserkeb am"
 
 msgid "Read-Write"
 msgstr "Qari-Kittieb"
@@ -1364,22 +1343,22 @@ msgid "Used"
 msgstr "Yettwaseqdec"
 
 msgid "Available"
-msgstr "Disponibbli"
+msgstr "Yella"
 
 msgid "None"
 msgstr "Ula d yiwen"
 
 msgid "Group Information"
-msgstr "Informazzjoni tal-grupp"
+msgstr "Talɣut n tagrawt"
 
 msgid "Group Name"
-msgstr "Isem tal-grupp"
+msgstr "Isem n tagrawt"
 
 msgid "Members"
 msgstr "Membri"
 
 msgid "Locale Information"
-msgstr "Informazzjoni dwar il-post"
+msgstr "Talɣut n tamnaḍt"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Source"
@@ -1399,233 +1378,218 @@ msgid "Date"
 msgstr "Data"
 
 msgid "Codeset"
-msgstr "Set tal-kodiçi"
+msgstr "Agraw n yizgaden"
 
 msgid "Couldn't obtain load average"
-msgstr "Ma setax jinkiseb il-medja tat-tagħbija"
+msgstr "Ur nezmir ad d-aweḍ azal n taẓmi"
 
 msgid "Total physical memory usable by the system"
-msgstr "Total tal-memorja fiżika disponibbli għas-sistema"
+msgstr "Tasutelt taseɛnant meṛṛa i izmer ad tt-isseqdec unagraw"
 
 msgid "Free memory which is not used for anything"
-msgstr "Memorja ħielsa li ma tintużax għal xejn"
+msgstr "Tasutelt tilellin ur nettwasqedken i wakkal"
 
 msgid "Virtual memory, total swap space available"
-msgstr "Memorja virtwali, total l-ispazju swap disponibbli"
+msgstr "Tsutelt n uselkam, akk akab n usewap yellan"
 
 msgid "Virtual memory, remaining swap space available"
-msgstr "Memorja virtwali, spazju swap li jifdal disponibbli"
+msgstr "Tsutelt n uselkam, akab n usewap i d-yeggan"
 
 msgid "Memory present within main memory and in the swapfile"
 msgstr "Memoriya li d-dakhil fi memoriya ewleniya u fi swapfile"
 
 msgid "HighTotal value can vary based on the type of kernel used"
-msgstr "Valur HighTotal jista' yvarja skont it-tip ta' kernel li jintuża"
+msgstr "Azal n HighTotal yezmer ad ibeddel s uṣenf n yukal yettwasqedcen"
 
 msgid "Amount of memory that is not directly mapped into kernel space"
-msgstr ""
-"Kwantità ta' memoriya li ma tiġix mappjata direttament fl-ispazju tal-kernel"
+msgstr "Tiddi n tsutelt ur nemḥan ara srid ɣer umkan n yukal"
 
 msgid "LowTotal value can vary based on the type of kernel used"
-msgstr "Valur LowTotal jista' yvarja skont it-tip ta' kernel li jintuża"
+msgstr "Azal n LowTotal yezmer ad ibeddel s uṣenf n yukal yettwasqedcen"
 
 msgid "Total and free memory directly mapped into kernel space"
-msgstr "Memoriya totali u libera mappjata direttament fl-ispazju tal-kernel"
+msgstr "Tsutelt ummids d tilellit yettwamḍanen s rid ɣef umkan n yukal"
 
 msgid "Available memory for allocation to any process, without swapping"
-msgstr ""
-"Memoriya disponibbli għall-allokazzjoni lil kwalunkwe proċess, mingħajr "
-"swapping"
+msgstr "Tasutelt yellan i usemḥan i yal tmeḍyazt, war uswap"
 
 msgid "Memory in buffer cache, temporary storage for raw disk blocks"
-msgstr "Memoriya fil-buffer cache, ħażna temporanja għal blokki raw tad-diska"
+msgstr "Tasutelt deg ukach, asekles n wakud i yiferfisen n uḍisen"
 
 msgid "Memory in the page cache (diskcache, shared memory, tmpfs and shmem)"
 msgstr "Memoriya fil-page cache (diskcache, shared memory, tmpfs u shmem)"
 
 msgid "Memory used more recently and not swapped out or reclaimed"
-msgstr ""
-"Memoriya użata aktar reċentement u li ma ġietx swapped out jew reclaimed"
+msgstr "Tasutelt i yettwasqedken melmi kan, ur nettwaswapeḍ ara neɣ ur nettwarran ara"
 
 msgid "Memory not been used recently and can be swapped out or reclaimed"
-msgstr ""
-"Memoriya li ma ntużatx reċentement u tista' tiġi swapped out jew reclaimed"
+msgstr "Tasutelt ur neqqimen ara aql-a, tezmer ad tettwaswapeḍ neɣ ad d-tettwarr"
 
 msgid "Anonymous memory used more recently and not swapped out"
-msgstr "Memoriya anonima użata aktar reċentement u li ma ġietx swapped out"
+msgstr "Tasutelt s war isem i yettwasqedken melmi kan, ur tettwaswapeḍ ara"
 
 msgid "Anonymous memory not been used and can be swapped out"
-msgstr "Memoriya anonima li ma ntużatx u tista' tiġi swapped out"
+msgstr "Tasutelt s war isem ur nettwasqedken, tezmer ad tettwaswapeḍ"
 
 msgid "Pagecache memory been used more recently and not reclaimed"
 msgstr "Memoriya Pagecache d'wet tamsaḥṭ n yellaḥḥar u ma yettḥaddem."
 
 msgid "Pagecache memory reclaimable without huge performance impact"
-msgstr ""
-"Memoriya Pagecache tḥaddem tamsaḥṭa b'la tḥassir kbir fil-prestazzjoni."
+msgstr "Tsutelt n uqaiḍ n yisebtar tettwaṭṭaf war aseḥqar meqqren"
 
 msgid "Unevictable pages can't be swapped out for a variety of reasons"
-msgstr ""
-"Il-pajjiżi li ma jistgħux jitkeċċew ma jistgħux jitbiddlu b'swap għal "
-"diversi raġunijiet."
+msgstr "Isebteren ur nemyaggen zemren ad ttwaswafen ɣef aṭas n yisabab"
 
 msgid "Pages locked to memory using the mlock() system call"
-msgstr "Il-pajjiżi msakkra fil-memoriya permezz tal-appel tas-sistema mlock()."
+msgstr "Isebtar yettwakksen ɣef tsutelt s uselkem n unagraw mlock()"
 
 msgid "Memory consumed by the zswap backend (compressed size)"
 msgstr "Memoriya kkunsmata mill-backend zswap (daqs kompressat)."
 
 msgid "Amount of anonymous memory stored in zswap (original size)"
-msgstr "Qadd il-memoriya anonima maħżuna fi zswap (daqs oriġinali)."
+msgstr "Tiddi n tsutelt s war isem yettwaḥraznen deg zswap (tiddt tazwarut)"
 
 msgid "Memory waiting to be written back to disk"
-msgstr "Memoriya li qed tistenna li titkejjel lura fuq id-diska."
+msgstr "Tsutelt yettḥazun aseger ɣer uḍiskin"
 
 msgid "Memory which is actively being written back to disk"
-msgstr "Memoriya li b'mod attiv qed titkejjel lura fuq id-diska."
+msgstr "Tsutelt yettwasaggen tura ɣer uḍiskin"
 
 msgid "Non-file backed pages mapped into userspace page tables"
-msgstr ""
-"Il-pajjiżi li mhumiex appoġġjati minn fajl imappjati fit-tabelli tal-pajjiżi "
-"tal-userspace."
+msgstr "Isebteren war afaylu yettwaḥarzen ɣef twalin n yisebter n useqdac"
 
 msgid "Files which have been mmapped, such as libraries"
-msgstr "Il-fajls li ġew mmapped, bħall-libreriji."
+msgstr "Ifuyla yettwamḥanen (mmap), am tmedyaz"
 
 msgid "Total memory used by shared memory (shmem) and tmpfs"
-msgstr "Total il-memoriya użata mill-memoriya kondiviża (shmem) u tmpfs."
+msgstr "Tsutelt ummids yettwasqedcen s umadyen (shmem) akked tmpfs"
 
 msgid "Kernel allocations reclaimable under memory pressure"
-msgstr ""
-"L-allokazzjonijiet tal-kernel li jistgħu jitḥaddmu taħt pressjoni tal-"
-"memoriya."
+msgstr "Ismunagen n yukal izemren ad d-ttwalin ddaw n tezɣent n tsutelt"
 
 msgid "In-kernel data structures cache"
-msgstr "Cache tal-istrutturi tad-data fi ħdan il-kernel"
+msgstr "Akach n yibughazen n isallen deg yukal"
 
 msgid "Part of Slab, that might be reclaimed, such as caches"
-msgstr "Parti mis-Slab, li tista' tiġi rkuprata, bħall-caches"
+msgstr "Aḥric n Slab izemren ad d-yuɣal, am ukach"
 
 msgid "Part of Slab, that cannot be reclaimed on memory pressure"
-msgstr "Parti mis-Slab, li ma tistax tiġi rkuprata taħt pressjoni tal-memorja"
+msgstr "Aḥric n Slab ur nezmir ad d-nerr ddaw n tezɣent n tsutelt"
 
 msgid "Memory consumed by the kernel stacks of all tasks"
-msgstr "Memorja kkunsmata mill-stack tal-kernel ta' kull kompitu"
+msgstr "Tsutelt i yeṭṭfen iɣawasen n yukal n tmahilin"
 
 msgid "Memory consumed by userspace page tables"
-msgstr "Memorja kkunsmata mit-tabelli tal-paġni tas-userspace"
+msgstr "Tasutelt i tt-etteg twalin n yisebter n useqdac"
 
 msgid "Memory consumed by secondary page tables"
-msgstr "Memorja kkunsmata mit-tabelli sekondarji tal-paġni"
+msgstr "Tasutelt i tt-etteg twalin n yisebter sin"
 
 msgid "Previous counted pages which had been written to the server"
-msgstr "Paġni kkontati qabel li kienu nkiteb fuq is-server"
+msgstr "Isebteren yettwamḍanen uqbel i d-yettwarun ɣef uqeddac"
 
 msgid "Memory used for block device bounce buffers"
-msgstr "Memorja użata għall-buffers bounce tad-dispożittivi tal-block"
+msgstr "Tasutelt i useqdec n uḥraz n ibeknen n wafud"
 
 msgid "Memory used by FUSE for temporary writeback buffers"
-msgstr "Memorja użata minn FUSE għall-buffers temporary writeback"
+msgstr "Tasutelt i seqdac FUSE i uḥraz n tuɣalin n wakud"
 
 msgid "Total memory currently available to be allocated on the system"
-msgstr "Memorja totali disponibbli bħalissa biex tiġi allokata fis-sistema"
+msgstr "Tasutelt meṛṛa yellan tura i usemḥan ɣef unagraw"
 
 msgid "The amount of memory presently allocated on the system"
-msgstr "L-ammont ta' memorja allokat bħalissa fis-sistema"
+msgstr "Tiddi n tsutelt yettwaḥraznen tura ɣef unagraw"
 
 msgid "Total size of vmalloc virtual address space"
-msgstr "Id-daqs totali tal-ispazju tal-indirizzi virtwali vmalloc"
+msgstr "Tiddi ummids n umkan n tansa n uselkam vmalloc"
 
 msgid "Amount of vmalloc area which is used"
-msgstr "Qabdit taż-żona vmalloc li tiġi utilizzata"
+msgstr "Tiddi n tama n vmalloc yettwasqedken"
 
 msgid "Largest contiguous block of vmalloc area which is free"
-msgstr "L-akbar blokka kontinwa taż-żona vmalloc li tkun ħielsa"
+msgstr "Aferdis ameqqran n vmalloc ilelli"
 
 msgid "Memory allocated to the percpu allocator"
 msgstr "Memoria allokat lil allocator percpu"
 
 msgid "Amount of memory the kernel identifies as corrupted"
-msgstr "Qabdit ta' memoria li l-kernel jidentifika bħala korrotta"
+msgstr "Tiddi n tsutelt i d-yettwalin yukal d timerḍant"
 
 msgid "Non-file backed huge pages mapped into userspace page tables"
-msgstr ""
-"Paġni enormi mhux appoġġjati minn fajl imappjati fit-tabelli tal-paġni tal-"
-"userspace"
+msgstr "Isebteren imeqqranen war afaylu yettwaḥarzen ɣef twalin n useqdac"
 
 msgid "Memory used by shmem and tmpfs allocated with huge pages"
-msgstr "Memoria użata minn shmem u tmpfs allokati b'paġni enormi"
+msgstr "Tasutelt n shmem d tmpfs yettwaḥraznen s yisebteren imeqqranen"
 
 msgid "Shared memory mapped into userspace with huge pages"
-msgstr "Memoria kondiviża imappjata fl-userspace b'paġni enormi"
+msgstr "Tasutelt yettwabṭun ɣef useqdac s yisebteren imeqqranen"
 
 msgid "Memory used for fs data (page cache) allocated with huge pages"
-msgstr ""
-"Memoria użata għad-data tal-fs (cache tal-paġni) allokati b'paġni enormi"
+msgstr "Tasutelt n isallen n fs (ukach n yisebter) yettwaḥraznen s yisebteren imeqqranen"
 
 msgid "Page cache mapped into userspace with huge pages"
-msgstr "Cache tal-paġni imappjat fl-userspace b'paġni enormi"
+msgstr "Akach n yisebter ɣef useqdac s yisebteren imeqqranen"
 
 msgid "Memory reserved for the Contiguous Memory Allocator (CMA)"
-msgstr "Memoria riżervata għall-Contiguous Memory Allocator (CMA)"
+msgstr "Tasutelt yettwaḥerzen i usemḥan n tsutelt d urmad (CMA)"
 
 msgid "Free remaining memory in the CMA reserves"
-msgstr "Memoria ħielsa li tibqa' fir-riżervi tal-CMA"
+msgstr "Tasutelt tilellit i d-yeggran deg isḥraz n CMA"
 
 msgid "Amount of unaccepted memory usable by the kernel"
-msgstr "Qabdit ta' memoria mhux aċċettata li jista' jintuża mill-kernel"
+msgstr "Tiddi n tsutelt ur yettwatwaḥel ara i izmer ad tt-isseqdec yukal"
 
 msgid "Size of the pool of huge pages"
-msgstr "D-daqs taċ-ċirku tal-paġni enormi"
+msgstr "Tiddi n yagmu n yisebteren imeqqranen"
 
 msgid "Number of huge pages available"
-msgstr "Għadd ta' paġni enormi disponibbli"
+msgstr "Amḍan n yisebteren imeqqranen yellan"
 
 msgid "Number of huge pages reserved"
-msgstr "Għadd ta' paġni enormi riżervati"
+msgstr "Amḍan n yisebteren imeqqranen yettwaḥerzen"
 
 msgid "Number of huge pages surplus"
-msgstr "Għadd ta' paġni enormi f'żieda"
+msgstr "Amḍan n yisebteren imeqqranen nnni"
 
 msgid "Huge page size, used in conjunction with hugepages parameter"
-msgstr "D-daqs tal-paġna enormi, użat flimkien mal-parametru hugepages"
+msgstr "Tiddi n usebter ameqqran, ttusseqdac d usebdad n hugepages"
 
 msgid "Total amount of memory consumed by huge pages of all sizes"
-msgstr "L-ammont totali ta' memorja kkunsmata mill-paġni enormi ta' kull daqs"
+msgstr "Tasutelt meṛṛa i tt-ettegan yisebteren imeqqranen n akk tiddiwin"
 
 msgid "Breakdown of page table sizes of 4k size"
-msgstr "Qsim tad-daqsijiet tat-tabella tal-paġni ta' daqs 4k"
+msgstr "Abolak n twalin n yisebter n tiddi 4k"
 
 msgid "Breakdown of page table sizes of 2M size"
-msgstr "Qsim tad-daqsijiet tat-tabella tal-paġni ta' daqs 2M"
+msgstr "Abolak n twalin n yisebter n tiddi 2M"
 
 msgid "Breakdown of page table sizes of 1G size"
-msgstr "Qsim tad-daqsijiet tat-tabella tal-paġni ta' daqs 1G"
+msgstr "Abolak n twalin n yisebter n tiddi 1G"
 
 msgid "Update kernel module icon table"
-msgstr "Aġġorna t-tabella tal-ikoni tal-modulu tal-kernel"
+msgstr "Ales sebded tabdart n tignatin n yiḥricen n yukal"
 
 msgid "[Parameters]\n"
 msgstr "[Parametres]\n"
 
 msgid "(Not available)"
-msgstr "(Mhux disponib)"
+msgstr "(Ulac)"
 
 msgid "Module Information"
-msgstr "Informazzjoni tal-Mudulu"
+msgstr "Talɣut n uferkay"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Path"
 msgstr "Abrid"
 
 msgid "Used Memory"
-msgstr "Memorja Użata"
+msgstr "Tsutelt yettwasqedcen"
 
 msgid "Version Magic"
-msgstr "Sihir tal-Versjoni"
+msgstr "Umzel Magic"
 
 msgid "In Linus' Tree"
-msgstr "Fi Żrar Linus"
+msgstr "Deg useklu n Linus"
 
 msgid "Retpoline Enabled"
 msgstr "Retpoline Attivat"
@@ -1660,33 +1624,33 @@ msgid "GNOME Shell "
 msgstr "GNOME Shell "
 
 msgid "Version: "
-msgstr "Verżjoni: "
+msgstr "Umzel: "
 
 msgid "MATE Desktop Environment "
-msgstr "Môi Trabouk MATE "
+msgstr "Tawennit n tanarit MATE "
 
 #, c-format
 msgid "Unknown (Window Manager: %s)"
-msgstr "Mhux magħruf (Window Manager: %s)"
+msgstr "Arussin (Amsefrak n tsutla: %s)"
 
 #, c-format
 msgid "%s on %s"
-msgstr "%s fuq %s"
+msgstr "%s ɣef %s"
 
 msgid "Terminal"
 msgstr "Terminal"
 
 msgid "User access allowed"
-msgstr "Aċċess għall-utent permess"
+msgstr "Azṛeḍ n useqdac yettwagzel"
 
 msgid "User access forbidden"
-msgstr "Aċċess għall-utent ipprojbit"
+msgstr "Azṛeḍ n useqdac yettwagdel"
 
 msgid "Access allowed (running as superuser)"
-msgstr "Aċċess permess (jimxi bħala superuser)"
+msgstr "Azṛeḍ yettwagzel (yetteddu am unabaḍ)"
 
 msgid "Access forbidden? (running as superuser)"
-msgstr "Aċċess ipprojbit? (jimxi bħala superuser)"
+msgstr "Azṛeḍ yettwagdel? (yetteddu am unabaḍ)"
 
 msgid "Partially enabled (mmap base+stack+VDSO base)"
 msgstr "Attivat parzjalment (mmap base+stack+VDSO base)"
@@ -1695,7 +1659,7 @@ msgid "Fully enabled (mmap base+stack+VDSO base+heap)"
 msgstr "Attivat kompletament (mmap base+stack+VDSO base+heap)"
 
 msgid "(None or not available)"
-msgstr "(Xejn jew mhux disponibbli)"
+msgstr "(Ula d yiwen neɣ ulac)"
 
 #, c-format
 msgid "%d bits (low)"
@@ -1720,16 +1684,16 @@ msgstr "Ma dḥawwad maʿ Landlock support"
 
 #, c-format
 msgid "Version %d"
-msgstr "Verżjoni %d"
+msgstr "Umzel %d"
 
 msgid "User Information"
-msgstr "Informazzjoni tal-utent"
+msgstr "Talɣut n useqdac"
 
 msgid "Default Shell"
 msgstr "Shell default"
 
 msgid "Graphics Processors"
-msgstr "Proċessuri grafiki"
+msgstr "Imatu n wudlifen"
 
 msgid "Monitors"
 msgstr "Monituri"
@@ -1751,31 +1715,31 @@ msgid "Sensors"
 msgstr "Sensours"
 
 msgid "System DMI"
-msgstr "DMI tas-sistema"
+msgstr "DMI n unagraw"
 
 msgid "Memory Devices"
-msgstr "Aparati tal-memorja"
+msgstr "Ibeknen n tsutelt"
 
 msgid "Device Tree"
-msgstr "Tree tal-apparati"
+msgstr "Aseklu n ubekk"
 
 msgid "Resources"
-msgstr "Riżorsi"
+msgstr "Imaṣanen"
 
 msgid "Released"
 msgstr "Imxerred"
 
 msgid "Release Date"
-msgstr "Data tal-ixerrid"
+msgstr "Azemz n usefki"
 
 msgid "Distro and CPU Supported Profiles"
-msgstr "Profili appoġġjati għad-Distro u l-CPU"
+msgstr "Inegmuyen n uḥric d umatu yettwamdeḥen"
 
 msgid "WSL2"
 msgstr "WSL2"
 
 msgid "Sensor"
-msgstr "Sensèr"
+msgstr "Aḥezzib"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Serial Number"
@@ -1789,60 +1753,56 @@ msgid "Devices"
 msgstr "Ibenkan"
 
 msgid "Update CPU database"
-msgstr "Aġġorna l-bażi tad-data tal-CPU"
+msgstr "Ales sebded afarsak n umatu"
 
 msgid "Update PCI ID listing"
-msgstr "Aġġorna l-lista tal-PCI ID"
+msgstr "Ales sebded tabdart n uzamul PCI"
 
 msgid "Update USB ID listing"
-msgstr "Aġġorna l-lista tal-USB ID"
+msgstr "Ales sebded tabdart n uzamul USB"
 
 msgid "Update EDID vendor codes"
-msgstr "Aġġorna l-kodiċijiet tal-fornitur EDID"
+msgstr "Ales sebded tignatin n umedyaz EDID"
 
 msgid "Update IEEE OUI vendor codes"
-msgstr "Aġġorna l-kodiċijiet tal-fornitur IEEE OUI"
+msgstr "Ales sebded tignatin n umedyaz IEEE OUI"
 
 msgid "Update SD card manufacturer information"
-msgstr "Aġġorna l-informazzjoni tal-manifattur tal-karta SD"
+msgstr "Ales sebded talɣut n umsebdar n tkart SD"
 
 msgid "Update CPU flags database"
-msgstr "Aġġorna d-database tal-flaggi tal-CPU"
+msgstr "Ales sebded afarsak n ɛlalamat n umatu"
 
 msgid "Gathers information about hardware devices"
-msgstr "Jiġbor informazzjoni dwar l-apparati hardware"
+msgstr "D-ittali talɣut ɣef yibeknen n weɣreq"
 
 msgid "A copy of <i><b>pci.ids</b></i> is not available on the system."
-msgstr "Kopja ta' <i><b>pci.ids</b></i> mhix disponibbli fis-sistema."
+msgstr "Anɣal n <i><b>pci.ids</b></i> ulac deg unagraw."
 
 msgid "A full <i><b>pci.ids</b></i> is not available on the system."
-msgstr "<i><b>pci.ids</b></i> sħiħ mhux disponibbli fis-sistema."
+msgstr "<i><b>pci.ids</b></i> ummid ulac-it ɣef unagraw."
 
-msgid ""
-"Ensure hardinfo2 service is enabled+started: sudo systemctl enable hardinfo2 "
-"--now (systemd distro)"
-msgstr ""
-"Żgura li s-servizz hardinfo2 ikun attivat u mibda: sudo systemctl enable "
-"hardinfo2 --now (distro systemd)"
+msgid "Ensure hardinfo2 service is enabled+started: sudo systemctl enable hardinfo2 --now (systemd distro)"
+msgstr "Yeḥmaḍ belli cciɛa hardinfo2 yettwarmed: sudo systemctl enable hardinfo2 --now (anagraw systemd)"
 
 msgid ""
 "Add yourself to hardinfo2 group:\n"
 "sudo usermod -a -G hardinfo2 $USER\n"
 "Logout/Reboot for groups to be updated..."
 msgstr ""
-"Daħħal lili nnifsek fil-grupp hardinfo2:\n"
+"Rnu-inek ɣef tegrawt hardinfo2:\n"
 "sudo usermod -a -G hardinfo2 $USER\n"
-"Chwadi/Reboot biex il-gruppi jinnewsew..."
+"Ffeɣ/Ales tanekra i usebdel n tgawin..."
 
 msgid ""
 "Any NVMe storage devices present are not listed.\n"
 "<b><i>udisks2</i></b> is required for NVMe devices."
 msgstr ""
-"L-ebda aparati tal-ħażna NVMe preżenti ma jidhru fil-lista.\n"
-"<b><i>udisks2</i></b> huwa meħtieġ għall-apparati NVMe."
+"Ibeken n usekles NVMe ma llan, wala ttusbedren.\n"
+"<b><i>udisks2</i></b> yettusutra i yibeknen NVMe."
 
 msgid "Platform String"
-msgstr "Sètta tal-pjattaforma"
+msgstr "Azirig n trettast"
 
 msgid "Frequency"
 msgstr "Frekwenza"
@@ -1851,7 +1811,7 @@ msgid "BogoMips"
 msgstr "BogoMips"
 
 msgid "Byte Order"
-msgstr "Ordre tal-byte"
+msgstr "Amizir n yisekla"
 
 msgctxt "arm-flag"
 msgid "SWP instruction (atomic read-modify-write)"
@@ -1859,17 +1819,15 @@ msgstr "Istruzzjoni SWP (qari-modifika-kitba atomika)"
 
 msgctxt "arm-flag"
 msgid "Half-word loads and stores"
-msgstr "Ċarġijiet u stokkjar ta' nofs-kelma"
+msgstr "Asellem d useḥrez n uḍris n uḥric"
 
 msgctxt "arm-flag"
 msgid "Thumb (16-bit instruction set)"
-msgstr "Thumb (sètta ta' istruzzjonijiet ta' 16-bit)"
+msgstr "Thumb (agraw n yisurifen n 16 n isekta)"
 
 msgctxt "arm-flag"
 msgid "26-Bit Model (Processor status register folded into program counter)"
-msgstr ""
-"Mudell ta' 26-bit (reġistru tal-istat tal-proċessur magħqud fil-kontatur tal-"
-"programm)"
+msgstr "Tamudemt n 26 n isekta (amagbar n uɣanib n umatu yettwaknaḍ ɣef uḥaddas n usebḍu)"
 
 msgctxt "arm-flag"
 msgid "32x32->64-bit multiplication"
@@ -1877,29 +1835,27 @@ msgstr "Multiplikazzjoni 32x32->64-bit"
 
 msgctxt "arm-flag"
 msgid "Floating point accelerator"
-msgstr "Aċċeleratur tal-punt fluttwanti"
+msgstr "Asersu n usejhed umidaw"
 
 msgctxt "arm-flag"
 msgid "VFP (early SIMD vector floating point instructions)"
-msgstr "VFP (istruzzjonijiet bikrija SIMD tal-punt fluttwanti vettorjali)"
+msgstr "VFP (isugaren n uvector n wamud yettimeddel izwaren)"
 
 msgctxt "arm-flag"
 msgid "DSP extensions (the 'e' variant of the ARM9 CPUs, and all others above)"
-msgstr ""
-"Estensjonijiet DSP (il-varjant 'e' tal-proċessuri ARM9, u l-oħrajn kollha "
-"hawn fuq)"
+msgstr "Isiɣzifen n DSP (asnifel 'e' n yimatu ARM9, d wayen nniḍen i d-itteddun)"
 
 msgctxt "arm-flag"
 msgid "Jazelle (Java bytecode accelerator)"
-msgstr "Jazelle (aċċeleratur tal-bytecode ta' Java)"
+msgstr "Jazelle (asersu n yidamen n Java)"
 
 msgctxt "arm-flag"
 msgid "SIMD instructions similar to Intel MMX"
-msgstr "Instruksjon SIMD similari għal Intel MMX"
+msgstr "Igrawen SIMD iccaben Intel MMX"
 
 msgctxt "arm-flag"
 msgid "MaverickCrunch coprocessor (if kernel support enabled)"
-msgstr "Coprocessor MaverickCrunch (jekk l-appoġġ tal-kernel ikun attivat)"
+msgstr "Amatu n uḥraz MaverickCrunch (ma yella useḥbiber n yukal yermed)"
 
 msgctxt "arm-flag"
 msgid "ThumbEE"
@@ -1907,43 +1863,43 @@ msgstr "ThumbEE"
 
 msgctxt "arm-flag"
 msgid "Advanced SIMD/NEON on AArch32"
-msgstr "SIMD/NEON avvanzat fuq AArch32"
+msgstr "SIMD/NEON yettseḥbiberen ɣef AArch32"
 
 msgctxt "arm-flag"
 msgid "Kernel event stream using generic architected timer"
-msgstr "Stream tal-avvenimenti tal-kernel li juża timer b'arkitettura ġenerika"
+msgstr "Aflas n yimeḥyaz n yukal iseqdacen amir n wakud amatu"
 
 msgctxt "arm-flag"
 msgid "VFP version 3"
-msgstr "VFP verżjoni 3"
+msgstr "VFP umzel 3"
 
 msgctxt "arm-flag"
 msgid "VFP version 3 with 16 D-registers"
-msgstr "VFP verżjoni 3 b'16 reġistri D"
+msgstr "VFP umzel 3 akked 16 n yimagbaren D"
 
 msgctxt "arm-flag"
 msgid "VFP version 4 with fast context switching"
-msgstr "VFP verżjoni 4 b'bidla rapida tal-kuntest"
+msgstr "VFP umzel 4 s ubeddel arurad n umador"
 
 msgctxt "arm-flag"
 msgid "VFP with 32 D-registers"
-msgstr "VFP b'32 reġistri D"
+msgstr "VFP akked 32 n yimagbaren D"
 
 msgctxt "arm-flag"
 msgid "TLS register"
-msgstr "Reġistru TLS"
+msgstr "Amagbar TLS"
 
 msgctxt "arm-flag"
 msgid "SDIV and UDIV hardware division in ARM mode"
-msgstr "Qsim hardware SDIV u UDIV fil-modalità ARM"
+msgstr "Abḍu n weɣreq SDIV d UDIV deg uskar ARM"
 
 msgctxt "arm-flag"
 msgid "SDIV and UDIV hardware division in Thumb mode"
-msgstr "Qsim hardware SDIV u UDIV fil-modalità Thumb"
+msgstr "Abḍu n weɣreq SDIV d UDIV deg uskar Thumb"
 
 msgctxt "arm-flag"
 msgid "40-bit Large Physical Address Extension"
-msgstr "Estensjoni tal-Indirizz Fiżiku Kbir ta' 40-bit"
+msgstr "Asisyu meqqren n tansa taksant n 40 n isekta"
 
 msgctxt "arm-flag"
 msgid "64x64->128-bit F2m multiplication (arch>=8)"
@@ -1967,31 +1923,31 @@ msgstr "Istruzzjonijiet ta' checksum CRC32 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Floating-point on AArch64 (arch>=8)"
-msgstr "Punt flottant fuq AArch64 (arch>=8)"
+msgstr "Amud yettimeddel ɣef AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Advanced SIMD/NEON on AArch64 (arch>=8)"
-msgstr "SIMD/NEON avvanzat fuq AArch64 (arch>=8)"
+msgstr "SIMD/NEON yettseḥbiberen ɣef AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Atomic instructions on AArch64 (arch>=8)"
-msgstr "Istruzzjonijiet atomiċi fuq AArch64 (arch>=8)"
+msgstr "Igrawen atomiyen n AArch64 (tuddsa>=8)"
 
 msgctxt "arm-flag"
 msgid "Half precision floating point on AArch64 (arch>=8)"
-msgstr "Punt flottant b'preċiżjoni nofsa fuq AArch64 (arch>=8)"
+msgstr "Usejhed umidaw n tmeẓyant n AArch64 (tuddsa>=8)"
 
 msgctxt "arm-flag"
 msgid "Advanced SIMD with BFloat16 on AArch64 (arch>=8)"
-msgstr "SIMD avvanzat ma' BFloat16 fuq AArch64 (arch>=8)"
+msgstr "SIMD yettseḥbiberen akked BFloat16 ɣef AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "CPU features can be read on AArch64 (arch>=8)"
-msgstr "Il-karatteristiċi tal-CPU jistgħu jiġu qarija fuq AArch64 (arch>=8)"
+msgstr "Timuɣlin n umatu ttwaqaralent n AArch64 (tuddsa>=8)"
 
 msgctxt "arm-flag"
 msgid "Advanced SIMD rounding Double MulAcc on AArch64 (arch>=8)"
-msgstr "Double MulAcc b'runding SIMD avvanzat fuq AArch64 (arch>=8)"
+msgstr "Aqelleb n SIMD yettseḥbiberen Double MulAcc ɣef AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "JacaScript conversion on AArch64 (arch>=8)"
@@ -2007,7 +1963,7 @@ msgstr "Konsistans release feble sou AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "Data cache clean to Point of Persistence on AArch64 (arch>=8)"
-msgstr "Tazza cache-d-data sal-l-Point of Persistence sou AArch64 (arch>=8)"
+msgstr "Asefeyyi n uqaiḍ n tɣula ar umkan n uḥraz ɣef AArch64 (arch>=8)"
 
 msgctxt "arm-flag"
 msgid "SHA-3 instructions on AArch64 (arch>=8)"
@@ -2033,8 +1989,10 @@ msgctxt "arm-flag"
 msgid "Scalable Vector Extension on AArch64 (arch>=8)"
 msgstr "Scalable Vector Extension sou AArch64 (arch>=8)"
 
-msgid "Cache information not available=\n"
-msgstr "Maejtoub ma tniḥḥer l-maṣlaḥat=\n"
+msgid ""
+"Cache information not available=\n"
+msgstr ""
+"Talɣut n uqaiḍ ulac=\n"
 
 #, c-format
 msgid "Level %d (%s)=%d-way set-associative, %d sets, %dKB size\n"
@@ -2064,7 +2022,7 @@ msgid "Linux Name"
 msgstr "Isem Linux"
 
 msgid "Decoded Name"
-msgstr "Isem dekodé"
+msgstr "Isem yettwaglen"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Mode"
@@ -2086,13 +2044,13 @@ msgid "Variant"
 msgstr "Variant"
 
 msgid "Capabilities"
-msgstr "Kapaçite"
+msgstr "Tifyilin"
 
 msgid "SOC/Package"
-msgstr "SOC/Pakèt"
+msgstr "SOC/Uḍris"
 
 msgid "Logical CPU Config"
-msgstr "Konfigurazzjoni loġika tal-CPU"
+msgstr "Aseɛdeb n umatu aflukan"
 
 msgid "Socket:Core"
 msgstr "Socket:Core"
@@ -2109,13 +2067,13 @@ msgid ""
 "Serial Number=%s\n"
 msgstr ""
 "\n"
-"[Batterie: %s]\n"
-"Statu=%s (chaj: %s)\n"
-"Kapasite=%s / %s (%.2f%%)\n"
-"Teknolojia tal-batterie=%s (%s)\n"
-"Manifattur=%s\n"
-"Numru tal-mudell=%s\n"
-"Numru serjali=%s\n"
+"[Batrit: %s]\n"
+"Aɣanib=%s (taḥmmagt: %s)\n"
+"Tazmert=%s / %s (%.2f%%)\n"
+"Teknulujit n tbatrit=%s (%s)\n"
+"Amsuqqel=%s\n"
+"Uḍmir n taneɣlaft=%s\n"
+"Uḍmir n uzzal=%s\n"
 
 #, c-format
 msgid ""
@@ -2127,11 +2085,11 @@ msgid ""
 "Voltage max design=%.3f V\n"
 msgstr ""
 "\n"
-"[Provvista tal-enerġija AC: %s]\n"
-"Onlajn=%s\n"
-"Tip ta' enerġija AC=%s\n"
-"Vultaġġ bħalissa=%.3f V\n"
-"Vultaġġ massimu tad-disinn=%.3f V\n"
+"[Aɣbalu n tnezmert AC: %s]\n"
+"Online=%s\n"
+"Tawsit n AC=%s\n"
+"Tavultaj tura=%.3f V\n"
+"Tavultaj ameqqran=%.3f V\n"
 
 #, c-format
 msgid ""
@@ -2141,9 +2099,9 @@ msgid ""
 "AC Power Type=%s\n"
 msgstr ""
 "\n"
-"[Provvista tal-Enerġija AC: %s]\n"
+"[Aɣbalu n tnezmert AC: %s]\n"
 "Online=%s\n"
-"Tip ta' Enerġija AC=%s\n"
+"Tawsit n AC=%s\n"
 
 #, c-format
 msgid ""
@@ -2165,21 +2123,21 @@ msgid ""
 "Serial Number=%s\n"
 msgstr ""
 "\n"
-"[Batterie: %s]\n"
-"Statu=%s\n"
-"Kapasite=%s %% / %s\n"
-"Utilizasyon Batterie=%.0f W\n"
-"Dura moutaḍḍa=%02dh %02dm\n"
-"Santé Batterie=%.0f %%\n"
-"Enerġiya Komplè d'Konsepsyon=%.3f Wh\n"
-"Enerġiya Komplè Akkouni=%.3f Wh\n"
-"Kapasite Komplè d'Konsepsyon=%.3f Ah\n"
-"Kapasite Komplè Akkouni=%.3f Ah\n"
-"Voltaj d'Konsepsyon=%.3f V\n"
-"Teknoloġiya Batterie=%s\n"
-"Manifaktiur=%s\n"
-"Numru Modèl=%s\n"
-"Numru Seri=%s\n"
+"[Aẓru: %s]\n"
+"Aɣanib=%s\n"
+"Tiddi=%s %% / %s\n"
+"Aseqdec n uẓru=%.0f W\n"
+"Akud i d-yeggran=%02dh %02dm\n"
+"Addagi n uẓru=%.0f %%\n"
+"Tnezmert tummid=%.3f Wh\n"
+"Tnezmert tummid tura=%.3f Wh\n"
+"Tiddi tummid=%.3f Ah\n"
+"Tiddi tummid tura=%.3f Ah\n"
+"Tavultaj=%.3f V\n"
+"Tiknulujit n uẓru=%s\n"
+"Amsebdar=%s\n"
+"Uḍris n tmodelt=%s\n"
+"Uḍris uṭrim=%s\n"
 
 #, c-format
 msgid ""
@@ -2192,12 +2150,12 @@ msgid ""
 "APM BIOS version=%s\n"
 msgstr ""
 "\n"
-"[Batterie (APM)]\n"
-"Chaj=%d%%\n"
-"Chaj li fadal=%s min %s\n"
-"Istifad=%s\n"
-"Verżjoni tal-drayver APM=%s\n"
-"Verżjoni tal-BIOS APM=%s\n"
+"[Batrit (APM)]\n"
+"Ccf=%d%%\n"
+"Ccf i d-yeggan=%s seg %s\n"
+"Yettemseqdec=%s\n"
+"Umzel n unuḍaf APM=%s\n"
+"Umzel n BIOS APM=%s\n"
 
 #, c-format
 msgid ""
@@ -2209,11 +2167,11 @@ msgid ""
 "APM BIOS version=%s\n"
 msgstr ""
 "\n"
-"[Batterie (APM)]\n"
-"Chaj=%d%%\n"
-"En użu=%s\n"
-"Verżjoni tal-driver APM=%s\n"
-"Verżjoni tal-BIOS APM=%s\n"
+"[Batrit (APM)]\n"
+"Ccf=%d%%\n"
+"Yettemseqdec=%s\n"
+"Umzel n unuḍaf APM=%s\n"
+"Umzel n BIOS APM=%s\n"
 
 msgid ""
 "[No batteries]\n"
@@ -2226,16 +2184,16 @@ msgid "Compatible"
 msgstr "Kompatibl"
 
 msgid "Memory Map"
-msgstr "Xarita tal-Memorja"
+msgstr "Taggayt n tsutelt"
 
 msgid "IRQ Map"
-msgstr "Xarita tal-IRQ"
+msgstr "Taggayt n IRQ"
 
 msgid "Alias Map"
-msgstr "Xarita tal-Alias"
+msgstr "Taggayt n yismawen"
 
 msgid "Symbol Map"
-msgstr "Xarita tas-Simboli"
+msgstr "Taggayt n izmamen"
 
 msgid "Product"
 msgstr "Prodott"
@@ -2250,19 +2208,19 @@ msgid "BIOS"
 msgstr "BIOS"
 
 msgid "Asset Tag"
-msgstr "Tag tal-Assi"
+msgstr "Azzal n wayla"
 
 msgid "DMI Unavailable"
-msgstr "DMI mhux disponibbli"
+msgstr "DMI ulac-it"
 
 msgid "DMI is not available. Perhaps this platform does not provide DMI."
-msgstr "DMI mhuwiex disponibbli. Forsi din il-pjattaforma ma tipprovdix DMI."
+msgstr "DMI ulac-it. Ahat aɣrem-a ur d-yettak ara DMI."
 
 msgid "Memory Device List"
-msgstr "Lista tal-Apparati tal-Memorja"
+msgstr "Tebdart n yibeknen n tsutelt"
 
 msgid "Memory Array"
-msgstr "Array tal-Memorja"
+msgstr "Agraw n tsutelt"
 
 msgid "DMI Handle"
 msgstr "Manku DMI"
@@ -2277,7 +2235,7 @@ msgid "Error Correction Type"
 msgstr "Tip ta tiswiti t-taqsima"
 
 msgid "Size (Present / Max)"
-msgstr "Tamżalt (Prezent / Max)"
+msgstr "Tiddi (Yellan / Ameqqran)"
 
 msgid "Devices (Populated / Sockets)"
 msgstr "Aparat (Populated / Sockets)"
@@ -2286,10 +2244,10 @@ msgid "Types Present"
 msgstr "Tipi prezent"
 
 msgid "ROM Size"
-msgstr "Tamżalt ROM"
+msgstr "Tiddi n ROM"
 
 msgid "Memory Socket"
-msgstr "Socket tal-memorija"
+msgstr "Akkam n tsutelt"
 
 msgid "DMI Handles (Array, Socket)"
 msgstr "Mankuyin DMI (Array, Socket)"
@@ -2298,19 +2256,19 @@ msgid "Bank Locator"
 msgstr "Lokator Bank"
 
 msgid "Form Factor"
-msgstr "Faktur tal-Forma"
+msgstr "Aṣenf n ugrum"
 
 msgid "Part Number"
-msgstr "Numru tal-Parti"
+msgstr "Uḍmir n uferdis"
 
 msgid "Rated Speed"
-msgstr "Velocità Klassifikata"
+msgstr "Tazzla yettwamudden"
 
 msgid "Configured Speed"
-msgstr "Velocità Konfigurata"
+msgstr "Tazzla yettwasɛedben"
 
 msgid "Data Width/Total Width"
-msgstr "Larghezza tad-Data/Larghezza Totali"
+msgstr "Tehri n yisefka / Tehri ummids"
 
 msgid "Rank"
 msgstr "Daraja"
@@ -2331,13 +2289,13 @@ msgid "Serial Presence Detect (SPD) Summary"
 msgstr "Sommarju ta' Serial Presence Detect (SPD)"
 
 msgid "(Not available - See hint box below)"
-msgstr "(Mhux disponibbli - Ara l-kaxxa tal-indikazzjoni hawn taħt)"
+msgstr "(Ulac-it — wali asanduk n talmatt nnni)"
 
 msgid "No DMI available"
-msgstr "M'hemmx DMI disponibbli"
+msgstr "DMI ulac-it"
 
 msgid "<b><i>dmidecode</i></b> package installed"
-msgstr "Pachet <b><i>dmidecode</i></b> installé"
+msgstr "Apakkett <b><i>dmidecode</i></b> yettwasebded"
 
 msgid ""
 "Add yourself to hardinfo2 group: sudo usermod -a -G hardinfo2 $USER\n"
@@ -2351,17 +2309,15 @@ msgid "Memory Information requires more Setup:"
 msgstr "Məlumat talab li d-dahar jkun aktar:"
 
 msgid ""
-"\"More often than not, information contained in the DMI tables is "
-"inaccurate,\n"
+"\"More often than not, information contained in the DMI tables is inaccurate,\n"
 "incomplete or simply wrong.\" -<i><b>dmidecode</b></i> manual page"
 msgstr ""
-"\"Spiss, l-maʿlumat li tinsab fi tabelli DMI mhijiex preċiża,\n"
-"mhijiex kompluta jew sempliċement żbaljata.\" -<i><b>dmidecode</b></i> paġna "
-"tal-manwal"
+"\"Yettwalin aṭas, isallen n twalin DMI mačči d imeṣṭasen,\n"
+"necyalen neɣ d agal kan.\" -<i><b>dmidecode</b></i> apter n umawal"
 
 msgctxt "cache-type"
 msgid "Data"
-msgstr "Données"
+msgstr "Izumen"
 
 msgctxt "cache-type"
 msgid "Instruction"
@@ -2372,77 +2328,70 @@ msgid "Unified"
 msgstr "Uni"
 
 msgid "Device cannot be removed easily"
-msgstr "L-apparat ma tistax yin mdaqqen b'fasilité"
+msgstr "Abekk ur izmir ara ad yettwakkes s lwehd"
 
 msgid "Device is updatable in this or any other mode"
-msgstr "L-apparat iktarrebba f'dan il-mudell jew f'kull mudell ahar"
+msgstr "Abekk yettwaglef deg uɣawas-a neɣ aya nnigen"
 
 msgid "Update can only be done from offline mode"
-msgstr "It-tiswija ma tistax issir għajr mill-mudell offline"
+msgstr "Aleqqem yettwaḥlal kan deg usebdu war tuqqna"
 
 msgid "Requires AC power"
-msgstr "Iħtieġ kurrent AC"
+msgstr "Yesra tanezmert AC"
 
 msgid "Is locked and can be unlocked"
-msgstr "Huwa msakkar u jista' jinħall is-sakkru"
+msgstr "Yettwasekker, tezmer ad t-tdiḍ"
 
 msgid "Is found in current metadata"
 msgstr "Jinsab fil-meta-donnijiet attwali"
 
 msgid "Requires a bootloader mode to be manually enabled by the user"
-msgstr "Iħtieġ li l-mudell bootloader jiġi attivat manwalment mill-utent"
+msgstr "Yesra askar n umsebdu ad t-irmid useqdac s ufus"
 
 msgid "Has been registered with other plugins"
-msgstr "Ġie reġistrat ma' plugins oħra"
+msgstr "Yettwaqbel akked yizegrar nniḍen"
 
 msgid "Requires a reboot to apply firmware or to reload hardware"
-msgstr ""
-"Iħtieġ reboot biex jiġi applikat il-firmware jew biex jerġa' jiġi mgħobbi l-"
-"hardware"
+msgstr "Yesra ales tanekra i useqdec n firmware neɣ i uḥeqqeq n weɣreq"
 
 msgid "Requires system shutdown to apply firmware"
-msgstr "D reqiert mizman n-sistema biex t-applike firmware"
+msgstr "Ilaq useḥbes n unagraw i usemares n firmware"
 
 msgid "Has been reported to a metadata server"
-msgstr "D tgharrej lil server meta-données"
+msgstr "Yettwaber i uqeddac n yizumen"
 
 msgid "User has been notified"
 msgstr "L-utilisateur d tgharrej"
 
 msgid "Always use the runtime version rather than the bootloader"
-msgstr "Daws d ilttrab verżjoni runtime, mhux bootloader"
+msgstr "Seqdec dima umzel n useqqel mačcci n usebdu"
 
 msgid "Install composite firmware on the parent before the child"
-msgstr "Installe firmware composite fuq parent qabel child"
+msgstr "Sebded firmware amatu ɣef taẓuri send n mmi-s"
 
 msgid "Is currently in bootloader mode"
-msgstr "D bħalissa f'mode bootloader"
+msgstr "Tella deg usebdu n umsebdu tura"
 
 msgid "The hardware is waiting to be replugged"
-msgstr "L-hardware d qed jistenna li jerġa' jiġi plugjat"
+msgstr "Aɣreq la yettḥazul i useqqel n tuqqna"
 
 msgid "Ignore validation safety checks when flashing this device"
-msgstr ""
-"Injora kontrolli tas-sigurtà tal-validazzjoni meta tflash dan l-apparat"
+msgstr "Saḥḥud aḥeqqaɛen n tmselḥit mi tesseddadeḍ abekk-a"
 
 msgid "Requires the update to be retried with a new plugin"
-msgstr "D reqiert li l-update jerġa' jiġi provat b'plugin ġdid"
+msgstr "Yesra aleqqem ad t-ɛerḍeḍ s uzeɣr amaynut"
 
 msgid "Do not add instance IDs from the device baseclass"
-msgstr "M'għandekx żid IDs tal-instance mill-baseclass tal-apparat"
+msgstr "Ur d-ttawi ara izamulen n umedyaz n tneɣlaft n ubekk"
 
 msgid "Device update needs to be separately activated"
-msgstr "L-update tal-apparat d jeħtieġ li jiġi attivat separatament"
+msgstr "Aleqqem n ubekk ilaq ad yettwarmed i yiwen"
 
-msgid ""
-"Ensure the version is a valid semantic version, e.g. numbers separated with "
-"dots"
-msgstr ""
-"Assigura ruħek li l-verżjoni hija verżjoni semantika valida, eż. numri "
-"separati b'punti"
+msgid "Ensure the version is a valid semantic version, e.g. numbers separated with dots"
+msgstr "Ḥeqqeq belli umzel d azal n umzel s anamek, am uḍmiren meflalen s tinfar"
 
 msgid "Extra metadata can be exposed about this device"
-msgstr "Meta-données zidder taf dawwar n taf dawwar d mizmran"
+msgstr "Izumen nnigen zemren ad d-ban ɣef ubekk-a"
 
 msgid "DeviceId"
 msgstr "Id_a_taysebt"
@@ -2461,27 +2410,27 @@ msgid "VendorId"
 msgstr "Id_yi-wendaw"
 
 msgid "VersionBootloader"
-msgstr "VerżjoniBootloader"
+msgstr "Umzel n usebdu"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Icon"
 msgstr "Tignit"
 
 msgid "InstallDuration"
-msgstr "Durata tal-installazzjoni"
+msgstr "Tanzagt n usebded"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Created"
 msgstr "Yettwarna"
 
 msgid "Checksum"
-msgstr "Ċeksum"
+msgstr "Azamul n usekken"
 
 msgid "Protocol"
 msgstr "Protocol"
 
 msgid "Firmware List"
-msgstr "Lista tal-Firmware"
+msgstr "Tebdart n firmware"
 
 msgid "Requires the <i><b>fwupd</b></i> daemon."
 msgstr "D reqiert <i><b>fwupd</b></i> daemon."
@@ -2496,10 +2445,10 @@ msgid "PCI Express"
 msgstr "PCI Express"
 
 msgid "Maximum Link Width"
-msgstr "Lajer maximu tal-link"
+msgstr "Tehri n useɣwen tameqqrant"
 
 msgid "Maximum Link Speed"
-msgstr "Velocité maximu tal-link"
+msgstr "Tazzla tameqqrant n tuqqna"
 
 msgid "GT/s"
 msgstr "GT/s"
@@ -2508,7 +2457,7 @@ msgid "NVIDIA"
 msgstr "NVIDIA"
 
 msgid "BIOS Version"
-msgstr "Versjoni tal-BIOS"
+msgstr "Umzel n BIOS"
 
 msgid "UUID"
 msgstr "UUID"
@@ -2517,7 +2466,7 @@ msgid "VRAM"
 msgstr "VRAM"
 
 msgid "Device Information"
-msgstr "Informazzjoni dwar l-apparat"
+msgstr "Talɣut n ubekk"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Location"
@@ -2530,13 +2479,13 @@ msgid "Class"
 msgstr "Klassi"
 
 msgid "In Use"
-msgstr "Fi użu"
+msgstr "Yettuseqdec"
 
 msgid "Unknown integrated GPU"
-msgstr "GPU integrat mhux magħruf"
+msgstr "GPU n yifer n daxel ur nettwissen"
 
 msgid "clock-frequency property"
-msgstr "proprjetà ta' frekwenza tal-clock"
+msgstr "Azamul n tazzla n tseɣant"
 
 msgid "Operating Points (OPPv1)"
 msgstr "Punti operattivi (OPPv1)"
@@ -2555,16 +2504,16 @@ msgid "GPUs"
 msgstr "GPUs"
 
 msgid "No GPU devices found"
-msgstr "M'hemm l-ebda apparati GPU misjuba"
+msgstr "Ula d ibeknen GPU yettwafen"
 
 msgid "IA64 Processor"
-msgstr "Proċessur IA64"
+msgstr "Amatu IA64"
 
 msgid "Architecture Revision"
-msgstr "Reviżjoni tal-Arkitettura"
+msgstr "Alesfeḍ n tuddsa"
 
 msgid "CPU regs"
-msgstr "regs tal-CPU"
+msgstr "Iɣewwaren n umatu"
 
 msgid "Features"
 msgstr "Karakteristikek"
@@ -2579,7 +2528,7 @@ msgid "InfraRed port"
 msgstr "Port InfraRed"
 
 msgid "System Type"
-msgstr "Tip tas-Sistema"
+msgstr "Aṣenf n unagraw"
 
 msgid "BogoMIPS"
 msgstr "BogoMIPS"
@@ -2594,7 +2543,7 @@ msgid "Calibration"
 msgstr "Kalibrar"
 
 msgid "(Unspecified)"
-msgstr "(Mhux speċifikat)"
+msgstr "(War tawsit)"
 
 #, c-format
 msgid "Week %d of %d"
@@ -2616,7 +2565,7 @@ msgid "Digital"
 msgstr "Dijital"
 
 msgid "Analog"
-msgstr "Analòg"
+msgstr "Amiḍan"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Interface"
@@ -2638,7 +2587,7 @@ msgid "Serial"
 msgstr "Seriell"
 
 msgid "Manufacture Date"
-msgstr "Dat tal-Manifattura"
+msgstr "Azemz n ulafa"
 
 msgid "EDID Meta"
 msgstr "Meta EDID"
@@ -2648,10 +2597,10 @@ msgid "bytes"
 msgstr "ibiten"
 
 msgid "Extension Blocks"
-msgstr "Blòkijiet ta' Estensjoni"
+msgstr "Iferdisen n usisyu"
 
 msgid "Extended to"
-msgstr "Estiż sa"
+msgstr "Yettwwaseɛdi ar"
 
 msgid "EDID Descriptors"
 msgstr "Deskripteurs EDID"
@@ -2666,29 +2615,29 @@ msgid "Standard Timings (STD)"
 msgstr "Timingijiet Standard (STD)"
 
 msgid "E-EDID Extension Blocks"
-msgstr "Blòkijiet ta' Estensjoni E-EDID"
+msgstr "Iferdisen n usisyu E-EDID"
 
 msgid "EIA/CEA-861 Data Blocks"
-msgstr "Blòkijiet tad-Data EIA/CEA-861"
+msgstr "Iferdisen n yizumen EIA/CEA-861"
 
 msgid "EIA/CEA-861 Short Audio Descriptors"
-msgstr "Deskripteurs Qasirin tal-Audio EIA/CEA-861"
+msgstr "Izmlalen n umesli meẓyanen EIA/CEA-861"
 
 msgid "EIA/CEA-861 Short Video Descriptors"
-msgstr "Deskripteurs Qasirin tal-Video EIA/CEA-861"
+msgstr "Izmlalen n tividyut meẓyanen EIA/CEA-861"
 
 msgid "DisplayID Timings"
-msgstr "Délais DisplayID"
+msgstr "Iwakud n DisplayID"
 
 msgid "DisplayID Strings"
-msgstr "Chaînes DisplayID"
+msgstr "Izirigen n DisplayID"
 
 msgid "Hex Dump"
 msgstr "Dump Hex"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Data"
-msgstr "Isefka"
+msgstr "Izumen"
 
 msgid "Connection"
 msgstr "Konexyon"
@@ -2709,7 +2658,7 @@ msgid "Link Width"
 msgstr "Lajer Link"
 
 msgid "Link Speed"
-msgstr "Velocité Link"
+msgstr "Tazzla n tuqqna"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Domain"
@@ -2719,13 +2668,15 @@ msgid "Function"
 msgstr "Fonksyon"
 
 msgid "No PCI devices found"
-msgstr "Pa ttrouvé okenn aparèy PCI"
+msgstr "Ula d ibeknen PCI yettwafen"
 
 msgid "POWER Processor"
 msgstr "Prozessour POWER"
 
-msgid "⚬ Can do black and white printing=\n"
-msgstr "⚬ Diri kerra n tifriki d l-blan u d l-abjad=\n"
+msgid ""
+"⚬ Can do black and white printing=\n"
+msgstr ""
+"⚬ Yezmer aḍris s aberkan d amellal=\n"
 
 msgid "⚬ Can do color printing=\n"
 msgstr "⚬ Diri kerraḍ tiswir bi-koulour=\n"
@@ -2739,17 +2690,21 @@ msgstr "⚬ Diri kerra d output staple=\n"
 msgid "⚬ Can do copies=\n"
 msgstr "⚬ Diri kerra kopi=\n"
 
-msgid "⚬ Can collate copies=\n"
-msgstr "⚬ Diri jistgħu jiġbru l-kopji=\n"
+msgid ""
+"⚬ Can collate copies=\n"
+msgstr ""
+"⚬ Yezmer ad d-aliḍ asenglu=\n"
 
 msgid "⚬ Printer is rejecting jobs=\n"
 msgstr "⚬ Yimtir printer xamal=\n"
 
-msgid "⚬ Printer was automatically discovered and added=\n"
-msgstr "⚬ Yimdi printer otomatikman dekouvri u adda=\n"
+msgid ""
+"⚬ Printer was automatically discovered and added=\n"
+msgstr ""
+"⚬ Tmaẓbagt tettwafer s awurman u tettwarna=\n"
 
 msgid "Idle"
-msgstr "Mhux qed jaħdem"
+msgstr "Yettarghu"
 
 msgid "Printing a Job"
 msgstr "Ipprintar xog"
@@ -2791,19 +2746,19 @@ msgstr "RISC-V 128-bit"
 
 msgctxt "rv-ext"
 msgid "Base embedded integer instructions (15 registers)"
-msgstr "Instruksjonijiet baziyyin ta' numri sħaħ integrati (15 reġistri)"
+msgstr "Igrawen n uḥmad n yimḍanen imesgen (15 n yimagbaren)"
 
 msgctxt "rv-ext"
 msgid "Base integer instructions (31 registers)"
-msgstr "Instruksjonijiet baziyyin ta' numri sħaħ (31 reġistru)"
+msgstr "Igrawen n uḥmad n yimḍanen (31 n yimagbaren)"
 
 msgctxt "rv-ext"
 msgid "Hardware integer multiply and divide"
-msgstr "Multiplikazzjoni u qsim ta' numri sħaħ fuq hardware"
+msgstr "Aḍris d usewfan n yimḍanen n weɣreq"
 
 msgctxt "rv-ext"
 msgid "Atomic memory operations"
-msgstr "Operazzjonijiet tal-memorja atomiċi"
+msgstr "Timahalin timecṭuḥin n tsutelt"
 
 msgctxt "rv-ext"
 msgid "Compressed 16-bit instructions"
@@ -2811,19 +2766,19 @@ msgstr "Instruksjonijiet kompressati ta' 16-bit"
 
 msgctxt "rv-ext"
 msgid "Floating-point instructions, single-precision"
-msgstr "Instruksjonijiet ta' punt fluttwanti, preċiżjoni waħda"
+msgstr "Igrawen n usejhed umidaw, yiwen n tmeẓyant"
 
 msgctxt "rv-ext"
 msgid "Floating-point instructions, double-precision"
-msgstr "Instruksjonijiet ta' punt fluttwanti, preċiżjoni doppja"
+msgstr "Igrawen n usejhed umidaw, sin n tmeẓyant"
 
 msgctxt "rv-ext"
 msgid "Floating-point instructions, quad-precision"
-msgstr "Instruksjonijiet ta' punt fluttwanti, preċiżjoni kwadra"
+msgstr "Igrawen n usejhed umidaw, kuẓ n tmeẓyant"
 
 msgctxt "rv-ext"
 msgid "Bit manipulation instructions"
-msgstr "Instruksjonijiet tal-manipulazzjoni tal-bit"
+msgstr "Isugaren n uselken n yisekta"
 
 msgctxt "rv-ext"
 msgid "Vector operations"
@@ -2835,35 +2790,35 @@ msgstr "Kriptografija skalarja"
 
 msgctxt "rv-ext"
 msgid "Base Counters and Timers"
-msgstr "Kontaturi u timerijiet bażiċi"
+msgstr "Iḥeddassen d yimiran n wakud imezwura"
 
 msgctxt "rv-ext"
 msgid "Control and Status Register"
-msgstr "Reġistru tal-kontroll u l-istat"
+msgstr "Amagbar n useḥbiber d uɣanib"
 
 msgctxt "rv-ext"
 msgid "Instruction-Fetch Fence"
-msgstr "Ċintura tal-ġbir tal-instruksjonijiet"
+msgstr "Arid n uṭṭef n yigrawen"
 
 msgctxt "rv-ext"
 msgid "Hardware performance counters"
-msgstr "Kontaturi tal-prestazzjoni tal-hardwer"
+msgstr "Imeḍraren n umahil n weɣreq"
 
 msgctxt "rv-ext"
 msgid "Accell Index addresses"
-msgstr "Indirizzi tal-indiċi Accell"
+msgstr "Tinadin n umagbar"
 
 msgctxt "rv-ext"
 msgid "Basic bit-manipulation"
-msgstr "Manipulazzjoni bażika tal-bit"
+msgstr "Aselken n yisekta amezwaru"
 
 msgctxt "rv-ext"
 msgid "Supervisor-level Instructions"
-msgstr "Instruksjonijiet fil-livell tas-superviżur"
+msgstr "Isugaren n um level n usefrak"
 
 msgctxt "rv-ext"
 msgid "User Mode"
-msgstr "Modalità tal-utent"
+msgstr "Askar n useqdac"
 
 msgctxt "rv-ext"
 msgid "Transactional memory"
@@ -2875,7 +2830,7 @@ msgstr "Instruksjon SIMD kompakte"
 
 msgctxt "rv-ext"
 msgid "Decimal floating-point instructions"
-msgstr "Instruksjonen decimali tal-punt flotant"
+msgstr "Isugaren n wamud yettimeddel dekalim"
 
 msgctxt "rv-ext"
 msgid "Dynamically translated languages"
@@ -2883,7 +2838,7 @@ msgstr "Llingwa dinnamikament tradott"
 
 msgctxt "rv-ext"
 msgid "User-level interrupts"
-msgstr "Interruptions fil-livell tal-utilizatur"
+msgstr "Inegzumen n useqdac"
 
 msgid "S390 Processor"
 msgstr "Prozessur S390"
@@ -2895,72 +2850,72 @@ msgid "SuperH Processor"
 msgstr "Prozessur SuperH"
 
 msgid "Bus Frequency"
-msgstr "Frekwenza tal-bus"
+msgstr "Tazzla n uɣewwar"
 
 msgid "Module Frequency"
-msgstr "Frekwenza tal-modulu"
+msgstr "Tazzla n uferkay"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Unspecified"
 msgstr "Ur yettewasefra ara"
 
 msgid "Invalid"
-msgstr "Mhux valid"
+msgstr "Mačči d ameɣtu"
 
 msgid "Row address bits"
-msgstr "Bits tal-indirizz tar-ringi"
+msgstr "Yisekta n tansa n izirig"
 
 msgid "Column address bits"
-msgstr "Bits tal-indirizz tal-kolonna"
+msgstr "Yisekta n tansa n tgejda"
 
 msgid "Number of rows"
-msgstr "Għadd ta' ringieli"
+msgstr "Amḍan n izirizan"
 
 msgid "Data width"
-msgstr "Wisa' tad-data"
+msgstr "Tehri n tɣula"
 
 msgid "Interface signal levels"
-msgstr "Livelli tas-sinjali tal-interfaċċa"
+msgstr "Iswirar n yizalen n ugraw"
 
 msgid "Configuration type"
-msgstr "Tip ta' konfigurazzjoni"
+msgstr "Aṣenf n useɛdeb"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Refresh"
 msgstr "Smiren"
 
 msgid "Timings"
-msgstr "Ħinijiet"
+msgstr "Akud"
 
 msgid "Voltage"
-msgstr "Vultaġġ"
+msgstr "Tavultaj"
 
 msgid "JEDEC Timings"
-msgstr "Ħinijiet JEDEC"
+msgstr "Akud n JEDEC"
 
 msgid "Ranks"
 msgstr "Darajat"
 
 msgid "IO Pins per Chip"
-msgstr "Pins IO għal kull Chip"
+msgstr "Tisura IO i yiwen n ucip"
 
 msgid "Die count"
-msgstr "Għadd tad-die"
+msgstr "Amḍan n yimgarawen"
 
 msgid "Thermal Sensor"
 msgstr "Sensor termali"
 
 msgid "Present"
-msgstr "Preżenti"
+msgstr "Yella"
 
 msgid "Not present"
-msgstr "Mhux prezent"
+msgstr "Ulac"
 
 msgid "Supported Voltages"
-msgstr "Voltajiet appoġġjati"
+msgstr "Tivultajin yettwamdeḥen"
 
 msgid "Supported CAS Latencies"
-msgstr "Latenzi CAS appoġġjati"
+msgstr "Tirawt n CAS yettwamdeḥen"
 
 msgid "XMP Profile"
 msgstr "Profil XMP"
@@ -2976,19 +2931,19 @@ msgid "XMP"
 msgstr "XMP"
 
 msgid "Serial Presence Detect (SPD)"
-msgstr "Deteksyon Seri tal-Presenza (SPD)"
+msgstr "Asekles n tella n ubekk (SPD)"
 
 msgid "SPD Revision"
-msgstr "Reviżjoni SPD"
+msgstr "Alesfeḍ SPD"
 
 msgid "Module Vendor"
-msgstr "Fornitur tal-modulu"
+msgstr "Amenkfad n uferkay"
 
 msgid "DRAM Vendor"
-msgstr "Fornitur tad-DRAM"
+msgstr "Amenkfad DRAM"
 
 msgid "Manufacturing Date (Year / Week)"
-msgstr "Data tal-manifattura (Sena / Ġimgħa)"
+msgstr "Azemz n usebded (Asegwas / Umnas)"
 
 msgid "NVMe Controller"
 msgstr "Kontrollur NVMe"
@@ -3002,7 +2957,7 @@ msgid "Throughput Performance"
 msgstr "Timellit n uktum"
 
 msgid "Spin-Up Time"
-msgstr "Ħin ta' spin-up"
+msgstr "Akud n usenker"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Start/Stop Count"
@@ -3029,7 +2984,7 @@ msgid "Power-On Hours"
 msgstr "Isragen n usenker"
 
 msgid "Spin Retry Count"
-msgstr "Hesab tal-Idderijiet tat-Tidwir"
+msgstr "Uḍmir n tuɣalin n useɛreḍ"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Calibration Retry Count"
@@ -3044,17 +2999,17 @@ msgid "Soft Read Error Rate"
 msgstr "Aktum n tuccḍa deg tɣuri n useɣẓan"
 
 msgid "Runtime Bad Block"
-msgstr "Blok Ħażin waqt it-Tħaddim"
+msgstr "Aferdis dir n useqqel"
 
 msgid "End-to-End error"
-msgstr "Żball minn Bidu għal Aħħar"
+msgstr "Tuccḍa seg tebratt ar tmeẓyant"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Reported Uncorrectable Errors"
 msgstr "Tuccḍiwin i d-yettwammlen ur yettwaseɣtan ara"
 
 msgid "Command Timeout"
-msgstr "Ħin ta' Skadenza tal-Kmand"
+msgstr "Akud n usewjed n ulugan"
 
 # Matched against installed GNOME translation catalogs.
 msgid "High Fly Writes"
@@ -3073,7 +3028,7 @@ msgid "Power-off Retract Count"
 msgstr "Asmiḍen n useḥbes ɣef usenker"
 
 msgid "Load Cycle Count"
-msgstr "Hesab taċ-Ċikli tat-Tagħbija"
+msgstr "Amḍan n yisudaren n taẓmi"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Temperature"
@@ -3084,7 +3039,7 @@ msgid "Hardware ECC Recovered"
 msgstr "Arrum ECC i d-yettwarren"
 
 msgid "Reallocation Event Count"
-msgstr "Hesab tal-Avvenimenti tar-Riallokazzjoni"
+msgstr "Uḍmir n tmeḍrasin n usebḍel"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Current Pending Sector Count"
@@ -3095,10 +3050,10 @@ msgid "Uncorrectable Sector Count"
 msgstr "Asmiḍen n yigzumen ur nettwaseɣtay ara"
 
 msgid "UltraDMA CRC Error Count"
-msgstr "Hesab tal-Iżbalji CRC ta' UltraDMA"
+msgstr "Uḍmir n tuccḍa UltraDMA CRC"
 
 msgid "Multi-Zone Error Rate"
-msgstr "Rata tal-Iżbalji f'Zoni Multipli"
+msgstr "Aza n tuccḍa n yigzawen"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Run Out Cancel"
@@ -3113,7 +3068,7 @@ msgid "Spin High Current"
 msgstr "Anazzal afellay n usekḥer"
 
 msgid "Spin Buzz"
-msgstr "Ħoss tat-Tidwir"
+msgstr "Tuzɣit n unadi"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Offline Seek Performance"
@@ -3124,7 +3079,7 @@ msgid "Disk Shift"
 msgstr "Asekḥeṛ n uḍebsi"
 
 msgid "G-Sense Error Rate"
-msgstr "Rata tal-Iżbalji G-Sense"
+msgstr "Aza n tuccḍa G-Sense"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Loaded Hours"
@@ -3143,14 +3098,14 @@ msgid "Load/Unload Cycle Count"
 msgstr "Asmiḍen n wallus n sali/ur ssalay ara"
 
 msgid "Load-in time"
-msgstr "Ħin tat-Tagħbija"
+msgstr "Akud n tuẓmi"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Torque Amplification Count"
 msgstr "Asmiḍen n usedfu abusin"
 
 msgid "Power-Off Retract Count"
-msgstr "Hesab tar-Ritrawżjoni meta tintefa l-Enerġija"
+msgstr "Amḍan n tuɣalin n useḥbes"
 
 # Matched against installed GNOME translation catalogs.
 msgid "GMR Head Amplitude"
@@ -3181,31 +3136,31 @@ msgid "Total LBAs Read"
 msgstr "Asemday LBAs yettwaɣran"
 
 msgid "Wear leveling Count"
-msgstr "Gwid tal-Wear Leveling"
+msgstr "Uḍmir n uqesmis n usegdal"
 
 msgid "Total Used Reserved Block Count"
-msgstr "Gwid Totali tal-Blokki Rrezervati Użati"
+msgstr "Akk yisekla inejyan yettwakelsen"
 
 msgid "Total Program Fail Count"
-msgstr "Gwid Totali tal-Echec tal-Programm"
+msgstr "Akk uḍmir n ccḥel n useger"
 
 msgid "Total Erase Fail Count"
-msgstr "Gwid Totali tal-Echec tal-Imsah"
+msgstr "Akk uḍmir n ccḥel n tmaḥqet"
 
 msgid "Available Reserved Space"
-msgstr "Spazju Rrezervat Disponibbli"
+msgstr "Akab inejji yettwakelsen"
 
 msgid "Program Fail Count"
-msgstr "Gwid tal-Echec tal-Programm"
+msgstr "Uḍmir n ccḥel n useger"
 
 msgid "Erase Fail Count"
-msgstr "Gwid tal-Echec tal-Imsah"
+msgstr "Uḍmir n ccḥel n tmaḥqet"
 
 msgid "TA Counter Increased"
 msgstr "Gwid TA Mziad"
 
 msgid "Total Unused Reserved Block Count"
-msgstr "Gwid Totali tal-Blokki Rrezervati mhux Użati"
+msgstr "Akk yisekla inejyan ur nettwaqamen"
 
 msgid ""
 "\n"
@@ -3215,33 +3170,33 @@ msgstr ""
 "[UDisks2]\n"
 
 msgid "Removable"
-msgstr "Li jista' jitneħħa"
+msgstr "Yezmer ad yettwakkes"
 
 msgid "Fixed"
 msgstr "Fiss"
 
 msgid "Ejectable"
-msgstr "Li jista' jiġi ejektat"
+msgstr "Yezmer ad d-yeffeɣ"
 
 msgid "Self-monitoring (S.M.A.R.T.)"
 msgstr "Tmexxamint nefsani (S.M.A.R.T.)"
 
 msgid "Power Management"
-msgstr "Tmexxamint tal-enerġija"
+msgstr "Aḥraz n tnezmert"
 
 msgid "Advanced Power Management"
-msgstr "Tmexxamint avansata tal-enerġija"
+msgstr "Aḥraz n tnezmert ufrin"
 
 msgid "Automatic Acoustic Management"
-msgstr "Tmexxamint awtomatika tal-akustik"
+msgstr "Aseḥbiber n uḥulfu s wemẓi"
 
 #, c-format
 msgid ""
 "[Drive Information]\n"
 "Model=%s\n"
 msgstr ""
-"[Informazzjoni dwar id-Drive]\n"
-"Modell=%s\n"
+"[Talɣut n uḍiskin]\n"
+"Taneɣlaft=%s\n"
 
 #, c-format
 msgid ""
@@ -3251,31 +3206,37 @@ msgid ""
 "Size=%s\n"
 "Features=%s\n"
 msgstr ""
-"Reviżjoni=%s\n"
-"Aparat blokki=%s\n"
-"Serial=%s\n"
-"Dimensjoni=%s\n"
-"Karatteristika=%s\n"
+"Umzel=%s\n"
+"Aɣewwas n ubekk=%s\n"
+"Azzal=%s\n"
+"Tiddi=%s\n"
+"Timahilin=%s\n"
 
 #, c-format
-msgid "Rotation Rate=%d RPM\n"
-msgstr "Inqasam taċ-ċirkolazzjoni=%d RPM\n"
+msgid ""
+"Rotation Rate=%d RPM\n"
+msgstr ""
+"Azɣal n uruḥ=%d RPM\n"
 
 #, c-format
 msgid ""
 "Media=%s\n"
 "Media compatibility=%s\n"
 msgstr ""
-"Media=%s\n"
-"Kompatibilité Media=%s\n"
+"Aɛemmer=%s\n"
+"Umsaɛadan n uɛemmer=%s\n"
 
 #, c-format
-msgid "I/F Speed=%s, %s (%llu MHz)\n"
-msgstr "Velocité de l’interface=%s, %s (%llu MHz)\n"
+msgid ""
+"I/F Speed=%s, %s (%llu MHz)\n"
+msgstr ""
+"Tazzla n uɛebbul=%s, %s (%llu MHz)\n"
 
 #, c-format
-msgid "Connection bus=%s\n"
-msgstr "Bus tal-konnessjoni=%s\n"
+msgid ""
+"Connection bus=%s\n"
+msgstr ""
+"Abrid n tuqqna=%s\n"
 
 msgid "WWN"
 msgstr "WWN"
@@ -3294,18 +3255,18 @@ msgid "IEEE OUI"
 msgstr "IEEE OUI"
 
 msgid "Lifetime exceeded"
-msgstr "L-mudda tal-ħajja ntqalbet"
+msgstr "Tmeddurt tewwid"
 
 msgid "Normal"
 msgstr "Normali"
 
 #, c-format
 msgid "Warning >80%% used"
-msgstr "Avviż >80%% intuża"
+msgstr "Ɣellaz >80%% yettwasqedcen"
 
 #, c-format
 msgid "Failing >90%% used"
-msgstr "Falliment >90%% intuża"
+msgstr "Ccḥel >90%% yettwasqedcen"
 
 #, c-format
 msgid ""
@@ -3315,11 +3276,11 @@ msgid ""
 "MLC Flash Status=%s\n"
 "Pre EOL Status=%s\n"
 msgstr ""
-"[Self-monitoring ExtCSD]\n"
-"Date tal-Produzzjoni=%s\n"
-"Stat tal-Flash SLC=%s\n"
-"Stat tal-Flash MLC=%s\n"
-"Stat qabel EOL=%s\n"
+"[Aseḥbiber n yixef ExtCSD]\n"
+"Azemz n ulafa=%s\n"
+"Addad n uflaš SLC=%s\n"
+"Addad n uflaš MLC=%s\n"
+"Addad send n BDL=%s\n"
 
 #, c-format
 msgid ""
@@ -3353,8 +3314,8 @@ msgid ""
 "[S.M.A.R.T. Attributes]\n"
 "Attribute=<tt>Value      / Normalized / Worst / Threshold</tt>\n"
 msgstr ""
-"[Attribut S.M.A.R.T.]\n"
-"Attribut=<tt>Value      / Normalisé / Wourst / Seuil</tt>\n"
+"[Izmamen S.M.A.R.T.]\n"
+"Azamul=<tt>Azal      / Amagray / Arzi / Talast</tt>\n"
 
 #, c-format
 msgid "%lld sector"
@@ -3375,8 +3336,8 @@ msgid ""
 "[Partition table]\n"
 "Type=%s\n"
 msgstr ""
-"[Tabella tal-partizzjonijiet]\n"
-"Tip=%s\n"
+"[Tabdart tewzamin]\n"
+"Aṣenf=%s\n"
 
 #, c-format
 msgid "Partition %s=%s\n"
@@ -3394,8 +3355,8 @@ msgid ""
 "[Device Information]\n"
 "Model=%s\n"
 msgstr ""
-"[Informazzjoni dwar l-Istrument]\n"
-"Modell=%s\n"
+"[Talɣut n ubekk]\n"
+"Taneɣlaft=%s\n"
 
 #, c-format
 msgid ""
@@ -3407,12 +3368,12 @@ msgid ""
 "ID=%d\n"
 "LUN=%d\n"
 msgstr ""
-"Tip=%s\n"
-"Reviżjoni=%s\n"
-"[Kontrollur SCSI]\n"
-"Kontrollur=scsi%d\n"
-"Kanal=%d\n"
-"ID=%d\n"
+"Aṣenf=%s\n"
+"Umzel=%s\n"
+"[Amsefrak SCSI]\n"
+"Amsefrak=scsi%d\n"
+"Abrid=%d\n"
+"Azamul=%d\n"
 "LUN=%d\n"
 
 msgid ""
@@ -3432,9 +3393,9 @@ msgid ""
 "Media=%s\n"
 "Cache=%dkb\n"
 msgstr ""
-"Ism tal-apparat=hd%c\n"
-"Media=%s\n"
-"Cache=%dkb\n"
+"Isem n ubekk=hd%c\n"
+"Aɛemmer=%s\n"
+"Aqaiḍ=%dkb\n"
 
 #, c-format
 msgid ""
@@ -3442,9 +3403,9 @@ msgid ""
 "Physical=%s\n"
 "Logical=%s\n"
 msgstr ""
-"[Ġeometrija]\n"
-"Fiżiku=%s\n"
-"Loġiku=%s\n"
+"[Taseɣnant]\n"
+"Taseɣnant=%s\n"
+"Taflukant=%s\n"
 
 #, c-format
 msgid ""
@@ -3472,7 +3433,7 @@ msgid "Manufacturer"
 msgstr "Manifaktur"
 
 msgid "Max Current"
-msgstr "Kourant maksimòm"
+msgstr "Tuzzra tameqqrant"
 
 msgid "mA"
 msgstr "mA"
@@ -3481,22 +3442,22 @@ msgid "USB Version"
 msgstr "Versioun USB"
 
 msgid "Device Version"
-msgstr "Versioun aparèy"
+msgstr "Umzel n ubekk"
 
 msgid "No USB devices found."
-msgstr "Pa gen aparèy USB trouvés."
+msgstr "Ula d ibeknen USB yettwafen."
 
 msgid "Model Name"
-msgstr "Non modèl"
+msgstr "Isem n tmesrit"
 
 msgid "Family, model, stepping"
-msgstr "Famille, modèl, stepping"
+msgstr "Twacult, tmesrit, amagbar"
 
 msgid "Microcode Version"
-msgstr "Versioun mikrokòd"
+msgstr "Umzel n mikrukud"
 
 msgid "Configuration"
-msgstr "Konfigurazzjoni"
+msgstr "Aseɛdeb"
 
 msgid "Cache Size"
 msgstr "Taille cache"
@@ -3505,13 +3466,13 @@ msgid "kb"
 msgstr "kb"
 
 msgid "Bug Workarounds"
-msgstr "Solisyon provisoires pou bugs"
+msgstr "Isemenyifen n tuccḍawin"
 
 msgid "Socket Information"
 msgstr "Informasyon socket"
 
 msgid "CPU Socket"
-msgstr "Socket tal-CPU"
+msgstr "Akkam n umatu"
 
 msgid "External Clock"
 msgstr "Saa Extern"
@@ -3520,48 +3481,47 @@ msgid "Max Frequency"
 msgstr "Frekwenza Massima"
 
 msgid "Package Information"
-msgstr "Informazzjoni tal-Pakkett"
+msgstr "Talɣut n uḍris"
 
 msgctxt "x86-flag"
 msgid "Onboard FPU (floating point support)"
-msgstr "FPU Onboard (appoġġ għall-punti flottanti)"
+msgstr "FPU n daxal (aseḥbiber n usejhed umidaw)"
 
 msgctxt "x86-flag"
 msgid "Virtual 8086 mode enhancements"
-msgstr "Titjib fil-modalità Virtwali 8086"
+msgstr "Isisen n uskar n uselkam 8086"
 
 msgctxt "x86-flag"
 msgid "Debugging Extensions (CR4.DE)"
-msgstr "Estensjonijiet tad-Debugging (CR4.DE)"
+msgstr "Isiɣzaf n usehhal (CR4.DE)"
 
 msgctxt "x86-flag"
 msgid "Page Size Extensions (4MB memory pages)"
-msgstr "Estensjonijiet tad-Daqs tal-Paġna (paġni tal-memorja ta' 4MB)"
+msgstr "Isiɣzifen n tiddi n usebter (tisebtarin n 4MB)"
 
 msgctxt "x86-flag"
 msgid "Time Stamp Counter (RDTSC)"
-msgstr "Għadditur tal-Istamp tal-Waqt (RDTSC)"
+msgstr "Aḥaddas n wakud (RDTSC)"
 
 msgctxt "x86-flag"
 msgid "Model-Specific Registers (RDMSR, WRMSR)"
-msgstr "Reġistri Speċifiċi għall-Modell (RDMSR, WRMSR)"
+msgstr "Imagbaren n tmodelt (RDMSR, WRMSR)"
 
 msgctxt "x86-flag"
 msgid "Physical Address Extensions (support for more than 4GB of RAM)"
-msgstr ""
-"Estensjonijiet tal-Indirizz Fiżiku (appoġġ għal aktar minn 4GB ta' RAM)"
+msgstr "Isiɣzifen n tansa taseɣnant (aseḥbiber n ugar n 4GB n RAM)"
 
 msgctxt "x86-flag"
 msgid "Machine Check Exception"
-msgstr "Eċċezzjoni tal-Kontroll tal-Magna"
+msgstr "Asḥeqqeq n tsebyect"
 
 msgctxt "x86-flag"
 msgid "CMPXCHG8 instruction (64-bit compare-and-swap)"
-msgstr "Instruksyon CMPXCHG8 (kompara-û-swapa 64-bit)"
+msgstr "Asurif CMPXCHG8 (mmaglad d usebḍel n 64 n isekta)"
 
 msgctxt "x86-flag"
 msgid "Onboard APIC"
-msgstr "APIC integré"
+msgstr "APIC n daxel"
 
 msgctxt "x86-flag"
 msgid "SYSENTER/SYSEXIT"
@@ -3569,15 +3529,15 @@ msgstr "SYSENTER/SYSEXIT"
 
 msgctxt "x86-flag"
 msgid "Memory Type Range Registers"
-msgstr "Registres tal-Firxa tat-Tip tal-Memorja"
+msgstr "Igawalen n umḍan n tsutelt (MTRR)"
 
 msgctxt "x86-flag"
 msgid "Page Global Enable (global bit in PDEs and PTEs)"
-msgstr "Aktivazzjoni Globali tal-Paġna (bit globali fil-PDEs u fil-PTEs)"
+msgstr "Armed n usebter amatu (tafect tamatut deg PDE d PTE)"
 
 msgctxt "x86-flag"
 msgid "Machine Check Architecture"
-msgstr "Arkitettura tal-Kontroll tal-Magna"
+msgstr "Tuddsa n uḥeqqaɛ n tsebyuct"
 
 msgctxt "x86-flag"
 msgid "CMOV instructions (conditional move) (also FCMOV)"
@@ -3585,33 +3545,27 @@ msgstr "Instruksjonijiet CMOV (moviment kondizzjonali) (ukoll FCMOV)"
 
 msgctxt "x86-flag"
 msgid "Page Attribute Table"
-msgstr "Tabella tal-Atributi tal-Paġna"
+msgstr "Tabdart n tmeẓyant n usebter"
 
 msgctxt "x86-flag"
 msgid "36-bit PSEs (huge pages)"
-msgstr "PSEs 36-bit (paġni enormi)"
+msgstr "PSE n 36 n isekta (isebteren imeqqranen)"
 
 msgctxt "x86-flag"
 msgid "Processor serial number"
-msgstr "Numru serjali tal-proċessur"
+msgstr "Uḍris uṭrim n umatu"
 
 msgctxt "x86-flag"
 msgid "Cache Line Flush instruction"
-msgstr "Instruksjonijiet tal-Flush tal-Linja tal-Kaċċ"
+msgstr "Agraw n usefaḍ n yizirig n ukach"
 
 msgctxt "x86-flag"
-msgid ""
-"Debug Store (buffer for debugging and profiling instructions), or "
-"alternately: digital thermal sensor"
-msgstr ""
-"Debug Store (buffer għall-instruksjonijiet tad-debugging u tal-profiling), "
-"jew b'mod alternattiv: sensor termal diġitali"
+msgid "Debug Store (buffer for debugging and profiling instructions), or alternately: digital thermal sensor"
+msgstr "Aḥraz n useqqel (aḥraz n useqqel d usefki n yigrawen), neɣ: amseḥbiber n tazzla umidyan"
 
 msgctxt "x86-flag"
 msgid "ACPI via MSR (temperature monitoring and clock speed modulation)"
-msgstr ""
-"ACPI permezz ta' MSR (monitoraġġ tat-temperatura u modulazzjoni tal-veloċità "
-"tal-arloġġ)"
+msgstr "ACPI s MSR (aḥraz n ttemɛayin d usebdel n tazzla n tsɣant)"
 
 msgctxt "x86-flag"
 msgid "Multimedia Extensions"
@@ -3631,7 +3585,7 @@ msgstr "SSE2"
 
 msgctxt "x86-flag"
 msgid "CPU self snoop"
-msgstr "Snoop awtonomu tal-CPU"
+msgstr "Aselmad n umatu s weɛebbiḍ-is"
 
 msgctxt "x86-flag"
 msgid "Hyper-Threading"
@@ -3639,19 +3593,15 @@ msgstr "Hyper-Threading"
 
 msgctxt "x86-flag"
 msgid "Automatic clock control (Thermal Monitor)"
-msgstr "Kontroll otomatik tal-arloj (Thermal Monitor)"
+msgstr "Aseɛdeb n tfelwi n wakud (Aselken n tneẓruyt)"
 
 msgctxt "x86-flag"
-msgid ""
-"Intel Itanium Architecture 64-bit (not to be confused with Intel's 64-bit "
-"x86 architecture with flag x86-64 or \"AMD64\" bit indicated by flag lm)"
-msgstr ""
-"Arkitetura Intel Itanium 64-bit (m'għandhiex tiġi konfuża mal-arkitettura "
-"x86 64-bit ta' Intel b'flag x86-64 jew \"AMD64\" bit indikat bil-flag lm)"
+msgid "Intel Itanium Architecture 64-bit (not to be confused with Intel's 64-bit x86 architecture with flag x86-64 or \"AMD64\" bit indicated by flag lm)"
+msgstr "Tuddsa Intel Itanium n 64 n isekta (ur tettwaklaḥ ara akked tuddsa x86 n 64 n isekta s ɛlalamat x86-64 neɣ tafect \"AMD64\" i d-yettwalin s ɛlalamat lm)"
 
 msgctxt "x86-flag"
 msgid "Pending Break Enable (PBE# pin) wakeup support"
-msgstr "Appoġġ għall-qawmien ta' Pending Break Enable (pin PBE#)"
+msgstr "Aseḥbiber n usekker n uselkim (tasart PBE#)"
 
 msgctxt "x86-flag"
 msgid "SYSCALL (Fast System Call) and SYSRET (Return From Fast System Call)"
@@ -3659,7 +3609,7 @@ msgstr "SYSCALL (Fast System Call) u SYSRET (Return From Fast System Call)"
 
 msgctxt "x86-flag"
 msgid "Multiprocessing Capable."
-msgstr "Kapaċi għall-ipproċessar multiplu."
+msgstr "Yezmer aṭas n yisevdiyen."
 
 msgctxt "x86-flag"
 msgid "Execute Disable"
@@ -3675,17 +3625,15 @@ msgstr "Ottimizzazzjonijiet FXSAVE/FXRSTOR"
 
 msgctxt "x86-flag"
 msgid "One GB pages (allows hugepagesz=1G)"
-msgstr "One GB pages (yammett għal hugepagesz=1G)"
+msgstr "Yiwet n GB n yisebter (tezmer hugepagesz=1G)"
 
 msgctxt "x86-flag"
 msgid "Read Time-Stamp Counter and Processor ID"
-msgstr "Iqra l-Counter tal-Time-Stamp u l-ID tal-Proċessur"
+msgstr "Ɣret aḥaddas n wakud d uzamul n umatu"
 
 msgctxt "x86-flag"
 msgid "Long Mode (x86-64: amd64, also known as Intel 64, i.e. 64-bit capable)"
-msgstr ""
-"Modalità Long (x86-64: amd64, magħrufa wkoll bħala Intel 64, jiġifieri "
-"kapaċi għal 64-bit)"
+msgstr "Askar aɛlayn (x86-64: amd64, yettwassen daɣen am Intel 64, 64 n isekta)"
 
 msgctxt "x86-flag"
 msgid "3DNow! (AMD vector instructions, competing with Intel's SSE1)"
@@ -3698,15 +3646,15 @@ msgstr "Estensjonijiet AMD 3DNow!"
 
 msgctxt "x86-flag"
 msgid "CPU in recovery mode"
-msgstr "CPU fil-modalità ta' rkupru"
+msgstr "CPU deg uskar n tuɣalin"
 
 msgctxt "x86-flag"
 msgid "Longrun power control"
-msgstr "Kontroll tal-enerġija Longrun"
+msgstr "Aḥraz n tnezmert Longrun"
 
 msgctxt "x86-flag"
 msgid "LongRun table interface"
-msgstr "Interfaċċa tal-tabella LongRun"
+msgstr "Agraw n tbdart LongRun"
 
 msgctxt "x86-flag"
 msgid "Cyrix MMX extensions"
@@ -3714,7 +3662,7 @@ msgstr "Estensjonijiet Cyrix MMX"
 
 msgctxt "x86-flag"
 msgid "AMD K6 nonstandard MTRRs"
-msgstr "MTRRs mhux standard AMD K6"
+msgstr "MTRR ur nmeswaten n AMD K6"
 
 msgctxt "x86-flag"
 msgid "Cyrix ARRs (= MTRRs)"
@@ -3742,11 +3690,11 @@ msgstr "Intel Architectural PerfMon"
 
 msgctxt "x86-flag"
 msgid "Precise-Event Based Sampling"
-msgstr "Sampling bazi d l-eveniment preċis"
+msgstr "Aṭṭef s yimeḥyaz imeṭṭafen"
 
 msgctxt "x86-flag"
 msgid "Branch Trace Store"
-msgstr "Maħżen tat-Traċċ tal-Firqa"
+msgstr "Aḥraz n uḍris n isekna"
 
 msgctxt "x86-flag"
 msgid "rep microcode works well"
@@ -3754,7 +3702,7 @@ msgstr "rep microcode yḥdem ḥsenn"
 
 msgctxt "x86-flag"
 msgid "AMD accumulated power mechanism"
-msgstr "Mekanisme tal-enerġija akkumulata ta' AMD"
+msgstr "Arraz n tnezmert n AMD"
 
 msgctxt "x86-flag"
 msgid "The NOPL (0F 1F) instructions"
@@ -3762,15 +3710,15 @@ msgstr "L-instruzzjonijiet NOPL (0F 1F)"
 
 msgctxt "x86-flag"
 msgid "cpu topology enum extensions"
-msgstr "Estensjonijiet enum tat-topoloġija tal-cpu"
+msgstr "Isiɣzifen n tneɣmant n umatu"
 
 msgctxt "x86-flag"
 msgid "TSC is known to be reliable"
-msgstr "TSC hija maghrufa li hija affidabbli"
+msgstr "TSC yettwassen s tidet"
 
 msgctxt "x86-flag"
 msgid "TSC does not stop in C states"
-msgstr "TSC ma tieqafx fl-istati C"
+msgstr "TSC ur yeḥbis deg yidwasen C"
 
 msgctxt "x86-flag"
 msgid "CPU has CPUID instruction itself"
@@ -3790,11 +3738,11 @@ msgstr "APERFMPERF"
 
 msgctxt "x86-flag"
 msgid "Non lazy FPU restore"
-msgstr "Restawr FPU m'hiex lazy"
+msgstr "Aruɣali FPU war aḥetteb"
 
 msgctxt "x86-flag"
 msgid "TSC doesn't stop in S3 state"
-msgstr "TSC ma ysemmesx fl-istat S3"
+msgstr "TSC ur yeḥbis deg uɣawas S3"
 
 msgctxt "x86-flag"
 msgid "TSC has known frequency"
@@ -3802,19 +3750,15 @@ msgstr "TSC yikken frekwenza maghrufa"
 
 msgctxt "x86-flag"
 msgid "CPU has recoverable machine checks"
-msgstr "CPU yikken verifikazzjonijiet tal-magna li jistgħu jiġu rkuprati"
+msgstr "Amatu yesɛa iseqqaɛen izemren ad d-malen"
 
 msgctxt "x86-flag"
 msgid "SSE-3 (\"Prescott New Instructions\")"
 msgstr "SSE-3 (\"Prescott New Instructions\")"
 
 msgctxt "x86-flag"
-msgid ""
-"Perform a Carry-Less Multiplication of Quadword instruction - accelerator "
-"for GCM)"
-msgstr ""
-"Wettaq Multiplikazzjoni mingħajr Carry tal-instruksjoni Quadword - "
-"aċceleratur għal GCM)"
+msgid "Perform a Carry-Less Multiplication of Quadword instruction - accelerator for GCM)"
+msgstr "Aḍris war aḥuḍ n kuẓ n wafud — asersu i GCM)"
 
 msgctxt "x86-flag"
 msgid "64-bit Debug Store"
@@ -3822,7 +3766,7 @@ msgstr "Debug Store ta' 64-bit"
 
 msgctxt "x86-flag"
 msgid "Monitor/Mwait support (Intel SSE3 supplements)"
-msgstr "Appoġġ Monitor/Mwait (supplimenti Intel SSE3)"
+msgstr "Aseḥbiber Monitor/Mwait (izegrar n Intel SSE3)"
 
 msgctxt "x86-flag"
 msgid "CPL Qual. Debug Store"
@@ -3834,19 +3778,19 @@ msgstr "Virtualizasyon hardware, Intel VMX"
 
 msgctxt "x86-flag"
 msgid "Safer mode TXT (TPM support)"
-msgstr "Mod Sécurisé TXT (soutien TPM)"
+msgstr "Askar amselḥan TXT (aseḥbiber TPM)"
 
 msgctxt "x86-flag"
 msgid "Enhanced SpeedStep"
-msgstr "SpeedStep Amélioré"
+msgstr "SpeedStep usizen"
 
 msgctxt "x86-flag"
 msgid "Thermal Monitor 2"
-msgstr "Monitor Tèmik 2"
+msgstr "Amdafal n tawri 2"
 
 msgctxt "x86-flag"
 msgid "Supplemental SSE-3"
-msgstr "SSE-3 Komplémentaire"
+msgstr "SSE-3 umelek"
 
 msgctxt "x86-flag"
 msgid "Context ID"
@@ -3854,11 +3798,11 @@ msgstr "Identifiant de Kontekst"
 
 msgctxt "x86-flag"
 msgid "silicon debug"
-msgstr "Debug Silisyòm"
+msgstr "Aseqqel n silisyum"
 
 msgctxt "x86-flag"
 msgid "Fused multiply-add"
-msgstr "Multiplikasyon-Ajout Fusionné"
+msgstr "Amernu d umḍan yumezzi"
 
 msgctxt "x86-flag"
 msgid "CMPXCHG16B"
@@ -3866,11 +3810,11 @@ msgstr "CMPXCHG16B"
 
 msgctxt "x86-flag"
 msgid "Send Task Priority Messages"
-msgstr "Envoyer Mesajes de Priorité des Tâches"
+msgstr "Azen iznan n tmara n twiriwin"
 
 msgctxt "x86-flag"
 msgid "Performance Capabilities"
-msgstr "Kapasités de Pèfòmans"
+msgstr "Tifyilin n tifiɣlin"
 
 msgctxt "x86-flag"
 msgid "Process Context Identifiers"
@@ -3878,7 +3822,7 @@ msgstr "Identifiants de Kontekst du Processeur"
 
 msgctxt "x86-flag"
 msgid "Direct Cache Access"
-msgstr "Accès Direct au Cache"
+msgstr "Azref usrid ɣer usekles"
 
 msgctxt "x86-flag"
 msgid "SSE-4.1"
@@ -3906,7 +3850,7 @@ msgstr ""
 
 msgctxt "x86-flag"
 msgid "Tsc deadline timer"
-msgstr "Tsc timer tal-muddi"
+msgstr "Ameflay n wakud n Tsc"
 
 msgctxt "x86-flag"
 msgid "Advanced Encryption Standard"
@@ -3922,7 +3866,7 @@ msgstr "Save Processor Extended States: yoffri wkoll XGETBY, XRSTOR, XSETBY"
 
 msgctxt "x86-flag"
 msgid "Advanced Vector Extensions"
-msgstr "Estensjonijiet Avansé tal-Vektèr"
+msgstr "Isisyu n uvector ineggura"
 
 msgctxt "x86-flag"
 msgid "16-bit fp conversions (CVT16)"
@@ -3934,27 +3878,27 @@ msgstr "Instruksjoni Read Random Number from hardware random number generator"
 
 msgctxt "x86-flag"
 msgid "Running on a hypervisor"
-msgstr "Aqdem fuq hypervisor"
+msgstr "Yettaddu ɣef useddac n uselkam"
 
 msgctxt "x86-flag"
 msgid "Random Number Generator present (xstore)"
-msgstr "Jeneratur ta' Numri Oħxon preżenti (xstore)"
+msgstr "Aselkum n uḍris s unegmu (xstore)"
 
 msgctxt "x86-flag"
 msgid "Random Number Generator enabled"
-msgstr "Jeneratur ta' Numri Oħxon attivat"
+msgstr "Aselkum n uḍris s unegmu yermed"
 
 msgctxt "x86-flag"
 msgid "on-CPU crypto (xcrypt)"
-msgstr "Kriptografiya fuq CPU (xcrypt)"
+msgstr "Amsiḍel ɣef umatu (xcrypt)"
 
 msgctxt "x86-flag"
 msgid "on-CPU crypto enabled"
-msgstr "Kriptografiya fuq CPU aktif"
+msgstr "Amsiḍel ɣef umatu yettwaṛmid"
 
 msgctxt "x86-flag"
 msgid "Advanced Cryptography Engine v2"
-msgstr "Moteur avanse tal-kriptografiya v2"
+msgstr "Amselhu n umsiḍel umezgeran v2"
 
 msgctxt "x86-flag"
 msgid "ACE v2 enabled"
@@ -3962,7 +3906,7 @@ msgstr "ACE v2 aktif"
 
 msgctxt "x86-flag"
 msgid "PadLock Hash Engine"
-msgstr "Moteur tal-hash PadLock"
+msgstr "Amselhu n uzzal PadLock"
 
 msgctxt "x86-flag"
 msgid "PHE enabled"
@@ -3978,11 +3922,11 @@ msgstr "PMM aktif"
 
 msgctxt "x86-flag"
 msgid "Load AH from Flags (LAHF) and Store AH into Flags (SAHF) in long mode"
-msgstr "Ċarġ AH minn Flags (LAHF) u Aħżen AH f'Flags (SAHF) fi mod twil"
+msgstr "Aweḍ n seg ɛlalamat (LAHF) d useḥrez n AH deg ɛlalamat (SAHF) deg usebdu aɛlayn"
 
 msgctxt "x86-flag"
 msgid "If yes HyperThreading not valid"
-msgstr "Jekk iva, HyperThreading mhux validu"
+msgstr "Ma d ih, HyperThreading ur yeḥbib ara"
 
 msgctxt "x86-flag"
 msgid "\"Secure virtual machine\": AMD-V"
@@ -3990,7 +3934,7 @@ msgstr "\"Machine virtwali sigura\": AMD-V"
 
 msgctxt "x86-flag"
 msgid "Extended APIC space"
-msgstr "Spazju APIC estiż"
+msgstr "Ɣewwas APIC yessifen"
 
 msgctxt "x86-flag"
 msgid "CR8 in 32-bit mode"
@@ -3998,31 +3942,23 @@ msgstr "CR8 fi mouda 32-bit"
 
 msgctxt "x86-flag"
 msgid "Advanced Bit Manipulation"
-msgstr "Manipulasyon avanse tal-bit"
+msgstr "Aselken n yisekta umezgeran"
 
 msgctxt "x86-flag"
 msgid "SSE-4A"
 msgstr "SSE-4A"
 
 msgctxt "x86-flag"
-msgid ""
-"indicates if a GP exception is generated when some legacy SSE instructions "
-"operate on unaligned data"
-msgstr ""
-"yidder dawwar jekk eksepsyon GP ti tissewwi lè kèk instruksyon SSE legacy y "
-"ap travay sou done ki pa aligné"
+msgid "indicates if a GP exception is generated when some legacy SSE instructions operate on unaligned data"
+msgstr "d-yettini ma telha-d tuccḍa GP mi ttamḍan kra n yisurifen SSE iqdimen ɣef yizumen ur nmeswaten"
 
 msgctxt "x86-flag"
 msgid "3DNow prefetch instructions"
 msgstr "instruksyon prefetch 3DNow"
 
 msgctxt "x86-flag"
-msgid ""
-"indicates OS Visible Workaround, which allows the OS to work around "
-"processor errata."
-msgstr ""
-"yidder dawwar OS Visible Workaround, liy ki pèmèt OS la travay alantou erata "
-"processeur."
+msgid "indicates OS Visible Workaround, which allows the OS to work around processor errata."
+msgstr "d-yettini OS Visible Workaround, i d-ittaken i unagraw n umahil i usemqeleq n yigalen n umatu."
 
 msgctxt "x86-flag"
 msgid "Instruction Based Sampling"
@@ -4062,27 +3998,27 @@ msgstr "Manipulasyon Bit ta' wara"
 
 msgctxt "x86-flag"
 msgid "Topology Extensions CPUID leafs"
-msgstr "Estensjonijiet Topoloġiċi CPUID leafs"
+msgstr "Isiɣzifen n tneɣmant n yisebter CPUID"
 
 msgctxt "x86-flag"
 msgid "Core Performance Counter Extensions"
-msgstr "Estensjonijiet tal-Kontatur tal-Prestazzjoni tal-Core"
+msgstr "Isiɣzaf n imeḍraren n umahil n wuzul"
 
 msgctxt "x86-flag"
 msgid "NB Performance Counter Extensions"
-msgstr "Estensjonijiet tal-Kontatur tal-Prestazzjoni NB"
+msgstr "Isiɣzaf n imeḍraren n umahil n NB"
 
 msgctxt "x86-flag"
 msgid "data breakpoint extension"
-msgstr "estensjoni tad-data breakpoint"
+msgstr "Asiɣza n usekkes n tmenɣiwt"
 
 msgctxt "x86-flag"
 msgid "performance time-stamp counter"
-msgstr "kontatur tal-marka ta' żmien tal-prestazzjoni"
+msgstr "Amiḍar n wakud n umahil"
 
 msgctxt "x86-flag"
 msgid "L2 Performance Counter Extensions"
-msgstr "Estensjonijiet tal-Kontatur tal-Prestazzjoni L2"
+msgstr "Isiɣzaf n imeḍraren n umahil n L2"
 
 msgctxt "x86-flag"
 msgid "MWAIT extension (MONITORX/MWAITX)"
@@ -4098,7 +4034,7 @@ msgstr "AMD Core Performance Boost"
 
 msgctxt "x86-flag"
 msgid "IA32_ENERGY_PERF_BIAS support"
-msgstr "appoġġ IA32_ENERGY_PERF_BIAS"
+msgstr "Aseḥbiber n IA32_ENERGY_PERF_BIAS"
 
 msgctxt "x86-flag"
 msgid "AMD HW-PState"
@@ -4110,32 +4046,31 @@ msgstr "AMD ProcFeedbackInterface"
 
 msgctxt "x86-flag"
 msgid "Intel Processor Tracing"
-msgstr "Ttraçar Prosesseur Intel"
+msgstr "Aḍfar n umatu Intel"
 
 msgctxt "x86-flag"
 msgid "Kernel PAge Table Isolation Enabled"
-msgstr "Isolation tal-Tabella PAge tal-Kernel Ixgħel"
+msgstr "Aǧǧug n twalin n yisebter n yukal yermed"
 
 msgctxt "x86-flag"
 msgid "Set/clear IBRS on kernel entry/exit"
-msgstr "Ibbiddel/iċċara IBRS fil-dħul/ħruġ mill-kernel"
+msgstr "Sbadu/sfaḍ IBRS ɣef keccem/asakel n yukal"
 
 msgctxt "x86-flag"
 msgid "Speculative Store Bypass Disable"
-msgstr "Speculative Store Bypass Miftuħ"
+msgstr "Assexsay n usegguǧ n useḥrez s tmuɣli"
 
 msgctxt "x86-flag"
 msgid "Indirect Branch Restricted Speculation"
-msgstr "Speculation Restricta għall-Branċ Indirett"
+msgstr "Aḥraz n tmuɣli n useknu s uɛeddi"
 
 msgctxt "x86-flag"
 msgid "Indirect Branch Prediction Barrier without guaranteed RSB flush"
-msgstr ""
-"Barriera tal-Predizzjoni tal-Branċ Indirett mingħajr flush RSB garantit"
+msgstr "Arid n usentem n useknu s uɛeddi war usefaḍ RSB i d-yettwaǧun"
 
 msgctxt "x86-flag"
 msgid "Single Thread Indirect Branch Predictors"
-msgstr "Preditturi tal-Branċ Indirett għal Thread Wieħed"
+msgstr "Isentamen n useknu s uɛeddi n yiwet n trilt"
 
 msgctxt "x86-flag"
 msgid "Enhanced IBRS"
@@ -4155,11 +4090,11 @@ msgstr "Intel FlexPriority"
 
 msgctxt "x86-flag"
 msgid "Intel Extended Page Table"
-msgstr "Tabla Estendida tal-Pajjiża ta' Intel"
+msgstr "Tabdart n yisebtan yessifen n Intel"
 
 msgctxt "x86-flag"
 msgid "Intel Virtual Processor ID"
-msgstr "ID tal-Prosesseur Virtuel Intel"
+msgstr "Azamul n umaɣnu n tsebyuct n Intel"
 
 msgctxt "x86-flag"
 msgid "prefer VMMCALL to VMCALL"
@@ -4183,15 +4118,15 @@ msgstr "MSR tat-twaqqit TSC"
 
 msgctxt "x86-flag"
 msgid "Software Guard Extensions"
-msgstr "Estensyonijiet tas-Softwer tal-Protezzjoni"
+msgstr "Isiɣzaf n uḥraz n useɣẓan"
 
 msgctxt "x86-flag"
 msgid "1st group bit manipulation extensions"
-msgstr "estensjonen tal-manipulasyon bit tal-ewwel grupp"
+msgstr "Isiɣzaf n uselken n yisekta n tagrawt tamezwarut"
 
 msgctxt "x86-flag"
 msgid "Hardware Lock Elision"
-msgstr "Eliminazzjoni tal-Qfil tal-Hardware"
+msgstr "Asekcem n useḥbiber n weɣreq"
 
 msgctxt "x86-flag"
 msgid "AVX2 instructions"
@@ -4199,11 +4134,11 @@ msgstr "instruksyonen AVX2"
 
 msgctxt "x86-flag"
 msgid "Supervisor Mode Execution Protection"
-msgstr "Proteksyon tal-Eżekuzzjoni fil-Moda Supervizor"
+msgstr "Aḥraz n uselkem n uɣawas n usefrak"
 
 msgctxt "x86-flag"
 msgid "2nd group bit manipulation extensions"
-msgstr "Estensjonijiet tal-Manipulazzjoni tal-Bits tal-Grupp 2"
+msgstr "Isiɣzaf n uselken n yisekta n tagrawt taneggarut"
 
 msgctxt "x86-flag"
 msgid "Enhanced REP MOVSB/STOSB"
@@ -4211,11 +4146,11 @@ msgstr "REP MOVSB/STOSB Imtejjeb"
 
 msgctxt "x86-flag"
 msgid "Invalidate Processor Context ID"
-msgstr "Invalida l-ID tal-Kuntest tal-Proċessur"
+msgstr "Sfaḥ azamul n umadi n umatu"
 
 msgctxt "x86-flag"
 msgid "Invalidate Processor Context ID (Single)"
-msgstr "Invalida l-ID tal-Kuntest tal-Proċessur (Singola)"
+msgstr "Sfaḥ azamul n umadi n umatu (yiwen)"
 
 msgctxt "x86-flag"
 msgid "Restricted Transactional Memory"
@@ -4223,11 +4158,11 @@ msgstr "Memorja Transazzjonali Ristretta"
 
 msgctxt "x86-flag"
 msgid "Cache QoS Monitoring"
-msgstr "Monitoraġġ tal-QoS tal-Cache"
+msgstr "Aḥraz n QoS n ukach"
 
 msgctxt "x86-flag"
 msgid "Memory Protection Extension"
-msgstr "Estensjoni tal-Protezzjoni tal-Memorja"
+msgstr "Asiɣza n umḥiy n tsutelt"
 
 msgctxt "x86-flag"
 msgid "AVX-512 foundation"
@@ -4247,7 +4182,7 @@ msgstr "L-Istruzzjonijiet ADCX u ADOX"
 
 msgctxt "x86-flag"
 msgid "Supervisor Mode Access Prevention"
-msgstr "Prevenzjoni tad-Daħla fil-Modalità Superviżur"
+msgstr "Aɛeggal n uẛeṛ n usebdu n uneǧǧaw"
 
 msgctxt "x86-flag"
 msgid "AVX-512 Integer Fused Multiply-Add instructions"
@@ -4271,11 +4206,11 @@ msgstr "AVX-512 Esponenzjali u Rikiproku"
 
 msgctxt "x86-flag"
 msgid "AVX-512 Conflict Detection"
-msgstr "AVX-512 Detezzjoni tal-Konflitt"
+msgstr "Askaf n umsenz AVX-512"
 
 msgctxt "x86-flag"
 msgid "SHA1/SHA256 Instruction Extensions"
-msgstr "Estensjonijiet tal-Istruzzjonijiet SHA1/SHA256"
+msgstr "Isiɣzaf n isugaren SHA1/SHA256"
 
 msgctxt "x86-flag"
 msgid "AVX-512 Byte/Word instructions"
@@ -4283,15 +4218,15 @@ msgstr "Istruzzjonijiet AVX-512 Byte/Word"
 
 msgctxt "x86-flag"
 msgid "AVX-512 128/256 Vector Length extensions"
-msgstr "Estensjonijiet tal-Tul tal-Vettur AVX-512 128/256"
+msgstr "Isiɣzaf n tiddi n uvector AVX-512 128/256"
 
 msgctxt "x86-flag"
 msgid "VERW clears CPU buffers"
-msgstr "VERW iċċara l-bufferijiet tal-CPU"
+msgstr "VERW isefaḍ iḥraz n umatu"
 
 msgctxt "x86-flag"
 msgid "Flush L1D cache"
-msgstr "Flush tal-cache L1D"
+msgstr "Sfaed aqaiḍ n L1D"
 
 msgctxt "x86-flag"
 msgid "IA32_ARCH_CAPABILITIES MSR (Intel)"
@@ -4299,7 +4234,7 @@ msgstr "IA32_ARCH_CAPABILITIES MSR (Intel)"
 
 msgctxt "x86-flag"
 msgid "Optimized XSAVE"
-msgstr "XSAVE optimisé"
+msgstr "XSAVE yettwaswalen"
 
 msgctxt "x86-flag"
 msgid "XSAVEC"
@@ -4331,7 +4266,7 @@ msgstr "Monitoring local MBM LLC"
 
 msgctxt "x86-flag"
 msgid "AC for split lock"
-msgstr "AC pour split lock"
+msgstr "AC i usekcem n useɣwen"
 
 msgctxt "x86-flag"
 msgid "CLZERO instruction"
@@ -4339,11 +4274,11 @@ msgstr "Instruction CLZERO"
 
 msgctxt "x86-flag"
 msgid "instructions retired performance counter"
-msgstr "counter de performance des instructions retired"
+msgstr "Amiḍar n tmenɣiwt n yisugaren yettwaḥoksen"
 
 msgctxt "x86-flag"
 msgid "Always save/restore FP error pointers"
-msgstr "Toujours sauvegarder/restaurer les pointeurs d'erreur FP"
+msgstr "Dima sekles/wal tisura n tuccḍa n wamud"
 
 msgctxt "x86-flag"
 msgid "WBNOINVD instruction"
@@ -4351,7 +4286,7 @@ msgstr "Instruction WBNOINVD"
 
 msgctxt "x86-flag"
 msgid "digital thermal sensor"
-msgstr "sensor tèmik dijital"
+msgstr "aḥezzib n tawri umḍan"
 
 msgctxt "x86-flag"
 msgid "Intel Dynamic Acceleration"
@@ -4363,15 +4298,15 @@ msgstr "Timer APIC li d dur d dur"
 
 msgctxt "x86-flag"
 msgid "Intel Power Limit Notification"
-msgstr "Notifikasyon Limit tal-Enerġija ta' Intel"
+msgstr "Tilemt n talast n tnezmert Intel"
 
 msgctxt "x86-flag"
 msgid "Intel Package Thermal Status"
-msgstr "Stat Tèmik tal-Pakkjet ta' Intel"
+msgstr "Aɣanib n tawri n uḍris Intel"
 
 msgctxt "x86-flag"
 msgid "Intel Hardware P-states"
-msgstr "P-states tal-Hardware ta' Intel"
+msgstr "Ipakken n useɛdeb n weɣreq n Intel"
 
 msgctxt "x86-flag"
 msgid "HWP notification"
@@ -4379,23 +4314,23 @@ msgstr "notifikasyon HWP"
 
 msgctxt "x86-flag"
 msgid "HWP Activity Window"
-msgstr "Fennêtra tal-Aktivité HWP"
+msgstr "Tfelka n urmud HWP"
 
 msgctxt "x86-flag"
 msgid "HWP Energy Performance Preference"
-msgstr "Preferenza tal-Prestazzjoni Enerġetika HWP"
+msgstr "Ismenyifen n tmagit n HWP"
 
 msgctxt "x86-flag"
 msgid "HWP package-level request"
-msgstr "Demanda fil-livell tal-pakkjet HWP"
+msgstr "Tlaḥt n useɛdeb n ublag n HWP"
 
 msgctxt "x86-flag"
 msgid "AMD Nested Page Table support"
-msgstr "Appoġġ għat-Tabella tal-Paġni Nested ta' AMD"
+msgstr "Aseḥbiber n tbdart n yisebter yettwaknan n AMD"
 
 msgctxt "x86-flag"
 msgid "AMD LBR Virtualization support"
-msgstr "Appoġġ għall-Virtualizzazzjoni LBR ta' AMD"
+msgstr "Aseḥbiber n uselkam n LBR n AMD"
 
 msgctxt "x86-flag"
 msgid "AMD SVM locking MSR"
@@ -4423,7 +4358,7 @@ msgstr "Dappoijment AMD Decode Assists"
 
 msgctxt "x86-flag"
 msgid "AMD filtered pause intercept"
-msgstr "Intèrcept ta pausa filtrée AMD"
+msgstr "Aseḥbes yettuzayzen AMD"
 
 msgctxt "x86-flag"
 msgid "AMD pause filter threshold"
@@ -4447,20 +4382,19 @@ msgstr "Proteksyon tal instruksyonen fi Mod tal Utilizatur"
 
 msgctxt "x86-flag"
 msgid "Protection Keys for Userspace"
-msgstr "Miftuḥat tas-salamta għall-Userspace"
+msgstr "Tisura n uḥraz i umkan n useqdac"
 
 msgctxt "x86-flag"
 msgid "OS Protection Keys Enable"
-msgstr "Miftuḥat tas-salamta tal-OS jixgħlu"
+msgstr "Armed n tsura n uḥraz n unagraw"
 
 msgctxt "x86-flag"
 msgid "Additional AVX512 Vector Bit Manipulation instructions"
-msgstr ""
-"Istruzzjonijiet addizzjonali tal-manipulazzjoni tal-bits vettorjali AVX512"
+msgstr "Isugaren nnigen n uselken n yisekta AVX512"
 
 msgctxt "x86-flag"
 msgid "Galois Field New instructions"
-msgstr "Istruzzjonijiet ġodda tal-qasam Galois"
+msgstr "Igrawen imaynuten n uẓru n Galois"
 
 msgctxt "x86-flag"
 msgid "Vector AES"
@@ -4468,7 +4402,7 @@ msgstr "AES vettorjali"
 
 msgctxt "x86-flag"
 msgid "Carry-Less Multiplication Double QuadWord"
-msgstr "Kombinazzjoni mingħajr carry Double QuadWord"
+msgstr "Aḍris war aḥuḍ n kuẓ n wafud sin"
 
 msgctxt "x86-flag"
 msgid "Vector Neural Network Instructions"
@@ -4476,11 +4410,11 @@ msgstr "Istruzzjonijiet tan-netwerk newrali vettorjali"
 
 msgctxt "x86-flag"
 msgid "Support for VPOPCNT[B,W] and VPSHUF-BITQMB instructions"
-msgstr "Appoġġ għall-istruzzjonijiet VPOPCNT[B,W] u VPSHUF-BITQMB"
+msgstr "Aseḥbiber n yigrawen VPOPCNT[B,W] d VPSHUF-BITQMB"
 
 msgctxt "x86-flag"
 msgid "POPCNT for vectors of DW/DQ"
-msgstr "POPCNT għal vetturi DW/DQ"
+msgstr "POPCNT n yizvulen DW/DQ"
 
 msgctxt "x86-flag"
 msgid "RDPID instruction"
@@ -4488,15 +4422,15 @@ msgstr "Istruzzjoni RDPID"
 
 msgctxt "x86-flag"
 msgid "Software Guard Extensions Launch Control"
-msgstr "Kontroll tal-lanċjar tal-Estensjonijiet tas-Sigurtà tas-Software"
+msgstr "Aseḥbiber n usebdu n useɣẓan"
 
 msgctxt "x86-flag"
 msgid "MCA overflow recovery support"
-msgstr "Appoġġ għar-rikkupru mill-overflow tal-MCA"
+msgstr "Aseḥbiber n tuɣalin n usefḥel MCA"
 
 msgctxt "x86-flag"
 msgid "uncorrectable error containment and recovery"
-msgstr "Kontenjoni u rkupru tal-iżbalji li ma jistgħux jiġu kkoreġuti"
+msgstr "Aḥraz d tuɣalin n tuccḍa ur nezmir ad nesweḥ"
 
 msgctxt "x86-flag"
 msgid "Scalable MCA"
@@ -4504,7 +4438,7 @@ msgstr "MCA skalabbli"
 
 msgctxt "x86-flag"
 msgid "Fast Short Rep Mov"
-msgstr "Mov qasir mgħaġġel"
+msgstr "Asenkle s uraḥ n uḍris weḍṣel"
 
 msgctxt "x86-flag"
 msgid "Intel F00F bug"
@@ -4528,7 +4462,7 @@ msgstr "AMD Erratum 400"
 
 msgctxt "x86-flag"
 msgid "Bad local APIC aka 11AP"
-msgstr "APIC lokali ħażin, imsejjaħ ukoll 11AP"
+msgstr "APIC agdigan dir (11AP)"
 
 msgctxt "x86-flag"
 msgid "FXSAVE leaks FOP/FIP/FOP"
@@ -4536,42 +4470,39 @@ msgstr "FXSAVE jitlef FOP/FIP/FOP"
 
 msgctxt "x86-flag"
 msgid "AAI65, CLFLUSH required before MONITOR"
-msgstr "AAI65, CLFLUSH meħtieġ qabel MONITOR"
+msgstr "AAI65, CLFLUSH ilaq send MONITOR"
 
 msgctxt "x86-flag"
 msgid "SYSRET doesn't fix up SS attrs"
-msgstr "SYSRET ma jikkoreġixxix l-attributi SS"
+msgstr "SYSRET ur isewḥi ara tmeẓyant n SS"
 
 msgctxt "x86-flag"
 msgid "IRET to 16-bit SS corrupts ESP/RSP high bits"
-msgstr "IRET għal SS ta' 16-bit jikkorrompi l-bits għoljin ta' ESP/RSP"
+msgstr "IRET ar SS n 16 n isekta itterra isekta igamlen n ESP/RSP"
 
 msgctxt "x86-flag"
 msgid "Nulling a selector preserves the base"
-msgstr "Il-marruḥ ta' selettur iḥaffef il-baża"
+msgstr "Asewzer n ufran ittekles agdil"
 
 msgctxt "x86-flag"
 msgid "SWAPGS without input dep on GS"
-msgstr "SWAPGS mingi dâchira, ddepende fuq GS"
+msgstr "SWAPGS war azugar n unekcum ɣef GS"
 
 msgctxt "x86-flag"
 msgid "IPI required to wake up remote CPU"
 msgstr "IPI meftuh biex iqum CPU urrun"
 
 msgctxt "x86-flag"
-msgid ""
-"CPU is affected by meltdown attack and needs kernel page table isolation"
-msgstr ""
-"CPU ttaffettwat min attakk meltdown u d-gharf izolament ta tabella tal-"
-"pajjiżi tal-kernel."
+msgid "CPU is affected by meltdown attack and needs kernel page table isolation"
+msgstr "Amatu yettwaḍaren s tghawsa n meltdown u yesra aḥraz n tfarsak n yukal"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by Spectre variant 1 attack with conditional branches"
-msgstr "CPU ttaffettwat bi harguqa Spectre variant 1 ma' fergħat kundizzjonali"
+msgstr "Amatu yettwagiɛ s taktut n Spectre asnifel 1 s yisekna ifkan"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by Spectre variant 2 attack with indirect branches"
-msgstr "CPU ttaffettwat bi hargu Spectre variant 2 b'branche indirekte"
+msgstr "Amatu yettwaḍaren s tghawsa Spectre variant 2 s yiberden indayen"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by speculative store bypass attack"
@@ -4591,31 +4522,31 @@ msgstr "CPU ttaffettwat bi speculation permezz SWAPGS"
 
 msgctxt "x86-flag"
 msgid "CPU may incur MCE during certain page attribute changes"
-msgstr "CPU dawwem MCE waqt tibdilat mawḍūḍa f'xi attribut tal-pajjina"
+msgstr "Amatu yezmer ad d-yawi MCE deg ubeddel kra n yisebtar"
 
 msgctxt "x86-flag"
 msgid "CPU may leak RNG bits if not mitigated"
-msgstr "CPU dawwem bits RNG jekk ma ttaffiḥx"
+msgstr "Amatu yezmer ad yenfa isekta n RNG ma ur yettwseḥbiber ara"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by Proccesor MMIO Stale Data vulnerbilities"
-msgstr "CPU ttaffettwat b'vulnerabilitajiet Proccesor MMIO Stale Data"
+msgstr "Amatu yettwaḍaren s tuffra n Yizekka MMIO Yeqqimen"
 
 msgctxt "x86-flag"
 msgid "MMIO State Data status is unknown"
-msgstr "Statut tad-data tal-istat MMIO mhuwiex magħruf"
+msgstr "Aɣanib n yizumen MMIO arussin"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by RETBleed"
-msgstr "CPU ttaffettwat b'RETBleed"
+msgstr "Amatu yettwaḍaren s RETBleed"
 
 msgctxt "x86-flag"
 msgid "EIBRS is vulnerable to Post Barrier Address Predictions"
-msgstr "EIBRS hija vulnerabbli għal Post Barrier Address Predictions"
+msgstr "EIBRS yettunagiɛ s usentem n tansa send arid"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by Gather Data Sampling"
-msgstr "CPU ttaffettwat b'Gather Data Sampling"
+msgstr "Amatu yettwaḍaren s Uṭṭef n Yiznan n Tiskilt"
 
 msgctxt "x86-flag"
 msgid "AMD BTB untrain RETs"
@@ -4623,31 +4554,31 @@ msgstr "AMD BTB yidderrejret RETs"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by Branch History Injection"
-msgstr "CPU ttaffettwat b'Branch History Injection"
+msgstr "Amatu yettwaḍaren s Utwṭi n Umezweru n Uɛebbuḍ"
 
 msgctxt "x86-flag"
 msgid "IBPB omits return target predictions"
-msgstr "IBPB tħalli barra l-predizzjonijiet tat-target tar-ritorn"
+msgstr "IBPB ittaǧǧa isentamen n tuɣalin"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by Spectre variant 2 attack between user processes"
-msgstr "CPU ttaffettwat b'attakk Spectre variant 2 bejn proċessi tal-utent"
+msgstr "Amatu yettwagiɛ s taktut n Spectre asnifel 2 gar tmeḍyazin n useqdac"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by Indirect Target Selection"
-msgstr "CPU ttaffettwat b'Indirect Target Selection"
+msgstr "Amatu yettwaḍaren s Ufran n Uzwi Inday"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by ITS, VMX is not affected"
-msgstr "CPU ttaffettwat b'ITS, VMX mhuwiex affettwat"
+msgstr "Amatu yettwaḍaren s ITS, VMX ur yettwaḍar ara"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by Transient Scheduler Attacks"
-msgstr "CPU ttaffettwat b'Transient Scheduler Attacks"
+msgstr "Amatu yettwaḍaren s Tghawsin n Usefrak Amezwaru"
 
 msgctxt "x86-flag"
 msgid "CPU is affected by VMSCAPE attacks from guests"
-msgstr "CPU ttaffettwat min attaques VMSCAPE minn guests"
+msgstr "Amatu yettwaḍaren s tghawsin VMSCAPE seg yinegwa"
 
 msgctxt "x86-flag"
 msgid "temperature sensor"
@@ -4655,11 +4586,11 @@ msgstr "sensor tat-temperatura"
 
 msgctxt "x86-flag"
 msgid "frequency id control"
-msgstr "kontroll tal-id tal-frekwenza"
+msgstr "aseɛdeb n tazzla"
 
 msgctxt "x86-flag"
 msgid "voltage id control"
-msgstr "kontroll tal-id tal-voltaj"
+msgstr "aseɛdeb n tavultaj"
 
 msgctxt "x86-flag"
 msgid "thermal trip"
@@ -4675,7 +4606,7 @@ msgstr "kontroll termal software"
 
 msgctxt "x86-flag"
 msgid "100 MHz multiplier control"
-msgstr "kontroll tal-multiplier 100 MHz"
+msgstr "aseɛdeb n umḍan 100 MHz"
 
 msgctxt "x86-flag"
 msgid "hardware P-state control"
@@ -4683,7 +4614,7 @@ msgstr "kontroll P-state hardware"
 
 msgctxt "x86-flag"
 msgid "core performance boost"
-msgstr "boost tal-prestazzjoni tal-core"
+msgstr "asisu n wuzul"
 
 msgctxt "x86-flag"
 msgid "Readonly aperf/mperf"
@@ -4691,14 +4622,14 @@ msgstr "aqra biss aperf/mperf"
 
 msgctxt "x86-flag"
 msgid "processor feedback interface"
-msgstr "interface tal-feedback tal-proċessur"
+msgstr "Agraw n tiririt n umatu"
 
 msgctxt "x86-flag"
 msgid "accumulated power mechanism"
-msgstr "mekanismu tal-enerġija akkumulata"
+msgstr "Arraz n tnezmert yettwagmlen"
 
 msgid "Interfaces"
-msgstr "Interfaçes"
+msgstr "Immidyen"
 
 msgid "IP Connections"
 msgstr "Konnessjonijiet IP"
@@ -4716,7 +4647,7 @@ msgid "Statistics"
 msgstr "Statistika"
 
 msgid "Shared Directories"
-msgstr "Direttorji kondiviżi"
+msgstr "Imedyan yettwabṭun"
 
 # Matched against installed GNOME translation catalogs.
 msgid "IP Address"
@@ -4732,7 +4663,7 @@ msgid "NFS"
 msgstr "NFS"
 
 msgid "Name Servers"
-msgstr "Servizuri tal-Ismijiet"
+msgstr "Iqeddcen n yismawen"
 
 msgid "Connections"
 msgstr "Konnessjonijiet"
@@ -4748,7 +4679,7 @@ msgid "State"
 msgstr "Addad"
 
 msgid "Sent"
-msgstr "Mibgħut"
+msgstr "Yettwazen"
 
 msgid "Received"
 msgstr "Wasal"
@@ -4766,8 +4697,7 @@ msgid "Network"
 msgstr "Aẓeṭṭa"
 
 msgid "Gathers information about this computer's network connection"
-msgstr ""
-"Jiġbor informazzjoni dwar il-konnessjoni tan-netwerk ta' dan il-kompjuter"
+msgstr "D-ittali talɣut ɣef tuqqna n uẓeṭṭa n usebyect-a"
 
 msgctxt "wi-op-mode"
 msgid "Auto"
@@ -4779,15 +4709,15 @@ msgstr "Ad-Hoc"
 
 msgctxt "wi-op-mode"
 msgid "Managed"
-msgstr "Iġgwidat"
+msgstr "Yettnawahbed"
 
 msgctxt "wi-op-mode"
 msgid "Master"
-msgstr "Maître"
+msgstr "Bab"
 
 msgctxt "wi-op-mode"
 msgid "Repeater"
-msgstr "Répéteur"
+msgstr "Ameles"
 
 msgctxt "wi-op-mode"
 msgid "Secondary"
@@ -4795,7 +4725,7 @@ msgstr "Sekondarju"
 
 msgctxt "wi-op-mode"
 msgid "(Unknown)"
-msgstr "(Mhux magħruf)"
+msgstr "(Arussin)"
 
 msgctxt "net-if-type"
 msgid "Ethernet"
@@ -4823,7 +4753,7 @@ msgstr "Ethernet (TAP)"
 
 msgctxt "net-if-type"
 msgid "Parallel Line Internet Protocol"
-msgstr "Protokol Intèrnet tal-Linja Paralèla"
+msgstr "Unagraw n Internet n ubrid amellal"
 
 msgctxt "net-if-type"
 msgid "Infrared"
@@ -4831,27 +4761,27 @@ msgstr "Infra-aouge"
 
 msgctxt "net-if-type"
 msgid "Serial Line Internet Protocol"
-msgstr "Protokol Intèrnet tal-Linja Serjali"
+msgstr "Unagraw n Internet n ubrid n tzirigt"
 
 msgctxt "net-if-type"
 msgid "Integrated Services Digital Network"
-msgstr "Xarxa Dijitali tas-Servizzi Integrazzjonati"
+msgstr "Anagraw n uẓeṭṭa amatu yettwaxelqen"
 
 msgctxt "net-if-type"
 msgid "IPv6-over-IPv4 Tunnel"
-msgstr "Tunel IPv6 fuq IPv4"
+msgstr "Asakel IPv6-ɣef-IPv4"
 
 msgctxt "net-if-type"
 msgid "VMWare Virtual Network Interface (NAT)"
-msgstr "Interfaçe tan-Netwerk Virtwali ta' VMWare (NAT)"
+msgstr "Ammid n uẓeṭṭa n uselkam VMWare (NAT)"
 
 msgctxt "net-if-type"
 msgid "VMWare Virtual Network Interface"
-msgstr "Interfaçe Virtuelle tan Tanwir VMWare"
+msgstr "Ammid n uẓeṭṭa n uselkam VMWare"
 
 msgctxt "net-if-type"
 msgid "Personal Area Network (PAN)"
-msgstr "Tanwir tal-Area Persoanali (PAN)"
+msgstr "Aẓeṭṭa n tnekkast tagdigan (PAN)"
 
 msgctxt "net-if-type"
 msgid "Bluetooth"
@@ -4859,7 +4789,7 @@ msgstr "Bluetooth"
 
 msgctxt "net-if-type"
 msgid "Bridge Interface"
-msgstr "Interfaçe tal-Pont"
+msgstr "Ammid n tsarut"
 
 msgctxt "net-if-type"
 msgid "Hamachi Virtual Personal Network"
@@ -4867,7 +4797,7 @@ msgstr "Tanwir Persoanali Virtwal Hamachi"
 
 msgctxt "net-if-type"
 msgid "Intermediate Functional Block"
-msgstr "Blòk Fonksjonnel Intermédiaire"
+msgstr "Aferdis s tmesrit gar-asen"
 
 msgctxt "net-if-type"
 msgid "GRE Network Tunnel"
@@ -4879,11 +4809,11 @@ msgstr "Tanwir Mesh"
 
 msgctxt "net-if-type"
 msgid "Wireless Master Interface"
-msgstr "Interfaçe Maître Sans Fil"
+msgstr "Ammid agejdan war azufux"
 
 msgctxt "net-if-type"
 msgid "VirtualBox Virtual Network Interface"
-msgstr "Interfaçe Virtuelle tan Tanwir VirtualBox"
+msgstr "Ammid n uẓeṭṭa n uselkam VirtualBox"
 
 msgctxt "net-if-type"
 msgid "Wireless (WAN)"
@@ -4891,34 +4821,34 @@ msgstr "Sans Fil (WAN)"
 
 msgctxt "net-if-type"
 msgid "(Unknown)"
-msgstr "(Mhux magħruf)"
+msgstr "(Arussin)"
 
 msgid "Network Interfaces"
-msgstr "Interfaçes tan Tanwir"
+msgstr "Immidyen n uẓeṭṭa"
 
 msgid "None Found"
-msgstr "Xejn Ma Daret"
+msgstr "Ula d yiwen yettwafen"
 
 msgid "Network Adapter Properties"
-msgstr "Propriétés de l'adaptateur réseau"
+msgstr "Izmamen n wemeddakel n uẓeṭṭa"
 
 msgid "Interface Type"
 msgstr "Type d'interface"
 
 msgid "Hardware Address (MAC)"
-msgstr "Adresse matérielle (MAC)"
+msgstr "Tansa n weɣreq (MAC)"
 
 msgid "MTU"
 msgstr "MTU"
 
 msgid "Transfer Details"
-msgstr "Détails du transfert"
+msgstr "Isallen n usenfal"
 
 msgid "Bytes Received"
-msgstr "Octets reçus"
+msgstr "Isekla id-ewwin"
 
 msgid "Bytes Sent"
-msgstr "Octets envoyés"
+msgstr "Isekla ittwaznen"
 
 msgid "dBm"
 msgstr "dBm"
@@ -4927,19 +4857,19 @@ msgid "mW"
 msgstr "mW"
 
 msgid "Wireless Properties"
-msgstr "Propriétés sans fil"
+msgstr "Izmamen war azufux"
 
 msgid "Network Name (SSID)"
-msgstr "Nom du réseau (SSID)"
+msgstr "Isem n uẓeṭṭa (SSID)"
 
 msgid "Bit Rate"
-msgstr "Débit binaire"
+msgstr "Tazzla n ubit"
 
 msgid "Transmission Power"
-msgstr "Puissance d'émission"
+msgstr "Tazmert n uzen"
 
 msgid "Link Quality"
-msgstr "Qualité de la liaison"
+msgstr "Taneḍmas n tuqqna"
 
 msgid "Signal / Noise"
 msgstr "Signal / Bruit"
@@ -4948,26 +4878,25 @@ msgid "Internet Protocol (IPv4)"
 msgstr "Protokolli Internet (IPv4)"
 
 msgid "(Not set)"
-msgstr "(Mhux tħaddem)"
+msgstr "(Ur yettwabdin ara)"
 
 msgid "Broadcast Address"
-msgstr "Adressa tal-Broadcast"
+msgstr "Tansa n usewyeḍ"
 
 msgid "Benchmark stopped"
 msgstr "Il-benchmark waqaf"
 
 msgid "Benchmark failed. Check that the required tools are installed."
-msgstr "Il-benchmark falla. Iċċekkja li l-għodod meħtieġa huma installati."
+msgstr "Useɛreḍ yecceḍ. Sekken belli ifeckan ilaqen ttusebdeden."
 
 msgid "Running benchmark…"
-msgstr "Qed jiġi esegwit il-benchmark…"
+msgstr "Aseɛreḍ la yetteddu…"
 
 msgid "_Stop"
 msgstr "Bedd (_S)"
 
 msgid "System information and benchmarks for UFlinux, based on HardInfo2."
-msgstr ""
-"Informazzjoni tas-sistema u benchmarks għal UFlinux, ibbażati fuq HardInfo2."
+msgstr "Talɣut n unagraw d yiseɛreḍen i UFlinux, yebder ɣef HardInfo2."
 
 msgid "Packaging by:"
 msgstr "Amphaṛṛum sɣur:"
@@ -4976,35 +4905,35 @@ msgid "Upstream project"
 msgstr "Projet amezwaru"
 
 msgid "_Generate Report"
-msgstr "_Ġenera Rapport"
+msgstr "_Aglu aɣmis"
 
 msgid "_Download Data…"
-msgstr "_Niżżel Id-Data…"
+msgstr "_Ḍer tɣula…"
 
 msgid "_Copy to Clipboard"
 msgstr "_Ikkopja fil-Clipboard"
 
 msgid "Search _Pages"
-msgstr "Fittex _Paġni"
+msgstr "_Nadi isebtar"
 
 msgid "_Refresh"
-msgstr "_Aġġorna"
+msgstr "_Smaynu"
 
 msgid "Show _Side Pane"
-msgstr "Wera _Panèl laterali"
+msgstr "Sken a_feccu n yezel"
 
 # Matched against installed GNOME translation catalogs.
 msgid "_Search"
 msgstr "Anadi (_S)"
 
 msgid "Download Data on _Startup"
-msgstr "Ixerred d-data _l-mument tal-bidu"
+msgstr "Ḍer tɣula deg usebdu"
 
 msgid "Project _Website"
 msgstr "Projet _Sit web"
 
 msgid "HardInfo2 User _Guide"
-msgstr "_Guide tal-utilizatur ta' HardInfo2"
+msgstr "_Anegraw n useqdac HardInfo2"
 
 msgid "Open in _Store"
 msgstr "Fekkher fi _Duka"
@@ -5013,7 +4942,7 @@ msgid "_Report bug"
 msgstr "_Rrapporta bug"
 
 msgid "_About System Information"
-msgstr "_Dwar l-informazzjoni tas-sistema"
+msgstr "_Dwar Talɣut n Unagraw"
 
 msgid "_Quit"
 msgstr "_Derkeve"
@@ -5031,19 +4960,19 @@ msgid "Main Menu"
 msgstr "Umuɣ agejdan"
 
 msgid "Find in Table"
-msgstr "Ibda f'tabella"
+msgstr "Af deg tfemlist"
 
 msgid "Find in table"
-msgstr "Ibda f'tabella"
+msgstr "Af deg tfemlist"
 
 msgid "Search pages"
-msgstr "Fittex paġni"
+msgstr "Nadi isebtar"
 
 msgid "No matching pages"
-msgstr "M'hemmx paġni li jaqblu"
+msgstr "Ula d yiwet n tsuft ut i d-yusan"
 
 msgid "Could not generate the report"
-msgstr "Ma setax jiġġenera r-rapport"
+msgstr "Ur nezmir ad d-neglum aɣmis"
 
 msgid "Could not save report"
 msgstr "Ma tistax nsejjer ir-rapport"
@@ -5084,37 +5013,33 @@ msgstr "Amasal"
 msgid "Sections"
 msgstr "Seksjonijiet"
 
-msgid ""
-"Reports may contain personal data. Only existing benchmark results are "
-"included."
-msgstr ""
-"Ir-rapporti jistgħu jkun fihom data personali. Jiġu inklużi biss ir-"
-"riżultati eżistenti tal-benchmark."
+msgid "Reports may contain personal data. Only existing benchmark results are included."
+msgstr "Iɣmisn zemren ad gen izumen uḍrisen. Imigma n useɛreḍ yellan kan i ttwaḥwadn."
 
 msgid "All"
 msgstr "Kollo"
 
 msgid "No matches"
-msgstr "M'hemmx qbil"
+msgstr "Ula d yiwen n umtawa"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Copied to clipboard"
 msgstr "Nɣel ɣer tecfawt"
 
 msgid "Copy All Text"
-msgstr "Ikkopja l-Test kollu"
+msgstr "Nɣal akk aḍris"
 
 msgid "Copy Selected Row"
-msgstr "Ikkopja l-Linja Magħżula"
+msgstr "Senglu azirig i tfernaḍ"
 
 msgid "Copy All Rows"
-msgstr "Nsakken l-ħarġiet kollha"
+msgstr "Senglu akk izirizan"
 
 msgid "URL"
 msgstr "URL"
 
 msgid "Support URL"
-msgstr "Appoġġ għall-URL"
+msgstr "Tansa URL n tallalt"
 
 msgid "Wikipedia"
 msgstr "Wikipedia"
@@ -5133,10 +5058,10 @@ msgid "Unavailable"
 msgstr "Ulac-it"
 
 msgid "No information available"
-msgstr "M'hemmx informazzjoni disponibbli"
+msgstr "Ula d talɣut tella"
 
 msgid "System Overview"
-msgstr "Ħarsa ġenerali tas-sistema"
+msgstr "Tamuɣli ɣef unagraw"
 
 msgid "Hardware"
 msgstr "Hardware"
@@ -5146,7 +5071,7 @@ msgid "Software"
 msgstr "Aseɣẓan"
 
 msgid "Information unavailable"
-msgstr "L-informazzjoni mhijiex disponibbli"
+msgstr "Talɣut ur tella"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Dismiss"
@@ -5156,35 +5081,29 @@ msgid "Run Benchmark"
 msgstr "Kouri Benchmark"
 
 msgid "No data available"
-msgstr "M'hemmx data disponibbli"
+msgstr "Ula d tɣula tella"
 
 msgid "No entries were found for this section. Refresh to check again."
-msgstr ""
-"Ma nstabu l-ebda entrati għal din is-sezzjoni. Aġġorna biex tiċċekkja mill-"
-"ġdid."
+msgstr "Ula d yiwen n uferdis i uḥric-a. Smaynu i usekken nniḍen."
 
 #, c-format
 msgid "Invalid download for %s"
-msgstr "Niżżil mhux validu għal %s"
+msgstr "Aḍer mačči d tameɣtut i %s"
 
 msgid "Data downloaded"
-msgstr "Données téléchargées"
+msgstr "Izumen ittwadin"
 
 msgid "Cancel"
 msgstr "Semmet"
 
 msgid "Download Data"
-msgstr "Télécharger les données"
+msgstr "Aḍer n yizumen"
 
 msgid "Download"
-msgstr "Niżżel"
+msgstr "Aḍer"
 
-msgid ""
-"Download databases from HardInfo2. Hardware details and benchmark results "
-"stay on this computer."
-msgstr ""
-"Télécharger les bases de données depuis HardInfo2. Détails du matériel et "
-"résultats des benchmarks restent sur cet ordinateur."
+msgid "Download databases from HardInfo2. Hardware details and benchmark results stay on this computer."
+msgstr "Aḍer n tfarsakin seg HardInfo2. Talɣut n weɣreq d igmaḍ n useɛreḥ qqimen ɣef tsebyuct-a."
 
 msgid "VESA EDID"
 msgstr "VESA EDID"
